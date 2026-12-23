@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Core Ratings | Agrest Analytics</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #172638;
+      background: #f3f6fa;
+    }
+    body { margin: 0; }
+    main { max-width: 1400px; margin: auto; padding: 2.5rem 1rem; }
+    .page-nav { margin-bottom: 1rem; }
+    .page-nav a { color: #154e83; text-underline-offset: .15em; }
+    header { margin-bottom: 1.5rem; }
+    .brand { color: #39536c; font-size: .85rem; font-weight: 700; margin: 0 0 .45rem; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); letter-spacing: -.035em; margin: 0; }
+    #status { color: #39536c; font-size: .9rem; min-height: 1.4em; }
+    .table-panel {
+      max-height: min(72vh, 50rem);
+      overflow: auto;
+      border: 1px solid #d9e2eb;
+      border-radius: .75rem;
+      background: white;
+    }
+    .table-panel:focus-visible { outline: 2px solid #2264a6; outline-offset: 3px; }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: .6rem .35rem; white-space: nowrap; text-align: right; }
+    table { font-size: .875rem; }
+    thead { color: white; font-size: .8rem; }
+    thead th { position: sticky; top: 0; z-index: 1; background: #15314b; }
+    .sort-button {
+      padding: 0;
+      border: 0;
+      color: inherit;
+      background: transparent;
+      font: inherit;
+      cursor: pointer;
+    }
+    .sort-button:hover { text-decoration: underline; }
+    .sort-button:focus-visible { outline: 2px solid #c5d8ea; outline-offset: 4px; }
+    .sort-button::after { content: " ↕"; color: #c5d8ea; }
+    [aria-sort="ascending"] .sort-button::after { content: " ↑"; }
+    [aria-sort="descending"] .sort-button::after { content: " ↓"; }
+    thead th.team, tbody th { text-align: left; }
+    tbody th, td.conference { white-space: normal; }
+    thead .metric-pair { text-align: center; }
+    thead .metric-pair .sort-button { position: relative; }
+    thead .metric-pair .sort-button::after { position: absolute; inset-inline-start: 100%; white-space: pre; }
+    th.tier-record { white-space: normal; }
+    .column-divider { border-left: 1px solid #c3d2e0; }
+    thead .column-divider { border-left-color: #8299b0; }
+    td.category-rank { padding-left: .1rem; padding-right: .35rem; }
+    td.category-rank { color: #536a80; font-size: .75rem; }
+    th.overall-rank, td.overall-rank { text-align: center; }
+    td.overall-rank { color: #154e83; font-weight: 700; }
+    tbody th { font-weight: 600; }
+    tbody th a { color: #154e83; text-underline-offset: .15em; }
+    tbody tr + tr { border-top: 1px solid #e8eef4; }
+    tbody tr:nth-child(even) { background: #f7f9fc; }
+    td.net-eff { color: #154e83; font-weight: 700; }
+    [hidden] { display: none !important; }
+    #bracketology-section {
+      margin-top: 35px;
+      padding: 24px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .bracket-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 3px solid #f28c28;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+
+    .bracket-header h2 {
+      margin: 0;
+      color: #222;
+    }
+
+    .bracket-subtitle {
+      color: #666;
+      margin: 7px 0 0;
+    }
+
+    .bracket-season-label {
+      background: #f28c28;
+      color: white;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 5px;
+    }
+
+    .bracket-status {
+      padding: 12px;
+      margin-bottom: 15px;
+      color: #666;
+      background: #f8f9fa;
+      border-radius: 5px;
+    }
+
+    .bracket-summary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 25px;
+    }
+
+    .bracket-summary-item {
+      flex: 1 1 130px;
+      padding: 14px;
+      background: #f8f9fa;
+      border-left: 4px solid #f28c28;
+      border-radius: 5px;
+    }
+
+    .bracket-summary-value {
+      display: block;
+      font-size: 1.5em;
+      font-weight: 750;
+      color: #222;
+    }
+
+    .bracket-summary-label {
+      font-size: 0.85em;
+      color: #666;
+    }
+
+    .bracket-section { margin-top: 24px; }
+    .bracket-section h3 { margin: 0 0 14px; }
+    .play-in-groups {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .play-in-group h4 { margin: 0 0 10px; }
+    .play-in-grid {
+      display: grid;
+      grid-auto-flow: column;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: repeat(3, auto);
+      gap: 10px;
+    }
+    .bubble-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .main-bracket {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .bracket-region {
+      min-width: 0;
+      border: 1px solid #dee2e6;
+      border-radius: 7px;
+      overflow: hidden;
+    }
+
+    .bracket-region-title {
+      background: #343a40;
+      color: white;
+      padding: 10px 8px;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    .bracket-seed-row {
+      display: grid;
+      grid-template-columns: 27px minmax(0, 1fr);
+      align-items: center;
+      gap: 5px;
+      min-height: 34px;
+      padding: 5px 7px;
+      border-bottom: 1px solid #eee;
+      font-size: 0.8em;
+    }
+
+    .bracket-seed-row:last-child {
+      border-bottom: none;
+    }
+
+    .bracket-seed-number {
+      color: #777;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .bracket-team-name {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      font-weight: 600;
+    }
+
+    .bracket-team-name a {
+      color: #343a40;
+      text-decoration: none;
+    }
+
+    .bracket-team-name a:hover {
+      color: #e87500;
+      text-decoration: underline;
+    }
+
+    .bracket-play-in {
+      background: #fff3e6;
+    }
+
+    .bracket-play-in .bracket-team-name {
+      color: #a64b00;
+    }
+
+    .play-in-game, .bubble-team {
+      min-width: 0;
+      padding: 12px;
+      border: 1px solid #dee2e6;
+      border-radius: 7px;
+      overflow-wrap: anywhere;
+    }
+
+    .play-in-game-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 7px;
+      font-size: 0.82em;
+      color: #777;
+    }
+
+    .play-in-team {
+      padding: 5px 7px;
+      margin: 3px 0;
+      background: #f8f9fa;
+      border-radius: 3px;
+      font-size: 0.9em;
+    }
+
+    .play-in-team a {
+      color: #343a40;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .play-in-team a:hover {
+      color: #e87500;
+      text-decoration: underline;
+    }
+
+    .bubble-team {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: .9em;
+    }
+
+    .bracket-empty {
+      color: #777;
+      font-size: 0.9em;
+      padding: 8px 0;
+    }
+
+    @media (max-width: 850px) {
+      #bracketology-section { padding: 14px; }
+      .play-in-groups { grid-template-columns: 1fr; }
+      .main-bracket, .bubble-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 520px) {
+      .main-bracket, .play-in-grid, .bubble-grid { grid-template-columns: 1fr; }
+      .play-in-grid { grid-auto-flow: row; grid-template-rows: none; }
+    }
+    td.conference { text-align: left; }
+    .play-in-team { display: flex; justify-content: space-between; gap: 8px; }
+    .bracket-play-in .bracket-team-name a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="page-nav" aria-label="Analytics pages">
+      <a href="/team_stats.html">Team Stats</a>
+      <a href="/player_stats.html">Player Stats</a>
+      <a href="/projection.html">Projections</a>
+    </nav>
+    <header>
+      <p class="brand">Agrest Analytics</p>
+      <h1 id="ratings-title">Core Ratings</h1>
+    </header>
+    <p id="status" role="status">Loading team ratings…</p>
+    <div id="results" class="table-panel" role="region" aria-labelledby="ratings-title" tabindex="0" hidden>
+      <table aria-labelledby="ratings-title">
+        <thead>
+          <tr>
+            <th scope="col" class="overall-rank"><button type="button" class="sort-button" data-sort="rank">Rank</button></th>
+            <th scope="col" class="team"><button type="button" class="sort-button" data-sort="team">Team</button></th>
+            <th scope="col" class="team"><button type="button" class="sort-button" data-sort="conference">Conference</button></th>
+            <th scope="col" title="Record against Division I opponents"><button type="button" class="sort-button" data-sort="record">Record</button></th>
+            <th scope="col" class="metric column-divider"><button type="button" class="sort-button" data-sort="0">Net Eff</button></th>
+            <th scope="col" colspan="2" class="metric metric-pair"><button type="button" class="sort-button" data-sort="1">Adj OE</button></th>
+            <th scope="col" colspan="2" class="metric metric-pair"><button type="button" class="sort-button" data-sort="2">Adj DE</button></th>
+            <th scope="col" colspan="2" class="metric metric-pair"><button type="button" class="sort-button" data-sort="3">SOS Net</button></th>
+            <th scope="col" colspan="2" class="metric metric-pair"><button type="button" class="sort-button" data-sort="4">Off SOS</button></th>
+            <th scope="col" colspan="2" class="metric metric-pair"><button type="button" class="sort-button" data-sort="5">Def SOS</button></th>
+            <th scope="col" colspan="2" class="metric metric-pair column-divider" title="Agrest Wins vs. Cutline"><button type="button" class="sort-button" data-sort="wab">WAB</button></th>
+            <th scope="col" colspan="2" class="metric metric-pair" title="Projected season-end Wins vs. Cutline"><button type="button" class="sort-button" data-sort="ev_wab">EV WAB</button></th>
+            <th scope="col" colspan="2" class="metric metric-pair" title="Average neutral-court win probability against Agrest teams ranked 45–60, excluding self-matchups"><button type="button" class="sort-button" data-sort="bb_pct">BB%</button></th>
+            <th scope="col" class="tier-record column-divider"><button type="button" class="sort-button" data-sort="tier-1">Tier 1</button></th>
+            <th scope="col" class="tier-record"><button type="button" class="sort-button" data-sort="tier-2">Tier 2</button></th>
+            <th scope="col" class="tier-record"><button type="button" class="sort-button" data-sort="tier-3">Tier 3</button></th>
+            <th scope="col" class="tier-record"><button type="button" class="sort-button" data-sort="tier-4">Tier 4</button></th>
+          </tr>
+        </thead>
+        <tbody id="ratings"></tbody>
+      </table>
+    </div>
+    <section id="bracketology-section" aria-labelledby="bracket-heading">
+      <div class="bracket-header">
+        <div>
+          <h2 id="bracket-heading">Agrest Analytics Bracketology</h2>
+          <p class="bracket-subtitle">
+            Projected NCAA Tournament Field · Powered by BB%
+          </p>
+        </div>
+        <span id="bracket-season-label" class="bracket-season-label">2027</span>
+      </div>
+
+      <div id="bracket-status" class="bracket-status" role="status">
+        Loading bracketology...
+      </div>
+
+      <div id="bracket-content" hidden>
+        <div id="bracket-summary" class="bracket-summary"></div>
+
+        <section aria-labelledby="projected-field-heading">
+          <h3 id="projected-field-heading">Projected 64-Team Field</h3>
+          <div id="main-bracket" class="main-bracket"></div>
+        </section>
+
+        <section class="bracket-section" aria-labelledby="play-in-heading">
+          <h3 id="play-in-heading">Play-In Games</h3>
+          <div class="play-in-groups">
+            <div class="play-in-group">
+              <h4>Automatic Qualifier Play-Ins</h4>
+              <div id="automatic-play-in-games" class="play-in-grid"></div>
+            </div>
+            <div class="play-in-group">
+              <h4>At-Large Play-Ins</h4>
+              <div id="at-large-play-in-games" class="play-in-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="bracket-section" aria-labelledby="first-four-heading">
+          <h3 id="first-four-heading">First Four Out</h3>
+          <div id="first-four-out" class="bubble-grid"></div>
+        </section>
+
+        <section class="bracket-section" aria-labelledby="next-four-heading">
+          <h3 id="next-four-heading">Next Four Out</h3>
+          <div id="next-four-out" class="bubble-grid"></div>
+        </section>
+      </div>
+    </section>
+
+  </main>
+  <script>
+    const columns = [
+      "team", "competitive_adj_net_eff", "competitive_adj_oe", "competitive_adj_de",
+      "competitive_sos_net", "competitive_off_sos", "competitive_def_sos"
+    ];
+    const lowerIsBetter = new Set(["competitive_adj_de", "competitive_def_sos"]);
+    const numberFormat = new Intl.NumberFormat("en-US", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    });
+
+    function parseCsv(text) {
+      const rows = [];
+      let row = [];
+      let field = "";
+      let quoted = false;
+      text = text.replace(/^\uFEFF/, "");
+
+      for (let index = 0; index < text.length; index++) {
+        const char = text[index];
+        if (quoted) {
+          if (char === '"' && text[index + 1] === '"') {
+            field += '"';
+            index++;
+          } else if (char === '"') {
+            quoted = false;
+          } else {
+            field += char;
+          }
+        } else if (char === '"' && field === "") {
+          quoted = true;
+        } else if (char === ",") {
+          row.push(field);
+          field = "";
+        } else if (char === "\n" || char === "\r") {
+          row.push(field);
+          rows.push(row);
+          row = [];
+          field = "";
+          if (char === "\r" && text[index + 1] === "\n") index++;
+        } else {
+          field += char;
+        }
+      }
+
+      if (quoted) throw new Error("The ratings CSV contains an unclosed quote.");
+      if (row.length || field !== "") rows.push([...row, field]);
+      return rows;
+    }
+
+    async function fetchRatings() {
+      // Both filenames are relative to core.html.
+      for (const filename of ["team_stats.csv", "team_season_stats.csv"]) {
+        const response = await fetch(filename, { cache: "no-cache" });
+        if (response.status === 404) continue;
+        if (!response.ok) throw new Error(`Could not load ${filename} (HTTP ${response.status}).`);
+        return parseCsv(await response.text());
+      }
+      throw new Error("Could not find team_stats.csv or team_season_stats.csv beside this page.");
+    }
+
+    async function fetchJson(url) {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`Could not load ${url} (HTTP ${response.status}).`);
+      return response.json();
+    }
+
+    function ratingsSeason(rows) {
+      const [header = [], ...teams] = rows;
+      const index = header.findIndex(name => name.trim().toLowerCase() === "season");
+      return teams.find(row => /^\d{4}$/.test(row[index]?.trim()))?.[index].trim() ?? "2027";
+    }
+
+    async function loadCoreRankings() {
+      const requestedSeason = new URLSearchParams(window.location.search).get("season");
+      const query = requestedSeason ? `?${new URLSearchParams({ season: requestedSeason })}` : "";
+      try {
+        const snapshot = await fetchJson(`/api/core/rankings${query}`);
+        if (Array.isArray(snapshot.rows) && snapshot.tiers?.records && snapshot.wab) return snapshot;
+      } catch {
+        // The live endpoints also support deployments that have not published a snapshot yet.
+      }
+      const rows = await fetchRatings();
+      const season = ratingsSeason(rows);
+      const params = new URLSearchParams({ season });
+      const [tiers, wab] = await Promise.allSettled([
+        fetchJson(`/api/core/tier-records?${params}`),
+        fetchJson(`/api/core/cutline/leaderboard?${params}`)
+      ]);
+      return { rows, season, tiers: tiers.value, wab: wab.value?.teams };
+    }
+
+    function rankTeams(teams) {
+      for (const [index, column] of columns.slice(1).entries()) {
+        const direction = lowerIsBetter.has(column) ? 1 : -1;
+        const ranked = teams.filter(team => team.values[index] !== null)
+          .sort((a, b) => direction * (a.values[index] - b.values[index]));
+        let rank = 0;
+        for (const [position, team] of ranked.entries()) {
+          if (position === 0 || team.values[index] !== ranked[position - 1].values[index]) {
+            rank = position + 1;
+          }
+          team.ranks[index] = rank;
+        }
+      }
+    }
+
+    function addCell(row, text, className) {
+      const cell = document.createElement("td");
+      cell.textContent = text;
+      cell.className = className;
+      row.append(cell);
+    }
+
+    function teamLink(team, season) {
+      const link = bracketElement("a", "team-link", team.name);
+      link.href = `/team/${encodeURIComponent(team.name)}?season=${encodeURIComponent(season)}`;
+      return link;
+    }
+
+    function recordSortValue(record) {
+      const match = /^(\d+)-(\d+)$/.exec(record);
+      if (!match) return null;
+      const wins = Number(match[1]);
+      const games = wins + Number(match[2]);
+      return games > 0 ? { wins, pct: wins / games } : null;
+    }
+
+    function sortAndRender(teams, key, reversed, season) {
+      const direction = reversed ? -1 : 1;
+      const index = key === "rank" ? 0 : Number(key);
+      const tierIndex = key.startsWith("tier-") ? Number(key.slice(5)) - 1 : null;
+      const sorted = [...teams].sort((a, b) => {
+        if (key === "team") return direction * a.name.localeCompare(b.name, "en");
+        if (key === "conference") {
+          return direction * a.conference.localeCompare(b.conference, "en") ||
+            (a.ranks[0] ?? Infinity) - (b.ranks[0] ?? Infinity) ||
+            a.name.localeCompare(b.name, "en");
+        }
+        if (key === "record" || tierIndex !== null) {
+          const aRecord = recordSortValue(tierIndex === null ? a.record : a.tierRecords?.[tierIndex]);
+          const bRecord = recordSortValue(tierIndex === null ? b.record : b.tierRecords?.[tierIndex]);
+          if (!aRecord || !bRecord) return Number(Boolean(bRecord)) - Number(Boolean(aRecord));
+          return direction * (bRecord.pct - aRecord.pct || bRecord.wins - aRecord.wins);
+        }
+        if (key === "wab" || key === "ev_wab" || key === "bb_pct") {
+          const aValue = a.wab?.[key];
+          const bValue = b.wab?.[key];
+          if (aValue == null || bValue == null) return Number(aValue == null) - Number(bValue == null);
+          return direction * (bValue - aValue) || a.name.localeCompare(b.name, "en");
+        }
+        const aRank = a.ranks[index];
+        const bRank = b.ranks[index];
+        if (aRank === undefined || bRank === undefined) {
+          return Number(aRank === undefined) - Number(bRank === undefined);
+        }
+        return direction * (aRank - bRank);
+      });
+
+      const fragment = document.createDocumentFragment();
+      for (const team of sorted) {
+        const tableRow = document.createElement("tr");
+        addCell(tableRow, team.ranks[0] ?? "—", "overall-rank");
+
+        const name = document.createElement("th");
+        name.scope = "row";
+        name.append(teamLink(team, season));
+        tableRow.append(name);
+        addCell(tableRow, team.conference || "—", "conference");
+        addCell(tableRow, team.record || "—", "record");
+
+        for (const [index, value] of team.values.entries()) {
+          addCell(tableRow, value === null ? "—" : numberFormat.format(value),
+            index === 0 ? "metric net-eff column-divider" : "metric");
+          if (index !== 0) {
+            addCell(tableRow, team.ranks[index] ?? "—", "category-rank");
+          }
+        }
+        addCell(tableRow, team.wab?.wab == null ? "—" : numberFormat.format(team.wab.wab), "metric column-divider");
+        addCell(tableRow, team.wab?.rank ?? "—", "category-rank");
+        addCell(tableRow, team.wab?.ev_wab == null ? "—" : numberFormat.format(team.wab.ev_wab), "metric");
+        addCell(tableRow, team.evWabRank ?? "—", "category-rank");
+        addCell(tableRow, team.wab?.bb_pct == null ? "—" : `${(100 * team.wab.bb_pct).toFixed(1)}%`, "metric");
+        addCell(tableRow, team.bbRank ?? "—", "category-rank");
+        for (let tier = 0; tier < 4; tier++) {
+          addCell(tableRow, team.tierRecords?.[tier] ?? "—",
+            tier === 0 ? "metric column-divider" : "metric");
+        }
+        fragment.append(tableRow);
+      }
+      document.getElementById("ratings").replaceChildren(fragment);
+    }
+
+    function projectBracket(teams) {
+      const ranked = teams.filter(team => Number.isFinite(team.wab?.bb_pct))
+        .sort((a, b) => b.wab.bb_pct - a.wab.bb_pct || a.name.localeCompare(b.name, "en"));
+      if (!ranked.length) return { error: "No BB% rankings are available for Bracketology." };
+      const leaders = new Map();
+      for (const team of ranked) {
+        if (!team.conference) return { error: `Conference data is missing for ${team.name}.` };
+        const key = team.conference.toLowerCase();
+        if (!leaders.has(key)) leaders.set(key, team);
+      }
+
+      const automatic = [...leaders.values()];
+      const automaticSet = new Set(automatic);
+      const atLargePool = ranked.filter(team => !automaticSet.has(team));
+      const atLarge = atLargePool.slice(0, 44);
+      if (automatic.length !== 32 || atLarge.length !== 44) {
+        return { error: `The projection needs 32 rated conference leaders and 44 at-large teams. Found ${automatic.length} and ${atLarge.length}.` };
+      }
+
+      function pairPlayIns(group, prefix) {
+        const entrants = group.slice(-12);
+        return Array.from({ length: entrants.length / 2 }, (_, index) => {
+          const [first, second] = entrants.slice(index * 2, index * 2 + 2);
+          return {
+            id: `${prefix}-${index + 1}`,
+            teams: [first, second],
+            rating: (first.wab.bb_pct + second.wab.bb_pct) / 2
+          };
+        });
+      }
+
+      const automaticGames = pairPlayIns(automatic, "AQ");
+      const atLargeGames = pairPlayIns(atLarge, "AL");
+      const directBids = [...automatic.slice(0, -12), ...atLarge.slice(0, -12)];
+      const slots = [
+        ...directBids.map(team => ({ team, rating: team.wab.bb_pct, label: team.name })),
+        ...[...automaticGames, ...atLargeGames].map(game => ({
+          game, rating: game.rating, label: game.id
+        }))
+      ].sort((a, b) => b.rating - a.rating || a.label.localeCompare(b.label, "en"));
+
+      for (const [index, slot] of slots.entries()) {
+        slot.seed = Math.floor(index / 4) + 1;
+        if (slot.game) slot.game.seed = slot.seed;
+      }
+
+      return {
+        slots, automaticGames, atLargeGames, automaticSet,
+        firstFourOut: atLargePool.slice(44, 48),
+        nextFourOut: atLargePool.slice(48, 52)
+      };
+    }
+
+    function bracketElement(tag, className, text) {
+      const element = document.createElement(tag);
+      element.className = className;
+      if (text !== undefined) element.textContent = text;
+      return element;
+    }
+
+    function renderBracketology(teams, season) {
+      const status = document.getElementById("bracket-status");
+      const projection = projectBracket(teams);
+      if (projection.error) {
+        status.textContent = projection.error;
+        return;
+      }
+
+      const { slots, automaticGames, atLargeGames, automaticSet, firstFourOut, nextFourOut } = projection;
+      document.getElementById("bracket-season-label").textContent = season;
+      status.textContent = "Conference leaders, at-large bids, and seeds are selected by BB%.";
+      const summary = document.getElementById("bracket-summary");
+      const summaryItems = [
+        [slots.length, "Main Bracket Positions"],
+        [automaticSet.size, "Automatic Bids"],
+        [44, "At-Large Bids"],
+        [automaticGames.length + atLargeGames.length, "Play-In Games"]
+      ];
+      for (const [value, label] of summaryItems) {
+        const card = bracketElement("div", "bracket-summary-item");
+        card.append(
+          bracketElement("span", "bracket-summary-value", value),
+          bracketElement("span", "bracket-summary-label", label)
+        );
+        summary.append(card);
+      }
+
+      const bracket = document.getElementById("main-bracket");
+      for (let firstSeed = 1; firstSeed <= 16; firstSeed += 4) {
+        const region = bracketElement("div", "bracket-region");
+        region.append(bracketElement("div", "bracket-region-title", `Seeds ${firstSeed}–${firstSeed + 3}`));
+        for (const slot of slots.slice((firstSeed - 1) * 4, (firstSeed + 3) * 4)) {
+          const row = bracketElement("div", slot.game ? "bracket-seed-row bracket-play-in" : "bracket-seed-row");
+          const name = bracketElement("span", "bracket-team-name");
+          if (slot.game) {
+            const winner = bracketElement("a", "", "PLAY-IN WINNER");
+            winner.href = `#game-${slot.game.id}`;
+            winner.title = slot.game.teams.map(team => team.name).join(" vs. ");
+            name.append(winner);
+          } else {
+            name.append(teamLink(slot.team, season));
+            name.title = `${slot.team.conference} · ${automaticSet.has(slot.team) ? "Automatic bid" : "At-large bid"}`;
+          }
+          row.append(bracketElement("span", "bracket-seed-number", slot.seed), name);
+          region.append(row);
+        }
+        bracket.append(region);
+      }
+
+      function renderPlayIns(containerId, games, label) {
+        const container = document.getElementById(containerId);
+        for (const game of games) {
+          const card = bracketElement("div", "play-in-game");
+          card.id = `game-${game.id}`;
+          const heading = bracketElement("div", "play-in-game-title");
+          heading.append(bracketElement("strong", "", `${label} Play-In · Seed ${game.seed}`));
+          card.append(heading);
+          for (const team of game.teams) {
+            const entry = bracketElement("div", "play-in-team");
+            entry.append(teamLink(team, season));
+            card.append(entry);
+          }
+          container.append(card);
+        }
+      }
+
+      function renderBubble(containerId, entries) {
+        const container = document.getElementById(containerId);
+        for (const team of entries) {
+          const row = bracketElement("div", "bubble-team");
+          row.append(teamLink(team, season));
+          container.append(row);
+        }
+      }
+
+      renderPlayIns("automatic-play-in-games", automaticGames, "Automatic");
+      renderPlayIns("at-large-play-in-games", atLargeGames, "At-Large");
+      renderBubble("first-four-out", firstFourOut);
+      renderBubble("next-four-out", nextFourOut);
+      document.getElementById("bracket-content").hidden = false;
+    }
+
+    async function renderRatings() {
+      const status = document.getElementById("status");
+      try {
+        const snapshot = await loadCoreRankings();
+        const [header = [], ...rows] = snapshot.rows;
+        const indexes = columns.map(column => header.findIndex(name => name.trim() === column));
+        if (indexes.includes(-1)) {
+          const missing = columns.filter((column, index) => indexes[index] < 0);
+          throw new Error(`Missing CSV columns: ${missing.join(", ")}.`);
+        }
+
+        const conferenceIndex = header.findIndex(name => name.trim().toLowerCase() === "conference");
+        const [recordIndex, winsIndex, lossesIndex] = ["record", "wins", "losses"].map(
+          field => header.findIndex(name => name.trim().toLowerCase() === field)
+        );
+        const season = String(snapshot.season);
+        const teams = [];
+        for (const row of rows) {
+          const sourceName = row[indexes[0]]?.trim();
+          const name = sourceName === "Alcorn" ? "Alcorn St." : sourceName;
+          if (!name) continue;
+          const values = indexes.slice(1).map(csvIndex => {
+            const raw = row[csvIndex]?.trim();
+            const value = Number(raw);
+            return raw && Number.isFinite(value) ? value : null;
+          });
+          const conference = row[conferenceIndex]?.trim() ?? "";
+          const wins = row[winsIndex]?.trim() ?? "";
+          const losses = row[lossesIndex]?.trim() ?? "";
+          const record = row[recordIndex]?.trim() ||
+            (/^\d+$/.test(wins) && /^\d+$/.test(losses) ? `${wins}-${losses}` : "");
+          teams.push({ name, sourceName, conference, record, values, ranks: [] });
+        }
+
+        const wabKey = name => {
+          const words = name.normalize("NFKC").toLowerCase().replaceAll(".", "").replaceAll("’", "'").trim().split(/\s+/);
+          if (words.length > 1 && words.at(-1) === "st") words[words.length - 1] = "state";
+          return words.join(" ");
+        };
+        for (const team of teams) {
+          team.name = snapshot.tiers?.team_names?.[team.sourceName] ?? team.name;
+          team.tierRecords = snapshot.tiers?.records?.[team.name];
+          team.record = snapshot.tiers?.d1_records?.[team.name] ?? team.record;
+          team.wab = snapshot.wab?.[wabKey(team.name)] ?? snapshot.wab?.[wabKey(team.sourceName)];
+        }
+        for (const [field, rankField] of [["ev_wab", "evWabRank"], ["bb_pct", "bbRank"]]) {
+          const ranked = teams.filter(team => Number.isFinite(team.wab?.[field]))
+            .sort((a, b) => b.wab[field] - a.wab[field]);
+          let rank = 0;
+          for (const [index, team] of ranked.entries()) {
+            if (index === 0 || team.wab[field] !== ranked[index - 1].wab[field]) rank = index + 1;
+            team[rankField] = rank;
+          }
+        }
+
+        rankTeams(teams);
+        const buttons = [...document.querySelectorAll(".sort-button")];
+        let activeSort = "rank";
+        let reversed = false;
+
+        function showSortedRows() {
+          sortAndRender(teams, activeSort, reversed, season);
+          const numericAscending = activeSort === "team" || activeSort === "conference" || activeSort === "rank" ||
+            lowerIsBetter.has(columns[Number(activeSort) + 1]);
+          for (const button of buttons) {
+            const header = button.closest("th");
+            if (button.dataset.sort === activeSort) {
+              header.setAttribute("aria-sort", numericAscending !== reversed ? "ascending" : "descending");
+            } else {
+              header.removeAttribute("aria-sort");
+            }
+          }
+        }
+
+        for (const button of buttons) {
+          button.addEventListener("click", () => {
+            reversed = activeSort === button.dataset.sort ? !reversed : false;
+            activeSort = button.dataset.sort;
+            showSortedRows();
+            document.getElementById("results").scrollTop = 0;
+          });
+        }
+
+        showSortedRows();
+        const count = teams.length;
+        document.getElementById("results").hidden = count === 0;
+        status.textContent = count
+          ? `${count.toLocaleString("en-US")} ${count === 1 ? "team" : "teams"}`
+          : "No team ratings found.";
+        if (snapshot.updated_at) {
+          status.textContent += ` · Updated ${new Date(snapshot.updated_at).toLocaleString()}`;
+        }
+        if (count && !teams.some(team => team.tierRecords)) {
+          status.textContent += " · Tier records unavailable.";
+        }
+        const bracketStatus = document.getElementById("bracket-status");
+        if (!count) {
+          bracketStatus.textContent = "No team ratings found.";
+        } else if (snapshot.wab) {
+          renderBracketology(teams, season);
+        } else {
+          status.textContent += " · WAB/BB% unavailable.";
+          bracketStatus.textContent = "Bracketology is unavailable until BB% loads.";
+        }
+      } catch (error) {
+        status.textContent = error.message;
+        document.getElementById("bracket-status").textContent = error.message;
+      }
+    }
+
+    renderRatings();
+  </script>
+</body>
+</html>
