@@ -373,6 +373,7 @@ def normalize_games(raw_games: pd.DataFrame) -> pd.DataFrame:
             "game_id": str(game_id) if game_id is not None else None,
             "season": int(SEASON),
             "date": game_date,
+            "neutral_site": str(get_value(row, "neutralSite", "neutral_site")).lower() in {"true", "1"},
             "home_team": str(home_team),
             "away_team": str(away_team),
             "home_score": (
@@ -463,9 +464,7 @@ def build_team_schedules(games: pd.DataFrame) -> pd.DataFrame:
                 "team_score": team_score,
                 "opponent_score": opponent_score,
                 "team_record": None,
-                "location": (
-                    "Home" if is_home else "Away"
-                ),
+                "location": "Neutral" if game["neutral_site"] else ("Home" if is_home else "Away"),
                 "completed": int(game["completed"]),
                 "tournament": game["tournament"],
                 "gametype": game["gametype"],
@@ -826,7 +825,7 @@ def save_database(
 
         games_to_save = games.copy()
 
-        games_to_save.to_sql(
+        games_to_save.drop(columns=["neutral_site"], errors="ignore").to_sql(
             "games",
             conn,
             if_exists="append",
@@ -863,18 +862,6 @@ def main():
         away = str(get_value(row, "awayTeam", "away_team"))
 
         teams = {home.lower(), away.lower()}
-
-        if teams == {"illinois", "missouri"}:
-            print("\nILLINOIS-MISSOURI RAW API RECORD:")
-            print(row.to_dict())
-
-        if teams == {"illinois", "wisconsin"}:
-            print("\nILLINOIS-WISCONSIN RAW API RECORD:")
-            print(row.to_dict())
-
-        if raw_games.empty:
-            print("No games returned. Nothing to save.")
-            return
 
     games = normalize_games(raw_games)
 

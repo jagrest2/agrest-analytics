@@ -8,3 +8,8 @@
 /app/pbp/cbb_play_by_play/raw_plays.json
 /app/py/cbb_pbp_analytics.db
 /ncaa_pbp_test/ncaa_chrome_profile/
+/pbp/cbb_play_by_play/ncaa_mbb_pbp_2027.parquet
+/pbp/cbb_play_by_play/ncaa_mbb_pbp_2027.parquet
+/logs/ncaa_auto.log
+__pycache__/
+*.pyc

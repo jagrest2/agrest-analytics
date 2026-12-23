@@ -5,10 +5,15 @@ from team_schedule import router as team_schedule_router
 from projection_routes import router as projection_router
 from site_navbar import install_site_navbar
 from cutline_routes import router as cutline_router
+from fastapi.responses import RedirectResponse
 
 CORE_DIR = Path(__file__).resolve().parent
 
 app = FastAPI()
+
+@app.get("/")
+def home():
+    return RedirectResponse("/core.html", status_code=307)
 
 @app.get("/core.html", include_in_schema=False)
 def core_page():

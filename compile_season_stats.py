@@ -52,7 +52,8 @@ def load_d1_roster(path):
     aliases = aliases.drop_duplicates()
     if aliases["team_key"].duplicated().any():
         raise ValueError("A roster alias maps to more than one Division I team.")
-    return roster[["team"]], aliases.set_index("team_key")["team"]
+    roster_columns = ["team"] + (["conference"] if "conference" in roster.columns else [])
+    return roster[roster_columns], aliases.set_index("team_key")["team"]
 
 
 def select_d1_games(games, aliases):
@@ -127,9 +128,14 @@ def compile_teams(folder, roster, aliases):
         columns={"team": "opponent", **{col: f"opponent_{col}" for col in totals}}
     )
     paired = games.merge(opponents, on=GAME_KEYS).query("team != opponent")
+    paired = paired.assign(
+        wins=paired["full_points"].gt(paired["opponent_full_points"]),
+        losses=paired["full_points"].lt(paired["opponent_full_points"]),
+    )
     aggregate = paired.groupby(["league", "season", "team"])
     season = aggregate[totals + [f"opponent_{col}" for col in totals]].sum(min_count=1)
     season.insert(0, "games", aggregate.size())
+    season[["wins", "losses"]] = aggregate[["wins", "losses"]].sum()
     for scope in ("full", "competitive"):
         season[f"{scope}_off_eff"] = 100 * ratio(season[f"{scope}_points"], season[f"{scope}_possessions"])
         season[f"{scope}_def_eff"] = 100 * ratio(
@@ -145,11 +151,13 @@ def compile_teams(folder, roster, aliases):
     season = roster.merge(league_season, how="cross").merge(
         season.reset_index(), on=["league", "season", "team"], how="left", validate="one_to_one"
     )
-    season["games"] = season["games"].fillna(0).astype(int)
+    count_columns = ["games", "wins", "losses"]
+    season[count_columns] = season[count_columns].fillna(0).astype(int)
+    season["record"] = season["wins"].astype(str) + "-" + season["losses"].astype(str)
     zero_games = season["games"].eq(0).sum()
     if zero_games:
         print(f"{zero_games} roster teams have no qualifying games. Check team names or source_team aliases.")
-    columns = ["league", "season", "team", "games"]
+    columns = ["league", "season", *roster.columns, "record", *count_columns]
     season = season[columns + [column for column in season if column not in columns]]
     return season.sort_values("competitive_adj_net_eff", ascending=False), games[keys]
 

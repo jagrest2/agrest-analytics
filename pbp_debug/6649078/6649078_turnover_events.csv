@@ -1,0 +1,22 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,source_shot_type,source_shot_result,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649078,1st Half,19:48,Louisville,Memphis,Memphis,Rihards Vavers,,,"Rihards Vavers, turnover travel",0-0,player_event,3,1,1188.0,turnover,player,travel
+6649078,1st Half,18:51,Louisville,Memphis,Louisville,Alvaro Folgueiras,,,"Alvaro Folgueiras, turnover badpass",0-2,player_event,7,1,1131.0,turnover,player,bad_pass
+6649078,1st Half,18:40,Louisville,Memphis,Memphis,Tylik Weeks,,,"Tylik Weeks, turnover badpass",0-2,player_event,9,1,1120.0,turnover,player,bad_pass
+6649078,1st Half,17:56,Louisville,Memphis,Memphis,Tylik Weeks,,,"Tylik Weeks, turnover offensive",2-2,player_event,13,1,1076.0,turnover,player,offensive
+6649078,1st Half,14:46,Louisville,Memphis,Memphis,Brandin Cummings,,,"Brandin Cummings, turnover lostball",15-4,player_event,55,1,886.0,turnover,player,lost_ball
+6649078,1st Half,14:26,Louisville,Memphis,Memphis,Josh Holloway,,,"Josh Holloway, turnover badpass",17-4,player_event,63,1,866.0,turnover,player,bad_pass
+6649078,1st Half,13:25,Louisville,Memphis,Louisville,Seth Trimble,,,"Seth Trimble, turnover badpass",23-8,player_event,74,1,805.0,turnover,player,bad_pass
+6649078,1st Half,12:51,Louisville,Memphis,Louisville,Alvaro Folgueiras,,,"Alvaro Folgueiras, turnover lostball",25-10,player_event,90,1,771.0,turnover,player,lost_ball
+6649078,1st Half,11:58,Louisville,Memphis,Louisville,Jackson Shelstad,,,"Jackson Shelstad, turnover badpass",28-12,player_event,105,1,718.0,turnover,player,bad_pass
+6649078,1st Half,10:34,Louisville,Memphis,Memphis,Jayden Reid,,,"Jayden Reid, turnover badpass",33-17,player_event,126,1,634.0,turnover,player,bad_pass
+6649078,1st Half,10:29,Louisville,Memphis,Louisville,Jackson Shelstad,,,"Jackson Shelstad, turnover lostball",33-17,player_event,129,1,629.0,turnover,player,lost_ball
+6649078,1st Half,09:30,Louisville,Memphis,Louisville,Seth Trimble,,,"Seth Trimble, turnover offensive",35-18,player_event,152,1,570.0,turnover,player,offensive
+6649078,2nd Half,19:24,Louisville,Memphis,Louisville,Seth Trimble,,,"Seth Trimble, turnover badpass",52-41,player_event,9,2,1164.0,turnover,player,bad_pass
+6649078,2nd Half,18:19,Louisville,Memphis,Louisville,Alvaro Folgueiras,,,"Alvaro Folgueiras, turnover badpass",52-43,player_event,16,2,1099.0,turnover,player,bad_pass
+6649078,2nd Half,13:03,Louisville,Memphis,Memphis,Maxim Logue,,,"Maxim Logue, turnover travel",61-64,player_event,77,2,783.0,turnover,player,travel
+6649078,2nd Half,11:53,Louisville,Memphis,Louisville,Adrian Wooley,,,"Adrian Wooley, turnover lostball",65-70,player_event,104,2,713.0,turnover,player,lost_ball
+6649078,2nd Half,10:55,Louisville,Memphis,Louisville,Seth Trimble,,,"Seth Trimble, turnover badpass",65-73,player_event,120,2,655.0,turnover,player,bad_pass
+6649078,2nd Half,09:16,Louisville,Memphis,Memphis,Tylik Weeks,,,"Tylik Weeks, turnover offensive",67-75,player_event,139,2,556.0,turnover,player,offensive
+6649078,2nd Half,04:12,Louisville,Memphis,Memphis,Julius Thedford,,,"Julius Thedford, turnover badpass",72-87,player_event,192,2,252.0,turnover,player,bad_pass
+6649078,2nd Half,04:05,Louisville,Memphis,Louisville,Adrian Wooley,,,"Adrian Wooley, turnover badpass",72-87,player_event,194,2,245.0,turnover,player,bad_pass
+6649078,2nd Half,01:46,Louisville,Memphis,Memphis,Tylik Weeks,,,"Tylik Weeks, turnover lostball",74-91,player_event,218,2,106.0,turnover,player,lost_ball

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projection | Agrest Analytics</title>
+  <style>
+    :root { font-family: system-ui, sans-serif; color: #172638; background: #f3f6fa; }
+    body { margin: 0; }
+    main { max-width: 46rem; margin: auto; padding: 2.5rem 1rem; }
+    nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+    a { color: #154e83; text-underline-offset: .15em; }
+    h1 { letter-spacing: -.035em; margin: 1rem 0; }
+    form, .score { padding: 1.15rem; background: white; border: 1px solid #d9e2eb; border-radius: .75rem; }
+    .teams { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: .75rem; }
+    .teams label { display: grid; gap: .35rem; font-weight: 600; }
+    input, button { font: inherit; }
+    input[list] { box-sizing: border-box; width: 100%; padding: .6rem; border: 1px solid #aebfce; border-radius: .35rem; }
+    .venue { margin: 1rem 0; }
+    fieldset { border: 0; padding: 0; margin: 1rem 0; }
+    legend { font-weight: 600; margin-bottom: .5rem; }
+    .modes { display: flex; flex-wrap: wrap; gap: .45rem; }
+    .modes label { padding: .45rem .65rem; border: 1px solid #aebfce; border-radius: .35rem; cursor: pointer; }
+    .modes label:has(:checked) { color: white; background: #15314b; border-color: #15314b; }
+    button { color: white; background: #15314b; border: 0; border-radius: .35rem; padding: .6rem .85rem; cursor: pointer; }
+    button:disabled { opacity: .55; cursor: wait; }
+    .score { margin-top: 1rem; }
+    .score p { margin: 0 0 .5rem; font-size: .85rem; }
+    .score dl { margin: 0; font-size: 1.15rem; }
+    .score dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: .35rem 0; }
+    .score dd { margin: 0; font-size: 1.6rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+    #status { color: #39536c; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Analytics pages">
+      <a href="/core.html">Core Ratings</a>
+      <a href="/team_stats.html">Team Stats</a>
+      <a href="/player_stats.html">Player Stats</a>
+    </nav>
+    <h1>Game Projection</h1>
+    <form id="matchup">
+      <div class="teams">
+        <label><span id="first-label">Team 1</span><input name="team_a" list="teams" autocomplete="off" required maxlength="120"></label>
+        <label><span id="second-label">Team 2</span><input name="team_b" list="teams" autocomplete="off" required maxlength="120"></label>
+      </div>
+      <datalist id="teams"></datalist>
+      <p class="venue"><label><input type="checkbox" id="home"> Home-court advantage for Team 1</label></p>
+      <fieldset>
+        <legend>Score mode</legend>
+        <div class="modes">
+          <label><input type="radio" name="mode" value="average" checked> Average Score</label>
+          <label><input type="radio" name="mode" value="random"> Random Score</label>
+        </div>
+      </fieldset>
+      <button type="submit">Project score</button>
+    </form>
+    <p id="status" role="status"></p>
+    <section class="score" id="result" aria-label="Projected final score" aria-live="polite" hidden>
+      <p id="result-label"></p>
+      <dl id="scores"></dl>
+    </section>
+  </main>
+  <script>
+    const form = document.querySelector("#matchup");
+    const home = document.querySelector("#home");
+    const submit = form.querySelector("button");
+    const result = document.querySelector("#result");
+    const status = document.querySelector("#status");
+    const matchup = new URLSearchParams(location.search);
+    const season = matchup.get("season") || "2027";
+    const teamA = matchup.get("team_a") || "";
+    const teamB = matchup.get("team_b") || "";
+    const hasMatchup = Boolean(teamA && teamB);
+
+    async function getJson(url) {
+      const response = await fetch(url, { cache: "no-store" });
+      if (!response.ok) {
+        const error = await response.json().catch(() => ({}));
+        throw new Error(typeof error.detail === "string" ? error.detail : `Request failed (HTTP ${response.status}).`);
+      }
+      return response.json();
+    }
+
+    getJson(`/api/core/projection/teams?${new URLSearchParams({ season })}`).then(({ teams }) => {
+      document.querySelector("#teams").replaceChildren(...teams.map(name => {
+        const option = document.createElement("option");
+        option.value = name;
+        return option;
+      }));
+    }).catch(error => { if (!hasMatchup) status.textContent = error.message; });
+
+    function updateVenueLabels() {
+      document.querySelector("#first-label").textContent = home.checked ? "Team 1 (home)" : "Team 1";
+      document.querySelector("#second-label").textContent = home.checked ? "Team 2 (away)" : "Team 2";
+    }
+    home.addEventListener("change", updateVenueLabels);
+
+    form.addEventListener("submit", async event => {
+      event.preventDefault();
+      const fields = new FormData(form);
+      const params = new URLSearchParams({
+        team_a: fields.get("team_a").trim(),
+        team_b: fields.get("team_b").trim(),
+        site: home.checked ? "home" : "neutral",
+        mode: fields.get("mode"),
+        season,
+      });
+      result.hidden = true;
+      submit.disabled = true;
+      status.textContent = "Projecting matchup…";
+      try {
+        const score = await getJson(`/api/core/projection?${params}`);
+        const rows = [[score.winner, score.winner_score], [score.opponent, score.opponent_score]];
+        document.querySelector("#scores").replaceChildren(...rows.map(([name, points]) => {
+          const row = document.createElement("div");
+          const team = document.createElement("dt");
+          const value = document.createElement("dd");
+          team.textContent = name;
+          value.textContent = points;
+          row.append(team, value);
+          return row;
+        }));
+        const mode = params.get("mode") === "average" ? "Average final score" : "Random final score";
+        const venue = params.get("site") === "home" ? `At ${params.get("team_a")}` : "Neutral court";
+        document.querySelector("#result-label").textContent = `${mode} · ${venue}`;
+        result.hidden = false;
+        status.textContent = "";
+      } catch (error) {
+        status.textContent = error.message;
+      } finally {
+        submit.disabled = false;
+      }
+    });
+    if (hasMatchup) {
+      form.elements.namedItem("team_a").value = teamA;
+      form.elements.namedItem("team_b").value = teamB;
+      home.checked = matchup.get("site") === "home";
+      updateVenueLabels();
+      form.requestSubmit();
+    }
+  </script>
+</body>
+</html>

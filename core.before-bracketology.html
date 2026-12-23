@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Core Ratings | Agrest Analytics</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #172638;
+      background: #f3f6fa;
+    }
+    body { margin: 0; }
+    main { max-width: 1100px; margin: auto; padding: 2.5rem 1rem; }
+    header { margin-bottom: 1.5rem; }
+    .brand { color: #39536c; font-size: .85rem; font-weight: 700; margin: 0 0 .45rem; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); letter-spacing: -.035em; margin: 0; }
+    #status { color: #39536c; font-size: .9rem; min-height: 1.4em; }
+    .table-panel {
+      max-height: min(72vh, 50rem);
+      overflow: auto;
+      border: 1px solid #d9e2eb;
+      border-radius: .75rem;
+      background: white;
+    }
+    .table-panel:focus-visible { outline: 2px solid #2264a6; outline-offset: 3px; }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: .8rem 1rem; white-space: nowrap; text-align: right; }
+    thead { color: white; font-size: .85rem; }
+    thead th { position: sticky; top: 0; z-index: 1; background: #15314b; }
+    .sort-button {
+      padding: 0;
+      border: 0;
+      color: inherit;
+      background: transparent;
+      font: inherit;
+      cursor: pointer;
+    }
+    .sort-button:hover { text-decoration: underline; }
+    .sort-button:focus-visible { outline: 2px solid #c5d8ea; outline-offset: 4px; }
+    .sort-button::after { content: " ↕"; color: #c5d8ea; }
+    [aria-sort="ascending"] .sort-button::after { content: " ↑"; }
+    [aria-sort="descending"] .sort-button::after { content: " ↓"; }
+    thead th.team, tbody th { text-align: left; }
+    th.metric, td.metric { padding-right: .35rem; }
+    th.category-rank, td.category-rank { padding-left: .15rem; padding-right: .85rem; }
+    th.category-rank { color: #c5d8ea; font-size: .75rem; }
+    td.category-rank { color: #536a80; font-size: .75rem; }
+    th.overall-rank, td.overall-rank { text-align: center; }
+    td.overall-rank { color: #154e83; font-weight: 700; }
+    tbody th { font-weight: 600; }
+    tbody tr + tr { border-top: 1px solid #e8eef4; }
+    tbody tr:nth-child(even) { background: #f7f9fc; }
+    td.net-eff { color: #154e83; font-weight: 700; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="brand">Agrest Analytics</p>
+      <h1 id="ratings-title">Core Ratings</h1>
+    </header>
+    <p id="status" role="status">Loading team ratings…</p>
+    <div id="results" class="table-panel" role="region" aria-labelledby="ratings-title" tabindex="0" hidden>
+      <table aria-labelledby="ratings-title">
+        <thead>
+          <tr>
+            <th scope="col" class="overall-rank"><button type="button" class="sort-button" data-sort="rank">Rank</button></th>
+            <th scope="col" class="team"><button type="button" class="sort-button" data-sort="team">Team</button></th>
+            <th scope="col" class="metric"><button type="button" class="sort-button" data-sort="0">Net Eff</button></th>
+            <th scope="col" class="metric"><button type="button" class="sort-button" data-sort="1">Adj OE</button></th>
+            <th scope="col" class="category-rank" aria-label="Competitive Adj OE rank"></th>
+            <th scope="col" class="metric"><button type="button" class="sort-button" data-sort="2">Adj DE</button></th>
+            <th scope="col" class="category-rank" aria-label="Competitive Adj DE rank"></th>
+            <th scope="col" class="metric"><button type="button" class="sort-button" data-sort="3">SOS Net</button></th>
+            <th scope="col" class="category-rank" aria-label="Competitive SOS Net rank"></th>
+            <th scope="col" class="metric"><button type="button" class="sort-button" data-sort="4">Off SOS</button></th>
+            <th scope="col" class="category-rank" aria-label="Competitive Off SOS rank"></th>
+            <th scope="col" class="metric"><button type="button" class="sort-button" data-sort="5">Def SOS</button></th>
+            <th scope="col" class="category-rank" aria-label="Competitive Def SOS rank"></th>
+          </tr>
+        </thead>
+        <tbody id="ratings"></tbody>
+      </table>
+    </div>
+  </main>
+  <script>
+    const columns = [
+      "team", "competitive_adj_net_eff", "competitive_adj_oe", "competitive_adj_de",
+      "competitive_sos_net", "competitive_off_sos", "competitive_def_sos"
+    ];
+    const lowerIsBetter = new Set(["competitive_adj_de", "competitive_def_sos"]);
+    const numberFormat = new Intl.NumberFormat("en-US", {
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    });
+
+    function parseCsv(text) {
+      const rows = [];
+      let row = [];
+      let field = "";
+      let quoted = false;
+      text = text.replace(/^\uFEFF/, "");
+
+      for (let index = 0; index < text.length; index++) {
+        const char = text[index];
+        if (quoted) {
+          if (char === '"' && text[index + 1] === '"') {
+            field += '"';
+            index++;
+          } else if (char === '"') {
+            quoted = false;
+          } else {
+            field += char;
+          }
+        } else if (char === '"' && field === "") {
+          quoted = true;
+        } else if (char === ",") {
+          row.push(field);
+          field = "";
+        } else if (char === "\n" || char === "\r") {
+          row.push(field);
+          rows.push(row);
+          row = [];
+          field = "";
+          if (char === "\r" && text[index + 1] === "\n") index++;
+        } else {
+          field += char;
+        }
+      }
+
+      if (quoted) throw new Error("The ratings CSV contains an unclosed quote.");
+      if (row.length || field !== "") rows.push([...row, field]);
+      return rows;
+    }
+
+    async function fetchRatings() {
+      // Both filenames are relative to core.html.
+      for (const filename of ["team_stats.csv", "team_season_stats.csv"]) {
+        const response = await fetch(filename, { cache: "no-cache" });
+        if (response.status === 404) continue;
+        if (!response.ok) throw new Error(`Could not load ${filename} (HTTP ${response.status}).`);
+        return parseCsv(await response.text());
+      }
+      throw new Error("Could not find team_stats.csv or team_season_stats.csv beside this page.");
+    }
+
+    function rankTeams(teams) {
+      for (const [index, column] of columns.slice(1).entries()) {
+        const direction = lowerIsBetter.has(column) ? 1 : -1;
+        const ranked = teams.filter(team => team.values[index] !== null)
+          .sort((a, b) => direction * (a.values[index] - b.values[index]));
+        let rank = 0;
+        for (const [position, team] of ranked.entries()) {
+          if (position === 0 || team.values[index] !== ranked[position - 1].values[index]) {
+            rank = position + 1;
+          }
+          team.ranks[index] = rank;
+        }
+      }
+    }
+
+    function addCell(row, text, className) {
+      const cell = document.createElement("td");
+      cell.textContent = text;
+      cell.className = className;
+      row.append(cell);
+    }
+
+    function sortAndRender(teams, key, reversed) {
+      const direction = reversed ? -1 : 1;
+      const index = key === "rank" ? 0 : Number(key);
+      const sorted = [...teams].sort((a, b) => {
+        if (key === "team") return direction * a.name.localeCompare(b.name, "en");
+        const aRank = a.ranks[index];
+        const bRank = b.ranks[index];
+        if (aRank === undefined || bRank === undefined) {
+          return Number(aRank === undefined) - Number(bRank === undefined);
+        }
+        return direction * (aRank - bRank);
+      });
+
+    const fragment = document.createDocumentFragment();
+    for (const team of sorted) {
+      const tableRow = document.createElement("tr");
+      addCell(tableRow, team.ranks[0] ?? "—", "overall-rank");
+
+      const name = document.createElement("th");
+      name.scope = "row";
+      name.textContent = team.name;
+      tableRow.append(name);
+
+      for (const [index, value] of team.values.entries()) {
+        addCell(tableRow, value === null ? "—" : numberFormat.format(value),
+          index === 0 ? "metric net-eff" : "metric");
+        if (index !== 0) {
+          addCell(tableRow, team.ranks[index] ?? "—", "category-rank");
+        }
+      }
+      fragment.append(tableRow);
+    }
+    document.getElementById("ratings").replaceChildren(fragment);
+    }
+
+    async function renderRatings() {
+      const status = document.getElementById("status");
+      try {
+        const [header = [], ...rows] = await fetchRatings();
+        const indexes = columns.map(column => header.findIndex(name => name.trim() === column));
+        if (indexes.includes(-1)) {
+          const missing = columns.filter((column, index) => indexes[index] < 0);
+          throw new Error(`Missing CSV columns: ${missing.join(", ")}.`);
+        }
+
+        const teams = [];
+        for (const row of rows) {
+          const name = row[indexes[0]]?.trim();
+          if (!name) continue;
+          const values = indexes.slice(1).map(csvIndex => {
+            const raw = row[csvIndex]?.trim();
+            const value = Number(raw);
+            return raw && Number.isFinite(value) ? value : null;
+          });
+          teams.push({ name, values, ranks: [] });
+        }
+
+        rankTeams(teams);
+        const buttons = [...document.querySelectorAll(".sort-button")];
+        let activeSort = "rank";
+        let reversed = false;
+
+        function showSortedRows() {
+          sortAndRender(teams, activeSort, reversed);
+          const numericAscending = activeSort === "team" || activeSort === "rank" ||
+            lowerIsBetter.has(columns[Number(activeSort) + 1]);
+          for (const button of buttons) {
+            const header = button.closest("th");
+            if (button.dataset.sort === activeSort) {
+              header.setAttribute("aria-sort", numericAscending !== reversed ? "ascending" : "descending");
+            } else {
+              header.removeAttribute("aria-sort");
+            }
+          }
+        }
+
+        for (const button of buttons) {
+          button.addEventListener("click", () => {
+            reversed = activeSort === button.dataset.sort ? !reversed : false;
+            activeSort = button.dataset.sort;
+            showSortedRows();
+            document.getElementById("results").scrollTop = 0;
+          });
+        }
+
+        showSortedRows();
+        const count = teams.length;
+        document.getElementById("results").hidden = count === 0;
+        status.textContent = count
+          ? `${count.toLocaleString("en-US")} ${count === 1 ? "team" : "teams"}`
+          : "No team ratings found.";
+      } catch (error) {
+        status.textContent = error.message;
+      }
+    }
+
+    renderRatings();
+  </script>
+</body>
+</html>

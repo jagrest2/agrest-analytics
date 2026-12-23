@@ -202,3 +202,1981 @@ Checking contest checkpoints and parsing games as needed...
 Processing 1,625 MBB contests for 2027
 100/1,625 contests checked
 200/1,625 contests checked
+300/1,625 contests checked
+400/1,625 contests checked
+500/1,625 contests checked
+600/1,625 contests checked
+700/1,625 contests checked
+800/1,625 contests checked
+900/1,625 contests checked
+1,000/1,625 contests checked
+1,100/1,625 contests checked
+1,200/1,625 contests checked
+1,300/1,625 contests checked
+1,400/1,625 contests checked
+1,500/1,625 contests checked
+1,600/1,625 contests checked
+1,625/1,625 contests checked
+1,625 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,291 D1 vs D1 contests. Excluded 334 contests.
+Full efficiency converged after 102 iterations.
+Competitive efficiency converged after 96 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,045 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-11-30T18:23:08-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Refresh finished.
+
+[2026-11-30T18:24:55-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,625 MBB contests for 2027
+
+[2026-12-01T19:31:41-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [Errno 11001] getaddrinfo failed>
+
+[2026-12-01T20:37:39-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 22 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,647 MBB contests for 2027
+100/1,647 contests checked
+200/1,647 contests checked
+300/1,647 contests checked
+400/1,647 contests checked
+500/1,647 contests checked
+600/1,647 contests checked
+700/1,647 contests checked
+800/1,647 contests checked
+900/1,647 contests checked
+1,000/1,647 contests checked
+1,100/1,647 contests checked
+1,200/1,647 contests checked
+1,300/1,647 contests checked
+1,400/1,647 contests checked
+1,500/1,647 contests checked
+1,600/1,647 contests checked
+1,647/1,647 contests checked
+1,647 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,305 D1 vs D1 contests. Excluded 342 contests.
+Full efficiency converged after 100 iterations.
+Competitive efficiency converged after 94 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,057 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-12-01T21:15:03-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Refresh finished.
+
+[2026-12-01T22:45:23-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [Errno 11001] getaddrinfo failed>
+
+[2026-12-02T14:11:13-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 60 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,707 MBB contests for 2027
+100/1,707 contests checked
+200/1,707 contests checked
+300/1,707 contests checked
+400/1,707 contests checked
+500/1,707 contests checked
+600/1,707 contests checked
+700/1,707 contests checked
+800/1,707 contests checked
+900/1,707 contests checked
+1,000/1,707 contests checked
+1,100/1,707 contests checked
+1,200/1,707 contests checked
+1,300/1,707 contests checked
+1,400/1,707 contests checked
+1,500/1,707 contests checked
+1,600/1,707 contests checked
+1,700/1,707 contests checked
+1,707/1,707 contests checked
+1,707 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,354 D1 vs D1 contests. Excluded 353 contests.
+Full efficiency converged after 97 iterations.
+Competitive efficiency converged after 92 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,074 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-12-02T15:08:01-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Refresh finished.
+
+[2026-12-03T19:59:07-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 60 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,767 MBB contests for 2027
+100/1,767 contests checked
+200/1,767 contests checked
+300/1,767 contests checked
+400/1,767 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2555: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2747: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+500/1,767 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2555: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2747: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+600/1,767 contests checked
+700/1,767 contests checked
+800/1,767 contests checked
+900/1,767 contests checked
+1,000/1,767 contests checked
+1,100/1,767 contests checked
+1,200/1,767 contests checked
+1,300/1,767 contests checked
+1,400/1,767 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2555: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2747: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+1,500/1,767 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2555: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2747: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+1,600/1,767 contests checked
+1,700/1,767 contests checked
+1,767/1,767 contests checked
+1,767 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,407 D1 vs D1 contests. Excluded 360 contests.
+Full efficiency converged after 96 iterations.
+Competitive efficiency converged after 92 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,092 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-12-04T05:09:09-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Refresh finished.
+
+[2026-12-04T06:09:50-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Refresh finished.
+
+[2026-12-04T07:14:20-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 46 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,813 MBB contests for 2027
+100/1,813 contests checked
+200/1,813 contests checked
+300/1,813 contests checked
+400/1,813 contests checked
+500/1,813 contests checked
+600/1,813 contests checked
+700/1,813 contests checked
+800/1,813 contests checked
+900/1,813 contests checked
+1,000/1,813 contests checked
+1,100/1,813 contests checked
+1,200/1,813 contests checked
+1,300/1,813 contests checked
+1,400/1,813 contests checked
+1,500/1,813 contests checked
+1,600/1,813 contests checked
+1,700/1,813 contests checked
+1,800/1,813 contests checked
+1,813/1,813 contests checked
+1,813 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,445 D1 vs D1 contests. Excluded 368 contests.
+Full efficiency converged after 97 iterations.
+Competitive efficiency converged after 92 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,105 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-12-06T21:26:06-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Refresh failed: Snapshot is missing columns: assist_player
+
+[2026-12-07T05:07:24-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Refresh failed: Snapshot is missing columns: assist_player
+
+[2026-12-09T19:55:38-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Refresh failed: Snapshot is missing columns: assist_player
+
+[2026-12-09T20:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Refresh failed: Snapshot is missing columns: assist_player
+
+[2026-12-09T20:03:04-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Refresh failed: Snapshot is missing columns: assist_player
+
+[2026-12-09T20:06:10-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 259 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,072 MBB contests for 2027
+100/2,072 contests checked
+200/2,072 contests checked
+300/2,072 contests checked
+400/2,072 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2554: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2746: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  - team_box_score["offensive_rebounds"].fillna(0)
+500/2,072 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2554: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2746: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  - team_box_score["offensive_rebounds"].fillna(0)
+600/2,072 contests checked
+700/2,072 contests checked
+800/2,072 contests checked
+900/2,072 contests checked
+1,000/2,072 contests checked
+1,100/2,072 contests checked
+1,200/2,072 contests checked
+1,300/2,072 contests checked
+1,400/2,072 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2554: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2746: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  - team_box_score["offensive_rebounds"].fillna(0)
+1,500/2,072 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2554: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2746: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  - team_box_score["offensive_rebounds"].fillna(0)
+1,600/2,072 contests checked
+1,700/2,072 contests checked
+1,800/2,072 contests checked
+1,900/2,072 contests checked
+2,000/2,072 contests checked
+2,072/2,072 contests checked
+2,072 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,667 D1 vs D1 contests. Excluded 405 contests.
+Full efficiency converged after 99 iterations.
+Competitive efficiency converged after 96 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,166 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-12-09T21:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Refresh finished.
+
+[2026-12-09T23:43:25-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [Errno 11001] getaddrinfo failed>
+
+[2026-12-10T17:36:06-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 54 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,126 MBB contests for 2027
+100/2,126 contests checked
+200/2,126 contests checked
+300/2,126 contests checked
+400/2,126 contests checked
+500/2,126 contests checked
+600/2,126 contests checked
+700/2,126 contests checked
+800/2,126 contests checked
+900/2,126 contests checked
+1,000/2,126 contests checked
+1,100/2,126 contests checked
+1,200/2,126 contests checked
+1,300/2,126 contests checked
+1,400/2,126 contests checked
+1,500/2,126 contests checked
+1,600/2,126 contests checked
+1,700/2,126 contests checked
+1,800/2,126 contests checked
+1,900/2,126 contests checked
+2,000/2,126 contests checked
+2,100/2,126 contests checked
+2,126/2,126 contests checked
+2,126 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,705 D1 vs D1 contests. Excluded 421 contests.
+Full efficiency converged after 99 iterations.
+Competitive efficiency converged after 96 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,173 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-12-10T18:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Refresh finished.
+
+[2026-12-10T19:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,126 MBB contests for 2027
+100/2,126 contests checked
+200/2,126 contests checked
+300/2,126 contests checked
+400/2,126 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2554: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2746: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+500/2,126 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2554: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2746: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+600/2,126 contests checked
+700/2,126 contests checked
+800/2,126 contests checked
+900/2,126 contests checked
+1,000/2,126 contests checked
+1,100/2,126 contests checked
+1,200/2,126 contests checked
+1,300/2,126 contests checked
+1,400/2,126 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2554: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2746: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+1,500/2,126 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2554: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  player_box_score[stat_columns].fillna(0)
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2746: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+1,600/2,126 contests checked
+1,700/2,126 contests checked
+1,800/2,126 contests checked
+1,900/2,126 contests checked
+2,000/2,126 contests checked
+2,100/2,126 contests checked
+2,126/2,126 contests checked
+2,126 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,705 D1 vs D1 contests. Excluded 421 contests.
+Full efficiency converged after 99 iterations.
+Competitive efficiency converged after 96 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,173 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 176,169 competitive possessions across 1,648 games.
+Exported 5,100 players and 36,233 player-game rows.
+2,655 qualified players | 85.7% between -5 and +5 | alpha=1500
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                             Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+      Quinn Ellis (St. John'S (Ny))  +9.06    +4.35    +4.72       +47.20      204         1042
+         Dedan Thomas Jr. (Houston) +10.53    +4.79    +5.73       +46.84      187          890
+    Keyshawn Hall (St. John'S (Ny))  +8.20    +4.22    +3.98       +40.04      179          977
+           Mason Falslev (Utah St.)  +9.36    +6.51    +2.85       +40.02      200          851
+            Joseph Tugler (Houston) +10.68    +5.13    +5.55       +39.66      167          743
+          Tyler Tanner (Vanderbilt)  +9.52    +4.80    +4.72       +39.41      156          828
+ Tounde Yessoufou (St. John'S (Ny))  +9.07    +3.30    +5.77       +37.69      176          833
+          Motiejus Krivas (Arizona)  +8.99    +5.02    +3.97       +37.64      119          838
+               Caleb Holt (Arizona)  +8.45    +4.51    +3.94       +37.62      102          891
+         Brady Koehler (Notre Dame)  +7.71    +5.12    +2.59       +37.25      126          972
+             Dallin Hall (Utah St.)  +8.58    +5.60    +2.98       +36.68      198          848
+          Chance Mallory (Virginia)  +7.99    +4.50    +3.48       +34.77      161          871
+             Mercy Miller (Houston)  +9.10    +4.13    +4.97       +34.74      152          764
+         Quentin Coleman (Illinois)  +9.90    +6.91    +2.98       +34.02      141          686
+       Andrej Stojakovic (Illinois)  +8.83    +6.60    +2.23       +33.87      127          770
+         Thijs De Ridder (Virginia)  +8.19    +4.42    +3.77       +33.58      164          820
+       Solomon Callaghan (Utah St.)  +8.80    +5.77    +3.03       +33.44      182          756
+            Jaeden Mustaf (Indiana)  +8.57    +4.57    +4.00       +33.37      141          780
+          Johann Grünloh (Virginia)  +7.11    +3.29    +3.82       +32.85      167          924
+Alijah Arenas (Southern California)  +6.31    +2.68    +3.63       +31.62      116         1003
+Refresh finished.
+
+[2026-12-11T03:24:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Refresh finished.
+
+[2026-12-11T04:04:13-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Refresh finished.
+
+[2026-12-12T13:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 36 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,162 MBB contests for 2027
+100/2,162 contests checked
+200/2,162 contests checked
+300/2,162 contests checked
+400/2,162 contests checked
+500/2,162 contests checked
+600/2,162 contests checked
+700/2,162 contests checked
+800/2,162 contests checked
+900/2,162 contests checked
+1,000/2,162 contests checked
+1,100/2,162 contests checked
+1,200/2,162 contests checked
+1,300/2,162 contests checked
+1,400/2,162 contests checked
+1,500/2,162 contests checked
+1,600/2,162 contests checked
+1,700/2,162 contests checked
+1,800/2,162 contests checked
+1,900/2,162 contests checked
+2,000/2,162 contests checked
+2,100/2,162 contests checked
+
+[2026-12-12T19:24:40-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 0 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,162 MBB contests for 2027
+100/2,162 contests checked
+200/2,162 contests checked
+300/2,162 contests checked
+400/2,162 contests checked
+500/2,162 contests checked
+600/2,162 contests checked
+700/2,162 contests checked
+800/2,162 contests checked
+900/2,162 contests checked
+1,000/2,162 contests checked
+1,100/2,162 contests checked
+1,200/2,162 contests checked
+1,300/2,162 contests checked
+1,400/2,162 contests checked
+1,500/2,162 contests checked
+1,600/2,162 contests checked
+1,700/2,162 contests checked
+1,800/2,162 contests checked
+1,900/2,162 contests checked
+2,000/2,162 contests checked
+2,100/2,162 contests checked
+2,162/2,162 contests checked
+2,162 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,734 D1 vs D1 contests. Excluded 428 contests.
+Full efficiency converged after 100 iterations.
+Competitive efficiency converged after 96 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,186 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 179,308 competitive possessions across 1,677 games.
+Exported 5,113 players and 36,845 player-game rows.
+2,681 qualified players | 85.7% between -5 and +5 | alpha=1500
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+     Quinn Ellis (St. John'S (Ny))  +9.08    +4.33    +4.74       +47.27      204         1042
+        Dedan Thomas Jr. (Houston) +10.49    +4.80    +5.69       +46.66      187          890
+   Keyshawn Hall (St. John'S (Ny))  +8.21    +4.19    +4.01       +40.09      179          977
+          Mason Falslev (Utah St.)  +9.31    +6.50    +2.81       +39.80      200          851
+           Joseph Tugler (Houston) +10.65    +5.14    +5.51       +39.55      167          743
+         Tyler Tanner (Vanderbilt)  +9.42    +4.77    +4.65       +38.99      156          828
+              Caleb Holt (Arizona)  +8.49    +4.50    +3.99       +37.80      102          891
+         Motiejus Krivas (Arizona)  +9.03    +5.01    +4.01       +37.80      119          838
+Tounde Yessoufou (St. John'S (Ny))  +9.09    +3.28    +5.81       +37.78      176          833
+        Brady Koehler (Notre Dame)  +7.71    +5.11    +2.60       +37.27      126          972
+            Dallin Hall (Utah St.)  +8.52    +5.59    +2.93       +36.41      198          848
+         Chance Mallory (Virginia)  +7.99    +4.50    +3.49       +34.77      161          871
+            Mercy Miller (Houston)  +9.07    +4.14    +4.93       +34.61      152          764
+        Quentin Coleman (Illinois)  +9.90    +6.93    +2.98       +34.04      141          686
+      Andrej Stojakovic (Illinois)  +8.83    +6.61    +2.22       +33.88      127          770
+        Thijs De Ridder (Virginia)  +8.19    +4.42    +3.77       +33.57      164          820
+           Jaeden Mustaf (Indiana)  +8.56    +4.58    +3.98       +33.34      141          780
+      Solomon Callaghan (Utah St.)  +8.74    +5.76    +2.98       +33.22      182          756
+         Johann Grünloh (Virginia)  +7.11    +3.29    +3.83       +32.85      167          924
+      Delrecco Gillespie (Houston)  +8.96    +3.92    +5.04       +31.52      128          703
+Refresh finished.
+
+[2026-12-12T19:44:44-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Refresh finished.
+
+[2026-12-12T20:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 179,308 competitive possessions across 1,677 games.
+Exported 5,113 players and 36,845 player-game rows.
+2,681 qualified players | 74.7% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+     Quinn Ellis (St. John'S (Ny)) +11.08    +5.67    +5.41       +57.75      204         1042
+        Dedan Thomas Jr. (Houston) +12.59    +5.98    +6.61       +56.03      187          890
+        Brady Koehler (Notre Dame) +11.00    +6.89    +4.11       +53.25      126          972
+           Joseph Tugler (Houston) +13.37    +6.81    +6.56       +49.68      167          743
+         Motiejus Krivas (Arizona) +11.79    +6.65    +5.14       +49.36      119          838
+         Tyler Tanner (Vanderbilt) +11.76    +5.90    +5.86       +48.68      156          828
+              Caleb Holt (Arizona) +10.72    +5.62    +5.10       +47.71      102          891
+          Mason Falslev (Utah St.) +11.12    +8.00    +3.12       +47.58      200          851
+Tounde Yessoufou (St. John'S (Ny)) +11.30    +3.63    +7.67       +46.95      176          833
+   Keyshawn Hall (St. John'S (Ny))  +9.30    +5.35    +3.95       +45.46      179          977
+        Quentin Coleman (Illinois) +12.29    +8.69    +3.60       +42.25      141          686
+           Jaeden Mustaf (Indiana) +10.79    +5.09    +5.71       +42.13      141          780
+         Chance Mallory (Virginia)  +9.58    +5.79    +3.79       +41.70      161          871
+        Thijs De Ridder (Virginia)  +9.97    +5.58    +4.38       +40.88      164          820
+            Dallin Hall (Utah St.)  +9.48    +6.12    +3.36       +40.50      198          848
+       Jacob Walker (Oklahoma St.) +11.20    +5.82    +5.38       +39.81      138          711
+        Flory Bidunga (Louisville) +10.36    +6.42    +3.94       +38.94       92          752
+      Solomon Callaghan (Utah St.) +10.13    +6.55    +3.58       +38.49      182          756
+            Mercy Miller (Houston) +10.06    +4.73    +5.34       +38.41      152          764
+      Andrej Stojakovic (Illinois)  +9.99    +7.91    +2.08       +38.28      127          770
+Refresh finished.
+
+[2026-12-13T12:04:43-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 60 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,222 MBB contests for 2027
+100/2,222 contests checked
+200/2,222 contests checked
+300/2,222 contests checked
+400/2,222 contests checked
+500/2,222 contests checked
+600/2,222 contests checked
+700/2,222 contests checked
+800/2,222 contests checked
+900/2,222 contests checked
+1,000/2,222 contests checked
+1,100/2,222 contests checked
+1,200/2,222 contests checked
+1,300/2,222 contests checked
+1,400/2,222 contests checked
+1,500/2,222 contests checked
+1,600/2,222 contests checked
+1,700/2,222 contests checked
+1,800/2,222 contests checked
+1,900/2,222 contests checked
+2,000/2,222 contests checked
+2,100/2,222 contests checked
+2,200/2,222 contests checked
+2,222/2,222 contests checked
+2,222 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,790 D1 vs D1 contests. Excluded 432 contests.
+Full efficiency converged after 99 iterations.
+Competitive efficiency converged after 95 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,206 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 185,158 competitive possessions across 1,730 games.
+Exported 5,133 players and 37,966 player-game rows.
+2,728 qualified players | 74.4% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.68    +7.50    +5.18       +58.36      149          921
+        Brady Koehler (Notre Dame) +10.85    +7.18    +3.68       +57.85      121         1073
+              Caleb Holt (Arizona) +11.79    +6.66    +5.13       +57.76      136          981
+     Quinn Ellis (St. John'S (Ny)) +10.11    +4.86    +5.25       +57.70      197         1142
+        Dedan Thomas Jr. (Houston) +12.44    +5.77    +6.66       +55.33      187          890
+           Joseph Tugler (Houston) +13.24    +6.60    +6.64       +49.17      167          743
+Tounde Yessoufou (St. John'S (Ny)) +10.92    +3.71    +7.21       +48.97      171          898
+         Tyler Tanner (Vanderbilt) +11.75    +5.76    +5.99       +48.65      156          828
+          Mason Falslev (Utah St.) +11.24    +8.06    +3.18       +48.11      200          851
+           Jaeden Mustaf (Indiana) +10.80    +5.56    +5.24       +47.11      143          873
+   Keyshawn Hall (St. John'S (Ny))  +8.55    +5.24    +3.31       +46.52      176         1086
+        Quentin Coleman (Illinois) +12.23    +8.62    +3.61       +46.30      159          755
+             Braden Huff (Gonzaga)  +9.42    +5.35    +4.07       +45.54      101          967
+         Pryce Sandfort (Nebraska)  +8.86    +7.16    +1.71       +43.80      123         1001
+        Flory Bidunga (Louisville) +10.23    +6.29    +3.94       +43.63       92          853
+           Darren Harris (Indiana)  +9.50    +6.44    +3.06       +41.61      129          884
+         Chance Mallory (Virginia)  +9.51    +5.77    +3.74       +41.39      161          871
+            Dallin Hall (Utah St.)  +9.62    +6.17    +3.45       +41.09      198          848
+        Thijs De Ridder (Virginia)  +9.92    +5.60    +4.32       +40.67      164          820
+          Cale Jacobsen (Nebraska)  +9.11    +3.38    +5.73       +40.33      112          881
+Updating team-page player impact ratings...
+Fit 185,158 of 213,871 in-scope possessions across 1,730 games.
+Excluded 28,713 in-scope possessions flagged as unstable.
+Saved 5,133 players (2,728 qualified) to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_impact\player_impact_ratings.csv
+Refresh finished.
+
+[2026-12-13T12:10:29-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-13T13:00:01-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-13T14:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-13T15:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-13T16:35:07-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-13T17:19:44-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-13T17:32:05-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-14T13:50:56-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 60 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,282 MBB contests for 2027
+100/2,282 contests checked
+200/2,282 contests checked
+300/2,282 contests checked
+400/2,282 contests checked
+500/2,282 contests checked
+600/2,282 contests checked
+700/2,282 contests checked
+800/2,282 contests checked
+900/2,282 contests checked
+1,000/2,282 contests checked
+1,100/2,282 contests checked
+1,200/2,282 contests checked
+1,300/2,282 contests checked
+1,400/2,282 contests checked
+1,500/2,282 contests checked
+1,600/2,282 contests checked
+1,700/2,282 contests checked
+1,800/2,282 contests checked
+1,900/2,282 contests checked
+2,000/2,282 contests checked
+2,100/2,282 contests checked
+2,200/2,282 contests checked
+2,282/2,282 contests checked
+2,282 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,839 D1 vs D1 contests. Excluded 443 contests.
+Full efficiency converged after 99 iterations.
+Competitive efficiency converged after 95 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,222 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 189,983 competitive possessions across 1,778 games.
+Exported 5,149 players and 39,037 player-game rows.
+2,765 qualified players | 74.5% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.68    +7.45    +5.23       +58.38      149          921
+     Quinn Ellis (St. John'S (Ny)) +10.14    +4.90    +5.24       +57.89      197         1142
+              Caleb Holt (Arizona) +11.80    +6.65    +5.15       +57.80      136          981
+        Brady Koehler (Notre Dame) +10.80    +7.18    +3.61       +57.55      121         1073
+        Dedan Thomas Jr. (Houston) +11.44    +5.58    +5.86       +54.28      175          949
+         Tyler Tanner (Vanderbilt) +11.07    +5.42    +5.65       +50.77      181          917
+           Joseph Tugler (Houston) +12.29    +6.40    +5.88       +50.04      160          814
+Tounde Yessoufou (St. John'S (Ny)) +11.02    +3.78    +7.24       +49.40      171          898
+          Mason Falslev (Utah St.) +11.29    +8.10    +3.20       +48.33      200          851
+           Jaeden Mustaf (Indiana) +10.93    +5.65    +5.28       +47.66      143          873
+         Johann Grünloh (Virginia)  +9.67    +4.32    +5.35       +46.90      198          971
+   Keyshawn Hall (St. John'S (Ny))  +8.59    +5.28    +3.30       +46.71      176         1086
+             Braden Huff (Gonzaga)  +9.56    +5.33    +4.23       +46.23      101          967
+        Quentin Coleman (Illinois) +12.21    +8.58    +3.62       +46.21      159          755
+         Pryce Sandfort (Nebraska)  +8.96    +7.19    +1.78       +44.30      123         1001
+        Flory Bidunga (Louisville) +10.20    +6.27    +3.94       +43.49       92          853
+           Darren Harris (Indiana)  +9.65    +6.54    +3.10       +42.26      129          884
+        Thijs De Ridder (Virginia)  +9.82    +5.31    +4.51       +42.22      175          860
+            Dallin Hall (Utah St.)  +9.68    +6.21    +3.47       +41.36      198          848
+          Cale Jacobsen (Nebraska)  +9.19    +3.41    +5.78       +40.64      112          881
+Updating team-page player impact ratings...
+Fit 189,983 of 219,331 in-scope possessions across 1,778 games.
+Excluded 29,348 in-scope possessions flagged as unstable.
+Saved 5,149 players (2,765 qualified) to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_impact\player_impact_ratings.csv
+Refresh finished.
+
+[2026-12-14T14:00:04-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-14T15:13:25-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [Errno 11001] getaddrinfo failed>
+
+[2026-12-14T16:13:01-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-14T17:38:44-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [Errno 11001] getaddrinfo failed>
+
+[2026-12-14T18:01:54-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-14T19:00:03-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-15T03:20:50-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-15T04:21:25-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-15T05:31:31-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-15T06:31:37-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-15T08:15:47-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 34 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,316 MBB contests for 2027
+100/2,316 contests checked
+200/2,316 contests checked
+300/2,316 contests checked
+400/2,316 contests checked
+500/2,316 contests checked
+600/2,316 contests checked
+700/2,316 contests checked
+800/2,316 contests checked
+900/2,316 contests checked
+1,000/2,316 contests checked
+1,100/2,316 contests checked
+1,200/2,316 contests checked
+1,300/2,316 contests checked
+1,400/2,316 contests checked
+1,500/2,316 contests checked
+1,600/2,316 contests checked
+1,700/2,316 contests checked
+1,800/2,316 contests checked
+1,900/2,316 contests checked
+2,000/2,316 contests checked
+2,100/2,316 contests checked
+2,200/2,316 contests checked
+2,300/2,316 contests checked
+2,316/2,316 contests checked
+2,316 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,864 D1 vs D1 contests. Excluded 452 contests.
+Full efficiency converged after 97 iterations.
+Competitive efficiency converged after 94 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,227 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 192,594 competitive possessions across 1,802 games.
+Exported 5,154 players and 39,558 player-game rows.
+2,789 qualified players | 74.8% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.69    +7.43    +5.25       +58.40      149          921
+     Quinn Ellis (St. John'S (Ny)) +10.21    +4.96    +5.25       +58.27      197         1142
+              Caleb Holt (Arizona) +11.81    +6.65    +5.16       +57.87      136          981
+        Brady Koehler (Notre Dame) +10.81    +7.19    +3.61       +57.61      121         1073
+          Mason Falslev (Utah St.) +12.08    +8.95    +3.13       +57.03      238          939
+        Dedan Thomas Jr. (Houston) +11.45    +5.60    +5.84       +54.31      175          949
+         Tyler Tanner (Vanderbilt) +11.07    +5.42    +5.66       +50.79      181          917
+            Dallin Hall (Utah St.) +10.78    +6.81    +3.97       +50.77      239          936
+           Joseph Tugler (Houston) +12.29    +6.42    +5.87       +50.03      160          814
+Tounde Yessoufou (St. John'S (Ny)) +11.09    +3.85    +7.24       +49.75      171          898
+           Jaeden Mustaf (Indiana) +10.93    +5.64    +5.29       +47.67      143          873
+         Johann Grünloh (Virginia)  +9.70    +4.32    +5.38       +47.07      198          971
+   Keyshawn Hall (St. John'S (Ny))  +8.65    +5.33    +3.32       +47.07      176         1086
+        Quentin Coleman (Illinois) +12.27    +8.60    +3.67       +46.42      159          755
+             Braden Huff (Gonzaga)  +9.56    +5.32    +4.24       +46.22      101          967
+         Pryce Sandfort (Nebraska)  +8.94    +7.17    +1.78       +44.20      123         1001
+        Flory Bidunga (Louisville) +10.26    +6.33    +3.93       +43.76       92          853
+        Thijs De Ridder (Virginia)  +9.84    +5.31    +4.53       +42.33      175          860
+           Darren Harris (Indiana)  +9.65    +6.54    +3.12       +42.29      129          884
+          J.P. Estrella (Michigan)  +9.28    +7.27    +2.00       +40.67       35          894
+Updating team-page player impact ratings...
+Fit 192,594 of 222,338 in-scope possessions across 1,802 games.
+Excluded 29,744 in-scope possessions flagged as unstable.
+Saved 5,154 players (2,789 qualified) to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_impact\player_impact_ratings.csv
+Refresh finished.
+
+[2026-12-15T11:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-15T12:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-15T19:07:30-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>
+
+[2026-12-15T20:07:11-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-15T21:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>
+
+[2026-12-17T17:19:31-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 98 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,414 MBB contests for 2027
+100/2,414 contests checked
+200/2,414 contests checked
+300/2,414 contests checked
+400/2,414 contests checked
+500/2,414 contests checked
+600/2,414 contests checked
+700/2,414 contests checked
+800/2,414 contests checked
+900/2,414 contests checked
+1,000/2,414 contests checked
+1,100/2,414 contests checked
+1,200/2,414 contests checked
+1,300/2,414 contests checked
+1,400/2,414 contests checked
+1,500/2,414 contests checked
+1,600/2,414 contests checked
+1,700/2,414 contests checked
+1,800/2,414 contests checked
+1,900/2,414 contests checked
+2,000/2,414 contests checked
+2,100/2,414 contests checked
+2,200/2,414 contests checked
+2,300/2,414 contests checked
+2,400/2,414 contests checked
+2,414/2,414 contests checked
+2,414 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,943 D1 vs D1 contests. Excluded 471 contests.
+Full efficiency converged after 94 iterations.
+Competitive efficiency converged after 91 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,242 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 200,550 competitive possessions across 1,879 games.
+Exported 5,169 players and 41,175 player-game rows.
+2,855 qualified players | 74.7% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.86    +7.46    +5.40       +59.22      149          921
+     Quinn Ellis (St. John'S (Ny)) +10.30    +4.94    +5.35       +58.76      197         1142
+              Caleb Holt (Arizona) +11.96    +6.64    +5.32       +58.59      136          981
+        Brady Koehler (Notre Dame) +10.83    +7.17    +3.66       +57.72      121         1073
+          Mason Falslev (Utah St.) +12.19    +9.07    +3.12       +57.55      238          939
+        Dedan Thomas Jr. (Houston) +11.36    +5.50    +5.86       +53.88      175          949
+            Dallin Hall (Utah St.) +10.94    +6.95    +3.99       +51.51      239          936
+         Tyler Tanner (Vanderbilt) +11.13    +5.34    +5.79       +51.07      181          917
+Tounde Yessoufou (St. John'S (Ny)) +11.13    +3.80    +7.33       +49.92      171          898
+           Joseph Tugler (Houston) +12.17    +6.28    +5.90       +49.56      160          814
+        Flory Bidunga (Louisville) +10.19    +5.99    +4.21       +47.68      111          935
+   Keyshawn Hall (St. John'S (Ny))  +8.72    +5.27    +3.45       +47.45      176         1086
+           Jaeden Mustaf (Indiana) +10.86    +5.60    +5.26       +47.37      143          873
+         Johann Grünloh (Virginia)  +9.67    +4.28    +5.38       +46.90      198          971
+        Quentin Coleman (Illinois) +12.33    +8.65    +3.67       +46.66      159          755
+             Braden Huff (Gonzaga)  +9.60    +5.38    +4.21       +46.39      101          967
+         Pryce Sandfort (Nebraska)  +9.08    +7.23    +1.85       +44.90      123         1001
+           Cruz Davis (Texas Tech)  +9.30    +2.16    +7.13       +44.30      142          950
+        Thijs De Ridder (Virginia)  +9.78    +5.23    +4.56       +42.08      175          860
+               David Punch (Texas)  +9.07    +5.85    +3.22       +41.95      122          928
+Updating team-page player impact ratings...
+Fit 200,550 of 231,346 in-scope possessions across 1,879 games.
+Excluded 30,796 in-scope possessions flagged as unstable.
+Saved 5,169 players (2,855 qualified) to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_impact\player_impact_ratings.csv
+Refresh finished.
+
+[2026-12-17T18:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-17T21:41:28-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-17T22:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-18T00:09:57-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [Errno 11001] getaddrinfo failed>
+
+[2026-12-18T12:00:01-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 18 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,432 MBB contests for 2027
+100/2,432 contests checked
+200/2,432 contests checked
+300/2,432 contests checked
+400/2,432 contests checked
+500/2,432 contests checked
+600/2,432 contests checked
+700/2,432 contests checked
+800/2,432 contests checked
+900/2,432 contests checked
+1,000/2,432 contests checked
+1,100/2,432 contests checked
+1,200/2,432 contests checked
+1,300/2,432 contests checked
+1,400/2,432 contests checked
+1,500/2,432 contests checked
+1,600/2,432 contests checked
+1,700/2,432 contests checked
+1,800/2,432 contests checked
+1,900/2,432 contests checked
+2,000/2,432 contests checked
+2,100/2,432 contests checked
+2,200/2,432 contests checked
+2,300/2,432 contests checked
+2,400/2,432 contests checked
+2,432/2,432 contests checked
+2,432 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,957 D1 vs D1 contests. Excluded 475 contests.
+Full efficiency converged after 92 iterations.
+Competitive efficiency converged after 90 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,244 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 201,801 competitive possessions across 1,892 games.
+Exported 5,171 players and 41,482 player-game rows.
+2,868 qualified players | 74.7% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.87    +7.49    +5.38       +59.25      149          921
+     Quinn Ellis (St. John'S (Ny)) +10.31    +4.90    +5.40       +58.81      197         1142
+              Caleb Holt (Arizona) +11.97    +6.67    +5.29       +58.63      136          981
+        Brady Koehler (Notre Dame) +10.85    +7.19    +3.66       +57.86      121         1073
+          Mason Falslev (Utah St.) +12.11    +9.02    +3.09       +57.19      238          939
+        Dedan Thomas Jr. (Houston) +11.36    +5.49    +5.86       +53.88      175          949
+         Tyler Tanner (Vanderbilt) +11.14    +5.34    +5.80       +51.11      181          917
+            Dallin Hall (Utah St.) +10.82    +6.89    +3.93       +50.96      239          936
+Tounde Yessoufou (St. John'S (Ny)) +11.16    +3.76    +7.40       +50.03      171          898
+         Pryce Sandfort (Nebraska)  +9.61    +7.62    +1.99       +49.75      147         1049
+           Joseph Tugler (Houston) +12.17    +6.27    +5.90       +49.55      160          814
+           Jaeden Mustaf (Indiana) +10.94    +5.68    +5.26       +47.72      143          873
+        Flory Bidunga (Louisville) +10.18    +5.99    +4.20       +47.63      111          935
+   Keyshawn Hall (St. John'S (Ny))  +8.74    +5.23    +3.51       +47.52      176         1086
+         Johann Grünloh (Virginia)  +9.63    +4.33    +5.30       +46.74      198          971
+        Quentin Coleman (Illinois) +12.34    +8.61    +3.73       +46.72      159          755
+             Braden Huff (Gonzaga)  +9.61    +5.38    +4.23       +46.47      101          967
+           Cruz Davis (Texas Tech)  +9.21    +2.14    +7.06       +43.88      142          950
+          Cale Jacobsen (Nebraska)  +9.42    +3.66    +5.75       +43.20      128          914
+           Darren Harris (Indiana)  +9.62    +6.54    +3.08       +42.14      129          884
+Updating team-page player impact ratings...
+Fit 201,801 of 232,834 in-scope possessions across 1,892 games.
+Excluded 31,033 in-scope possessions flagged as unstable.
+Saved 5,171 players (2,868 qualified) to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_impact\player_impact_ratings.csv
+Refresh finished.
+
+[2026-12-18T15:24:16-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-18T15:30:03-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-18T16:00:01-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Team-page player impact ratings are up to date.
+Refresh finished.
+
+[2026-12-18T23:03:01-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [Errno 11001] getaddrinfo failed>
+
+[2026-12-20T17:11:50-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 101 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,533 MBB contests for 2027
+100/2,533 contests checked
+200/2,533 contests checked
+300/2,533 contests checked
+400/2,533 contests checked
+500/2,533 contests checked
+600/2,533 contests checked
+700/2,533 contests checked
+800/2,533 contests checked
+900/2,533 contests checked
+1,000/2,533 contests checked
+1,100/2,533 contests checked
+1,200/2,533 contests checked
+1,300/2,533 contests checked
+1,400/2,533 contests checked
+1,500/2,533 contests checked
+1,600/2,533 contests checked
+1,700/2,533 contests checked
+1,800/2,533 contests checked
+1,900/2,533 contests checked
+2,000/2,533 contests checked
+2,100/2,533 contests checked
+2,200/2,533 contests checked
+2,300/2,533 contests checked
+2,400/2,533 contests checked
+2,500/2,533 contests checked
+2,533/2,533 contests checked
+2,533 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 2,045 D1 vs D1 contests. Excluded 488 contests.
+Full efficiency converged after 90 iterations.
+Competitive efficiency converged after 88 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,266 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 210,823 competitive possessions across 1,975 games.
+Exported 5,192 players and 43,277 player-game rows.
+2,919 qualified players | 74.7% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+          Mason Falslev (Utah St.) +12.46    +9.19    +3.27       +64.15      251         1026
+     Quinn Ellis (St. John'S (Ny)) +10.18    +4.95    +5.23       +63.85      197         1254
+         Motiejus Krivas (Arizona) +12.21    +7.00    +5.21       +63.11      144         1035
+              Caleb Holt (Arizona) +11.56    +6.47    +5.09       +58.53      132         1014
+        Flory Bidunga (Louisville) +11.31    +6.55    +4.76       +57.90      125         1024
+           Jaeden Mustaf (Indiana) +12.53    +6.40    +6.13       +57.80      175          923
+        Brady Koehler (Notre Dame) +10.76    +7.17    +3.59       +57.37      121         1073
+         Tyler Tanner (Vanderbilt) +11.35    +5.59    +5.76       +55.75      203          982
+            Dallin Hall (Utah St.) +10.71    +6.74    +3.97       +55.21      250         1026
+Tounde Yessoufou (St. John'S (Ny)) +10.85    +3.66    +7.18       +54.57      171         1005
+             Braden Huff (Gonzaga) +10.22    +5.62    +4.60       +54.39      104         1065
+        Dedan Thomas Jr. (Houston) +11.32    +5.50    +5.82       +53.69      175          949
+   Keyshawn Hall (St. John'S (Ny))  +9.01    +4.92    +4.09       +52.89      181         1173
+           Joseph Tugler (Houston) +12.16    +6.26    +5.90       +49.52      160          814
+           Darren Harris (Indiana) +10.54    +7.08    +3.45       +49.16      159          939
+         Pryce Sandfort (Nebraska)  +9.41    +7.55    +1.87       +48.71      147         1049
+         Johann Grünloh (Virginia)  +9.65    +4.30    +5.35       +46.81      198          971
+        Quentin Coleman (Illinois) +12.33    +8.65    +3.69       +46.69      159          755
+     Jackson Shelstad (Louisville)  +7.72    +2.67    +5.05       +43.89      122         1142
+           Cruz Davis (Texas Tech)  +9.07    +2.15    +6.92       +43.23      142          950
+Updating Player Stats leaderboard...
+Included 2,045 D1 vs D1 contests. Excluded 488 contests.
+Leaving CLIP blank for 1 identities with conflicting ratings.
+  Idaho St. | macarhy morris
+5,266 player rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\player_stats.csv
+Refresh finished.
+
+[2026-12-20T18:06:05-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-20T19:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-20T20:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-20T21:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-20T22:45:41-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T03:07:07-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T04:07:38-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T06:41:55-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 60 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,593 MBB contests for 2027
+100/2,593 contests checked
+200/2,593 contests checked
+300/2,593 contests checked
+400/2,593 contests checked
+500/2,593 contests checked
+600/2,593 contests checked
+700/2,593 contests checked
+800/2,593 contests checked
+900/2,593 contests checked
+1,000/2,593 contests checked
+1,100/2,593 contests checked
+1,200/2,593 contests checked
+1,300/2,593 contests checked
+1,400/2,593 contests checked
+1,500/2,593 contests checked
+1,600/2,593 contests checked
+1,700/2,593 contests checked
+1,800/2,593 contests checked
+1,900/2,593 contests checked
+2,000/2,593 contests checked
+2,100/2,593 contests checked
+2,200/2,593 contests checked
+2,300/2,593 contests checked
+2,400/2,593 contests checked
+2,500/2,593 contests checked
+2,593/2,593 contests checked
+2,593 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 2,100 D1 vs D1 contests. Excluded 493 contests.
+Full efficiency converged after 88 iterations.
+Competitive efficiency converged after 85 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,280 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 216,510 competitive possessions across 2,029 games.
+Exported 5,206 players and 44,456 player-game rows.
+2,954 qualified players | 74.4% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+     Quinn Ellis (St. John'S (Ny)) +10.24    +5.03    +5.21       +64.18      197         1254
+          Mason Falslev (Utah St.) +12.34    +9.13    +3.20       +63.52      251         1026
+         Motiejus Krivas (Arizona) +12.15    +7.00    +5.15       +62.83      144         1035
+        Dedan Thomas Jr. (Houston) +11.69    +5.75    +5.94       +60.83      198         1041
+        Flory Bidunga (Louisville) +11.39    +6.58    +4.82       +58.32      125         1024
+              Caleb Holt (Arizona) +11.45    +6.44    +5.01       +57.98      132         1014
+           Jaeden Mustaf (Indiana) +12.54    +6.42    +6.12       +57.87      175          923
+        Brady Koehler (Notre Dame) +10.60    +7.13    +3.47       +56.50      121         1073
+             Braden Huff (Gonzaga) +10.46    +5.66    +4.81       +55.71      104         1065
+         Tyler Tanner (Vanderbilt) +11.29    +5.60    +5.69       +55.45      203          982
+Tounde Yessoufou (St. John'S (Ny)) +10.93    +3.76    +7.18       +54.99      171         1005
+         Pryce Sandfort (Nebraska)  +9.80    +7.91    +1.89       +54.90      183         1133
+            Dallin Hall (Utah St.) +10.62    +6.68    +3.93       +54.74      250         1026
+           Joseph Tugler (Houston) +12.70    +6.67    +6.03       +53.70      172          845
+   Keyshawn Hall (St. John'S (Ny))  +9.02    +4.97    +4.06       +52.95      181         1173
+         Johann Grünloh (Virginia)  +9.58    +3.97    +5.61       +50.98      201         1065
+         Chance Mallory (Virginia) +10.54    +6.00    +4.54       +50.52      173          960
+          Cale Jacobsen (Nebraska) +10.24    +3.81    +6.43       +50.01      163          973
+           Darren Harris (Indiana) +10.57    +7.13    +3.44       +49.33      159          939
+        Thijs De Ridder (Virginia) +10.22    +5.68    +4.54       +48.49      183          949
+Updating Player Stats leaderboard...
+Included 2,100 D1 vs D1 contests. Excluded 493 contests.
+Leaving CLIP blank for 1 identities with conflicting ratings.
+  Idaho St. | macarhy morris
+5,280 player rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\player_stats.csv
+Refresh finished.
+
+[2026-12-21T08:25:52-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T09:46:06-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T10:00:43-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T12:59:39-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T13:05:25-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T14:05:10-06:00] Refresh started
+Checking the SportsDataverse release...
+Refresh failed: <urlopen error [Errno 11001] getaddrinfo failed>
+
+[2026-12-21T15:00:01-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T16:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T17:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T18:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T20:28:54-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T20:34:40-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T21:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-21T22:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-22T08:27:44-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 70 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,663 MBB contests for 2027
+100/2,663 contests checked
+200/2,663 contests checked
+300/2,663 contests checked
+400/2,663 contests checked
+500/2,663 contests checked
+600/2,663 contests checked
+700/2,663 contests checked
+800/2,663 contests checked
+900/2,663 contests checked
+1,000/2,663 contests checked
+1,100/2,663 contests checked
+1,200/2,663 contests checked
+1,300/2,663 contests checked
+1,400/2,663 contests checked
+1,500/2,663 contests checked
+1,600/2,663 contests checked
+1,700/2,663 contests checked
+1,800/2,663 contests checked
+1,900/2,663 contests checked
+2,000/2,663 contests checked
+2,100/2,663 contests checked
+2,200/2,663 contests checked
+2,300/2,663 contests checked
+2,400/2,663 contests checked
+2,500/2,663 contests checked
+2,600/2,663 contests checked
+2,663/2,663 contests checked
+2,663 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 2,153 D1 vs D1 contests. Excluded 510 contests.
+Full efficiency converged after 87 iterations.
+Competitive efficiency converged after 84 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,283 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 221,739 competitive possessions across 2,080 games.
+Exported 5,210 players and 45,607 player-game rows.
+2,984 qualified players | 74.5% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.35    +7.18    +5.17       +68.75      167         1114
+     Quinn Ellis (St. John'S (Ny)) +10.27    +5.13    +5.14       +64.37      197         1254
+              Caleb Holt (Arizona) +11.83    +6.42    +5.41       +64.28      152         1088
+          Mason Falslev (Utah St.) +12.18    +9.08    +3.10       +62.72      251         1026
+        Brady Koehler (Notre Dame) +10.72    +7.14    +3.57       +61.19      141         1149
+        Dedan Thomas Jr. (Houston) +11.73    +5.75    +5.99       +61.06      198         1041
+         Tyler Tanner (Vanderbilt) +11.09    +5.39    +5.71       +59.93      223         1080
+        Flory Bidunga (Louisville) +11.40    +6.53    +4.87       +58.37      125         1024
+           Jaeden Mustaf (Indiana) +12.57    +6.42    +6.15       +57.99      175          923
+             Braden Huff (Gonzaga) +10.55    +5.63    +4.92       +56.17      104         1065
+Tounde Yessoufou (St. John'S (Ny)) +10.96    +3.83    +7.12       +55.11      171         1005
+         Pryce Sandfort (Nebraska)  +9.71    +7.84    +1.86       +54.35      183         1133
+            Dallin Hall (Utah St.) +10.46    +6.64    +3.82       +53.95      250         1026
+           Joseph Tugler (Houston) +12.73    +6.68    +6.06       +53.83      172          845
+   Keyshawn Hall (St. John'S (Ny))  +9.05    +5.08    +3.97       +53.10      181         1173
+         Johann Grünloh (Virginia)  +9.66    +3.98    +5.68       +51.41      201         1065
+         Chance Mallory (Virginia) +10.59    +5.99    +4.60       +50.78      173          960
+          Cale Jacobsen (Nebraska) +10.19    +3.78    +6.41       +49.75      163          973
+           Darren Harris (Indiana) +10.58    +7.11    +3.47       +49.37      159          939
+        Thijs De Ridder (Virginia) +10.25    +5.66    +4.59       +48.64      183          949
+Updating Player Stats leaderboard...
+Included 2,153 D1 vs D1 contests. Excluded 510 contests.
+Leaving CLIP blank for 1 identities with conflicting ratings.
+  Idaho St. | macarhy morris
+5,283 player rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\player_stats.csv
+Refresh finished.
+
+[2026-12-22T09:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-22T10:00:01-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Refresh finished.
+
+[2026-12-22T11:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-22T12:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-22T13:00:03-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-22T14:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-22T15:00:01-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-22T16:06:53-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-22T17:26:31-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-22T18:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+CLIP rankings are up to date.
+Player Stats leaderboard is up to date.
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-23T09:11:55-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 60 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,723 MBB contests for 2027
+100/2,723 contests checked
+200/2,723 contests checked
+300/2,723 contests checked
+400/2,723 contests checked
+500/2,723 contests checked
+600/2,723 contests checked
+700/2,723 contests checked
+800/2,723 contests checked
+900/2,723 contests checked
+1,000/2,723 contests checked
+1,100/2,723 contests checked
+1,200/2,723 contests checked
+1,300/2,723 contests checked
+1,400/2,723 contests checked
+1,500/2,723 contests checked
+1,600/2,723 contests checked
+1,700/2,723 contests checked
+1,800/2,723 contests checked
+1,900/2,723 contests checked
+2,000/2,723 contests checked
+2,100/2,723 contests checked
+2,200/2,723 contests checked
+2,300/2,723 contests checked
+2,400/2,723 contests checked
+2,500/2,723 contests checked
+2,600/2,723 contests checked
+2,700/2,723 contests checked
+2,723/2,723 contests checked
+2,723 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 2,209 D1 vs D1 contests. Excluded 514 contests.
+Full efficiency converged after 85 iterations.
+Competitive efficiency converged after 82 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,299 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 227,385 competitive possessions across 2,136 games.
+Exported 5,227 players and 46,824 player-game rows.
+3,012 qualified players | 74.3% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.39    +7.22    +5.16       +68.95      167         1114
+              Caleb Holt (Arizona) +11.82    +6.42    +5.40       +64.27      152         1088
+     Quinn Ellis (St. John'S (Ny)) +10.12    +5.07    +5.05       +63.48      197         1254
+          Mason Falslev (Utah St.) +12.24    +9.15    +3.09       +63.04      251         1026
+        Brady Koehler (Notre Dame) +10.72    +7.17    +3.55       +61.23      141         1149
+        Dedan Thomas Jr. (Houston) +11.67    +5.75    +5.92       +60.74      198         1041
+         Tyler Tanner (Vanderbilt) +11.09    +5.43    +5.66       +59.90      223         1080
+        Flory Bidunga (Louisville) +11.29    +6.52    +4.77       +57.77      125         1024
+           Jaeden Mustaf (Indiana) +12.20    +6.00    +6.20       +57.11      179          936
+             Braden Huff (Gonzaga) +10.50    +5.62    +4.89       +55.93      104         1065
+Tounde Yessoufou (St. John'S (Ny)) +10.79    +3.78    +7.01       +54.26      171         1005
+            Dallin Hall (Utah St.) +10.52    +6.71    +3.81       +54.24      250         1026
+         Pryce Sandfort (Nebraska)  +9.60    +7.80    +1.80       +53.76      183         1133
+           Joseph Tugler (Houston) +12.68    +6.65    +6.03       +53.61      172          845
+           Darren Harris (Indiana) +10.65    +7.53    +3.11       +53.60      187         1012
+   Keyshawn Hall (St. John'S (Ny))  +8.98    +5.04    +3.94       +52.68      181         1173
+         Johann Grünloh (Virginia)  +9.62    +4.00    +5.62       +51.20      201         1065
+         Chance Mallory (Virginia) +10.55    +6.07    +4.48       +50.60      173          960
+          Cale Jacobsen (Nebraska) +10.09    +3.78    +6.31       +49.23      163          973
+        Thijs De Ridder (Virginia) +10.22    +5.72    +4.50       +48.49      183          949
+Updating Player Stats leaderboard...
+Included 2,209 D1 vs D1 contests. Excluded 514 contests.
+Leaving CLIP blank for 1 identities with conflicting ratings.
+  Idaho St. | macarhy morris
+5,299 player rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\player_stats.csv
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-23T10:44:11-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 0 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,723 MBB contests for 2027
+100/2,723 contests checked
+200/2,723 contests checked
+300/2,723 contests checked
+400/2,723 contests checked
+500/2,723 contests checked
+600/2,723 contests checked
+700/2,723 contests checked
+800/2,723 contests checked
+900/2,723 contests checked
+1,000/2,723 contests checked
+1,100/2,723 contests checked
+1,200/2,723 contests checked
+1,300/2,723 contests checked
+1,400/2,723 contests checked
+1,500/2,723 contests checked
+1,600/2,723 contests checked
+1,700/2,723 contests checked
+1,800/2,723 contests checked
+1,900/2,723 contests checked
+2,000/2,723 contests checked
+2,100/2,723 contests checked
+2,200/2,723 contests checked
+2,300/2,723 contests checked
+2,400/2,723 contests checked
+2,500/2,723 contests checked
+2,600/2,723 contests checked
+2,700/2,723 contests checked
+2,723/2,723 contests checked
+2,723 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 2,209 D1 vs D1 contests. Excluded 514 contests.
+Full efficiency converged after 85 iterations.
+Competitive efficiency converged after 82 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,299 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 227,385 competitive possessions across 2,136 games.
+Exported 5,227 players and 46,824 player-game rows.
+3,012 qualified players | 74.3% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.39    +7.22    +5.16       +68.95      167         1114
+              Caleb Holt (Arizona) +11.82    +6.42    +5.40       +64.27      152         1088
+     Quinn Ellis (St. John'S (Ny)) +10.12    +5.07    +5.05       +63.48      197         1254
+          Mason Falslev (Utah St.) +12.24    +9.15    +3.09       +63.04      251         1026
+        Brady Koehler (Notre Dame) +10.72    +7.17    +3.55       +61.23      141         1149
+        Dedan Thomas Jr. (Houston) +11.67    +5.75    +5.92       +60.74      198         1041
+         Tyler Tanner (Vanderbilt) +11.09    +5.43    +5.66       +59.90      223         1080
+        Flory Bidunga (Louisville) +11.29    +6.52    +4.77       +57.77      125         1024
+           Jaeden Mustaf (Indiana) +12.20    +6.00    +6.20       +57.11      179          936
+             Braden Huff (Gonzaga) +10.50    +5.62    +4.89       +55.93      104         1065
+Tounde Yessoufou (St. John'S (Ny)) +10.79    +3.78    +7.01       +54.26      171         1005
+            Dallin Hall (Utah St.) +10.52    +6.71    +3.81       +54.24      250         1026
+         Pryce Sandfort (Nebraska)  +9.60    +7.80    +1.80       +53.76      183         1133
+           Joseph Tugler (Houston) +12.68    +6.65    +6.03       +53.61      172          845
+           Darren Harris (Indiana) +10.65    +7.53    +3.11       +53.60      187         1012
+   Keyshawn Hall (St. John'S (Ny))  +8.98    +5.04    +3.94       +52.68      181         1173
+         Johann Grünloh (Virginia)  +9.62    +4.00    +5.62       +51.20      201         1065
+         Chance Mallory (Virginia) +10.55    +6.07    +4.48       +50.60      173          960
+          Cale Jacobsen (Nebraska) +10.09    +3.78    +6.31       +49.23      163          973
+        Thijs De Ridder (Virginia) +10.22    +5.72    +4.50       +48.49      183          949
+Updating Player Stats leaderboard...
+Included 2,209 D1 vs D1 contests. Excluded 514 contests.
+Leaving CLIP blank for 1 identities with conflicting ratings.
+  Idaho St. | macarhy morris
+5,299 player rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\player_stats.csv
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-23T11:00:02-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 0 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,723 MBB contests for 2027
+100/2,723 contests checked
+200/2,723 contests checked
+300/2,723 contests checked
+400/2,723 contests checked
+500/2,723 contests checked
+600/2,723 contests checked
+700/2,723 contests checked
+800/2,723 contests checked
+900/2,723 contests checked
+1,000/2,723 contests checked
+1,100/2,723 contests checked
+1,200/2,723 contests checked
+1,300/2,723 contests checked
+1,400/2,723 contests checked
+1,500/2,723 contests checked
+1,600/2,723 contests checked
+1,700/2,723 contests checked
+1,800/2,723 contests checked
+1,900/2,723 contests checked
+2,000/2,723 contests checked
+2,100/2,723 contests checked
+2,200/2,723 contests checked
+2,300/2,723 contests checked
+2,400/2,723 contests checked
+2,500/2,723 contests checked
+2,600/2,723 contests checked
+2,700/2,723 contests checked
+2,723/2,723 contests checked
+2,723 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 2,209 D1 vs D1 contests. Excluded 514 contests.
+Full efficiency converged after 85 iterations.
+Competitive efficiency converged after 82 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,299 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 227,385 competitive possessions across 2,136 games.
+Exported 5,227 players and 46,824 player-game rows.
+3,012 qualified players | 74.3% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.39    +7.22    +5.16       +68.95      167         1114
+              Caleb Holt (Arizona) +11.82    +6.42    +5.40       +64.27      152         1088
+     Quinn Ellis (St. John'S (Ny)) +10.12    +5.07    +5.05       +63.48      197         1254
+          Mason Falslev (Utah St.) +12.24    +9.15    +3.09       +63.04      251         1026
+        Brady Koehler (Notre Dame) +10.72    +7.17    +3.55       +61.23      141         1149
+        Dedan Thomas Jr. (Houston) +11.67    +5.75    +5.92       +60.74      198         1041
+         Tyler Tanner (Vanderbilt) +11.09    +5.43    +5.66       +59.90      223         1080
+        Flory Bidunga (Louisville) +11.29    +6.52    +4.77       +57.77      125         1024
+           Jaeden Mustaf (Indiana) +12.20    +6.00    +6.20       +57.11      179          936
+             Braden Huff (Gonzaga) +10.50    +5.62    +4.89       +55.93      104         1065
+Tounde Yessoufou (St. John'S (Ny)) +10.79    +3.78    +7.01       +54.26      171         1005
+            Dallin Hall (Utah St.) +10.52    +6.71    +3.81       +54.24      250         1026
+         Pryce Sandfort (Nebraska)  +9.60    +7.80    +1.80       +53.76      183         1133
+           Joseph Tugler (Houston) +12.68    +6.65    +6.03       +53.61      172          845
+           Darren Harris (Indiana) +10.65    +7.53    +3.11       +53.60      187         1012
+   Keyshawn Hall (St. John'S (Ny))  +8.98    +5.04    +3.94       +52.68      181         1173
+         Johann Grünloh (Virginia)  +9.62    +4.00    +5.62       +51.20      201         1065
+         Chance Mallory (Virginia) +10.55    +6.07    +4.48       +50.60      173          960
+          Cale Jacobsen (Nebraska) +10.09    +3.78    +6.31       +49.23      163          973
+        Thijs De Ridder (Virginia) +10.22    +5.72    +4.50       +48.49      183          949
+Updating Player Stats leaderboard...
+Included 2,209 D1 vs D1 contests. Excluded 514 contests.
+Leaving CLIP blank for 1 identities with conflicting ratings.
+  Idaho St. | macarhy morris
+5,299 player rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\player_stats.csv
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.
+
+[2026-12-23T13:00:03-06:00] Refresh started
+Checking the SportsDataverse release...
+Downloading ncaa_mbb_pbp_2027.parquet...
+Added 0 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 2,723 MBB contests for 2027
+100/2,723 contests checked
+200/2,723 contests checked
+300/2,723 contests checked
+400/2,723 contests checked
+500/2,723 contests checked
+600/2,723 contests checked
+700/2,723 contests checked
+800/2,723 contests checked
+900/2,723 contests checked
+1,000/2,723 contests checked
+1,100/2,723 contests checked
+1,200/2,723 contests checked
+1,300/2,723 contests checked
+1,400/2,723 contests checked
+1,500/2,723 contests checked
+1,600/2,723 contests checked
+1,700/2,723 contests checked
+1,800/2,723 contests checked
+1,900/2,723 contests checked
+2,000/2,723 contests checked
+2,100/2,723 contests checked
+2,200/2,723 contests checked
+2,300/2,723 contests checked
+2,400/2,723 contests checked
+2,500/2,723 contests checked
+2,600/2,723 contests checked
+2,700/2,723 contests checked
+2,723/2,723 contests checked
+2,723 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 2,209 D1 vs D1 contests. Excluded 514 contests.
+Full efficiency converged after 85 iterations.
+Competitive efficiency converged after 82 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,299 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Updating schedule-adjusted CLIP rankings...
+Schedule adjustment: competitive team efficiencies plus player lineup effects.
+Fit 227,385 competitive possessions across 2,136 games.
+Exported 5,227 players and 46,824 player-game rows.
+3,012 qualified players | 74.3% between -5 and +5 | alpha=700
+Top 20 qualified players by CLIP Volume
+
+CLIP PLAYER RATINGS (rates per 100 possessions, volume in points)
+                            Player   CLIP  Offense  Defense  CLIP Volume  Raw +/-  Possessions
+         Motiejus Krivas (Arizona) +12.39    +7.22    +5.16       +68.95      167         1114
+              Caleb Holt (Arizona) +11.82    +6.42    +5.40       +64.27      152         1088
+     Quinn Ellis (St. John'S (Ny)) +10.12    +5.07    +5.05       +63.48      197         1254
+          Mason Falslev (Utah St.) +12.24    +9.15    +3.09       +63.04      251         1026
+        Brady Koehler (Notre Dame) +10.72    +7.17    +3.55       +61.23      141         1149
+        Dedan Thomas Jr. (Houston) +11.67    +5.75    +5.92       +60.74      198         1041
+         Tyler Tanner (Vanderbilt) +11.09    +5.43    +5.66       +59.90      223         1080
+        Flory Bidunga (Louisville) +11.29    +6.52    +4.77       +57.77      125         1024
+           Jaeden Mustaf (Indiana) +12.20    +6.00    +6.20       +57.11      179          936
+             Braden Huff (Gonzaga) +10.50    +5.62    +4.89       +55.93      104         1065
+Tounde Yessoufou (St. John'S (Ny)) +10.79    +3.78    +7.01       +54.26      171         1005
+            Dallin Hall (Utah St.) +10.52    +6.71    +3.81       +54.24      250         1026
+         Pryce Sandfort (Nebraska)  +9.60    +7.80    +1.80       +53.76      183         1133
+           Joseph Tugler (Houston) +12.68    +6.65    +6.03       +53.61      172          845
+           Darren Harris (Indiana) +10.65    +7.53    +3.11       +53.60      187         1012
+   Keyshawn Hall (St. John'S (Ny))  +8.98    +5.04    +3.94       +52.68      181         1173
+         Johann Grünloh (Virginia)  +9.62    +4.00    +5.62       +51.20      201         1065
+         Chance Mallory (Virginia) +10.55    +6.07    +4.48       +50.60      173          960
+          Cale Jacobsen (Nebraska) +10.09    +3.78    +6.31       +49.23      163          973
+        Thijs De Ridder (Virginia) +10.22    +5.72    +4.50       +48.49      183          949
+Updating Player Stats leaderboard...
+Included 2,209 D1 vs D1 contests. Excluded 514 contests.
+Leaving CLIP blank for 1 identities with conflicting ratings.
+  Idaho St. | macarhy morris
+5,299 player rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\player_stats.csv
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\cutline_routes.py", line 14, in <module>
+    from fastapi import APIRouter, HTTPException, Query, Response
+ModuleNotFoundError: No module named 'fastapi'
+Refresh failed: Command '['C:\\Users\\Josh Agrest\\Desktop\\agrest_analytics\\cutline_routes.py', '--season', '2027', '--build-core-rankings']' returned non-zero exit status 1.

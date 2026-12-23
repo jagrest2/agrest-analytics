@@ -17,7 +17,7 @@ REPO = "sportsdataverse/sportsdataverse-data"
 REQUIRED_COLUMNS = {
     "contest_id", "season", "period", "clock", "away", "home",
     "away_score", "home_score", "event_team", "event_description",
-    "assist_player", "game_date",
+    "game_date",
 }
 
 
@@ -134,10 +134,11 @@ def run_pipeline(cache, league, season, roster, log):
     status = results / "contest_status.csv"
     previous = status.stat().st_mtime_ns if status.exists() else None
     report("Checking contest checkpoints and parsing games as needed...", log)
-    exit_code = stream_command(
-        [str(ROOT / "parse_ncaa_pbp.py"), "--season-batch",
-         "--league", league, "--input", str(cache)], log
-    )
+    arguments = [str(ROOT / "parse_ncaa_pbp.py"), "--season-batch",
+                 "--league", league, "--input", str(cache)]
+    if league == "mbb":
+        arguments += ["--d1-teams", str(roster), "--export-lineup-possessions"]
+    exit_code = stream_command(arguments, log)
     if not status.exists() or status.stat().st_mtime_ns == previous or exit_code not in (0, 1):
         raise RuntimeError(f"Parser failed before producing new contest status (exit {exit_code}).")
     if exit_code:
@@ -181,16 +182,65 @@ def refresh(args, connection, log):
         signature_input.update(hashlib.sha256(path.read_bytes()).digest())
     build = signature_input.hexdigest()
     results = ROOT / "sportsdataverse_pbp" / league / str(season)
-    outputs_exist = all((results / name).is_file() for name in (
-        "team_season_stats.csv", "player_season_stats.csv", "contest_status.csv",
-    ))
-    if args.rebuild or build != state.get("build") or not outputs_exist:
+    output_names = ["team_season_stats.csv", "player_season_stats.csv", "contest_status.csv"]
+    if league == "mbb":
+        output_names.append("lineup_possessions.parquet")
+    outputs_exist = all((results / name).is_file() for name in output_names)
+    rebuild_games = args.rebuild or build != state.get("build") or not outputs_exist
+    if rebuild_games:
         run_pipeline(cache, league, season, args.d1_teams, log)
     else:
         report("Season ratings are up to date.", log)
     connection.execute("INSERT OR REPLACE INTO refresh_state VALUES ('build', ?)", (build,))
     if signature:
         connection.execute("INSERT OR REPLACE INTO refresh_state VALUES ('asset', ?)", (signature,))
+    if league == "mbb":
+        fitter = ROOT / "fit_crest.py"
+        clip_build = hashlib.sha256(build.encode() + fitter.read_bytes()).hexdigest()
+        rankings = results / "rankings_sos"
+        clip_outputs = ("crest_player_ratings.csv", "crest_player_games.csv")
+        rebuild_clip = (rebuild_games or clip_build != state.get("clip_build")
+                        or not all((rankings / name).is_file() for name in clip_outputs))
+        if rebuild_clip:
+            report("Updating schedule-adjusted CLIP rankings...", log)
+            arguments = [
+                str(fitter), "--input", str(results / "lineup_possessions.parquet"),
+                "--team-ratings", str(results / "team_season_stats.csv"),
+                "--output-dir", str(rankings), "--rank-by", "volume",
+                "--min-possessions", "300",
+            ]
+            exit_code = stream_command(arguments, log)
+            if exit_code:
+                raise subprocess.CalledProcessError(exit_code, arguments)
+            connection.execute("INSERT OR REPLACE INTO refresh_state VALUES ('clip_build', ?)", (clip_build,))
+        else:
+            report("CLIP rankings are up to date.", log)
+
+        if args.player_stats_output:
+            exporter = ROOT / "export_player_stats.py"
+            export_build = hashlib.sha256(clip_build.encode() + exporter.read_bytes()).hexdigest()
+            if (rebuild_clip or export_build != state.get("player_stats_build")
+                or state.get("player_stats_output") != str(args.player_stats_output)
+                or not args.player_stats_output.is_file()):
+                report("Updating Player Stats leaderboard...", log)
+                arguments = [
+                    str(exporter), str(results), "--d1-teams", str(args.d1_teams),
+                    "--output", str(args.player_stats_output),
+                ]
+                exit_code = stream_command(arguments, log)
+                if exit_code:
+                    raise subprocess.CalledProcessError(exit_code, arguments)
+                connection.executemany("INSERT OR REPLACE INTO refresh_state VALUES (?, ?)", [
+                    ("player_stats_build", export_build),
+                    ("player_stats_output", str(args.player_stats_output)),
+                ])
+            else:
+                report("Player Stats leaderboard is up to date.", log)
+
+        arguments = [str(ROOT / "cutline_routes.py"), "--season", str(season), "--build-core-rankings"]
+        exit_code = stream_command(arguments, log)
+        if exit_code:
+            raise subprocess.CalledProcessError(exit_code, arguments)
 
 
 def main():
@@ -200,11 +250,24 @@ def main():
     parser.add_argument("--d1-teams", type=Path, required=True)
     parser.add_argument("--snapshot", type=Path, help="Use a local Parquet snapshot instead of GitHub")
     parser.add_argument("--rebuild", action="store_true", help="Run the parser and compiler even without new games")
+    parser.add_argument("--player-stats-output", type=Path,
+                        help="Leaderboard CSV path (defaults to project-root player_stats.csv for MBB 2027)")
     args = parser.parse_args()
+    if args.player_stats_output:
+        if args.league != "mbb":
+            parser.error("--player-stats-output is supported for MBB.")
+        args.player_stats_output = args.player_stats_output.resolve()
+    elif args.league == "mbb" and args.season == 2027:
+        args.player_stats_output = ROOT / "player_stats.csv"
     args.d1_teams = args.d1_teams.resolve()
     if args.snapshot:
         args.snapshot = args.snapshot.resolve()
-    for path in (args.d1_teams, ROOT / "parse_ncaa_pbp.py", ROOT / "compile_season_stats.py"):
+    required_files = [args.d1_teams, ROOT / "parse_ncaa_pbp.py", ROOT / "compile_season_stats.py"]
+    if args.league == "mbb":
+        required_files.append(ROOT / "fit_crest.py")
+    if args.player_stats_output:
+        required_files.append(ROOT / "export_player_stats.py")
+    for path in required_files:
         if not path.is_file():
             parser.error(f"Required file is missing: {path}")
 
@@ -242,6 +305,3 @@ def main():
 
 if __name__ == "__main__":
     raise SystemExit(main())
-
-
-

@@ -614,17 +614,16 @@ def run_pilot(args, parser):
 SPORTSDATAVERSE_COLUMNS = [
     "contest_id", "season", "period", "clock", "away", "home",
     "away_score", "home_score", "event_team", "event_description",
-    "assist_player",
 ]
 
 
-SPORTSDATAVERSE_SHOT_COLUMNS = ["shot_value", "event_result", "player_1_clean_name", "event_type"]
+SPORTSDATAVERSE_OPTIONAL_COLUMNS = ["assist_player", "shot_value", "event_result", "player_1_clean_name"]
 SPORTSDATAVERSE_SHOT_TYPES = {"1": "free_throw", "2": "two_point_shot", "3": "three_point_shot"}
 
 
 def sportsdataverse_columns(available):
     return SPORTSDATAVERSE_COLUMNS + [
-        column for column in SPORTSDATAVERSE_SHOT_COLUMNS if column in available
+        column for column in SPORTSDATAVERSE_OPTIONAL_COLUMNS if column in available
     ]
 
 
@@ -675,7 +674,7 @@ def normalize_sportsdataverse_plays(plays, game_id, league):
         if seconds is None or not 0 <= seconds <= period_length:
             raise ValueError(f"Invalid {league.upper()} game clock {clock!r} in {period}.")
         description = str(play["event_description"] or "").strip()
-        assist = str(play["assist_player"] or "").strip()
+        assist = str(play.get("assist_player") or "").strip()
         if assist:
             # Restore a separate assist record for the existing box-score code.
             description = re.sub(r"\s+-\s+[^,]+,\s*assist\s*$", "", description, flags=re.I)
@@ -684,11 +683,6 @@ def normalize_sportsdataverse_plays(plays, game_id, league):
             score = f"{int(play['away_score'])}-{int(play['home_score'])}"
         player, separator, _ = description.partition(",")
         player = player.strip() if separator else ""
-        event_label = str(play.get("event_type") or "").strip().casefold()
-        sub_action = {"enters game": "in", "leaves game": "out"}.get(event_label)
-        if sub_action:
-            player = player or str(play.get("player_1_clean_name") or "").strip()
-            description = f"{player}, substitution {sub_action}"
         shot_result = str(play.get("event_result") or "").strip().lower()
         shot_type = SPORTSDATAVERSE_SHOT_TYPES.get(str(play.get("shot_value")).strip())
         if shot_result not in {"made", "missed"}:
@@ -717,6 +711,10 @@ def normalize_sportsdataverse_plays(plays, game_id, league):
                                 event_text=f"{assist}, assist", row_type="player_event",
                                 source_shot_type=None, source_shot_result=None))
     return records
+
+
+def crest_team_key(name):
+    return " ".join(unicodedata.normalize("NFKC", name).casefold().split())
 
 
 parser = argparse.ArgumentParser(description="Download and analyze an NCAA play-by-play game.")
@@ -751,12 +749,14 @@ parser.add_argument("--through", type=date.fromisoformat, metavar="YYYY-MM-DD",
 parser.add_argument("--scoreboard-html-dir", type=Path, help="Folder containing YYYY-MM-DD_scoreboard.html files.")
 parser.add_argument("--refresh-scoreboards", action="store_true", help="Download scoreboard pages again instead of using cached copies.")
 parser.add_argument("--cached-only", action="store_true", help="Pilot only: skip games without saved HTML.")
-parser.add_argument("--d1-teams", type=Path, help="Pilot only: season-specific Division I roster CSV with a team column.")
+parser.add_argument("--d1-teams", type=Path, help="Division I roster CSV with a team column for the pilot or CREST export.")
 parser.add_argument("--reparse", action="store_true", help="Pilot only: rebuild summaries from cached HTML.")
 parser.add_argument("--request-interval", type=float, default=30.0,
                     help="Minimum seconds between live scoreboard and game requests (default: 30).")
 parser.add_argument("--ratings-only", action="store_true",
                     help="Pilot only: skip parsing non-D1 matchups and keep their schedule rows.")
+parser.add_argument("--export-lineup-possessions", action="store_true",
+                    help="Write the possession-level CREST input Parquet.")
 args = parser.parse_args()
 scoreboard_mode = args.scoreboard_pilot or args.scoreboard_backfill
 batch_mode = scoreboard_mode or args.pilot or args.backfill_schedule
@@ -764,7 +764,17 @@ if not 0 <= args.request_interval < float("inf"):
     parser.error("--request-interval must be finite and nonnegative")
 if args.ratings_only and not (args.d1_teams and batch_mode):
     parser.error("--ratings-only requires a batch mode and --d1-teams")
-if args.d1_teams and not batch_mode:
+if args.export_lineup_possessions:
+    if batch_mode or not args.d1_teams:
+        parser.error("--export-lineup-possessions requires --d1-teams and a single game or --season-batch")
+    try:
+        roster = pd.read_csv(args.d1_teams, dtype=str, keep_default_na=False)
+        args.crest_d1_names = {crest_team_key(team) for team in roster["team"]} - {""}
+        if not args.crest_d1_names:
+            raise ValueError("The team column is empty.")
+    except (OSError, ValueError, KeyError) as exc:
+        parser.error(f"Could not read the Division I roster CSV: {exc}")
+if args.d1_teams and not (batch_mode or args.export_lineup_possessions):
     parser.error("--d1-teams requires a batch mode")
 if args.refresh_scoreboards and (not scoreboard_mode or args.cached_only):
     parser.error("--refresh-scoreboards requires a scoreboard mode and live downloads")
@@ -2541,7 +2551,7 @@ def process_game(args, GAME_ID, records=None):
     ]
 
     player_box_score[stat_columns] = (
-        player_box_score[stat_columns].apply(pd.to_numeric).fillna(0)
+        player_box_score[stat_columns].fillna(0)
     )
 
     # Convert count statistics to integers.
@@ -2675,9 +2685,6 @@ def process_game(args, GAME_ID, records=None):
     def calculate_player_plus_minus(play_by_play, lineup_history):
         """Estimate plus/minus from score changes and reconstructed lineups."""
         history = pd.DataFrame(lineup_history)
-        if history.empty:
-            print("Plus/minus unavailable: no lineups were reconstructed.")
-            return pd.DataFrame(columns=["team", "player", "plus_minus"])
         totals = {}
         previous_score = {}
         teams = sorted({team for column in ["left_team", "right_team"]
@@ -2736,7 +2743,7 @@ def process_game(args, GAME_ID, records=None):
     team_efficiency = team_box_score[["team", "points"]].copy()
     team_efficiency["est_possessions"] = (
         team_box_score["fga"]
-        - pd.to_numeric(team_box_score["offensive_rebounds"]).fillna(0)
+        - team_box_score["offensive_rebounds"].fillna(0)
         + team_box_score["turnovers"].fillna(0)
         + 0.475 * team_box_score["ft_attempts"]
     )
@@ -2950,6 +2957,16 @@ def process_game(args, GAME_ID, records=None):
         print(f"Comparison CSV: {comparison_file}")
 
 
+    if args.export_lineup_possessions:
+        lineup_possessions = build_lineup_possessions(
+            df, minutes_results["lineup_history"], valid_shots, valid_free_throws,
+            rebound_events, GAME_ID, args.crest_d1_names,
+        )
+        if not args.season_batch:
+            path = OUTPUT_FILE.with_name("lineup_possessions.parquet")
+            write_lineup_possessions(lineup_possessions, path)
+            print(f"CREST input: {len(lineup_possessions):,} possessions at {path}")
+
     # Write the game summary last so a batch can resume completed games.
     team_game = team_efficiency[["team", "points", "est_possessions"]].rename(
         columns={"points": "full_points", "est_possessions": "full_possessions"}
@@ -2974,16 +2991,182 @@ def process_game(args, GAME_ID, records=None):
                 team_game[f"{label}_analytically_final_{field}"] = (
                     play[field] if play is not None else None
                 )
-        return {
+        tables = {
             "player_box_scores": player_box_score,
             "team_box_scores": team_box_score,
             "team_game_stats": team_game,
         }
+        if args.export_lineup_possessions:
+            tables["lineup_possessions"] = lineup_possessions
+        return tables
 
     summary_file = OUTPUT_FILE.with_name(f"{GAME_ID}_team_game.csv")
     temporary_summary = summary_file.with_suffix(".csv.tmp")
     team_game.to_csv(temporary_summary, index=False)
     temporary_summary.replace(summary_file)
+
+
+def build_lineup_possessions(df, history, shots, free_throws, rebounds, game_id, d1_names):
+    """Reconstruct competitive possessions from the NCAA feed's gameplay events."""
+    plays = df.sort_values(["period_number", "clock_seconds_remaining", "row_number"],
+                           ascending=[True, False, True])
+    teams = tuple(plays.iloc[0][["left_team", "right_team"]])
+    if len(set(teams)) != 2 or not all(isinstance(team, str) and team for team in teams):
+        raise ValueError("Possession export requires two identified teams.")
+    other = dict(zip(teams, reversed(teams)))
+    timeline = {}
+    history_columns = ["team", "period", "clock", "event_row", "active_players"]
+    for key, group in pd.DataFrame(history, columns=history_columns).groupby(["team", "period"]):
+        timeline[key] = sorted(((-row.clock, row.event_row), tuple(row.active_players))
+                               for row in group.itertuples())
+
+    def lineup(team, play):
+        changes = timeline.get((team, play.period_number), [])
+        index = bisect_left(changes, (-play.clock_seconds_remaining, play.row_number), key=lambda item: item[0])
+        return changes[index - 1][1] if index else ()
+
+    for events, columns in [
+        (shots, ["shot_value", "shot_result"]),
+        (free_throws, ["ft_attempt_number", "ft_total_attempts", "ft_result"]),
+        (rebounds, ["rebound_type", "rebound_deadball"]),
+    ]:
+        keys = ["period_number", "row_number"]
+        plays = plays.merge(events[keys + columns], on=keys, how="left", validate="one_to_one", sort=False)
+
+    plays["rebound_deadball"] = plays["rebound_deadball"].where(plays["rebound_deadball"].notna(), True)
+    plays["rebound_type"] = plays["rebound_type"].fillna("")
+    plays["ft_total_attempts"] = pd.to_numeric(plays["ft_total_attempts"], errors="coerce").astype(float)
+    plays["ft_attempt_number"] = pd.to_numeric(plays["ft_attempt_number"], errors="coerce").fillna(1)
+    unnumbered = plays["ft_total_attempts"].isna() & plays["ft_result"].notna()
+    plays.loc[unnumbered, "ft_total_attempts"] = 1
+    possessions = []
+    active = None
+
+    def touch(team, row):
+        nonlocal active
+        if active and active["team"] != team:
+            close("change of control")
+        if active is None:
+            active = dict(team=team, points=0, first=row, last=row)
+        active["last"] = row
+
+    def close(reason):
+        nonlocal active
+        if active is None:
+            return
+        offensive = active["team"]
+        first, last = active["first"], active["last"]
+        clubs = (offensive, other[offensive])
+        units = tuple(lineup(team, first) for team in clubs)
+        stable = all(
+            len(unit) == 5 and unit == lineup(team, last) and not any(
+                (-first.clock_seconds_remaining, first.row_number) <= stamp
+                < (-last.clock_seconds_remaining, last.row_number) and changed != unit
+                for stamp, changed in timeline[team, first.period_number]
+            )
+            for team, unit in zip(clubs, units)
+        )
+        possessions.append(dict(team=offensive, points=active["points"], reason=reason,
+                                competitive=not first.garbage_time_before_play, stable=stable,
+                                off=units[0], defense=units[1]))
+        active = None
+
+    # Decode the NCAA feed at each game clock. It can list a free-throw trip
+    # backwards, and can list a putback before the same-clock offensive rebound.
+    for _, period in plays.groupby("period_number", sort=False):
+        for _, group in period.groupby("clock_seconds_remaining", sort=False):
+            rows = list(group.itertuples(index=False))
+            and_one = {(r.team, r.player) for r in rows if r.ft_total_attempts == 1}
+            trips = defaultdict(list)
+            for row in rows:
+                if pd.notna(row.ft_total_attempts):
+                    trips[row.team, row.player, row.ft_total_attempts].append(row)
+            consumed = set()
+            # A rebound after an earlier-clock miss can be listed after the new
+            # team's same-clock free throws. Resolve that change of control first.
+            if active and active["last"].clock_seconds_remaining > rows[0].clock_seconds_remaining:
+                for row in rows:
+                    if not row.rebound_deadball and row.rebound_type == "defensive" and (
+                        isinstance(row.team, str) and row.team in teams and row.team != active["team"]
+                    ):
+                        active["last"] = row
+                        close("defensive rebound")
+                        consumed.add(row.row_number)
+                        break
+            for row in rows:
+                if row.row_number in consumed or not isinstance(row.team, str) or row.team not in teams:
+                    continue
+                team = row.team
+                if pd.notna(row.shot_result):
+                    touch(team, row)
+                    if row.shot_result == "made":
+                        active["points"] += int(row.shot_value)
+                        if (team, row.player) not in and_one:
+                            close("made field goal")
+                elif pd.notna(row.ft_total_attempts):
+                    touch(team, row)
+                    active["points"] += row.ft_result == "made"
+                    attempt_rows = trips[team, row.player, row.ft_total_attempts]
+                    if row.row_number == attempt_rows[-1].row_number:
+                        final = max(attempt_rows, key=lambda item: item.ft_attempt_number)
+                        if final.ft_result == "made":
+                            close("made final free throw")
+                elif row.event_type == "turnover":
+                    touch(team, row)
+                    close("turnover")
+                elif not row.rebound_deadball:
+                    if row.rebound_type == "defensive" and active and active["team"] != team:
+                        active["last"] = row
+                        close("defensive rebound")
+                    elif row.rebound_type == "offensive" and active and active["team"] == team:
+                        touch(team, row)
+                elif row.event_type == "jump_ball" and row.event_text.endswith((" won", " heldball")):
+                    if active and active["team"] != team:
+                        active["last"] = row
+                        close("held ball")
+        close("period end")
+
+    d1_vs_d1 = all(crest_team_key(team) in d1_names for team in teams)
+    recovered_points = Counter()
+    rows = []
+    for number, possession in enumerate(possessions, start=1):
+        club = possession["team"]
+        recovered_points[club] += possession["points"]
+        row = {
+            "game_id": str(game_id),
+            "possession_id": number,
+            "offense_team": club,
+            "defense_team": other[club],
+            "points": possession["points"],
+            "competitive": possession["competitive"],
+            "d1_vs_d1": d1_vs_d1,
+            "stable_lineup": possession["stable"] and possession["reason"] != "change of control",
+        }
+        for prefix, team, lineup_players in (
+            ("off", club, possession["off"]),
+            ("def", other[club], possession["defense"]),
+        ):
+            for index in range(5):
+                row[f"{prefix}_player_{index + 1}"] = (
+                    json.dumps([crest_team_key(team), lineup_players[index]], ensure_ascii=False)
+                    if index < len(lineup_players) else None
+                )
+        rows.append(row)
+
+    score_pairs = plays["score"].str.extract(r"^(\d+)\s*-\s*(\d+)$").dropna().astype(int)
+    if not rows or score_pairs.empty or any(
+        recovered_points[team] != score_pairs[column].max() for column, team in enumerate(teams)
+    ):
+        print(f"CREST {game_id}: reconstructed scoring did not reconcile. Excluding its possessions.")
+        for row in rows:
+            row["stable_lineup"] = False
+    return pd.DataFrame(rows)
+
+
+def write_lineup_possessions(frame, path):
+    temporary = path.with_suffix(".tmp")
+    frame.to_parquet(temporary, index=False)
+    temporary.replace(path)
 
 
 def add_player_on_court_stats(box, minutes, history, plays, possessions, scoring):
@@ -3054,6 +3237,9 @@ def run_sportsdataverse_season(args):
     checkpoints.mkdir(parents=True, exist_ok=True)
     script_digest = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     table_names = ("player_box_scores", "team_box_scores", "team_game_stats")
+    crest_roster = sorted(args.crest_d1_names) if args.export_lineup_possessions else None
+    if args.export_lineup_possessions:
+        table_names += ("lineup_possessions",)
     compiled = {name: [] for name in table_names}
     results = []
     contests = season_plays.partition_by("contest_id")
@@ -3068,7 +3254,7 @@ def run_sportsdataverse_season(args):
                 raise ValueError("Missing or invalid NCAA contest ID")
             plays = contest.to_dicts()
             digest = hashlib.sha256(
-                json.dumps([script_digest, args.league, plays], ensure_ascii=False, default=str).encode("utf-8")
+                json.dumps([script_digest, args.league, crest_roster, plays], ensure_ascii=False, default=str).encode("utf-8")
             ).hexdigest()
             checkpoint = checkpoints / f"{contest_id}.json"
             cached = json.loads(checkpoint.read_text(encoding="utf-8")) if checkpoint.is_file() else {}
@@ -3109,6 +3295,9 @@ def run_sportsdataverse_season(args):
         if name != "contest_status":
             keys = ["league", "season", "contest_id", "game_date"]
             frame = frame.reindex(columns=keys + [col for col in frame.columns if col not in keys])
+        if name == "lineup_possessions":
+            write_lineup_possessions(frame, root / "lineup_possessions.parquet")
+            continue
         frame.to_csv(temporary, index=False, encoding="utf-8-sig")
         temporary.replace(path)
 
