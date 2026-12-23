@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6636461,1st Half,16,18:39:00,Eastern Ill.,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, turnover badpass",3-2,player_event,1,1119.0,turnover,player,bad_pass
+6636461,1st Half,33,16:15:00,Eastern Ill.,Illinois,Illinois,Zavier Zens,"Zavier Zens, turnover badpass",5-8,player_event,1,975.0,turnover,player,bad_pass
+6636461,1st Half,53,15:09:00,Eastern Ill.,Illinois,Eastern Ill.,Gavin Welch,"Gavin Welch, turnover badpass",9-14,player_event,1,909.0,turnover,player,bad_pass
+6636461,1st Half,119,11:14:00,Eastern Ill.,Illinois,Eastern Ill.,Jaden Miller,"Jaden Miller, turnover badpass",10-25,player_event,1,674.0,turnover,player,bad_pass
+6636461,1st Half,130,09:53:00,Eastern Ill.,Illinois,Eastern Ill.,Jaden Miller,"Jaden Miller, turnover badpass",10-30,player_event,1,593.0,turnover,player,bad_pass
+6636461,1st Half,174,07:23:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, turnover travel",12-40,player_event,1,443.0,turnover,player,travel
+6636461,1st Half,177,06:34:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, turnover lostball",12-43,player_event,1,394.0,turnover,player,lost_ball
+6636461,1st Half,219,03:45:00,Eastern Ill.,Illinois,Eastern Ill.,Team,"Team, turnover shotclock team;",14-50,player_event,1,225.0,turnover,team,other
+6636461,1st Half,232,01:54:00,Eastern Ill.,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, turnover lostball",14-58,player_event,1,114.0,turnover,player,lost_ball
+6636461,2nd Half,9,19:28:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, turnover lostball",18-68,player_event,2,1168.0,turnover,player,lost_ball
+6636461,2nd Half,40,16:09:00,Eastern Ill.,Illinois,Eastern Ill.,Gavin Welch,"Gavin Welch, turnover badpass",22-81,player_event,2,969.0,turnover,player,bad_pass
+6636461,2nd Half,80,13:49:00,Eastern Ill.,Illinois,Illinois,Landon Davis,"Landon Davis, turnover lostball",27-83,player_event,2,829.0,turnover,player,lost_ball
+6636461,2nd Half,124,09:57:00,Eastern Ill.,Illinois,Eastern Ill.,Tanner Vogel,"Tanner Vogel, turnover lostball",32-91,player_event,2,597.0,turnover,player,lost_ball
+6636461,2nd Half,130,09:18:00,Eastern Ill.,Illinois,Eastern Ill.,Team,"Team, turnover shotclock team;",32-94,player_event,2,558.0,turnover,team,other
+6636461,2nd Half,140,08:50:00,Eastern Ill.,Illinois,Eastern Ill.,Jayden Wright,"Jayden Wright, turnover lostball",32-96,player_event,2,530.0,turnover,player,lost_ball
+6636461,2nd Half,170,05:48:00,Eastern Ill.,Illinois,Eastern Ill.,Gavin Welch,"Gavin Welch, turnover badpass",40-103,player_event,2,348.0,turnover,player,bad_pass
+6636461,2nd Half,177,05:30:00,Eastern Ill.,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, turnover badpass",40-103,player_event,2,330.0,turnover,player,bad_pass
+6636461,2nd Half,223,01:46:00,Eastern Ill.,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, turnover badpass",49-107,player_event,2,106.0,turnover,player,bad_pass

@@ -1,0 +1,46 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6624363,1st Half,24,17:46:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, freethrow 2of2   made",7-4,player_event,1,1066.0,free_throw,2,2,made,False,False,False
+6624363,1st Half,25,17:46:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, freethrow 1of2   missed",6-4,player_event,1,1066.0,free_throw,1,2,missed,False,False,False
+6624363,1st Half,60,14:51:00,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 1of2 fastbreak;fromturnover;  made",12-6,player_event,1,891.0,free_throw,1,2,made,True,False,True
+6624363,1st Half,62,14:51:00,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 2of2 fastbreak;fromturnover;  made",13-6,player_event,1,891.0,free_throw,2,2,made,True,False,True
+6624363,1st Half,121,10:56:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, freethrow 2of2 2ndchance;fromturnover;  made",15-13,player_event,1,656.0,free_throw,2,2,made,False,True,True
+6624363,1st Half,122,10:56:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, freethrow 1of2 2ndchance;fromturnover;  made",15-12,player_event,1,656.0,free_throw,1,2,made,False,True,True
+6624363,1st Half,149,09:01:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, freethrow 1of2   missed",15-18,player_event,1,541.0,free_throw,1,2,missed,False,False,False
+6624363,1st Half,152,09:01:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, freethrow 2of2   made",16-18,player_event,1,541.0,free_throw,2,2,made,False,False,False
+6624363,1st Half,157,08:53:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, freethrow 1of1   made",16-21,player_event,1,533.0,free_throw,1,1,made,False,False,False
+6624363,1st Half,181,07:21:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 1of2   made",17-25,player_event,1,441.0,free_throw,1,2,made,False,False,False
+6624363,1st Half,183,07:21:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 2of2   made",18-25,player_event,1,441.0,free_throw,2,2,made,False,False,False
+6624363,1st Half,200,05:42:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, freethrow 1of1   made",18-32,player_event,1,342.0,free_throw,1,1,made,False,False,False
+6624363,1st Half,218,04:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, freethrow 1of1 2ndchance;  missed",23-34,player_event,1,252.0,free_throw,1,1,missed,False,True,False
+6624363,1st Half,233,03:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, freethrow 2of2 fastbreak;  made",23-38,player_event,1,204.0,free_throw,2,2,made,True,False,False
+6624363,1st Half,239,03:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, freethrow 1of2 fastbreak;  made",23-37,player_event,1,204.0,free_throw,1,2,made,True,False,False
+6624363,1st Half,243,02:54:00,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 1of2   made",24-40,player_event,1,174.0,free_throw,1,2,made,False,False,False
+6624363,1st Half,246,02:54:00,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 2of2   made",25-40,player_event,1,174.0,free_throw,2,2,made,False,False,False
+6624363,1st Half,271,00:55:60,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, freethrow 1of2 fastbreak;fromturnover;  made",33-43,player_event,1,55.6,free_throw,1,2,made,True,False,True
+6624363,1st Half,272,00:55:60,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, freethrow 2of2 fastbreak;fromturnover;  made",33-44,player_event,1,55.6,free_throw,2,2,made,True,False,True
+6624363,1st Half,282,00:49:70,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 2of2 fastbreak;  made",35-44,player_event,1,49.7,free_throw,2,2,made,True,False,False
+6624363,1st Half,284,00:49:70,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 1of2 fastbreak;  made",34-44,player_event,1,49.7,free_throw,1,2,made,True,False,False
+6624363,2nd Half,19,18:54:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 1of2   made",38-46,player_event,2,1134.0,free_throw,1,2,made,False,False,False
+6624363,2nd Half,20,18:54:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 2of2   made",39-46,player_event,2,1134.0,free_throw,2,2,made,False,False,False
+6624363,2nd Half,53,16:35:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 1of2   made",44-52,player_event,2,995.0,free_throw,1,2,made,False,False,False
+6624363,2nd Half,55,16:35:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 2of2   made",45-52,player_event,2,995.0,free_throw,2,2,made,False,False,False
+6624363,2nd Half,77,15:25:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, freethrow 1of2 2ndchance;  made",46-57,player_event,2,925.0,free_throw,1,2,made,False,True,False
+6624363,2nd Half,78,15:25:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, freethrow 2of2 2ndchance;  made",47-57,player_event,2,925.0,free_throw,2,2,made,False,True,False
+6624363,2nd Half,83,14:43:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, freethrow 1of2   missed",47-57,player_event,2,883.0,free_throw,1,2,missed,False,False,False
+6624363,2nd Half,84,14:43:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, freethrow 2of2   made",48-57,player_event,2,883.0,free_throw,2,2,made,False,False,False
+6624363,2nd Half,96,13:40:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 2of2   made",52-60,player_event,2,820.0,free_throw,2,2,made,False,False,False
+6624363,2nd Half,97,13:40:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 1of2   made",51-60,player_event,2,820.0,free_throw,1,2,made,False,False,False
+6624363,2nd Half,134,10:38:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, freethrow 2of2   missed",56-68,player_event,2,638.0,free_throw,2,2,missed,False,False,False
+6624363,2nd Half,139,10:38:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, freethrow 1of2   missed",56-68,player_event,2,638.0,free_throw,1,2,missed,False,False,False
+6624363,2nd Half,145,09:45:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, freethrow 2of2   missed",58-69,player_event,2,585.0,free_throw,2,2,missed,False,False,False
+6624363,2nd Half,150,09:45:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, freethrow 1of2   made",58-69,player_event,2,585.0,free_throw,1,2,made,False,False,False
+6624363,2nd Half,166,08:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, freethrow 2of2 2ndchance;  made",60-74,player_event,2,534.0,free_throw,2,2,made,False,True,False
+6624363,2nd Half,169,08:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, freethrow 1of2 2ndchance;  made",59-74,player_event,2,534.0,free_throw,1,2,made,False,True,False
+6624363,2nd Half,183,07:28:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, freethrow 2of2 fastbreak;  made",62-82,player_event,2,448.0,free_throw,2,2,made,True,False,False
+6624363,2nd Half,184,07:28:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, freethrow 1of2 fastbreak;  made",62-81,player_event,2,448.0,free_throw,1,2,made,True,False,False
+6624363,2nd Half,217,04:05:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, freethrow 2of2   missed",65-90,player_event,2,245.0,free_throw,2,2,missed,False,False,False
+6624363,2nd Half,221,04:05:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, freethrow 1of2   made",65-90,player_event,2,245.0,free_throw,1,2,made,False,False,False
+6624363,2nd Half,247,03:06:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, freethrow 2of2 2ndchance;  made",67-93,player_event,2,186.0,free_throw,2,2,made,False,True,False
+6624363,2nd Half,248,03:06:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, freethrow 1of2 2ndchance;  made",66-93,player_event,2,186.0,free_throw,1,2,made,False,True,False
+6624363,2nd Half,255,02:13:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, freethrow 1of2 fastbreak;  made",68-95,player_event,2,133.0,free_throw,1,2,made,True,False,False
+6624363,2nd Half,258,02:12:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, freethrow 2of2 fastbreak;  made",69-95,player_event,2,132.0,free_throw,2,2,made,True,False,False

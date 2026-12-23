@@ -1,0 +1,51 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6624357,1st Half,14,18:05:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, foul personal shooting;2freethrow;",2-0,player_event,1,1085.0,foul_committed,shooting
+6624357,1st Half,17,18:05:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, foulon",2-0,player_event,1,1085.0,foul_drawn,
+6624357,1st Half,21,18:04:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, foul personal shooting;2freethrow;",3-0,player_event,1,1084.0,foul_committed,shooting
+6624357,1st Half,24,18:04:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, foulon",3-0,player_event,1,1084.0,foul_drawn,
+6624357,1st Half,32,16:53:00,Merrimack,App State,Merrimack,Denver Anglin,"Denver Anglin, foulon",8-0,player_event,1,1013.0,foul_drawn,
+6624357,1st Half,33,16:53:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, foul personal shooting;2freethrow;",8-0,player_event,1,1013.0,foul_committed,shooting
+6624357,1st Half,107,09:38:00,Merrimack,App State,App State,Andrin Njock,"Andrin Njock, foul personal shooting;2freethrow;",23-7,player_event,1,578.0,foul_committed,shooting
+6624357,1st Half,108,09:38:00,Merrimack,App State,Merrimack,John Skoric,"John Skoric, foulon",23-7,player_event,1,578.0,foul_drawn,
+6624357,1st Half,137,08:15:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, foulon",28-7,player_event,1,495.0,foul_drawn,
+6624357,1st Half,138,08:15:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, foul personal",28-7,player_event,1,495.0,foul_committed,personal
+6624357,1st Half,148,07:03:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., foul personal shooting;2freethrow;",28-12,player_event,1,423.0,foul_committed,shooting
+6624357,1st Half,149,07:03:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, foulon",28-12,player_event,1,423.0,foul_drawn,
+6624357,1st Half,162,05:56:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, foulon",32-14,player_event,1,356.0,foul_drawn,
+6624357,1st Half,163,05:56:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, foul personal",32-14,player_event,1,356.0,foul_committed,personal
+6624357,1st Half,168,05:47:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, foul personal",32-14,player_event,1,347.0,foul_committed,personal
+6624357,1st Half,170,05:47:00,Merrimack,App State,Merrimack,Dylan Veillette,"Dylan Veillette, foulon",32-14,player_event,1,347.0,foul_drawn,
+6624357,1st Half,178,05:27:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., foulon",32-14,player_event,1,327.0,foul_drawn,
+6624357,1st Half,179,05:27:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, foul personal shooting;2freethrow;",32-14,player_event,1,327.0,foul_committed,shooting
+6624357,1st Half,187,04:35:00,Merrimack,App State,Merrimack,Clen David Jacob Moore,"Clen David Jacob Moore, foul personal shooting;2freethrow;",32-19,player_event,1,275.0,foul_committed,shooting
+6624357,1st Half,188,04:35:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, foulon",32-19,player_event,1,275.0,foul_drawn,
+6624357,1st Half,205,03:29:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, foulon",33-19,player_event,1,209.0,foul_drawn,
+6624357,1st Half,210,03:29:00,Merrimack,App State,Merrimack,Denver Anglin,"Denver Anglin, foul personal",33-19,player_event,1,209.0,foul_committed,personal
+6624357,1st Half,215,02:16:00,Merrimack,App State,App State,Ben Kopetzki,"Ben Kopetzki, foulon",37-19,player_event,1,136.0,foul_drawn,
+6624357,1st Half,224,02:16:00,Merrimack,App State,Merrimack,Ayden Johnson,"Ayden Johnson, foul personal shooting;1freethrow;",37-19,player_event,1,136.0,foul_committed,shooting
+6624357,1st Half,227,01:55:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, foulon",38-19,player_event,1,115.0,foul_drawn,
+6624357,1st Half,228,01:55:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, foul personal shooting;2freethrow;",38-19,player_event,1,115.0,foul_committed,shooting
+6624357,1st Half,234,00:51:40,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, foulon",41-21,player_event,1,51.4,foul_drawn,
+6624357,1st Half,237,00:51:40,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., foul personal shooting;2freethrow;",41-21,player_event,1,51.4,foul_committed,shooting
+6624357,2nd Half,21,17:38:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, foul personal",45-28,player_event,2,1058.0,foul_committed,personal
+6624357,2nd Half,22,17:38:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, foulon",45-28,player_event,2,1058.0,foul_drawn,
+6624357,2nd Half,38,15:51:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, foulon",49-30,player_event,2,951.0,foul_drawn,
+6624357,2nd Half,39,15:51:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, foul personal shooting;2freethrow;",49-30,player_event,2,951.0,foul_committed,shooting
+6624357,2nd Half,54,14:43:00,Merrimack,App State,Merrimack,Dylan Veillette,"Dylan Veillette, foul personal shooting;2freethrow;",51-32,player_event,2,883.0,foul_committed,shooting
+6624357,2nd Half,55,14:43:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, foulon",51-32,player_event,2,883.0,foul_drawn,
+6624357,2nd Half,85,12:39:00,Merrimack,App State,Merrimack,Jeremiah Anderson,"Jeremiah Anderson, foul personal shooting;3freethrow;",55-32,player_event,2,759.0,foul_committed,shooting
+6624357,2nd Half,86,12:39:00,Merrimack,App State,App State,Hermann Koffi,"Hermann Koffi, foulon",55-32,player_event,2,759.0,foul_drawn,
+6624357,2nd Half,105,10:37:00,Merrimack,App State,App State,Jaylen Colon,"Jaylen Colon, foul personal shooting;2freethrow;",55-34,player_event,2,637.0,foul_committed,shooting
+6624357,2nd Half,106,10:37:00,Merrimack,App State,Merrimack,Ayden Johnson,"Ayden Johnson, foulon",55-34,player_event,2,637.0,foul_drawn,
+6624357,2nd Half,117,10:32:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, foul personal",55-34,player_event,2,632.0,foul_committed,personal
+6624357,2nd Half,118,10:32:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, foulon",55-34,player_event,2,632.0,foul_drawn,
+6624357,2nd Half,149,07:07:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, foul personal",58-39,player_event,2,427.0,foul_committed,personal
+6624357,2nd Half,150,07:07:00,Merrimack,App State,Merrimack,Jeremiah Anderson,"Jeremiah Anderson, foulon",58-39,player_event,2,427.0,foul_drawn,
+6624357,2nd Half,159,07:00:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, foul personal shooting;2freethrow;",58-39,player_event,2,420.0,foul_committed,shooting
+6624357,2nd Half,161,07:00:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, foulon",58-39,player_event,2,420.0,foul_drawn,
+6624357,2nd Half,189,03:15:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, foul personal shooting;2freethrow;",59-43,player_event,2,195.0,foul_committed,shooting
+6624357,2nd Half,192,03:15:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, foulon",59-43,player_event,2,195.0,foul_drawn,
+6624357,2nd Half,203,01:13:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, foul personal",61-46,player_event,2,73.0,foul_committed,personal
+6624357,2nd Half,208,01:13:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, foulon",61-46,player_event,2,73.0,foul_drawn,
+6624357,2nd Half,211,00:52:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, foul personal",61-46,player_event,2,52.0,foul_committed,personal
+6624357,2nd Half,212,00:52:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, foulon",61-46,player_event,2,52.0,foul_drawn,

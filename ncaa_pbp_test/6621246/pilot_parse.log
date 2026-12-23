@@ -1,0 +1,37 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6621246\6621246_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+    team  points  est_possessions  off_eff  def_eff
+Michigan      84             73.5    114.3     95.4
+ Oakland      68             71.2     95.4    114.3
+
+TEAM MINUTES VALIDATION
+    team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Michigan        12000.0       10             12000            0.0          200.0       PASS
+ Oakland        12000.0       14             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 06:10:00 (55-71)
+Sustained analytically final: 2nd Half 05:20:00 (58-72)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 06:10:00 (55-71) — Roddy Gayle Jr., 2pt jumpshot pointsinthepaint;  made
+Left analytically final: 2nd Half 05:44:00 (58-71) — Belal El Shakery, 2pt layup 2ndchance;pointsinthepaint;  made
+Entered analytically final: 2nd Half 05:20:00 (58-72) — J.P. Estrella, steal
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+    team  points est_possessions  off_eff  def_eff
+Michigan      72          63.550    113.3     92.5
+ Oakland      55          59.450     92.5    113.3
+Game ID: 6621246
+Total records: 618
+Periods found: 2

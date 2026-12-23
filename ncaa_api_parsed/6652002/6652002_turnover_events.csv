@@ -1,0 +1,32 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652002,1st Half,2,19:44,Mt. Marty,South Dakota,South Dakota,Josiah Dotzler,"Josiah Dotzler, turnover out of bounds",0-0,player_event,2,Josiah Dotzler turnover (out of bounds),1,1184.0,turnover,player,other
+6652002,1st Half,4,19:17,Mt. Marty,South Dakota,Mt. Marty,Matt Eng,"Matt Eng, turnover badpass",0-0,player_event,4,Matt Eng turnover (bad pass),1,1157.0,turnover,player,bad_pass
+6652002,1st Half,9,18:27,Mt. Marty,South Dakota,South Dakota,Cade Kelderman,"Cade Kelderman, turnover badpass",0-2,player_event,9,Cade Kelderman turnover (bad pass),1,1107.0,turnover,player,bad_pass
+6652002,1st Half,17,18:00,Mt. Marty,South Dakota,Mt. Marty,Sawyer Schultz,"Sawyer Schultz, turnover badpass",2-3,player_event,16,Sawyer Schultz turnover (bad pass),1,1080.0,turnover,player,bad_pass
+6652002,1st Half,18,17:57,Mt. Marty,South Dakota,South Dakota,Jahni Summers,"Jahni Summers, turnover badpass",2-3,player_event,17,Jahni Summers turnover (bad pass),1,1077.0,turnover,player,bad_pass
+6652002,1st Half,38,16:28,Mt. Marty,South Dakota,Mt. Marty,Mande Wanlemvo,"Mande Wanlemvo, turnover traveling",6-6,player_event,36,Mande Wanlemvo turnover (traveling),1,988.0,turnover,player,travel
+6652002,1st Half,50,15:41,Mt. Marty,South Dakota,Mt. Marty,Mac Ryken,"Mac Ryken, turnover badpass",6-8,player_event,46,Mac Ryken turnover (bad pass),1,941.0,turnover,player,bad_pass
+6652002,1st Half,74,13:54,Mt. Marty,South Dakota,South Dakota,Kajus Kublickas,"Kajus Kublickas, turnover badpass",8-12,player_event,69,Kajus Kublickas turnover (bad pass),1,834.0,turnover,player,bad_pass
+6652002,1st Half,112,11:52,Mt. Marty,South Dakota,South Dakota,Stef van Bussel,"Stef van Bussel, turnover offensive",12-19,player_event,104,Stef van Bussel turnover (offensive foul),1,712.0,turnover,player,offensive
+6652002,1st Half,114,11:46,Mt. Marty,South Dakota,Mt. Marty,Matt Eng,"Matt Eng, turnover badpass",12-19,player_event,106,Matt Eng turnover (bad pass),1,706.0,turnover,player,bad_pass
+6652002,1st Half,115,11:33,Mt. Marty,South Dakota,South Dakota,Josiah Dotzler,"Josiah Dotzler, turnover badpass",12-19,player_event,107,Josiah Dotzler turnover (bad pass),1,693.0,turnover,player,bad_pass
+6652002,1st Half,162,08:05,Mt. Marty,South Dakota,South Dakota,Vince Buzelis,"Vince Buzelis, turnover lostball",21-24,player_event,153,Vince Buzelis turnover (lost ball),1,485.0,turnover,player,lost_ball
+6652002,1st Half,173,07:04,Mt. Marty,South Dakota,Mt. Marty,Sawyer Schultz,"Sawyer Schultz, turnover badpass",23-28,player_event,163,Sawyer Schultz turnover (bad pass),1,424.0,turnover,player,bad_pass
+6652002,1st Half,221,03:11,Mt. Marty,South Dakota,Mt. Marty,Mac Ryken,"Mac Ryken, turnover badpass",27-38,player_event,212,Mac Ryken turnover (bad pass),1,191.0,turnover,player,bad_pass
+6652002,2nd Half,15,18:48,Mt. Marty,South Dakota,Mt. Marty,Jackson Edman,"Jackson Edman, turnover badpass",29-47,player_event,15,Jackson Edman turnover (bad pass),2,1128.0,turnover,player,bad_pass
+6652002,2nd Half,24,18:09,Mt. Marty,South Dakota,Mt. Marty,Matt Eng,"Matt Eng, turnover lostball",29-52,player_event,23,Matt Eng turnover (lost ball),2,1089.0,turnover,player,lost_ball
+6652002,2nd Half,33,17:44,Mt. Marty,South Dakota,Mt. Marty,Jackson Edman,"Jackson Edman, turnover lostball",29-54,player_event,32,Jackson Edman turnover (lost ball),2,1064.0,turnover,player,lost_ball
+6652002,2nd Half,34,17:35,Mt. Marty,South Dakota,South Dakota,Jahni Summers,"Jahni Summers, turnover badpass",29-54,player_event,33,Jahni Summers turnover (bad pass),2,1055.0,turnover,player,bad_pass
+6652002,2nd Half,41,16:54,Mt. Marty,South Dakota,Mt. Marty,Sutton Arend,"Sutton Arend, turnover lostball",32-56,player_event,40,Sutton Arend turnover (lost ball),2,1014.0,turnover,player,lost_ball
+6652002,2nd Half,48,16:24,Mt. Marty,South Dakota,Mt. Marty,Sawyer Schultz,"Sawyer Schultz, turnover lostball",32-58,player_event,49,Sawyer Schultz turnover (lost ball),2,984.0,turnover,player,lost_ball
+6652002,2nd Half,66,15:28,Mt. Marty,South Dakota,South Dakota,Kajus Kublickas,"Kajus Kublickas, turnover traveling",34-61,player_event,65,Kajus Kublickas turnover (traveling),2,928.0,turnover,player,travel
+6652002,2nd Half,86,13:22,Mt. Marty,South Dakota,South Dakota,Vince Buzelis,"Vince Buzelis, turnover traveling",39-66,player_event,86,Vince Buzelis turnover (traveling),2,802.0,turnover,player,travel
+6652002,2nd Half,89,13:17,Mt. Marty,South Dakota,Mt. Marty,Mac Ryken,"Mac Ryken, turnover badpass",39-66,player_event,89,Mac Ryken turnover (bad pass),2,797.0,turnover,player,bad_pass
+6652002,2nd Half,109,12:05,Mt. Marty,South Dakota,South Dakota,Jake Brack,"Jake Brack, turnover lostball",41-71,player_event,108,Jake Brack turnover (lost ball),2,725.0,turnover,player,lost_ball
+6652002,2nd Half,143,10:06,Mt. Marty,South Dakota,South Dakota,Josh Townley-Thomas,"Josh Townley-Thomas, turnover out of bounds",45-73,player_event,140,Josh Townley-Thomas turnover (out of bounds),2,606.0,turnover,player,other
+6652002,2nd Half,144,09:49,Mt. Marty,South Dakota,Mt. Marty,Ali Celik,"Ali Celik, turnover lostball",45-73,player_event,141,Ali Celik turnover (lost ball),2,589.0,turnover,player,lost_ball
+6652002,2nd Half,153,08:48,Mt. Marty,South Dakota,Mt. Marty,Ali Celik,"Ali Celik, turnover lostball",45-78,player_event,150,Ali Celik turnover (lost ball),2,528.0,turnover,player,lost_ball
+6652002,2nd Half,156,08:26,Mt. Marty,South Dakota,South Dakota,Iliam Fevry,"Iliam Fevry, turnover badpass",45-78,player_event,152,Iliam Fevry turnover (bad pass),2,506.0,turnover,player,bad_pass
+6652002,2nd Half,164,07:57,Mt. Marty,South Dakota,Mt. Marty,Mande Wanlemvo,"Mande Wanlemvo, turnover badpass",47-80,player_event,159,Mande Wanlemvo turnover (bad pass),2,477.0,turnover,player,bad_pass
+6652002,2nd Half,191,05:41,Mt. Marty,South Dakota,Mt. Marty,Dayler Segrist,"Dayler Segrist, turnover badpass",53-84,player_event,185,Dayler Segrist turnover (bad pass),2,341.0,turnover,player,bad_pass
+6652002,2nd Half,234,01:22,Mt. Marty,South Dakota,Mt. Marty,Dayler Segrist,"Dayler Segrist, turnover lostball",57-93,player_event,232,Dayler Segrist turnover (lost ball),2,82.0,turnover,player,lost_ball

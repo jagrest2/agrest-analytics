@@ -1,0 +1,35 @@
+Downloading NCAA game 6630685 from https://stats.ncaa.org/contests/6630685/play_by_play
+'1st Half'
+'2nd Half'
+Raw HTML saved to C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6630685\6630685_raw.html
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points  est_possessions  off_eff  def_eff
+Notre Dame      74             70.9    104.4    102.1
+ Villanova      72             70.5    102.1    104.4
+
+TEAM MINUTES VALIDATION
+      team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Notre Dame        12000.0       11             12000            0.0          200.0       PASS
+ Villanova        12000.0        8             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+Analytically final: no qualifying play
+
+ANALYTICALLY FINAL TRANSITIONS
+No changes in status.
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points est_possessions  off_eff  def_eff
+Notre Dame      74          70.875    104.4    102.1
+ Villanova      72          70.550    102.1    104.4
+Game ID: 6630685
+Total records: 598
+Periods found: 2

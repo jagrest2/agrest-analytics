@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654090,1st Half,11,18:32,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, turnover offensive",2-2,player_event,11,Rickey Bradley turnover (offensive foul),1,1112.0,turnover,player,offensive
+6654090,1st Half,38,16:46,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, turnover out of bounds",7-5,player_event,37,TJ Johnson turnover (out of bounds),1,1006.0,turnover,player,other
+6654090,1st Half,41,16:38,VMI,UTSA,UTSA,JJ Kelly,"JJ Kelly, turnover lostball",7-5,player_event,41,JJ Kelly turnover (lost ball),1,998.0,turnover,player,lost_ball
+6654090,1st Half,43,16:19,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, turnover badpass",7-5,player_event,43,Alexander Daushvili turnover (bad pass),1,979.0,turnover,player,bad_pass
+6654090,1st Half,65,14:57,VMI,UTSA,UTSA,Isaiah Coleman,"Isaiah Coleman, turnover badpass",9-7,player_event,64,Isaiah Coleman turnover (bad pass),1,897.0,turnover,player,bad_pass
+6654090,1st Half,119,10:09,VMI,UTSA,UTSA,Josiah LeGree,"Josiah LeGree, turnover badpass",17-16,player_event,123,Josiah LeGree turnover (bad pass),1,609.0,turnover,player,bad_pass
+6654090,1st Half,135,08:15,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, turnover badpass",23-21,player_event,139,Rokas Zilys turnover (bad pass),1,495.0,turnover,player,bad_pass
+6654090,1st Half,146,07:07,VMI,UTSA,VMI,Zion Vaamonde,"Zion Vaamonde, turnover lostball",23-23,player_event,152,Zion Vaamonde turnover (lost ball),1,427.0,turnover,player,lost_ball
+6654090,1st Half,148,07:01,VMI,UTSA,UTSA,Demari Williams,"Demari Williams, turnover lostball",23-23,player_event,154,Demari Williams turnover (lost ball),1,421.0,turnover,player,lost_ball
+6654090,1st Half,220,00:54,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, turnover offensive",34-29,player_event,236,TJ Johnson turnover (offensive foul),1,54.0,turnover,player,offensive
+6654090,2nd Half,15,19:52,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, turnover badpass",35-31,player_event,15,Rickey Bradley turnover (bad pass),2,1192.0,turnover,player,bad_pass
+6654090,2nd Half,17,19:41,VMI,UTSA,UTSA,Isaiah Watts,"Isaiah Watts, turnover badpass",35-31,player_event,17,Isaiah Watts turnover (bad pass),2,1181.0,turnover,player,bad_pass
+6654090,2nd Half,40,17:56,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, turnover lostball",37-32,player_event,40,Alexander Daushvili turnover (lost ball),2,1076.0,turnover,player,lost_ball
+6654090,2nd Half,42,17:50,VMI,UTSA,UTSA,JJ Kelly,"JJ Kelly, turnover lostball",37-32,player_event,42,JJ Kelly turnover (lost ball),2,1070.0,turnover,player,lost_ball
+6654090,2nd Half,46,17:01,VMI,UTSA,UTSA,Roadrunners,"Roadrunners, turnover shot clock violation",37-32,player_event,47,Roadrunners turnover (shot clock violation),2,1021.0,turnover,player,other
+6654090,2nd Half,55,16:30,VMI,UTSA,VMI,Keydets,"Keydets, turnover shot clock violation",37-32,player_event,56,Keydets turnover (shot clock violation),2,990.0,turnover,player,other
+6654090,2nd Half,56,16:20,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, turnover lostball",37-32,player_event,57,KJ Tenner turnover (lost ball),2,980.0,turnover,player,lost_ball
+6654090,2nd Half,63,15:41,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, turnover lostball",39-34,player_event,65,Trap Johnson turnover (lost ball),2,941.0,turnover,player,lost_ball
+6654090,2nd Half,74,14:56,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, turnover offensive",39-34,player_event,76,Trap Johnson turnover (offensive foul),2,896.0,turnover,player,offensive
+6654090,2nd Half,82,14:30,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, turnover badpass",39-34,player_event,84,Rokas Zilys turnover (bad pass),2,870.0,turnover,player,bad_pass
+6654090,2nd Half,85,14:01,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, turnover badpass",39-36,player_event,87,Joao Panzo turnover (bad pass),2,841.0,turnover,player,bad_pass
+6654090,2nd Half,87,13:37,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, turnover offensive",39-38,player_event,89,Joao Panzo turnover (offensive foul),2,817.0,turnover,player,offensive
+6654090,2nd Half,95,12:39,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, turnover badpass",41-41,player_event,98,Alexander Daushvili turnover (bad pass),2,759.0,turnover,player,bad_pass
+6654090,2nd Half,127,10:09,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, turnover lostball",46-48,player_event,133,Rickey Bradley turnover (lost ball),2,609.0,turnover,player,lost_ball
+6654090,2nd Half,137,09:35,VMI,UTSA,VMI,Cal Liston,"Cal Liston, turnover badpass",46-50,player_event,143,Cal Liston turnover (bad pass),2,575.0,turnover,player,bad_pass
+6654090,2nd Half,177,06:18,VMI,UTSA,UTSA,Josiah LeGree,"Josiah LeGree, turnover out of bounds",54-57,player_event,186,Josiah LeGree turnover (out of bounds),2,378.0,turnover,player,other
+6654090,2nd Half,249,00:00,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, turnover badpass",68-70,player_event,266,Trap Johnson turnover (bad pass),2,0.0,turnover,player,bad_pass

@@ -1,0 +1,89 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653289,1st Half,2,19:44,Pittsburgh,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foul personal",0-0,player_event,2,Dasonte Bowen personal foul (Baye Ndongo draws the foul),1,1184.0,foul_committed,personal
+6653289,1st Half,3,19:44,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, foulon",0-0,player_event,2,Dasonte Bowen personal foul (Baye Ndongo draws the foul),1,1184.0,foul_drawn,
+6653289,1st Half,13,18:12,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, foul personal",6-2,player_event,12,Akir Souare personal foul (Ivan Juric draws the foul),1,1092.0,foul_committed,personal
+6653289,1st Half,14,18:12,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",6-2,player_event,12,Akir Souare personal foul (Ivan Juric draws the foul),1,1092.0,foul_drawn,
+6653289,1st Half,16,17:37,Pittsburgh,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, foul personal",6-4,player_event,14,Thomas Allard personal foul (Akir Souare draws the foul),1,1057.0,foul_committed,personal
+6653289,1st Half,17,17:37,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, foulon",6-4,player_event,14,Thomas Allard personal foul (Akir Souare draws the foul),1,1057.0,foul_drawn,
+6653289,1st Half,21,17:02,Pittsburgh,Penn St.,Pittsburgh,Naithan George,"Naithan George, foul shooting",8-4,player_event,19,Naithan George shooting foul (Ivan Juric draws the foul),1,1022.0,foul_committed,shooting
+6653289,1st Half,22,17:02,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",8-4,player_event,19,Naithan George shooting foul (Ivan Juric draws the foul),1,1022.0,foul_drawn,
+6653289,1st Half,27,16:25,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foul personal",10-6,player_event,25,Roko Prkačin personal foul (Akir Souare draws the foul),1,985.0,foul_committed,personal
+6653289,1st Half,28,16:25,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, foulon",10-6,player_event,25,Roko Prkačin personal foul (Akir Souare draws the foul),1,985.0,foul_drawn,
+6653289,1st Half,33,16:13,Pittsburgh,Penn St.,Penn St.,Brant Byers,"Brant Byers, foul personal",10-6,player_event,30,Brant Byers personal foul (Chase Foster draws the foul),1,973.0,foul_committed,personal
+6653289,1st Half,34,16:13,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, foulon",10-6,player_event,30,Brant Byers personal foul (Chase Foster draws the foul),1,973.0,foul_drawn,
+6653289,1st Half,44,15:40,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, foul shooting",12-8,player_event,41,Chase Foster shooting foul (Dasonte Bowen draws the foul),1,940.0,foul_committed,shooting
+6653289,1st Half,45,15:40,Pittsburgh,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foulon",12-8,player_event,41,Chase Foster shooting foul (Dasonte Bowen draws the foul),1,940.0,foul_drawn,
+6653289,1st Half,61,14:23,Pittsburgh,Penn St.,Penn St.,Tim Oboh,"Tim Oboh, foul personal",14-11,player_event,60,Tim Oboh personal foul (Baye Ndongo draws the foul),1,863.0,foul_committed,personal
+6653289,1st Half,62,14:23,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, foulon",14-11,player_event,60,Tim Oboh personal foul (Baye Ndongo draws the foul),1,863.0,foul_drawn,
+6653289,1st Half,73,13:57,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, foul personal",14-11,player_event,73,Chase Foster personal foul (Tim Oboh draws the foul),1,837.0,foul_committed,personal
+6653289,1st Half,74,13:57,Pittsburgh,Penn St.,Penn St.,Tim Oboh,"Tim Oboh, foulon",14-11,player_event,73,Chase Foster personal foul (Tim Oboh draws the foul),1,837.0,foul_drawn,
+6653289,1st Half,83,12:51,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foul shooting",14-13,player_event,83,Ivan Juric shooting foul (Armani Mighty draws the foul),1,771.0,foul_committed,shooting
+6653289,1st Half,84,12:51,Pittsburgh,Penn St.,Pittsburgh,Armani Mighty,"Armani Mighty, foulon",14-13,player_event,83,Ivan Juric shooting foul (Armani Mighty draws the foul),1,771.0,foul_drawn,
+6653289,1st Half,91,12:26,Pittsburgh,Penn St.,Pittsburgh,Armani Mighty,"Armani Mighty, foul shooting",15-13,player_event,90,Armani Mighty shooting foul (Roko Prkačin draws the foul),1,746.0,foul_committed,shooting
+6653289,1st Half,92,12:26,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foulon",15-13,player_event,90,Armani Mighty shooting foul (Roko Prkačin draws the foul),1,746.0,foul_drawn,
+6653289,1st Half,106,11:22,Pittsburgh,Penn St.,Pittsburgh,Jalil Bethea,"Jalil Bethea, foul personal",17-17,player_event,105,Jalil Bethea personal foul (François Wibaut draws the foul),1,682.0,foul_committed,personal
+6653289,1st Half,107,11:22,Pittsburgh,Penn St.,Penn St.,François Wibaut,"François Wibaut, foulon",17-17,player_event,105,Jalil Bethea personal foul (François Wibaut draws the foul),1,682.0,foul_drawn,
+6653289,1st Half,110,11:09,Pittsburgh,Penn St.,Penn St.,Jay Rodgers,"Jay Rodgers, foul shooting",17-18,player_event,108,Jay Rodgers shooting foul (Jalil Bethea draws the foul),1,669.0,foul_committed,shooting
+6653289,1st Half,111,11:09,Pittsburgh,Penn St.,Pittsburgh,Jalil Bethea,"Jalil Bethea, foulon",17-18,player_event,108,Jay Rodgers shooting foul (Jalil Bethea draws the foul),1,669.0,foul_drawn,
+6653289,1st Half,120,10:13,Pittsburgh,Penn St.,Pittsburgh,Naithan George,"Naithan George, foul shooting",19-18,player_event,119,Naithan George shooting foul (François Wibaut draws the foul),1,613.0,foul_committed,shooting
+6653289,1st Half,121,10:13,Pittsburgh,Penn St.,Penn St.,François Wibaut,"François Wibaut, foulon",19-18,player_event,119,Naithan George shooting foul (François Wibaut draws the foul),1,613.0,foul_drawn,
+6653289,1st Half,131,09:01,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, foul personal",21-21,player_event,129,Baye Ndongo personal foul (Josh Reed draws the foul),1,541.0,foul_committed,personal
+6653289,1st Half,132,09:01,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, foulon",21-21,player_event,129,Baye Ndongo personal foul (Josh Reed draws the foul),1,541.0,foul_drawn,
+6653289,1st Half,138,08:38,Pittsburgh,Penn St.,Pittsburgh,Naithan George,"Naithan George, foul personal",23-23,player_event,135,Naithan George personal foul (Roko Prkačin draws the foul),1,518.0,foul_committed,personal
+6653289,1st Half,139,08:38,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foulon",23-23,player_event,135,Naithan George personal foul (Roko Prkačin draws the foul),1,518.0,foul_drawn,
+6653289,1st Half,148,08:07,Pittsburgh,Penn St.,Pittsburgh,Macari Moore,"Macari Moore, foul personal",26-25,player_event,145,Macari Moore personal foul (François Wibaut draws the foul),1,487.0,foul_committed,personal
+6653289,1st Half,149,08:07,Pittsburgh,Penn St.,Penn St.,François Wibaut,"François Wibaut, foulon",26-25,player_event,145,Macari Moore personal foul (François Wibaut draws the foul),1,487.0,foul_drawn,
+6653289,1st Half,154,07:55,Pittsburgh,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, foul shooting",26-27,player_event,150,Thomas Allard shooting foul (Jonathan Powell draws the foul),1,475.0,foul_committed,shooting
+6653289,1st Half,155,07:55,Pittsburgh,Penn St.,Pittsburgh,Jonathan Powell,"Jonathan Powell, foulon",26-27,player_event,150,Thomas Allard shooting foul (Jonathan Powell draws the foul),1,475.0,foul_drawn,
+6653289,1st Half,171,07:18,Pittsburgh,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foul personal",27-27,player_event,168,Dasonte Bowen personal foul (Chase Foster draws the foul),1,438.0,foul_committed,personal
+6653289,1st Half,172,07:18,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, foulon",27-27,player_event,168,Dasonte Bowen personal foul (Chase Foster draws the foul),1,438.0,foul_drawn,
+6653289,1st Half,198,03:58,Pittsburgh,Penn St.,Penn St.,Tim Oboh,"Tim Oboh, foul shooting",30-35,player_event,198,Tim Oboh shooting foul (Baye Ndongo draws the foul),1,238.0,foul_committed,shooting
+6653289,1st Half,199,03:58,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, foulon",30-35,player_event,198,Tim Oboh shooting foul (Baye Ndongo draws the foul),1,238.0,foul_drawn,
+6653289,1st Half,227,01:56,Pittsburgh,Penn St.,Pittsburgh,Jalil Bethea,"Jalil Bethea, foul personal",37-37,player_event,228,Jalil Bethea personal foul (Josh Reed draws the foul),1,116.0,foul_committed,personal
+6653289,1st Half,228,01:56,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, foulon",37-37,player_event,228,Jalil Bethea personal foul (Josh Reed draws the foul),1,116.0,foul_drawn,
+6653289,1st Half,245,00:05,Pittsburgh,Penn St.,Penn St.,Brant Byers,"Brant Byers, foul personal",41-38,player_event,249,Brant Byers personal foul (Akir Souare draws the foul),1,5.0,foul_committed,personal
+6653289,1st Half,246,00:05,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, foulon",41-38,player_event,249,Brant Byers personal foul (Akir Souare draws the foul),1,5.0,foul_drawn,
+6653289,2nd Half,12,18:50,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, foul personal",45-41,player_event,12,Josh Reed personal foul (Jonathan Powell draws the foul),2,1130.0,foul_committed,personal
+6653289,2nd Half,13,18:50,Pittsburgh,Penn St.,Pittsburgh,Jonathan Powell,"Jonathan Powell, foulon",45-41,player_event,12,Josh Reed personal foul (Jonathan Powell draws the foul),2,1130.0,foul_drawn,
+6653289,2nd Half,20,18:09,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, foul personal",45-41,player_event,22,Akir Souare personal foul (Roko Prkačin draws the foul),2,1089.0,foul_committed,personal
+6653289,2nd Half,21,18:09,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foulon",45-41,player_event,22,Akir Souare personal foul (Roko Prkačin draws the foul),2,1089.0,foul_drawn,
+6653289,2nd Half,22,18:03,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, foul personal",45-41,player_event,23,Akir Souare personal foul (Ivan Juric draws the foul),2,1083.0,foul_committed,personal
+6653289,2nd Half,23,18:03,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",45-41,player_event,23,Akir Souare personal foul (Ivan Juric draws the foul),2,1083.0,foul_drawn,
+6653289,2nd Half,26,17:48,Pittsburgh,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, foul personal",45-41,player_event,26,Thomas Allard personal foul (Naithan George draws the foul),2,1068.0,foul_committed,personal
+6653289,2nd Half,27,17:48,Pittsburgh,Penn St.,Pittsburgh,Naithan George,"Naithan George, foulon",45-41,player_event,26,Thomas Allard personal foul (Naithan George draws the foul),2,1068.0,foul_drawn,
+6653289,2nd Half,41,17:05,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, foul shooting",48-43,player_event,42,Baye Ndongo shooting foul (Dasonte Bowen draws the foul),2,1025.0,foul_committed,shooting
+6653289,2nd Half,42,17:05,Pittsburgh,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foulon",48-43,player_event,42,Baye Ndongo shooting foul (Dasonte Bowen draws the foul),2,1025.0,foul_drawn,
+6653289,2nd Half,47,16:38,Pittsburgh,Penn St.,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, foul shooting",48-44,player_event,47,A'lahn Sumler shooting foul (Brant Byers draws the foul),2,998.0,foul_committed,shooting
+6653289,2nd Half,48,16:38,Pittsburgh,Penn St.,Penn St.,Brant Byers,"Brant Byers, foulon",48-44,player_event,47,A'lahn Sumler shooting foul (Brant Byers draws the foul),2,998.0,foul_drawn,
+6653289,2nd Half,51,16:19,Pittsburgh,Penn St.,Pittsburgh,Naithan George,"Naithan George, foul shooting",48-46,player_event,51,Naithan George shooting foul (François Wibaut draws the foul),2,979.0,foul_committed,shooting
+6653289,2nd Half,52,16:19,Pittsburgh,Penn St.,Penn St.,François Wibaut,"François Wibaut, foulon",48-46,player_event,51,Naithan George shooting foul (François Wibaut draws the foul),2,979.0,foul_drawn,
+6653289,2nd Half,73,14:10,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foul personal",53-49,player_event,73,Roko Prkačin personal foul (Jalil Bethea draws the foul),2,850.0,foul_committed,personal
+6653289,2nd Half,74,14:10,Pittsburgh,Penn St.,Pittsburgh,Jalil Bethea,"Jalil Bethea, foulon",53-49,player_event,73,Roko Prkačin personal foul (Jalil Bethea draws the foul),2,850.0,foul_drawn,
+6653289,2nd Half,79,13:48,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, foul shooting",53-49,player_event,79,Baye Ndongo shooting foul (Dasonte Bowen draws the foul),2,828.0,foul_committed,shooting
+6653289,2nd Half,80,13:48,Pittsburgh,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foulon",53-49,player_event,79,Baye Ndongo shooting foul (Dasonte Bowen draws the foul),2,828.0,foul_drawn,
+6653289,2nd Half,89,12:40,Pittsburgh,Penn St.,Penn St.,Brant Byers,"Brant Byers, foul personal",53-51,player_event,91,Brant Byers personal foul (Chase Foster draws the foul),2,760.0,foul_committed,personal
+6653289,2nd Half,90,12:40,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, foulon",53-51,player_event,91,Brant Byers personal foul (Chase Foster draws the foul),2,760.0,foul_drawn,
+6653289,2nd Half,97,12:34,Pittsburgh,Penn St.,Penn St.,Jay Rodgers,"Jay Rodgers, foul shooting",53-51,player_event,98,Jay Rodgers shooting foul (A'lahn Sumler draws the foul),2,754.0,foul_committed,shooting
+6653289,2nd Half,98,12:34,Pittsburgh,Penn St.,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, foulon",53-51,player_event,98,Jay Rodgers shooting foul (A'lahn Sumler draws the foul),2,754.0,foul_drawn,
+6653289,2nd Half,111,11:02,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, foul shooting",57-53,player_event,113,Baye Ndongo shooting foul (Ivan Juric draws the foul),2,662.0,foul_committed,shooting
+6653289,2nd Half,112,11:02,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",57-53,player_event,113,Baye Ndongo shooting foul (Ivan Juric draws the foul),2,662.0,foul_drawn,
+6653289,2nd Half,116,10:40,Pittsburgh,Penn St.,Penn St.,François Wibaut,"François Wibaut, foul shooting",59-55,player_event,117,François Wibaut shooting foul (Jalil Bethea draws the foul),2,640.0,foul_committed,shooting
+6653289,2nd Half,117,10:40,Pittsburgh,Penn St.,Pittsburgh,Jalil Bethea,"Jalil Bethea, foulon",59-55,player_event,117,François Wibaut shooting foul (Jalil Bethea draws the foul),2,640.0,foul_drawn,
+6653289,2nd Half,118,10:19,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, foul shooting",60-55,player_event,118,Akir Souare shooting foul (Ivan Juric draws the foul),2,619.0,foul_committed,shooting
+6653289,2nd Half,119,10:19,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",60-55,player_event,118,Akir Souare shooting foul (Ivan Juric draws the foul),2,619.0,foul_drawn,
+6653289,2nd Half,129,09:40,Pittsburgh,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foul shooting",62-56,player_event,130,Dasonte Bowen shooting foul (A'lahn Sumler draws the foul),2,580.0,foul_committed,shooting
+6653289,2nd Half,130,09:40,Pittsburgh,Penn St.,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, foulon",62-56,player_event,130,Dasonte Bowen shooting foul (A'lahn Sumler draws the foul),2,580.0,foul_drawn,
+6653289,2nd Half,137,09:11,Pittsburgh,Penn St.,Pittsburgh,Armani Mighty,"Armani Mighty, foul personal",63-56,player_event,139,Armani Mighty personal foul (Ivan Juric draws the foul),2,551.0,foul_committed,personal
+6653289,2nd Half,138,09:11,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",63-56,player_event,139,Armani Mighty personal foul (Ivan Juric draws the foul),2,551.0,foul_drawn,
+6653289,2nd Half,163,05:30,Pittsburgh,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, foul shooting",69-64,player_event,169,Thomas Allard shooting foul (Chase Foster draws the foul),2,330.0,foul_committed,shooting
+6653289,2nd Half,164,05:30,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, foulon",69-64,player_event,169,Thomas Allard shooting foul (Chase Foster draws the foul),2,330.0,foul_drawn,
+6653289,2nd Half,173,04:28,Pittsburgh,Penn St.,Pittsburgh,Armani Mighty,"Armani Mighty, foul personal",70-64,player_event,181,Armani Mighty personal foul (Ivan Juric draws the foul),2,268.0,foul_committed,personal
+6653289,2nd Half,174,04:28,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",70-64,player_event,181,Armani Mighty personal foul (Ivan Juric draws the foul),2,268.0,foul_drawn,
+6653289,2nd Half,196,02:23,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, foul personal",75-68,player_event,206,Chase Foster personal foul (Brant Byers draws the foul),2,143.0,foul_committed,personal
+6653289,2nd Half,197,02:23,Pittsburgh,Penn St.,Penn St.,Brant Byers,"Brant Byers, foulon",75-68,player_event,206,Chase Foster personal foul (Brant Byers draws the foul),2,143.0,foul_drawn,
+6653289,2nd Half,220,00:31,Pittsburgh,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foul personal",77-74,player_event,232,Dasonte Bowen personal foul (Naithan George draws the foul),2,31.0,foul_committed,personal
+6653289,2nd Half,221,00:31,Pittsburgh,Penn St.,Pittsburgh,Naithan George,"Naithan George, foulon",77-74,player_event,232,Dasonte Bowen personal foul (Naithan George draws the foul),2,31.0,foul_drawn,
+6653289,2nd Half,227,00:19,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, foul shooting",78-74,player_event,238,Baye Ndongo shooting foul (Dasonte Bowen draws the foul),2,19.0,foul_committed,shooting
+6653289,2nd Half,228,00:19,Pittsburgh,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foulon",78-74,player_event,238,Baye Ndongo shooting foul (Dasonte Bowen draws the foul),2,19.0,foul_drawn,
+6653289,2nd Half,233,00:13,Pittsburgh,Penn St.,Penn St.,François Wibaut,"François Wibaut, foul personal",78-76,player_event,243,François Wibaut personal foul (A'lahn Sumler draws the foul),2,13.0,foul_committed,personal
+6653289,2nd Half,234,00:13,Pittsburgh,Penn St.,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, foulon",78-76,player_event,243,François Wibaut personal foul (A'lahn Sumler draws the foul),2,13.0,foul_drawn,

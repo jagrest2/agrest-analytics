@@ -1,0 +1,32 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6656175,1st Half,25,18:02:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, turnover lostball",3-5,player_event,1,1082.0,turnover,player,lost_ball
+6656175,1st Half,39,16:24:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, turnover badpass",3-9,player_event,1,984.0,turnover,player,bad_pass
+6656175,1st Half,52,14:36:00,St. Francis (IL),UIC,St. Francis (IL),Nick Niego,"Nick Niego, turnover travel",6-16,player_event,1,876.0,turnover,player,travel
+6656175,1st Half,78,13:01:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, turnover badpass",6-18,player_event,1,781.0,turnover,player,bad_pass
+6656175,1st Half,109,11:09:00,St. Francis (IL),UIC,St. Francis (IL),JaMil Wilson,"JaMil Wilson, turnover lostball",9-22,player_event,1,669.0,turnover,player,lost_ball
+6656175,1st Half,123,09:50:00,St. Francis (IL),UIC,St. Francis (IL),Justen Morgan,"Justen Morgan, turnover badpass",9-24,player_event,1,590.0,turnover,player,bad_pass
+6656175,1st Half,135,09:13:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, turnover badpass",9-26,player_event,1,553.0,turnover,player,bad_pass
+6656175,1st Half,143,08:19:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, turnover offensive",11-28,player_event,1,499.0,turnover,player,offensive
+6656175,1st Half,150,08:04:00,St. Francis (IL),UIC,St. Francis (IL),Connor Casper,"Connor Casper, turnover lostball",11-28,player_event,1,484.0,turnover,player,lost_ball
+6656175,1st Half,175,06:33:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, turnover travel",15-32,player_event,1,393.0,turnover,player,travel
+6656175,1st Half,189,05:22:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, turnover badpass",20-34,player_event,1,322.0,turnover,player,bad_pass
+6656175,1st Half,194,04:37:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, turnover lostball",22-34,player_event,1,277.0,turnover,player,lost_ball
+6656175,1st Half,220,02:42:00,St. Francis (IL),UIC,St. Francis (IL),Prayoga Putra,"Prayoga Putra, turnover lostball",29-39,player_event,1,162.0,turnover,player,lost_ball
+6656175,1st Half,229,02:14:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, turnover outofbounds",29-41,player_event,1,134.0,turnover,player,other
+6656175,1st Half,263,00:04:50,St. Francis (IL),UIC,St. Francis (IL),Joe Niego,"Joe Niego, turnover badpass",31-49,player_event,1,4.5,turnover,player,bad_pass
+6656175,2nd Half,17,18:24:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, turnover badpass",34-55,player_event,2,1104.0,turnover,player,bad_pass
+6656175,2nd Half,36,17:31:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, turnover lostball",36-57,player_event,2,1051.0,turnover,player,lost_ball
+6656175,2nd Half,42,17:08:00,St. Francis (IL),UIC,St. Francis (IL),Connor Casper,"Connor Casper, turnover badpass",36-59,player_event,2,1028.0,turnover,player,bad_pass
+6656175,2nd Half,56,15:55:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, turnover lostball",36-63,player_event,2,955.0,turnover,player,lost_ball
+6656175,2nd Half,59,15:31:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, turnover lostball",36-65,player_event,2,931.0,turnover,player,lost_ball
+6656175,2nd Half,73,14:54:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, turnover offensive",36-65,player_event,2,894.0,turnover,player,offensive
+6656175,2nd Half,80,14:31:00,St. Francis (IL),UIC,UIC,Dikembe Shaw,"Dikembe Shaw, turnover lostball",36-65,player_event,2,871.0,turnover,player,lost_ball
+6656175,2nd Half,83,14:20:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, turnover badpass",36-65,player_event,2,860.0,turnover,player,bad_pass
+6656175,2nd Half,92,13:29:00,St. Francis (IL),UIC,St. Francis (IL),Joe Niego,"Joe Niego, turnover outofbounds",36-68,player_event,2,809.0,turnover,player,other
+6656175,2nd Half,170,06:47:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, turnover badpass",42-77,player_event,2,407.0,turnover,player,bad_pass
+6656175,2nd Half,196,05:16:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, turnover lostball",42-83,player_event,2,316.0,turnover,player,lost_ball
+6656175,2nd Half,213,04:49:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, turnover badpass",42-85,player_event,2,289.0,turnover,player,bad_pass
+6656175,2nd Half,219,04:00:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, turnover badpass",42-85,player_event,2,240.0,turnover,player,bad_pass
+6656175,2nd Half,256,02:06:00,St. Francis (IL),UIC,St. Francis (IL),Lorenzo Aquino,"Lorenzo Aquino, turnover badpass",44-91,player_event,2,126.0,turnover,player,bad_pass
+6656175,2nd Half,265,01:54:00,St. Francis (IL),UIC,St. Francis (IL),Lorenzo Aquino,"Lorenzo Aquino, turnover outofbounds",44-92,player_event,2,114.0,turnover,player,other
+6656175,2nd Half,280,00:32:80,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, turnover offensive",46-96,player_event,2,32.8,turnover,player,offensive

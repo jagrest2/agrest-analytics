@@ -1,0 +1,11 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653526,1st Half,5,19:30,Portland St.,Seattle U,Seattle U,Mason Williams,"Mason Williams, steal",0-0,player_event,6,Emil Skytta turnover (bad pass) (Mason Williams steals),1,1170.0,steal
+6653526,1st Half,167,08:11,Portland St.,Seattle U,Seattle U,Ladji Coulibaly,"Ladji Coulibaly, steal",16-18,player_event,176,Jaquay Randolph turnover (bad pass) (Ladji Coulibaly steals),1,491.0,steal
+6653526,1st Half,238,03:35,Portland St.,Seattle U,Seattle U,Tyler Boston,"Tyler Boston, steal",22-24,player_event,247,Dennis Johnson III turnover (lost ball) (Tyler Boston steals),1,215.0,steal
+6653526,1st Half,266,01:15,Portland St.,Seattle U,Seattle U,Tyler Boston,"Tyler Boston, steal",27-27,player_event,279,Charles Chukwu turnover (lost ball) (Tyler Boston steals),1,75.0,steal
+6653526,1st Half,268,01:05,Portland St.,Seattle U,Portland St.,Charles Chukwu,"Charles Chukwu, steal",27-27,player_event,281,Tyler Boston turnover (bad pass) (Charles Chukwu steals),1,65.0,steal
+6653526,2nd Half,21,18:17,Portland St.,Seattle U,Portland St.,Trevor Frank,"Trevor Frank, steal",31-30,player_event,21,Halvine Dzellat turnover (lost ball) (Trevor Frank steals),2,1097.0,steal
+6653526,2nd Half,94,12:07,Portland St.,Seattle U,Seattle U,Ray Adams,"Ray Adams, steal",44-43,player_event,91,Trevor Frank turnover (bad pass) (Ray Adams steals),2,727.0,steal
+6653526,2nd Half,158,08:19,Portland St.,Seattle U,Portland St.,Yaroslav Nikonov,"Yaroslav Nikonov, steal",49-61,player_event,151,Will Heimbrodt turnover (lost ball) (Yaroslav Nikonov steals),2,499.0,steal
+6653526,2nd Half,196,04:49,Portland St.,Seattle U,Seattle U,Halvine Dzellat,"Halvine Dzellat, steal",50-69,player_event,189,Yaroslav Nikonov turnover (lost ball) (Halvine Dzellat steals),2,289.0,steal
+6653526,2nd Half,234,01:15,Portland St.,Seattle U,Seattle U,Will Heimbrodt,"Will Heimbrodt, steal",56-78,player_event,227,Gantas Krizanauskas turnover (lost ball) (Will Heimbrodt steals),2,75.0,steal

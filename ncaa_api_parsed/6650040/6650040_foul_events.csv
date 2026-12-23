@@ -1,0 +1,63 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650040,1st Half,2,19:44,Le Moyne,Nebraska,Le Moyne,Jayden Teat,"Jayden Teat, foul personal",0-0,player_event,2,Jayden Teat personal foul (Trevan Leonhardt draws the foul),1,1184.0,foul_committed,personal
+6650040,1st Half,3,19:44,Le Moyne,Nebraska,Nebraska,Trevan Leonhardt,"Trevan Leonhardt, foulon",0-0,player_event,2,Jayden Teat personal foul (Trevan Leonhardt draws the foul),1,1184.0,foul_drawn,
+6650040,1st Half,6,19:23,Le Moyne,Nebraska,Nebraska,Braden Frager,"Braden Frager, foul personal",0-2,player_event,5,Braden Frager personal foul (Damien King draws the foul),1,1163.0,foul_committed,personal
+6650040,1st Half,7,19:23,Le Moyne,Nebraska,Le Moyne,Damien King,"Damien King, foulon",0-2,player_event,5,Braden Frager personal foul (Damien King draws the foul),1,1163.0,foul_drawn,
+6650040,1st Half,12,18:45,Le Moyne,Nebraska,Nebraska,Boden Kapke,"Boden Kapke, foul personal",0-5,player_event,11,Boden Kapke personal foul (Damien King draws the foul),1,1125.0,foul_committed,personal
+6650040,1st Half,13,18:45,Le Moyne,Nebraska,Le Moyne,Damien King,"Damien King, foulon",0-5,player_event,11,Boden Kapke personal foul (Damien King draws the foul),1,1125.0,foul_drawn,
+6650040,1st Half,18,17:42,Le Moyne,Nebraska,Le Moyne,Kaden Stuckey,"Kaden Stuckey, foul shooting",3-7,player_event,17,Kaden Stuckey shooting foul (Trevan Leonhardt draws the foul),1,1062.0,foul_committed,shooting
+6650040,1st Half,19,17:42,Le Moyne,Nebraska,Nebraska,Trevan Leonhardt,"Trevan Leonhardt, foulon",3-7,player_event,17,Kaden Stuckey shooting foul (Trevan Leonhardt draws the foul),1,1062.0,foul_drawn,
+6650040,1st Half,40,15:43,Le Moyne,Nebraska,Le Moyne,Ty Francis,"Ty Francis, foul personal",12-10,player_event,42,Ty Francis personal foul (Pryce Sandfort draws the foul),1,943.0,foul_committed,personal
+6650040,1st Half,41,15:43,Le Moyne,Nebraska,Nebraska,Pryce Sandfort,"Pryce Sandfort, foulon",12-10,player_event,42,Ty Francis personal foul (Pryce Sandfort draws the foul),1,943.0,foul_drawn,
+6650040,1st Half,78,12:19,Le Moyne,Nebraska,Le Moyne,Jeremy Clayville,"Jeremy Clayville, foul personal",17-17,player_event,86,Jeremy Clayville personal foul (Cale Jacobsen draws the foul),1,739.0,foul_committed,personal
+6650040,1st Half,79,12:19,Le Moyne,Nebraska,Nebraska,Cale Jacobsen,"Cale Jacobsen, foulon",17-17,player_event,86,Jeremy Clayville personal foul (Cale Jacobsen draws the foul),1,739.0,foul_drawn,
+6650040,1st Half,88,11:45,Le Moyne,Nebraska,Le Moyne,Trevor Roe,"Trevor Roe, foul shooting",17-19,player_event,97,Trevor Roe shooting foul (Pryce Sandfort draws the foul),1,705.0,foul_committed,shooting
+6650040,1st Half,89,11:45,Le Moyne,Nebraska,Nebraska,Pryce Sandfort,"Pryce Sandfort, foulon",17-19,player_event,97,Trevor Roe shooting foul (Pryce Sandfort draws the foul),1,705.0,foul_drawn,
+6650040,1st Half,98,11:38,Le Moyne,Nebraska,Le Moyne,Ty Francis,"Ty Francis, foul shooting",17-20,player_event,106,Ty Francis shooting foul (Damon Wilkinson draws the foul),1,698.0,foul_committed,shooting
+6650040,1st Half,99,11:38,Le Moyne,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, foulon",17-20,player_event,106,Ty Francis shooting foul (Damon Wilkinson draws the foul),1,698.0,foul_drawn,
+6650040,1st Half,127,08:42,Le Moyne,Nebraska,Le Moyne,Kaden Stuckey,"Kaden Stuckey, foul shooting",17-27,player_event,138,Kaden Stuckey shooting foul (Damon Wilkinson draws the foul),1,522.0,foul_committed,shooting
+6650040,1st Half,128,08:42,Le Moyne,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, foulon",17-27,player_event,138,Kaden Stuckey shooting foul (Damon Wilkinson draws the foul),1,522.0,foul_drawn,
+6650040,1st Half,139,07:45,Le Moyne,Nebraska,Le Moyne,Przemek Hartman,"Przemek Hartman, foul personal",20-29,player_event,150,Przemek Hartman personal foul (Damon Wilkinson draws the foul),1,465.0,foul_committed,personal
+6650040,1st Half,140,07:45,Le Moyne,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, foulon",20-29,player_event,150,Przemek Hartman personal foul (Damon Wilkinson draws the foul),1,465.0,foul_drawn,
+6650040,1st Half,147,07:15,Le Moyne,Nebraska,Le Moyne,Khalil Williams,"Khalil Williams, foul shooting",20-32,player_event,157,Khalil Williams shooting foul (Jacob Lanier draws the foul),1,435.0,foul_committed,shooting
+6650040,1st Half,148,07:15,Le Moyne,Nebraska,Nebraska,Jacob Lanier,"Jacob Lanier, foulon",20-32,player_event,157,Khalil Williams shooting foul (Jacob Lanier draws the foul),1,435.0,foul_drawn,
+6650040,1st Half,155,06:41,Le Moyne,Nebraska,Le Moyne,Khalil Williams,"Khalil Williams, foul shooting",23-33,player_event,165,Khalil Williams shooting foul (Damon Wilkinson draws the foul),1,401.0,foul_committed,shooting
+6650040,1st Half,156,06:41,Le Moyne,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, foulon",23-33,player_event,165,Khalil Williams shooting foul (Damon Wilkinson draws the foul),1,401.0,foul_drawn,
+6650040,1st Half,174,04:26,Le Moyne,Nebraska,Nebraska,Braden Frager,"Braden Frager, foul shooting",28-42,player_event,185,Braden Frager shooting foul (Jayden Teat draws the foul),1,266.0,foul_committed,shooting
+6650040,1st Half,175,04:26,Le Moyne,Nebraska,Le Moyne,Jayden Teat,"Jayden Teat, foulon",28-42,player_event,185,Braden Frager shooting foul (Jayden Teat draws the foul),1,266.0,foul_drawn,
+6650040,1st Half,188,02:47,Le Moyne,Nebraska,Le Moyne,Isaiah Brown,"Isaiah Brown, foul shooting",32-49,player_event,199,Isaiah Brown shooting foul (Cale Jacobsen draws the foul),1,167.0,foul_committed,shooting
+6650040,1st Half,189,02:47,Le Moyne,Nebraska,Nebraska,Cale Jacobsen,"Cale Jacobsen, foulon",32-49,player_event,199,Isaiah Brown shooting foul (Cale Jacobsen draws the foul),1,167.0,foul_drawn,
+6650040,1st Half,211,00:56,Le Moyne,Nebraska,Le Moyne,Damien King,"Damien King, foul personal",32-54,player_event,223,Damien King personal foul (Pryce Sandfort draws the foul),1,56.0,foul_committed,personal
+6650040,1st Half,212,00:56,Le Moyne,Nebraska,Nebraska,Pryce Sandfort,"Pryce Sandfort, foulon",32-54,player_event,223,Damien King personal foul (Pryce Sandfort draws the foul),1,56.0,foul_drawn,
+6650040,2nd Half,16,17:55,Le Moyne,Nebraska,Le Moyne,Damien King,"Damien King, foul shooting",38-63,player_event,16,Damien King shooting foul (Pryce Sandfort draws the foul),2,1075.0,foul_committed,shooting
+6650040,2nd Half,17,17:55,Le Moyne,Nebraska,Nebraska,Pryce Sandfort,"Pryce Sandfort, foulon",38-63,player_event,16,Damien King shooting foul (Pryce Sandfort draws the foul),2,1075.0,foul_drawn,
+6650040,2nd Half,26,16:42,Le Moyne,Nebraska,Nebraska,Cale Jacobsen,"Cale Jacobsen, foul shooting",38-67,player_event,27,Cale Jacobsen shooting foul (Ty Francis draws the foul),2,1002.0,foul_committed,shooting
+6650040,2nd Half,27,16:42,Le Moyne,Nebraska,Le Moyne,Ty Francis,"Ty Francis, foulon",38-67,player_event,27,Cale Jacobsen shooting foul (Ty Francis draws the foul),2,1002.0,foul_drawn,
+6650040,2nd Half,40,15:41,Le Moyne,Nebraska,Le Moyne,Jayden Teat,"Jayden Teat, foul shooting",40-69,player_event,44,Jayden Teat shooting foul (Braden Frager draws the foul),2,941.0,foul_committed,shooting
+6650040,2nd Half,41,15:41,Le Moyne,Nebraska,Nebraska,Braden Frager,"Braden Frager, foulon",40-69,player_event,44,Jayden Teat shooting foul (Braden Frager draws the foul),2,941.0,foul_drawn,
+6650040,2nd Half,52,14:44,Le Moyne,Nebraska,Nebraska,Cale Jacobsen,"Cale Jacobsen, foul shooting",40-69,player_event,55,Cale Jacobsen shooting foul (Ty Francis draws the foul),2,884.0,foul_committed,shooting
+6650040,2nd Half,53,14:44,Le Moyne,Nebraska,Le Moyne,Ty Francis,"Ty Francis, foulon",40-69,player_event,55,Cale Jacobsen shooting foul (Ty Francis draws the foul),2,884.0,foul_drawn,
+6650040,2nd Half,60,14:05,Le Moyne,Nebraska,Le Moyne,Leandro Gysel,"Leandro Gysel, foul personal",43-71,player_event,63,Leandro Gysel personal foul (Trevan Leonhardt draws the foul),2,845.0,foul_committed,personal
+6650040,2nd Half,61,14:05,Le Moyne,Nebraska,Nebraska,Trevan Leonhardt,"Trevan Leonhardt, foulon",43-71,player_event,63,Leandro Gysel personal foul (Trevan Leonhardt draws the foul),2,845.0,foul_drawn,
+6650040,2nd Half,88,12:08,Le Moyne,Nebraska,Le Moyne,Leandro Gysel,"Leandro Gysel, foul personal",45-73,player_event,93,Leandro Gysel personal foul (Jacob Lanier draws the foul),2,728.0,foul_committed,personal
+6650040,2nd Half,89,12:08,Le Moyne,Nebraska,Nebraska,Jacob Lanier,"Jacob Lanier, foulon",45-73,player_event,93,Leandro Gysel personal foul (Jacob Lanier draws the foul),2,728.0,foul_drawn,
+6650040,2nd Half,100,11:12,Le Moyne,Nebraska,Le Moyne,Trevor Roe,"Trevor Roe, foul shooting",48-75,player_event,106,Trevor Roe shooting foul (Taj DeGourville draws the foul),2,672.0,foul_committed,shooting
+6650040,2nd Half,101,11:12,Le Moyne,Nebraska,Nebraska,Taj DeGourville,"Taj DeGourville, foulon",48-75,player_event,106,Trevor Roe shooting foul (Taj DeGourville draws the foul),2,672.0,foul_drawn,
+6650040,2nd Half,119,09:46,Le Moyne,Nebraska,Nebraska,Jacob Lanier,"Jacob Lanier, foul shooting",50-79,player_event,125,Jacob Lanier shooting foul (Leandro Gysel draws the foul),2,586.0,foul_committed,shooting
+6650040,2nd Half,120,09:46,Le Moyne,Nebraska,Le Moyne,Leandro Gysel,"Leandro Gysel, foulon",50-79,player_event,125,Jacob Lanier shooting foul (Leandro Gysel draws the foul),2,586.0,foul_drawn,
+6650040,2nd Half,127,09:23,Le Moyne,Nebraska,Nebraska,Taj DeGourville,"Taj DeGourville, foul shooting",50-79,player_event,133,Taj DeGourville shooting foul (Isaiah Brown draws the foul),2,563.0,foul_committed,shooting
+6650040,2nd Half,128,09:23,Le Moyne,Nebraska,Le Moyne,Isaiah Brown,"Isaiah Brown, foulon",50-79,player_event,133,Taj DeGourville shooting foul (Isaiah Brown draws the foul),2,563.0,foul_drawn,
+6650040,2nd Half,163,05:41,Le Moyne,Nebraska,Le Moyne,Kaden Stuckey,"Kaden Stuckey, foul shooting",61-90,player_event,171,Kaden Stuckey shooting foul (Damon Wilkinson draws the foul),2,341.0,foul_committed,shooting
+6650040,2nd Half,164,05:41,Le Moyne,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, foulon",61-90,player_event,171,Kaden Stuckey shooting foul (Damon Wilkinson draws the foul),2,341.0,foul_drawn,
+6650040,2nd Half,177,04:58,Le Moyne,Nebraska,Nebraska,Jacob Lanier,"Jacob Lanier, foul personal",61-92,player_event,187,Jacob Lanier personal foul (Trevor Roe draws the foul),2,298.0,foul_committed,personal
+6650040,2nd Half,178,04:58,Le Moyne,Nebraska,Le Moyne,Trevor Roe,"Trevor Roe, foulon",61-92,player_event,187,Jacob Lanier personal foul (Trevor Roe draws the foul),2,298.0,foul_drawn,
+6650040,2nd Half,187,04:37,Le Moyne,Nebraska,Le Moyne,Kaden Stuckey,"Kaden Stuckey, foul shooting",62-92,player_event,199,Kaden Stuckey shooting foul (Connor Essegian draws the foul),2,277.0,foul_committed,shooting
+6650040,2nd Half,188,04:37,Le Moyne,Nebraska,Nebraska,Connor Essegian,"Connor Essegian, foulon",62-92,player_event,199,Kaden Stuckey shooting foul (Connor Essegian draws the foul),2,277.0,foul_drawn,
+6650040,2nd Half,211,02:29,Le Moyne,Nebraska,Nebraska,Will Cooper,"Will Cooper, foul personal",62-97,player_event,227,Will Cooper personal foul (Trevor Roe draws the foul),2,149.0,foul_committed,personal
+6650040,2nd Half,212,02:29,Le Moyne,Nebraska,Le Moyne,Trevor Roe,"Trevor Roe, foulon",62-97,player_event,227,Will Cooper personal foul (Trevor Roe draws the foul),2,149.0,foul_drawn,
+6650040,2nd Half,225,01:29,Le Moyne,Nebraska,Le Moyne,Connor Johnson,"Connor Johnson, foul personal",62-100,player_event,241,Connor Johnson personal foul (Connor Essegian draws the foul),2,89.0,foul_committed,personal
+6650040,2nd Half,226,01:29,Le Moyne,Nebraska,Nebraska,Connor Essegian,"Connor Essegian, foulon",62-100,player_event,241,Connor Johnson personal foul (Connor Essegian draws the foul),2,89.0,foul_drawn,
+6650040,2nd Half,229,01:07,Le Moyne,Nebraska,Nebraska,Colin Rice,"Colin Rice, foul personal",62-102,player_event,244,Colin Rice personal foul (Isaiah Brown draws the foul),2,67.0,foul_committed,personal
+6650040,2nd Half,230,01:07,Le Moyne,Nebraska,Le Moyne,Isaiah Brown,"Isaiah Brown, foulon",62-102,player_event,244,Colin Rice personal foul (Isaiah Brown draws the foul),2,67.0,foul_drawn,
+6650040,2nd Half,239,00:30,Le Moyne,Nebraska,Le Moyne,Cullen Schreiner,"Cullen Schreiner, foul personal",64-105,player_event,254,Cullen Schreiner personal foul (Kadyn Betts draws the foul),2,30.0,foul_committed,personal
+6650040,2nd Half,240,00:30,Le Moyne,Nebraska,Nebraska,Kadyn Betts,"Kadyn Betts, foulon",64-105,player_event,254,Cullen Schreiner personal foul (Kadyn Betts draws the foul),2,30.0,foul_drawn,

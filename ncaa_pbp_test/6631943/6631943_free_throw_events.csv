@@ -1,0 +1,40 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6631943,1st Half,9,19:22:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, freethrow 1of1   made",2-3,player_event,1,1162.0,free_throw,1,1,made,False,False,False
+6631943,1st Half,72,15:41:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, freethrow 2of2 2ndchance;  made",4-18,player_event,1,941.0,free_throw,2,2,made,False,True,False
+6631943,1st Half,73,15:41:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, freethrow 1of2 2ndchance;  made",4-17,player_event,1,941.0,free_throw,1,2,made,False,True,False
+6631943,1st Half,96,13:38:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, freethrow 2of2 2ndchance;  missed",6-19,player_event,1,818.0,free_throw,2,2,missed,False,True,False
+6631943,1st Half,100,13:38:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, freethrow 1of2 2ndchance;  made",6-19,player_event,1,818.0,free_throw,1,2,made,False,True,False
+6631943,1st Half,114,12:49:00,Monmouth,St. John's (NY),St. John's (NY),Babacar Sane,"Babacar Sane, freethrow 2of2 2ndchance;  made",6-20,player_event,1,769.0,free_throw,2,2,made,False,True,False
+6631943,1st Half,116,12:49:00,Monmouth,St. John's (NY),St. John's (NY),Babacar Sane,"Babacar Sane, freethrow 1of2 2ndchance;  missed",6-19,player_event,1,769.0,free_throw,1,2,missed,False,True,False
+6631943,1st Half,132,11:33:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, freethrow 1of1   made",9-24,player_event,1,693.0,free_throw,1,1,made,False,False,False
+6631943,1st Half,146,11:19:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, freethrow 1of2   made",9-25,player_event,1,679.0,free_throw,1,2,made,False,False,False
+6631943,1st Half,149,11:19:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, freethrow 2of2   made",9-26,player_event,1,679.0,free_throw,2,2,made,False,False,False
+6631943,1st Half,178,08:20:00,Monmouth,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, freethrow 2of2   made",16-33,player_event,1,500.0,free_throw,2,2,made,False,False,False
+6631943,1st Half,181,08:20:00,Monmouth,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, freethrow 1of2   made",16-32,player_event,1,500.0,free_throw,1,2,made,False,False,False
+6631943,1st Half,195,07:47:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, freethrow 1of2   made",19-34,player_event,1,467.0,free_throw,1,2,made,False,False,False
+6631943,1st Half,196,07:47:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, freethrow 2of2   made",19-35,player_event,1,467.0,free_throw,2,2,made,False,False,False
+6631943,1st Half,233,04:40:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, freethrow 1of2 2ndchance;  made",26-38,player_event,1,280.0,free_throw,1,2,made,False,True,False
+6631943,1st Half,234,04:40:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, freethrow 2of2 2ndchance;  made",26-39,player_event,1,280.0,free_throw,2,2,made,False,True,False
+6631943,1st Half,243,03:41:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, freethrow 1of2   made",26-42,player_event,1,221.0,free_throw,1,2,made,False,False,False
+6631943,1st Half,244,03:41:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, freethrow 2of2   made",26-43,player_event,1,221.0,free_throw,2,2,made,False,False,False
+6631943,1st Half,267,02:24:00,Monmouth,St. John's (NY),Monmouth,Stephen Osei,"Stephen Osei, freethrow 1of2   missed",26-43,player_event,1,144.0,free_throw,1,2,missed,False,False,False
+6631943,1st Half,268,02:24:00,Monmouth,St. John's (NY),Monmouth,Stephen Osei,"Stephen Osei, freethrow 2of2   missed",26-43,player_event,1,144.0,free_throw,2,2,missed,False,False,False
+6631943,1st Half,283,00:33:30,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, freethrow 2of2   made",29-45,player_event,1,33.3,free_throw,2,2,made,False,False,False
+6631943,1st Half,284,00:33:30,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, freethrow 1of2   missed",28-45,player_event,1,33.3,free_throw,1,2,missed,False,False,False
+6631943,2nd Half,16,19:48:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, freethrow 1of2   made",29-46,player_event,2,1188.0,free_throw,1,2,made,False,False,False
+6631943,2nd Half,17,19:48:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, freethrow 2of2   missed",29-46,player_event,2,1188.0,free_throw,2,2,missed,False,False,False
+6631943,2nd Half,79,13:10:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, freethrow 1of1   made",40-58,player_event,2,790.0,free_throw,1,1,made,False,False,False
+6631943,2nd Half,87,13:04:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, freethrow 1of1   made",43-58,player_event,2,784.0,free_throw,1,1,made,False,False,False
+6631943,2nd Half,113,09:33:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, freethrow 1of2   missed",45-58,player_event,2,573.0,free_throw,1,2,missed,False,False,False
+6631943,2nd Half,114,09:33:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, freethrow 2of2   made",45-59,player_event,2,573.0,free_throw,2,2,made,False,False,False
+6631943,2nd Half,125,08:32:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, freethrow 1of2 fastbreak;  made",47-60,player_event,2,512.0,free_throw,1,2,made,True,False,False
+6631943,2nd Half,128,08:32:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, freethrow 2of2 fastbreak;  made",47-61,player_event,2,512.0,free_throw,2,2,made,True,False,False
+6631943,2nd Half,142,07:52:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, freethrow 1of2 fromturnover;  made",48-61,player_event,2,472.0,free_throw,1,2,made,False,False,True
+6631943,2nd Half,143,07:51:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, freethrow 2of2 fromturnover;  missed",48-61,player_event,2,471.0,free_throw,2,2,missed,False,False,True
+6631943,2nd Half,175,05:08:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, freethrow 1of2 fromturnover;  missed",50-67,player_event,2,308.0,free_throw,1,2,missed,False,False,True
+6631943,2nd Half,178,05:08:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, freethrow 2of2 fromturnover;  made",51-67,player_event,2,308.0,free_throw,2,2,made,False,False,True
+6631943,2nd Half,181,04:30:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, freethrow 1of2 fromturnover;  missed",51-67,player_event,2,270.0,free_throw,1,2,missed,False,False,True
+6631943,2nd Half,185,04:30:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, freethrow 2of2 fromturnover;  made",52-67,player_event,2,270.0,free_throw,2,2,made,False,False,True
+6631943,2nd Half,199,03:28:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, freethrow 1of2   made",53-69,player_event,2,208.0,free_throw,1,2,made,False,False,False
+6631943,2nd Half,204,03:26:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, freethrow 2of2   missed",53-69,player_event,2,206.0,free_throw,2,2,missed,False,False,False
+6631943,2nd Half,229,01:22:00,Monmouth,St. John's (NY),St. John's (NY),Zsombor Maronka,"Zsombor Maronka, freethrow 1of1   missed",56-74,player_event,2,82.0,free_throw,1,1,missed,False,False,False

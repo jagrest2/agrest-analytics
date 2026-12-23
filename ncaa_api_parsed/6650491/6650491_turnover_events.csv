@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650491,1st Half,8,18:35,St. Bonaventure,Canisius,Canisius,Preist Ryan,"Preist Ryan, turnover badpass",5-0,player_event,9,Preist Ryan turnover (bad pass),1,1115.0,turnover,player,bad_pass
+6650491,1st Half,10,18:26,St. Bonaventure,Canisius,St. Bonaventure,Ilia Ermakov,"Ilia Ermakov, turnover badpass",5-0,player_event,11,Ilia Ermakov turnover (bad pass),1,1106.0,turnover,player,bad_pass
+6650491,1st Half,31,16:20,St. Bonaventure,Canisius,Canisius,Will Fowler,"Will Fowler, turnover lostball",12-0,player_event,34,Will Fowler turnover (lost ball),1,980.0,turnover,player,lost_ball
+6650491,1st Half,35,16:16,St. Bonaventure,Canisius,Canisius,Clinton Efinda,"Clinton Efinda, turnover traveling",14-0,player_event,37,Clinton Efinda turnover (traveling),1,976.0,turnover,player,travel
+6650491,1st Half,38,16:07,St. Bonaventure,Canisius,St. Bonaventure,Benjamin Bill,"Benjamin Bill, turnover lostball",14-0,player_event,40,Benjamin Bill turnover (lost ball),1,967.0,turnover,player,lost_ball
+6650491,1st Half,42,15:28,St. Bonaventure,Canisius,Canisius,Golden Griffins,"Golden Griffins, turnover shot clock violation",14-0,player_event,44,Golden Griffins turnover (shot clock violation),1,928.0,turnover,player,other
+6650491,1st Half,49,14:32,St. Bonaventure,Canisius,St. Bonaventure,Ari Fulton,"Ari Fulton, turnover badpass",16-2,player_event,52,Ari Fulton turnover (bad pass),1,872.0,turnover,player,bad_pass
+6650491,1st Half,78,12:33,St. Bonaventure,Canisius,Canisius,Michael Wilson Jr.,"Michael Wilson Jr., turnover badpass",20-2,player_event,84,Michael Wilson Jr. turnover (bad pass),1,753.0,turnover,player,bad_pass
+6650491,1st Half,88,11:23,St. Bonaventure,Canisius,St. Bonaventure,Ryan Kalambay,"Ryan Kalambay, turnover badpass",22-2,player_event,96,Ryan Kalambay turnover (bad pass),1,683.0,turnover,player,bad_pass
+6650491,1st Half,108,09:55,St. Bonaventure,Canisius,Canisius,Vinny Sigona,"Vinny Sigona, turnover badpass",22-5,player_event,119,Vinny Sigona turnover (bad pass),1,595.0,turnover,player,bad_pass
+6650491,1st Half,149,07:09,St. Bonaventure,Canisius,Canisius,Vinny Sigona,"Vinny Sigona, turnover lostball",28-11,player_event,165,Vinny Sigona turnover (lost ball),1,429.0,turnover,player,lost_ball
+6650491,1st Half,191,04:22,St. Bonaventure,Canisius,Canisius,Clinton Efinda,"Clinton Efinda, turnover badpass",34-12,player_event,206,Clinton Efinda turnover (bad pass),1,262.0,turnover,player,bad_pass
+6650491,1st Half,230,02:47,St. Bonaventure,Canisius,St. Bonaventure,Ari Fulton,"Ari Fulton, turnover badpass",39-12,player_event,245,Ari Fulton turnover (bad pass),1,167.0,turnover,player,bad_pass
+6650491,1st Half,256,00:01,St. Bonaventure,Canisius,Canisius,Nate Fouts,"Nate Fouts, turnover badpass",43-14,player_event,273,Nate Fouts turnover (bad pass),1,1.0,turnover,player,bad_pass
+6650491,2nd Half,17,19:22,St. Bonaventure,Canisius,St. Bonaventure,Bonnies,"Bonnies, turnover shot clock violation",43-14,player_event,17,Bonnies turnover (shot clock violation),2,1162.0,turnover,player,other
+6650491,2nd Half,42,17:31,St. Bonaventure,Canisius,St. Bonaventure,Ilia Ermakov,"Ilia Ermakov, turnover badpass",48-17,player_event,38,Ilia Ermakov turnover (bad pass),2,1051.0,turnover,player,bad_pass
+6650491,2nd Half,44,16:57,St. Bonaventure,Canisius,St. Bonaventure,Ilia Ermakov,"Ilia Ermakov, turnover traveling",48-19,player_event,40,Ilia Ermakov turnover (traveling),2,1017.0,turnover,player,travel
+6650491,2nd Half,52,15:57,St. Bonaventure,Canisius,St. Bonaventure,Zach Philipkoski,"Zach Philipkoski, turnover out of bounds",50-22,player_event,50,Zach Philipkoski turnover (out of bounds),2,957.0,turnover,player,other
+6650491,2nd Half,58,15:10,St. Bonaventure,Canisius,Canisius,Will Fowler,"Will Fowler, turnover lostball",53-25,player_event,56,Will Fowler turnover (lost ball),2,910.0,turnover,player,lost_ball
+6650491,2nd Half,72,14:04,St. Bonaventure,Canisius,St. Bonaventure,Taj Au-Duke,"Taj Au-Duke, turnover lostball",56-27,player_event,69,Taj Au-Duke turnover (lost ball),2,844.0,turnover,player,lost_ball
+6650491,2nd Half,145,09:06,St. Bonaventure,Canisius,Canisius,Golden Griffins,"Golden Griffins, turnover shot clock violation",69-35,player_event,144,Golden Griffins turnover (shot clock violation),2,546.0,turnover,player,other
+6650491,2nd Half,172,06:42,St. Bonaventure,Canisius,St. Bonaventure,Akbar Waheed III,"Akbar Waheed III, turnover lostball",72-38,player_event,171,Akbar Waheed III turnover (lost ball),2,402.0,turnover,player,lost_ball
+6650491,2nd Half,174,06:36,St. Bonaventure,Canisius,Canisius,Nate Fouts,"Nate Fouts, turnover badpass",72-38,player_event,173,Nate Fouts turnover (bad pass),2,396.0,turnover,player,bad_pass
+6650491,2nd Half,246,00:24,St. Bonaventure,Canisius,Canisius,Dorsett Mulcahy,"Dorsett Mulcahy, turnover badpass",86-46,player_event,246,Dorsett Mulcahy turnover (bad pass),2,24.0,turnover,player,bad_pass

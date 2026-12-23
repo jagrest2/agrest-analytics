@@ -1,0 +1,32 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652370,1st Half,122,10:41,Curry,Stonehill,Curry,TJ LeCadre,"TJ LeCadre, turnover badpass",12-22,player_event,130,TJ LeCadre turnover (bad pass),1,641.0,turnover,player,bad_pass
+6652370,1st Half,126,10:30,Curry,Stonehill,Stonehill,Pearse McGuinn,"Pearse McGuinn, turnover lostball",12-22,player_event,135,Pearse McGuinn turnover (lost ball),1,630.0,turnover,player,lost_ball
+6652370,1st Half,140,09:33,Curry,Stonehill,Stonehill,Jack Medalie,"Jack Medalie, turnover lostball",12-22,player_event,151,Jack Medalie turnover (lost ball),1,573.0,turnover,player,lost_ball
+6652370,1st Half,145,08:52,Curry,Stonehill,Curry,Xavier Daniel,"Xavier Daniel, turnover badpass",12-24,player_event,157,Xavier Daniel turnover (bad pass),1,532.0,turnover,player,bad_pass
+6652370,1st Half,179,06:37,Curry,Stonehill,Curry,Xavier Daniel,"Xavier Daniel, turnover offensive",16-27,player_event,192,Xavier Daniel turnover (offensive foul),1,397.0,turnover,player,offensive
+6652370,1st Half,182,06:08,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, turnover offensive",16-29,player_event,195,Jeremiah Predin turnover (offensive foul),1,368.0,turnover,player,offensive
+6652370,1st Half,188,05:18,Curry,Stonehill,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., turnover lostball",19-32,player_event,201,Anquan Boldin Jr. turnover (lost ball),1,318.0,turnover,player,lost_ball
+6652370,1st Half,190,05:10,Curry,Stonehill,Curry,Isaiah Andino,"Isaiah Andino, turnover offensive",19-32,player_event,203,Isaiah Andino turnover (offensive foul),1,310.0,turnover,player,offensive
+6652370,1st Half,193,04:57,Curry,Stonehill,Stonehill,Pearse McGuinn,"Pearse McGuinn, turnover offensive",19-32,player_event,206,Pearse McGuinn turnover (offensive foul),1,297.0,turnover,player,offensive
+6652370,1st Half,222,03:12,Curry,Stonehill,Curry,Xavier Daniel,"Xavier Daniel, turnover out of bounds",23-37,player_event,233,Xavier Daniel turnover (out of bounds),1,192.0,turnover,player,other
+6652370,1st Half,232,02:08,Curry,Stonehill,Curry,Ebube Agbaji,"Ebube Agbaji, turnover offensive",23-41,player_event,243,Ebube Agbaji turnover (offensive foul),1,128.0,turnover,player,offensive
+6652370,1st Half,240,01:04,Curry,Stonehill,Curry,Ebube Agbaji,"Ebube Agbaji, turnover lostball",23-45,player_event,252,Ebube Agbaji turnover (lost ball),1,64.0,turnover,player,lost_ball
+6652370,2nd Half,11,19:39,Curry,Stonehill,Curry,Ebube Agbaji,"Ebube Agbaji, turnover lostball",23-47,player_event,11,Ebube Agbaji turnover (lost ball),2,1179.0,turnover,player,lost_ball
+6652370,2nd Half,15,19:13,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, turnover badpass",23-47,player_event,16,Eli Greenberg turnover (bad pass),2,1153.0,turnover,player,bad_pass
+6652370,2nd Half,18,18:45,Curry,Stonehill,Stonehill,Ewan Steele,"Ewan Steele, turnover badpass",25-47,player_event,19,Ewan Steele turnover (bad pass),2,1125.0,turnover,player,bad_pass
+6652370,2nd Half,22,18:23,Curry,Stonehill,Stonehill,Felipe Patino,"Felipe Patino, turnover offensive",25-47,player_event,24,Felipe Patino turnover (offensive foul),2,1103.0,turnover,player,offensive
+6652370,2nd Half,31,17:29,Curry,Stonehill,Curry,Ebube Agbaji,"Ebube Agbaji, turnover badpass",26-47,player_event,33,Ebube Agbaji turnover (bad pass),2,1049.0,turnover,player,bad_pass
+6652370,2nd Half,35,17:03,Curry,Stonehill,Curry,Ebube Agbaji,"Ebube Agbaji, turnover out of bounds",26-50,player_event,37,Ebube Agbaji turnover (out of bounds),2,1023.0,turnover,player,other
+6652370,2nd Half,40,16:53,Curry,Stonehill,Stonehill,Will Batchelder,"Will Batchelder, turnover lostball",26-50,player_event,42,Will Batchelder turnover (lost ball),2,1013.0,turnover,player,lost_ball
+6652370,2nd Half,101,12:30,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, turnover out of bounds",34-58,player_event,106,Jeremiah Predin turnover (out of bounds),2,750.0,turnover,player,other
+6652370,2nd Half,104,12:14,Curry,Stonehill,Stonehill,Trenton Ruth,"Trenton Ruth, turnover out of bounds",34-58,player_event,110,Trenton Ruth turnover (out of bounds),2,734.0,turnover,player,other
+6652370,2nd Half,111,11:17,Curry,Stonehill,Curry,TJ LeCadre,"TJ LeCadre, turnover lostball",36-60,player_event,117,TJ LeCadre turnover (lost ball),2,677.0,turnover,player,lost_ball
+6652370,2nd Half,138,09:48,Curry,Stonehill,Stonehill,Trenton Ruth,"Trenton Ruth, turnover lostball",36-62,player_event,149,Trenton Ruth turnover (lost ball),2,588.0,turnover,player,lost_ball
+6652370,2nd Half,142,09:30,Curry,Stonehill,Stonehill,Jack Medalie,"Jack Medalie, turnover badpass",39-62,player_event,153,Jack Medalie turnover (bad pass),2,570.0,turnover,player,bad_pass
+6652370,2nd Half,153,08:59,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, turnover badpass",41-62,player_event,163,Eli Greenberg turnover (bad pass),2,539.0,turnover,player,bad_pass
+6652370,2nd Half,170,07:21,Curry,Stonehill,Stonehill,Will Batchelder,"Will Batchelder, turnover lostball",43-67,player_event,181,Will Batchelder turnover (lost ball),2,441.0,turnover,player,lost_ball
+6652370,2nd Half,189,06:37,Curry,Stonehill,Stonehill,Amare Allen,"Amare Allen, turnover lostball",43-69,player_event,201,Amare Allen turnover (lost ball),2,397.0,turnover,player,lost_ball
+6652370,2nd Half,193,06:25,Curry,Stonehill,Stonehill,Will Batchelder,"Will Batchelder, turnover traveling",43-69,player_event,206,Will Batchelder turnover (traveling),2,385.0,turnover,player,travel
+6652370,2nd Half,258,01:38,Curry,Stonehill,Curry,Sincere Monroe,"Sincere Monroe, turnover lostball",54-80,player_event,273,Sincere Monroe turnover (lost ball),2,98.0,turnover,player,lost_ball
+6652370,2nd Half,267,01:06,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, turnover badpass",54-80,player_event,283,Eli Greenberg turnover (bad pass),2,66.0,turnover,player,bad_pass
+6652370,2nd Half,272,00:36,Curry,Stonehill,Curry,Makell Hailey,"Makell Hailey, turnover lostball",56-80,player_event,289,Makell Hailey turnover (lost ball),2,36.0,turnover,player,lost_ball

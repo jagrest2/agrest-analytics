@@ -1,0 +1,35 @@
+Reading ncaa_html_backfill\6656678\6656678_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+          team  points  est_possessions  off_eff  def_eff
+      Nicholls     110             82.7    133.1     67.6
+North American      56             82.8     67.6    133.1
+
+TEAM MINUTES VALIDATION
+          team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+      Nicholls        12000.0       13             12000            0.0          200.0       PASS
+North American        12000.0       16             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 11:51:00 (45-75)
+Sustained analytically final: 2nd Half 11:51:00 (45-75)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 11:51:00 (45-75) — Jared Taylor, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+          team  points est_possessions  off_eff  def_eff
+      Nicholls      75          57.750    129.9     79.2
+North American      45          56.850     79.2    129.9
+Game ID: 6656678
+Total records: 552
+Periods found: 2

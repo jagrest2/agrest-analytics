@@ -1,0 +1,85 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6616882,1st Half,8,19:40:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",0-0,player_event,1,1180.0,rebound,defensive,player,False
+6616882,1st Half,10,19:33:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, rebound defensive",0-0,player_event,1,1173.0,rebound,defensive,player,False
+6616882,1st Half,23,18:07:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, rebound offensive",2-5,player_event,1,1087.0,rebound,offensive,player,False
+6616882,1st Half,31,17:14:00,Lafayette,Butler,Butler,Team,"Team, rebound offensive team;",6-7,player_event,1,1034.0,rebound,offensive,team,False
+6616882,1st Half,50,15:43:00,Lafayette,Butler,Butler,Samis Calderon,"Samis Calderon, rebound defensive",8-13,player_event,1,943.0,rebound,defensive,player,False
+6616882,1st Half,52,15:33:00,Lafayette,Butler,Butler,Samis Calderon,"Samis Calderon, rebound offensive",8-13,player_event,1,933.0,rebound,offensive,player,False
+6616882,1st Half,77,14:11:00,Lafayette,Butler,Lafayette,Team,"Team, rebound offensive team;",10-20,player_event,1,851.0,rebound,offensive,team,False
+6616882,1st Half,83,14:02:00,Lafayette,Butler,Butler,Team,"Team, rebound defensive team;",10-20,player_event,1,842.0,rebound,defensive,team,False
+6616882,1st Half,85,13:46:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, rebound defensive",10-20,player_event,1,826.0,rebound,defensive,player,False
+6616882,1st Half,87,13:28:00,Lafayette,Butler,Lafayette,Misha Bednostin,"Misha Bednostin, rebound offensive",10-20,player_event,1,808.0,rebound,offensive,player,False
+6616882,1st Half,89,13:21:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, rebound offensive",10-20,player_event,1,801.0,rebound,offensive,player,False
+6616882,1st Half,93,13:04:00,Lafayette,Butler,Lafayette,Team,"Team, rebound defensive team;",12-20,player_event,1,784.0,rebound,defensive,team,False
+6616882,1st Half,101,12:31:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound offensive",12-20,player_event,1,751.0,rebound,offensive,player,False
+6616882,1st Half,105,12:12:00,Lafayette,Butler,Butler,Jalen Jackson,"Jalen Jackson, rebound defensive",12-20,player_event,1,732.0,rebound,defensive,player,False
+6616882,1st Half,107,12:06:00,Lafayette,Butler,Lafayette,Team,"Team, rebound defensive team;",12-20,player_event,1,726.0,rebound,defensive,team,False
+6616882,1st Half,120,11:40:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",12-20,player_event,1,700.0,rebound,defensive,player,False
+6616882,1st Half,127,10:54:00,Lafayette,Butler,Lafayette,Team,"Team, rebound offensivedeadball",12-23,player_event,1,654.0,rebound,offensive,team,True
+6616882,1st Half,135,10:33:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, rebound defensive",13-23,player_event,1,633.0,rebound,defensive,player,False
+6616882,1st Half,142,09:39:00,Lafayette,Butler,Butler,Jalen Jackson,"Jalen Jackson, rebound offensive",15-25,player_event,1,579.0,rebound,offensive,player,False
+6616882,1st Half,154,08:53:00,Lafayette,Butler,Lafayette,Misha Bednostin,"Misha Bednostin, rebound offensive",15-28,player_event,1,533.0,rebound,offensive,player,False
+6616882,1st Half,162,08:15:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, rebound defensive",17-28,player_event,1,495.0,rebound,defensive,player,False
+6616882,1st Half,165,07:50:00,Lafayette,Butler,Lafayette,Cooper Kesler,"Cooper Kesler, rebound defensive",19-28,player_event,1,470.0,rebound,defensive,player,False
+6616882,1st Half,184,06:54:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",23-31,player_event,1,414.0,rebound,defensive,player,False
+6616882,1st Half,186,06:40:00,Lafayette,Butler,Lafayette,Team,"Team, rebound defensive team;",23-31,player_event,1,400.0,rebound,defensive,team,False
+6616882,1st Half,188,06:27:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, rebound defensive",23-31,player_event,1,387.0,rebound,defensive,player,False
+6616882,1st Half,210,05:19:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound offensive",27-36,player_event,1,319.0,rebound,offensive,player,False
+6616882,1st Half,216,04:50:00,Lafayette,Butler,Butler,Samis Calderon,"Samis Calderon, rebound defensive",27-38,player_event,1,290.0,rebound,defensive,player,False
+6616882,1st Half,231,03:15:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, rebound defensive",30-44,player_event,1,195.0,rebound,defensive,player,False
+6616882,1st Half,236,02:52:00,Lafayette,Butler,Butler,Team,"Team, rebound offensive team;",30-44,player_event,1,172.0,rebound,offensive,team,False
+6616882,1st Half,241,02:26:00,Lafayette,Butler,Lafayette,Misha Bednostin,"Misha Bednostin, rebound offensive",30-44,player_event,1,146.0,rebound,offensive,player,False
+6616882,1st Half,244,02:18:00,Lafayette,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound defensive",30-44,player_event,1,138.0,rebound,defensive,player,False
+6616882,1st Half,249,02:01:00,Lafayette,Butler,Butler,Samis Calderon,"Samis Calderon, rebound defensive",30-46,player_event,1,121.0,rebound,defensive,player,False
+6616882,1st Half,261,01:44:00,Lafayette,Butler,Butler,Samis Calderon,"Samis Calderon, rebound defensive",32-49,player_event,1,104.0,rebound,defensive,player,False
+6616882,1st Half,264,01:23:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound offensive",32-49,player_event,1,83.0,rebound,offensive,player,False
+6616882,1st Half,267,01:15:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, rebound defensive",32-49,player_event,1,75.0,rebound,defensive,player,False
+6616882,1st Half,272,00:47:20,Lafayette,Butler,Butler,Jalen Jackson,"Jalen Jackson, rebound defensive",32-51,player_event,1,47.2,rebound,defensive,player,False
+6616882,2nd Half,14,19:20:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, rebound offensive",34-56,player_event,2,1160.0,rebound,offensive,player,False
+6616882,2nd Half,26,17:50:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound offensive",38-61,player_event,2,1070.0,rebound,offensive,player,False
+6616882,2nd Half,37,17:21:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, rebound defensive",41-63,player_event,2,1041.0,rebound,defensive,player,False
+6616882,2nd Half,39,17:03:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",41-63,player_event,2,1023.0,rebound,defensive,player,False
+6616882,2nd Half,43,16:44:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",41-65,player_event,2,1004.0,rebound,defensive,player,False
+6616882,2nd Half,47,16:36:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",41-65,player_event,2,996.0,rebound,defensive,player,False
+6616882,2nd Half,56,16:29:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, rebound offensive",41-67,player_event,2,989.0,rebound,offensive,player,False
+6616882,2nd Half,59,16:20:00,Lafayette,Butler,Lafayette,Team,"Team, rebound offensivedeadball",41-67,player_event,2,980.0,rebound,offensive,team,True
+6616882,2nd Half,64,16:18:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",41-67,player_event,2,978.0,rebound,defensive,player,False
+6616882,2nd Half,68,15:56:00,Lafayette,Butler,Lafayette,Misha Bednostin,"Misha Bednostin, rebound offensive",41-67,player_event,2,956.0,rebound,offensive,player,False
+6616882,2nd Half,73,15:36:00,Lafayette,Butler,Butler,Jalen Jackson,"Jalen Jackson, rebound defensive",43-67,player_event,2,936.0,rebound,defensive,player,False
+6616882,2nd Half,82,15:16:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",43-69,player_event,2,916.0,rebound,defensive,player,False
+6616882,2nd Half,94,14:23:00,Lafayette,Butler,Butler,Team,"Team, rebound defensive team;",43-71,player_event,2,863.0,rebound,defensive,team,False
+6616882,2nd Half,105,13:51:00,Lafayette,Butler,Butler,Samu Adler,"Samu Adler, rebound defensive",43-73,player_event,2,831.0,rebound,defensive,player,False
+6616882,2nd Half,110,13:04:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound offensive",45-73,player_event,2,784.0,rebound,offensive,player,False
+6616882,2nd Half,118,13:01:00,Lafayette,Butler,Butler,Team,"Team, rebound offensivedeadball",45-73,player_event,2,781.0,rebound,offensive,team,True
+6616882,2nd Half,121,12:53:00,Lafayette,Butler,Butler,Samu Adler,"Samu Adler, rebound offensive",45-73,player_event,2,773.0,rebound,offensive,player,False
+6616882,2nd Half,122,12:50:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, rebound defensive",45-73,player_event,2,770.0,rebound,defensive,player,False
+6616882,2nd Half,124,12:42:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, rebound offensive",45-73,player_event,2,762.0,rebound,offensive,player,False
+6616882,2nd Half,126,12:38:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",45-73,player_event,2,758.0,rebound,defensive,player,False
+6616882,2nd Half,130,12:03:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",45-75,player_event,2,723.0,rebound,defensive,player,False
+6616882,2nd Half,134,11:38:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",45-77,player_event,2,698.0,rebound,defensive,player,False
+6616882,2nd Half,136,11:28:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, rebound defensive",45-77,player_event,2,688.0,rebound,defensive,player,False
+6616882,2nd Half,139,10:35:00,Lafayette,Butler,Butler,Team,"Team, rebound offensive team;",47-77,player_event,2,635.0,rebound,offensive,team,False
+6616882,2nd Half,158,09:49:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",47-79,player_event,2,589.0,rebound,defensive,player,False
+6616882,2nd Half,167,09:11:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",47-79,player_event,2,551.0,rebound,defensive,player,False
+6616882,2nd Half,176,08:39:00,Lafayette,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound defensive",47-79,player_event,2,519.0,rebound,defensive,player,False
+6616882,2nd Half,179,08:12:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, rebound offensive",47-81,player_event,2,492.0,rebound,offensive,player,False
+6616882,2nd Half,185,07:52:00,Lafayette,Butler,Lafayette,Cooper Kesler,"Cooper Kesler, rebound offensive",49-81,player_event,2,472.0,rebound,offensive,player,False
+6616882,2nd Half,187,07:49:00,Lafayette,Butler,Butler,Jalen Jackson,"Jalen Jackson, rebound defensive",49-81,player_event,2,469.0,rebound,defensive,player,False
+6616882,2nd Half,191,07:02:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",49-84,player_event,2,422.0,rebound,defensive,player,False
+6616882,2nd Half,193,06:48:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound offensive",49-84,player_event,2,408.0,rebound,offensive,player,False
+6616882,2nd Half,205,06:08:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",49-86,player_event,2,368.0,rebound,defensive,player,False
+6616882,2nd Half,207,05:57:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, rebound defensive",49-86,player_event,2,357.0,rebound,defensive,player,False
+6616882,2nd Half,213,05:17:00,Lafayette,Butler,Butler,Samis Calderon,"Samis Calderon, rebound defensive",52-89,player_event,2,317.0,rebound,defensive,player,False
+6616882,2nd Half,230,04:24:00,Lafayette,Butler,Lafayette,Team,"Team, rebound offensivedeadball",52-92,player_event,2,264.0,rebound,offensive,team,True
+6616882,2nd Half,241,04:12:00,Lafayette,Butler,Butler,Team,"Team, rebound offensivedeadball",53-92,player_event,2,252.0,rebound,offensive,team,True
+6616882,2nd Half,248,03:32:00,Lafayette,Butler,Butler,Christian Moore,"Christian Moore, rebound defensive",55-93,player_event,2,212.0,rebound,defensive,player,False
+6616882,2nd Half,250,03:25:00,Lafayette,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound offensive",55-93,player_event,2,205.0,rebound,offensive,player,False
+6616882,2nd Half,252,03:12:00,Lafayette,Butler,Butler,Baron Walker,"Baron Walker, rebound offensive",55-93,player_event,2,192.0,rebound,offensive,player,False
+6616882,2nd Half,266,02:50:00,Lafayette,Butler,Butler,Herly Brutus,"Herly Brutus, rebound defensive",55-96,player_event,2,170.0,rebound,defensive,player,False
+6616882,2nd Half,268,02:41:00,Lafayette,Butler,Lafayette,Ashton Wallace,"Ashton Wallace, rebound defensive",55-96,player_event,2,161.0,rebound,defensive,player,False
+6616882,2nd Half,270,02:24:00,Lafayette,Butler,Butler,Kevin Ndzie,"Kevin Ndzie, rebound defensive",55-96,player_event,2,144.0,rebound,defensive,player,False
+6616882,2nd Half,272,01:58:00,Lafayette,Butler,Butler,Baron Walker,"Baron Walker, rebound offensive",55-96,player_event,2,118.0,rebound,offensive,player,False
+6616882,2nd Half,284,01:24:00,Lafayette,Butler,Lafayette,Luke Bevilacqua,"Luke Bevilacqua, rebound defensive",57-96,player_event,2,84.0,rebound,defensive,player,False
+6616882,2nd Half,287,00:57:40,Lafayette,Butler,Butler,Team,"Team, rebound defensive team;",57-96,player_event,2,57.4,rebound,defensive,team,False
+6616882,2nd Half,290,00:39:80,Lafayette,Butler,Lafayette,AJ Collins,"AJ Collins, rebound defensive",57-96,player_event,2,39.8,rebound,defensive,player,False
+6616882,2nd Half,294,00:05:00,Lafayette,Butler,Butler,Christian Moore,"Christian Moore, rebound offensive",60-96,player_event,2,5.0,rebound,offensive,player,False

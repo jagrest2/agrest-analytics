@@ -1,0 +1,91 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654480,1st Half,4,19:40,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, foul shooting",0-0,player_event,4,Nyk Lewis shooting foul (Tylik Weeks draws the foul),1,1180.0,foul_committed,shooting
+6654480,1st Half,5,19:40,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",0-0,player_event,4,Nyk Lewis shooting foul (Tylik Weeks draws the foul),1,1180.0,foul_drawn,
+6654480,1st Half,14,19:01,VCU,Memphis,Memphis,Maxim Logue,"Maxim Logue, foul personal",0-0,player_event,14,Maxim Logue personal foul (Lazar Djokovic draws the foul),1,1141.0,foul_committed,personal
+6654480,1st Half,15,19:01,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foulon",0-0,player_event,14,Maxim Logue personal foul (Lazar Djokovic draws the foul),1,1141.0,foul_drawn,
+6654480,1st Half,47,15:43,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, foul personal",5-11,player_event,52,Corneilous Williams personal foul (Lazar Djokovic draws the foul),1,943.0,foul_committed,personal
+6654480,1st Half,48,15:43,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foulon",5-11,player_event,52,Corneilous Williams personal foul (Lazar Djokovic draws the foul),1,943.0,foul_drawn,
+6654480,1st Half,62,14:15,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, foul personal",8-14,player_event,68,Julius Thedford personal foul (Blake Harper draws the foul),1,855.0,foul_committed,personal
+6654480,1st Half,63,14:15,VCU,Memphis,VCU,Blake Harper,"Blake Harper, foulon",8-14,player_event,68,Julius Thedford personal foul (Blake Harper draws the foul),1,855.0,foul_drawn,
+6654480,1st Half,84,12:58,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foul personal",14-14,player_event,92,Tylik Weeks personal foul (Torey Alston draws the foul),1,778.0,foul_committed,personal
+6654480,1st Half,85,12:58,VCU,Memphis,VCU,Torey Alston,"Torey Alston, foulon",14-14,player_event,92,Tylik Weeks personal foul (Torey Alston draws the foul),1,778.0,foul_drawn,
+6654480,1st Half,98,12:07,VCU,Memphis,VCU,Michael Belle,"Michael Belle, foul shooting",17-14,player_event,107,Michael Belle shooting foul (Tylik Weeks draws the foul),1,727.0,foul_committed,shooting
+6654480,1st Half,99,12:07,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",17-14,player_event,107,Michael Belle shooting foul (Tylik Weeks draws the foul),1,727.0,foul_drawn,
+6654480,1st Half,116,10:57,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, foul shooting",19-15,player_event,126,Ahmad Nowell shooting foul (Josh Holloway draws the foul),1,657.0,foul_committed,shooting
+6654480,1st Half,117,10:57,VCU,Memphis,Memphis,Josh Holloway,"Josh Holloway, foulon",19-15,player_event,126,Ahmad Nowell shooting foul (Josh Holloway draws the foul),1,657.0,foul_drawn,
+6654480,1st Half,137,08:54,VCU,Memphis,Memphis,Josh Holloway,"Josh Holloway, foul shooting",24-19,player_event,147,Josh Holloway shooting foul (Nyk Lewis draws the foul),1,534.0,foul_committed,shooting
+6654480,1st Half,138,08:54,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, foulon",24-19,player_event,147,Josh Holloway shooting foul (Nyk Lewis draws the foul),1,534.0,foul_drawn,
+6654480,1st Half,148,07:54,VCU,Memphis,Memphis,Josh Holloway,"Josh Holloway, foul personal",29-22,player_event,158,Josh Holloway personal foul (Blake Harper draws the foul),1,474.0,foul_committed,personal
+6654480,1st Half,149,07:54,VCU,Memphis,VCU,Blake Harper,"Blake Harper, foulon",29-22,player_event,158,Josh Holloway personal foul (Blake Harper draws the foul),1,474.0,foul_drawn,
+6654480,1st Half,153,07:48,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, foul shooting",29-22,player_event,162,Corneilous Williams shooting foul (Torey Alston draws the foul),1,468.0,foul_committed,shooting
+6654480,1st Half,154,07:48,VCU,Memphis,VCU,Torey Alston,"Torey Alston, foulon",29-22,player_event,162,Corneilous Williams shooting foul (Torey Alston draws the foul),1,468.0,foul_drawn,
+6654480,1st Half,169,05:52,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foul personal",33-29,player_event,179,Lazar Djokovic personal foul (William Whorton draws the foul),1,352.0,foul_committed,personal
+6654480,1st Half,170,05:52,VCU,Memphis,Memphis,William Whorton,"William Whorton, foulon",33-29,player_event,179,Lazar Djokovic personal foul (William Whorton draws the foul),1,352.0,foul_drawn,
+6654480,1st Half,174,05:16,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foul shooting",33-31,player_event,184,Lazar Djokovic shooting foul (Tylik Weeks draws the foul),1,316.0,foul_committed,shooting
+6654480,1st Half,175,05:16,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",33-31,player_event,184,Lazar Djokovic shooting foul (Tylik Weeks draws the foul),1,316.0,foul_drawn,
+6654480,1st Half,186,04:55,VCU,Memphis,VCU,Michael Belle,"Michael Belle, foul shooting",33-32,player_event,195,Michael Belle shooting foul (Rihards Vavers draws the foul),1,295.0,foul_committed,shooting
+6654480,1st Half,187,04:55,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, foulon",33-32,player_event,195,Michael Belle shooting foul (Rihards Vavers draws the foul),1,295.0,foul_drawn,
+6654480,1st Half,199,03:32,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, foul shooting",39-36,player_event,209,Nyk Lewis shooting foul (Luke Almodovar draws the foul),1,212.0,foul_committed,shooting
+6654480,1st Half,200,03:32,VCU,Memphis,Memphis,Luke Almodovar,"Luke Almodovar, foulon",39-36,player_event,209,Nyk Lewis shooting foul (Luke Almodovar draws the foul),1,212.0,foul_drawn,
+6654480,1st Half,206,03:23,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foul personal",39-38,player_event,215,Jayden Reid personal foul (Ahmad Nowell draws the foul),1,203.0,foul_committed,personal
+6654480,1st Half,207,03:23,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, foulon",39-38,player_event,215,Jayden Reid personal foul (Ahmad Nowell draws the foul),1,203.0,foul_drawn,
+6654480,1st Half,211,02:33,VCU,Memphis,VCU,Torey Alston,"Torey Alston, foul shooting",41-40,player_event,220,Torey Alston shooting foul (Tylik Weeks draws the foul),1,153.0,foul_committed,shooting
+6654480,1st Half,212,02:33,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",41-40,player_event,220,Torey Alston shooting foul (Tylik Weeks draws the foul),1,153.0,foul_drawn,
+6654480,1st Half,216,01:58,VCU,Memphis,VCU,Sammy Jackson,"Sammy Jackson, foul shooting",43-42,player_event,224,Sammy Jackson shooting foul (Jayden Reid draws the foul),1,118.0,foul_committed,shooting
+6654480,1st Half,217,01:58,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",43-42,player_event,224,Sammy Jackson shooting foul (Jayden Reid draws the foul),1,118.0,foul_drawn,
+6654480,1st Half,220,01:32,VCU,Memphis,Memphis,William Whorton,"William Whorton, foul shooting",43-44,player_event,227,William Whorton shooting foul (Tyrell Ward draws the foul),1,92.0,foul_committed,shooting
+6654480,1st Half,221,01:32,VCU,Memphis,VCU,Tyrell Ward,"Tyrell Ward, foulon",43-44,player_event,227,William Whorton shooting foul (Tyrell Ward draws the foul),1,92.0,foul_drawn,
+6654480,2nd Half,11,19:47,VCU,Memphis,Memphis,Maxim Logue,"Maxim Logue, foul personal",48-44,player_event,11,Maxim Logue personal foul (Nyk Lewis draws the foul),2,1187.0,foul_committed,personal
+6654480,2nd Half,12,19:47,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, foulon",48-44,player_event,11,Maxim Logue personal foul (Nyk Lewis draws the foul),2,1187.0,foul_drawn,
+6654480,2nd Half,14,19:21,VCU,Memphis,VCU,Brandon Jennings,"Brandon Jennings, foul personal",50-44,player_event,13,Brandon Jennings personal foul (Jayden Reid draws the foul),2,1161.0,foul_committed,personal
+6654480,2nd Half,15,19:21,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",50-44,player_event,13,Brandon Jennings personal foul (Jayden Reid draws the foul),2,1161.0,foul_drawn,
+6654480,2nd Half,35,17:39,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foul shooting",54-46,player_event,35,Tylik Weeks shooting foul (Lazar Djokovic draws the foul),2,1059.0,foul_committed,shooting
+6654480,2nd Half,36,17:39,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foulon",54-46,player_event,35,Tylik Weeks shooting foul (Lazar Djokovic draws the foul),2,1059.0,foul_drawn,
+6654480,2nd Half,41,16:55,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, foul shooting",56-49,player_event,40,Rihards Vavers shooting foul (Nyk Lewis draws the foul),2,1015.0,foul_committed,shooting
+6654480,2nd Half,42,16:55,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, foulon",56-49,player_event,40,Rihards Vavers shooting foul (Nyk Lewis draws the foul),2,1015.0,foul_drawn,
+6654480,2nd Half,46,16:48,VCU,Memphis,VCU,Brandon Jennings,"Brandon Jennings, foul shooting",57-51,player_event,44,Brandon Jennings shooting foul (Jayden Reid draws the foul),2,1008.0,foul_committed,shooting
+6654480,2nd Half,47,16:48,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",57-51,player_event,44,Brandon Jennings shooting foul (Jayden Reid draws the foul),2,1008.0,foul_drawn,
+6654480,2nd Half,48,16:32,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, foul shooting",57-52,player_event,45,Corneilous Williams shooting foul (Lazar Djokovic draws the foul),2,992.0,foul_committed,shooting
+6654480,2nd Half,49,16:32,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foulon",57-52,player_event,45,Corneilous Williams shooting foul (Lazar Djokovic draws the foul),2,992.0,foul_drawn,
+6654480,2nd Half,52,16:20,VCU,Memphis,VCU,Michael Belle,"Michael Belle, foul shooting",59-54,player_event,48,Michael Belle shooting foul (Julius Thedford draws the foul),2,980.0,foul_committed,shooting
+6654480,2nd Half,53,16:20,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, foulon",59-54,player_event,48,Michael Belle shooting foul (Julius Thedford draws the foul),2,980.0,foul_drawn,
+6654480,2nd Half,59,15:37,VCU,Memphis,VCU,Brandon Jennings,"Brandon Jennings, foul personal",61-55,player_event,54,Brandon Jennings personal foul (Rihards Vavers draws the foul),2,937.0,foul_committed,personal
+6654480,2nd Half,60,15:37,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, foulon",61-55,player_event,54,Brandon Jennings personal foul (Rihards Vavers draws the foul),2,937.0,foul_drawn,
+6654480,2nd Half,66,15:05,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foul personal",61-58,player_event,60,Jayden Reid personal foul (Lazar Djokovic draws the foul),2,905.0,foul_committed,personal
+6654480,2nd Half,67,15:05,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foulon",61-58,player_event,60,Jayden Reid personal foul (Lazar Djokovic draws the foul),2,905.0,foul_drawn,
+6654480,2nd Half,68,14:57,VCU,Memphis,Memphis,William Whorton,"William Whorton, foul personal",61-58,player_event,61,William Whorton personal foul (Lazar Djokovic draws the foul),2,897.0,foul_committed,personal
+6654480,2nd Half,69,14:57,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foulon",61-58,player_event,61,William Whorton personal foul (Lazar Djokovic draws the foul),2,897.0,foul_drawn,
+6654480,2nd Half,81,13:06,VCU,Memphis,Memphis,William Whorton,"William Whorton, foul shooting",64-62,player_event,74,William Whorton shooting foul (Lazar Djokovic draws the foul),2,786.0,foul_committed,shooting
+6654480,2nd Half,82,13:06,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foulon",64-62,player_event,74,William Whorton shooting foul (Lazar Djokovic draws the foul),2,786.0,foul_drawn,
+6654480,2nd Half,91,12:50,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, foul shooting",66-62,player_event,84,Ahmad Nowell shooting foul (Corneilous Williams draws the foul),2,770.0,foul_committed,shooting
+6654480,2nd Half,92,12:50,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, foulon",66-62,player_event,84,Ahmad Nowell shooting foul (Corneilous Williams draws the foul),2,770.0,foul_drawn,
+6654480,2nd Half,106,11:38,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, foul personal",66-64,player_event,101,Julius Thedford personal foul (Blake Harper draws the foul),2,698.0,foul_committed,personal
+6654480,2nd Half,107,11:38,VCU,Memphis,VCU,Blake Harper,"Blake Harper, foulon",66-64,player_event,101,Julius Thedford personal foul (Blake Harper draws the foul),2,698.0,foul_drawn,
+6654480,2nd Half,122,10:30,VCU,Memphis,Memphis,Luke Almodovar,"Luke Almodovar, foul shooting",69-66,player_event,119,Luke Almodovar shooting foul (Tyrell Ward draws the foul),2,630.0,foul_committed,shooting
+6654480,2nd Half,123,10:30,VCU,Memphis,VCU,Tyrell Ward,"Tyrell Ward, foulon",69-66,player_event,119,Luke Almodovar shooting foul (Tyrell Ward draws the foul),2,630.0,foul_drawn,
+6654480,2nd Half,130,10:18,VCU,Memphis,VCU,Tyrell Ward,"Tyrell Ward, foul shooting",69-66,player_event,126,Tyrell Ward shooting foul (Tylik Weeks draws the foul),2,618.0,foul_committed,shooting
+6654480,2nd Half,131,10:18,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",69-66,player_event,126,Tyrell Ward shooting foul (Tylik Weeks draws the foul),2,618.0,foul_drawn,
+6654480,2nd Half,136,09:56,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foul shooting",72-67,player_event,131,Lazar Djokovic shooting foul (Tylik Weeks draws the foul),2,596.0,foul_committed,shooting
+6654480,2nd Half,137,09:56,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",72-67,player_event,131,Lazar Djokovic shooting foul (Tylik Weeks draws the foul),2,596.0,foul_drawn,
+6654480,2nd Half,160,08:20,VCU,Memphis,Memphis,Josh Holloway,"Josh Holloway, foul shooting",74-72,player_event,156,Josh Holloway shooting foul (Nyk Lewis draws the foul),2,500.0,foul_committed,shooting
+6654480,2nd Half,161,08:20,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, foulon",74-72,player_event,156,Josh Holloway shooting foul (Nyk Lewis draws the foul),2,500.0,foul_drawn,
+6654480,2nd Half,166,08:00,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, foul shooting",76-72,player_event,161,Ahmad Nowell shooting foul (Jayden Reid draws the foul),2,480.0,foul_committed,shooting
+6654480,2nd Half,167,08:00,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",76-72,player_event,161,Ahmad Nowell shooting foul (Jayden Reid draws the foul),2,480.0,foul_drawn,
+6654480,2nd Half,181,07:04,VCU,Memphis,Memphis,Luke Almodovar,"Luke Almodovar, foul shooting",76-76,player_event,175,Luke Almodovar shooting foul (Ahmad Nowell draws the foul),2,424.0,foul_committed,shooting
+6654480,2nd Half,182,07:04,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, foulon",76-76,player_event,175,Luke Almodovar shooting foul (Ahmad Nowell draws the foul),2,424.0,foul_drawn,
+6654480,2nd Half,193,05:21,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, foul shooting",81-78,player_event,187,Ahmad Nowell shooting foul (Tylik Weeks draws the foul),2,321.0,foul_committed,shooting
+6654480,2nd Half,194,05:21,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",81-78,player_event,187,Ahmad Nowell shooting foul (Tylik Weeks draws the foul),2,321.0,foul_drawn,
+6654480,2nd Half,201,05:20,VCU,Memphis,VCU,Brandon Jennings,"Brandon Jennings, foul personal",81-79,player_event,194,Brandon Jennings personal foul (Rihards Vavers draws the foul),2,320.0,foul_committed,personal
+6654480,2nd Half,202,05:20,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, foulon",81-79,player_event,194,Brandon Jennings personal foul (Rihards Vavers draws the foul),2,320.0,foul_drawn,
+6654480,2nd Half,207,04:58,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, foul shooting",81-80,player_event,199,Julius Thedford shooting foul (Blake Harper draws the foul),2,298.0,foul_committed,shooting
+6654480,2nd Half,208,04:58,VCU,Memphis,VCU,Blake Harper,"Blake Harper, foulon",81-80,player_event,199,Julius Thedford shooting foul (Blake Harper draws the foul),2,298.0,foul_drawn,
+6654480,2nd Half,213,04:41,VCU,Memphis,VCU,Torey Alston,"Torey Alston, foul shooting",83-80,player_event,204,Torey Alston shooting foul (Tylik Weeks draws the foul),2,281.0,foul_committed,shooting
+6654480,2nd Half,214,04:41,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",83-80,player_event,204,Torey Alston shooting foul (Tylik Weeks draws the foul),2,281.0,foul_drawn,
+6654480,2nd Half,222,03:31,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foul shooting",85-82,player_event,214,Lazar Djokovic shooting foul (Tylik Weeks draws the foul),2,211.0,foul_committed,shooting
+6654480,2nd Half,223,03:31,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",85-82,player_event,214,Lazar Djokovic shooting foul (Tylik Weeks draws the foul),2,211.0,foul_drawn,
+6654480,2nd Half,229,03:02,VCU,Memphis,VCU,Torey Alston,"Torey Alston, foul shooting",85-83,player_event,221,Torey Alston shooting foul (Jayden Reid draws the foul),2,182.0,foul_committed,shooting
+6654480,2nd Half,230,03:02,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",85-83,player_event,221,Torey Alston shooting foul (Jayden Reid draws the foul),2,182.0,foul_drawn,
+6654480,2nd Half,256,00:49,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foul shooting",87-87,player_event,248,Jayden Reid shooting foul (Nyk Lewis draws the foul),2,49.0,foul_committed,shooting
+6654480,2nd Half,257,00:49,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, foulon",87-87,player_event,248,Jayden Reid shooting foul (Nyk Lewis draws the foul),2,49.0,foul_drawn,
+6654480,2nd Half,273,00:05,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, foul shooting",88-87,player_event,267,Lazar Djokovic shooting foul (Jayden Reid draws the foul),2,5.0,foul_committed,shooting
+6654480,2nd Half,274,00:05,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",88-87,player_event,267,Lazar Djokovic shooting foul (Jayden Reid draws the foul),2,5.0,foul_drawn,

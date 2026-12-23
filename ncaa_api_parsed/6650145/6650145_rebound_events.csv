@@ -1,0 +1,93 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650145,1st Half,7,19:07,Idaho St.,Air Force,Air Force,Justin Hinds,"Justin Hinds, rebound defensive",3-0,player_event,8,Justin Hinds defensive rebound,1,1147.0,rebound,defensive,player,False
+6650145,1st Half,11,18:41,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",3-2,player_event,12,Malachi Johnson defensive rebound,1,1121.0,rebound,defensive,player,False
+6650145,1st Half,16,17:48,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",7-4,player_event,18,Caleb Walker defensive rebound,1,1068.0,rebound,defensive,player,False
+6650145,1st Half,18,17:48,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",7-4,player_event,21,Team defensive rebound,1,1068.0,rebound,defensive,team,False
+6650145,1st Half,36,16:38,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",9-8,player_event,40,Caleb Walker defensive rebound,1,998.0,rebound,defensive,player,False
+6650145,1st Half,42,16:17,Idaho St.,Air Force,Air Force,Team,"Team, rebound defensive",9-8,player_event,46,Team defensive rebound,1,977.0,rebound,defensive,team,False
+6650145,1st Half,61,15:00,Idaho St.,Air Force,Idaho St.,Elijah Garner,"Elijah Garner, rebound defensive",9-11,player_event,65,Elijah Garner defensive rebound,1,900.0,rebound,defensive,player,False
+6650145,1st Half,77,14:33,Idaho St.,Air Force,Air Force,Brendan Martin,"Brendan Martin, rebound defensive",9-11,player_event,80,Brendan Martin defensive rebound,1,873.0,rebound,defensive,player,False
+6650145,1st Half,91,13:28,Idaho St.,Air Force,Air Force,Brendan Martin,"Brendan Martin, rebound defensive",12-13,player_event,94,Brendan Martin defensive rebound,1,808.0,rebound,defensive,player,False
+6650145,1st Half,100,12:56,Idaho St.,Air Force,Air Force,AJ Patterson,"AJ Patterson, rebound defensive",12-13,player_event,104,AJ Patterson defensive rebound,1,776.0,rebound,defensive,player,False
+6650145,1st Half,108,12:36,Idaho St.,Air Force,Idaho St.,Kenyon DeMuynck,"Kenyon DeMuynck, rebound defensive",12-15,player_event,112,Kenyon DeMuynck defensive rebound,1,756.0,rebound,defensive,player,False
+6650145,1st Half,110,12:35,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",12-15,player_event,115,Malachi Johnson defensive rebound,1,755.0,rebound,defensive,player,False
+6650145,1st Half,112,12:35,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",12-15,player_event,118,Caleb Walker defensive rebound,1,755.0,rebound,defensive,player,False
+6650145,1st Half,134,11:35,Idaho St.,Air Force,Idaho St.,Joven Dulay,"Joven Dulay, rebound defensive",17-20,player_event,137,Joven Dulay defensive rebound,1,695.0,rebound,defensive,player,False
+6650145,1st Half,138,11:10,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",20-20,player_event,142,Malachi Johnson defensive rebound,1,670.0,rebound,defensive,player,False
+6650145,1st Half,151,10:49,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",22-21,player_event,153,Malachi Johnson defensive rebound,1,649.0,rebound,defensive,player,False
+6650145,1st Half,155,10:34,Idaho St.,Air Force,Air Force,Grant Best,"Grant Best, rebound defensive",22-21,player_event,158,Grant Best defensive rebound,1,634.0,rebound,defensive,player,False
+6650145,1st Half,161,10:18,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",22-23,player_event,164,Caleb Walker defensive rebound,1,618.0,rebound,defensive,player,False
+6650145,1st Half,174,09:39,Idaho St.,Air Force,Idaho St.,Eyal Harel,"Eyal Harel, rebound defensive",24-25,player_event,177,Eyal Harel defensive rebound,1,579.0,rebound,defensive,player,False
+6650145,1st Half,178,09:35,Idaho St.,Air Force,Air Force,Team,"Team, rebound defensive",24-25,player_event,181,Team defensive rebound,1,575.0,rebound,defensive,team,False
+6650145,1st Half,180,09:14,Idaho St.,Air Force,Air Force,Brendan Martin,"Brendan Martin, rebound defensive",24-25,player_event,184,Brendan Martin defensive rebound,1,554.0,rebound,defensive,player,False
+6650145,1st Half,199,08:26,Idaho St.,Air Force,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",27-27,player_event,203,Lucas Hobin defensive rebound,1,506.0,rebound,defensive,player,False
+6650145,1st Half,212,07:42,Idaho St.,Air Force,Air Force,Brendan Martin,"Brendan Martin, rebound defensive",29-30,player_event,216,Brendan Martin defensive rebound,1,462.0,rebound,defensive,player,False
+6650145,1st Half,223,06:14,Idaho St.,Air Force,Idaho St.,Isaac Palmer,"Isaac Palmer, rebound defensive",31-32,player_event,228,Isaac Palmer defensive rebound,1,374.0,rebound,defensive,player,False
+6650145,1st Half,225,05:56,Idaho St.,Air Force,Air Force,Justin Hinds,"Justin Hinds, rebound defensive",31-32,player_event,231,Justin Hinds defensive rebound,1,356.0,rebound,defensive,player,False
+6650145,1st Half,227,05:48,Idaho St.,Air Force,Air Force,Eli Robinson,"Eli Robinson, rebound defensive",31-32,player_event,234,Eli Robinson defensive rebound,1,348.0,rebound,defensive,player,False
+6650145,1st Half,242,05:09,Idaho St.,Air Force,Air Force,Josh Gatete,"Josh Gatete, rebound defensive",35-32,player_event,250,Josh Gatete defensive rebound,1,309.0,rebound,defensive,player,False
+6650145,1st Half,263,04:34,Idaho St.,Air Force,Idaho St.,Elijah Garner,"Elijah Garner, rebound defensive",37-34,player_event,271,Elijah Garner defensive rebound,1,274.0,rebound,defensive,player,False
+6650145,1st Half,267,04:34,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",37-34,player_event,274,Team defensive rebound,1,274.0,rebound,defensive,team,False
+6650145,1st Half,269,04:33,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",37-34,player_event,276,Caleb Walker defensive rebound,1,273.0,rebound,defensive,player,False
+6650145,1st Half,284,04:03,Idaho St.,Air Force,Idaho St.,Elijah Garner,"Elijah Garner, rebound defensive",37-36,player_event,291,Elijah Garner defensive rebound,1,243.0,rebound,defensive,player,False
+6650145,1st Half,286,03:56,Idaho St.,Air Force,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",37-36,player_event,294,Lucas Hobin defensive rebound,1,236.0,rebound,defensive,player,False
+6650145,1st Half,288,03:34,Idaho St.,Air Force,Idaho St.,Malik Johnson,"Malik Johnson, rebound defensive",37-36,player_event,297,Malik Johnson defensive rebound,1,214.0,rebound,defensive,player,False
+6650145,1st Half,301,02:42,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",39-36,player_event,310,Malachi Johnson defensive rebound,1,162.0,rebound,defensive,player,False
+6650145,1st Half,303,02:16,Idaho St.,Air Force,Idaho St.,Eyal Harel,"Eyal Harel, rebound defensive",39-36,player_event,313,Eyal Harel defensive rebound,1,136.0,rebound,defensive,player,False
+6650145,1st Half,305,02:15,Idaho St.,Air Force,Air Force,Justin Hinds,"Justin Hinds, rebound defensive",39-36,player_event,316,Justin Hinds defensive rebound,1,135.0,rebound,defensive,player,False
+6650145,1st Half,307,02:10,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",39-36,player_event,319,Team defensive rebound,1,130.0,rebound,defensive,team,False
+6650145,1st Half,313,01:46,Idaho St.,Air Force,Air Force,Grant Best,"Grant Best, rebound defensive",39-36,player_event,326,Grant Best defensive rebound,1,106.0,rebound,defensive,player,False
+6650145,1st Half,315,01:28,Idaho St.,Air Force,Idaho St.,Eyal Harel,"Eyal Harel, rebound defensive",39-36,player_event,329,Eyal Harel defensive rebound,1,88.0,rebound,defensive,player,False
+6650145,1st Half,319,01:22,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",39-36,player_event,332,Team defensive rebound,1,82.0,rebound,defensive,team,False
+6650145,1st Half,323,01:08,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",40-36,player_event,337,Malachi Johnson defensive rebound,1,68.0,rebound,defensive,player,False
+6650145,1st Half,325,00:55,Idaho St.,Air Force,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",40-36,player_event,340,Lucas Hobin defensive rebound,1,55.0,rebound,defensive,player,False
+6650145,1st Half,327,00:46,Idaho St.,Air Force,Air Force,Ethan Greenberg,"Ethan Greenberg, rebound defensive",40-36,player_event,343,Ethan Greenberg defensive rebound,1,46.0,rebound,defensive,player,False
+6650145,1st Half,336,00:07,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",40-39,player_event,353,Malachi Johnson defensive rebound,1,7.0,rebound,defensive,player,False
+6650145,1st Half,338,00:07,Idaho St.,Air Force,Idaho St.,Isaac Palmer,"Isaac Palmer, rebound defensive",40-39,player_event,356,Isaac Palmer defensive rebound,1,7.0,rebound,defensive,player,False
+6650145,2nd Half,16,19:18,Idaho St.,Air Force,Idaho St.,Macarhy Morris,"Macarhy Morris, rebound defensive",45-41,player_event,16,Macarhy Morris defensive rebound,2,1158.0,rebound,defensive,player,False
+6650145,2nd Half,21,18:14,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",47-43,player_event,22,Caleb Walker defensive rebound,2,1094.0,rebound,defensive,player,False
+6650145,2nd Half,23,18:03,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",47-43,player_event,24,Caleb Walker defensive rebound,2,1083.0,rebound,defensive,player,False
+6650145,2nd Half,32,17:24,Idaho St.,Air Force,Idaho St.,Ty Virgil,"Ty Virgil, rebound defensive",49-45,player_event,34,Ty Virgil defensive rebound,2,1044.0,rebound,defensive,player,False
+6650145,2nd Half,36,17:08,Idaho St.,Air Force,Idaho St.,Isaac Palmer,"Isaac Palmer, rebound defensive",51-45,player_event,39,Isaac Palmer defensive rebound,2,1028.0,rebound,defensive,player,False
+6650145,2nd Half,38,17:00,Idaho St.,Air Force,Air Force,Justin Hinds,"Justin Hinds, rebound defensive",51-45,player_event,42,Justin Hinds defensive rebound,2,1020.0,rebound,defensive,player,False
+6650145,2nd Half,67,15:51,Idaho St.,Air Force,Idaho St.,Isaac Palmer,"Isaac Palmer, rebound defensive",55-51,player_event,67,Isaac Palmer defensive rebound,2,951.0,rebound,defensive,player,False
+6650145,2nd Half,69,15:34,Idaho St.,Air Force,Idaho St.,Joven Dulay,"Joven Dulay, rebound defensive",55-51,player_event,70,Joven Dulay defensive rebound,2,934.0,rebound,defensive,player,False
+6650145,2nd Half,71,15:28,Idaho St.,Air Force,Air Force,Ethan Greenberg,"Ethan Greenberg, rebound defensive",55-51,player_event,73,Ethan Greenberg defensive rebound,2,928.0,rebound,defensive,player,False
+6650145,2nd Half,83,14:27,Idaho St.,Air Force,Idaho St.,Isaac Palmer,"Isaac Palmer, rebound defensive",58-53,player_event,85,Isaac Palmer defensive rebound,2,867.0,rebound,defensive,player,False
+6650145,2nd Half,85,13:59,Idaho St.,Air Force,Idaho St.,Macarhy Morris,"Macarhy Morris, rebound defensive",58-53,player_event,88,Macarhy Morris defensive rebound,2,839.0,rebound,defensive,player,False
+6650145,2nd Half,99,13:03,Idaho St.,Air Force,Idaho St.,Kenyon DeMuynck,"Kenyon DeMuynck, rebound defensive",60-58,player_event,102,Kenyon DeMuynck defensive rebound,2,783.0,rebound,defensive,player,False
+6650145,2nd Half,101,12:50,Idaho St.,Air Force,Air Force,Grant Best,"Grant Best, rebound defensive",60-58,player_event,105,Grant Best defensive rebound,2,770.0,rebound,defensive,player,False
+6650145,2nd Half,111,12:34,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",60-60,player_event,113,Team defensive rebound,2,754.0,rebound,defensive,team,False
+6650145,2nd Half,125,11:25,Idaho St.,Air Force,Air Force,Justin Hinds,"Justin Hinds, rebound defensive",63-65,player_event,127,Justin Hinds defensive rebound,2,685.0,rebound,defensive,player,False
+6650145,2nd Half,127,11:18,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",63-65,player_event,130,Caleb Walker defensive rebound,2,678.0,rebound,defensive,player,False
+6650145,2nd Half,129,11:16,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",63-65,player_event,133,Caleb Walker defensive rebound,2,676.0,rebound,defensive,player,False
+6650145,2nd Half,131,11:16,Idaho St.,Air Force,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",63-65,player_event,136,Caleb Walker defensive rebound,2,676.0,rebound,defensive,player,False
+6650145,2nd Half,135,11:16,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",63-66,player_event,139,Team defensive rebound,2,676.0,rebound,defensive,team,False
+6650145,2nd Half,145,10:57,Idaho St.,Air Force,Idaho St.,Ty Virgil,"Ty Virgil, rebound defensive",65-66,player_event,150,Ty Virgil defensive rebound,2,657.0,rebound,defensive,player,False
+6650145,2nd Half,147,10:56,Idaho St.,Air Force,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",65-66,player_event,153,Lucas Hobin defensive rebound,2,656.0,rebound,defensive,player,False
+6650145,2nd Half,150,10:19,Idaho St.,Air Force,Air Force,Kam Sanders,"Kam Sanders, rebound defensive",65-68,player_event,157,Kam Sanders defensive rebound,2,619.0,rebound,defensive,player,False
+6650145,2nd Half,153,09:41,Idaho St.,Air Force,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",65-70,player_event,161,Lucas Hobin defensive rebound,2,581.0,rebound,defensive,player,False
+6650145,2nd Half,155,09:30,Idaho St.,Air Force,Idaho St.,Ty Virgil,"Ty Virgil, rebound defensive",65-70,player_event,164,Ty Virgil defensive rebound,2,570.0,rebound,defensive,player,False
+6650145,2nd Half,175,08:37,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",65-70,player_event,183,Malachi Johnson defensive rebound,2,517.0,rebound,defensive,player,False
+6650145,2nd Half,177,08:30,Idaho St.,Air Force,Air Force,Brendan Martin,"Brendan Martin, rebound defensive",65-70,player_event,186,Brendan Martin defensive rebound,2,510.0,rebound,defensive,player,False
+6650145,2nd Half,186,07:36,Idaho St.,Air Force,Air Force,Grant Best,"Grant Best, rebound defensive",67-72,player_event,195,Grant Best defensive rebound,2,456.0,rebound,defensive,player,False
+6650145,2nd Half,195,07:31,Idaho St.,Air Force,Air Force,Team,"Team, rebound defensive",67-72,player_event,203,Team defensive rebound,2,451.0,rebound,defensive,team,False
+6650145,2nd Half,199,07:29,Idaho St.,Air Force,Idaho St.,Kenyon DeMuynck,"Kenyon DeMuynck, rebound defensive",67-72,player_event,207,Kenyon DeMuynck defensive rebound,2,449.0,rebound,defensive,player,False
+6650145,2nd Half,201,07:09,Idaho St.,Air Force,Idaho St.,Isaac Palmer,"Isaac Palmer, rebound defensive",67-72,player_event,210,Isaac Palmer defensive rebound,2,429.0,rebound,defensive,player,False
+6650145,2nd Half,205,06:47,Idaho St.,Air Force,Idaho St.,Nathan Amoran,"Nathan Amoran, rebound defensive",67-72,player_event,215,Nathan Amoran defensive rebound,2,407.0,rebound,defensive,player,False
+6650145,2nd Half,211,06:26,Idaho St.,Air Force,Idaho St.,Isaac Palmer,"Isaac Palmer, rebound defensive",69-72,player_event,221,Isaac Palmer defensive rebound,2,386.0,rebound,defensive,player,False
+6650145,2nd Half,213,06:12,Idaho St.,Air Force,Idaho St.,Nathan Amoran,"Nathan Amoran, rebound defensive",69-72,player_event,224,Nathan Amoran defensive rebound,2,372.0,rebound,defensive,player,False
+6650145,2nd Half,215,06:11,Idaho St.,Air Force,Air Force,Brendan Martin,"Brendan Martin, rebound defensive",69-72,player_event,227,Brendan Martin defensive rebound,2,371.0,rebound,defensive,player,False
+6650145,2nd Half,217,05:54,Idaho St.,Air Force,Air Force,Grant Best,"Grant Best, rebound defensive",69-72,player_event,230,Grant Best defensive rebound,2,354.0,rebound,defensive,player,False
+6650145,2nd Half,223,05:25,Idaho St.,Air Force,Idaho St.,Kenyon DeMuynck,"Kenyon DeMuynck, rebound defensive",69-74,player_event,237,Kenyon DeMuynck defensive rebound,2,325.0,rebound,defensive,player,False
+6650145,2nd Half,243,04:11,Idaho St.,Air Force,Air Force,Justin Hinds,"Justin Hinds, rebound defensive",71-78,player_event,257,Justin Hinds defensive rebound,2,251.0,rebound,defensive,player,False
+6650145,2nd Half,253,03:40,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",71-78,player_event,268,Malachi Johnson defensive rebound,2,220.0,rebound,defensive,player,False
+6650145,2nd Half,269,02:06,Idaho St.,Air Force,Air Force,Kam Sanders,"Kam Sanders, rebound defensive",76-82,player_event,284,Kam Sanders defensive rebound,2,126.0,rebound,defensive,player,False
+6650145,2nd Half,275,01:52,Idaho St.,Air Force,Air Force,Brendan Martin,"Brendan Martin, rebound defensive",76-84,player_event,290,Brendan Martin defensive rebound,2,112.0,rebound,defensive,player,False
+6650145,2nd Half,277,01:28,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",76-84,player_event,293,Malachi Johnson defensive rebound,2,88.0,rebound,defensive,player,False
+6650145,2nd Half,279,01:23,Idaho St.,Air Force,Idaho St.,Malachi Johnson,"Malachi Johnson, rebound defensive",76-84,player_event,296,Malachi Johnson defensive rebound,2,83.0,rebound,defensive,player,False
+6650145,2nd Half,285,01:21,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",77-84,player_event,301,Team defensive rebound,2,81.0,rebound,defensive,team,False
+6650145,2nd Half,292,00:50,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",79-84,player_event,309,Team defensive rebound,2,50.0,rebound,defensive,team,False
+6650145,2nd Half,304,00:17,Idaho St.,Air Force,Idaho St.,Team,"Team, rebound defensive",79-86,player_event,321,Team defensive rebound,2,17.0,rebound,defensive,team,False
+6650145,2nd Half,310,00:13,Idaho St.,Air Force,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",80-86,player_event,326,Lucas Hobin defensive rebound,2,13.0,rebound,defensive,player,False
+6650145,2nd Half,314,00:12,Idaho St.,Air Force,Air Force,Team,"Team, rebound defensive",80-86,player_event,329,Team defensive rebound,2,12.0,rebound,defensive,team,False

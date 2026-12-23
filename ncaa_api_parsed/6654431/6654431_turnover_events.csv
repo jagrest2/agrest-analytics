@@ -1,0 +1,27 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654431,1st Half,28,17:19,Eastern Wash.,Oregon,Oregon,Jasper Johnson,"Jasper Johnson, turnover badpass",4-7,player_event,33,Jasper Johnson turnover (bad pass),1,1039.0,turnover,player,bad_pass
+6654431,1st Half,64,14:46,Eastern Wash.,Oregon,Eastern Wash.,Jalen Griffith,"Jalen Griffith, turnover badpass",8-12,player_event,69,Jalen Griffith turnover (bad pass),1,886.0,turnover,player,bad_pass
+6654431,1st Half,66,14:43,Eastern Wash.,Oregon,Oregon,Dwayne Aristode,"Dwayne Aristode, turnover lostball",8-12,player_event,71,Dwayne Aristode turnover (lost ball),1,883.0,turnover,player,lost_ball
+6654431,1st Half,101,11:58,Eastern Wash.,Oregon,Oregon,Jasper Johnson,"Jasper Johnson, turnover lostball",19-19,player_event,103,Jasper Johnson turnover (lost ball),1,718.0,turnover,player,lost_ball
+6654431,1st Half,103,11:53,Eastern Wash.,Oregon,Eastern Wash.,Malachi Richmond,"Malachi Richmond, turnover lostball",19-19,player_event,105,Malachi Richmond turnover (lost ball),1,713.0,turnover,player,lost_ball
+6654431,1st Half,142,09:08,Eastern Wash.,Oregon,Oregon,Wei Lin,"Wei Lin, turnover badpass",24-24,player_event,147,Wei Lin turnover (bad pass),1,548.0,turnover,player,bad_pass
+6654431,1st Half,158,08:14,Eastern Wash.,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, turnover lostball",24-27,player_event,165,Taylor Bol Bowen turnover (lost ball),1,494.0,turnover,player,lost_ball
+6654431,1st Half,194,05:31,Eastern Wash.,Oregon,Oregon,Jasper Johnson,"Jasper Johnson, turnover badpass",31-34,player_event,200,Jasper Johnson turnover (bad pass),1,331.0,turnover,player,bad_pass
+6654431,1st Half,202,04:17,Eastern Wash.,Oregon,Eastern Wash.,Alan Gballou,"Alan Gballou, turnover offensive",35-38,player_event,208,Alan Gballou turnover (offensive foul),1,257.0,turnover,player,offensive
+6654431,1st Half,215,04:00,Eastern Wash.,Oregon,Eastern Wash.,Jamil Miller,"Jamil Miller, turnover lostball",35-40,player_event,220,Jamil Miller turnover (lost ball),1,240.0,turnover,player,lost_ball
+6654431,1st Half,231,02:12,Eastern Wash.,Oregon,Eastern Wash.,Jamil Miller,"Jamil Miller, turnover badpass",35-45,player_event,236,Jamil Miller turnover (bad pass),1,132.0,turnover,player,bad_pass
+6654431,2nd Half,15,19:12,Eastern Wash.,Oregon,Oregon,Malique Ewin,"Malique Ewin, turnover lostball",39-55,player_event,16,Malique Ewin turnover (lost ball),2,1152.0,turnover,player,lost_ball
+6654431,2nd Half,17,19:08,Eastern Wash.,Oregon,Eastern Wash.,Emmett Marquardt,"Emmett Marquardt, turnover lostball",39-55,player_event,18,Emmett Marquardt turnover (lost ball),2,1148.0,turnover,player,lost_ball
+6654431,2nd Half,43,17:35,Eastern Wash.,Oregon,Eastern Wash.,Malachi Richmond,"Malachi Richmond, turnover traveling",41-57,player_event,45,Malachi Richmond turnover (traveling),2,1055.0,turnover,player,travel
+6654431,2nd Half,130,09:52,Eastern Wash.,Oregon,Eastern Wash.,Cole Scherer,"Cole Scherer, turnover lostball",58-74,player_event,135,Cole Scherer turnover (lost ball),2,592.0,turnover,player,lost_ball
+6654431,2nd Half,137,09:01,Eastern Wash.,Oregon,Eastern Wash.,Jamil Miller,"Jamil Miller, turnover badpass",58-76,player_event,144,Jamil Miller turnover (bad pass),2,541.0,turnover,player,bad_pass
+6654431,2nd Half,139,08:56,Eastern Wash.,Oregon,Oregon,Wei Lin,"Wei Lin, turnover badpass",58-76,player_event,146,Wei Lin turnover (bad pass),2,536.0,turnover,player,bad_pass
+6654431,2nd Half,170,06:34,Eastern Wash.,Oregon,Eastern Wash.,Maddox Monson,"Maddox Monson, turnover badpass",60-85,player_event,176,Maddox Monson turnover (bad pass),2,394.0,turnover,player,bad_pass
+6654431,2nd Half,179,05:53,Eastern Wash.,Oregon,Oregon,Pharaoh Compton,"Pharaoh Compton, turnover offensive",60-87,player_event,186,Pharaoh Compton turnover (offensive foul),2,353.0,turnover,player,offensive
+6654431,2nd Half,191,05:13,Eastern Wash.,Oregon,Oregon,Jasper Johnson,"Jasper Johnson, turnover badpass",64-87,player_event,196,Jasper Johnson turnover (bad pass),2,313.0,turnover,player,bad_pass
+6654431,2nd Half,201,04:18,Eastern Wash.,Oregon,Eastern Wash.,Lance Horntvedt Jr,"Lance Horntvedt Jr, turnover lostball",64-91,player_event,207,Lance Horntvedt Jr turnover (lost ball),2,258.0,turnover,player,lost_ball
+6654431,2nd Half,223,03:08,Eastern Wash.,Oregon,Oregon,Tajh Ariza,"Tajh Ariza, turnover offensive",66-92,player_event,227,Tajh Ariza turnover (offensive foul),2,188.0,turnover,player,offensive
+6654431,2nd Half,224,02:46,Eastern Wash.,Oregon,Eastern Wash.,Maddox Monson,"Maddox Monson, turnover badpass",66-92,player_event,228,Maddox Monson turnover (bad pass),2,166.0,turnover,player,bad_pass
+6654431,2nd Half,237,01:31,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, turnover lostball",69-94,player_event,243,Sean Stewart turnover (lost ball),2,91.0,turnover,player,lost_ball
+6654431,2nd Half,245,00:58,Eastern Wash.,Oregon,Eastern Wash.,Malachi Richmond,"Malachi Richmond, turnover lostball",71-94,player_event,253,Malachi Richmond turnover (lost ball),2,58.0,turnover,player,lost_ball
+6654431,2nd Half,258,00:14,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, turnover badpass",71-98,player_event,266,Sean Stewart turnover (bad pass),2,14.0,turnover,player,bad_pass

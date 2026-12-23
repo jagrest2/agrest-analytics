@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bracketology | Agrest Analytics</title>
+
+    <style>
+        :root {
+            --orange: #f47b20;
+            --navy: #142238;
+            --background: #f3f5f8;
+            --border: #dce1e8;
+            --muted: #687386;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--navy);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        header {
+            background: var(--navy);
+            color: white;
+            padding: 22px 5%;
+            border-bottom: 4px solid var(--orange);
+        }
+
+        .brand {
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: 0.3px;
+        }
+
+        .brand span {
+            color: var(--orange);
+        }
+
+        .header-subtitle {
+            margin-top: 6px;
+            color: #cbd3df;
+            font-size: 13px;
+        }
+
+        main {
+            max-width: 1500px;
+            margin: 0 auto;
+            padding: 28px 20px;
+        }
+
+        .page-heading {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 18px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            margin: 0 0 8px;
+            font-size: 30px;
+        }
+
+        .subtitle {
+            margin: 0;
+            color: var(--muted);
+        }
+
+        select {
+            min-width: 240px;
+            padding: 11px 12px;
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            background: white;
+            font-size: 14px;
+        }
+
+        #status {
+            padding: 18px;
+            margin-bottom: 22px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            color: var(--muted);
+        }
+
+        
+        
+        /* Compact, inward-facing bracketology layout */
+        #bracket {
+            width: 100%;
+        }
+
+        .bracket-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            gap: 16px 24px;
+            align-items: stretch;
+        }
+
+        .region {
+            min-width: 0;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        /* Left-side regions face toward the center */
+        .region:nth-child(odd) {
+            border-right: 3px solid var(--orange);
+        }
+
+        /* Right-side regions face toward the center */
+        .region:nth-child(even) {
+            border-left: 3px solid var(--orange);
+        }
+
+        .region h2 {
+            margin: 0;
+            padding: 10px 12px;
+            background: var(--navy);
+            color: white;
+            border-bottom: 2px solid var(--orange);
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .region:nth-child(odd) h2 {
+            text-align: right;
+        }
+
+        .region-list {
+            padding: 5px 9px 8px;
+        }
+
+        .team-card {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 25px;
+            padding: 3px 2px;
+            margin: 0;
+            border: 0;
+            border-bottom: 1px solid #edf0f4;
+            border-radius: 0;
+            background: white;
+        }
+
+        .team-card:last-child {
+            border-bottom: 0;
+        }
+
+        .seed {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex: 0 0 21px;
+            height: 19px;
+            background: #edf0f4;
+            color: #465165;
+            font-size: 10px;
+            font-weight: 700;
+        }
+
+        .team-name {
+            min-width: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        /* Mirror the rows in the right-side regions */
+        .region:nth-child(even) .team-card {
+            flex-direction: row-reverse;
+        }
+
+        .region:nth-child(even) .team-name {
+            text-align: right;
+            flex: 1;
+        }
+
+        .empty-team {
+            color: #9aa3b1;
+            font-weight: 400;
+        }
+
+        .round-label {
+            padding: 8px 3px 4px;
+            color: var(--muted);
+            font-size: 9px;
+            font-weight: 800;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+        }
+
+        .opening-round {
+            margin: 7px 0;
+            padding: 7px;
+            background: #fff7f0;
+            border: 1px solid #f6d4bb;
+            border-radius: 4px;
+        }
+
+        .opening-round h3 {
+            margin: 0 0 5px;
+            color: #9a4b0a;
+            font-size: 10px;
+            text-transform: uppercase;
+        }
+
+        @media (max-width: 700px) {
+            .bracket-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .region:nth-child(odd),
+            .region:nth-child(even) {
+                border-left: 1px solid var(--border);
+                border-right: 1px solid var(--border);
+            }
+
+            .region:nth-child(odd) h2 {
+                text-align: left;
+            }
+
+            .region:nth-child(even) .team-card {
+                flex-direction: row;
+            }
+
+            .region:nth-child(even) .team-name {
+                text-align: left;
+            }
+
+            main {
+                padding: 20px 12px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            select {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+
+
+        .edition-meta {
+            margin-bottom: 16px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        @media (max-width: 700px) {
+            .bracket-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            main {
+                padding: 20px 12px;
+            }
+
+            h1 {
+                font-size: 25px;
+            }
+
+            select {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+
+
+
+            h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="brand">AGREST <span>ANALYTICS</span></div>
+        <div class="header-subtitle">College Basketball Analytics</div>
+    </header>
+
+    <main>
+        <div class="page-heading">
+            <div>
+                <h1>Bracketology</h1>
+                <p class="subtitle">
+                    Tournament projections, updated by Agrest Analytics.
+                </p>
+            </div>
+
+            <select id="edition-select" aria-label="Choose bracket edition">
+                <option value="">Loading editions...</option>
+            </select>
+        </div>
+
+        <div id="edition-meta" class="edition-meta"></div>
+        <div id="status">Loading bracket predictions...</div>
+        <div id="bracket"></div>
+    </main>
+
+    <script>
+        const API = "/api/bracketology";
+
+        const ROUND_NAMES = {
+            0: "Opening Round",
+            1: "Round of 64",
+            2: "Round of 32",
+            3: "Sweet 16",
+            4: "Elite Eight",
+            5: "Final Four",
+            6: "Championship"
+        };
+
+        const REGION_ORDER = ["East", "West", "South", "Midwest"];
+
+        async function loadEditions() {
+            const select = document.getElementById("edition-select");
+            const status = document.getElementById("status");
+
+            try {
+                const response = await fetch(`${API}/editions`);
+
+                if (!response.ok) {
+                    throw new Error("Could not load editions.");
+                }
+
+                const data = await response.json();
+                select.innerHTML = "";
+
+                if (data.editions.length === 0) {
+                    select.innerHTML =
+                        '<option value="">No published editions</option>';
+
+                    status.textContent =
+                        "No bracket editions have been published yet. " +
+                        "Your draft predictions remain private.";
+
+                    return;
+                }
+
+                data.editions.forEach(edition => {
+                    const option = document.createElement("option");
+                    option.value = edition.edition_id;
+                    option.textContent =
+                        `${edition.edition_name} (${edition.publication_date})`;
+                    select.appendChild(option);
+                });
+
+                select.addEventListener("change", () => {
+                    loadBracket(select.value);
+                });
+
+                await loadBracket(select.value);
+
+            } catch (error) {
+                status.textContent =
+                    "Unable to load bracketology. Check that the FastAPI server is running.";
+                console.error(error);
+            }
+        }
+
+        async function loadBracket(editionId) {
+            const status = document.getElementById("status");
+            const bracket = document.getElementById("bracket");
+            const meta = document.getElementById("edition-meta");
+
+            status.textContent = "Loading bracket...";
+            bracket.innerHTML = "";
+            meta.textContent = "";
+
+            try {
+                const response = await fetch(
+                    `${API}/editions/${editionId}`
+                );
+
+                if (!response.ok) {
+                    throw new Error("Could not load this bracket.");
+                }
+
+                const data = await response.json();
+
+                status.textContent = "";
+                meta.textContent =
+                    `Season ${data.edition.season} · ` +
+                    `Published ${data.edition.publication_date}`;
+
+                renderBracket(data.positions);
+
+            } catch (error) {
+                status.textContent = "Unable to load this bracket edition.";
+                console.error(error);
+            }
+        }
+
+        
+    function renderBracket(positions) {
+        const bracket = document.getElementById("bracket");
+        bracket.innerHTML = "";
+
+        // Only display the opening round and Round of 64.
+        const visiblePositions = positions.filter(position =>
+            [0, 1].includes(Number(position.round_number))
+        );
+
+        const regions = ["East", "West", "South", "Midwest"];
+
+        if (visiblePositions.length === 0) {
+            bracket.textContent = "No bracket positions are available.";
+            return;
+        }
+
+        const grid = document.createElement("div");
+        grid.className = "bracket-grid";
+
+        function makeTeamRow(position) {
+            const card = document.createElement("div");
+            card.className = "team-card";
+
+            const seed = document.createElement("span");
+            seed.className = "seed";
+            seed.textContent = position.seed ?? "—";
+
+            const name = document.createElement("span");
+            name.className = "team-name";
+
+            if (position.team) {
+                name.textContent = position.team.name;
+                name.title = position.team.name;
+            } else {
+                name.textContent = "TBD";
+                name.classList.add("empty-team");
+            }
+
+            card.title = `Bracket slot: ${position.slot_id}`;
+            card.appendChild(seed);
+            card.appendChild(name);
+
+            return card;
+        }
+
+        regions.forEach(regionName => {
+            const regionPositions = visiblePositions.filter(
+                position => position.region === regionName
+            );
+
+            if (regionPositions.length === 0) {
+                return;
+            }
+
+            const region = document.createElement("section");
+            region.className = "region";
+
+            const heading = document.createElement("h2");
+            heading.textContent = `${regionName} Region`;
+            region.appendChild(heading);
+
+            const list = document.createElement("div");
+            list.className = "region-list";
+
+            // Display First Four / opening-round slots first.
+            const openingPositions = regionPositions
+                .filter(position =>
+                    Number(position.round_number) === 0
+                )
+                .sort((a, b) => a.slot_position - b.slot_position);
+
+            if (openingPositions.length > 0) {
+                const opening = document.createElement("div");
+                opening.className = "opening-round";
+
+                const openingHeading = document.createElement("h3");
+                openingHeading.textContent = "First Four / Opening Round";
+                opening.appendChild(openingHeading);
+
+                openingPositions.forEach(position => {
+                    opening.appendChild(makeTeamRow(position));
+                });
+
+                list.appendChild(opening);
+            }
+
+            // Display the Round of 64 seed lines.
+            const roundLabel = document.createElement("div");
+            roundLabel.className = "round-label";
+            roundLabel.textContent = "Round of 64";
+            list.appendChild(roundLabel);
+
+            const firstRoundPositions = regionPositions
+                .filter(position =>
+                    Number(position.round_number) === 1
+                )
+                .sort((a, b) => {
+                    const seedA = Number(a.seed);
+                    const seedB = Number(b.seed);
+
+                    if (Number.isFinite(seedA) &&
+                        Number.isFinite(seedB) &&
+                        seedA !== seedB) {
+                        return seedA - seedB;
+                    }
+
+                    return a.slot_position - b.slot_position;
+                });
+
+            firstRoundPositions.forEach(position => {
+                list.appendChild(makeTeamRow(position));
+            });
+
+            region.appendChild(list);
+            grid.appendChild(region);
+        });
+
+        if (grid.children.length === 0) {
+            bracket.textContent =
+                "No East, West, South, or Midwest positions were found.";
+            return;
+        }
+
+        bracket.appendChild(grid);
+    }
+
+
+        loadEditions();
+    </script>
+</body>
+</html>

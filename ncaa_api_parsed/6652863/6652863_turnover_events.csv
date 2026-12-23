@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652863,1st Half,22,17:57,Ball St.,Ga. Southern,Ball St.,Aaron Fine,"Aaron Fine, turnover badpass",2-2,player_event,24,Aaron Fine turnover (bad pass),1,1077.0,turnover,player,bad_pass
+6652863,1st Half,25,17:35,Ball St.,Ga. Southern,Ball St.,Aaron Fine,"Aaron Fine, turnover lostball",2-4,player_event,27,Aaron Fine turnover (lost ball),1,1055.0,turnover,player,lost_ball
+6652863,1st Half,33,17:14,Ball St.,Ga. Southern,Ball St.,Sean Blake,"Sean Blake, turnover badpass",2-6,player_event,35,Sean Blake turnover (bad pass),1,1034.0,turnover,player,bad_pass
+6652863,1st Half,44,16:29,Ball St.,Ga. Southern,Ga. Southern,Rashaad Williams,"Rashaad Williams, turnover lostball",2-9,player_event,47,Rashaad Williams turnover (lost ball),1,989.0,turnover,player,lost_ball
+6652863,1st Half,55,15:08,Ball St.,Ga. Southern,Ball St.,Javion Guy-King,"Javion Guy-King, turnover lostball",2-9,player_event,61,Javion Guy-King turnover (lost ball),1,908.0,turnover,player,lost_ball
+6652863,1st Half,102,12:00,Ball St.,Ga. Southern,Ball St.,Joey Hart,"Joey Hart, turnover badpass",2-17,player_event,112,Joey Hart turnover (bad pass),1,720.0,turnover,player,bad_pass
+6652863,1st Half,118,11:06,Ball St.,Ga. Southern,Ball St.,Sean Blake,"Sean Blake, turnover badpass",4-19,player_event,130,Sean Blake turnover (bad pass),1,666.0,turnover,player,bad_pass
+6652863,1st Half,123,09:32,Ball St.,Ga. Southern,Ball St.,Trey Lewis,"Trey Lewis, turnover lostball",4-23,player_event,136,Trey Lewis turnover (lost ball),1,572.0,turnover,player,lost_ball
+6652863,1st Half,160,06:48,Ball St.,Ga. Southern,Ga. Southern,Truman Claytor IV,"Truman Claytor IV, turnover lostball",9-27,player_event,177,Truman Claytor IV turnover (lost ball),1,408.0,turnover,player,lost_ball
+6652863,1st Half,183,05:26,Ball St.,Ga. Southern,Ball St.,Javion Guy-King,"Javion Guy-King, turnover lostball",15-29,player_event,202,Javion Guy-King turnover (lost ball),1,326.0,turnover,player,lost_ball
+6652863,1st Half,188,04:46,Ball St.,Ga. Southern,Ball St.,Javion Guy-King,"Javion Guy-King, turnover lostball",15-29,player_event,209,Javion Guy-King turnover (lost ball),1,286.0,turnover,player,lost_ball
+6652863,1st Half,200,04:32,Ball St.,Ga. Southern,Ball St.,Kai McGrew,"Kai McGrew, turnover offensive",15-29,player_event,220,Kai McGrew turnover (offensive foul),1,272.0,turnover,player,offensive
+6652863,1st Half,241,00:30,Ball St.,Ga. Southern,Ga. Southern,Truman Claytor IV,"Truman Claytor IV, turnover traveling",21-35,player_event,266,Truman Claytor IV turnover (traveling),1,30.0,turnover,player,travel
+6652863,1st Half,258,00:02,Ball St.,Ga. Southern,Ball St.,Sean Blake,"Sean Blake, turnover badpass",22-35,player_event,282,Sean Blake turnover (bad pass),1,2.0,turnover,player,bad_pass
+6652863,2nd Half,41,16:40,Ball St.,Ga. Southern,Ball St.,Joey Hart,"Joey Hart, turnover offensive",23-43,player_event,46,Joey Hart turnover (offensive foul),2,1000.0,turnover,player,offensive
+6652863,2nd Half,104,11:47,Ball St.,Ga. Southern,Ga. Southern,Josh Dixon,"Josh Dixon, turnover lostball",28-54,player_event,111,Josh Dixon turnover (lost ball),2,707.0,turnover,player,lost_ball
+6652863,2nd Half,108,11:35,Ball St.,Ga. Southern,Ball St.,Kai McGrew,"Kai McGrew, turnover lostball",28-54,player_event,116,Kai McGrew turnover (lost ball),2,695.0,turnover,player,lost_ball
+6652863,2nd Half,110,11:21,Ball St.,Ga. Southern,Ga. Southern,Rashaad Williams,"Rashaad Williams, turnover lostball",28-54,player_event,118,Rashaad Williams turnover (lost ball),2,681.0,turnover,player,lost_ball
+6652863,2nd Half,135,10:11,Ball St.,Ga. Southern,Ga. Southern,Elton James,"Elton James, turnover lostball",31-55,player_event,144,Elton James turnover (lost ball),2,611.0,turnover,player,lost_ball
+6652863,2nd Half,137,09:58,Ball St.,Ga. Southern,Ball St.,Trey Lewis,"Trey Lewis, turnover offensive",31-55,player_event,146,Trey Lewis turnover (offensive foul),2,598.0,turnover,player,offensive
+6652863,2nd Half,142,09:40,Ball St.,Ga. Southern,Ga. Southern,Eltramon Smith,"Eltramon Smith, turnover badpass",31-55,player_event,151,Eltramon Smith turnover (bad pass),2,580.0,turnover,player,bad_pass
+6652863,2nd Half,162,08:01,Ball St.,Ga. Southern,Ga. Southern,Truman Claytor IV,"Truman Claytor IV, turnover lostball",36-56,player_event,173,Truman Claytor IV turnover (lost ball),2,481.0,turnover,player,lost_ball
+6652863,2nd Half,190,05:26,Ball St.,Ga. Southern,Ball St.,Kamden McGilveary,"Kamden McGilveary, turnover lostball",42-62,player_event,200,Kamden McGilveary turnover (lost ball),2,326.0,turnover,player,lost_ball
+6652863,2nd Half,234,03:08,Ball St.,Ga. Southern,Ga. Southern,Jayden Williams,"Jayden Williams, turnover badpass",44-63,player_event,245,Jayden Williams turnover (bad pass),2,188.0,turnover,player,bad_pass
+6652863,2nd Half,254,00:31,Ball St.,Ga. Southern,Ga. Southern,Eagles,"Eagles, turnover shot clock violation",52-66,player_event,263,Eagles turnover (shot clock violation),2,31.0,turnover,player,other

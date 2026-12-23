@@ -1,0 +1,79 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652975,1st Half,5,19:18,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",0-0,player_event,6,Robert Hinton defensive rebound,1,1158.0,rebound,defensive,player,False
+6652975,1st Half,7,19:17,MIT,Harvard,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",0-0,player_event,9,Thomas Batties II defensive rebound,1,1157.0,rebound,defensive,player,False
+6652975,1st Half,11,19:12,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, rebound defensive",0-1,player_event,12,Wyatt Mowery defensive rebound,1,1152.0,rebound,defensive,player,False
+6652975,1st Half,18,18:11,MIT,Harvard,Harvard,Kenan Parrish,"Kenan Parrish, rebound defensive",2-4,player_event,20,Kenan Parrish defensive rebound,1,1091.0,rebound,defensive,player,False
+6652975,1st Half,20,18:09,MIT,Harvard,MIT,Steele Labagh,"Steele Labagh, rebound defensive",2-4,player_event,23,Steele Labagh defensive rebound,1,1089.0,rebound,defensive,player,False
+6652975,1st Half,22,18:04,MIT,Harvard,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",2-4,player_event,26,Tey Barbour defensive rebound,1,1084.0,rebound,defensive,player,False
+6652975,1st Half,29,17:48,MIT,Harvard,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",2-4,player_event,32,Thomas Batties II defensive rebound,1,1068.0,rebound,defensive,player,False
+6652975,1st Half,31,17:32,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, rebound defensive",2-4,player_event,35,Wyatt Mowery defensive rebound,1,1052.0,rebound,defensive,player,False
+6652975,1st Half,33,17:29,MIT,Harvard,MIT,Steele Labagh,"Steele Labagh, rebound defensive",2-4,player_event,38,Steele Labagh defensive rebound,1,1049.0,rebound,defensive,player,False
+6652975,1st Half,44,17:03,MIT,Harvard,Harvard,Julian Adigun,"Julian Adigun, rebound defensive",4-5,player_event,48,Julian Adigun defensive rebound,1,1023.0,rebound,defensive,player,False
+6652975,1st Half,58,16:07,MIT,Harvard,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",4-7,player_event,62,Thomas Batties II defensive rebound,1,967.0,rebound,defensive,player,False
+6652975,1st Half,62,15:45,MIT,Harvard,MIT,Aiden Li,"Aiden Li, rebound defensive",4-7,player_event,67,Aiden Li defensive rebound,1,945.0,rebound,defensive,player,False
+6652975,1st Half,64,15:30,MIT,Harvard,Harvard,Jason Singleton,"Jason Singleton, rebound defensive",4-7,player_event,70,Jason Singleton defensive rebound,1,930.0,rebound,defensive,player,False
+6652975,1st Half,68,15:04,MIT,Harvard,Harvard,Julian Adigun,"Julian Adigun, rebound defensive",4-9,player_event,75,Julian Adigun defensive rebound,1,904.0,rebound,defensive,player,False
+6652975,1st Half,95,12:53,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",6-13,player_event,102,Robert Hinton defensive rebound,1,773.0,rebound,defensive,player,False
+6652975,1st Half,109,12:06,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, rebound defensive",6-15,player_event,115,Luca Ace-Nasteski defensive rebound,1,726.0,rebound,defensive,player,False
+6652975,1st Half,115,11:25,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",6-19,player_event,122,Robert Hinton defensive rebound,1,685.0,rebound,defensive,player,False
+6652975,1st Half,117,11:11,MIT,Harvard,MIT,Noah Hicks,"Noah Hicks, rebound defensive",6-19,player_event,125,Noah Hicks defensive rebound,1,671.0,rebound,defensive,player,False
+6652975,1st Half,119,10:52,MIT,Harvard,Harvard,Jason Singleton,"Jason Singleton, rebound defensive",6-19,player_event,128,Jason Singleton defensive rebound,1,652.0,rebound,defensive,player,False
+6652975,1st Half,123,10:12,MIT,Harvard,Harvard,Preston Merrick,"Preston Merrick, rebound defensive",6-21,player_event,133,Preston Merrick defensive rebound,1,612.0,rebound,defensive,player,False
+6652975,1st Half,127,09:42,MIT,Harvard,Harvard,Team,"Team, rebound defensive",6-24,player_event,138,Team defensive rebound,1,582.0,rebound,defensive,team,False
+6652975,1st Half,142,09:19,MIT,Harvard,MIT,Steele Labagh,"Steele Labagh, rebound defensive",6-24,player_event,154,Steele Labagh defensive rebound,1,559.0,rebound,defensive,player,False
+6652975,1st Half,144,08:57,MIT,Harvard,MIT,Team,"Team, rebound defensive",6-24,player_event,157,Team defensive rebound,1,537.0,rebound,defensive,team,False
+6652975,1st Half,146,08:52,MIT,Harvard,Harvard,Jason Singleton,"Jason Singleton, rebound defensive",6-24,player_event,160,Jason Singleton defensive rebound,1,532.0,rebound,defensive,player,False
+6652975,1st Half,158,07:58,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, rebound defensive",9-26,player_event,172,Eric Wentz defensive rebound,1,478.0,rebound,defensive,player,False
+6652975,1st Half,167,07:39,MIT,Harvard,MIT,Rome Delgado-Gonzalez,"Rome Delgado-Gonzalez, rebound defensive",9-26,player_event,182,Rome Delgado-Gonzalez defensive rebound,1,459.0,rebound,defensive,player,False
+6652975,1st Half,176,05:52,MIT,Harvard,Harvard,Julian Adigun,"Julian Adigun, rebound defensive",11-30,player_event,191,Julian Adigun defensive rebound,1,352.0,rebound,defensive,player,False
+6652975,1st Half,182,05:34,MIT,Harvard,MIT,Team,"Team, rebound defensive",11-30,player_event,196,Team defensive rebound,1,334.0,rebound,defensive,team,False
+6652975,1st Half,193,04:50,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, rebound defensive",12-32,player_event,207,Luca Ace-Nasteski defensive rebound,1,290.0,rebound,defensive,player,False
+6652975,1st Half,195,04:37,MIT,Harvard,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",12-32,player_event,210,Thomas Batties II defensive rebound,1,277.0,rebound,defensive,player,False
+6652975,1st Half,197,04:36,MIT,Harvard,Harvard,Team,"Team, rebound defensive",12-32,player_event,213,Team defensive rebound,1,276.0,rebound,defensive,team,False
+6652975,1st Half,199,04:22,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, rebound defensive",12-32,player_event,216,Isaac Dobie defensive rebound,1,262.0,rebound,defensive,player,False
+6652975,1st Half,202,03:31,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, rebound defensive",14-32,player_event,220,Ben Eisendrath defensive rebound,1,211.0,rebound,defensive,player,False
+6652975,1st Half,214,03:11,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, rebound defensive",14-32,player_event,233,Ben Eisendrath defensive rebound,1,191.0,rebound,defensive,player,False
+6652975,1st Half,220,02:25,MIT,Harvard,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",17-35,player_event,239,Thomas Batties II defensive rebound,1,145.0,rebound,defensive,player,False
+6652975,1st Half,225,01:34,MIT,Harvard,MIT,Steele Labagh,"Steele Labagh, rebound defensive",19-37,player_event,245,Steele Labagh defensive rebound,1,94.0,rebound,defensive,player,False
+6652975,1st Half,227,01:33,MIT,Harvard,MIT,Team,"Team, rebound defensive",19-37,player_event,248,Team defensive rebound,1,93.0,rebound,defensive,team,False
+6652975,1st Half,233,01:25,MIT,Harvard,Harvard,Julian Adigun,"Julian Adigun, rebound defensive",19-37,player_event,254,Julian Adigun defensive rebound,1,85.0,rebound,defensive,player,False
+6652975,1st Half,235,01:14,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, rebound defensive",19-37,player_event,257,Wyatt Mowery defensive rebound,1,74.0,rebound,defensive,player,False
+6652975,1st Half,243,00:09,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, rebound defensive",22-39,player_event,265,Ben Eisendrath defensive rebound,1,9.0,rebound,defensive,player,False
+6652975,1st Half,245,00:00,MIT,Harvard,Harvard,Team,"Team, rebound defensive",22-39,player_event,268,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6652975,2nd Half,11,19:35,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, rebound defensive",22-39,player_event,11,Ben Eisendrath defensive rebound,2,1175.0,rebound,defensive,player,False
+6652975,2nd Half,29,17:11,MIT,Harvard,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",28-49,player_event,27,Tey Barbour defensive rebound,2,1031.0,rebound,defensive,player,False
+6652975,2nd Half,31,16:56,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, rebound defensive",28-49,player_event,30,Eric Wentz defensive rebound,2,1016.0,rebound,defensive,player,False
+6652975,2nd Half,33,16:40,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, rebound defensive",28-49,player_event,33,Ben Eisendrath defensive rebound,2,1000.0,rebound,defensive,player,False
+6652975,2nd Half,61,14:25,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, rebound defensive",30-53,player_event,59,Wyatt Mowery defensive rebound,2,865.0,rebound,defensive,player,False
+6652975,2nd Half,63,14:09,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, rebound defensive",30-53,player_event,62,Ben Eisendrath defensive rebound,2,849.0,rebound,defensive,player,False
+6652975,2nd Half,65,14:03,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, rebound defensive",30-53,player_event,65,Wyatt Mowery defensive rebound,2,843.0,rebound,defensive,player,False
+6652975,2nd Half,72,13:27,MIT,Harvard,Harvard,Team,"Team, rebound defensive",30-53,player_event,71,Team defensive rebound,2,807.0,rebound,defensive,team,False
+6652975,2nd Half,85,12:40,MIT,Harvard,MIT,Merlin Gogolin,"Merlin Gogolin, rebound defensive",33-57,player_event,83,Merlin Gogolin defensive rebound,2,760.0,rebound,defensive,player,False
+6652975,2nd Half,93,12:03,MIT,Harvard,Harvard,Frankie Mannino,"Frankie Mannino, rebound defensive",33-59,player_event,91,Frankie Mannino defensive rebound,2,723.0,rebound,defensive,player,False
+6652975,2nd Half,103,11:48,MIT,Harvard,MIT,Aiden Li,"Aiden Li, rebound defensive",33-59,player_event,101,Aiden Li defensive rebound,2,708.0,rebound,defensive,player,False
+6652975,2nd Half,105,11:24,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, rebound defensive",33-59,player_event,104,Ben Eisendrath defensive rebound,2,684.0,rebound,defensive,player,False
+6652975,2nd Half,114,10:13,MIT,Harvard,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",35-61,player_event,114,Tey Barbour defensive rebound,2,613.0,rebound,defensive,player,False
+6652975,2nd Half,118,09:55,MIT,Harvard,MIT,Merlin Gogolin,"Merlin Gogolin, rebound defensive",35-61,player_event,119,Merlin Gogolin defensive rebound,2,595.0,rebound,defensive,player,False
+6652975,2nd Half,124,09:45,MIT,Harvard,Harvard,Team,"Team, rebound defensive",35-61,player_event,125,Team defensive rebound,2,585.0,rebound,defensive,team,False
+6652975,2nd Half,130,09:04,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, rebound defensive",35-64,player_event,132,Luca Ace-Nasteski defensive rebound,2,544.0,rebound,defensive,player,False
+6652975,2nd Half,143,08:24,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, rebound defensive",38-64,player_event,145,Eric Wentz defensive rebound,2,504.0,rebound,defensive,player,False
+6652975,2nd Half,151,08:10,MIT,Harvard,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",38-64,player_event,153,Tey Barbour defensive rebound,2,490.0,rebound,defensive,player,False
+6652975,2nd Half,158,07:43,MIT,Harvard,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",39-67,player_event,159,Tey Barbour defensive rebound,2,463.0,rebound,defensive,player,False
+6652975,2nd Half,160,07:22,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, rebound defensive",39-67,player_event,162,Luca Ace-Nasteski defensive rebound,2,442.0,rebound,defensive,player,False
+6652975,2nd Half,162,07:18,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, rebound defensive",39-67,player_event,165,Luca Ace-Nasteski defensive rebound,2,438.0,rebound,defensive,player,False
+6652975,2nd Half,164,07:05,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, rebound defensive",39-67,player_event,168,Eric Wentz defensive rebound,2,425.0,rebound,defensive,player,False
+6652975,2nd Half,168,06:38,MIT,Harvard,MIT,Parker Spann,"Parker Spann, rebound defensive",39-67,player_event,173,Parker Spann defensive rebound,2,398.0,rebound,defensive,player,False
+6652975,2nd Half,170,06:19,MIT,Harvard,MIT,Parker Spann,"Parker Spann, rebound defensive",39-67,player_event,176,Parker Spann defensive rebound,2,379.0,rebound,defensive,player,False
+6652975,2nd Half,172,06:19,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, rebound defensive",39-67,player_event,179,Luca Ace-Nasteski defensive rebound,2,379.0,rebound,defensive,player,False
+6652975,2nd Half,186,06:17,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, rebound defensive",39-67,player_event,192,Wyatt Mowery defensive rebound,2,377.0,rebound,defensive,player,False
+6652975,2nd Half,190,05:43,MIT,Harvard,Harvard,Team,"Team, rebound defensive",39-67,player_event,197,Team defensive rebound,2,343.0,rebound,defensive,team,False
+6652975,2nd Half,205,04:42,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, rebound defensive",42-67,player_event,213,Eric Wentz defensive rebound,2,282.0,rebound,defensive,player,False
+6652975,2nd Half,209,04:26,MIT,Harvard,MIT,Miles Novy-Hildesley,"Miles Novy-Hildesley, rebound defensive",42-67,player_event,216,Miles Novy-Hildesley defensive rebound,2,266.0,rebound,defensive,player,False
+6652975,2nd Half,211,04:24,MIT,Harvard,Harvard,Kabir Narasimhan,"Kabir Narasimhan, rebound defensive",42-67,player_event,219,Kabir Narasimhan defensive rebound,2,264.0,rebound,defensive,player,False
+6652975,2nd Half,213,04:14,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, rebound defensive",42-67,player_event,222,Eric Wentz defensive rebound,2,254.0,rebound,defensive,player,False
+6652975,2nd Half,219,03:33,MIT,Harvard,MIT,Team,"Team, rebound defensive",42-67,player_event,229,Team defensive rebound,2,213.0,rebound,defensive,team,False
+6652975,2nd Half,225,02:50,MIT,Harvard,Harvard,Ryan Sullivan,"Ryan Sullivan, rebound defensive",42-69,player_event,236,Ryan Sullivan defensive rebound,2,170.0,rebound,defensive,player,False
+6652975,2nd Half,241,02:26,MIT,Harvard,MIT,Kai Sharifi,"Kai Sharifi, rebound defensive",42-69,player_event,253,Kai Sharifi defensive rebound,2,146.0,rebound,defensive,player,False
+6652975,2nd Half,243,02:07,MIT,Harvard,Harvard,Ryan Sullivan,"Ryan Sullivan, rebound defensive",42-69,player_event,256,Ryan Sullivan defensive rebound,2,127.0,rebound,defensive,player,False
+6652975,2nd Half,245,01:51,MIT,Harvard,Harvard,Ryan Sullivan,"Ryan Sullivan, rebound defensive",42-69,player_event,259,Ryan Sullivan defensive rebound,2,111.0,rebound,defensive,player,False
+6652975,2nd Half,250,01:05,MIT,Harvard,MIT,Hill McCluney,"Hill McCluney, rebound defensive",42-71,player_event,265,Hill McCluney defensive rebound,2,65.0,rebound,defensive,player,False

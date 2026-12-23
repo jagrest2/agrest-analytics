@@ -1,0 +1,79 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651135,1st Half,42,16:07,Southern U.,SMU,Southern U.,Julian Greer,"Julian Greer, foul personal",2-8,player_event,47,Julian Greer personal foul (Johan Munch draws the foul),1,967.0,foul_committed,personal
+6651135,1st Half,43,16:07,Southern U.,SMU,SMU,Johan Munch,"Johan Munch, foulon",2-8,player_event,47,Julian Greer personal foul (Johan Munch draws the foul),1,967.0,foul_drawn,
+6651135,1st Half,44,15:49,Southern U.,SMU,Southern U.,Julian Greer,"Julian Greer, foul shooting",2-8,player_event,48,Julian Greer shooting foul (Jakub Szumert draws the foul),1,949.0,foul_committed,shooting
+6651135,1st Half,45,15:49,Southern U.,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",2-8,player_event,48,Julian Greer shooting foul (Jakub Szumert draws the foul),1,949.0,foul_drawn,
+6651135,1st Half,51,15:07,Southern U.,SMU,Southern U.,Malik Ferguson,"Malik Ferguson, foul shooting",2-10,player_event,54,Malik Ferguson shooting foul (Jakub Szumert draws the foul),1,907.0,foul_committed,shooting
+6651135,1st Half,52,15:07,Southern U.,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",2-10,player_event,54,Malik Ferguson shooting foul (Jakub Szumert draws the foul),1,907.0,foul_drawn,
+6651135,1st Half,65,14:26,Southern U.,SMU,SMU,Billy White III,"Billy White III, foul personal",2-11,player_event,69,Billy White III personal foul (Daniel Dormu draws the foul),1,866.0,foul_committed,personal
+6651135,1st Half,66,14:26,Southern U.,SMU,Southern U.,Daniel Dormu,"Daniel Dormu, foulon",2-11,player_event,69,Billy White III personal foul (Daniel Dormu draws the foul),1,866.0,foul_drawn,
+6651135,1st Half,67,14:18,Southern U.,SMU,SMU,Johan Munch,"Johan Munch, foul shooting",2-11,player_event,70,Johan Munch shooting foul (Aaron Hall draws the foul),1,858.0,foul_committed,shooting
+6651135,1st Half,68,14:18,Southern U.,SMU,Southern U.,Aaron Hall,"Aaron Hall, foulon",2-11,player_event,70,Johan Munch shooting foul (Aaron Hall draws the foul),1,858.0,foul_drawn,
+6651135,1st Half,71,14:14,Southern U.,SMU,Southern U.,Armonii Benjamin,"Armonii Benjamin, foul personal",4-11,player_event,73,Armonii Benjamin personal foul (Cameron Lomax draws the foul),1,854.0,foul_committed,personal
+6651135,1st Half,72,14:14,Southern U.,SMU,SMU,Cameron Lomax,"Cameron Lomax, foulon",4-11,player_event,73,Armonii Benjamin personal foul (Cameron Lomax draws the foul),1,854.0,foul_drawn,
+6651135,1st Half,103,11:57,Southern U.,SMU,Southern U.,Lionel Larvadain,"Lionel Larvadain, foul shooting",7-17,player_event,106,Lionel Larvadain shooting foul (Jermaine O'Neal Jr. draws the foul),1,717.0,foul_committed,shooting
+6651135,1st Half,104,11:57,Southern U.,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., foulon",7-17,player_event,106,Lionel Larvadain shooting foul (Jermaine O'Neal Jr. draws the foul),1,717.0,foul_drawn,
+6651135,1st Half,124,10:24,Southern U.,SMU,Southern U.,Karez Demory,"Karez Demory, foul personal",11-21,player_event,127,Karez Demory personal foul (Rowan Brumbaugh draws the foul),1,624.0,foul_committed,personal
+6651135,1st Half,125,10:24,Southern U.,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foulon",11-21,player_event,127,Karez Demory personal foul (Rowan Brumbaugh draws the foul),1,624.0,foul_drawn,
+6651135,1st Half,131,10:02,Southern U.,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foul shooting",11-21,player_event,133,Oziyah Sellers shooting foul (Karez Demory draws the foul),1,602.0,foul_committed,shooting
+6651135,1st Half,132,10:02,Southern U.,SMU,Southern U.,Karez Demory,"Karez Demory, foulon",11-21,player_event,133,Oziyah Sellers shooting foul (Karez Demory draws the foul),1,602.0,foul_drawn,
+6651135,1st Half,135,09:11,Southern U.,SMU,SMU,Nic Codie,"Nic Codie, foul shooting",13-21,player_event,137,Nic Codie shooting foul (Duran Parish draws the foul),1,551.0,foul_committed,shooting
+6651135,1st Half,136,09:11,Southern U.,SMU,Southern U.,Duran Parish,"Duran Parish, foulon",13-21,player_event,137,Nic Codie shooting foul (Duran Parish draws the foul),1,551.0,foul_drawn,
+6651135,1st Half,181,06:26,Southern U.,SMU,Southern U.,Daniel Dormu,"Daniel Dormu, foul personal",24-24,player_event,184,Daniel Dormu personal foul (Jakub Szumert draws the foul),1,386.0,foul_committed,personal
+6651135,1st Half,182,06:26,Southern U.,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",24-24,player_event,184,Daniel Dormu personal foul (Jakub Szumert draws the foul),1,386.0,foul_drawn,
+6651135,1st Half,187,05:40,Southern U.,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., foul personal",24-28,player_event,190,Jermaine O'Neal Jr. personal foul (Daniel Dormu draws the foul),1,340.0,foul_committed,personal
+6651135,1st Half,188,05:40,Southern U.,SMU,Southern U.,Daniel Dormu,"Daniel Dormu, foulon",24-28,player_event,190,Jermaine O'Neal Jr. personal foul (Daniel Dormu draws the foul),1,340.0,foul_drawn,
+6651135,1st Half,194,05:14,Southern U.,SMU,Southern U.,RChaun King,"RChaun King, foul shooting",26-28,player_event,197,RChaun King shooting foul (Jaden Toombs draws the foul),1,314.0,foul_committed,shooting
+6651135,1st Half,195,05:14,Southern U.,SMU,SMU,Jaden Toombs,"Jaden Toombs, foulon",26-28,player_event,197,RChaun King shooting foul (Jaden Toombs draws the foul),1,314.0,foul_drawn,
+6651135,1st Half,200,04:52,Southern U.,SMU,Southern U.,Daniel Dormu,"Daniel Dormu, foul personal",26-29,player_event,203,Daniel Dormu personal foul (David Terrell Jr. draws the foul),1,292.0,foul_committed,personal
+6651135,1st Half,201,04:52,Southern U.,SMU,SMU,David Terrell Jr.,"David Terrell Jr., foulon",26-29,player_event,203,Daniel Dormu personal foul (David Terrell Jr. draws the foul),1,292.0,foul_drawn,
+6651135,1st Half,214,04:08,Southern U.,SMU,SMU,Cameron Lomax,"Cameron Lomax, foul shooting",31-31,player_event,218,Cameron Lomax shooting foul (RChaun King draws the foul),1,248.0,foul_committed,shooting
+6651135,1st Half,215,04:08,Southern U.,SMU,Southern U.,RChaun King,"RChaun King, foulon",31-31,player_event,218,Cameron Lomax shooting foul (RChaun King draws the foul),1,248.0,foul_drawn,
+6651135,1st Half,234,03:20,Southern U.,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foul shooting",33-31,player_event,237,Rowan Brumbaugh shooting foul (Malik Ferguson draws the foul),1,200.0,foul_committed,shooting
+6651135,1st Half,235,03:20,Southern U.,SMU,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",33-31,player_event,237,Rowan Brumbaugh shooting foul (Malik Ferguson draws the foul),1,200.0,foul_drawn,
+6651135,1st Half,238,02:53,Southern U.,SMU,Southern U.,Malik Ferguson,"Malik Ferguson, foul personal",34-31,player_event,240,Malik Ferguson personal foul (Rowan Brumbaugh draws the foul),1,173.0,foul_committed,personal
+6651135,1st Half,239,02:53,Southern U.,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foulon",34-31,player_event,240,Malik Ferguson personal foul (Rowan Brumbaugh draws the foul),1,173.0,foul_drawn,
+6651135,1st Half,264,01:26,Southern U.,SMU,Southern U.,RChaun King,"RChaun King, foul shooting",34-35,player_event,269,RChaun King shooting foul (Jakub Szumert draws the foul),1,86.0,foul_committed,shooting
+6651135,1st Half,265,01:26,Southern U.,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",34-35,player_event,269,RChaun King shooting foul (Jakub Szumert draws the foul),1,86.0,foul_drawn,
+6651135,1st Half,279,00:24,Southern U.,SMU,Southern U.,Karez Demory,"Karez Demory, foul shooting",36-39,player_event,284,Karez Demory shooting foul (Oziyah Sellers draws the foul),1,24.0,foul_committed,shooting
+6651135,1st Half,280,00:24,Southern U.,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",36-39,player_event,284,Karez Demory shooting foul (Oziyah Sellers draws the foul),1,24.0,foul_drawn,
+6651135,2nd Half,17,19:21,Southern U.,SMU,Southern U.,Joseph Hunter,"Joseph Hunter, foul shooting",38-40,player_event,18,Joseph Hunter shooting foul (Oziyah Sellers draws the foul),2,1161.0,foul_committed,shooting
+6651135,2nd Half,18,19:21,Southern U.,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",38-40,player_event,18,Joseph Hunter shooting foul (Oziyah Sellers draws the foul),2,1161.0,foul_drawn,
+6651135,2nd Half,31,18:00,Southern U.,SMU,Southern U.,Karez Demory,"Karez Demory, foul personal",38-43,player_event,34,Karez Demory personal foul (Rowan Brumbaugh draws the foul),2,1080.0,foul_committed,personal
+6651135,2nd Half,32,18:00,Southern U.,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foulon",38-43,player_event,34,Karez Demory personal foul (Rowan Brumbaugh draws the foul),2,1080.0,foul_drawn,
+6651135,2nd Half,33,17:47,Southern U.,SMU,Southern U.,Joseph Hunter,"Joseph Hunter, foul shooting",38-43,player_event,35,Joseph Hunter shooting foul (Jakub Szumert draws the foul),2,1067.0,foul_committed,shooting
+6651135,2nd Half,34,17:47,Southern U.,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",38-43,player_event,35,Joseph Hunter shooting foul (Jakub Szumert draws the foul),2,1067.0,foul_drawn,
+6651135,2nd Half,59,15:41,Southern U.,SMU,SMU,Jaden Toombs,"Jaden Toombs, foul shooting",40-51,player_event,61,Jaden Toombs shooting foul (Armonii Benjamin draws the foul),2,941.0,foul_committed,shooting
+6651135,2nd Half,60,15:41,Southern U.,SMU,Southern U.,Armonii Benjamin,"Armonii Benjamin, foulon",40-51,player_event,61,Jaden Toombs shooting foul (Armonii Benjamin draws the foul),2,941.0,foul_drawn,
+6651135,2nd Half,62,15:18,Southern U.,SMU,Southern U.,RChaun King,"RChaun King, foul shooting",42-51,player_event,63,RChaun King shooting foul (Jermaine O'Neal Jr. draws the foul),2,918.0,foul_committed,shooting
+6651135,2nd Half,63,15:18,Southern U.,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., foulon",42-51,player_event,63,RChaun King shooting foul (Jermaine O'Neal Jr. draws the foul),2,918.0,foul_drawn,
+6651135,2nd Half,96,12:29,Southern U.,SMU,Southern U.,Aaron Hall,"Aaron Hall, foul shooting",49-55,player_event,100,Aaron Hall shooting foul (Jakub Szumert draws the foul),2,749.0,foul_committed,shooting
+6651135,2nd Half,97,12:29,Southern U.,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",49-55,player_event,100,Aaron Hall shooting foul (Jakub Szumert draws the foul),2,749.0,foul_drawn,
+6651135,2nd Half,104,12:06,Southern U.,SMU,Southern U.,Ibrahim Olajuwon,"Ibrahim Olajuwon, foul shooting",51-57,player_event,107,Ibrahim Olajuwon shooting foul (Jakub Szumert draws the foul),2,726.0,foul_committed,shooting
+6651135,2nd Half,105,12:06,Southern U.,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",51-57,player_event,107,Ibrahim Olajuwon shooting foul (Jakub Szumert draws the foul),2,726.0,foul_drawn,
+6651135,2nd Half,110,11:43,Southern U.,SMU,SMU,Cameron Lomax,"Cameron Lomax, foul personal",51-59,player_event,112,Cameron Lomax personal foul (Daniel Dormu draws the foul),2,703.0,foul_committed,personal
+6651135,2nd Half,111,11:43,Southern U.,SMU,Southern U.,Daniel Dormu,"Daniel Dormu, foulon",51-59,player_event,112,Cameron Lomax personal foul (Daniel Dormu draws the foul),2,703.0,foul_drawn,
+6651135,2nd Half,116,10:49,Southern U.,SMU,SMU,Johan Munch,"Johan Munch, foul personal",53-62,player_event,117,Johan Munch personal foul (Ibrahim Olajuwon draws the foul),2,649.0,foul_committed,personal
+6651135,2nd Half,117,10:49,Southern U.,SMU,Southern U.,Ibrahim Olajuwon,"Ibrahim Olajuwon, foulon",53-62,player_event,117,Johan Munch personal foul (Ibrahim Olajuwon draws the foul),2,649.0,foul_drawn,
+6651135,2nd Half,118,10:39,Southern U.,SMU,SMU,David Terrell Jr.,"David Terrell Jr., foul personal",53-62,player_event,118,David Terrell Jr. personal foul (Daniel Dormu draws the foul),2,639.0,foul_committed,personal
+6651135,2nd Half,119,10:39,Southern U.,SMU,Southern U.,Daniel Dormu,"Daniel Dormu, foulon",53-62,player_event,118,David Terrell Jr. personal foul (Daniel Dormu draws the foul),2,639.0,foul_drawn,
+6651135,2nd Half,139,09:03,Southern U.,SMU,Southern U.,Daniel Dormu,"Daniel Dormu, foul shooting",53-66,player_event,140,Daniel Dormu shooting foul (Oziyah Sellers draws the foul),2,543.0,foul_committed,shooting
+6651135,2nd Half,140,09:03,Southern U.,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",53-66,player_event,140,Daniel Dormu shooting foul (Oziyah Sellers draws the foul),2,543.0,foul_drawn,
+6651135,2nd Half,147,08:42,Southern U.,SMU,SMU,Johan Munch,"Johan Munch, foul personal",53-67,player_event,148,Johan Munch personal foul (RChaun King draws the foul),2,522.0,foul_committed,personal
+6651135,2nd Half,148,08:42,Southern U.,SMU,Southern U.,RChaun King,"RChaun King, foulon",53-67,player_event,148,Johan Munch personal foul (RChaun King draws the foul),2,522.0,foul_drawn,
+6651135,2nd Half,171,07:02,Southern U.,SMU,Southern U.,Justin Page,"Justin Page, foul shooting",59-67,player_event,173,Justin Page shooting foul (Oziyah Sellers draws the foul),2,422.0,foul_committed,shooting
+6651135,2nd Half,172,07:02,Southern U.,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",59-67,player_event,173,Justin Page shooting foul (Oziyah Sellers draws the foul),2,422.0,foul_drawn,
+6651135,2nd Half,181,06:11,Southern U.,SMU,Southern U.,Justin Page,"Justin Page, foul personal",61-69,player_event,184,Justin Page personal foul (Oziyah Sellers draws the foul),2,371.0,foul_committed,personal
+6651135,2nd Half,182,06:11,Southern U.,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",61-69,player_event,184,Justin Page personal foul (Oziyah Sellers draws the foul),2,371.0,foul_drawn,
+6651135,2nd Half,210,03:45,Southern U.,SMU,Southern U.,Ibrahim Olajuwon,"Ibrahim Olajuwon, foul personal",64-75,player_event,216,Ibrahim Olajuwon personal foul (Jermaine O'Neal Jr. draws the foul),2,225.0,foul_committed,personal
+6651135,2nd Half,211,03:45,Southern U.,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., foulon",64-75,player_event,216,Ibrahim Olajuwon personal foul (Jermaine O'Neal Jr. draws the foul),2,225.0,foul_drawn,
+6651135,2nd Half,220,02:58,Southern U.,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foul shooting",66-77,player_event,225,Rowan Brumbaugh shooting foul (RChaun King draws the foul),2,178.0,foul_committed,shooting
+6651135,2nd Half,221,02:58,Southern U.,SMU,Southern U.,RChaun King,"RChaun King, foulon",66-77,player_event,225,Rowan Brumbaugh shooting foul (RChaun King draws the foul),2,178.0,foul_drawn,
+6651135,2nd Half,224,02:55,Southern U.,SMU,Southern U.,Daniel Dormu,"Daniel Dormu, foul personal",68-77,player_event,228,Daniel Dormu personal foul (Rowan Brumbaugh draws the foul),2,175.0,foul_committed,personal
+6651135,2nd Half,225,02:55,Southern U.,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foulon",68-77,player_event,228,Daniel Dormu personal foul (Rowan Brumbaugh draws the foul),2,175.0,foul_drawn,
+6651135,2nd Half,243,00:47,Southern U.,SMU,Southern U.,Julian Greer,"Julian Greer, foul personal",68-82,player_event,248,Julian Greer personal foul (Jermaine O'Neal Jr. draws the foul),2,47.0,foul_committed,personal
+6651135,2nd Half,244,00:47,Southern U.,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., foulon",68-82,player_event,248,Julian Greer personal foul (Jermaine O'Neal Jr. draws the foul),2,47.0,foul_drawn,
+6651135,2nd Half,247,00:32,Southern U.,SMU,SMU,Jaden Toombs,"Jaden Toombs, foul shooting",68-84,player_event,251,Jaden Toombs shooting foul (Justin Page draws the foul),2,32.0,foul_committed,shooting
+6651135,2nd Half,248,00:32,Southern U.,SMU,Southern U.,Justin Page,"Justin Page, foulon",68-84,player_event,251,Jaden Toombs shooting foul (Justin Page draws the foul),2,32.0,foul_drawn,
+6651135,2nd Half,251,00:05,Southern U.,SMU,Southern U.,Julian Greer,"Julian Greer, foul shooting",70-84,player_event,255,Julian Greer shooting foul (Rowan Brumbaugh draws the foul),2,5.0,foul_committed,shooting
+6651135,2nd Half,252,00:05,Southern U.,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foulon",70-84,player_event,255,Julian Greer shooting foul (Rowan Brumbaugh draws the foul),2,5.0,foul_drawn,

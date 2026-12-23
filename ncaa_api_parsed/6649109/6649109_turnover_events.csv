@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649109,1st Half,5,19:08,Saint Peter's,NJIT,NJIT,Highlanders,"Highlanders, turnover shot clock violation",2-0,player_event,6,Highlanders turnover (shot clock violation),1,1148.0,turnover,player,other
+6649109,1st Half,10,17:56,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, turnover lostball",2-0,player_event,13,Trey Patterson turnover (lost ball),1,1076.0,turnover,player,lost_ball
+6649109,1st Half,20,17:02,Saint Peter's,NJIT,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, turnover traveling",2-3,player_event,24,Victor Vanderstraeten turnover (traveling),1,1022.0,turnover,player,travel
+6649109,1st Half,21,16:42,Saint Peter's,NJIT,Saint Peter's,Elijah Perkins,"Elijah Perkins, turnover offensive",2-3,player_event,25,Elijah Perkins turnover (offensive foul),1,1002.0,turnover,player,offensive
+6649109,1st Half,30,15:45,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, turnover lostball",2-5,player_event,35,Matheo Coffi turnover (lost ball),1,945.0,turnover,player,lost_ball
+6649109,1st Half,46,14:46,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, turnover traveling",2-6,player_event,52,Bryce Eaton turnover (traveling),1,886.0,turnover,player,travel
+6649109,1st Half,47,14:31,Saint Peter's,NJIT,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, turnover lostball",2-6,player_event,53,Victor Vanderstraeten turnover (lost ball),1,871.0,turnover,player,lost_ball
+6649109,1st Half,70,13:00,Saint Peter's,NJIT,NJIT,Quentin Duncan,"Quentin Duncan, turnover lostball",2-6,player_event,81,Quentin Duncan turnover (lost ball),1,780.0,turnover,player,lost_ball
+6649109,1st Half,72,12:40,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, turnover lostball",2-6,player_event,83,Trey Patterson turnover (lost ball),1,760.0,turnover,player,lost_ball
+6649109,1st Half,130,09:19,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, turnover badpass",7-9,player_event,143,Bryce Eaton turnover (bad pass),1,559.0,turnover,player,bad_pass
+6649109,1st Half,148,08:31,Saint Peter's,NJIT,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, turnover traveling",7-11,player_event,161,Victor Vanderstraeten turnover (traveling),1,511.0,turnover,player,travel
+6649109,1st Half,151,07:55,Saint Peter's,NJIT,NJIT,AJ Altobelli,"AJ Altobelli, turnover lostball",9-11,player_event,164,AJ Altobelli turnover (lost ball),1,475.0,turnover,player,lost_ball
+6649109,1st Half,154,07:37,Saint Peter's,NJIT,NJIT,AJ Altobelli,"AJ Altobelli, turnover lostball",12-11,player_event,167,AJ Altobelli turnover (lost ball),1,457.0,turnover,player,lost_ball
+6649109,1st Half,167,06:40,Saint Peter's,NJIT,Saint Peter's,Mason Santiago,"Mason Santiago, turnover lostball",12-11,player_event,181,Mason Santiago turnover (lost ball),1,400.0,turnover,player,lost_ball
+6649109,1st Half,178,05:15,Saint Peter's,NJIT,Saint Peter's,Shaedon Simpson,"Shaedon Simpson, turnover badpass",12-17,player_event,193,Shaedon Simpson turnover (bad pass),1,315.0,turnover,player,bad_pass
+6649109,1st Half,200,03:50,Saint Peter's,NJIT,Saint Peter's,Bryson Wilson,"Bryson Wilson, turnover traveling",14-20,player_event,214,Bryson Wilson turnover (traveling),1,230.0,turnover,player,travel
+6649109,1st Half,212,02:43,Saint Peter's,NJIT,NJIT,John Kelly,"John Kelly, turnover lostball",16-20,player_event,225,John Kelly turnover (lost ball),1,163.0,turnover,player,lost_ball
+6649109,1st Half,236,01:12,Saint Peter's,NJIT,Saint Peter's,Peacocks,"Peacocks, turnover shot clock violation",18-22,player_event,248,Peacocks turnover (shot clock violation),1,72.0,turnover,player,other
+6649109,1st Half,243,00:43,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, turnover lostball",18-22,player_event,256,Matheo Coffi turnover (lost ball),1,43.0,turnover,player,lost_ball
+6649109,2nd Half,15,19:05,Saint Peter's,NJIT,NJIT,David Bolden,"David Bolden, turnover offensive",18-28,player_event,15,David Bolden turnover (offensive foul),2,1145.0,turnover,player,offensive
+6649109,2nd Half,16,18:52,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, turnover badpass",18-28,player_event,16,Trey Patterson turnover (bad pass),2,1132.0,turnover,player,bad_pass
+6649109,2nd Half,50,14:56,Saint Peter's,NJIT,NJIT,Team,"Team, turnover offensive",28-36,player_event,48,Team turnover (offensive foul),2,896.0,turnover,team,offensive
+6649109,2nd Half,88,11:48,Saint Peter's,NJIT,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., turnover traveling",31-39,player_event,85,"Mario Tatum, Jr. turnover (traveling)",2,708.0,turnover,player,travel
+6649109,2nd Half,91,11:11,Saint Peter's,NJIT,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., turnover badpass",33-39,player_event,88,"Mario Tatum, Jr. turnover (bad pass)",2,671.0,turnover,player,bad_pass
+6649109,2nd Half,124,08:09,Saint Peter's,NJIT,Saint Peter's,Jordan Mathews,"Jordan Mathews, turnover badpass",38-41,player_event,126,Jordan Mathews turnover (bad pass),2,489.0,turnover,player,bad_pass
+6649109,2nd Half,152,06:05,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, turnover badpass",41-45,player_event,152,Bryce Eaton turnover (bad pass),2,365.0,turnover,player,bad_pass
+6649109,2nd Half,153,05:54,Saint Peter's,NJIT,NJIT,David Bolden,"David Bolden, turnover lostball",41-45,player_event,153,David Bolden turnover (lost ball),2,354.0,turnover,player,lost_ball
+6649109,2nd Half,196,02:10,Saint Peter's,NJIT,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, turnover offensive",50-48,player_event,200,Victor Vanderstraeten turnover (offensive foul),2,130.0,turnover,player,offensive
+6649109,2nd Half,202,01:07,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, turnover out of bounds",52-50,player_event,205,Bryce Eaton turnover (out of bounds),2,67.0,turnover,player,other

@@ -1,0 +1,14 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6652864,1st Half,36,16:18,Fla. Atlantic,Wright St.,Wright St.,Ilija Milijasevic,"Ilija Milijasevic, steal",4-13,player_event,38,Milhan Charles turnover (bad pass) (Ilija Milijasevic steals),1,978.0,steal
+6652864,1st Half,45,15:50,Fla. Atlantic,Wright St.,Wright St.,Noah Lewis,"Noah Lewis, steal",4-15,player_event,47,Kanaan Carlyle turnover (bad pass) (Noah Lewis steals),1,950.0,steal
+6652864,1st Half,83,12:32,Fla. Atlantic,Wright St.,Fla. Atlantic,Felipe Quinones,"Felipe Quinones, steal",8-19,player_event,92,Ilija Milijasevic turnover (bad pass) (Felipe Quinones steals),1,752.0,steal
+6652864,1st Half,159,06:43,Fla. Atlantic,Wright St.,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, steal",14-34,player_event,172,Dominic Pangonis turnover (lost ball) (Mason Porter-Brown steals),1,403.0,steal
+6652864,1st Half,196,03:28,Fla. Atlantic,Wright St.,Wright St.,CJ O'Hara,"CJ O'Hara, steal",19-41,player_event,210,Felipe Quinones turnover (bad pass) (CJ O'Hara steals),1,208.0,steal
+6652864,2nd Half,35,15:55,Fla. Atlantic,Wright St.,Wright St.,Kellen Pickett,"Kellen Pickett, steal",36-58,player_event,35,Kieran Mullen turnover (lost ball) (Kellen Pickett steals),2,955.0,steal
+6652864,2nd Half,39,15:41,Fla. Atlantic,Wright St.,Wright St.,Dominic Pangonis,"Dominic Pangonis, steal",36-60,player_event,39,Felipe Quinones turnover (lost ball) (Dominic Pangonis steals),2,941.0,steal
+6652864,2nd Half,51,15:07,Fla. Atlantic,Wright St.,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, steal",36-62,player_event,51,Chadlyn Traylor turnover (lost ball) (Mason Porter-Brown steals),2,907.0,steal
+6652864,2nd Half,87,12:34,Fla. Atlantic,Wright St.,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, steal",46-65,player_event,84,Dominic Pangonis turnover (bad pass) (Mason Porter-Brown steals),2,754.0,steal
+6652864,2nd Half,110,10:55,Fla. Atlantic,Wright St.,Wright St.,CJ O'Hara,"CJ O'Hara, steal",51-67,player_event,109,Kanaan Carlyle turnover (lost ball) (CJ O'Hara steals),2,655.0,steal
+6652864,2nd Half,115,10:09,Fla. Atlantic,Wright St.,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, steal",51-69,player_event,115,Kellen Pickett turnover (lost ball) (Mason Porter-Brown steals),2,609.0,steal
+6652864,2nd Half,206,02:36,Fla. Atlantic,Wright St.,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, steal",66-90,player_event,206,Chadlyn Traylor turnover (lost ball) (Kanaan Carlyle steals),2,156.0,steal
+6652864,2nd Half,215,01:51,Fla. Atlantic,Wright St.,Wright St.,CJ O'Hara,"CJ O'Hara, steal",66-92,player_event,216,Kanaan Carlyle turnover (lost ball) (CJ O'Hara steals),2,111.0,steal

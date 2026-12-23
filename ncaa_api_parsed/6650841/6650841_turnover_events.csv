@@ -1,0 +1,27 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650841,1st Half,3,19:34,North Dakota,Winthrop,Winthrop,George Natsvlishvili,"George Natsvlishvili, turnover offensive",2-0,player_event,3,George Natsvlishvili turnover (offensive foul),1,1174.0,turnover,player,offensive
+6650841,1st Half,11,18:22,North Dakota,Winthrop,North Dakota,Zach Kraft,"Zach Kraft, turnover out of bounds",2-2,player_event,12,Zach Kraft turnover (out of bounds),1,1102.0,turnover,player,other
+6650841,1st Half,19,16:58,North Dakota,Winthrop,Winthrop,Spence Sims,"Spence Sims, turnover out of bounds",4-7,player_event,21,Spence Sims turnover (out of bounds),1,1018.0,turnover,player,other
+6650841,1st Half,68,13:58,North Dakota,Winthrop,North Dakota,Jayden Moore,"Jayden Moore, turnover badpass",4-16,player_event,76,Jayden Moore turnover (bad pass),1,838.0,turnover,player,bad_pass
+6650841,1st Half,76,13:39,North Dakota,Winthrop,North Dakota,Josh Jones,"Josh Jones, turnover offensive",4-18,player_event,83,Josh Jones turnover (offensive foul),1,819.0,turnover,player,offensive
+6650841,1st Half,79,13:23,North Dakota,Winthrop,Winthrop,George Natsvlishvili,"George Natsvlishvili, turnover lostball",4-18,player_event,86,George Natsvlishvili turnover (lost ball),1,803.0,turnover,player,lost_ball
+6650841,1st Half,87,12:48,North Dakota,Winthrop,Winthrop,Joel Cwik,"Joel Cwik, turnover badpass",6-18,player_event,94,Joel Cwik turnover (bad pass),1,768.0,turnover,player,bad_pass
+6650841,1st Half,99,12:06,North Dakota,Winthrop,Winthrop,Anthony Smith lll,"Anthony Smith lll, turnover lostball",8-19,player_event,106,Anthony Smith lll turnover (lost ball),1,726.0,turnover,player,lost_ball
+6650841,1st Half,104,11:31,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, turnover lostball",11-19,player_event,112,Samuel Hincapie turnover (lost ball),1,691.0,turnover,player,lost_ball
+6650841,1st Half,127,09:21,North Dakota,Winthrop,North Dakota,Daemon Ely,"Daemon Ely, turnover badpass",16-22,player_event,137,Daemon Ely turnover (bad pass),1,561.0,turnover,player,bad_pass
+6650841,1st Half,156,07:49,North Dakota,Winthrop,Winthrop,Tai Hamilton,"Tai Hamilton, turnover badpass",17-28,player_event,168,Tai Hamilton turnover (bad pass),1,469.0,turnover,player,bad_pass
+6650841,1st Half,159,07:13,North Dakota,Winthrop,Winthrop,Kaleb Evans,"Kaleb Evans, turnover badpass",19-28,player_event,171,Kaleb Evans turnover (bad pass),1,433.0,turnover,player,bad_pass
+6650841,1st Half,187,06:00,North Dakota,Winthrop,Winthrop,Tai Hamilton,"Tai Hamilton, turnover badpass",24-31,player_event,198,Tai Hamilton turnover (bad pass),1,360.0,turnover,player,bad_pass
+6650841,1st Half,257,01:22,North Dakota,Winthrop,Winthrop,Spence Sims,"Spence Sims, turnover traveling",38-41,player_event,267,Spence Sims turnover (traveling),1,82.0,turnover,player,travel
+6650841,2nd Half,11,19:50,North Dakota,Winthrop,North Dakota,Luke Winkel,"Luke Winkel, turnover badpass",42-45,player_event,11,Luke Winkel turnover (bad pass),2,1190.0,turnover,player,bad_pass
+6650841,2nd Half,23,18:49,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, turnover lostball",42-48,player_event,22,Seifeldin Hendawy turnover (lost ball),2,1129.0,turnover,player,lost_ball
+6650841,2nd Half,48,16:51,North Dakota,Winthrop,Winthrop,Anthony Smith lll,"Anthony Smith lll, turnover badpass",48-50,player_event,49,Anthony Smith lll turnover (bad pass),2,1011.0,turnover,player,bad_pass
+6650841,2nd Half,60,16:46,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, turnover offensive",50-50,player_event,61,Samuel Hincapie turnover (offensive foul),2,1006.0,turnover,player,offensive
+6650841,2nd Half,69,16:27,North Dakota,Winthrop,Winthrop,Keshawn Fisher,"Keshawn Fisher, turnover offensive",50-50,player_event,70,Keshawn Fisher turnover (offensive foul),2,987.0,turnover,player,offensive
+6650841,2nd Half,77,16:05,North Dakota,Winthrop,Winthrop,Eesher Singh Sarai,"Eesher Singh Sarai, turnover lostball",52-50,player_event,79,Eesher Singh Sarai turnover (lost ball),2,965.0,turnover,player,lost_ball
+6650841,2nd Half,108,14:24,North Dakota,Winthrop,North Dakota,Jayden Thomas,"Jayden Thomas, turnover offensive",55-52,player_event,109,Jayden Thomas turnover (offensive foul),2,864.0,turnover,player,offensive
+6650841,2nd Half,117,14:05,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, turnover badpass",55-52,player_event,117,Seifeldin Hendawy turnover (bad pass),2,845.0,turnover,player,bad_pass
+6650841,2nd Half,121,13:58,North Dakota,Winthrop,North Dakota,Zack Parks,"Zack Parks, turnover traveling",55-52,player_event,122,Zack Parks turnover (traveling),2,838.0,turnover,player,travel
+6650841,2nd Half,147,12:20,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, turnover lostball",57-56,player_event,149,Samuel Hincapie turnover (lost ball),2,740.0,turnover,player,lost_ball
+6650841,2nd Half,221,06:46,North Dakota,Winthrop,North Dakota,Jayden Moore,"Jayden Moore, turnover badpass",74-67,player_event,220,Jayden Moore turnover (bad pass),2,406.0,turnover,player,bad_pass
+6650841,2nd Half,301,00:15,North Dakota,Winthrop,Winthrop,Spence Sims,"Spence Sims, turnover lostball",91-90,player_event,304,Spence Sims turnover (lost ball),2,15.0,turnover,player,lost_ball

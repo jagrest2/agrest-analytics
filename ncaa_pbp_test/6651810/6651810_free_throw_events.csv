@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6651810,1st Half,25,18:04:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, freethrow 1of2 fromturnover;  missed",2-4,player_event,1,1084.0,free_throw,1,2,missed,False,False,True
+6651810,1st Half,26,18:04:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, freethrow 2of2 fromturnover;  made",3-4,player_event,1,1084.0,free_throw,2,2,made,False,False,True
+6651810,1st Half,32,17:27:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, freethrow 2of2 fastbreak;  made",3-5,player_event,1,1047.0,free_throw,2,2,made,True,False,False
+6651810,1st Half,36,17:27:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, freethrow 1of2 fastbreak;  missed",3-4,player_event,1,1047.0,free_throw,1,2,missed,True,False,False
+6651810,1st Half,77,13:55:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, freethrow 2of2 fastbreak;  made",7-10,player_event,1,835.0,free_throw,2,2,made,True,False,False
+6651810,1st Half,79,13:55:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, freethrow 1of2 fastbreak;  made",7-9,player_event,1,835.0,free_throw,1,2,made,True,False,False
+6651810,1st Half,112,12:34:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 2of2 fromturnover;  made",11-17,player_event,1,754.0,free_throw,2,2,made,False,False,True
+6651810,1st Half,113,12:34:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 1of2 fromturnover;  made",11-16,player_event,1,754.0,free_throw,1,2,made,False,False,True
+6651810,1st Half,163,09:22:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, freethrow 1of2 fastbreak;  missed",19-20,player_event,1,562.0,free_throw,1,2,missed,True,False,False
+6651810,1st Half,169,09:22:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, freethrow 2of2 fastbreak;  missed",19-20,player_event,1,562.0,free_throw,2,2,missed,True,False,False
+6651810,1st Half,188,08:06:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2 fromturnover;  made",23-22,player_event,1,486.0,free_throw,1,2,made,False,False,True
+6651810,1st Half,189,08:06:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2 fromturnover;  made",24-22,player_event,1,486.0,free_throw,2,2,made,False,False,True
+6651810,1st Half,200,07:28:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 2of2 2ndchance;  made",26-24,player_event,1,448.0,free_throw,2,2,made,False,True,False
+6651810,1st Half,204,07:28:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 1of2 2ndchance;  made",26-23,player_event,1,448.0,free_throw,1,2,made,False,True,False
+6651810,1st Half,255,02:44:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 2of2 2ndchance;  made",34-29,player_event,1,164.0,free_throw,2,2,made,False,True,False
+6651810,1st Half,258,02:44:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of2 2ndchance;  made",34-28,player_event,1,164.0,free_throw,1,2,made,False,True,False
+6651810,1st Half,278,01:11:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 1of1   missed",39-29,player_event,1,71.0,free_throw,1,1,missed,False,False,False
+6651810,1st Half,286,00:56:40,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of2   made",40-29,player_event,1,56.4,free_throw,1,2,made,False,False,False
+6651810,1st Half,288,00:56:40,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 2of2   made",41-29,player_event,1,56.4,free_throw,2,2,made,False,False,False
+6651810,1st Half,293,00:06:50,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   missed",41-32,player_event,1,6.5,free_throw,1,2,missed,False,False,False
+6651810,1st Half,294,00:06:50,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   made",42-32,player_event,1,6.5,free_throw,2,2,made,False,False,False
+6651810,2nd Half,30,18:47:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, freethrow 1of1 2ndchance;  missed",44-34,player_event,2,1127.0,free_throw,1,1,missed,False,True,False
+6651810,2nd Half,45,17:44:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, freethrow 2of2   made",44-35,player_event,2,1064.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,49,17:44:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, freethrow 1of2   missed",44-34,player_event,2,1064.0,free_throw,1,2,missed,False,False,False
+6651810,2nd Half,50,17:22:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   made",45-35,player_event,2,1042.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,52,17:22:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   made",46-35,player_event,2,1042.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,55,17:13:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of1 2ndchance;  made",49-35,player_event,2,1033.0,free_throw,1,1,made,False,True,False
+6651810,2nd Half,64,16:24:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, freethrow 1of2   made",51-36,player_event,2,984.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,67,16:24:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, freethrow 2of2   made",51-37,player_event,2,984.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,74,16:01:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of3 2ndchance;  made",52-37,player_event,2,961.0,free_throw,1,3,made,False,True,False
+6651810,2nd Half,75,16:01:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 2of3 2ndchance;  made",53-37,player_event,2,961.0,free_throw,2,3,made,False,True,False
+6651810,2nd Half,77,16:01:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 3of3 2ndchance;  missed",53-37,player_event,2,961.0,free_throw,3,3,missed,False,True,False
+6651810,2nd Half,87,15:41:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of1   made",53-40,player_event,2,941.0,free_throw,1,1,made,False,False,False
+6651810,2nd Half,90,15:28:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of1   made",56-40,player_event,2,928.0,free_throw,1,1,made,False,False,False
+6651810,2nd Half,96,15:16:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 2of2   made",56-42,player_event,2,916.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,97,15:16:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of2   made",56-41,player_event,2,916.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,110,14:38:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of1 2ndchance;fromturnover;  made",61-42,player_event,2,878.0,free_throw,1,1,made,False,True,True
+6651810,2nd Half,120,13:53:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of3   made",65-44,player_event,2,833.0,free_throw,1,3,made,False,False,False
+6651810,2nd Half,121,13:53:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of3   missed",65-44,player_event,2,833.0,free_throw,2,3,missed,False,False,False
+6651810,2nd Half,129,13:53:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 3of3   made",66-44,player_event,2,833.0,free_throw,3,3,made,False,False,False
+6651810,2nd Half,139,13:44:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 1of2   made",66-45,player_event,2,824.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,144,13:44:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 2of2   missed",66-45,player_event,2,824.0,free_throw,2,2,missed,False,False,False
+6651810,2nd Half,150,13:27:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, freethrow 1of2 2ndchance;  made",67-45,player_event,2,807.0,free_throw,1,2,made,False,True,False
+6651810,2nd Half,156,13:27:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, freethrow 2of2 2ndchance;  missed",67-45,player_event,2,807.0,free_throw,2,2,missed,False,True,False
+6651810,2nd Half,160,13:15:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of2   missed",67-45,player_event,2,795.0,free_throw,1,2,missed,False,False,False
+6651810,2nd Half,163,13:15:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 2of2   made",67-46,player_event,2,795.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,168,12:45:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of2   missed",69-46,player_event,2,765.0,free_throw,1,2,missed,False,False,False
+6651810,2nd Half,170,12:45:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 2of2   missed",69-46,player_event,2,765.0,free_throw,2,2,missed,False,False,False
+6651810,2nd Half,191,11:15:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   made",72-51,player_event,2,675.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,199,11:15:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   missed",71-51,player_event,2,675.0,free_throw,1,2,missed,False,False,False
+6651810,2nd Half,206,10:36:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 2of2   made",72-56,player_event,2,636.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,208,10:36:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of2   made",72-55,player_event,2,636.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,216,10:04:00,Illinois,Duke,Duke,Bryson Howard,"Bryson Howard, freethrow 2of2 2ndchance;fastbreak;  made",74-57,player_event,2,604.0,free_throw,2,2,made,True,True,False
+6651810,2nd Half,220,10:04:00,Illinois,Duke,Duke,Bryson Howard,"Bryson Howard, freethrow 1of2 2ndchance;fastbreak;  missed",74-56,player_event,2,604.0,free_throw,1,2,missed,True,True,False
+6651810,2nd Half,236,09:20:00,Illinois,Duke,Duke,Drew Scharnowski,"Drew Scharnowski, freethrow 1of1 fastbreak;  missed",74-62,player_event,2,560.0,free_throw,1,1,missed,True,False,False
+6651810,2nd Half,239,08:56:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   made",76-62,player_event,2,536.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,244,08:56:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   made",75-62,player_event,2,536.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,251,08:17:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 2of2 fastbreak;fromturnover;  made",80-64,player_event,2,497.0,free_throw,2,2,made,True,False,True
+6651810,2nd Half,252,08:17:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of2 fastbreak;fromturnover;  made",79-64,player_event,2,497.0,free_throw,1,2,made,True,False,True
+6651810,2nd Half,264,07:50:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of2 2ndchance;  missed",80-64,player_event,2,470.0,free_throw,1,2,missed,False,True,False
+6651810,2nd Half,266,07:50:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 2of2 2ndchance;  made",81-64,player_event,2,470.0,free_throw,2,2,made,False,True,False
+6651810,2nd Half,289,05:38:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 2of2   made",88-66,player_event,2,338.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,295,05:38:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of2   made",87-66,player_event,2,338.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,304,04:37:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   made",89-71,player_event,2,277.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,309,04:37:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   made",90-71,player_event,2,277.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,322,03:36:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2 fastbreak;  made",91-71,player_event,2,216.0,free_throw,1,2,made,True,False,False
+6651810,2nd Half,323,03:36:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2 fastbreak;  made",92-71,player_event,2,216.0,free_throw,2,2,made,True,False,False
+6651810,2nd Half,330,02:58:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, freethrow 1of1   made",92-76,player_event,2,178.0,free_throw,1,1,made,False,False,False
+6651810,2nd Half,339,02:49:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 2of2   made",94-76,player_event,2,169.0,free_throw,2,2,made,False,False,False
+6651810,2nd Half,340,02:49:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of2   made",93-76,player_event,2,169.0,free_throw,1,2,made,False,False,False
+6651810,2nd Half,354,01:22:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   missed",98-76,player_event,2,82.0,free_throw,1,2,missed,False,False,False
+6651810,2nd Half,356,01:22:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   made",99-76,player_event,2,82.0,free_throw,2,2,made,False,False,False

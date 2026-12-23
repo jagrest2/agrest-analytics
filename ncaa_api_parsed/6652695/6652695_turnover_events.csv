@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652695,1st Half,14,18:10,Randolph,Norfolk St.,Norfolk St.,Bahsil Laster,"Bahsil Laster, turnover lostball",3-2,player_event,18,Bahsil Laster turnover (lost ball),1,1090.0,turnover,player,lost_ball
+6652695,1st Half,44,16:14,Randolph,Norfolk St.,Randolph,Say'Quon Welsh,"Say'Quon Welsh, turnover badpass",5-8,player_event,50,Say'Quon Welsh turnover (bad pass),1,974.0,turnover,player,bad_pass
+6652695,1st Half,84,12:56,Randolph,Norfolk St.,Randolph,Say'Quon Welsh,"Say'Quon Welsh, turnover badpass",11-15,player_event,93,Say'Quon Welsh turnover (bad pass),1,776.0,turnover,player,bad_pass
+6652695,1st Half,99,11:41,Randolph,Norfolk St.,Norfolk St.,Ahmad Torrence,"Ahmad Torrence, turnover lostball",14-15,player_event,110,Ahmad Torrence turnover (lost ball),1,701.0,turnover,player,lost_ball
+6652695,1st Half,123,10:35,Randolph,Norfolk St.,Norfolk St.,Dramane Camara,"Dramane Camara, turnover lostball",16-18,player_event,134,Dramane Camara turnover (lost ball),1,635.0,turnover,player,lost_ball
+6652695,1st Half,129,10:06,Randolph,Norfolk St.,Norfolk St.,Jamese Jordan,"Jamese Jordan, turnover badpass",16-18,player_event,139,Jamese Jordan turnover (bad pass),1,606.0,turnover,player,bad_pass
+6652695,1st Half,135,09:40,Randolph,Norfolk St.,Randolph,Jamari Edwards,"Jamari Edwards, turnover lostball",16-18,player_event,146,Jamari Edwards turnover (lost ball),1,580.0,turnover,player,lost_ball
+6652695,1st Half,154,08:40,Randolph,Norfolk St.,Norfolk St.,Bahsil Laster,"Bahsil Laster, turnover out of bounds",18-20,player_event,165,Bahsil Laster turnover (out of bounds),1,520.0,turnover,player,other
+6652695,1st Half,170,07:44,Randolph,Norfolk St.,Randolph,WildCats,"WildCats, turnover shot clock violation",18-20,player_event,184,WildCats turnover (shot clock violation),1,464.0,turnover,player,other
+6652695,1st Half,190,06:04,Randolph,Norfolk St.,Norfolk St.,Keon Mitchell,"Keon Mitchell, turnover badpass",22-22,player_event,205,Keon Mitchell turnover (bad pass),1,364.0,turnover,player,bad_pass
+6652695,1st Half,241,02:45,Randolph,Norfolk St.,Randolph,Jamari Edwards,"Jamari Edwards, turnover badpass",29-30,player_event,259,Jamari Edwards turnover (bad pass),1,165.0,turnover,player,bad_pass
+6652695,1st Half,254,01:59,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, turnover lostball",29-33,player_event,272,Chase James turnover (lost ball),1,119.0,turnover,player,lost_ball
+6652695,2nd Half,14,19:33,Randolph,Norfolk St.,Norfolk St.,Jordan Skyers,"Jordan Skyers, turnover lostball",34-37,player_event,13,Jordan Skyers turnover (lost ball),2,1173.0,turnover,player,lost_ball
+6652695,2nd Half,15,19:25,Randolph,Norfolk St.,Randolph,Khalil Caple,"Khalil Caple, turnover lostball",34-37,player_event,14,Khalil Caple turnover (lost ball),2,1165.0,turnover,player,lost_ball
+6652695,2nd Half,46,16:36,Randolph,Norfolk St.,Norfolk St.,Bahsil Laster,"Bahsil Laster, turnover lostball",36-45,player_event,50,Bahsil Laster turnover (lost ball),2,996.0,turnover,player,lost_ball
+6652695,2nd Half,93,12:57,Randolph,Norfolk St.,Norfolk St.,Jordan Skyers,"Jordan Skyers, turnover lostball",43-49,player_event,101,Jordan Skyers turnover (lost ball),2,777.0,turnover,player,lost_ball
+6652695,2nd Half,104,12:27,Randolph,Norfolk St.,Randolph,Greysen McCadden,"Greysen McCadden, turnover badpass",45-49,player_event,113,Greysen McCadden turnover (bad pass),2,747.0,turnover,player,bad_pass
+6652695,2nd Half,126,10:40,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, turnover lostball",48-53,player_event,137,Chase James turnover (lost ball),2,640.0,turnover,player,lost_ball
+6652695,2nd Half,130,10:20,Randolph,Norfolk St.,Randolph,Aveion Tucker,"Aveion Tucker, turnover badpass",48-55,player_event,141,Aveion Tucker turnover (bad pass),2,620.0,turnover,player,bad_pass
+6652695,2nd Half,134,09:45,Randolph,Norfolk St.,Randolph,Stacy Byrd,"Stacy Byrd, turnover lostball",48-58,player_event,145,Stacy Byrd turnover (lost ball),2,585.0,turnover,player,lost_ball
+6652695,2nd Half,147,08:46,Randolph,Norfolk St.,Norfolk St.,Chris Walker,"Chris Walker, turnover badpass",48-60,player_event,159,Chris Walker turnover (bad pass),2,526.0,turnover,player,bad_pass
+6652695,2nd Half,185,06:33,Randolph,Norfolk St.,Randolph,Aveion Tucker,"Aveion Tucker, turnover badpass",53-62,player_event,199,Aveion Tucker turnover (bad pass),2,393.0,turnover,player,bad_pass
+6652695,2nd Half,212,03:50,Randolph,Norfolk St.,Randolph,Elijah Cox,"Elijah Cox, turnover lostball",60-71,player_event,225,Elijah Cox turnover (lost ball),2,230.0,turnover,player,lost_ball
+6652695,2nd Half,219,03:35,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, turnover lostball",60-73,player_event,232,Chase James turnover (lost ball),2,215.0,turnover,player,lost_ball
+6652695,2nd Half,224,03:25,Randolph,Norfolk St.,Norfolk St.,Dramane Camara,"Dramane Camara, turnover out of bounds",60-75,player_event,237,Dramane Camara turnover (out of bounds),2,205.0,turnover,player,other
+6652695,2nd Half,249,00:59,Randolph,Norfolk St.,Norfolk St.,Jordan Skyers,"Jordan Skyers, turnover lostball",71-78,player_event,264,Jordan Skyers turnover (lost ball),2,59.0,turnover,player,lost_ball
+6652695,2nd Half,251,00:53,Randolph,Norfolk St.,Randolph,Khalil Caple,"Khalil Caple, turnover lostball",71-78,player_event,266,Khalil Caple turnover (lost ball),2,53.0,turnover,player,lost_ball
+6652695,2nd Half,253,00:39,Randolph,Norfolk St.,Norfolk St.,Bahsil Laster,"Bahsil Laster, turnover badpass",71-78,player_event,268,Bahsil Laster turnover (bad pass),2,39.0,turnover,player,bad_pass

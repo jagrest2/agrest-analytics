@@ -1,0 +1,97 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652237,1st Half,4,19:08,Howard,Alcorn,Howard,James Brown,"James Brown, foul personal",0-0,player_event,5,James Brown personal foul (Christian Richardson draws the foul),1,1148.0,foul_committed,personal
+6652237,1st Half,5,19:08,Howard,Alcorn,Alcorn,Christian Richardson,"Christian Richardson, foulon",0-0,player_event,5,James Brown personal foul (Christian Richardson draws the foul),1,1148.0,foul_drawn,
+6652237,1st Half,12,18:03,Howard,Alcorn,Alcorn,Ma'Kye Taylor,"Ma'Kye Taylor, foul personal",0-3,player_event,14,Ma'Kye Taylor personal foul (James Brown draws the foul),1,1083.0,foul_committed,personal
+6652237,1st Half,13,18:03,Howard,Alcorn,Howard,James Brown,"James Brown, foulon",0-3,player_event,14,Ma'Kye Taylor personal foul (James Brown draws the foul),1,1083.0,foul_drawn,
+6652237,1st Half,14,17:57,Howard,Alcorn,Alcorn,Jahseem Felton,"Jahseem Felton, foul personal",0-3,player_event,15,Jahseem Felton personal foul (Cedric Taylor III draws the foul),1,1077.0,foul_committed,personal
+6652237,1st Half,15,17:57,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",0-3,player_event,15,Jahseem Felton personal foul (Cedric Taylor III draws the foul),1,1077.0,foul_drawn,
+6652237,1st Half,20,16:59,Howard,Alcorn,Alcorn,Christian Richardson,"Christian Richardson, foul shooting",2-5,player_event,21,Christian Richardson shooting foul (Gasper Kocevar draws the foul),1,1019.0,foul_committed,shooting
+6652237,1st Half,21,16:59,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, foulon",2-5,player_event,21,Christian Richardson shooting foul (Gasper Kocevar draws the foul),1,1019.0,foul_drawn,
+6652237,1st Half,42,15:18,Howard,Alcorn,Howard,Drew Harris,"Drew Harris, foul personal",7-7,player_event,44,Drew Harris personal foul (Ma'Kye Taylor draws the foul),1,918.0,foul_committed,personal
+6652237,1st Half,43,15:18,Howard,Alcorn,Alcorn,Ma'Kye Taylor,"Ma'Kye Taylor, foulon",7-7,player_event,44,Drew Harris personal foul (Ma'Kye Taylor draws the foul),1,918.0,foul_drawn,
+6652237,1st Half,63,13:35,Howard,Alcorn,Howard,Alex Cotton,"Alex Cotton, foul personal",11-9,player_event,67,Alex Cotton personal foul (Trey Thomas draws the foul),1,815.0,foul_committed,personal
+6652237,1st Half,64,13:35,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, foulon",11-9,player_event,67,Alex Cotton personal foul (Trey Thomas draws the foul),1,815.0,foul_drawn,
+6652237,1st Half,67,12:59,Howard,Alcorn,Alcorn,Ma'Kye Taylor,"Ma'Kye Taylor, foul personal",11-11,player_event,70,Ma'Kye Taylor personal foul (James Brown draws the foul),1,779.0,foul_committed,personal
+6652237,1st Half,68,12:59,Howard,Alcorn,Howard,James Brown,"James Brown, foulon",11-11,player_event,70,Ma'Kye Taylor personal foul (James Brown draws the foul),1,779.0,foul_drawn,
+6652237,1st Half,76,12:40,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foul shooting",11-11,player_event,79,Saxby Sunderland shooting foul (Isaiah Brown draws the foul),1,760.0,foul_committed,shooting
+6652237,1st Half,77,12:40,Howard,Alcorn,Howard,Isaiah Brown,"Isaiah Brown, foulon",11-11,player_event,79,Saxby Sunderland shooting foul (Isaiah Brown draws the foul),1,760.0,foul_drawn,
+6652237,1st Half,92,11:20,Howard,Alcorn,Alcorn,Braylhan Thomas,"Braylhan Thomas, foul shooting",12-13,player_event,95,Braylhan Thomas shooting foul (Cedric Taylor III draws the foul),1,680.0,foul_committed,shooting
+6652237,1st Half,93,11:20,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",12-13,player_event,95,Braylhan Thomas shooting foul (Cedric Taylor III draws the foul),1,680.0,foul_drawn,
+6652237,1st Half,106,10:41,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foul shooting",16-13,player_event,108,Cedric Taylor III shooting foul (Bobby Cannon draws the foul),1,641.0,foul_committed,shooting
+6652237,1st Half,107,10:41,Howard,Alcorn,Alcorn,Bobby Cannon,"Bobby Cannon, foulon",16-13,player_event,108,Cedric Taylor III shooting foul (Bobby Cannon draws the foul),1,641.0,foul_drawn,
+6652237,1st Half,110,10:25,Howard,Alcorn,Alcorn,Christian Richardson,"Christian Richardson, foul shooting",16-15,player_event,111,Christian Richardson shooting foul (James Brown draws the foul),1,625.0,foul_committed,shooting
+6652237,1st Half,111,10:25,Howard,Alcorn,Howard,James Brown,"James Brown, foulon",16-15,player_event,111,Christian Richardson shooting foul (James Brown draws the foul),1,625.0,foul_drawn,
+6652237,1st Half,119,09:58,Howard,Alcorn,Alcorn,Calvin Sirmans,"Calvin Sirmans, foul personal",16-15,player_event,119,Calvin Sirmans personal foul (Cam Gillus draws the foul),1,598.0,foul_committed,personal
+6652237,1st Half,120,09:58,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, foulon",16-15,player_event,119,Calvin Sirmans personal foul (Cam Gillus draws the foul),1,598.0,foul_drawn,
+6652237,1st Half,129,09:14,Howard,Alcorn,Howard,Alex Cotton,"Alex Cotton, foul personal",18-15,player_event,129,Alex Cotton personal foul (Jahseem Felton draws the foul),1,554.0,foul_committed,personal
+6652237,1st Half,130,09:14,Howard,Alcorn,Alcorn,Jahseem Felton,"Jahseem Felton, foulon",18-15,player_event,129,Alex Cotton personal foul (Jahseem Felton draws the foul),1,554.0,foul_drawn,
+6652237,1st Half,159,06:43,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, foul personal",24-19,player_event,161,Gasper Kocevar personal foul (Ethan Griffin draws the foul),1,403.0,foul_committed,personal
+6652237,1st Half,160,06:43,Howard,Alcorn,Alcorn,Ethan Griffin,"Ethan Griffin, foulon",24-19,player_event,161,Gasper Kocevar personal foul (Ethan Griffin draws the foul),1,403.0,foul_drawn,
+6652237,1st Half,166,05:36,Howard,Alcorn,Alcorn,Braylhan Thomas,"Braylhan Thomas, foul shooting",26-19,player_event,169,Braylhan Thomas shooting foul (Gasper Kocevar draws the foul),1,336.0,foul_committed,shooting
+6652237,1st Half,167,05:36,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, foulon",26-19,player_event,169,Braylhan Thomas shooting foul (Gasper Kocevar draws the foul),1,336.0,foul_drawn,
+6652237,1st Half,178,05:20,Howard,Alcorn,Howard,James Brown,"James Brown, foul shooting",28-21,player_event,180,James Brown shooting foul (Christian Richardson draws the foul),1,320.0,foul_committed,shooting
+6652237,1st Half,179,05:20,Howard,Alcorn,Alcorn,Christian Richardson,"Christian Richardson, foulon",28-21,player_event,180,James Brown shooting foul (Christian Richardson draws the foul),1,320.0,foul_drawn,
+6652237,1st Half,181,04:57,Howard,Alcorn,Alcorn,Christian Richardson,"Christian Richardson, foul shooting",30-22,player_event,182,Christian Richardson shooting foul (BJ Powell draws the foul),1,297.0,foul_committed,shooting
+6652237,1st Half,182,04:57,Howard,Alcorn,Howard,BJ Powell,"BJ Powell, foulon",30-22,player_event,182,Christian Richardson shooting foul (BJ Powell draws the foul),1,297.0,foul_drawn,
+6652237,1st Half,185,04:47,Howard,Alcorn,Howard,Josiah Lawson,"Josiah Lawson, foul personal",31-22,player_event,185,Josiah Lawson personal foul (Saxby Sunderland draws the foul),1,287.0,foul_committed,personal
+6652237,1st Half,186,04:47,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foulon",31-22,player_event,185,Josiah Lawson personal foul (Saxby Sunderland draws the foul),1,287.0,foul_drawn,
+6652237,1st Half,203,03:29,Howard,Alcorn,Alcorn,Nigel Thomas,"Nigel Thomas, foul personal",33-26,player_event,202,Nigel Thomas personal foul (Cedric Taylor III draws the foul),1,209.0,foul_committed,personal
+6652237,1st Half,204,03:29,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",33-26,player_event,202,Nigel Thomas personal foul (Cedric Taylor III draws the foul),1,209.0,foul_drawn,
+6652237,1st Half,211,02:40,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, foul personal",35-29,player_event,211,Gasper Kocevar personal foul (Ethan Griffin draws the foul),1,160.0,foul_committed,personal
+6652237,1st Half,212,02:40,Howard,Alcorn,Alcorn,Ethan Griffin,"Ethan Griffin, foulon",35-29,player_event,211,Gasper Kocevar personal foul (Ethan Griffin draws the foul),1,160.0,foul_drawn,
+6652237,1st Half,228,01:38,Howard,Alcorn,Alcorn,Calvin Sirmans,"Calvin Sirmans, foul personal",41-29,player_event,230,Calvin Sirmans personal foul (Drew Harris draws the foul),1,98.0,foul_committed,personal
+6652237,1st Half,229,01:38,Howard,Alcorn,Howard,Drew Harris,"Drew Harris, foulon",41-29,player_event,230,Calvin Sirmans personal foul (Drew Harris draws the foul),1,98.0,foul_drawn,
+6652237,1st Half,240,01:37,Howard,Alcorn,Howard,Josiah Lawson,"Josiah Lawson, foul personal",42-30,player_event,242,Josiah Lawson personal foul (Ethan Griffin draws the foul),1,97.0,foul_committed,personal
+6652237,1st Half,241,01:37,Howard,Alcorn,Alcorn,Ethan Griffin,"Ethan Griffin, foulon",42-30,player_event,242,Josiah Lawson personal foul (Ethan Griffin draws the foul),1,97.0,foul_drawn,
+6652237,2nd Half,19,19:23,Howard,Alcorn,Howard,James Brown,"James Brown, foul personal",50-32,player_event,21,James Brown personal foul (Christian Richardson draws the foul),2,1163.0,foul_committed,personal
+6652237,2nd Half,20,19:23,Howard,Alcorn,Alcorn,Christian Richardson,"Christian Richardson, foulon",50-32,player_event,21,James Brown personal foul (Christian Richardson draws the foul),2,1163.0,foul_drawn,
+6652237,2nd Half,23,18:43,Howard,Alcorn,Alcorn,Ma'Kye Taylor,"Ma'Kye Taylor, foul personal",50-34,player_event,24,Ma'Kye Taylor personal foul (James Brown draws the foul),2,1123.0,foul_committed,personal
+6652237,2nd Half,24,18:43,Howard,Alcorn,Howard,James Brown,"James Brown, foulon",50-34,player_event,24,Ma'Kye Taylor personal foul (James Brown draws the foul),2,1123.0,foul_drawn,
+6652237,2nd Half,42,17:29,Howard,Alcorn,Alcorn,Calvin Sirmans,"Calvin Sirmans, foul personal",50-36,player_event,48,Calvin Sirmans personal foul (Cedric Taylor III draws the foul),2,1049.0,foul_committed,personal
+6652237,2nd Half,43,17:29,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",50-36,player_event,48,Calvin Sirmans personal foul (Cedric Taylor III draws the foul),2,1049.0,foul_drawn,
+6652237,2nd Half,77,14:29,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, foul personal",53-41,player_event,87,Gasper Kocevar personal foul (Trey Thomas draws the foul),2,869.0,foul_committed,personal
+6652237,2nd Half,78,14:29,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, foulon",53-41,player_event,87,Gasper Kocevar personal foul (Trey Thomas draws the foul),2,869.0,foul_drawn,
+6652237,2nd Half,83,14:14,Howard,Alcorn,Alcorn,Nigel Thomas,"Nigel Thomas, foul shooting",53-41,player_event,93,Nigel Thomas shooting foul (Cam Gillus draws the foul),2,854.0,foul_committed,shooting
+6652237,2nd Half,84,14:14,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, foulon",53-41,player_event,93,Nigel Thomas shooting foul (Cam Gillus draws the foul),2,854.0,foul_drawn,
+6652237,2nd Half,97,12:57,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foul personal",56-41,player_event,107,Cedric Taylor III personal foul (Trey Thomas draws the foul),2,777.0,foul_committed,personal
+6652237,2nd Half,98,12:57,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, foulon",56-41,player_event,107,Cedric Taylor III personal foul (Trey Thomas draws the foul),2,777.0,foul_drawn,
+6652237,2nd Half,114,11:17,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, foul personal",61-48,player_event,124,Trey Thomas personal foul (Cam Gillus draws the foul),2,677.0,foul_committed,personal
+6652237,2nd Half,115,11:17,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, foulon",61-48,player_event,124,Trey Thomas personal foul (Cam Gillus draws the foul),2,677.0,foul_drawn,
+6652237,2nd Half,130,10:47,Howard,Alcorn,Alcorn,Christian Richardson,"Christian Richardson, foul shooting",61-48,player_event,139,Christian Richardson shooting foul (James Brown draws the foul),2,647.0,foul_committed,shooting
+6652237,2nd Half,131,10:47,Howard,Alcorn,Howard,James Brown,"James Brown, foulon",61-48,player_event,139,Christian Richardson shooting foul (James Brown draws the foul),2,647.0,foul_drawn,
+6652237,2nd Half,134,10:23,Howard,Alcorn,Howard,BJ Powell,"BJ Powell, foul shooting",63-48,player_event,142,BJ Powell shooting foul (Bobby Cannon draws the foul),2,623.0,foul_committed,shooting
+6652237,2nd Half,135,10:23,Howard,Alcorn,Alcorn,Bobby Cannon,"Bobby Cannon, foulon",63-48,player_event,142,BJ Powell shooting foul (Bobby Cannon draws the foul),2,623.0,foul_drawn,
+6652237,2nd Half,162,07:24,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, foul personal",69-56,player_event,172,Cam Gillus personal foul (Saxby Sunderland draws the foul),2,444.0,foul_committed,personal
+6652237,2nd Half,163,07:24,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foulon",69-56,player_event,172,Cam Gillus personal foul (Saxby Sunderland draws the foul),2,444.0,foul_drawn,
+6652237,2nd Half,169,06:42,Howard,Alcorn,Howard,James Brown,"James Brown, foul shooting",72-58,player_event,179,James Brown shooting foul (Saxby Sunderland draws the foul),2,402.0,foul_committed,shooting
+6652237,2nd Half,170,06:42,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foulon",72-58,player_event,179,James Brown shooting foul (Saxby Sunderland draws the foul),2,402.0,foul_drawn,
+6652237,2nd Half,179,06:37,Howard,Alcorn,Alcorn,Adam Tokpah,"Adam Tokpah, foul shooting",72-58,player_event,188,Adam Tokpah shooting foul (Cedric Taylor III draws the foul),2,397.0,foul_committed,shooting
+6652237,2nd Half,180,06:37,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",72-58,player_event,188,Adam Tokpah shooting foul (Cedric Taylor III draws the foul),2,397.0,foul_drawn,
+6652237,2nd Half,187,06:14,Howard,Alcorn,Alcorn,Jahseem Felton,"Jahseem Felton, foul personal",74-58,player_event,196,Jahseem Felton personal foul (Cedric Taylor III draws the foul),2,374.0,foul_committed,personal
+6652237,2nd Half,188,06:14,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",74-58,player_event,196,Jahseem Felton personal foul (Cedric Taylor III draws the foul),2,374.0,foul_drawn,
+6652237,2nd Half,195,06:00,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, foul shooting",74-60,player_event,203,Gasper Kocevar shooting foul (Saxby Sunderland draws the foul),2,360.0,foul_committed,shooting
+6652237,2nd Half,196,06:00,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foulon",74-60,player_event,203,Gasper Kocevar shooting foul (Saxby Sunderland draws the foul),2,360.0,foul_drawn,
+6652237,2nd Half,204,05:26,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foul personal",74-62,player_event,211,Saxby Sunderland personal foul (Cam Gillus draws the foul),2,326.0,foul_committed,personal
+6652237,2nd Half,205,05:26,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, foulon",74-62,player_event,211,Saxby Sunderland personal foul (Cam Gillus draws the foul),2,326.0,foul_drawn,
+6652237,2nd Half,211,05:10,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, foul shooting",74-62,player_event,218,Cam Gillus shooting foul (Calvin Sirmans draws the foul),2,310.0,foul_committed,shooting
+6652237,2nd Half,212,05:10,Howard,Alcorn,Alcorn,Calvin Sirmans,"Calvin Sirmans, foulon",74-62,player_event,218,Cam Gillus shooting foul (Calvin Sirmans draws the foul),2,310.0,foul_drawn,
+6652237,2nd Half,215,05:10,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, foul personal",74-62,player_event,221,Gasper Kocevar personal foul (Adam Tokpah draws the foul),2,310.0,foul_committed,personal
+6652237,2nd Half,216,05:10,Howard,Alcorn,Alcorn,Adam Tokpah,"Adam Tokpah, foulon",74-62,player_event,221,Gasper Kocevar personal foul (Adam Tokpah draws the foul),2,310.0,foul_drawn,
+6652237,2nd Half,225,04:27,Howard,Alcorn,Howard,Josiah Lawson,"Josiah Lawson, foul shooting",76-65,player_event,230,Josiah Lawson shooting foul (Trey Thomas draws the foul),2,267.0,foul_committed,shooting
+6652237,2nd Half,226,04:27,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, foulon",76-65,player_event,230,Josiah Lawson shooting foul (Trey Thomas draws the foul),2,267.0,foul_drawn,
+6652237,2nd Half,231,03:51,Howard,Alcorn,Alcorn,Ma'Kye Taylor,"Ma'Kye Taylor, foul personal",78-69,player_event,235,Ma'Kye Taylor personal foul (Josiah Lawson draws the foul),2,231.0,foul_committed,personal
+6652237,2nd Half,232,03:51,Howard,Alcorn,Howard,Josiah Lawson,"Josiah Lawson, foulon",78-69,player_event,235,Ma'Kye Taylor personal foul (Josiah Lawson draws the foul),2,231.0,foul_drawn,
+6652237,2nd Half,245,03:20,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, foul personal",79-71,player_event,250,Cam Gillus personal foul (Saxby Sunderland draws the foul),2,200.0,foul_committed,personal
+6652237,2nd Half,246,03:20,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foulon",79-71,player_event,250,Cam Gillus personal foul (Saxby Sunderland draws the foul),2,200.0,foul_drawn,
+6652237,2nd Half,251,02:54,Howard,Alcorn,Howard,Josiah Lawson,"Josiah Lawson, foul shooting",82-73,player_event,255,Josiah Lawson shooting foul (Trey Thomas draws the foul),2,174.0,foul_committed,shooting
+6652237,2nd Half,252,02:54,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, foulon",82-73,player_event,255,Josiah Lawson shooting foul (Trey Thomas draws the foul),2,174.0,foul_drawn,
+6652237,2nd Half,280,00:31,Howard,Alcorn,Howard,Alex Cotton,"Alex Cotton, foul personal",89-82,player_event,286,Alex Cotton personal foul (Calvin Sirmans draws the foul),2,31.0,foul_committed,personal
+6652237,2nd Half,281,00:31,Howard,Alcorn,Alcorn,Calvin Sirmans,"Calvin Sirmans, foulon",89-82,player_event,286,Alex Cotton personal foul (Calvin Sirmans draws the foul),2,31.0,foul_drawn,
+6652237,2nd Half,286,00:31,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foul personal",89-83,player_event,291,Saxby Sunderland personal foul (Cedric Taylor III draws the foul),2,31.0,foul_committed,personal
+6652237,2nd Half,287,00:31,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",89-83,player_event,291,Saxby Sunderland personal foul (Cedric Taylor III draws the foul),2,31.0,foul_drawn,
+6652237,2nd Half,290,00:29,Howard,Alcorn,Alcorn,Adam Tokpah,"Adam Tokpah, foul personal",89-83,player_event,294,Adam Tokpah personal foul (Alex Cotton draws the foul),2,29.0,foul_committed,personal
+6652237,2nd Half,291,00:29,Howard,Alcorn,Howard,Alex Cotton,"Alex Cotton, foulon",89-83,player_event,294,Adam Tokpah personal foul (Alex Cotton draws the foul),2,29.0,foul_drawn,
+6652237,2nd Half,298,00:19,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, foul personal",91-83,player_event,302,Trey Thomas personal foul (Cam Gillus draws the foul),2,19.0,foul_committed,personal
+6652237,2nd Half,299,00:19,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, foulon",91-83,player_event,302,Trey Thomas personal foul (Cam Gillus draws the foul),2,19.0,foul_drawn,
+6652237,2nd Half,301,00:08,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, foul personal",93-83,player_event,304,Saxby Sunderland personal foul (Cedric Taylor III draws the foul),2,8.0,foul_committed,personal
+6652237,2nd Half,302,00:08,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",93-83,player_event,304,Saxby Sunderland personal foul (Cedric Taylor III draws the foul),2,8.0,foul_drawn,

@@ -1,0 +1,46 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6657532,1st Half,42,16:15:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, freethrow 1of1   made",7-10,player_event,1,975.0,free_throw,1,1,made,False,False,False
+6657532,1st Half,87,12:55:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, freethrow 1of1   missed",9-19,player_event,1,775.0,free_throw,1,1,missed,False,False,False
+6657532,1st Half,103,12:19:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Amir Reushell-Sanders,"Amir Reushell-Sanders, freethrow 1of2 fromturnover;  missed",9-19,player_event,1,739.0,free_throw,1,2,missed,False,False,True
+6657532,1st Half,106,12:18:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Amir Reushell-Sanders,"Amir Reushell-Sanders, freethrow 2of2 fromturnover;  missed",9-19,player_event,1,738.0,free_throw,2,2,missed,False,False,True
+6657532,1st Half,148,09:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, freethrow 1of2 2ndchance;fromturnover;  missed",12-23,player_event,1,580.0,free_throw,1,2,missed,False,True,True
+6657532,1st Half,153,09:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, freethrow 2of2 2ndchance;fromturnover;  made",12-24,player_event,1,580.0,free_throw,2,2,made,False,True,True
+6657532,1st Half,160,09:20:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, freethrow 1of2 2ndchance;  missed",12-24,player_event,1,560.0,free_throw,1,2,missed,False,True,False
+6657532,1st Half,164,09:18:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, freethrow 2of2 2ndchance;  missed",12-24,player_event,1,558.0,free_throw,2,2,missed,False,True,False
+6657532,1st Half,187,08:07:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, freethrow 1of2 2ndchance;fromturnover;  missed",12-24,player_event,1,487.0,free_throw,1,2,missed,False,True,True
+6657532,1st Half,189,08:06:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, freethrow 2of2 2ndchance;fromturnover;  missed",12-24,player_event,1,486.0,free_throw,2,2,missed,False,True,True
+6657532,1st Half,205,07:06:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, freethrow 1of2   missed",12-24,player_event,1,426.0,free_throw,1,2,missed,False,False,False
+6657532,1st Half,209,07:06:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, freethrow 2of2   made",12-25,player_event,1,426.0,free_throw,2,2,made,False,False,False
+6657532,1st Half,229,05:27:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, freethrow 1of2 2ndchance;  made",13-27,player_event,1,327.0,free_throw,1,2,made,False,True,False
+6657532,1st Half,230,05:27:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, freethrow 2of2 2ndchance;  made",14-27,player_event,1,327.0,free_throw,2,2,made,False,True,False
+6657532,1st Half,244,04:13:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, freethrow 1of1   missed",14-29,player_event,1,253.0,free_throw,1,1,missed,False,False,False
+6657532,1st Half,259,02:50:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, freethrow 1of2   made",18-31,player_event,1,170.0,free_throw,1,2,made,False,False,False
+6657532,1st Half,262,02:49:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, freethrow 2of2   missed",18-31,player_event,1,169.0,free_throw,2,2,missed,False,False,False
+6657532,1st Half,269,02:04:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, freethrow 2of2   made",18-35,player_event,1,124.0,free_throw,2,2,made,False,False,False
+6657532,1st Half,270,02:04:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, freethrow 1of2   made",18-34,player_event,1,124.0,free_throw,1,2,made,False,False,False
+6657532,1st Half,272,01:37:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, freethrow 1of2   missed",18-35,player_event,1,97.0,free_throw,1,2,missed,False,False,False
+6657532,1st Half,276,01:37:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, freethrow 2of2   made",19-35,player_event,1,97.0,free_throw,2,2,made,False,False,False
+6657532,2nd Half,17,19:09:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, freethrow 1of1 fastbreak;  made",26-42,player_event,2,1149.0,free_throw,1,1,made,True,False,False
+6657532,2nd Half,34,17:49:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, freethrow 2of2   made",26-48,player_event,2,1069.0,free_throw,2,2,made,False,False,False
+6657532,2nd Half,37,17:49:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, freethrow 1of2   made",26-47,player_event,2,1069.0,free_throw,1,2,made,False,False,False
+6657532,2nd Half,41,17:33:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, freethrow 1of2   made",27-48,player_event,2,1053.0,free_throw,1,2,made,False,False,False
+6657532,2nd Half,42,17:33:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, freethrow 2of2   made",28-48,player_event,2,1053.0,free_throw,2,2,made,False,False,False
+6657532,2nd Half,67,14:19:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, freethrow 2of2 2ndchance;  made",35-59,player_event,2,859.0,free_throw,2,2,made,False,True,False
+6657532,2nd Half,71,14:19:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, freethrow 1of2 2ndchance;  made",35-58,player_event,2,859.0,free_throw,1,2,made,False,True,False
+6657532,2nd Half,87,13:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, freethrow 1of1 2ndchance;fastbreak;  missed",35-61,player_event,2,820.0,free_throw,1,1,missed,True,True,False
+6657532,2nd Half,108,12:25:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, freethrow 1of2   missed",38-65,player_event,2,745.0,free_throw,1,2,missed,False,False,False
+6657532,2nd Half,109,12:24:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, freethrow 2of2   missed",38-65,player_event,2,744.0,free_throw,2,2,missed,False,False,False
+6657532,2nd Half,135,10:55:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, freethrow 1of2 fastbreak;  made",38-71,player_event,2,655.0,free_throw,1,2,made,True,False,False
+6657532,2nd Half,136,10:55:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, freethrow 2of2 fastbreak;  made",38-72,player_event,2,655.0,free_throw,2,2,made,True,False,False
+6657532,2nd Half,138,10:38:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, freethrow 2of2   made",39-72,player_event,2,638.0,free_throw,2,2,made,False,False,False
+6657532,2nd Half,141,10:38:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, freethrow 1of2   missed",38-72,player_event,2,638.0,free_throw,1,2,missed,False,False,False
+6657532,2nd Half,143,10:25:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, freethrow 2of2 2ndchance;  made",39-74,player_event,2,625.0,free_throw,2,2,made,False,True,False
+6657532,2nd Half,146,10:25:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, freethrow 1of2 2ndchance;  made",39-73,player_event,2,625.0,free_throw,1,2,made,False,True,False
+6657532,2nd Half,149,10:12:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Devon Carter,"Devon Carter, freethrow 2of2   made",41-74,player_event,2,612.0,free_throw,2,2,made,False,False,False
+6657532,2nd Half,155,10:12:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Devon Carter,"Devon Carter, freethrow 1of2   made",40-74,player_event,2,612.0,free_throw,1,2,made,False,False,False
+6657532,2nd Half,159,09:20:00,St. Joseph's (L.I.),Hofstra,Hofstra,Elijah Gelin,"Elijah Gelin, freethrow 1of2 fromturnover;  made",41-77,player_event,2,560.0,free_throw,1,2,made,False,False,True
+6657532,2nd Half,160,09:20:00,St. Joseph's (L.I.),Hofstra,Hofstra,Elijah Gelin,"Elijah Gelin, freethrow 2of2 fromturnover;  made",41-78,player_event,2,560.0,free_throw,2,2,made,False,False,True
+6657532,2nd Half,179,08:40:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, freethrow 1of2 fromturnover;  made",42-78,player_event,2,520.0,free_throw,1,2,made,False,False,True
+6657532,2nd Half,183,08:40:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, freethrow 2of2 fromturnover;  made",43-78,player_event,2,520.0,free_throw,2,2,made,False,False,True
+6657532,2nd Half,188,08:27:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, freethrow 1of1   missed",43-78,player_event,2,507.0,free_throw,1,1,missed,False,False,False
+6657532,2nd Half,201,07:55:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, freethrow 1of1   missed",43-80,player_event,2,475.0,free_throw,1,1,missed,False,False,False

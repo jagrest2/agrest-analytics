@@ -1,0 +1,571 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,analytical_seconds_left,analytical_score_margin,trailing_team,trailing_ppp,trailing_est_possessions_left,trailing_projected_points,analytically_final
+6624363,1st Half,1,20:00:00,McNeese,UAB,,,game start,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6624363,1st Half,2,20:00:00,McNeese,UAB,,,jumpball startperiod,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6624363,1st Half,3,20:00:00,McNeese,UAB,,,period start,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6624363,1st Half,4,19:58:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, jumpball won",0-0,player_event,1,1198.0,jump_ball,2398.0,0,,,,,False
+6624363,1st Half,5,19:58:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, jumpball lost",0-0,player_event,1,1198.0,jump_ball,2398.0,0,,,,,False
+6624363,1st Half,6,19:46:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt layup pointsinthepaint;  missed",0-0,player_event,1,1186.0,two_point_shot,2386.0,0,,,,,False
+6624363,1st Half,7,19:43:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",0-0,player_event,1,1183.0,rebound,2383.0,0,,,,,False
+6624363,1st Half,8,19:23:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, assist",3-0,player_event,1,1163.0,assist,2363.0,0,,,,,False
+6624363,1st Half,9,19:23:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 3pt jumpshot   made",3-0,player_event,1,1163.0,three_point_shot,2363.0,3,McNeese,,,,False
+6624363,1st Half,10,19:01:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 2pt layup pointsinthepaint;  missed",3-0,player_event,1,1141.0,two_point_shot,2341.0,3,McNeese,,,,False
+6624363,1st Half,11,18:56:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",3-0,player_event,1,1136.0,rebound,2336.0,3,McNeese,,,,False
+6624363,1st Half,12,18:45:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, 3pt jumpshot   missed",3-0,player_event,1,1125.0,three_point_shot,2325.0,3,McNeese,,,,False
+6624363,1st Half,13,18:42:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, rebound defensive",3-0,player_event,1,1122.0,rebound,2322.0,3,McNeese,,,,False
+6624363,1st Half,14,18:37:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt dunk pointsinthepaint;fastbreak;  made",3-2,player_event,1,1117.0,two_point_shot,2317.0,1,McNeese,,,,False
+6624363,1st Half,15,18:37:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, assist",3-2,player_event,1,1117.0,assist,2317.0,1,McNeese,,,,False
+6624363,1st Half,16,18:21:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution in",3-2,player_event,1,1101.0,substitution,2301.0,1,McNeese,,,,False
+6624363,1st Half,17,18:21:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution out",3-2,player_event,1,1101.0,substitution,2301.0,1,McNeese,,,,False
+6624363,1st Half,18,18:20:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 3pt jumpshot   made",6-2,player_event,1,1100.0,three_point_shot,2300.0,4,McNeese,,,,False
+6624363,1st Half,19,18:20:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, assist",6-2,player_event,1,1100.0,assist,2300.0,4,McNeese,,,,False
+6624363,1st Half,20,18:00:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt drivinglayup pointsinthepaint;  made",6-4,player_event,1,1080.0,two_point_shot,2280.0,2,McNeese,,,,False
+6624363,1st Half,21,17:46:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, foulon",6-4,player_event,1,1066.0,foul_drawn,2266.0,2,McNeese,,,,False
+6624363,1st Half,22,17:46:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul personal shooting;2freethrow;",6-4,player_event,1,1066.0,foul_committed,2266.0,2,McNeese,,,,False
+6624363,1st Half,23,17:46:00,McNeese,UAB,UAB,Team,"Team, rebound offensivedeadball",6-4,player_event,1,1066.0,rebound,2266.0,2,McNeese,,,,False
+6624363,1st Half,24,17:46:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, freethrow 2of2   made",7-4,player_event,1,1066.0,free_throw,2266.0,3,McNeese,,,,False
+6624363,1st Half,25,17:46:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, freethrow 1of2   missed",6-4,player_event,1,1066.0,free_throw,2266.0,3,McNeese,,,,False
+6624363,1st Half,26,17:30:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   missed",7-4,player_event,1,1050.0,three_point_shot,2250.0,3,McNeese,,,,False
+6624363,1st Half,27,17:27:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",7-4,player_event,1,1047.0,rebound,2247.0,3,McNeese,,,,False
+6624363,1st Half,28,17:24:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, substitution out",7-4,player_event,1,1044.0,substitution,2244.0,3,McNeese,,,,False
+6624363,1st Half,29,17:24:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution in",7-4,player_event,1,1044.0,substitution,2244.0,3,McNeese,,,,False
+6624363,1st Half,30,17:24:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution out",7-4,player_event,1,1044.0,substitution,2244.0,3,McNeese,,,,False
+6624363,1st Half,31,17:24:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, substitution in",7-4,player_event,1,1044.0,substitution,2244.0,3,McNeese,,,,False
+6624363,1st Half,32,17:04:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot pointsinthepaint;  made",9-4,player_event,1,1024.0,two_point_shot,2224.0,5,McNeese,,,,False
+6624363,1st Half,33,16:56:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, 2pt layup pointsinthepaint;  missed",9-4,player_event,1,1016.0,two_point_shot,2216.0,5,McNeese,,,,False
+6624363,1st Half,34,16:52:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",9-4,player_event,1,1012.0,rebound,2212.0,5,McNeese,,,,False
+6624363,1st Half,35,16:46:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 2pt drivinglayup pointsinthepaint;  made",11-4,player_event,1,1006.0,two_point_shot,2206.0,7,McNeese,,,,False
+6624363,1st Half,36,16:27:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 3pt jumpshot   missed",11-4,player_event,1,987.0,three_point_shot,2187.0,7,McNeese,,,,False
+6624363,1st Half,37,16:24:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, rebound offensive",11-4,player_event,1,984.0,rebound,2184.0,7,McNeese,,,,False
+6624363,1st Half,38,16:22:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot 2ndchance;  missed",11-4,player_event,1,982.0,three_point_shot,2182.0,7,McNeese,,,,False
+6624363,1st Half,39,16:19:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",11-4,player_event,1,979.0,rebound,2179.0,7,McNeese,,,,False
+6624363,1st Half,40,16:03:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, turnover badpass",11-4,player_event,1,963.0,turnover,2163.0,7,McNeese,,,,False
+6624363,1st Half,41,15:41:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 2pt jumpshot fromturnover;  missed",11-4,player_event,1,941.0,two_point_shot,2141.0,7,McNeese,,,,False
+6624363,1st Half,42,15:38:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution in",11-4,player_event,1,938.0,substitution,2138.0,7,McNeese,,,,False
+6624363,1st Half,43,15:38:00,McNeese,UAB,,,timeout commercial,,game_marker,1,938.0,game_marker,2138.0,7,McNeese,,,,False
+6624363,1st Half,44,15:38:00,McNeese,UAB,UAB,Team,"Team, rebound defensive team;",11-4,player_event,1,938.0,rebound,2138.0,7,McNeese,,,,False
+6624363,1st Half,45,15:38:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution out",11-4,player_event,1,938.0,substitution,2138.0,7,McNeese,,,,False
+6624363,1st Half,46,15:38:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution in",11-4,player_event,1,938.0,substitution,2138.0,7,McNeese,,,,False
+6624363,1st Half,47,15:38:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution out",11-4,player_event,1,938.0,substitution,2138.0,7,McNeese,,,,False
+6624363,1st Half,48,15:30:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, steal",11-4,player_event,1,930.0,steal,2130.0,7,McNeese,,,,False
+6624363,1st Half,49,15:30:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, turnover badpass",11-4,player_event,1,930.0,turnover,2130.0,7,McNeese,,,,False
+6624363,1st Half,50,15:26:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",11-6,player_event,1,926.0,assist,2126.0,7,McNeese,,,,False
+6624363,1st Half,51,15:26:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 2pt alleyoop fromturnover;pointsinthepaint;fastbreak;  made",11-6,player_event,1,926.0,two_point_shot,2126.0,5,McNeese,,,,False
+6624363,1st Half,52,15:16:00,McNeese,UAB,UAB,Salim London,"Salim London, substitution in",11-6,player_event,1,916.0,substitution,2116.0,5,McNeese,,,,False
+6624363,1st Half,53,15:16:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal",11-6,player_event,1,916.0,foul_committed,2116.0,5,McNeese,,,,False
+6624363,1st Half,54,15:16:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",11-6,player_event,1,916.0,foul_drawn,2116.0,5,McNeese,,,,False
+6624363,1st Half,55,15:16:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, substitution out",11-6,player_event,1,916.0,substitution,2116.0,5,McNeese,,,,False
+6624363,1st Half,56,15:10:00,McNeese,UAB,UAB,Salim London,"Salim London, turnover badpass",11-6,player_event,1,910.0,turnover,2110.0,5,McNeese,,,,False
+6624363,1st Half,57,14:54:00,McNeese,UAB,UAB,Salim London,"Salim London, steal",11-6,player_event,1,894.0,steal,2094.0,5,McNeese,,,,False
+6624363,1st Half,58,14:54:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, turnover badpass",11-6,player_event,1,894.0,turnover,2094.0,5,McNeese,,,,False
+6624363,1st Half,59,14:51:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution in",12-6,player_event,1,891.0,substitution,2091.0,5,McNeese,,,,False
+6624363,1st Half,60,14:51:00,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 1of2 fastbreak;fromturnover;  made",12-6,player_event,1,891.0,free_throw,2091.0,6,McNeese,,,,False
+6624363,1st Half,61,14:51:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution out",12-6,player_event,1,891.0,substitution,2091.0,6,McNeese,,,,False
+6624363,1st Half,62,14:51:00,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 2of2 fastbreak;fromturnover;  made",13-6,player_event,1,891.0,free_throw,2091.0,7,McNeese,,,,False
+6624363,1st Half,63,14:51:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, substitution out",12-6,player_event,1,891.0,substitution,2091.0,7,McNeese,,,,False
+6624363,1st Half,64,14:51:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution in",12-6,player_event,1,891.0,substitution,2091.0,7,McNeese,,,,False
+6624363,1st Half,65,14:51:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, foul personal shooting;2freethrow;",11-6,player_event,1,891.0,foul_committed,2091.0,7,McNeese,,,,False
+6624363,1st Half,66,14:51:00,McNeese,UAB,UAB,Salim London,"Salim London, foulon",11-6,player_event,1,891.0,foul_drawn,2091.0,7,McNeese,,,,False
+6624363,1st Half,67,14:33:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot   missed",13-6,player_event,1,873.0,two_point_shot,2073.0,7,McNeese,,,,False
+6624363,1st Half,68,14:31:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",13-6,player_event,1,871.0,rebound,2071.0,7,McNeese,,,,False
+6624363,1st Half,69,14:31:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, foul personal",13-6,player_event,1,871.0,foul_committed,2071.0,7,McNeese,,,,False
+6624363,1st Half,70,14:31:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foulon",13-6,player_event,1,871.0,foul_drawn,2071.0,7,McNeese,,,,False
+6624363,1st Half,71,14:21:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, 2pt dunk pointsinthepaint;  made",15-6,player_event,1,861.0,two_point_shot,2061.0,9,McNeese,,,,False
+6624363,1st Half,72,14:21:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, assist",15-6,player_event,1,861.0,assist,2061.0,9,McNeese,,,,False
+6624363,1st Half,73,13:59:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   missed",15-6,player_event,1,839.0,three_point_shot,2039.0,9,McNeese,,,,False
+6624363,1st Half,74,13:57:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",15-6,player_event,1,837.0,rebound,2037.0,9,McNeese,,,,False
+6624363,1st Half,75,13:44:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt layup pointsinthepaint;blocked;  missed",15-6,player_event,1,824.0,two_point_shot,2024.0,9,McNeese,,,,False
+6624363,1st Half,76,13:44:00,McNeese,UAB,UAB,Team,"Team, rebound offensive team;",15-6,player_event,1,824.0,rebound,2024.0,9,McNeese,,,,False
+6624363,1st Half,77,13:44:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution out",15-6,player_event,1,824.0,substitution,2024.0,9,McNeese,,,,False
+6624363,1st Half,78,13:44:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution out",15-6,player_event,1,824.0,substitution,2024.0,9,McNeese,,,,False
+6624363,1st Half,79,13:44:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, block",15-6,player_event,1,824.0,block,2024.0,9,McNeese,,,,False
+6624363,1st Half,80,13:44:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution in",15-6,player_event,1,824.0,substitution,2024.0,9,McNeese,,,,False
+6624363,1st Half,81,13:44:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution in",15-6,player_event,1,824.0,substitution,2024.0,9,McNeese,,,,False
+6624363,1st Half,82,13:29:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 2pt hookshot 2ndchance;  missed",15-6,player_event,1,809.0,two_point_shot,2009.0,9,McNeese,,,,False
+6624363,1st Half,83,13:19:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",15-6,player_event,1,799.0,rebound,1999.0,9,McNeese,,,,False
+6624363,1st Half,84,13:10:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot   made",15-8,player_event,1,790.0,two_point_shot,1990.0,7,McNeese,,,,False
+6624363,1st Half,85,12:40:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 3pt jumpshot   missed",15-8,player_event,1,760.0,three_point_shot,1960.0,7,McNeese,,,,False
+6624363,1st Half,86,12:37:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",15-8,player_event,1,757.0,rebound,1957.0,7,McNeese,,,,False
+6624363,1st Half,87,12:29:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",15-8,player_event,1,749.0,foul_drawn,1949.0,7,McNeese,,,,False
+6624363,1st Half,88,12:29:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution in",15-8,player_event,1,749.0,substitution,1949.0,7,McNeese,,,,False
+6624363,1st Half,89,12:29:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, substitution out",15-8,player_event,1,749.0,substitution,1949.0,7,McNeese,,,,False
+6624363,1st Half,90,12:29:00,McNeese,UAB,UAB,Salim London,"Salim London, foul personal",15-8,player_event,1,749.0,foul_committed,1949.0,7,McNeese,,,,False
+6624363,1st Half,91,12:29:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, substitution in",15-8,player_event,1,749.0,substitution,1949.0,7,McNeese,,,,False
+6624363,1st Half,92,12:29:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, substitution out",15-8,player_event,1,749.0,substitution,1949.0,7,McNeese,,,,False
+6624363,1st Half,93,12:29:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, substitution out",15-8,player_event,1,749.0,substitution,1949.0,7,McNeese,,,,False
+6624363,1st Half,94,12:29:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, substitution in",15-8,player_event,1,749.0,substitution,1949.0,7,McNeese,,,,False
+6624363,1st Half,95,12:20:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 3pt jumpshot   missed",15-8,player_event,1,740.0,three_point_shot,1940.0,7,McNeese,,,,False
+6624363,1st Half,96,12:17:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, rebound offensive",15-8,player_event,1,737.0,rebound,1937.0,7,McNeese,,,,False
+6624363,1st Half,97,12:15:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot 2ndchance;  made",15-11,player_event,1,735.0,three_point_shot,1935.0,4,McNeese,,,,False
+6624363,1st Half,98,12:15:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, assist",15-11,player_event,1,735.0,assist,1935.0,4,McNeese,,,,False
+6624363,1st Half,99,12:02:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot   missed",15-11,player_event,1,722.0,three_point_shot,1922.0,4,McNeese,,,,False
+6624363,1st Half,100,11:57:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound offensive",15-11,player_event,1,717.0,rebound,1917.0,4,McNeese,,,,False
+6624363,1st Half,101,11:55:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot 2ndchance;  missed",15-11,player_event,1,715.0,two_point_shot,1915.0,4,McNeese,,,,False
+6624363,1st Half,102,11:51:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",15-11,player_event,1,711.0,rebound,1911.0,4,McNeese,,,,False
+6624363,1st Half,103,11:37:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot   missed",15-11,player_event,1,697.0,three_point_shot,1897.0,4,McNeese,,,,False
+6624363,1st Half,104,11:34:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound offensive",15-11,player_event,1,694.0,rebound,1894.0,4,McNeese,,,,False
+6624363,1st Half,105,11:32:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 2pt jumpshot 2ndchance;  missed",15-11,player_event,1,692.0,two_point_shot,1892.0,4,McNeese,,,,False
+6624363,1st Half,106,11:29:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",15-11,player_event,1,689.0,rebound,1889.0,4,McNeese,,,,False
+6624363,1st Half,107,11:16:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, turnover lostball",15-11,player_event,1,676.0,turnover,1876.0,4,McNeese,,,,False
+6624363,1st Half,108,11:16:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, steal",15-11,player_event,1,676.0,steal,1876.0,4,McNeese,,,,False
+6624363,1st Half,109,10:58:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, 2pt jumpshot fromturnover;  missed",15-11,player_event,1,658.0,two_point_shot,1858.0,4,McNeese,,,,False
+6624363,1st Half,110,10:56:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound offensive",15-11,player_event,1,656.0,rebound,1856.0,4,McNeese,,,,False
+6624363,1st Half,111,10:56:00,McNeese,UAB,UAB,Salim London,"Salim London, foul personal shooting;2freethrow;",15-11,player_event,1,656.0,foul_committed,1856.0,4,McNeese,,,,False
+6624363,1st Half,112,10:56:00,McNeese,UAB,,,timeout commercial,,game_marker,1,656.0,game_marker,1856.0,4,McNeese,,,,False
+6624363,1st Half,113,10:56:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution in",15-11,player_event,1,656.0,substitution,1856.0,4,McNeese,,,,False
+6624363,1st Half,114,10:56:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution out",15-11,player_event,1,656.0,substitution,1856.0,4,McNeese,,,,False
+6624363,1st Half,115,10:56:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution out",15-11,player_event,1,656.0,substitution,1856.0,4,McNeese,,,,False
+6624363,1st Half,116,10:56:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution in",15-11,player_event,1,656.0,substitution,1856.0,4,McNeese,,,,False
+6624363,1st Half,117,10:56:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, substitution in",15-11,player_event,1,656.0,substitution,1856.0,4,McNeese,,,,False
+6624363,1st Half,118,10:56:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, substitution out",15-11,player_event,1,656.0,substitution,1856.0,4,McNeese,,,,False
+6624363,1st Half,119,10:56:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foulon",15-11,player_event,1,656.0,foul_drawn,1856.0,4,McNeese,,,,False
+6624363,1st Half,120,10:56:00,McNeese,UAB,UAB,Salim London,"Salim London, substitution out",15-11,player_event,1,656.0,substitution,1856.0,4,McNeese,,,,False
+6624363,1st Half,121,10:56:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, freethrow 2of2 2ndchance;fromturnover;  made",15-13,player_event,1,656.0,free_throw,1856.0,3,McNeese,,,,False
+6624363,1st Half,122,10:56:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, freethrow 1of2 2ndchance;fromturnover;  made",15-12,player_event,1,656.0,free_throw,1856.0,2,McNeese,,,,False
+6624363,1st Half,123,10:56:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, substitution in",15-11,player_event,1,656.0,substitution,1856.0,2,McNeese,,,,False
+6624363,1st Half,124,10:49:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, steal",15-13,player_event,1,649.0,steal,1849.0,2,McNeese,,,,False
+6624363,1st Half,125,10:49:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, turnover badpass",15-13,player_event,1,649.0,turnover,1849.0,2,McNeese,,,,False
+6624363,1st Half,126,10:45:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",15-13,player_event,1,645.0,foul_drawn,1845.0,2,McNeese,,,,False
+6624363,1st Half,127,10:45:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foul personal",15-13,player_event,1,645.0,foul_committed,1845.0,2,McNeese,,,,False
+6624363,1st Half,128,10:21:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt layup fromturnover;pointsinthepaint;  missed",15-13,player_event,1,621.0,two_point_shot,1821.0,2,McNeese,,,,False
+6624363,1st Half,129,10:17:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, rebound defensive",15-13,player_event,1,617.0,rebound,1817.0,2,McNeese,,,,False
+6624363,1st Half,130,10:12:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot pointsinthepaint;  missed",15-13,player_event,1,612.0,two_point_shot,1812.0,2,McNeese,,,,False
+6624363,1st Half,131,10:10:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, rebound defensive",15-13,player_event,1,610.0,rebound,1810.0,2,McNeese,,,,False
+6624363,1st Half,132,10:02:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt drivinglayup pointsinthepaint;  made",15-15,player_event,1,602.0,two_point_shot,1802.0,0,,,,,False
+6624363,1st Half,133,09:41:00,McNeese,UAB,UAB,Team,"Team, jumpball heldball",15-15,player_event,1,581.0,jump_ball,1781.0,0,,,,,False
+6624363,1st Half,134,09:25:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot pointsinthepaint;  missed",15-15,player_event,1,565.0,two_point_shot,1765.0,0,,,,,False
+6624363,1st Half,135,09:19:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, rebound defensive",15-15,player_event,1,559.0,rebound,1759.0,0,,,,,False
+6624363,1st Half,136,09:15:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, substitution in",15-15,player_event,1,555.0,substitution,1755.0,0,,,,,False
+6624363,1st Half,137,09:15:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution out",15-15,player_event,1,555.0,substitution,1755.0,0,,,,,False
+6624363,1st Half,138,09:12:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   made",15-18,player_event,1,552.0,three_point_shot,1752.0,3,UAB,,,,False
+6624363,1st Half,139,09:09:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution in",15-18,player_event,1,549.0,substitution,1749.0,3,UAB,,,,False
+6624363,1st Half,140,09:09:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, substitution in",15-18,player_event,1,549.0,substitution,1749.0,3,UAB,,,,False
+6624363,1st Half,141,09:09:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, foulon",15-18,player_event,1,549.0,foul_drawn,1749.0,3,UAB,,,,False
+6624363,1st Half,142,09:09:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution out",15-18,player_event,1,549.0,substitution,1749.0,3,UAB,,,,False
+6624363,1st Half,143,09:09:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal",15-18,player_event,1,549.0,foul_committed,1749.0,3,UAB,,,,False
+6624363,1st Half,144,09:09:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution out",15-18,player_event,1,549.0,substitution,1749.0,3,UAB,,,,False
+6624363,1st Half,145,09:01:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution in",15-18,player_event,1,541.0,substitution,1741.0,3,UAB,,,,False
+6624363,1st Half,146,09:01:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution in",15-18,player_event,1,541.0,substitution,1741.0,3,UAB,,,,False
+6624363,1st Half,147,09:01:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution out",15-18,player_event,1,541.0,substitution,1741.0,3,UAB,,,,False
+6624363,1st Half,148,09:01:00,McNeese,UAB,UAB,Team,"Team, rebound offensivedeadball",15-18,player_event,1,541.0,rebound,1741.0,3,UAB,,,,False
+6624363,1st Half,149,09:01:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, freethrow 1of2   missed",15-18,player_event,1,541.0,free_throw,1741.0,3,UAB,,,,False
+6624363,1st Half,150,09:01:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution out",15-18,player_event,1,541.0,substitution,1741.0,3,UAB,,,,False
+6624363,1st Half,151,09:01:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal shooting;2freethrow;",15-18,player_event,1,541.0,foul_committed,1741.0,3,UAB,,,,False
+6624363,1st Half,152,09:01:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, freethrow 2of2   made",16-18,player_event,1,541.0,free_throw,1741.0,2,UAB,,,,False
+6624363,1st Half,153,09:01:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foulon",15-18,player_event,1,541.0,foul_drawn,1741.0,2,UAB,,,,False
+6624363,1st Half,154,08:53:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 2pt jumpshot pointsinthepaint;  made",16-20,player_event,1,533.0,two_point_shot,1733.0,4,UAB,,,,False
+6624363,1st Half,155,08:53:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, assist",16-20,player_event,1,533.0,assist,1733.0,4,UAB,,,,False
+6624363,1st Half,156,08:53:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foulon",16-20,player_event,1,533.0,foul_drawn,1733.0,4,UAB,,,,False
+6624363,1st Half,157,08:53:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, freethrow 1of1   made",16-21,player_event,1,533.0,free_throw,1733.0,5,UAB,,,,False
+6624363,1st Half,158,08:53:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, substitution in",16-20,player_event,1,533.0,substitution,1733.0,5,UAB,,,,False
+6624363,1st Half,159,08:53:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foul personal shooting;1freethrow;",16-20,player_event,1,533.0,foul_committed,1733.0,5,UAB,,,,False
+6624363,1st Half,160,08:53:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, substitution out",16-20,player_event,1,533.0,substitution,1733.0,5,UAB,,,,False
+6624363,1st Half,161,08:41:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, turnover lostball",16-21,player_event,1,521.0,turnover,1721.0,5,UAB,,,,False
+6624363,1st Half,162,08:41:00,McNeese,UAB,McNeese,Team,"Team, jumpball heldball",16-21,player_event,1,521.0,jump_ball,1721.0,5,UAB,,,,False
+6624363,1st Half,163,08:41:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, steal",16-21,player_event,1,521.0,steal,1721.0,5,UAB,,,,False
+6624363,1st Half,164,08:23:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt hookshot fromturnover;  made",16-23,player_event,1,503.0,two_point_shot,1703.0,7,UAB,,,,False
+6624363,1st Half,165,08:05:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, turnover lostball",16-23,player_event,1,485.0,turnover,1685.0,7,UAB,,,,False
+6624363,1st Half,166,08:05:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, steal",16-23,player_event,1,485.0,steal,1685.0,7,UAB,,,,False
+6624363,1st Half,167,07:54:00,McNeese,UAB,,,timeout commercial,,game_marker,1,474.0,game_marker,1674.0,7,UAB,,,,False
+6624363,1st Half,168,07:54:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, turnover outofbounds",16-23,player_event,1,474.0,turnover,1674.0,7,UAB,,,,False
+6624363,1st Half,169,07:54:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution out",16-23,player_event,1,474.0,substitution,1674.0,7,UAB,,,,False
+6624363,1st Half,170,07:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, substitution in",16-23,player_event,1,474.0,substitution,1674.0,7,UAB,,,,False
+6624363,1st Half,171,07:54:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution in",16-23,player_event,1,474.0,substitution,1674.0,7,UAB,,,,False
+6624363,1st Half,172,07:54:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, substitution out",16-23,player_event,1,474.0,substitution,1674.0,7,UAB,,,,False
+6624363,1st Half,173,07:54:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, substitution out",16-23,player_event,1,474.0,substitution,1674.0,7,UAB,,,,False
+6624363,1st Half,174,07:54:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, substitution in",16-23,player_event,1,474.0,substitution,1674.0,7,UAB,,,,False
+6624363,1st Half,175,07:44:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, steal",16-23,player_event,1,464.0,steal,1664.0,7,UAB,,,,False
+6624363,1st Half,176,07:44:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, turnover badpass",16-23,player_event,1,464.0,turnover,1664.0,7,UAB,,,,False
+6624363,1st Half,177,07:39:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",16-25,player_event,1,459.0,two_point_shot,1659.0,9,UAB,,,,False
+6624363,1st Half,178,07:36:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution in",16-25,player_event,1,456.0,substitution,1656.0,9,UAB,,,,False
+6624363,1st Half,179,07:36:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, substitution out",16-25,player_event,1,456.0,substitution,1656.0,9,UAB,,,,False
+6624363,1st Half,180,07:36:00,McNeese,UAB,UAB,Team,"Team, timeout short",16-25,player_event,1,456.0,timeout,1656.0,9,UAB,,,,False
+6624363,1st Half,181,07:21:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 1of2   made",17-25,player_event,1,441.0,free_throw,1641.0,8,UAB,,,,False
+6624363,1st Half,182,07:21:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal shooting;oneandone;",16-25,player_event,1,441.0,foul_committed,1641.0,8,UAB,,,,False
+6624363,1st Half,183,07:21:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 2of2   made",18-25,player_event,1,441.0,free_throw,1641.0,7,UAB,,,,False
+6624363,1st Half,184,07:21:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",16-25,player_event,1,441.0,foul_drawn,1641.0,7,UAB,,,,False
+6624363,1st Half,185,07:09:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot   missed",18-25,player_event,1,429.0,two_point_shot,1629.0,7,UAB,,,,False
+6624363,1st Half,186,07:03:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",18-27,player_event,1,423.0,two_point_shot,1623.0,9,UAB,,,,False
+6624363,1st Half,187,07:03:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound offensive",18-25,player_event,1,423.0,rebound,1623.0,9,UAB,,,,False
+6624363,1st Half,188,06:36:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 3pt jumpshot   missed",18-27,player_event,1,396.0,three_point_shot,1596.0,9,UAB,,,,False
+6624363,1st Half,189,06:34:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, rebound defensive",18-27,player_event,1,394.0,rebound,1594.0,9,UAB,,,,False
+6624363,1st Half,190,06:17:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup pointsinthepaint;  made",18-29,player_event,1,377.0,two_point_shot,1577.0,11,UAB,,,,False
+6624363,1st Half,191,05:52:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt layup pointsinthepaint;blocked;  missed",18-29,player_event,1,352.0,two_point_shot,1552.0,11,UAB,,,,False
+6624363,1st Half,192,05:52:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, block",18-29,player_event,1,352.0,block,1552.0,11,UAB,,,,False
+6624363,1st Half,193,05:48:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, rebound defensive",18-29,player_event,1,348.0,rebound,1548.0,11,UAB,,,,False
+6624363,1st Half,194,05:42:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foul personal shooting;1freethrow;",18-31,player_event,1,342.0,foul_committed,1542.0,11,UAB,,,,False
+6624363,1st Half,195,05:42:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup pointsinthepaint;  made",18-31,player_event,1,342.0,two_point_shot,1542.0,13,UAB,,,,False
+6624363,1st Half,196,05:42:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution in",18-31,player_event,1,342.0,substitution,1542.0,13,UAB,,,,False
+6624363,1st Half,197,05:42:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foulon",18-31,player_event,1,342.0,foul_drawn,1542.0,13,UAB,,,,False
+6624363,1st Half,198,05:42:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution out",18-31,player_event,1,342.0,substitution,1542.0,13,UAB,,,,False
+6624363,1st Half,199,05:42:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution out",18-31,player_event,1,342.0,substitution,1542.0,13,UAB,,,,False
+6624363,1st Half,200,05:42:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, freethrow 1of1   made",18-32,player_event,1,342.0,free_throw,1542.0,14,UAB,,,,False
+6624363,1st Half,201,05:42:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution in",18-31,player_event,1,342.0,substitution,1542.0,14,UAB,,,,False
+6624363,1st Half,202,05:42:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, substitution out",18-31,player_event,1,342.0,substitution,1542.0,14,UAB,,,,False
+6624363,1st Half,203,05:42:00,McNeese,UAB,UAB,Salim London,"Salim London, substitution in",18-31,player_event,1,342.0,substitution,1542.0,14,UAB,,,,False
+6624363,1st Half,204,05:25:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, assist",20-32,player_event,1,325.0,assist,1525.0,14,UAB,,,,False
+6624363,1st Half,205,05:25:00,McNeese,UAB,UAB,Salim London,"Salim London, 2pt layup pointsinthepaint;  made",20-32,player_event,1,325.0,two_point_shot,1525.0,12,UAB,,,,False
+6624363,1st Half,206,04:51:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   missed",20-32,player_event,1,291.0,three_point_shot,1491.0,12,UAB,0.7751937984496122,42.318811881188125,49.20792079207921,False
+6624363,1st Half,207,04:48:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",20-32,player_event,1,288.0,rebound,1488.0,12,UAB,0.7751937984496122,42.09473684210527,48.94736842105263,False
+6624363,1st Half,208,04:35:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot   made",23-32,player_event,1,275.0,three_point_shot,1475.0,9,UAB,0.8582089552238804,42.735135135135145,55.013513513513516,False
+6624363,1st Half,209,04:35:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, assist",23-32,player_event,1,275.0,assist,1475.0,9,UAB,0.8582089552238804,42.735135135135145,55.013513513513516,False
+6624363,1st Half,210,04:15:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot pointsinthepaint;  missed",23-32,player_event,1,255.0,two_point_shot,1455.0,9,UAB,0.8582089552238804,41.26349206349207,53.11904761904762,False
+6624363,1st Half,211,04:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 2pt dunk 2ndchance;pointsinthepaint;  made",23-34,player_event,1,252.0,two_point_shot,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,212,04:12:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution out",23-34,player_event,1,252.0,substitution,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,213,04:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound offensive",23-32,player_event,1,252.0,rebound,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,214,04:12:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul personal shooting;1freethrow;",23-34,player_event,1,252.0,foul_committed,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,215,04:12:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution in",23-34,player_event,1,252.0,substitution,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,216,04:12:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution in",23-34,player_event,1,252.0,substitution,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,217,04:12:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution out",23-34,player_event,1,252.0,substitution,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,218,04:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, freethrow 1of1 2ndchance;  missed",23-34,player_event,1,252.0,free_throw,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,219,04:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",23-34,player_event,1,252.0,foul_drawn,1452.0,11,UAB,0.8582089552238804,41.048101265822794,52.84177215189874,False
+6624363,1st Half,220,04:08:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",23-34,player_event,1,248.0,rebound,1448.0,11,UAB,0.8582089552238804,40.763025210084045,52.47478991596639,False
+6624363,1st Half,221,04:06:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot   missed",23-34,player_event,1,246.0,three_point_shot,1446.0,11,UAB,0.8273381294964027,42.137106918239,52.29245283018868,False
+6624363,1st Half,222,04:03:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, rebound defensive",23-34,player_event,1,243.0,rebound,1443.0,11,UAB,0.8273381294964027,41.917868338558,52.02037617554859,False
+6624363,1st Half,223,03:57:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 2pt layup pointsinthepaint;  made",23-36,player_event,1,237.0,two_point_shot,1437.0,13,UAB,0.8273381294964027,41.483489096573216,51.481308411214954,False
+6624363,1st Half,224,03:42:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt jumpshot pointsinthepaint;blocked;  missed",23-36,player_event,1,222.0,two_point_shot,1422.0,13,UAB,0.7986111111111109,41.87484662576688,50.16257668711657,False
+6624363,1st Half,225,03:42:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, block",23-36,player_event,1,222.0,block,1422.0,13,UAB,0.7986111111111109,41.87484662576688,50.16257668711657,False
+6624363,1st Half,226,03:38:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound offensive",23-36,player_event,1,218.0,rebound,1418.0,13,UAB,0.8273381294964027,40.142973523421595,49.817718940936864,False
+6624363,1st Half,227,03:38:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, block",23-36,player_event,1,218.0,block,1418.0,13,UAB,0.8273381294964027,40.142973523421595,49.817718940936864,False
+6624363,1st Half,228,03:38:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 2pt layup 2ndchance;pointsinthepaint;blocked;  missed",23-36,player_event,1,218.0,two_point_shot,1418.0,13,UAB,0.7986111111111109,41.58696537678209,49.81771894093687,False
+6624363,1st Half,229,03:33:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, rebound offensive",23-36,player_event,1,213.0,rebound,1413.0,13,UAB,0.8273381294964027,39.798784194528885,49.39057750759879,False
+6624363,1st Half,230,03:32:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 3pt jumpshot 2ndchance;  missed",23-36,player_event,1,212.0,three_point_shot,1412.0,13,UAB,0.7986111111111109,41.159514170040495,49.30566801619434,False
+6624363,1st Half,231,03:29:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",23-36,player_event,1,209.0,rebound,1409.0,13,UAB,0.7986111111111109,40.94772956609486,49.051967709384456,False
+6624363,1st Half,232,03:24:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, substitution out",23-36,player_event,1,204.0,substitution,1404.0,13,UAB,0.7986111111111109,40.59759036144579,48.63253012048193,False
+6624363,1st Half,233,03:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, freethrow 2of2 fastbreak;  made",23-38,player_event,1,204.0,free_throw,1404.0,14,UAB,0.7986111111111109,40.59759036144579,48.63253012048193,False
+6624363,1st Half,234,03:24:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, substitution in",23-36,player_event,1,204.0,substitution,1404.0,14,UAB,0.7986111111111109,40.59759036144579,48.63253012048193,False
+6624363,1st Half,235,03:24:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, substitution in",23-36,player_event,1,204.0,substitution,1404.0,14,UAB,0.7986111111111109,40.59759036144579,48.63253012048193,False
+6624363,1st Half,236,03:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foulon",23-36,player_event,1,204.0,foul_drawn,1404.0,14,UAB,0.7986111111111109,40.59759036144579,48.63253012048193,False
+6624363,1st Half,237,03:24:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foul personal oneandone;",23-36,player_event,1,204.0,foul_committed,1404.0,14,UAB,0.7986111111111109,40.59759036144579,48.63253012048193,False
+6624363,1st Half,238,03:24:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution out",23-36,player_event,1,204.0,substitution,1404.0,14,UAB,0.7986111111111109,40.59759036144579,48.63253012048193,False
+6624363,1st Half,239,03:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, freethrow 1of2 fastbreak;  made",23-37,player_event,1,204.0,free_throw,1404.0,15,UAB,0.7986111111111109,40.59759036144579,48.63253012048193,False
+6624363,1st Half,240,03:17:00,McNeese,UAB,UAB,Salim London,"Salim London, turnover lostball",23-38,player_event,1,197.0,turnover,1397.0,15,UAB,0.7718120805369126,41.506081754735796,48.05234297108673,False
+6624363,1st Half,241,03:05:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",23-40,player_event,1,185.0,assist,1385.0,15,UAB,0.7718120805369126,40.663054187192124,47.076354679802954,False
+6624363,1st Half,242,03:05:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt layup fromturnover;pointsinthepaint;  made",23-40,player_event,1,185.0,two_point_shot,1385.0,17,UAB,0.7718120805369126,40.663054187192124,47.076354679802954,False
+6624363,1st Half,243,02:54:00,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 1of2   made",24-40,player_event,1,174.0,free_throw,1374.0,16,UAB,0.7927332782824111,40.5437134502924,48.21052631578947,False
+6624363,1st Half,244,02:54:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal shooting;2freethrow;",23-40,player_event,1,174.0,foul_committed,1374.0,16,UAB,0.7927332782824111,40.5437134502924,48.21052631578947,False
+6624363,1st Half,245,02:54:00,McNeese,UAB,UAB,Salim London,"Salim London, foulon",23-40,player_event,1,174.0,foul_drawn,1374.0,16,UAB,0.7927332782824111,40.5437134502924,48.21052631578947,False
+6624363,1st Half,246,02:54:00,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 2of2   made",25-40,player_event,1,174.0,free_throw,1374.0,15,UAB,0.8130081300813006,41.179824561403514,50.219298245614034,False
+6624363,1st Half,247,02:54:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution out",23-40,player_event,1,174.0,substitution,1374.0,15,UAB,0.8130081300813006,41.179824561403514,50.219298245614034,False
+6624363,1st Half,248,02:54:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution in",23-40,player_event,1,174.0,substitution,1374.0,15,UAB,0.8130081300813006,41.179824561403514,50.219298245614034,False
+6624363,1st Half,249,02:44:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   missed",25-40,player_event,1,164.0,three_point_shot,1364.0,15,UAB,0.8130081300813006,40.48552123552124,49.372586872586865,False
+6624363,1st Half,250,02:42:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",25-40,player_event,1,162.0,rebound,1362.0,15,UAB,0.8130081300813006,40.348265895953766,49.20520231213873,False
+6624363,1st Half,251,02:26:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt dunk pointsinthepaint;  made",27-40,player_event,1,146.0,two_point_shot,1346.0,13,UAB,0.8503937007874014,40.54601518026566,51.72011385199241,False
+6624363,1st Half,252,02:26:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, assist",27-40,player_event,1,146.0,assist,1346.0,13,UAB,0.8503937007874014,40.54601518026566,51.72011385199241,False
+6624363,1st Half,253,02:11:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",27-42,player_event,1,131.0,assist,1331.0,13,UAB,0.8503937007874014,39.53157156220768,50.426099158091674,False
+6624363,1st Half,254,02:11:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt dunk pointsinthepaint;  made",27-42,player_event,1,131.0,two_point_shot,1331.0,15,UAB,0.8503937007874014,39.53157156220768,50.426099158091674,False
+6624363,1st Half,255,02:08:00,McNeese,UAB,McNeese,Team,"Team, timeout short",27-42,player_event,1,128.0,timeout,1328.0,15,UAB,0.8503937007874014,39.33208955223881,50.17164179104478,False
+6624363,1st Half,256,02:08:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution in",27-42,player_event,1,128.0,substitution,1328.0,15,UAB,0.8503937007874014,39.33208955223881,50.17164179104478,False
+6624363,1st Half,257,02:08:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution out",27-42,player_event,1,128.0,substitution,1328.0,15,UAB,0.8503937007874014,39.33208955223881,50.17164179104478,False
+6624363,1st Half,258,01:57:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, 3pt jumpshot   made",30-42,player_event,1,117.0,three_point_shot,1317.0,12,UAB,0.9160305343511448,39.826177285318565,54.722991689750685,False
+6624363,1st Half,259,01:57:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, assist",30-42,player_event,1,117.0,assist,1317.0,12,UAB,0.9160305343511448,39.826177285318565,54.722991689750685,False
+6624363,1st Half,260,01:34:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt jumpshot pointsinthepaint;blocked;  missed",30-42,player_event,1,94.0,two_point_shot,1294.0,12,UAB,0.9160305343511448,38.31690777576854,52.649186256781185,False
+6624363,1st Half,261,01:34:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, block",30-42,player_event,1,94.0,block,1294.0,12,UAB,0.9160305343511448,38.31690777576854,52.649186256781185,False
+6624363,1st Half,262,01:32:00,McNeese,UAB,McNeese,Team,"Team, rebound offensive team;",30-42,player_event,1,92.0,rebound,1292.0,12,UAB,0.9160305343511448,38.18862815884477,52.472924187725624,False
+6624363,1st Half,263,01:30:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot 2ndchance;  missed",30-42,player_event,1,90.0,three_point_shot,1290.0,12,UAB,0.9160305343511448,38.060810810810814,52.297297297297284,False
+6624363,1st Half,264,01:27:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",30-42,player_event,1,87.0,rebound,1287.0,12,UAB,0.9160305343511448,37.86994609164421,52.035040431266836,False
+6624363,1st Half,265,01:21:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 3pt jumpshot   made",33-42,player_event,1,81.0,three_point_shot,1281.0,9,UAB,0.9777777777777775,38.63605898123325,56.66621983914209,False
+6624363,1st Half,266,01:21:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, assist",33-42,player_event,1,81.0,assist,1281.0,9,UAB,0.9777777777777775,38.63605898123325,56.66621983914209,False
+6624363,1st Half,267,01:06:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, turnover badpass",33-42,player_event,1,66.0,turnover,1266.0,9,UAB,0.9777777777777775,37.67857142857144,55.261904761904766,False
+6624363,1st Half,268,01:06:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, steal",33-42,player_event,1,66.0,steal,1266.0,9,UAB,0.9777777777777775,37.67857142857144,55.261904761904766,False
+6624363,1st Half,269,00:59:70,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, turnover lostball",33-42,player_event,1,59.7,turnover,1259.7,9,UAB,0.9496402877697839,38.388647724283096,54.68310970797159,False
+6624363,1st Half,270,00:59:70,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, steal",33-42,player_event,1,59.7,steal,1259.7,9,UAB,0.9496402877697839,38.388647724283096,54.68310970797159,False
+6624363,1st Half,271,00:55:60,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, freethrow 1of2 fastbreak;fromturnover;  made",33-43,player_event,1,55.6,free_throw,1255.6,10,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,272,00:55:60,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, freethrow 2of2 fastbreak;fromturnover;  made",33-44,player_event,1,55.6,free_throw,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,273,00:55:60,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution in",33-43,player_event,1,55.6,substitution,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,274,00:55:60,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, substitution out",33-43,player_event,1,55.6,substitution,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,275,00:55:60,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution in",33-43,player_event,1,55.6,substitution,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,276,00:55:60,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution out",33-43,player_event,1,55.6,substitution,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,277,00:55:60,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution out",33-43,player_event,1,55.6,substitution,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,278,00:55:60,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution in",33-43,player_event,1,55.6,substitution,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,279,00:55:60,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",33-42,player_event,1,55.6,foul_drawn,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,280,00:55:60,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foul personal shooting;2freethrow;",33-42,player_event,1,55.6,foul_committed,1255.6,11,UAB,0.9496402877697839,38.1266165676337,54.309856693463814,False
+6624363,1st Half,281,00:49:70,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foul personal shooting;oneandone;",33-44,player_event,1,49.7,foul_committed,1249.7,11,UAB,0.9496402877697839,37.75282534990873,53.77740589411458,False
+6624363,1st Half,282,00:49:70,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 2of2 fastbreak;  made",35-44,player_event,1,49.7,free_throw,1249.7,10,UAB,0.9652235628105037,38.26887116404417,55.40702425454229,False
+6624363,1st Half,283,00:49:70,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, substitution in",35-44,player_event,1,49.7,substitution,1249.7,10,UAB,0.9652235628105037,38.26887116404417,55.40702425454229,False
+6624363,1st Half,284,00:49:70,McNeese,UAB,UAB,Salim London,"Salim London, freethrow 1of2 fastbreak;  made",34-44,player_event,1,49.7,free_throw,1249.7,9,UAB,0.9803921568627448,38.78491697817962,57.03664261497002,False
+6624363,1st Half,285,00:49:70,McNeese,UAB,UAB,Salim London,"Salim London, foulon",33-44,player_event,1,49.7,foul_drawn,1249.7,9,UAB,0.9803921568627448,38.78491697817962,57.03664261497002,False
+6624363,1st Half,286,00:49:70,McNeese,UAB,UAB,Salim London,"Salim London, substitution out",35-44,player_event,1,49.7,substitution,1249.7,9,UAB,0.9803921568627448,38.78491697817962,57.03664261497002,False
+6624363,1st Half,287,00:21:80,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution in",35-44,player_event,1,21.8,substitution,1221.8,9,UAB,0.9803921568627448,37.02109998302496,54.442794092683755,False
+6624363,1st Half,288,00:21:80,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution in",35-44,player_event,1,21.8,substitution,1221.8,9,UAB,0.9803921568627448,37.02109998302496,54.442794092683755,False
+6624363,1st Half,289,00:21:80,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution out",35-44,player_event,1,21.8,substitution,1221.8,9,UAB,0.9803921568627448,37.02109998302496,54.442794092683755,False
+6624363,1st Half,290,00:21:80,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, turnover badpass",35-44,player_event,1,21.8,turnover,1221.8,9,UAB,0.9803921568627448,37.02109998302496,54.442794092683755,False
+6624363,1st Half,291,00:21:80,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution out",35-44,player_event,1,21.8,substitution,1221.8,9,UAB,0.9803921568627448,37.02109998302496,54.442794092683755,False
+6624363,1st Half,292,00:03:90,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, steal",35-44,player_event,1,3.9,steal,1203.9,9,UAB,0.9803921568627448,35.93280662151996,52.84236267870581,False
+6624363,1st Half,293,00:03:90,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, turnover badpass",35-44,player_event,1,3.9,turnover,1203.9,9,UAB,0.9536784741144412,36.93932781540006,52.8423626787058,False
+6624363,1st Half,294,00:00:00,McNeese,UAB,,,period end confirmed;,,game_marker,1,0.0,game_marker,1200.0,9,UAB,0.9536784741144412,36.70000000000001,52.5,False
+6624363,2nd Half,1,20:00:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, substitution out",35-44,player_event,2,1200.0,substitution,1200.0,9,UAB,0.9536784741144412,36.70000000000001,52.5,False
+6624363,2nd Half,2,20:00:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, substitution out",35-44,player_event,2,1200.0,substitution,1200.0,9,UAB,0.9536784741144412,36.70000000000001,52.5,False
+6624363,2nd Half,3,20:00:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution out",35-44,player_event,2,1200.0,substitution,1200.0,9,UAB,0.9536784741144412,36.70000000000001,52.5,False
+6624363,2nd Half,4,20:00:00,McNeese,UAB,,,period start,,game_marker,2,1200.0,game_marker,1200.0,9,UAB,0.9536784741144412,36.70000000000001,52.5,False
+6624363,2nd Half,5,20:00:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, substitution in",35-44,player_event,2,1200.0,substitution,1200.0,9,UAB,0.9536784741144412,36.70000000000001,52.5,False
+6624363,2nd Half,6,20:00:00,McNeese,UAB,UAB,Salim London,"Salim London, substitution in",35-44,player_event,2,1200.0,substitution,1200.0,9,UAB,0.9536784741144412,36.70000000000001,52.5,False
+6624363,2nd Half,7,20:00:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, substitution in",35-44,player_event,2,1200.0,substitution,1200.0,9,UAB,0.9536784741144412,36.70000000000001,52.5,False
+6624363,2nd Half,8,19:38:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, assist",37-44,player_event,2,1178.0,assist,1178.0,9,UAB,0.9536784741144412,35.378559738134214,50.60965630114566,False
+6624363,2nd Half,9,19:38:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, 2pt layup pointsinthepaint;  made",37-44,player_event,2,1178.0,two_point_shot,1178.0,7,UAB,0.9814323607427053,36.34255319148937,53.50163666121113,False
+6624363,2nd Half,10,19:17:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, turnover badpass",37-44,player_event,2,1157.0,turnover,1157.0,7,UAB,0.9814323607427053,35.091633145615454,51.660096540627514,False
+6624363,2nd Half,11,19:17:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, steal",37-44,player_event,2,1157.0,steal,1157.0,7,UAB,0.9814323607427053,35.091633145615454,51.660096540627514,False
+6624363,2nd Half,12,19:12:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt layup fromturnover;pointsinthepaint;blocked;  missed",37-44,player_event,2,1152.0,two_point_shot,1152.0,7,UAB,0.9560723514211884,35.72307692307693,51.23076923076923,False
+6624363,2nd Half,13,19:12:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, block",37-44,player_event,2,1152.0,block,1152.0,7,UAB,0.9560723514211884,35.72307692307693,51.23076923076923,False
+6624363,2nd Half,14,19:08:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, rebound defensive",37-44,player_event,2,1148.0,rebound,1148.0,7,UAB,0.9560723514211884,35.48530351437701,50.88977635782748,False
+6624363,2nd Half,15,19:05:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",37-46,player_event,2,1145.0,assist,1145.0,7,UAB,0.9560723514211884,35.30796812749005,50.63545816733068,False
+6624363,2nd Half,16,19:05:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup pointsinthepaint;fastbreak;  made",37-46,player_event,2,1145.0,two_point_shot,1145.0,9,UAB,0.9560723514211884,35.30796812749005,50.63545816733068,False
+6624363,2nd Half,17,18:54:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, foul personal shooting;2freethrow;",37-46,player_event,2,1134.0,foul_committed,1134.0,9,UAB,0.9560723514211884,34.664928909952614,49.71327014218009,False
+6624363,2nd Half,18,18:54:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",37-46,player_event,2,1134.0,foul_drawn,1134.0,9,UAB,0.9560723514211884,34.664928909952614,49.71327014218009,False
+6624363,2nd Half,19,18:54:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 1of2   made",38-46,player_event,2,1134.0,free_throw,1134.0,8,UAB,0.9700063816209314,35.09040284360191,51.056872037914694,False
+6624363,2nd Half,20,18:54:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 2of2   made",39-46,player_event,2,1134.0,free_throw,1134.0,7,UAB,0.9836065573770488,35.515876777251194,52.40047393364928,False
+6624363,2nd Half,21,18:36:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",39-48,player_event,2,1116.0,assist,1116.0,7,UAB,0.9836065573770488,34.46214953271029,50.84579439252336,False
+6624363,2nd Half,22,18:36:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 2pt dunk pointsinthepaint;  made",39-48,player_event,2,1116.0,two_point_shot,1116.0,9,UAB,0.9836065573770488,34.46214953271029,50.84579439252336,False
+6624363,2nd Half,23,18:24:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foul personal",39-48,player_event,2,1104.0,foul_committed,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,24,18:24:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, substitution out",39-48,player_event,2,1104.0,substitution,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,25,18:24:00,McNeese,UAB,UAB,Salim London,"Salim London, foulon",39-48,player_event,2,1104.0,foul_drawn,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,26,18:24:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution out",39-48,player_event,2,1104.0,substitution,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,27,18:24:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",39-48,player_event,2,1104.0,foul_drawn,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,28,18:24:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution in",39-48,player_event,2,1104.0,substitution,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,29,18:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution in",39-48,player_event,2,1104.0,substitution,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,30,18:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal",39-48,player_event,2,1104.0,foul_committed,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,31,18:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution out",39-48,player_event,2,1104.0,substitution,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,32,18:24:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, substitution in",39-48,player_event,2,1104.0,substitution,1104.0,9,UAB,0.9836065573770488,33.77592592592594,49.833333333333336,False
+6624363,2nd Half,33,18:10:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 2pt jumpshot pointsinthepaint;  made",41-48,player_event,2,1090.0,two_point_shot,1090.0,7,UAB,1.0086100861008607,33.8232824427481,51.17175572519084,False
+6624363,2nd Half,34,17:54:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, turnover badpass",41-48,player_event,2,1074.0,turnover,1074.0,7,UAB,1.0086100861008607,32.92466063348417,49.81221719457013,False
+6624363,2nd Half,35,17:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, steal",41-48,player_event,2,1074.0,steal,1074.0,7,UAB,1.0086100861008607,32.92466063348417,49.81221719457013,False
+6624363,2nd Half,36,17:48:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 3pt jumpshot fromturnover;  missed",41-48,player_event,2,1068.0,three_point_shot,1068.0,7,UAB,0.9843937575030008,33.39504504504505,49.31081081081081,False
+6624363,2nd Half,37,17:44:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound offensive",41-48,player_event,2,1064.0,rebound,1064.0,7,UAB,1.0086100861008607,32.37395209580839,48.97904191616766,False
+6624363,2nd Half,38,17:42:00,McNeese,UAB,UAB,Salim London,"Salim London, 3pt jumpshot 2ndchance;fromturnover;  missed",41-48,player_event,2,1062.0,three_point_shot,1062.0,7,UAB,0.9843937575030008,33.0585201793722,48.81390134529147,False
+6624363,2nd Half,39,17:39:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound defensive",41-48,player_event,2,1059.0,rebound,1059.0,7,UAB,0.9843937575030008,32.89138702460851,48.56711409395974,False
+6624363,2nd Half,40,17:35:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 2pt dunk pointsinthepaint;fastbreak;  made",41-50,player_event,2,1055.0,two_point_shot,1055.0,9,UAB,0.9843937575030008,32.669702602230494,48.239776951672866,False
+6624363,2nd Half,41,17:35:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, assist",41-50,player_event,2,1055.0,assist,1055.0,9,UAB,0.9843937575030008,32.669702602230494,48.239776951672866,False
+6624363,2nd Half,42,17:34:00,McNeese,UAB,,,timeout commercial,,game_marker,2,1054.0,game_marker,1054.0,9,UAB,0.9843937575030008,32.61448736998515,48.15824665676077,False
+6624363,2nd Half,43,17:34:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution out",41-50,player_event,2,1054.0,substitution,1054.0,9,UAB,0.9843937575030008,32.61448736998515,48.15824665676077,False
+6624363,2nd Half,44,17:34:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution in",41-50,player_event,2,1054.0,substitution,1054.0,9,UAB,0.9843937575030008,32.61448736998515,48.15824665676077,False
+6624363,2nd Half,45,17:34:00,McNeese,UAB,McNeese,Team,"Team, timeout short",41-50,player_event,2,1054.0,timeout,1054.0,9,UAB,0.9843937575030008,32.61448736998515,48.15824665676077,False
+6624363,2nd Half,46,17:17:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt jumpshot   missed",41-50,player_event,2,1037.0,two_point_shot,1037.0,9,UAB,0.9613130128956621,32.44904622157007,46.79053558327219,False
+6624363,2nd Half,47,17:14:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, rebound defensive",41-50,player_event,2,1034.0,rebound,1034.0,9,UAB,0.9613130128956621,32.28411420204979,46.55270863836018,False
+6624363,2nd Half,48,17:09:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, 2pt drivinglayup pointsinthepaint;fastbreak;  made",41-52,player_event,2,1029.0,two_point_shot,1029.0,11,UAB,0.9613130128956621,32.01083150984684,46.15864332603939,False
+6624363,2nd Half,49,16:53:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, 2pt hookshot pointsinthepaint;  made",43-52,player_event,2,1013.0,two_point_shot,1013.0,9,UAB,0.9851088201603663,31.879920692141322,47.10778658976208,False
+6624363,2nd Half,50,16:45:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup pointsinthepaint;blocked;  missed",43-52,player_event,2,1005.0,two_point_shot,1005.0,9,UAB,0.9851088201603663,31.446774193548396,46.46774193548387,False
+6624363,2nd Half,51,16:45:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, block",43-52,player_event,2,1005.0,block,1005.0,9,UAB,0.9851088201603663,31.446774193548396,46.46774193548387,False
+6624363,2nd Half,52,16:40:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",43-52,player_event,2,1000.0,rebound,1000.0,9,UAB,0.9851088201603663,31.178571428571438,46.07142857142858,False
+6624363,2nd Half,53,16:35:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 1of2   made",44-52,player_event,2,995.0,free_throw,995.0,8,UAB,0.997167138810198,31.248665480427057,46.74021352313167,False
+6624363,2nd Half,54,16:35:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foul personal shooting;2freethrow;",43-52,player_event,2,995.0,foul_committed,995.0,8,UAB,0.997167138810198,31.248665480427057,46.74021352313167,False
+6624363,2nd Half,55,16:35:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 2of2   made",45-52,player_event,2,995.0,free_throw,995.0,7,UAB,1.0089686098654704,31.585053380782927,47.80249110320284,False
+6624363,2nd Half,56,16:35:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",43-52,player_event,2,995.0,foul_drawn,995.0,7,UAB,1.0089686098654704,31.585053380782927,47.80249110320284,False
+6624363,2nd Half,57,16:35:00,McNeese,UAB,UAB,Salim London,"Salim London, substitution out",44-52,player_event,2,995.0,substitution,995.0,7,UAB,1.0089686098654704,31.585053380782927,47.80249110320284,False
+6624363,2nd Half,58,16:35:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, substitution in",44-52,player_event,2,995.0,substitution,995.0,7,UAB,1.0089686098654704,31.585053380782927,47.80249110320284,False
+6624363,2nd Half,59,16:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 3pt jumpshot   made",45-55,player_event,2,972.0,three_point_shot,972.0,10,UAB,1.0089686098654704,30.35798319327732,45.9453781512605,False
+6624363,2nd Half,60,16:12:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, assist",45-55,player_event,2,972.0,assist,972.0,10,UAB,1.0089686098654704,30.35798319327732,45.9453781512605,False
+6624363,2nd Half,61,15:59:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, turnover lostball",45-55,player_event,2,959.0,turnover,959.0,10,UAB,0.9868421052631575,30.347258848022218,44.921929215822345,False
+6624363,2nd Half,62,15:59:00,McNeese,UAB,McNeese,Team,"Team, jumpball heldball",45-55,player_event,2,959.0,jump_ball,959.0,10,UAB,0.9868421052631575,30.347258848022218,44.921929215822345,False
+6624363,2nd Half,63,15:59:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, substitution in",45-55,player_event,2,959.0,substitution,959.0,10,UAB,0.9868421052631575,30.347258848022218,44.921929215822345,False
+6624363,2nd Half,64,15:59:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, substitution out",45-55,player_event,2,959.0,substitution,959.0,10,UAB,0.9868421052631575,30.347258848022218,44.921929215822345,False
+6624363,2nd Half,65,15:59:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, steal",45-55,player_event,2,959.0,steal,959.0,10,UAB,0.9868421052631575,30.347258848022218,44.921929215822345,False
+6624363,2nd Half,66,15:59:00,McNeese,UAB,,,timeout commercial,,game_marker,2,959.0,game_marker,959.0,10,UAB,0.9868421052631575,30.347258848022218,44.921929215822345,False
+6624363,2nd Half,67,15:48:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, 2pt alleyoop fromturnover;pointsinthepaint;  made",45-57,player_event,2,948.0,two_point_shot,948.0,12,UAB,0.9868421052631575,29.77190082644629,44.070247933884296,False
+6624363,2nd Half,68,15:48:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",45-57,player_event,2,948.0,assist,948.0,12,UAB,0.9868421052631575,29.77190082644629,44.070247933884296,False
+6624363,2nd Half,69,15:31:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt jumpshot pointsinthepaint;  missed",45-57,player_event,2,931.0,two_point_shot,931.0,12,UAB,0.9656652360515018,29.533424098025876,42.7791014295439,False
+6624363,2nd Half,70,15:28:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, rebound offensive",45-57,player_event,2,928.0,rebound,928.0,12,UAB,0.9868421052631575,28.747826086956533,42.55434782608695,False
+6624363,2nd Half,71,15:27:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot 2ndchance;pointsinthepaint;blocked;  missed",45-57,player_event,2,927.0,two_point_shot,927.0,12,UAB,0.9656652360515018,29.326680244399192,42.47963340122199,False
+6624363,2nd Half,72,15:27:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, block",45-57,player_event,2,927.0,block,927.0,12,UAB,0.9656652360515018,29.326680244399192,42.47963340122199,False
+6624363,2nd Half,73,15:27:00,McNeese,UAB,UAB,Team,"Team, rebound offensivedeadball",45-57,player_event,2,927.0,rebound,927.0,12,UAB,0.9656652360515018,29.326680244399192,42.47963340122199,False
+6624363,2nd Half,74,15:25:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal shooting;2freethrow;",45-57,player_event,2,925.0,foul_committed,925.0,12,UAB,0.9656652360515018,29.223728813559333,42.33050847457627,False
+6624363,2nd Half,75,15:25:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution in",46-57,player_event,2,925.0,substitution,925.0,12,UAB,0.9656652360515018,29.223728813559333,42.33050847457627,False
+6624363,2nd Half,76,15:25:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foulon",45-57,player_event,2,925.0,foul_drawn,925.0,12,UAB,0.9656652360515018,29.223728813559333,42.33050847457627,False
+6624363,2nd Half,77,15:25:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, freethrow 1of2 2ndchance;  made",46-57,player_event,2,925.0,free_throw,925.0,11,UAB,0.9771640998406794,29.521610169491534,43.271186440677965,False
+6624363,2nd Half,78,15:25:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, freethrow 2of2 2ndchance;  made",47-57,player_event,2,925.0,free_throw,925.0,10,UAB,0.9884332281808619,29.81949152542374,44.21186440677966,False
+6624363,2nd Half,79,15:25:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution out",46-57,player_event,2,925.0,substitution,925.0,10,UAB,0.9884332281808619,29.81949152542374,44.21186440677966,False
+6624363,2nd Half,80,14:55:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 3pt jumpshot   missed",47-57,player_event,2,895.0,three_point_shot,895.0,10,UAB,0.9884332281808619,28.277242524916954,41.92524916943522,False
+6624363,2nd Half,81,14:53:00,McNeese,UAB,UAB,Team,"Team, rebound defensivedeadball",47-57,player_event,2,893.0,rebound,893.0,10,UAB,0.9884332281808619,28.176609157266103,41.77604512276045,False
+6624363,2nd Half,82,14:43:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",47-57,player_event,2,883.0,foul_drawn,883.0,10,UAB,0.9884332281808619,27.677422544495727,41.035926170072514,False
+6624363,2nd Half,83,14:43:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, freethrow 1of2   missed",47-57,player_event,2,883.0,free_throw,883.0,10,UAB,0.9786569495054654,27.953905735003307,41.03592617007251,False
+6624363,2nd Half,84,14:43:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, freethrow 2of2   made",48-57,player_event,2,883.0,free_throw,883.0,9,UAB,0.9896907216494841,28.23038892551089,41.90903098220172,False
+6624363,2nd Half,85,14:43:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foul personal shooting;2freethrow;",47-57,player_event,2,883.0,foul_committed,883.0,9,UAB,0.9896907216494841,28.23038892551089,41.90903098220172,False
+6624363,2nd Half,86,14:43:00,McNeese,UAB,UAB,Team,"Team, rebound offensivedeadball",47-57,player_event,2,883.0,rebound,883.0,9,UAB,0.9896907216494841,28.23038892551089,41.90903098220172,False
+6624363,2nd Half,87,14:16:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, turnover badpass",48-57,player_event,2,856.0,turnover,856.0,9,UAB,0.9896907216494841,26.888601036269446,39.91709844559586,False
+6624363,2nd Half,88,14:16:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, steal",48-57,player_event,2,856.0,steal,856.0,9,UAB,0.9896907216494841,26.888601036269446,39.91709844559586,False
+6624363,2nd Half,89,14:14:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution in",48-57,player_event,2,854.0,substitution,854.0,9,UAB,0.9896907216494841,26.79107373868048,39.77231565329884,False
+6624363,2nd Half,90,14:14:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution out",48-57,player_event,2,854.0,substitution,854.0,9,UAB,0.9896907216494841,26.79107373868048,39.77231565329884,False
+6624363,2nd Half,91,14:13:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot fromturnover;  made",50-57,player_event,2,853.0,two_point_shot,853.0,7,UAB,1.0101010101010097,27.293794440853272,41.354234001292824,False
+6624363,2nd Half,92,14:00:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",50-60,player_event,2,840.0,assist,840.0,7,UAB,1.0101010101010097,26.653846153846164,40.38461538461539,False
+6624363,2nd Half,93,14:00:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot   made",50-60,player_event,2,840.0,three_point_shot,840.0,10,UAB,1.0101010101010097,26.653846153846164,40.38461538461539,False
+6624363,2nd Half,94,13:40:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, foul personal shooting;2freethrow;",50-60,player_event,2,820.0,foul_committed,820.0,10,UAB,1.0101010101010097,25.68987341772153,38.924050632911396,False
+6624363,2nd Half,95,13:40:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",50-60,player_event,2,820.0,foul_drawn,820.0,10,UAB,1.0101010101010097,25.68987341772153,38.924050632911396,False
+6624363,2nd Half,96,13:40:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 2of2   made",52-60,player_event,2,820.0,free_throw,820.0,9,UAB,1.0205102551275633,25.936392405063305,39.70253164556962,False
+6624363,2nd Half,97,13:40:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, freethrow 1of2   made",51-60,player_event,2,820.0,free_throw,820.0,8,UAB,1.0307234886025762,26.182911392405078,40.48101265822785,False
+6624363,2nd Half,98,13:40:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution in",51-60,player_event,2,820.0,substitution,820.0,8,UAB,1.0307234886025762,26.182911392405078,40.48101265822785,False
+6624363,2nd Half,99,13:40:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution out",51-60,player_event,2,820.0,substitution,820.0,8,UAB,1.0307234886025762,26.182911392405078,40.48101265822785,False
+6624363,2nd Half,100,13:07:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 3pt jumpshot   made",52-63,player_event,2,787.0,three_point_shot,787.0,11,UAB,1.0307234886025762,24.615096094234357,38.05703657780533,False
+6624363,2nd Half,101,13:07:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, assist",52-63,player_event,2,787.0,assist,787.0,11,UAB,1.0307234886025762,24.615096094234357,38.05703657780533,False
+6624363,2nd Half,102,12:52:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt jumpshot   missed",52-63,player_event,2,772.0,two_point_shot,772.0,11,UAB,1.0106899902818265,24.39766584766586,36.98771498771499,False
+6624363,2nd Half,103,12:49:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, rebound defensive",52-63,player_event,2,769.0,rebound,769.0,11,UAB,1.0106899902818265,24.25815450643778,36.77621091354997,False
+6624363,2nd Half,104,12:44:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 2pt jumpshot   missed",52-63,player_event,2,764.0,two_point_shot,764.0,11,UAB,1.0106899902818265,24.02677261613693,36.42542787286064,False
+6624363,2nd Half,105,12:42:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, rebound defensive",52-63,player_event,2,762.0,rebound,762.0,11,UAB,1.0106899902818265,23.934615384615395,36.285714285714285,False
+6624363,2nd Half,106,12:30:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, steal",52-63,player_event,2,750.0,steal,750.0,11,UAB,1.0106899902818265,23.386363636363644,35.454545454545446,False
+6624363,2nd Half,107,12:30:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, turnover lostball",52-63,player_event,2,750.0,turnover,750.0,11,UAB,0.9914204003813151,23.8409090909091,35.45454545454545,False
+6624363,2nd Half,108,12:26:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, substitution out",52-63,player_event,2,746.0,substitution,746.0,11,UAB,0.9914204003813151,23.65640870616688,35.18016928657799,False
+6624363,2nd Half,109,12:26:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul personal",52-63,player_event,2,746.0,foul_committed,746.0,11,UAB,0.9914204003813151,23.65640870616688,35.18016928657799,False
+6624363,2nd Half,110,12:26:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",52-63,player_event,2,746.0,foul_drawn,746.0,11,UAB,0.9914204003813151,23.65640870616688,35.18016928657799,False
+6624363,2nd Half,111,12:26:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, substitution out",52-63,player_event,2,746.0,substitution,746.0,11,UAB,0.9914204003813151,23.65640870616688,35.18016928657799,False
+6624363,2nd Half,112,12:26:00,McNeese,UAB,UAB,Salim London,"Salim London, substitution in",52-63,player_event,2,746.0,substitution,746.0,11,UAB,0.9914204003813151,23.65640870616688,35.18016928657799,False
+6624363,2nd Half,113,12:26:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, substitution in",52-63,player_event,2,746.0,substitution,746.0,11,UAB,0.9914204003813151,23.65640870616688,35.18016928657799,False
+6624363,2nd Half,114,12:26:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution in",52-63,player_event,2,746.0,substitution,746.0,11,UAB,0.9914204003813151,23.65640870616688,35.18016928657799,False
+6624363,2nd Half,115,12:26:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, substitution out",52-63,player_event,2,746.0,substitution,746.0,11,UAB,0.9914204003813151,23.65640870616688,35.18016928657799,False
+6624363,2nd Half,116,12:10:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot fromturnover;  made",52-65,player_event,2,730.0,two_point_shot,730.0,13,UAB,0.9914204003813151,22.927245508982043,34.09580838323353,False
+6624363,2nd Half,117,11:49:00,McNeese,UAB,UAB,Salim London,"Salim London, 3pt jumpshot   missed",52-65,player_event,2,709.0,three_point_shot,709.0,13,UAB,0.9728718428437788,22.410437610881146,32.70372560615021,False
+6624363,2nd Half,118,11:47:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, rebound defensive",52-65,player_event,2,707.0,rebound,707.0,13,UAB,0.9728718428437788,22.32082102776138,32.57294743059657,False
+6624363,2nd Half,119,11:41:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution in",52-65,player_event,2,701.0,substitution,701.0,13,UAB,0.9728718428437788,22.053237198351983,32.1824602707475,False
+6624363,2nd Half,120,11:41:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul personal",52-65,player_event,2,701.0,foul_committed,701.0,13,UAB,0.9728718428437788,22.053237198351983,32.1824602707475,False
+6624363,2nd Half,121,11:41:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",52-65,player_event,2,701.0,foul_drawn,701.0,13,UAB,0.9728718428437788,22.053237198351983,32.1824602707475,False
+6624363,2nd Half,122,11:41:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution out",52-65,player_event,2,701.0,substitution,701.0,13,UAB,0.9728718428437788,22.053237198351983,32.1824602707475,False
+6624363,2nd Half,123,11:41:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution out",52-65,player_event,2,701.0,substitution,701.0,13,UAB,0.9728718428437788,22.053237198351983,32.1824602707475,False
+6624363,2nd Half,124,11:41:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution in",52-65,player_event,2,701.0,substitution,701.0,13,UAB,0.9728718428437788,22.053237198351983,32.1824602707475,False
+6624363,2nd Half,125,11:28:00,McNeese,UAB,UAB,Salim London,"Salim London, 2pt jumpshot pointsinthepaint;  made",54-65,player_event,2,688.0,two_point_shot,688.0,11,UAB,0.9917355371900822,21.881775700934586,32.55140186915888,False
+6624363,2nd Half,126,11:07:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, assist",54-68,player_event,2,667.0,assist,667.0,11,UAB,0.9917355371900822,20.956809001731113,31.175418349682637,False
+6624363,2nd Half,127,11:07:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   made",54-68,player_event,2,667.0,three_point_shot,667.0,14,UAB,0.9917355371900822,20.956809001731113,31.175418349682637,False
+6624363,2nd Half,128,10:56:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt jumpshot   made",56-68,player_event,2,656.0,two_point_shot,656.0,12,UAB,1.009918845807033,20.857339449541296,31.59633027522936,False
+6624363,2nd Half,129,10:39:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, substitution out",56-68,player_event,2,639.0,substitution,639.0,12,UAB,1.009918845807033,20.120698466780247,30.480408858603067,False
+6624363,2nd Half,130,10:39:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, substitution in",56-68,player_event,2,639.0,substitution,639.0,12,UAB,1.009918845807033,20.120698466780247,30.480408858603067,False
+6624363,2nd Half,131,10:39:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, foul personal",56-68,player_event,2,639.0,foul_committed,639.0,12,UAB,1.009918845807033,20.120698466780247,30.480408858603067,False
+6624363,2nd Half,132,10:39:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foulon",56-68,player_event,2,639.0,foul_drawn,639.0,12,UAB,1.009918845807033,20.120698466780247,30.480408858603067,False
+6624363,2nd Half,133,10:38:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution out",56-68,player_event,2,638.0,substitution,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,134,10:38:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, freethrow 2of2   missed",56-68,player_event,2,638.0,free_throw,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,135,10:38:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, substitution out",56-68,player_event,2,638.0,substitution,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,136,10:38:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution in",56-68,player_event,2,638.0,substitution,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,137,10:38:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, foul personal shooting;2freethrow;",56-68,player_event,2,638.0,foul_committed,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,138,10:38:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, substitution in",56-68,player_event,2,638.0,substitution,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,139,10:38:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, freethrow 1of2   missed",56-68,player_event,2,638.0,free_throw,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,140,10:38:00,McNeese,UAB,McNeese,Team,"Team, rebound offensivedeadball",56-68,player_event,2,638.0,rebound,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,141,10:38:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foulon",56-68,player_event,2,638.0,foul_drawn,638.0,12,UAB,1.009918845807033,20.077809307605,30.415437003405216,False
+6624363,2nd Half,142,10:37:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, rebound defensive",56-68,player_event,2,637.0,rebound,637.0,12,UAB,1.009918845807033,20.03496880317641,30.35053885422575,False
+6624363,2nd Half,143,10:30:00,McNeese,UAB,UAB,Team,"Team, jumpball heldball",56-68,player_event,2,630.0,jump_ball,630.0,12,UAB,1.009918845807033,19.73644067796611,29.898305084745765,False
+6624363,2nd Half,144,10:11:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt layup pointsinthepaint;  made",58-68,player_event,2,611.0,two_point_shot,611.0,10,UAB,1.027457927369353,19.279457797652327,29.713247624371153,False
+6624363,2nd Half,145,09:45:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, freethrow 2of2   missed",58-69,player_event,2,585.0,free_throw,585.0,10,UAB,1.027457927369353,18.194628099173563,28.041322314049587,False
+6624363,2nd Half,146,09:45:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution in",58-69,player_event,2,585.0,substitution,585.0,10,UAB,1.027457927369353,18.194628099173563,28.041322314049587,False
+6624363,2nd Half,147,09:45:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution in",58-69,player_event,2,585.0,substitution,585.0,10,UAB,1.027457927369353,18.194628099173563,28.041322314049587,False
+6624363,2nd Half,148,09:45:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",58-68,player_event,2,585.0,foul_drawn,585.0,10,UAB,1.027457927369353,18.194628099173563,28.041322314049587,False
+6624363,2nd Half,149,09:45:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution out",58-69,player_event,2,585.0,substitution,585.0,10,UAB,1.027457927369353,18.194628099173563,28.041322314049587,False
+6624363,2nd Half,150,09:45:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, freethrow 1of2   made",58-69,player_event,2,585.0,free_throw,585.0,11,UAB,1.027457927369353,18.194628099173563,28.041322314049587,False
+6624363,2nd Half,151,09:45:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul personal shooting;2freethrow;",58-68,player_event,2,585.0,foul_committed,585.0,11,UAB,1.027457927369353,18.194628099173563,28.041322314049587,False
+6624363,2nd Half,152,09:45:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution out",58-69,player_event,2,585.0,substitution,585.0,11,UAB,1.027457927369353,18.194628099173563,28.041322314049587,False
+6624363,2nd Half,153,09:44:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, rebound offensive",58-69,player_event,2,584.0,rebound,584.0,11,UAB,1.027457927369353,18.1535242290749,27.977973568281943,False
+6624363,2nd Half,154,09:41:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot 2ndchance;  made",58-72,player_event,2,581.0,three_point_shot,581.0,14,UAB,1.027457927369353,18.03048378229797,27.788345244639906,False
+6624363,2nd Half,155,09:41:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, assist",58-72,player_event,2,581.0,assist,581.0,14,UAB,1.027457927369353,18.03048378229797,27.788345244639906,False
+6624363,2nd Half,156,09:33:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, substitution in",58-72,player_event,2,573.0,substitution,573.0,14,UAB,1.027457927369353,17.704351395730715,27.285714285714285,False
+6624363,2nd Half,157,09:33:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, substitution out",58-72,player_event,2,573.0,substitution,573.0,14,UAB,1.027457927369353,17.704351395730715,27.285714285714285,False
+6624363,2nd Half,158,09:33:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, turnover badpass",58-72,player_event,2,573.0,turnover,573.0,14,UAB,1.0095735422106176,18.01798029556651,27.28571428571429,False
+6624363,2nd Half,159,09:33:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, substitution in",58-72,player_event,2,573.0,substitution,573.0,14,UAB,1.0095735422106176,18.01798029556651,27.28571428571429,False
+6624363,2nd Half,160,09:33:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, substitution out",58-72,player_event,2,573.0,substitution,573.0,14,UAB,1.0095735422106176,18.01798029556651,27.28571428571429,False
+6624363,2nd Half,161,09:22:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot fromturnover;  made",58-74,player_event,2,562.0,two_point_shot,562.0,16,UAB,1.0095735422106176,17.566322089227427,26.601741022850927,False
+6624363,2nd Half,162,08:58:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt jumpshot blocked;  missed",58-74,player_event,2,538.0,two_point_shot,538.0,16,UAB,0.9923011120615907,16.888345864661662,25.1374865735768,False
+6624363,2nd Half,163,08:58:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, block",58-74,player_event,2,538.0,block,538.0,16,UAB,0.9923011120615907,16.888345864661662,25.1374865735768,False
+6624363,2nd Half,164,08:55:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, rebound offensive",58-74,player_event,2,535.0,rebound,535.0,16,UAB,1.0095735422106176,16.48029490616623,24.957104557640758,False
+6624363,2nd Half,165,08:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foulon",58-74,player_event,2,534.0,foul_drawn,534.0,16,UAB,1.0095735422106176,16.440675241157564,24.897106109324763,False
+6624363,2nd Half,166,08:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, freethrow 2of2 2ndchance;  made",60-74,player_event,2,534.0,free_throw,534.0,15,UAB,1.01855848079413,16.57660771704181,25.326366559485535,False
+6624363,2nd Half,167,08:54:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul personal shooting;oneandone;",58-74,player_event,2,534.0,foul_committed,534.0,15,UAB,1.01855848079413,16.57660771704181,25.326366559485535,False
+6624363,2nd Half,168,08:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound offensive",58-74,player_event,2,534.0,rebound,534.0,15,UAB,1.0364514712340795,16.290434083601294,25.326366559485532,False
+6624363,2nd Half,169,08:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, freethrow 1of2 2ndchance;  made",59-74,player_event,2,534.0,free_throw,534.0,14,UAB,1.0452961672473862,16.426366559485537,25.755627009646297,False
+6624363,2nd Half,170,08:54:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 3pt jumpshot 2ndchance;  missed",58-74,player_event,2,534.0,three_point_shot,534.0,14,UAB,1.027397260273972,16.712540192926053,25.7556270096463,False
+6624363,2nd Half,171,08:30:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, assist",60-77,player_event,2,510.0,assist,510.0,14,UAB,1.027397260273972,15.758730158730167,24.28571428571429,False
+6624363,2nd Half,172,08:30:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   made",60-77,player_event,2,510.0,three_point_shot,510.0,17,UAB,1.027397260273972,15.758730158730167,24.28571428571429,False
+6624363,2nd Half,173,08:14:00,McNeese,UAB,UAB,Salim London,"Salim London, assist",62-77,player_event,2,494.0,assist,494.0,17,UAB,1.027397260273972,15.136201469045128,23.326337880377753,False
+6624363,2nd Half,174,08:14:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt layup pointsinthepaint;  made",62-77,player_event,2,494.0,two_point_shot,494.0,15,UAB,1.0437710437710432,15.395383001049325,24.103882476390346,False
+6624363,2nd Half,175,07:48:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   made",62-80,player_event,2,468.0,three_point_shot,468.0,18,UAB,1.0437710437710432,14.388819875776404,22.527950310559007,False
+6624363,2nd Half,176,07:48:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, assist",62-80,player_event,2,468.0,assist,468.0,18,UAB,1.0437710437710432,14.388819875776404,22.527950310559007,False
+6624363,2nd Half,177,07:34:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, block",62-80,player_event,2,454.0,block,454.0,18,UAB,1.0437710437710432,13.857965056526215,21.696813977389517,False
+6624363,2nd Half,178,07:34:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot blocked;  missed",62-80,player_event,2,454.0,three_point_shot,454.0,18,UAB,1.026490066225165,14.091264131551908,21.696813977389517,False
+6624363,2nd Half,179,07:30:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, rebound defensive",62-80,player_event,2,450.0,rebound,450.0,18,UAB,1.026490066225165,13.938461538461544,21.46153846153846,False
+6624363,2nd Half,180,07:28:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foulon",62-80,player_event,2,448.0,foul_drawn,448.0,18,UAB,1.026490066225165,13.862295081967218,21.344262295081965,False
+6624363,2nd Half,181,07:28:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, foul personal shooting;2freethrow;",62-80,player_event,2,448.0,foul_committed,448.0,18,UAB,1.026490066225165,13.862295081967218,21.344262295081965,False
+6624363,2nd Half,182,07:28:00,McNeese,UAB,,,timeout commercial,,game_marker,2,448.0,game_marker,448.0,18,UAB,1.026490066225165,13.862295081967218,21.344262295081965,False
+6624363,2nd Half,183,07:28:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, freethrow 2of2 fastbreak;  made",62-82,player_event,2,448.0,free_throw,448.0,19,UAB,1.026490066225165,13.862295081967218,21.344262295081965,False
+6624363,2nd Half,184,07:28:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, freethrow 1of2 fastbreak;  made",62-81,player_event,2,448.0,free_throw,448.0,20,UAB,1.026490066225165,13.862295081967218,21.344262295081965,False
+6624363,2nd Half,185,07:28:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, substitution in",62-81,player_event,2,448.0,substitution,448.0,20,UAB,1.026490066225165,13.862295081967218,21.344262295081965,False
+6624363,2nd Half,186,07:28:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution out",62-81,player_event,2,448.0,substitution,448.0,20,UAB,1.026490066225165,13.862295081967218,21.344262295081965,False
+6624363,2nd Half,187,07:12:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt jumpshot pointsinthepaint;  missed",62-82,player_event,2,432.0,two_point_shot,432.0,20,UAB,1.0097719869706836,13.47804878048781,20.414634146341463,False
+6624363,2nd Half,188,07:09:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, rebound defensive",62-82,player_event,2,429.0,rebound,429.0,20,UAB,1.0097719869706836,13.364079147640798,20.24200913242009,False
+6624363,2nd Half,189,06:43:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 3pt jumpshot   missed",62-82,player_event,2,403.0,three_point_shot,403.0,20,UAB,1.0097719869706836,12.390686029043572,18.767651477215825,True
+6624363,2nd Half,190,06:40:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, rebound offensive",62-82,player_event,2,400.0,rebound,400.0,20,UAB,1.0097719869706836,12.280000000000005,18.599999999999998,True
+6624363,2nd Half,191,06:38:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot 2ndchance;  missed",62-82,player_event,2,398.0,three_point_shot,398.0,20,UAB,1.0097719869706836,12.206393606393613,18.48851148851149,True
+6624363,2nd Half,192,06:35:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound offensive",62-82,player_event,2,395.0,rebound,395.0,20,UAB,1.0097719869706836,12.096259351620953,18.321695760598505,True
+6624363,2nd Half,193,06:34:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup 2ndchance;pointsinthepaint;  missed",62-82,player_event,2,394.0,two_point_shot,394.0,20,UAB,1.0097719869706836,12.059621136590234,18.266201395812562,True
+6624363,2nd Half,194,06:30:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound offensive",62-82,player_event,2,390.0,rebound,390.0,20,UAB,1.0097719869706836,11.9134328358209,18.044776119402986,True
+6624363,2nd Half,195,06:30:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",62-84,player_event,2,390.0,two_point_shot,390.0,22,UAB,1.0097719869706836,11.9134328358209,18.044776119402986,True
+6624363,2nd Half,196,06:14:00,McNeese,UAB,McNeese,Team,"Team, rebound defensivedeadball",62-84,player_event,2,374.0,rebound,374.0,22,UAB,1.0097719869706836,11.334452122408692,17.16781836130306,True
+6624363,2nd Half,197,06:14:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, substitution out",62-84,player_event,2,374.0,substitution,374.0,22,UAB,1.0097719869706836,11.334452122408692,17.16781836130306,True
+6624363,2nd Half,198,06:14:00,McNeese,UAB,UAB,Salim London,"Salim London, 3pt jumpshot   missed",62-84,player_event,2,374.0,three_point_shot,374.0,22,UAB,0.9935897435897432,11.519052319842057,17.16781836130306,True
+6624363,2nd Half,199,06:14:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution out",62-84,player_event,2,374.0,substitution,374.0,22,UAB,0.9935897435897432,11.519052319842057,17.16781836130306,True
+6624363,2nd Half,200,06:14:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, substitution out",62-84,player_event,2,374.0,substitution,374.0,22,UAB,0.9935897435897432,11.519052319842057,17.16781836130306,True
+6624363,2nd Half,201,06:14:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution in",62-84,player_event,2,374.0,substitution,374.0,22,UAB,0.9935897435897432,11.519052319842057,17.16781836130306,True
+6624363,2nd Half,202,06:14:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution in",62-84,player_event,2,374.0,substitution,374.0,22,UAB,0.9935897435897432,11.519052319842057,17.16781836130306,True
+6624363,2nd Half,203,06:14:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, substitution in",62-84,player_event,2,374.0,substitution,374.0,22,UAB,0.9935897435897432,11.519052319842057,17.16781836130306,True
+6624363,2nd Half,204,06:14:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution in",62-84,player_event,2,374.0,substitution,374.0,22,UAB,0.9935897435897432,11.519052319842057,17.16781836130306,True
+6624363,2nd Half,205,06:14:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution out",62-84,player_event,2,374.0,substitution,374.0,22,UAB,0.9935897435897432,11.519052319842057,17.16781836130306,True
+6624363,2nd Half,206,05:56:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foul personal",62-84,player_event,2,356.0,foul_committed,356.0,22,UAB,0.9935897435897432,10.86810176125245,16.19765166340509,True
+6624363,2nd Half,207,05:56:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",62-84,player_event,2,356.0,foul_drawn,356.0,22,UAB,0.9935897435897432,10.86810176125245,16.19765166340509,True
+6624363,2nd Half,208,05:47:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   made",62-87,player_event,2,347.0,three_point_shot,347.0,25,UAB,0.9935897435897432,10.546906965416468,15.718947881149537,True
+6624363,2nd Half,209,05:47:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",62-87,player_event,2,347.0,assist,347.0,25,UAB,0.9935897435897432,10.546906965416468,15.718947881149537,True
+6624363,2nd Half,210,05:34:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, 2pt jumpshot   missed",62-87,player_event,2,334.0,two_point_shot,334.0,25,UAB,0.9779179810725548,10.249564375605038,15.03484995159729,True
+6624363,2nd Half,211,05:30:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, rebound defensive",62-87,player_event,2,330.0,rebound,330.0,25,UAB,0.9779179810725548,10.107246376811597,14.826086956521737,True
+6624363,2nd Half,212,05:08:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   missed",62-87,player_event,2,308.0,three_point_shot,308.0,25,UAB,0.9779179810725548,9.334225621414918,13.692160611854684,True
+6624363,2nd Half,213,05:05:00,McNeese,UAB,UAB,Salim London,"Salim London, rebound defensive",62-87,player_event,2,305.0,rebound,305.0,25,UAB,0.9779179810725548,9.230071599045349,13.539379474940333,True
+6624363,2nd Half,214,04:55:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, 2pt pullupjumpshot pointsinthepaint;  made",64-87,player_event,2,295.0,two_point_shot,295.0,23,UAB,0.9937888198757758,9.025178147268413,13.453681710213777,True
+6624363,2nd Half,215,04:22:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   made",64-90,player_event,2,262.0,three_point_shot,262.0,26,UAB,0.9937888198757758,7.891861552853139,11.764265668849394,True
+6624363,2nd Half,216,04:05:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, foulon",64-90,player_event,2,245.0,foul_drawn,245.0,26,UAB,0.9937888198757758,7.321577726218102,10.914153132250581,True
+6624363,2nd Half,217,04:05:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, freethrow 2of2   missed",65-90,player_event,2,245.0,free_throw,245.0,26,UAB,0.986512524084778,7.375580046403716,10.91415313225058,True
+6624363,2nd Half,218,04:05:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, substitution out",65-90,player_event,2,245.0,substitution,245.0,26,UAB,0.986512524084778,7.375580046403716,10.91415313225058,True
+6624363,2nd Half,219,04:05:00,McNeese,UAB,UAB,Salim London,"Salim London, substitution out",65-90,player_event,2,245.0,substitution,245.0,26,UAB,0.986512524084778,7.375580046403716,10.91415313225058,True
+6624363,2nd Half,220,04:05:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal shooting;2freethrow;",64-90,player_event,2,245.0,foul_committed,245.0,26,UAB,0.986512524084778,7.375580046403716,10.91415313225058,True
+6624363,2nd Half,221,04:05:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, freethrow 1of2   made",65-90,player_event,2,245.0,free_throw,245.0,25,UAB,0.9946442234123944,7.4295823665893295,11.084686774941995,True
+6624363,2nd Half,222,04:05:00,McNeese,UAB,UAB,Tim Holliday,"Tim Holliday, substitution in",65-90,player_event,2,245.0,substitution,245.0,25,UAB,0.9946442234123944,7.4295823665893295,11.084686774941995,True
+6624363,2nd Half,223,04:05:00,McNeese,UAB,UAB,Kaleb Davis,"Kaleb Davis, substitution in",65-90,player_event,2,245.0,substitution,245.0,25,UAB,0.9946442234123944,7.4295823665893295,11.084686774941995,True
+6624363,2nd Half,224,04:04:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, rebound defensive",65-90,player_event,2,244.0,rebound,244.0,25,UAB,0.9946442234123944,7.395825602968462,11.034322820037104,True
+6624363,2nd Half,225,03:39:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   made",65-93,player_event,2,219.0,three_point_shot,219.0,28,UAB,0.9946442234123944,6.56196698762036,9.790233837689133,True
+6624363,2nd Half,226,03:39:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, assist",65-93,player_event,2,219.0,assist,219.0,28,UAB,0.9946442234123944,6.56196698762036,9.790233837689133,True
+6624363,2nd Half,227,03:26:00,McNeese,UAB,UAB,Tim Holliday,"Tim Holliday, 3pt jumpshot   missed",65-93,player_event,2,206.0,three_point_shot,206.0,28,UAB,0.9796533534287865,6.229762989972654,9.154512306289881,True
+6624363,2nd Half,228,03:24:00,McNeese,UAB,UAB,Team,"Team, rebound offensivedeadball",65-93,player_event,2,204.0,rebound,204.0,28,UAB,0.9796533534287865,6.163661202185795,9.057377049180328,True
+6624363,2nd Half,229,03:24:00,McNeese,UAB,,,timeout commercial,,game_marker,2,204.0,game_marker,204.0,28,UAB,0.9796533534287865,6.163661202185795,9.057377049180328,True
+6624363,2nd Half,230,03:23:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, substitution in",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,231,03:23:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, substitution out",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,232,03:23:00,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, substitution in",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,233,03:23:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution in",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,234,03:23:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution in",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,235,03:23:00,McNeese,UAB,McNeese,JJ Rembert,"JJ Rembert, substitution in",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,236,03:23:00,McNeese,UAB,McNeese,MJ Madison,"MJ Madison, substitution in",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,237,03:23:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, substitution out",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,238,03:23:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, substitution out",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,239,03:23:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, substitution out",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,240,03:23:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, substitution out",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,241,03:23:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, substitution out",65-93,player_event,2,203.0,substitution,203.0,28,UAB,0.9796533534287865,6.130655439235323,9.00887573964497,True
+6624363,2nd Half,242,03:06:00,McNeese,UAB,McNeese,JJ Rembert,"JJ Rembert, foul personal shooting;2freethrow;",65-93,player_event,2,186.0,foul_committed,186.0,28,UAB,0.9796533534287865,5.574119241192414,8.191056910569106,True
+6624363,2nd Half,243,03:06:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, foulon",65-93,player_event,2,186.0,foul_drawn,186.0,28,UAB,0.9796533534287865,5.574119241192414,8.191056910569106,True
+6624363,2nd Half,244,03:06:00,McNeese,UAB,McNeese,Erik Villarreal,"Erik Villarreal, substitution in",65-93,player_event,2,186.0,substitution,186.0,28,UAB,0.9796533534287865,5.574119241192414,8.191056910569106,True
+6624363,2nd Half,245,03:06:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, substitution out",65-93,player_event,2,186.0,substitution,186.0,28,UAB,0.9796533534287865,5.574119241192414,8.191056910569106,True
+6624363,2nd Half,246,03:06:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, substitution out",65-93,player_event,2,186.0,substitution,186.0,28,UAB,0.9796533534287865,5.574119241192414,8.191056910569106,True
+6624363,2nd Half,247,03:06:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, freethrow 2of2 2ndchance;  made",67-93,player_event,2,186.0,free_throw,186.0,27,UAB,0.987654320987654,5.6140243902439035,8.317073170731707,True
+6624363,2nd Half,248,03:06:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, freethrow 1of2 2ndchance;  made",66-93,player_event,2,186.0,free_throw,186.0,26,UAB,0.9955423476968794,5.653929539295394,8.443089430894307,True
+6624363,2nd Half,249,03:06:00,McNeese,UAB,McNeese,Nicholas Devall,"Nicholas Devall, substitution in",65-93,player_event,2,186.0,substitution,186.0,26,UAB,0.9955423476968794,5.653929539295394,8.443089430894307,True
+6624363,2nd Half,250,02:37:00,McNeese,UAB,McNeese,JJ Rembert,"JJ Rembert, 3pt jumpshot   missed",67-93,player_event,2,157.0,three_point_shot,157.0,26,UAB,0.9955423476968794,4.710699955416853,7.034551939366918,True
+6624363,2nd Half,251,02:35:00,McNeese,UAB,McNeese,Nicholas Devall,"Nicholas Devall, rebound offensive",67-93,player_event,2,155.0,rebound,155.0,26,UAB,0.9955423476968794,4.6465478841870835,6.938752783964365,True
+6624363,2nd Half,252,02:26:00,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, 2pt jumpshot 2ndchance;pointsinthepaint;  missed",67-93,player_event,2,146.0,two_point_shot,146.0,26,UAB,0.9955423476968794,4.35927240461402,6.509760425909493,True
+6624363,2nd Half,253,02:21:00,McNeese,UAB,McNeese,MJ Madison,"MJ Madison, rebound offensive",67-93,player_event,2,141.0,rebound,141.0,26,UAB,0.9955423476968794,4.200664010624171,6.272908366533864,True
+6624363,2nd Half,254,02:21:00,McNeese,UAB,McNeese,MJ Madison,"MJ Madison, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",67-95,player_event,2,141.0,two_point_shot,141.0,28,UAB,0.9955423476968794,4.200664010624171,6.272908366533864,True
+6624363,2nd Half,255,02:13:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, freethrow 1of2 fastbreak;  made",68-95,player_event,2,133.0,free_throw,133.0,27,UAB,1.0033198081888601,3.9762130569033967,5.984119982355535,True
+6624363,2nd Half,256,02:13:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",67-95,player_event,2,133.0,foul_drawn,133.0,27,UAB,1.0033198081888601,3.9762130569033967,5.984119982355535,True
+6624363,2nd Half,257,02:13:00,McNeese,UAB,McNeese,Erik Villarreal,"Erik Villarreal, foul personal shooting;2freethrow;",67-95,player_event,2,133.0,foul_committed,133.0,27,UAB,1.0033198081888601,3.9762130569033967,5.984119982355535,True
+6624363,2nd Half,258,02:12:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, freethrow 2of2 fastbreak;  made",69-95,player_event,2,132.0,free_throw,132.0,26,UAB,1.010989010989011,3.9722222222222223,6.023809523809524,True
+6624363,2nd Half,259,01:55:00,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, assist",69-97,player_event,2,115.0,assist,115.0,26,UAB,1.010989010989011,3.434901531728665,5.208971553610503,True
+6624363,2nd Half,260,01:55:00,McNeese,UAB,McNeese,JJ Rembert,"JJ Rembert, 2pt layup pointsinthepaint;  made",69-97,player_event,2,115.0,two_point_shot,115.0,28,UAB,1.010989010989011,3.434901531728665,5.208971553610503,True
+6624363,2nd Half,261,01:39:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, assist",72-97,player_event,2,99.0,assist,99.0,28,UAB,1.010989010989011,2.9364406779661016,4.453063885267275,True
+6624363,2nd Half,262,01:39:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, 3pt jumpshot   made",72-97,player_event,2,99.0,three_point_shot,99.0,25,UAB,1.03971119133574,2.979465449804433,4.646675358539765,True
+6624363,2nd Half,263,01:21:00,McNeese,UAB,McNeese,Nicholas Devall,"Nicholas Devall, 2pt jumpshot   missed",72-97,player_event,2,81.0,two_point_shot,81.0,25,UAB,1.03971119133574,2.41882276843467,3.772315653298836,True
+6624363,2nd Half,264,01:19:00,McNeese,UAB,McNeese,Joe Devall,"Joe Devall, substitution in",72-97,player_event,2,79.0,substitution,79.0,25,UAB,1.03971119133574,2.357065919862128,3.676001723395088,True
+6624363,2nd Half,265,01:19:00,McNeese,UAB,McNeese,Nicholas Devall,"Nicholas Devall, substitution out",72-97,player_event,2,79.0,substitution,79.0,25,UAB,1.03971119133574,2.357065919862128,3.676001723395088,True
+6624363,2nd Half,266,01:19:00,McNeese,UAB,UAB,Team,"Team, rebound defensivedeadball",72-97,player_event,2,79.0,rebound,79.0,25,UAB,1.03971119133574,2.357065919862128,3.676001723395088,True
+6624363,2nd Half,267,01:04:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 3pt jumpshot   made",75-97,player_event,2,64.0,three_point_shot,64.0,22,UAB,1.0676156583629892,1.9246575342465753,3.0821917808219177,True
+6624363,2nd Half,268,01:04:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, assist",75-97,player_event,2,64.0,assist,64.0,22,UAB,1.0676156583629892,1.9246575342465753,3.0821917808219177,True
+6624363,2nd Half,269,00:47:40,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, turnover badpass",75-97,player_event,2,47.4,turnover,47.4,22,UAB,1.0676156583629892,1.4153914817648559,2.2666411629686305,True
+6624363,2nd Half,270,00:36:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot fromturnover;  made",78-97,player_event,2,36.0,three_point_shot,36.0,19,UAB,1.0947368421052632,1.0850253807106598,1.7817258883248732,True
+6624363,2nd Half,271,00:36:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, assist",78-97,player_event,2,36.0,assist,36.0,19,UAB,1.0947368421052632,1.0850253807106598,1.7817258883248732,True
+6624363,2nd Half,272,00:03:70,McNeese,UAB,McNeese,MJ Madison,"MJ Madison, 3pt jumpshot   missed",78-97,player_event,2,3.7,three_point_shot,3.7,19,UAB,1.0947368421052632,0.11001335392062762,0.18065350749071485,True
+6624363,2nd Half,273,00:00:50,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",78-99,player_event,2,0.5,two_point_shot,0.5,21,UAB,1.0947368421052632,0.014846843092310899,0.024380079183163164,True
+6624363,2nd Half,274,00:00:50,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, rebound offensive",78-97,player_event,2,0.5,rebound,0.5,21,UAB,1.0947368421052632,0.014846843092310899,0.024380079183163164,True
+6624363,2nd Half,275,00:00:00,McNeese,UAB,,,period end confirmed;,,game_marker,2,0.0,game_marker,0.0,21,UAB,1.0947368421052632,0.0,0.0,True
+6624363,2nd Half,276,00:00:00,McNeese,UAB,,,game end confirmed;,,game_marker,2,0.0,game_marker,0.0,21,UAB,1.0947368421052632,0.0,0.0,True

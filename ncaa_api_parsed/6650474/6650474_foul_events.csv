@@ -1,0 +1,57 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650474,1st Half,24,17:10,Centre,Belmont,Centre,Breckman Oakley,"Breckman Oakley, foul personal",6-2,player_event,33,Breckman Oakley personal foul (Vincent Neugebauer draws the foul),1,1030.0,foul_committed,personal
+6650474,1st Half,25,17:10,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, foulon",6-2,player_event,33,Breckman Oakley personal foul (Vincent Neugebauer draws the foul),1,1030.0,foul_drawn,
+6650474,1st Half,36,16:13,Centre,Belmont,Belmont,Charles Gersmehl,"Charles Gersmehl, foul shooting",6-2,player_event,47,Charles Gersmehl shooting foul (Landen Hamilton draws the foul),1,973.0,foul_committed,shooting
+6650474,1st Half,37,16:13,Centre,Belmont,Centre,Landen Hamilton,"Landen Hamilton, foulon",6-2,player_event,47,Charles Gersmehl shooting foul (Landen Hamilton draws the foul),1,973.0,foul_drawn,
+6650474,1st Half,46,16:02,Centre,Belmont,Centre,Kalib Thomas,"Kalib Thomas, foul personal",6-2,player_event,56,Kalib Thomas personal foul (Isaiah West draws the foul),1,962.0,foul_committed,personal
+6650474,1st Half,47,16:02,Centre,Belmont,Belmont,Isaiah West,"Isaiah West, foulon",6-2,player_event,56,Kalib Thomas personal foul (Isaiah West draws the foul),1,962.0,foul_drawn,
+6650474,1st Half,52,16:00,Centre,Belmont,Centre,Johnny Djema,"Johnny Djema, foul personal",6-2,player_event,61,Johnny Djema personal foul (Charles Gersmehl draws the foul),1,960.0,foul_committed,personal
+6650474,1st Half,53,16:00,Centre,Belmont,Belmont,Charles Gersmehl,"Charles Gersmehl, foulon",6-2,player_event,61,Johnny Djema personal foul (Charles Gersmehl draws the foul),1,960.0,foul_drawn,
+6650474,1st Half,79,13:50,Centre,Belmont,Centre,Johnny Djema,"Johnny Djema, foul personal",9-6,player_event,91,Johnny Djema personal foul (Jabez Jenkins draws the foul),1,830.0,foul_committed,personal
+6650474,1st Half,80,13:50,Centre,Belmont,Belmont,Jabez Jenkins,"Jabez Jenkins, foulon",9-6,player_event,91,Johnny Djema personal foul (Jabez Jenkins draws the foul),1,830.0,foul_drawn,
+6650474,1st Half,90,13:07,Centre,Belmont,Centre,Finn Louden,"Finn Louden, foul personal",9-8,player_event,102,Finn Louden personal foul (Matthew Zobrist draws the foul),1,787.0,foul_committed,personal
+6650474,1st Half,91,13:07,Centre,Belmont,Belmont,Matthew Zobrist,"Matthew Zobrist, foulon",9-8,player_event,102,Finn Louden personal foul (Matthew Zobrist draws the foul),1,787.0,foul_drawn,
+6650474,1st Half,123,10:07,Centre,Belmont,Centre,Drake Ingram,"Drake Ingram, foul shooting",9-14,player_event,139,Drake Ingram shooting foul (Matthew Zobrist draws the foul),1,607.0,foul_committed,shooting
+6650474,1st Half,124,10:07,Centre,Belmont,Belmont,Matthew Zobrist,"Matthew Zobrist, foulon",9-14,player_event,139,Drake Ingram shooting foul (Matthew Zobrist draws the foul),1,607.0,foul_drawn,
+6650474,1st Half,139,09:37,Centre,Belmont,Centre,Nolan Wahl,"Nolan Wahl, foul shooting",9-15,player_event,155,Nolan Wahl shooting foul (Aleksa Ristic draws the foul),1,577.0,foul_committed,shooting
+6650474,1st Half,140,09:37,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, foulon",9-15,player_event,155,Nolan Wahl shooting foul (Aleksa Ristic draws the foul),1,577.0,foul_drawn,
+6650474,1st Half,151,08:25,Centre,Belmont,Centre,Landen Hamilton,"Landen Hamilton, foul shooting",9-16,player_event,168,Landen Hamilton shooting foul (Charles Gersmehl draws the foul),1,505.0,foul_committed,shooting
+6650474,1st Half,152,08:25,Centre,Belmont,Belmont,Charles Gersmehl,"Charles Gersmehl, foulon",9-16,player_event,168,Landen Hamilton shooting foul (Charles Gersmehl draws the foul),1,505.0,foul_drawn,
+6650474,1st Half,171,06:59,Centre,Belmont,Centre,Ryan Shene,"Ryan Shene, foul shooting",11-19,player_event,189,Ryan Shene shooting foul (Jabez Jenkins draws the foul),1,419.0,foul_committed,shooting
+6650474,1st Half,172,06:59,Centre,Belmont,Belmont,Jabez Jenkins,"Jabez Jenkins, foulon",11-19,player_event,189,Ryan Shene shooting foul (Jabez Jenkins draws the foul),1,419.0,foul_drawn,
+6650474,1st Half,185,06:24,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, foul shooting",11-20,player_event,203,Aleksa Ristic shooting foul (Finn Louden draws the foul),1,384.0,foul_committed,shooting
+6650474,1st Half,186,06:24,Centre,Belmont,Centre,Finn Louden,"Finn Louden, foulon",11-20,player_event,203,Aleksa Ristic shooting foul (Finn Louden draws the foul),1,384.0,foul_drawn,
+6650474,1st Half,205,04:44,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, foul shooting",14-22,player_event,225,Vincent Neugebauer shooting foul (Finn Louden draws the foul),1,284.0,foul_committed,shooting
+6650474,1st Half,206,04:44,Centre,Belmont,Centre,Finn Louden,"Finn Louden, foulon",14-22,player_event,225,Vincent Neugebauer shooting foul (Finn Louden draws the foul),1,284.0,foul_drawn,
+6650474,1st Half,217,04:14,Centre,Belmont,Belmont,Matthew Zobrist,"Matthew Zobrist, foul shooting",15-25,player_event,236,Matthew Zobrist shooting foul (Breckman Oakley draws the foul),1,254.0,foul_committed,shooting
+6650474,1st Half,218,04:14,Centre,Belmont,Centre,Breckman Oakley,"Breckman Oakley, foulon",15-25,player_event,236,Matthew Zobrist shooting foul (Breckman Oakley draws the foul),1,254.0,foul_drawn,
+6650474,1st Half,225,03:29,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, foul personal",16-28,player_event,244,Jack Smiley personal foul (Graham Krezmien draws the foul),1,209.0,foul_committed,personal
+6650474,1st Half,226,03:29,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, foulon",16-28,player_event,244,Jack Smiley personal foul (Graham Krezmien draws the foul),1,209.0,foul_drawn,
+6650474,1st Half,258,00:38,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, foul shooting",25-33,player_event,280,Ethan Sage shooting foul (Drake Ingram draws the foul),1,38.0,foul_committed,shooting
+6650474,1st Half,259,00:38,Centre,Belmont,Centre,Drake Ingram,"Drake Ingram, foulon",25-33,player_event,280,Ethan Sage shooting foul (Drake Ingram draws the foul),1,38.0,foul_drawn,
+6650474,2nd Half,20,17:31,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, foul shooting",31-36,player_event,24,Graham Krezmien shooting foul (Isaiah West draws the foul),2,1051.0,foul_committed,shooting
+6650474,2nd Half,21,17:31,Centre,Belmont,Belmont,Isaiah West,"Isaiah West, foulon",31-36,player_event,24,Graham Krezmien shooting foul (Isaiah West draws the foul),2,1051.0,foul_drawn,
+6650474,2nd Half,25,17:02,Centre,Belmont,Centre,Landen Hamilton,"Landen Hamilton, foul personal",33-37,player_event,28,Landen Hamilton personal foul (Jack Smiley draws the foul),2,1022.0,foul_committed,personal
+6650474,2nd Half,26,17:02,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, foulon",33-37,player_event,28,Landen Hamilton personal foul (Jack Smiley draws the foul),2,1022.0,foul_drawn,
+6650474,2nd Half,66,14:24,Centre,Belmont,Belmont,Eoin Dillon,"Eoin Dillon, foul shooting",35-44,player_event,73,Eoin Dillon shooting foul (Ryan Shene draws the foul),2,864.0,foul_committed,shooting
+6650474,2nd Half,67,14:24,Centre,Belmont,Centre,Ryan Shene,"Ryan Shene, foulon",35-44,player_event,73,Eoin Dillon shooting foul (Ryan Shene draws the foul),2,864.0,foul_drawn,
+6650474,2nd Half,77,13:58,Centre,Belmont,Belmont,Matthew Zobrist,"Matthew Zobrist, foul shooting",35-44,player_event,83,Matthew Zobrist shooting foul (Finn Louden draws the foul),2,838.0,foul_committed,shooting
+6650474,2nd Half,78,13:58,Centre,Belmont,Centre,Finn Louden,"Finn Louden, foulon",35-44,player_event,83,Matthew Zobrist shooting foul (Finn Louden draws the foul),2,838.0,foul_drawn,
+6650474,2nd Half,97,12:34,Centre,Belmont,Centre,Ryan Shene,"Ryan Shene, foul shooting",39-46,player_event,103,Ryan Shene shooting foul (Charles Gersmehl draws the foul),2,754.0,foul_committed,shooting
+6650474,2nd Half,98,12:34,Centre,Belmont,Belmont,Charles Gersmehl,"Charles Gersmehl, foulon",39-46,player_event,103,Ryan Shene shooting foul (Charles Gersmehl draws the foul),2,754.0,foul_drawn,
+6650474,2nd Half,128,10:34,Centre,Belmont,Centre,Landen Hamilton,"Landen Hamilton, foul shooting",39-49,player_event,137,Landen Hamilton shooting foul (Jack Smiley draws the foul),2,634.0,foul_committed,shooting
+6650474,2nd Half,129,10:34,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, foulon",39-49,player_event,137,Landen Hamilton shooting foul (Jack Smiley draws the foul),2,634.0,foul_drawn,
+6650474,2nd Half,138,09:35,Centre,Belmont,Belmont,Isaiah West,"Isaiah West, foul shooting",39-51,player_event,147,Isaiah West shooting foul (Nolan Wahl draws the foul),2,575.0,foul_committed,shooting
+6650474,2nd Half,139,09:35,Centre,Belmont,Centre,Nolan Wahl,"Nolan Wahl, foulon",39-51,player_event,147,Isaiah West shooting foul (Nolan Wahl draws the foul),2,575.0,foul_drawn,
+6650474,2nd Half,146,09:00,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, foul personal",41-53,player_event,154,Aleksa Ristic personal foul (Graham Krezmien draws the foul),2,540.0,foul_committed,personal
+6650474,2nd Half,147,09:00,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, foulon",41-53,player_event,154,Aleksa Ristic personal foul (Graham Krezmien draws the foul),2,540.0,foul_drawn,
+6650474,2nd Half,155,07:56,Centre,Belmont,Centre,Breckman Oakley,"Breckman Oakley, foul personal",41-56,player_event,162,Breckman Oakley personal foul (Isaiah West draws the foul),2,476.0,foul_committed,personal
+6650474,2nd Half,156,07:56,Centre,Belmont,Belmont,Isaiah West,"Isaiah West, foulon",41-56,player_event,162,Breckman Oakley personal foul (Isaiah West draws the foul),2,476.0,foul_drawn,
+6650474,2nd Half,173,06:55,Centre,Belmont,Centre,Breckman Oakley,"Breckman Oakley, foul personal",41-59,player_event,180,Breckman Oakley personal foul (Aleksa Ristic draws the foul),2,415.0,foul_committed,personal
+6650474,2nd Half,174,06:55,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, foulon",41-59,player_event,180,Breckman Oakley personal foul (Aleksa Ristic draws the foul),2,415.0,foul_drawn,
+6650474,2nd Half,181,06:34,Centre,Belmont,Centre,Garrison Hildebrant,"Garrison Hildebrant, foul shooting",41-59,player_event,188,Garrison Hildebrant shooting foul (Vincent Neugebauer draws the foul),2,394.0,foul_committed,shooting
+6650474,2nd Half,182,06:34,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, foulon",41-59,player_event,188,Garrison Hildebrant shooting foul (Vincent Neugebauer draws the foul),2,394.0,foul_drawn,
+6650474,2nd Half,183,06:20,Centre,Belmont,Belmont,Eoin Dillon,"Eoin Dillon, foul personal",41-60,player_event,189,Eoin Dillon personal foul (Ryan Shene draws the foul),2,380.0,foul_committed,personal
+6650474,2nd Half,184,06:20,Centre,Belmont,Centre,Ryan Shene,"Ryan Shene, foulon",41-60,player_event,189,Eoin Dillon personal foul (Ryan Shene draws the foul),2,380.0,foul_drawn,
+6650474,2nd Half,208,04:18,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, foul personal",41-66,player_event,217,Jack Smiley personal foul (Izayiah Villafuerte draws the foul),2,258.0,foul_committed,personal
+6650474,2nd Half,209,04:18,Centre,Belmont,Centre,Izayiah Villafuerte,"Izayiah Villafuerte, foulon",41-66,player_event,217,Jack Smiley personal foul (Izayiah Villafuerte draws the foul),2,258.0,foul_drawn,

@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6636461,1st Half,47,15:11:00,Eastern Ill.,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, freethrow 1of1 2ndchance;  made",9-14,player_event,1,911.0,free_throw,1,1,made,False,True,False
+6636461,1st Half,58,14:37:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, freethrow 2of2   made",10-14,player_event,1,877.0,free_throw,2,2,made,False,False,False
+6636461,1st Half,63,14:37:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, freethrow 1of2   missed",9-14,player_event,1,877.0,free_throw,1,2,missed,False,False,False
+6636461,1st Half,165,07:51:00,Eastern Ill.,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2 2ndchance;  made",12-40,player_event,1,471.0,free_throw,2,2,made,False,True,False
+6636461,1st Half,169,07:51:00,Eastern Ill.,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2 2ndchance;  made",12-39,player_event,1,471.0,free_throw,1,2,made,False,True,False
+6636461,1st Half,211,04:16:00,Eastern Ill.,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, freethrow 1of2   made",14-49,player_event,1,256.0,free_throw,1,2,made,False,False,False
+6636461,1st Half,214,04:16:00,Eastern Ill.,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, freethrow 2of2   made",14-50,player_event,1,256.0,free_throw,2,2,made,False,False,False
+6636461,1st Half,235,01:50:00,Eastern Ill.,Illinois,Eastern Ill.,Shane Sims,"Shane Sims, freethrow 2of2 fastbreak;fromturnover;  missed",14-58,player_event,1,110.0,free_throw,2,2,missed,True,False,True
+6636461,1st Half,243,01:50:00,Eastern Ill.,Illinois,Eastern Ill.,Shane Sims,"Shane Sims, freethrow 1of2 fastbreak;fromturnover;  missed",14-58,player_event,1,110.0,free_throw,1,2,missed,True,False,True
+6636461,1st Half,252,01:09:00,Eastern Ill.,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, freethrow 2of2   made",16-62,player_event,1,69.0,free_throw,2,2,made,False,False,False
+6636461,1st Half,253,01:09:00,Eastern Ill.,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, freethrow 1of2   made",16-61,player_event,1,69.0,free_throw,1,2,made,False,False,False
+6636461,2nd Half,12,19:27:00,Eastern Ill.,Illinois,Illinois,Ethan Brown,"Ethan Brown, freethrow 1of1 fastbreak;fromturnover;  made",18-71,player_event,2,1167.0,free_throw,1,1,made,True,False,True
+6636461,2nd Half,27,17:45:00,Eastern Ill.,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   missed",22-74,player_event,2,1065.0,free_throw,1,2,missed,False,False,False
+6636461,2nd Half,30,17:45:00,Eastern Ill.,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   made",22-75,player_event,2,1065.0,free_throw,2,2,made,False,False,False
+6636461,2nd Half,60,14:52:00,Eastern Ill.,Illinois,Eastern Ill.,Tanner Vogel,"Tanner Vogel, freethrow 1of2 2ndchance;  missed",24-83,player_event,2,892.0,free_throw,1,2,missed,False,True,False
+6636461,2nd Half,64,14:52:00,Eastern Ill.,Illinois,Eastern Ill.,Tanner Vogel,"Tanner Vogel, freethrow 2of2 2ndchance;  made",25-83,player_event,2,892.0,free_throw,2,2,made,False,True,False
+6636461,2nd Half,84,13:25:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, freethrow 1of1 fromturnover;  missed",29-83,player_event,2,805.0,free_throw,1,1,missed,False,False,True
+6636461,2nd Half,101,12:40:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, freethrow 1of2   missed",29-86,player_event,2,760.0,free_throw,1,2,missed,False,False,False
+6636461,2nd Half,102,12:39:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, freethrow 2of2   missed",29-86,player_event,2,759.0,free_throw,2,2,missed,False,False,False
+6636461,2nd Half,134,08:59:00,Eastern Ill.,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, freethrow 1of2 2ndchance;fromturnover;  made",32-95,player_event,2,539.0,free_throw,1,2,made,False,True,True
+6636461,2nd Half,136,08:59:00,Eastern Ill.,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, freethrow 2of2 2ndchance;fromturnover;  made",32-96,player_event,2,539.0,free_throw,2,2,made,False,True,True
+6636461,2nd Half,147,08:01:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, freethrow 1of2   made",35-98,player_event,2,481.0,free_throw,1,2,made,False,False,False
+6636461,2nd Half,152,08:01:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, freethrow 2of2   missed",35-98,player_event,2,481.0,free_throw,2,2,missed,False,False,False
+6636461,2nd Half,201,03:37:00,Eastern Ill.,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, freethrow 1of2 2ndchance;  made",47-104,player_event,2,217.0,free_throw,1,2,made,False,True,False
+6636461,2nd Half,204,03:35:00,Eastern Ill.,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, freethrow 2of2 2ndchance;  made",47-105,player_event,2,215.0,free_throw,2,2,made,False,True,False
+6636461,2nd Half,212,03:06:00,Eastern Ill.,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, freethrow 1of2   missed",47-105,player_event,2,186.0,free_throw,1,2,missed,False,False,False
+6636461,2nd Half,213,03:06:00,Eastern Ill.,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, freethrow 2of2   missed",47-105,player_event,2,186.0,free_throw,2,2,missed,False,False,False
+6636461,2nd Half,232,01:06:00,Eastern Ill.,Illinois,Illinois,Landon Davis,"Landon Davis, freethrow 2of2   made",49-111,player_event,2,66.0,free_throw,2,2,made,False,False,False
+6636461,2nd Half,235,01:06:00,Eastern Ill.,Illinois,Illinois,Landon Davis,"Landon Davis, freethrow 1of2   made",49-110,player_event,2,66.0,free_throw,1,2,made,False,False,False

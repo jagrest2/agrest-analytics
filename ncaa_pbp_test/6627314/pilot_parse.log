@@ -1,0 +1,36 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6627314\6627314_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points  est_possessions  off_eff  def_eff
+   Florida      77             69.6    110.6     92.7
+Miami (FL)      67             72.2     92.7    110.6
+
+TEAM MINUTES VALIDATION
+      team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+   Florida        12000.0        9             12000            0.0     200.000000       PASS
+Miami (FL)        12017.0       10             12000           17.0     200.283333       FAIL
+
+LINEUP VALIDATION
+FAIL
+
+LINEUP ERRORS
+      team  period  clock                                        error
+Miami (FL)       2   81.0    Brent Bland subbed out but was not active
+Miami (FL)       2   81.0                  Expected 5 players, found 6
+Miami (FL)       2   64.0 Brent Bland subbed in but was already active
+
+First analytically final: 2nd Half 03:28:00 (62-71)
+Sustained analytically final: 2nd Half 03:28:00 (62-71)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 03:28:00 (62-71) — Shelton Henderson, steal
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points est_possessions  off_eff  def_eff
+   Florida      71          61.825    114.8     95.6
+Miami (FL)      62          64.825     95.6    114.8
+Game ID: 6627314
+Total records: 635
+Periods found: 2

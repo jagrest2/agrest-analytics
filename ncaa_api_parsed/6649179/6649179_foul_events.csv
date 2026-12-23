@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649179,1st Half,2,19:58,Akron,Louisiana,Louisiana,De'Vion Lavergne,"De'Vion Lavergne, foul personal",0-0,player_event,2,De'Vion Lavergne personal foul (Evan Mahaffey draws the foul),1,1198.0,foul_committed,personal
+6649179,1st Half,3,19:58,Akron,Louisiana,Akron,Evan Mahaffey,"Evan Mahaffey, foulon",0-0,player_event,2,De'Vion Lavergne personal foul (Evan Mahaffey draws the foul),1,1198.0,foul_drawn,
+6649179,1st Half,20,17:48,Akron,Louisiana,Akron,Ty Pence,"Ty Pence, foul shooting",5-0,player_event,24,Ty Pence shooting foul (Jeremiah Evans draws the foul),1,1068.0,foul_committed,shooting
+6649179,1st Half,21,17:48,Akron,Louisiana,Louisiana,Jeremiah Evans,"Jeremiah Evans, foulon",5-0,player_event,24,Ty Pence shooting foul (Jeremiah Evans draws the foul),1,1068.0,foul_drawn,
+6649179,1st Half,29,17:36,Akron,Louisiana,Louisiana,Jeremiah Evans,"Jeremiah Evans, foul shooting",7-0,player_event,32,Jeremiah Evans shooting foul (Ty Pence draws the foul),1,1056.0,foul_committed,shooting
+6649179,1st Half,30,17:36,Akron,Louisiana,Akron,Ty Pence,"Ty Pence, foulon",7-0,player_event,32,Jeremiah Evans shooting foul (Ty Pence draws the foul),1,1056.0,foul_drawn,
+6649179,1st Half,42,16:44,Akron,Louisiana,Louisiana,Trent Middleton Jr.,"Trent Middleton Jr., foul shooting",10-3,player_event,46,Trent Middleton Jr. shooting foul (Evan Mahaffey draws the foul),1,1004.0,foul_committed,shooting
+6649179,1st Half,43,16:44,Akron,Louisiana,Akron,Evan Mahaffey,"Evan Mahaffey, foulon",10-3,player_event,46,Trent Middleton Jr. shooting foul (Evan Mahaffey draws the foul),1,1004.0,foul_drawn,
+6649179,1st Half,61,15:41,Akron,Louisiana,Louisiana,Mekhi Cooper,"Mekhi Cooper, foul personal",13-5,player_event,65,Mekhi Cooper personal foul (Buddy Hammer Jr. draws the foul),1,941.0,foul_committed,personal
+6649179,1st Half,62,15:41,Akron,Louisiana,Akron,Buddy Hammer Jr.,"Buddy Hammer Jr., foulon",13-5,player_event,65,Mekhi Cooper personal foul (Buddy Hammer Jr. draws the foul),1,941.0,foul_drawn,
+6649179,1st Half,67,15:40,Akron,Louisiana,Louisiana,De'Vion Lavergne,"De'Vion Lavergne, foul personal",13-5,player_event,70,De'Vion Lavergne personal foul (Kamrin Oriol draws the foul),1,940.0,foul_committed,personal
+6649179,1st Half,68,15:40,Akron,Louisiana,Akron,Kamrin Oriol,"Kamrin Oriol, foulon",13-5,player_event,70,De'Vion Lavergne personal foul (Kamrin Oriol draws the foul),1,940.0,foul_drawn,
+6649179,1st Half,77,14:41,Akron,Louisiana,Louisiana,Mikhail Dulkay,"Mikhail Dulkay, foul shooting",13-7,player_event,79,Mikhail Dulkay shooting foul (Ty Pence draws the foul),1,881.0,foul_committed,shooting
+6649179,1st Half,78,14:41,Akron,Louisiana,Akron,Ty Pence,"Ty Pence, foulon",13-7,player_event,79,Mikhail Dulkay shooting foul (Ty Pence draws the foul),1,881.0,foul_drawn,
+6649179,1st Half,87,14:25,Akron,Louisiana,Akron,Halil Barre,"Halil Barre, foul shooting",15-7,player_event,88,Halil Barre shooting foul (Mekhi Cooper draws the foul),1,865.0,foul_committed,shooting
+6649179,1st Half,88,14:25,Akron,Louisiana,Louisiana,Mekhi Cooper,"Mekhi Cooper, foulon",15-7,player_event,88,Halil Barre shooting foul (Mekhi Cooper draws the foul),1,865.0,foul_drawn,
+6649179,1st Half,98,13:13,Akron,Louisiana,Akron,Evan Mahaffey,"Evan Mahaffey, foul personal",17-8,player_event,100,Evan Mahaffey personal foul (Dani Pounds draws the foul),1,793.0,foul_committed,personal
+6649179,1st Half,99,13:13,Akron,Louisiana,Louisiana,Dani Pounds,"Dani Pounds, foulon",17-8,player_event,100,Evan Mahaffey personal foul (Dani Pounds draws the foul),1,793.0,foul_drawn,
+6649179,1st Half,106,12:55,Akron,Louisiana,Akron,Halil Barre,"Halil Barre, foul personal",17-8,player_event,107,Halil Barre personal foul (Jeremiah Evans draws the foul),1,775.0,foul_committed,personal
+6649179,1st Half,107,12:55,Akron,Louisiana,Louisiana,Jeremiah Evans,"Jeremiah Evans, foulon",17-8,player_event,107,Halil Barre personal foul (Jeremiah Evans draws the foul),1,775.0,foul_drawn,
+6649179,1st Half,110,12:44,Akron,Louisiana,Akron,Tai Perkins,"Tai Perkins, foul shooting",17-8,player_event,110,Tai Perkins shooting foul (Jamyron Keller draws the foul),1,764.0,foul_committed,shooting
+6649179,1st Half,111,12:44,Akron,Louisiana,Louisiana,Jamyron Keller,"Jamyron Keller, foulon",17-8,player_event,110,Tai Perkins shooting foul (Jamyron Keller draws the foul),1,764.0,foul_drawn,
+6649179,1st Half,121,11:45,Akron,Louisiana,Louisiana,Jeremiah Evans,"Jeremiah Evans, foul personal",17-11,player_event,121,Jeremiah Evans personal foul (Buddy Hammer Jr. draws the foul),1,705.0,foul_committed,personal
+6649179,1st Half,122,11:45,Akron,Louisiana,Akron,Buddy Hammer Jr.,"Buddy Hammer Jr., foulon",17-11,player_event,121,Jeremiah Evans personal foul (Buddy Hammer Jr. draws the foul),1,705.0,foul_drawn,
+6649179,1st Half,162,08:45,Akron,Louisiana,Akron,Zach Halligan,"Zach Halligan, foul shooting",26-15,player_event,166,Zach Halligan shooting foul (Jamyron Keller draws the foul),1,525.0,foul_committed,shooting
+6649179,1st Half,163,08:45,Akron,Louisiana,Louisiana,Jamyron Keller,"Jamyron Keller, foulon",26-15,player_event,166,Zach Halligan shooting foul (Jamyron Keller draws the foul),1,525.0,foul_drawn,
+6649179,1st Half,186,06:45,Akron,Louisiana,Louisiana,Dani Pounds,"Dani Pounds, foul shooting",26-22,player_event,193,Dani Pounds shooting foul (Marvin Musiime-Kamali draws the foul),1,405.0,foul_committed,shooting
+6649179,1st Half,187,06:45,Akron,Louisiana,Akron,Marvin Musiime-Kamali,"Marvin Musiime-Kamali, foulon",26-22,player_event,193,Dani Pounds shooting foul (Marvin Musiime-Kamali draws the foul),1,405.0,foul_drawn,
+6649179,1st Half,199,06:12,Akron,Louisiana,Louisiana,Jeremiah Evans,"Jeremiah Evans, foul shooting",28-22,player_event,207,Jeremiah Evans shooting foul (Colin White draws the foul),1,372.0,foul_committed,shooting
+6649179,1st Half,200,06:12,Akron,Louisiana,Akron,Colin White,"Colin White, foulon",28-22,player_event,207,Jeremiah Evans shooting foul (Colin White draws the foul),1,372.0,foul_drawn,
+6649179,1st Half,206,05:47,Akron,Louisiana,Louisiana,Trent Middleton Jr.,"Trent Middleton Jr., foul personal",29-22,player_event,213,Trent Middleton Jr. personal foul (Colin White draws the foul),1,347.0,foul_committed,personal
+6649179,1st Half,207,05:47,Akron,Louisiana,Akron,Colin White,"Colin White, foulon",29-22,player_event,213,Trent Middleton Jr. personal foul (Colin White draws the foul),1,347.0,foul_drawn,
+6649179,1st Half,214,05:35,Akron,Louisiana,Akron,Zach Halligan,"Zach Halligan, foul personal",31-22,player_event,220,Zach Halligan personal foul (Dani Pounds draws the foul),1,335.0,foul_committed,personal
+6649179,1st Half,215,05:35,Akron,Louisiana,Louisiana,Dani Pounds,"Dani Pounds, foulon",31-22,player_event,220,Zach Halligan personal foul (Dani Pounds draws the foul),1,335.0,foul_drawn,
+6649179,1st Half,222,05:14,Akron,Louisiana,Akron,Kamrin Oriol,"Kamrin Oriol, foul personal",33-23,player_event,227,Kamrin Oriol personal foul (Mekhi Cooper draws the foul),1,314.0,foul_committed,personal
+6649179,1st Half,223,05:14,Akron,Louisiana,Louisiana,Mekhi Cooper,"Mekhi Cooper, foulon",33-23,player_event,227,Kamrin Oriol personal foul (Mekhi Cooper draws the foul),1,314.0,foul_drawn,
+6649179,1st Half,257,01:43,Akron,Louisiana,Akron,Buddy Hammer Jr.,"Buddy Hammer Jr., foul shooting",42-28,player_event,266,Buddy Hammer Jr. shooting foul (Dani Pounds draws the foul),1,103.0,foul_committed,shooting
+6649179,1st Half,258,01:43,Akron,Louisiana,Louisiana,Dani Pounds,"Dani Pounds, foulon",42-28,player_event,266,Buddy Hammer Jr. shooting foul (Dani Pounds draws the foul),1,103.0,foul_drawn,
+6649179,1st Half,273,00:50,Akron,Louisiana,Louisiana,Jamyron Keller,"Jamyron Keller, foul personal",42-29,player_event,286,Jamyron Keller personal foul (Kamrin Oriol draws the foul),1,50.0,foul_committed,personal
+6649179,1st Half,274,00:50,Akron,Louisiana,Akron,Kamrin Oriol,"Kamrin Oriol, foulon",42-29,player_event,286,Jamyron Keller personal foul (Kamrin Oriol draws the foul),1,50.0,foul_drawn,
+6649179,2nd Half,57,15:06,Akron,Louisiana,Akron,Zach Halligan,"Zach Halligan, foul shooting",54-35,player_event,65,Zach Halligan shooting foul (De'Vion Lavergne draws the foul),2,906.0,foul_committed,shooting
+6649179,2nd Half,58,15:06,Akron,Louisiana,Louisiana,De'Vion Lavergne,"De'Vion Lavergne, foulon",54-35,player_event,65,Zach Halligan shooting foul (De'Vion Lavergne draws the foul),2,906.0,foul_drawn,
+6649179,2nd Half,65,14:45,Akron,Louisiana,Louisiana,Derrick Florence lll,"Derrick Florence lll, foul personal",54-36,player_event,73,Derrick Florence lll personal foul (Buddy Hammer Jr. draws the foul),2,885.0,foul_committed,personal
+6649179,2nd Half,66,14:45,Akron,Louisiana,Akron,Buddy Hammer Jr.,"Buddy Hammer Jr., foulon",54-36,player_event,73,Derrick Florence lll personal foul (Buddy Hammer Jr. draws the foul),2,885.0,foul_drawn,
+6649179,2nd Half,93,12:57,Akron,Louisiana,Akron,Tahj Staveskie,"Tahj Staveskie, foul shooting",57-38,player_event,102,Tahj Staveskie shooting foul (Mekhi Cooper draws the foul),2,777.0,foul_committed,shooting
+6649179,2nd Half,94,12:57,Akron,Louisiana,Louisiana,Mekhi Cooper,"Mekhi Cooper, foulon",57-38,player_event,102,Tahj Staveskie shooting foul (Mekhi Cooper draws the foul),2,777.0,foul_drawn,
+6649179,2nd Half,101,12:17,Akron,Louisiana,Akron,Halil Barre,"Halil Barre, foul personal",57-40,player_event,111,Halil Barre personal foul (Trent Middleton Jr. draws the foul),2,737.0,foul_committed,personal
+6649179,2nd Half,102,12:17,Akron,Louisiana,Louisiana,Trent Middleton Jr.,"Trent Middleton Jr., foulon",57-40,player_event,111,Halil Barre personal foul (Trent Middleton Jr. draws the foul),2,737.0,foul_drawn,
+6649179,2nd Half,107,11:41,Akron,Louisiana,Louisiana,Jamyron Keller,"Jamyron Keller, foul personal",57-43,player_event,116,Jamyron Keller personal foul (Ty Pence draws the foul),2,701.0,foul_committed,personal
+6649179,2nd Half,108,11:41,Akron,Louisiana,Akron,Ty Pence,"Ty Pence, foulon",57-43,player_event,116,Jamyron Keller personal foul (Ty Pence draws the foul),2,701.0,foul_drawn,
+6649179,2nd Half,118,11:06,Akron,Louisiana,Louisiana,Josiah Harris,"Josiah Harris, foul shooting",57-43,player_event,127,Josiah Harris shooting foul (Ty Pence draws the foul),2,666.0,foul_committed,shooting
+6649179,2nd Half,119,11:06,Akron,Louisiana,Akron,Ty Pence,"Ty Pence, foulon",57-43,player_event,127,Josiah Harris shooting foul (Ty Pence draws the foul),2,666.0,foul_drawn,
+6649179,2nd Half,122,10:50,Akron,Louisiana,Akron,Evan Mahaffey,"Evan Mahaffey, foul personal",59-43,player_event,130,Evan Mahaffey personal foul (Jamyron Keller draws the foul),2,650.0,foul_committed,personal
+6649179,2nd Half,123,10:50,Akron,Louisiana,Louisiana,Jamyron Keller,"Jamyron Keller, foulon",59-43,player_event,130,Evan Mahaffey personal foul (Jamyron Keller draws the foul),2,650.0,foul_drawn,
+6649179,2nd Half,128,10:37,Akron,Louisiana,Akron,Kamrin Oriol,"Kamrin Oriol, foul personal",59-43,player_event,136,Kamrin Oriol personal foul (Dani Pounds draws the foul),2,637.0,foul_committed,personal
+6649179,2nd Half,129,10:37,Akron,Louisiana,Louisiana,Dani Pounds,"Dani Pounds, foulon",59-43,player_event,136,Kamrin Oriol personal foul (Dani Pounds draws the foul),2,637.0,foul_drawn,
+6649179,2nd Half,134,10:17,Akron,Louisiana,Louisiana,Josiah Harris,"Josiah Harris, foul shooting",59-46,player_event,141,Josiah Harris shooting foul (Halil Barre draws the foul),2,617.0,foul_committed,shooting
+6649179,2nd Half,135,10:17,Akron,Louisiana,Akron,Halil Barre,"Halil Barre, foulon",59-46,player_event,141,Josiah Harris shooting foul (Halil Barre draws the foul),2,617.0,foul_drawn,
+6649179,2nd Half,182,06:06,Akron,Louisiana,Akron,Halil Barre,"Halil Barre, foul personal",64-57,player_event,196,Halil Barre personal foul (Mikhail Dulkay draws the foul),2,366.0,foul_committed,personal
+6649179,2nd Half,183,06:06,Akron,Louisiana,Louisiana,Mikhail Dulkay,"Mikhail Dulkay, foulon",64-57,player_event,196,Halil Barre personal foul (Mikhail Dulkay draws the foul),2,366.0,foul_drawn,
+6649179,2nd Half,190,05:31,Akron,Louisiana,Louisiana,Dani Pounds,"Dani Pounds, foul shooting",64-57,player_event,204,Dani Pounds shooting foul (Evan Mahaffey draws the foul),2,331.0,foul_committed,shooting
+6649179,2nd Half,191,05:31,Akron,Louisiana,Akron,Evan Mahaffey,"Evan Mahaffey, foulon",64-57,player_event,204,Dani Pounds shooting foul (Evan Mahaffey draws the foul),2,331.0,foul_drawn,
+6649179,2nd Half,198,04:31,Akron,Louisiana,Louisiana,Mikhail Dulkay,"Mikhail Dulkay, foul personal",68-57,player_event,213,Mikhail Dulkay personal foul (Tahj Staveskie draws the foul),2,271.0,foul_committed,personal
+6649179,2nd Half,199,04:31,Akron,Louisiana,Akron,Tahj Staveskie,"Tahj Staveskie, foulon",68-57,player_event,213,Mikhail Dulkay personal foul (Tahj Staveskie draws the foul),2,271.0,foul_drawn,
+6649179,2nd Half,213,03:20,Akron,Louisiana,Akron,Halil Barre,"Halil Barre, foul personal",71-59,player_event,229,Halil Barre personal foul (Dani Pounds draws the foul),2,200.0,foul_committed,personal
+6649179,2nd Half,214,03:20,Akron,Louisiana,Louisiana,Dani Pounds,"Dani Pounds, foulon",71-59,player_event,229,Halil Barre personal foul (Dani Pounds draws the foul),2,200.0,foul_drawn,
+6649179,2nd Half,218,02:31,Akron,Louisiana,Louisiana,Josiah Harris,"Josiah Harris, foul shooting",71-61,player_event,233,Josiah Harris shooting foul (Evan Mahaffey draws the foul),2,151.0,foul_committed,shooting
+6649179,2nd Half,219,02:31,Akron,Louisiana,Akron,Evan Mahaffey,"Evan Mahaffey, foulon",71-61,player_event,233,Josiah Harris shooting foul (Evan Mahaffey draws the foul),2,151.0,foul_drawn,
+6649179,2nd Half,229,00:57,Akron,Louisiana,Louisiana,Josiah Harris,"Josiah Harris, foul shooting",74-61,player_event,245,Josiah Harris shooting foul (Tahj Staveskie draws the foul),2,57.0,foul_committed,shooting
+6649179,2nd Half,230,00:57,Akron,Louisiana,Akron,Tahj Staveskie,"Tahj Staveskie, foulon",74-61,player_event,245,Josiah Harris shooting foul (Tahj Staveskie draws the foul),2,57.0,foul_drawn,

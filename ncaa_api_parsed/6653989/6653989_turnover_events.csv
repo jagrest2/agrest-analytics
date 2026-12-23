@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653989,1st Half,7,18:48,Binghamton,Northwestern,Binghamton,Bobby Montgomery Jr.,"Bobby Montgomery Jr., turnover traveling",0-2,player_event,9,Bobby Montgomery Jr. turnover (traveling),1,1128.0,turnover,player,travel
+6653989,1st Half,16,17:40,Binghamton,Northwestern,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, turnover badpass",1-7,player_event,17,Jeremiah Quigley turnover (bad pass),1,1060.0,turnover,player,bad_pass
+6653989,1st Half,26,17:02,Binghamton,Northwestern,Northwestern,Jake West,"Jake West, turnover lostball",3-7,player_event,26,Jake West turnover (lost ball),1,1022.0,turnover,player,lost_ball
+6653989,1st Half,38,15:52,Binghamton,Northwestern,Binghamton,Bobby Montgomery Jr.,"Bobby Montgomery Jr., turnover badpass",3-12,player_event,39,Bobby Montgomery Jr. turnover (bad pass),1,952.0,turnover,player,bad_pass
+6653989,1st Half,53,14:36,Binghamton,Northwestern,Northwestern,Ryan Soulis,"Ryan Soulis, turnover offensive",5-12,player_event,55,Ryan Soulis turnover (offensive foul),1,876.0,turnover,player,offensive
+6653989,1st Half,58,14:16,Binghamton,Northwestern,Binghamton,Demetrius Lilley,"Demetrius Lilley, turnover offensive",5-12,player_event,60,Demetrius Lilley turnover (offensive foul),1,856.0,turnover,player,offensive
+6653989,1st Half,136,08:03,Binghamton,Northwestern,Binghamton,Demetrius Lilley,"Demetrius Lilley, turnover offensive",20-27,player_event,138,Demetrius Lilley turnover (offensive foul),1,483.0,turnover,player,offensive
+6653989,1st Half,141,07:03,Binghamton,Northwestern,Northwestern,Jake West,"Jake West, turnover traveling",22-30,player_event,143,Jake West turnover (traveling),1,423.0,turnover,player,travel
+6653989,1st Half,215,01:38,Binghamton,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, turnover badpass",31-44,player_event,219,Angelo Ciaravino turnover (bad pass),1,98.0,turnover,player,bad_pass
+6653989,1st Half,232,00:29,Binghamton,Northwestern,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover offensive",35-48,player_event,234,Dylan Godfrey turnover (offensive foul),1,29.0,turnover,player,offensive
+6653989,2nd Half,17,18:49,Binghamton,Northwestern,Northwestern,Jake West,"Jake West, turnover badpass",35-51,player_event,22,Jake West turnover (bad pass),2,1129.0,turnover,player,bad_pass
+6653989,2nd Half,29,17:07,Binghamton,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, turnover lostball",39-56,player_event,34,Angelo Ciaravino turnover (lost ball),2,1027.0,turnover,player,lost_ball
+6653989,2nd Half,75,12:57,Binghamton,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, turnover badpass",49-66,player_event,80,Angelo Ciaravino turnover (bad pass),2,777.0,turnover,player,bad_pass
+6653989,2nd Half,82,12:16,Binghamton,Northwestern,Binghamton,Demetrius Lilley,"Demetrius Lilley, turnover offensive",49-66,player_event,89,Demetrius Lilley turnover (offensive foul),2,736.0,turnover,player,offensive
+6653989,2nd Half,97,11:22,Binghamton,Northwestern,Northwestern,Jack Karasinski,"Jack Karasinski, turnover badpass",52-66,player_event,106,Jack Karasinski turnover (bad pass),2,682.0,turnover,player,bad_pass
+6653989,2nd Half,98,11:02,Binghamton,Northwestern,Binghamton,Jayden Lemond,"Jayden Lemond, turnover badpass",52-66,player_event,107,Jayden Lemond turnover (bad pass),2,662.0,turnover,player,bad_pass
+6653989,2nd Half,130,06:56,Binghamton,Northwestern,Binghamton,Bearcats,"Bearcats, turnover shot clock violation",56-78,player_event,141,Bearcats turnover (shot clock violation),2,416.0,turnover,player,other
+6653989,2nd Half,163,04:15,Binghamton,Northwestern,Binghamton,Jake Blackburn,"Jake Blackburn, turnover lostball",56-78,player_event,179,Jake Blackburn turnover (lost ball),2,255.0,turnover,player,lost_ball
+6653989,2nd Half,169,03:52,Binghamton,Northwestern,Binghamton,Demetrius Lilley,"Demetrius Lilley, turnover badpass",56-80,player_event,185,Demetrius Lilley turnover (bad pass),2,232.0,turnover,player,bad_pass
+6653989,2nd Half,179,03:06,Binghamton,Northwestern,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover lostball",56-81,player_event,194,Dylan Godfrey turnover (lost ball),2,186.0,turnover,player,lost_ball

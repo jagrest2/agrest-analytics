@@ -1,0 +1,78 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6638702,1st Half,19:38,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound defensive team;",0-0,player_event,4,1,1178.0,rebound,defensive,team,False
+6638702,1st Half,18:49,Chicago St.,Bradley,Chicago St.,Foday Sheriff,"Foday Sheriff, rebound defensive",0-0,player_event,7,1,1129.0,rebound,defensive,player,False
+6638702,1st Half,18:21,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, rebound offensive",0-0,player_event,9,1,1101.0,rebound,offensive,player,False
+6638702,1st Half,18:07,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",0-0,player_event,11,1,1087.0,rebound,defensive,player,False
+6638702,1st Half,17:45,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, rebound defensive",0-0,player_event,13,1,1065.0,rebound,defensive,player,False
+6638702,1st Half,17:03,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",3-2,player_event,22,1,1023.0,rebound,defensive,player,False
+6638702,1st Half,16:20,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, rebound offensive",3-2,player_event,29,1,980.0,rebound,offensive,player,False
+6638702,1st Half,15:50,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound offensivedeadball",3-2,player_event,36,1,950.0,rebound,offensive,team,True
+6638702,1st Half,15:04,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",4-2,player_event,42,1,904.0,rebound,defensive,player,False
+6638702,1st Half,14:46,Chicago St.,Bradley,Chicago St.,Foday Sheriff,"Foday Sheriff, rebound defensive",4-2,player_event,48,1,886.0,rebound,defensive,player,False
+6638702,1st Half,14:32,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",4-2,player_event,50,1,872.0,rebound,defensive,player,False
+6638702,1st Half,14:11,Chicago St.,Bradley,Chicago St.,Mike Price,"Mike Price, rebound offensive",4-2,player_event,62,1,851.0,rebound,offensive,player,False
+6638702,1st Half,14:08,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, rebound offensive",4-2,player_event,64,1,848.0,rebound,offensive,player,False
+6638702,1st Half,13:39,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound offensive",4-2,player_event,68,1,819.0,rebound,offensive,player,False
+6638702,1st Half,12:29,Chicago St.,Bradley,Chicago St.,Ben Kalonji,"Ben Kalonji, rebound defensive",9-4,player_event,86,1,749.0,rebound,defensive,player,False
+6638702,1st Half,11:46,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, rebound defensive",9-4,player_event,96,1,706.0,rebound,defensive,player,False
+6638702,1st Half,11:34,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, rebound offensive",9-4,player_event,98,1,694.0,rebound,offensive,player,False
+6638702,1st Half,09:54,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, rebound offensive",15-6,player_event,124,1,594.0,rebound,offensive,player,False
+6638702,1st Half,09:50,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, rebound offensive",15-6,player_event,126,1,590.0,rebound,offensive,player,False
+6638702,1st Half,09:24,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound defensive team;",15-6,player_event,135,1,564.0,rebound,defensive,team,False
+6638702,1st Half,08:23,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",17-6,player_event,141,1,503.0,rebound,defensive,player,False
+6638702,1st Half,07:59,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, rebound defensive",17-6,player_event,149,1,479.0,rebound,defensive,player,False
+6638702,1st Half,06:56,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, rebound offensive",19-8,player_event,165,1,416.0,rebound,offensive,player,False
+6638702,1st Half,06:28,Chicago St.,Bradley,Chicago St.,Foday Sheriff,"Foday Sheriff, rebound defensive",19-8,player_event,170,1,388.0,rebound,defensive,player,False
+6638702,1st Half,06:19,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound offensive team;",19-8,player_event,171,1,379.0,rebound,offensive,team,False
+6638702,1st Half,06:12,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",19-8,player_event,179,1,372.0,rebound,defensive,player,False
+6638702,1st Half,06:02,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, rebound offensive",19-8,player_event,181,1,362.0,rebound,offensive,player,False
+6638702,1st Half,05:48,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, rebound defensive",19-8,player_event,185,1,348.0,rebound,defensive,player,False
+6638702,1st Half,05:11,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound offensivedeadball",19-11,player_event,191,1,311.0,rebound,offensive,team,True
+6638702,1st Half,04:48,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, rebound defensive",20-11,player_event,206,1,288.0,rebound,defensive,player,False
+6638702,1st Half,04:29,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, rebound offensive",20-11,player_event,210,1,269.0,rebound,offensive,player,False
+6638702,1st Half,03:54,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, rebound defensive",20-14,player_event,214,1,234.0,rebound,defensive,player,False
+6638702,1st Half,03:47,Chicago St.,Bradley,Chicago St.,Armari Carraway,"Armari Carraway, rebound defensive",20-14,player_event,216,1,227.0,rebound,defensive,player,False
+6638702,1st Half,03:09,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound offensive team;",22-17,player_event,221,1,189.0,rebound,offensive,team,False
+6638702,1st Half,02:51,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, rebound offensive",22-17,player_event,234,1,171.0,rebound,offensive,player,False
+6638702,1st Half,02:36,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound offensive team;",22-17,player_event,237,1,156.0,rebound,offensive,team,False
+6638702,1st Half,02:32,Chicago St.,Bradley,Bradley,Gus Rugaard,"Gus Rugaard, rebound defensive",22-17,player_event,239,1,152.0,rebound,defensive,player,False
+6638702,1st Half,01:57,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound offensive",22-19,player_event,244,1,117.0,rebound,offensive,player,False
+6638702,1st Half,01:57,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, rebound defensive",22-19,player_event,248,1,117.0,rebound,defensive,player,False
+6638702,1st Half,01:56,Chicago St.,Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, rebound defensive",22-19,player_event,255,1,116.0,rebound,defensive,player,False
+6638702,1st Half,01:32,Chicago St.,Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, rebound offensive",22-19,player_event,260,1,92.0,rebound,offensive,player,False
+6638702,1st Half,01:28,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, rebound defensive",22-19,player_event,262,1,88.0,rebound,defensive,player,False
+6638702,1st Half,00:00,Chicago St.,Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, rebound offensive",24-22,player_event,280,1,0.0,rebound,offensive,player,False
+6638702,2nd Half,19:09,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, rebound defensive",24-24,player_event,9,2,1149.0,rebound,defensive,player,False
+6638702,2nd Half,18:23,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",24-27,player_event,13,2,1103.0,rebound,defensive,player,False
+6638702,2nd Half,18:03,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound offensive",24-27,player_event,15,2,1083.0,rebound,offensive,player,False
+6638702,2nd Half,17:58,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, rebound defensive",24-27,player_event,25,2,1078.0,rebound,defensive,player,False
+6638702,2nd Half,17:17,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, rebound defensive",24-27,player_event,30,2,1037.0,rebound,defensive,player,False
+6638702,2nd Half,16:30,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound offensive team;",26-27,player_event,39,2,990.0,rebound,offensive,team,False
+6638702,2nd Half,15:55,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, rebound defensive",29-27,player_event,45,2,955.0,rebound,defensive,player,False
+6638702,2nd Half,15:29,Chicago St.,Bradley,Chicago St.,Ben Kalonji,"Ben Kalonji, rebound offensive",29-27,player_event,47,2,929.0,rebound,offensive,player,False
+6638702,2nd Half,15:26,Chicago St.,Bradley,Bradley,Team,"Team, rebound defensive team;",29-27,player_event,49,2,926.0,rebound,defensive,team,False
+6638702,2nd Half,14:23,Chicago St.,Bradley,Chicago St.,Ben Kalonji,"Ben Kalonji, rebound offensive",29-27,player_event,68,2,863.0,rebound,offensive,player,False
+6638702,2nd Half,14:08,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",29-27,player_event,70,2,848.0,rebound,defensive,player,False
+6638702,2nd Half,13:35,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, rebound defensive",29-27,player_event,79,2,815.0,rebound,defensive,player,False
+6638702,2nd Half,13:18,Chicago St.,Bradley,Chicago St.,Mike Price,"Mike Price, rebound defensive",29-27,player_event,81,2,798.0,rebound,defensive,player,False
+6638702,2nd Half,12:08,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, rebound offensive",31-30,player_event,99,2,728.0,rebound,offensive,player,False
+6638702,2nd Half,11:56,Chicago St.,Bradley,Chicago St.,Team,"Team, rebound defensive team;",31-30,player_event,101,2,716.0,rebound,defensive,team,False
+6638702,2nd Half,11:30,Chicago St.,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, rebound defensive",31-30,player_event,107,2,690.0,rebound,defensive,player,False
+6638702,2nd Half,10:49,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, rebound defensive",31-33,player_event,118,2,649.0,rebound,defensive,player,False
+6638702,2nd Half,10:24,Chicago St.,Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, rebound defensive",31-33,player_event,121,2,624.0,rebound,defensive,player,False
+6638702,2nd Half,09:21,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, rebound defensive",31-36,player_event,134,2,561.0,rebound,defensive,player,False
+6638702,2nd Half,08:39,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, rebound defensive",33-36,player_event,140,2,519.0,rebound,defensive,player,False
+6638702,2nd Half,07:58,Chicago St.,Bradley,Bradley,Timoty van der Knaap,"Timoty van der Knaap, rebound offensive",33-36,player_event,150,2,478.0,rebound,offensive,player,False
+6638702,2nd Half,07:53,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound offensive",33-36,player_event,152,2,473.0,rebound,offensive,player,False
+6638702,2nd Half,07:40,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",33-36,player_event,157,2,460.0,rebound,defensive,player,False
+6638702,2nd Half,07:07,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",33-38,player_event,161,2,427.0,rebound,defensive,player,False
+6638702,2nd Half,06:58,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, rebound defensive",33-38,player_event,163,2,418.0,rebound,defensive,player,False
+6638702,2nd Half,06:25,Chicago St.,Bradley,Bradley,Gus Rugaard,"Gus Rugaard, rebound defensive",33-38,player_event,165,2,385.0,rebound,defensive,player,False
+6638702,2nd Half,05:21,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, rebound defensive",35-38,player_event,187,2,321.0,rebound,defensive,player,False
+6638702,2nd Half,02:24,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, rebound offensive",44-42,player_event,218,2,144.0,rebound,offensive,player,False
+6638702,2nd Half,01:58,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound offensive",48-42,player_event,234,2,118.0,rebound,offensive,player,False
+6638702,2nd Half,01:48,Chicago St.,Bradley,Bradley,Team,"Team, rebound offensivedeadball",48-42,player_event,237,2,108.0,rebound,offensive,team,True
+6638702,2nd Half,01:38,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, rebound defensive",48-43,player_event,248,2,98.0,rebound,defensive,player,False
+6638702,2nd Half,00:58,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, rebound offensive",49-43,player_event,271,2,58.0,rebound,offensive,player,False
+6638702,2nd Half,00:40,Chicago St.,Bradley,Chicago St.,Jaylen Pazon,"Jaylen Pazon, rebound defensive",51-43,player_event,277,2,40.0,rebound,defensive,player,False
+6638702,2nd Half,00:02,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, rebound defensive",57-49,player_event,308,2,2.0,rebound,defensive,player,False

@@ -1,0 +1,51 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6636461,1st Half,9,19:20:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, foul personal",0-0,player_event,1,1160.0,foul_committed,personal
+6636461,1st Half,10,19:20:00,Eastern Ill.,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foulon",0-0,player_event,1,1160.0,foul_drawn,
+6636461,1st Half,43,15:11:00,Eastern Ill.,Illinois,Eastern Ill.,Shia Francis,"Shia Francis, foul personal shooting;1freethrow;",9-13,player_event,1,911.0,foul_committed,shooting
+6636461,1st Half,45,15:11:00,Eastern Ill.,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, foulon",9-13,player_event,1,911.0,foul_drawn,
+6636461,1st Half,61,14:37:00,Eastern Ill.,Illinois,Illinois,Zavier Zens,"Zavier Zens, foul personal shooting;2freethrow;",9-14,player_event,1,877.0,foul_committed,shooting
+6636461,1st Half,62,14:37:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, foulon",9-14,player_event,1,877.0,foul_drawn,
+6636461,1st Half,66,14:30:00,Eastern Ill.,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",10-14,player_event,1,870.0,foul_drawn,
+6636461,1st Half,67,14:30:00,Eastern Ill.,Illinois,Eastern Ill.,Shia Francis,"Shia Francis, foul personal",10-14,player_event,1,870.0,foul_committed,personal
+6636461,1st Half,69,14:14:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, foulon",10-14,player_event,1,854.0,foul_drawn,
+6636461,1st Half,72,14:14:00,Eastern Ill.,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, foul personal",10-14,player_event,1,854.0,foul_committed,personal
+6636461,1st Half,76,13:50:00,Eastern Ill.,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",10-14,player_event,1,830.0,foul_drawn,
+6636461,1st Half,77,13:50:00,Eastern Ill.,Illinois,Eastern Ill.,Gavin Welch,"Gavin Welch, foul personal",10-14,player_event,1,830.0,foul_committed,personal
+6636461,1st Half,170,07:51:00,Eastern Ill.,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",12-38,player_event,1,471.0,foul_drawn,
+6636461,1st Half,171,07:51:00,Eastern Ill.,Illinois,Eastern Ill.,Gavin Welch,"Gavin Welch, foul personal shooting;2freethrow;",12-38,player_event,1,471.0,foul_committed,shooting
+6636461,1st Half,181,06:29:00,Eastern Ill.,Illinois,Eastern Ill.,Shia Francis,"Shia Francis, foul personal",12-43,player_event,1,389.0,foul_committed,personal
+6636461,1st Half,183,06:29:00,Eastern Ill.,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, foulon",12-43,player_event,1,389.0,foul_drawn,
+6636461,1st Half,204,04:45:00,Eastern Ill.,Illinois,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foulon",14-48,player_event,1,285.0,foul_drawn,
+6636461,1st Half,205,04:45:00,Eastern Ill.,Illinois,Illinois,Landon Davis,"Landon Davis, foul personal",14-48,player_event,1,285.0,foul_committed,personal
+6636461,1st Half,210,04:16:00,Eastern Ill.,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, foulon",14-48,player_event,1,256.0,foul_drawn,
+6636461,1st Half,215,04:16:00,Eastern Ill.,Illinois,Eastern Ill.,Shane Sims,"Shane Sims, foul personal oneandone;",14-48,player_event,1,256.0,foul_committed,personal
+6636461,1st Half,239,01:50:00,Eastern Ill.,Illinois,Eastern Ill.,Shane Sims,"Shane Sims, foulon",14-58,player_event,1,110.0,foul_drawn,
+6636461,1st Half,244,01:50:00,Eastern Ill.,Illinois,Illinois,Landon Davis,"Landon Davis, foul personal shooting;2freethrow;",14-58,player_event,1,110.0,foul_committed,shooting
+6636461,1st Half,250,01:09:00,Eastern Ill.,Illinois,Eastern Ill.,Shane Sims,"Shane Sims, foul personal oneandone;",16-60,player_event,1,69.0,foul_committed,personal
+6636461,1st Half,251,01:09:00,Eastern Ill.,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foulon",16-60,player_event,1,69.0,foul_drawn,
+6636461,2nd Half,10,19:27:00,Eastern Ill.,Illinois,Illinois,Ethan Brown,"Ethan Brown, foulon",18-70,player_event,2,1167.0,foul_drawn,
+6636461,2nd Half,13,19:27:00,Eastern Ill.,Illinois,Eastern Ill.,Jaden Miller,"Jaden Miller, foul personal shooting;1freethrow;",18-70,player_event,2,1167.0,foul_committed,shooting
+6636461,2nd Half,24,17:45:00,Eastern Ill.,Illinois,Eastern Ill.,Shia Francis,"Shia Francis, foul personal shooting;2freethrow;",22-74,player_event,2,1065.0,foul_committed,shooting
+6636461,2nd Half,26,17:45:00,Eastern Ill.,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",22-74,player_event,2,1065.0,foul_drawn,
+6636461,2nd Half,50,15:48:00,Eastern Ill.,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal",22-83,player_event,2,948.0,foul_committed,personal
+6636461,2nd Half,51,15:48:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, foulon",22-83,player_event,2,948.0,foul_drawn,
+6636461,2nd Half,62,14:52:00,Eastern Ill.,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, foul personal shooting;2freethrow;",24-83,player_event,2,892.0,foul_committed,shooting
+6636461,2nd Half,63,14:52:00,Eastern Ill.,Illinois,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foulon",24-83,player_event,2,892.0,foul_drawn,
+6636461,2nd Half,83,13:25:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, foulon",29-83,player_event,2,805.0,foul_drawn,
+6636461,2nd Half,86,13:25:00,Eastern Ill.,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, foul personal shooting;1freethrow;",29-83,player_event,2,805.0,foul_committed,shooting
+6636461,2nd Half,92,12:54:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, foulon",29-86,player_event,2,774.0,foul_drawn,
+6636461,2nd Half,93,12:54:00,Eastern Ill.,Illinois,Illinois,Landon Davis,"Landon Davis, foul personal",29-86,player_event,2,774.0,foul_committed,personal
+6636461,2nd Half,99,12:40:00,Eastern Ill.,Illinois,Eastern Ill.,Jalen Calloway,"Jalen Calloway, foulon",29-86,player_event,2,760.0,foul_drawn,
+6636461,2nd Half,100,12:40:00,Eastern Ill.,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, foul personal shooting;2freethrow;",29-86,player_event,2,760.0,foul_committed,shooting
+6636461,2nd Half,111,11:11:00,Eastern Ill.,Illinois,Eastern Ill.,Shia Francis,"Shia Francis, foul personal",32-86,player_event,2,671.0,foul_committed,personal
+6636461,2nd Half,112,11:11:00,Eastern Ill.,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, foulon",32-86,player_event,2,671.0,foul_drawn,
+6636461,2nd Half,135,08:59:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, foul personal shooting;2freethrow;",32-94,player_event,2,539.0,foul_committed,shooting
+6636461,2nd Half,138,08:59:00,Eastern Ill.,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, foulon",32-94,player_event,2,539.0,foul_drawn,
+6636461,2nd Half,148,08:01:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, foulon",34-98,player_event,2,481.0,foul_drawn,
+6636461,2nd Half,150,08:01:00,Eastern Ill.,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal shooting;2freethrow;",34-98,player_event,2,481.0,foul_committed,shooting
+6636461,2nd Half,202,03:37:00,Eastern Ill.,Illinois,Eastern Ill.,Gavin Welch,"Gavin Welch, foul personal shooting;2freethrow;",47-103,player_event,2,217.0,foul_committed,shooting
+6636461,2nd Half,203,03:37:00,Eastern Ill.,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, foulon",47-103,player_event,2,217.0,foul_drawn,
+6636461,2nd Half,210,03:06:00,Eastern Ill.,Illinois,Eastern Ill.,Gavin Welch,"Gavin Welch, foul personal shooting;2freethrow;",47-105,player_event,2,186.0,foul_committed,shooting
+6636461,2nd Half,211,03:06:00,Eastern Ill.,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, foulon",47-105,player_event,2,186.0,foul_drawn,
+6636461,2nd Half,233,01:06:00,Eastern Ill.,Illinois,Eastern Ill.,Ethan Hillsman,"Ethan Hillsman, foul personal shooting;2freethrow;",49-109,player_event,2,66.0,foul_committed,shooting
+6636461,2nd Half,234,01:06:00,Eastern Ill.,Illinois,Illinois,Landon Davis,"Landon Davis, foulon",49-109,player_event,2,66.0,foul_drawn,

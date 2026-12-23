@@ -1,0 +1,22 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650999,1st Half,19:35,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, turnover lostball",0-0,player_event,3,1,1175.0,turnover,player,lost_ball
+6650999,1st Half,18:30,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover travel",3-5,player_event,11,1,1110.0,turnover,player,travel
+6650999,1st Half,16:32,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover travel",8-10,player_event,27,1,992.0,turnover,player,travel
+6650999,1st Half,14:19,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover lostball",10-17,player_event,55,1,859.0,turnover,player,lost_ball
+6650999,1st Half,13:48,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, turnover travel",10-17,player_event,59,1,828.0,turnover,player,travel
+6650999,1st Half,13:17,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, turnover badpass",10-17,player_event,64,1,797.0,turnover,player,bad_pass
+6650999,1st Half,11:41,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., turnover offensive",12-22,player_event,89,1,701.0,turnover,player,offensive
+6650999,1st Half,08:13,Siena,Seton Hall,Seton Hall,Team,"Team, turnover shotclock team;",23-27,player_event,135,1,493.0,turnover,team,other
+6650999,1st Half,07:11,Siena,Seton Hall,Siena,Andres Amon,"Andres Amon, turnover offensive",23-30,player_event,146,1,431.0,turnover,player,offensive
+6650999,2nd Half,19:48,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., turnover lostball",43-47,player_event,12,2,1188.0,turnover,player,lost_ball
+6650999,2nd Half,16:53,Siena,Seton Hall,Seton Hall,Del Jones,"Del Jones, turnover lostball",52-51,player_event,49,2,1013.0,turnover,player,lost_ball
+6650999,2nd Half,16:03,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover badpass",56-55,player_event,65,2,963.0,turnover,player,bad_pass
+6650999,2nd Half,15:57,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, turnover lostball",56-55,player_event,67,2,957.0,turnover,player,lost_ball
+6650999,2nd Half,14:53,Siena,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, turnover lostball",59-57,player_event,82,2,893.0,turnover,player,lost_ball
+6650999,2nd Half,09:10,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., turnover lostball",73-70,player_event,147,2,550.0,turnover,player,lost_ball
+6650999,2nd Half,08:37,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover badpass",73-71,player_event,156,2,517.0,turnover,player,bad_pass
+6650999,2nd Half,03:47,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, turnover travel",82-78,player_event,237,2,227.0,turnover,player,travel
+6650999,2nd Half,03:16,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, turnover badpass",82-80,player_event,244,2,196.0,turnover,player,bad_pass
+6650999,2nd Half,02:47,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover lostball",82-81,player_event,252,2,167.0,turnover,player,lost_ball
+6650999,2nd Half,02:03,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, turnover lostball",82-83,player_event,259,2,123.0,turnover,player,lost_ball
+6650999,2nd Half,00:38,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover lostball",83-87,player_event,274,2,38.0,turnover,player,lost_ball

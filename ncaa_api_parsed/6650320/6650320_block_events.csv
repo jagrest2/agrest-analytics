@@ -1,0 +1,6 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650320,1st Half,6,19:20,Oakland,Stanford,Stanford,Isaiah Rogers,"Isaiah Rogers, block",0-2,player_event,5,Isaiah Rogers blocks Nassim Mashhour's three point jumpshot,1,1160.0,block
+6650320,1st Half,10,19:01,Oakland,Stanford,Oakland,Warren Marshall IV,"Warren Marshall IV, block",0-2,player_event,10,Warren Marshall IV blocks Nick Townsend's two point jumpshot,1,1141.0,block
+6650320,1st Half,124,08:22,Oakland,Stanford,Stanford,Aziz Olajuwon,"Aziz Olajuwon, block",17-22,player_event,142,Aziz Olajuwon blocks Warren Marshall IV's two point jumpshot,1,502.0,block
+6650320,1st Half,184,03:50,Oakland,Stanford,Oakland,William Kassi,"William Kassi, block",24-31,player_event,204,William Kassi blocks Julius Price's three point jumpshot,1,230.0,block
+6650320,1st Half,218,00:00,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, block",33-38,player_event,240,Nick Townsend blocks Chris Fields Jr.'s two point layup,1,0.0,block

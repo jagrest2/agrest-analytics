@@ -1,0 +1,31 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654394,1st Half,2,19:45,La Verne,UC Riverside,UC Riverside,Easton Reagan,"Easton Reagan, turnover badpass",0-0,player_event,2,Easton Reagan turnover (bad pass),1,1185.0,turnover,player,bad_pass
+6654394,1st Half,11,18:35,La Verne,UC Riverside,La Verne,Isaiah Bennett,"Isaiah Bennett, turnover badpass",3-2,player_event,13,Isaiah Bennett turnover (bad pass),1,1115.0,turnover,player,bad_pass
+6654394,1st Half,23,17:28,La Verne,UC Riverside,La Verne,Julian Daaboul,"Julian Daaboul, turnover badpass",5-6,player_event,25,Julian Daaboul turnover (bad pass),1,1048.0,turnover,player,bad_pass
+6654394,1st Half,128,11:46,La Verne,UC Riverside,La Verne,Higgy Katoa,"Higgy Katoa, turnover traveling",13-25,player_event,134,Higgy Katoa turnover (traveling),1,706.0,turnover,player,travel
+6654394,1st Half,137,10:57,La Verne,UC Riverside,La Verne,Isaiah Bennett,"Isaiah Bennett, turnover badpass",15-26,player_event,143,Isaiah Bennett turnover (bad pass),1,657.0,turnover,player,bad_pass
+6654394,1st Half,141,10:30,La Verne,UC Riverside,La Verne,Isaiah Bennett,"Isaiah Bennett, turnover badpass",15-28,player_event,147,Isaiah Bennett turnover (bad pass),1,630.0,turnover,player,bad_pass
+6654394,1st Half,172,08:50,La Verne,UC Riverside,La Verne,Percy Whittaker,"Percy Whittaker, turnover traveling",15-31,player_event,180,Percy Whittaker turnover (traveling),1,530.0,turnover,player,travel
+6654394,1st Half,175,08:44,La Verne,UC Riverside,UC Riverside,Ben Waller,"Ben Waller, turnover traveling",15-31,player_event,183,Ben Waller turnover (traveling),1,524.0,turnover,player,travel
+6654394,1st Half,201,06:51,La Verne,UC Riverside,La Verne,Isaiah Bennett,"Isaiah Bennett, turnover badpass",15-36,player_event,215,Isaiah Bennett turnover (bad pass),1,411.0,turnover,player,bad_pass
+6654394,1st Half,212,05:34,La Verne,UC Riverside,La Verne,Isaiah Bennett,"Isaiah Bennett, turnover offensive",15-38,player_event,228,Isaiah Bennett turnover (offensive foul),1,334.0,turnover,player,offensive
+6654394,1st Half,215,05:22,La Verne,UC Riverside,UC Riverside,Ben Waller,"Ben Waller, turnover traveling",15-38,player_event,231,Ben Waller turnover (traveling),1,322.0,turnover,player,travel
+6654394,1st Half,225,04:42,La Verne,UC Riverside,La Verne,Higgy Katoa,"Higgy Katoa, turnover badpass",15-40,player_event,243,Higgy Katoa turnover (bad pass),1,282.0,turnover,player,bad_pass
+6654394,1st Half,235,03:54,La Verne,UC Riverside,La Verne,Leopards,"Leopards, turnover shot clock violation",15-42,player_event,254,Leopards turnover (shot clock violation),1,234.0,turnover,player,other
+6654394,1st Half,238,03:06,La Verne,UC Riverside,La Verne,Gavin Ibrahim,"Gavin Ibrahim, turnover out of bounds",15-44,player_event,257,Gavin Ibrahim turnover (out of bounds),1,186.0,turnover,player,other
+6654394,1st Half,256,01:31,La Verne,UC Riverside,La Verne,Gavin Ibrahim,"Gavin Ibrahim, turnover badpass",18-46,player_event,278,Gavin Ibrahim turnover (bad pass),1,91.0,turnover,player,bad_pass
+6654394,2nd Half,95,12:57,La Verne,UC Riverside,La Verne,Higgy Katoa,"Higgy Katoa, turnover badpass",37-76,player_event,90,Higgy Katoa turnover (bad pass),2,777.0,turnover,player,bad_pass
+6654394,2nd Half,103,11:56,La Verne,UC Riverside,La Verne,James Christian,"James Christian, turnover offensive",37-80,player_event,99,James Christian turnover (offensive foul),2,716.0,turnover,player,offensive
+6654394,2nd Half,117,11:05,La Verne,UC Riverside,La Verne,Higgy Katoa,"Higgy Katoa, turnover lostball",37-84,player_event,113,Higgy Katoa turnover (lost ball),2,665.0,turnover,player,lost_ball
+6654394,2nd Half,129,10:35,La Verne,UC Riverside,UC Riverside,Tyus Parrish-Tillman,"Tyus Parrish-Tillman, turnover lostball",37-87,player_event,125,Tyus Parrish-Tillman turnover (lost ball),2,635.0,turnover,player,lost_ball
+6654394,2nd Half,131,10:31,La Verne,UC Riverside,La Verne,Percy Whittaker,"Percy Whittaker, turnover offensive",37-87,player_event,127,Percy Whittaker turnover (offensive foul),2,631.0,turnover,player,offensive
+6654394,2nd Half,140,09:57,La Verne,UC Riverside,UC Riverside,Aidan Rice,"Aidan Rice, turnover badpass",37-90,player_event,137,Aidan Rice turnover (bad pass),2,597.0,turnover,player,bad_pass
+6654394,2nd Half,146,09:30,La Verne,UC Riverside,La Verne,James Christian,"James Christian, turnover badpass",37-90,player_event,145,James Christian turnover (bad pass),2,570.0,turnover,player,bad_pass
+6654394,2nd Half,159,08:21,La Verne,UC Riverside,La Verne,Lucas Arrieta,"Lucas Arrieta, turnover offensive",40-90,player_event,160,Lucas Arrieta turnover (offensive foul),2,501.0,turnover,player,offensive
+6654394,2nd Half,171,07:27,La Verne,UC Riverside,La Verne,Jackson Gray,"Jackson Gray, turnover lostball",40-93,player_event,171,Jackson Gray turnover (lost ball),2,447.0,turnover,player,lost_ball
+6654394,2nd Half,176,07:00,La Verne,UC Riverside,La Verne,Jackson Gray,"Jackson Gray, turnover badpass",40-95,player_event,176,Jackson Gray turnover (bad pass),2,420.0,turnover,player,bad_pass
+6654394,2nd Half,195,05:09,La Verne,UC Riverside,La Verne,James Christian,"James Christian, turnover lostball",40-100,player_event,196,James Christian turnover (lost ball),2,309.0,turnover,player,lost_ball
+6654394,2nd Half,225,03:49,La Verne,UC Riverside,UC Riverside,Amaury McKinney,"Amaury McKinney, turnover badpass",43-105,player_event,226,Amaury McKinney turnover (bad pass),2,229.0,turnover,player,bad_pass
+6654394,2nd Half,227,03:40,La Verne,UC Riverside,La Verne,Higgy Katoa,"Higgy Katoa, turnover lostball",43-105,player_event,228,Higgy Katoa turnover (lost ball),2,220.0,turnover,player,lost_ball
+6654394,2nd Half,245,02:04,La Verne,UC Riverside,La Verne,Jabril Lewis-Muhammad,"Jabril Lewis-Muhammad, turnover badpass",43-108,player_event,250,Jabril Lewis-Muhammad turnover (bad pass),2,124.0,turnover,player,bad_pass
+6654394,2nd Half,276,00:26,La Verne,UC Riverside,UC Riverside,Brayden Harris,"Brayden Harris, turnover badpass",45-110,player_event,284,Brayden Harris turnover (bad pass),2,26.0,turnover,player,bad_pass

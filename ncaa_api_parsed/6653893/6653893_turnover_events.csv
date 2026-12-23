@@ -1,0 +1,18 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653893,1st Half,2,19:38,St. Thomas (MN),Minnesota,St. Thomas (MN),Austin Herro,"Austin Herro, turnover badpass",0-0,player_event,2,Austin Herro turnover (bad pass),1,1178.0,turnover,player,bad_pass
+6653893,1st Half,6,18:28,St. Thomas (MN),Minnesota,Minnesota,Kyan Evans,"Kyan Evans, turnover badpass",3-2,player_event,6,Kyan Evans turnover (bad pass),1,1108.0,turnover,player,bad_pass
+6653893,1st Half,25,16:39,St. Thomas (MN),Minnesota,Minnesota,Jaylen Crocker-Johnson,"Jaylen Crocker-Johnson, turnover badpass",9-7,player_event,25,Jaylen Crocker-Johnson turnover (bad pass),1,999.0,turnover,player,bad_pass
+6653893,1st Half,46,15:02,St. Thomas (MN),Minnesota,Minnesota,Nolan Groves,"Nolan Groves, turnover badpass",9-10,player_event,49,Nolan Groves turnover (bad pass),1,902.0,turnover,player,bad_pass
+6653893,1st Half,51,14:34,St. Thomas (MN),Minnesota,Minnesota,Malick Kordel,"Malick Kordel, turnover offensive",11-10,player_event,53,Malick Kordel turnover (offensive foul),1,874.0,turnover,player,offensive
+6653893,1st Half,54,14:14,St. Thomas (MN),Minnesota,St. Thomas (MN),Julius Wade,"Julius Wade, turnover out of bounds",11-10,player_event,57,Julius Wade turnover (out of bounds),1,854.0,turnover,player,other
+6653893,1st Half,130,09:07,St. Thomas (MN),Minnesota,Minnesota,Bobby Durkin,"Bobby Durkin, turnover out of bounds",16-25,player_event,138,Bobby Durkin turnover (out of bounds),1,547.0,turnover,player,other
+6653893,1st Half,183,05:18,St. Thomas (MN),Minnesota,Minnesota,Golden Gophers,"Golden Gophers, turnover shot clock violation",18-35,player_event,193,Golden Gophers turnover (shot clock violation),1,318.0,turnover,player,other
+6653893,1st Half,194,04:01,St. Thomas (MN),Minnesota,Minnesota,Jaylen Crocker-Johnson,"Jaylen Crocker-Johnson, turnover lostball",18-37,player_event,207,Jaylen Crocker-Johnson turnover (lost ball),1,241.0,turnover,player,lost_ball
+6653893,2nd Half,23,17:55,St. Thomas (MN),Minnesota,Minnesota,Grayson Grove,"Grayson Grove, turnover lostball",30-47,player_event,20,Grayson Grove turnover (lost ball),2,1075.0,turnover,player,lost_ball
+6653893,2nd Half,25,17:49,St. Thomas (MN),Minnesota,St. Thomas (MN),Hayden Tibbits,"Hayden Tibbits, turnover badpass",30-47,player_event,22,Hayden Tibbits turnover (bad pass),2,1069.0,turnover,player,bad_pass
+6653893,2nd Half,72,15:09,St. Thomas (MN),Minnesota,Minnesota,Isaac Asuma,"Isaac Asuma, turnover out of bounds",39-55,player_event,71,Isaac Asuma turnover (out of bounds),2,909.0,turnover,player,other
+6653893,2nd Half,90,13:59,St. Thomas (MN),Minnesota,Minnesota,Isaac Asuma,"Isaac Asuma, turnover badpass",41-55,player_event,89,Isaac Asuma turnover (bad pass),2,839.0,turnover,player,bad_pass
+6653893,2nd Half,108,12:55,St. Thomas (MN),Minnesota,St. Thomas (MN),Jeremy Lorenz,"Jeremy Lorenz, turnover lostball",43-55,player_event,108,Jeremy Lorenz turnover (lost ball),2,775.0,turnover,player,lost_ball
+6653893,2nd Half,155,09:44,St. Thomas (MN),Minnesota,St. Thomas (MN),Jonovan Wilkinson,"Jonovan Wilkinson, turnover badpass",48-60,player_event,157,Jonovan Wilkinson turnover (bad pass),2,584.0,turnover,player,bad_pass
+6653893,2nd Half,198,05:31,St. Thomas (MN),Minnesota,Minnesota,Isaac Asuma,"Isaac Asuma, turnover lostball",57-64,player_event,206,Isaac Asuma turnover (lost ball),2,331.0,turnover,player,lost_ball
+6653893,2nd Half,258,01:48,St. Thomas (MN),Minnesota,St. Thomas (MN),Austin Herro,"Austin Herro, turnover lostball",62-74,player_event,267,Austin Herro turnover (lost ball),2,108.0,turnover,player,lost_ball

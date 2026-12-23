@@ -1,0 +1,13 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654196,1st Half,7,19:26,Radford,San Francisco,San Francisco,Yoav Vitlem,"Yoav Vitlem, steal",0-3,player_event,6,Mathieu Grujicic turnover (lost ball) (Yoav Vitlem steals),1,1166.0,steal
+6654196,1st Half,14,18:02,Radford,San Francisco,San Francisco,Gustav Knudsen,"Gustav Knudsen, steal",0-5,player_event,14,Ja'Corey Robinson turnover (bad pass) (Gustav Knudsen steals),1,1082.0,steal
+6654196,1st Half,124,09:36,Radford,San Francisco,Radford,Warren Keel,"Warren Keel, steal",14-25,player_event,127,Yoav Vitlem turnover (bad pass) (Warren Keel steals),1,576.0,steal
+6654196,1st Half,172,06:31,Radford,San Francisco,San Francisco,Aidan Braccia,"Aidan Braccia, steal",21-31,player_event,174,Zion Walker turnover (lost ball) (Aidan Braccia steals),1,391.0,steal
+6654196,2nd Half,46,15:53,Radford,San Francisco,San Francisco,Ben Oosterbaan,"Ben Oosterbaan, steal",42-43,player_event,43,Ja'Corey Robinson turnover (bad pass) (Ben Oosterbaan steals),2,953.0,steal
+6654196,2nd Half,55,15:08,Radford,San Francisco,San Francisco,Ben Oosterbaan,"Ben Oosterbaan, steal",42-45,player_event,51,Ja'Corey Robinson turnover (bad pass) (Ben Oosterbaan steals),2,908.0,steal
+6654196,2nd Half,100,12:03,Radford,San Francisco,San Francisco,Ben Oosterbaan,"Ben Oosterbaan, steal",47-52,player_event,101,Mathieu Grujicic turnover (lost ball) (Ben Oosterbaan steals),2,723.0,steal
+6654196,2nd Half,140,09:31,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, steal",54-58,player_event,140,Jaylen Hunter-Coleman turnover (lost ball) (Mathieu Grujicic steals),2,571.0,steal
+6654196,2nd Half,164,07:51,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, steal",54-61,player_event,166,Mathieu Grujicic turnover (lost ball) (Ismaila Diagne steals),2,471.0,steal
+6654196,2nd Half,182,06:15,Radford,San Francisco,San Francisco,Dylan Bordon,"Dylan Bordon, steal",56-63,player_event,184,Ja'Corey Robinson turnover (bad pass) (Dylan Bordon steals),2,375.0,steal
+6654196,2nd Half,196,05:31,Radford,San Francisco,San Francisco,Dylan Bordon,"Dylan Bordon, steal",56-65,player_event,199,Mathieu Grujicic turnover (lost ball) (Dylan Bordon steals),2,331.0,steal
+6654196,2nd Half,206,05:03,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, steal",56-65,player_event,211,Frederik Erichsen turnover (lost ball) (Ismaila Diagne steals),2,303.0,steal

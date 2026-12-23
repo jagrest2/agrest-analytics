@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652237,1st Half,73,12:58,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, turnover out of bounds",11-11,player_event,75,Gasper Kocevar turnover (out of bounds),1,778.0,turnover,player,other
+6652237,1st Half,100,11:03,Howard,Alcorn,Alcorn,Team,"Team, turnover offensive",14-13,player_event,102,Team turnover (offensive foul),1,663.0,turnover,team,offensive
+6652237,1st Half,118,10:11,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, turnover out of bounds",16-15,player_event,118,Trey Thomas turnover (out of bounds),1,611.0,turnover,player,other
+6652237,1st Half,123,09:45,Howard,Alcorn,Alcorn,Calvin Sirmans,"Calvin Sirmans, turnover badpass",18-15,player_event,122,Calvin Sirmans turnover (bad pass),1,585.0,turnover,player,bad_pass
+6652237,1st Half,124,09:37,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, turnover lostball",18-15,player_event,123,Cam Gillus turnover (lost ball),1,577.0,turnover,player,lost_ball
+6652237,1st Half,142,08:16,Howard,Alcorn,Alcorn,Bobby Cannon,"Bobby Cannon, turnover out of bounds",20-15,player_event,143,Bobby Cannon turnover (out of bounds),1,496.0,turnover,player,other
+6652237,1st Half,192,03:46,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, turnover lostball",33-26,player_event,191,Gasper Kocevar turnover (lost ball),1,226.0,turnover,player,lost_ball
+6652237,1st Half,193,03:42,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, turnover out of bounds",33-26,player_event,192,Trey Thomas turnover (out of bounds),1,222.0,turnover,player,other
+6652237,1st Half,256,00:04,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, turnover lostball",47-32,player_event,258,Cedric Taylor III turnover (lost ball),1,4.0,turnover,player,lost_ball
+6652237,2nd Half,11,19:52,Howard,Alcorn,Alcorn,Jahseem Felton,"Jahseem Felton, turnover lostball",47-32,player_event,11,Jahseem Felton turnover (lost ball),2,1192.0,turnover,player,lost_ball
+6652237,2nd Half,51,16:56,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, turnover lostball",51-39,player_event,57,Cedric Taylor III turnover (lost ball),2,1016.0,turnover,player,lost_ball
+6652237,2nd Half,53,16:49,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, turnover badpass",51-39,player_event,59,Trey Thomas turnover (bad pass),2,1009.0,turnover,player,bad_pass
+6652237,2nd Half,91,14:05,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, turnover badpass",54-41,player_event,100,Saxby Sunderland turnover (bad pass),2,845.0,turnover,player,bad_pass
+6652237,2nd Half,94,13:28,Howard,Alcorn,Alcorn,Braylhan Thomas,"Braylhan Thomas, turnover offensive",56-41,player_event,103,Braylhan Thomas turnover (offensive foul),2,808.0,turnover,player,offensive
+6652237,2nd Half,104,12:30,Howard,Alcorn,Alcorn,Saxby Sunderland,"Saxby Sunderland, turnover badpass",58-43,player_event,114,Saxby Sunderland turnover (bad pass),2,750.0,turnover,player,bad_pass
+6652237,2nd Half,110,11:44,Howard,Alcorn,Howard,Cam Gillus,"Cam Gillus, turnover lostball",61-46,player_event,120,Cam Gillus turnover (lost ball),2,704.0,turnover,player,lost_ball
+6652237,2nd Half,173,06:39,Howard,Alcorn,Howard,Gasper Kocevar,"Gasper Kocevar, turnover lostball",72-58,player_event,182,Gasper Kocevar turnover (lost ball),2,399.0,turnover,player,lost_ball
+6652237,2nd Half,210,05:23,Howard,Alcorn,Howard,Alex Cotton,"Alex Cotton, turnover badpass",74-62,player_event,217,Alex Cotton turnover (bad pass),2,323.0,turnover,player,bad_pass
+6652237,2nd Half,240,03:29,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, turnover offensive",79-71,player_event,243,Cedric Taylor III turnover (offensive foul),2,209.0,turnover,player,offensive
+6652237,2nd Half,271,00:56,Howard,Alcorn,Howard,Cedric Taylor III,"Cedric Taylor III, turnover badpass",87-80,player_event,276,Cedric Taylor III turnover (bad pass),2,56.0,turnover,player,bad_pass
+6652237,2nd Half,300,00:13,Howard,Alcorn,Alcorn,Trey Thomas,"Trey Thomas, turnover badpass",93-83,player_event,303,Trey Thomas turnover (bad pass),2,13.0,turnover,player,bad_pass

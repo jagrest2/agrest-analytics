@@ -1,0 +1,67 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650807,1st Half,40,14:59,Buffalo,Marshall,Buffalo,Jalen Pitre,"Jalen Pitre, foul personal",8-10,player_event,49,Jalen Pitre personal foul (Luke Rasmussen draws the foul),1,899.0,foul_committed,personal
+6650807,1st Half,41,14:59,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foulon",8-10,player_event,49,Jalen Pitre personal foul (Luke Rasmussen draws the foul),1,899.0,foul_drawn,
+6650807,1st Half,52,14:27,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul personal",8-10,player_event,60,Luke Rasmussen personal foul (JJ Starling draws the foul),1,867.0,foul_committed,personal
+6650807,1st Half,53,14:27,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, foulon",8-10,player_event,60,Luke Rasmussen personal foul (JJ Starling draws the foul),1,867.0,foul_drawn,
+6650807,1st Half,63,13:12,Buffalo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foul personal",10-14,player_event,71,Bryce Slay personal foul (Boluwasefe John draws the foul),1,792.0,foul_committed,personal
+6650807,1st Half,64,13:12,Buffalo,Marshall,Buffalo,Boluwasefe John,"Boluwasefe John, foulon",10-14,player_event,71,Bryce Slay personal foul (Boluwasefe John draws the foul),1,792.0,foul_drawn,
+6650807,1st Half,75,12:58,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul personal",10-14,player_event,83,Luke Rasmussen personal foul (Boluwasefe John draws the foul),1,778.0,foul_committed,personal
+6650807,1st Half,76,12:58,Buffalo,Marshall,Buffalo,Boluwasefe John,"Boluwasefe John, foulon",10-14,player_event,83,Luke Rasmussen personal foul (Boluwasefe John draws the foul),1,778.0,foul_drawn,
+6650807,1st Half,85,12:34,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, foul shooting",10-16,player_event,93,JJ Starling shooting foul (Colt Langdon draws the foul),1,754.0,foul_committed,shooting
+6650807,1st Half,86,12:34,Buffalo,Marshall,Marshall,Colt Langdon,"Colt Langdon, foulon",10-16,player_event,93,JJ Starling shooting foul (Colt Langdon draws the foul),1,754.0,foul_drawn,
+6650807,1st Half,91,12:04,Buffalo,Marshall,Buffalo,Kyle Jones,"Kyle Jones, foul shooting",10-17,player_event,99,Kyle Jones shooting foul (Colt Langdon draws the foul),1,724.0,foul_committed,shooting
+6650807,1st Half,92,12:04,Buffalo,Marshall,Marshall,Colt Langdon,"Colt Langdon, foulon",10-17,player_event,99,Kyle Jones shooting foul (Colt Langdon draws the foul),1,724.0,foul_drawn,
+6650807,1st Half,107,11:22,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, foul shooting",10-20,player_event,114,Khaman Maker shooting foul (Antoine Lorick III draws the foul),1,682.0,foul_committed,shooting
+6650807,1st Half,108,11:22,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foulon",10-20,player_event,114,Khaman Maker shooting foul (Antoine Lorick III draws the foul),1,682.0,foul_drawn,
+6650807,1st Half,121,10:11,Buffalo,Marshall,Marshall,Erich Harding,"Erich Harding, foul shooting",11-23,player_event,128,Erich Harding shooting foul (Antoine Lorick III draws the foul),1,611.0,foul_committed,shooting
+6650807,1st Half,122,10:11,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foulon",11-23,player_event,128,Erich Harding shooting foul (Antoine Lorick III draws the foul),1,611.0,foul_drawn,
+6650807,1st Half,125,09:54,Buffalo,Marshall,Buffalo,Matas Buteliauskas,"Matas Buteliauskas, foul personal",13-23,player_event,131,Matas Buteliauskas personal foul (Noah Otshudi draws the foul),1,594.0,foul_committed,personal
+6650807,1st Half,126,09:54,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foulon",13-23,player_event,131,Matas Buteliauskas personal foul (Noah Otshudi draws the foul),1,594.0,foul_drawn,
+6650807,1st Half,132,09:15,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foul personal",13-25,player_event,138,Antoine Lorick III personal foul (Erich Harding draws the foul),1,555.0,foul_committed,personal
+6650807,1st Half,133,09:15,Buffalo,Marshall,Marshall,Erich Harding,"Erich Harding, foulon",13-25,player_event,138,Antoine Lorick III personal foul (Erich Harding draws the foul),1,555.0,foul_drawn,
+6650807,1st Half,161,06:57,Buffalo,Marshall,Buffalo,Mikkel Tyne,"Mikkel Tyne, foul shooting",13-32,player_event,171,Mikkel Tyne shooting foul (Noah Otshudi draws the foul),1,417.0,foul_committed,shooting
+6650807,1st Half,162,06:57,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foulon",13-32,player_event,171,Mikkel Tyne shooting foul (Noah Otshudi draws the foul),1,417.0,foul_drawn,
+6650807,1st Half,173,06:07,Buffalo,Marshall,Buffalo,Kyle Jones,"Kyle Jones, foul shooting",15-33,player_event,182,Kyle Jones shooting foul (Noah Otshudi draws the foul),1,367.0,foul_committed,shooting
+6650807,1st Half,174,06:07,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foulon",15-33,player_event,182,Kyle Jones shooting foul (Noah Otshudi draws the foul),1,367.0,foul_drawn,
+6650807,1st Half,205,04:01,Buffalo,Marshall,Buffalo,Jalen Pitre,"Jalen Pitre, foul shooting",15-38,player_event,218,Jalen Pitre shooting foul (DeMarco Johnson draws the foul),1,241.0,foul_committed,shooting
+6650807,1st Half,206,04:01,Buffalo,Marshall,Marshall,DeMarco Johnson,"DeMarco Johnson, foulon",15-38,player_event,218,Jalen Pitre shooting foul (DeMarco Johnson draws the foul),1,241.0,foul_drawn,
+6650807,1st Half,213,03:49,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul personal",15-39,player_event,225,Luke Rasmussen personal foul (Kyle Jones draws the foul),1,229.0,foul_committed,personal
+6650807,1st Half,214,03:49,Buffalo,Marshall,Buffalo,Kyle Jones,"Kyle Jones, foulon",15-39,player_event,225,Luke Rasmussen personal foul (Kyle Jones draws the foul),1,229.0,foul_drawn,
+6650807,1st Half,229,02:21,Buffalo,Marshall,Marshall,DeMarco Johnson,"DeMarco Johnson, foul personal",19-41,player_event,242,DeMarco Johnson personal foul (Drew Steffe draws the foul),1,141.0,foul_committed,personal
+6650807,1st Half,230,02:21,Buffalo,Marshall,Buffalo,Drew Steffe,"Drew Steffe, foulon",19-41,player_event,242,DeMarco Johnson personal foul (Drew Steffe draws the foul),1,141.0,foul_drawn,
+6650807,1st Half,239,02:05,Buffalo,Marshall,Buffalo,Kyle Jones,"Kyle Jones, foul shooting",21-41,player_event,251,Kyle Jones shooting foul (Boubacar Djigo draws the foul),1,125.0,foul_committed,shooting
+6650807,1st Half,240,02:05,Buffalo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, foulon",21-41,player_event,251,Kyle Jones shooting foul (Boubacar Djigo draws the foul),1,125.0,foul_drawn,
+6650807,1st Half,258,00:25,Buffalo,Marshall,Marshall,Erich Harding,"Erich Harding, foul shooting",23-45,player_event,271,Erich Harding shooting foul (JJ Starling draws the foul),1,25.0,foul_committed,shooting
+6650807,1st Half,259,00:25,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, foulon",23-45,player_event,271,Erich Harding shooting foul (JJ Starling draws the foul),1,25.0,foul_drawn,
+6650807,2nd Half,10,18:55,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foul shooting",24-47,player_event,12,Antoine Lorick III shooting foul (Noah Otshudi draws the foul),2,1135.0,foul_committed,shooting
+6650807,2nd Half,11,18:55,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foulon",24-47,player_event,12,Antoine Lorick III shooting foul (Noah Otshudi draws the foul),2,1135.0,foul_drawn,
+6650807,2nd Half,14,18:37,Buffalo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foul shooting",24-49,player_event,15,Bryce Slay shooting foul (Dylan Ducommun draws the foul),2,1117.0,foul_committed,shooting
+6650807,2nd Half,15,18:37,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, foulon",24-49,player_event,15,Bryce Slay shooting foul (Dylan Ducommun draws the foul),2,1117.0,foul_drawn,
+6650807,2nd Half,33,16:04,Buffalo,Marshall,Marshall,Colt Langdon,"Colt Langdon, foul personal",31-55,player_event,35,Colt Langdon personal foul (Mikkel Tyne draws the foul),2,964.0,foul_committed,personal
+6650807,2nd Half,34,16:04,Buffalo,Marshall,Buffalo,Mikkel Tyne,"Mikkel Tyne, foulon",31-55,player_event,35,Colt Langdon personal foul (Mikkel Tyne draws the foul),2,964.0,foul_drawn,
+6650807,2nd Half,60,14:08,Buffalo,Marshall,Buffalo,Kyle Jones,"Kyle Jones, foul personal",33-63,player_event,63,Kyle Jones personal foul (Luke Rasmussen draws the foul),2,848.0,foul_committed,personal
+6650807,2nd Half,61,14:08,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foulon",33-63,player_event,63,Kyle Jones personal foul (Luke Rasmussen draws the foul),2,848.0,foul_drawn,
+6650807,2nd Half,70,13:55,Buffalo,Marshall,Buffalo,JJ Frakes,"JJ Frakes, foul shooting",33-63,player_event,72,JJ Frakes shooting foul (Luke Rasmussen draws the foul),2,835.0,foul_committed,shooting
+6650807,2nd Half,71,13:55,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foulon",33-63,player_event,72,JJ Frakes shooting foul (Luke Rasmussen draws the foul),2,835.0,foul_drawn,
+6650807,2nd Half,77,13:46,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul shooting",35-64,player_event,78,Luke Rasmussen shooting foul (Antoine Lorick III draws the foul),2,826.0,foul_committed,shooting
+6650807,2nd Half,78,13:46,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foulon",35-64,player_event,78,Luke Rasmussen shooting foul (Antoine Lorick III draws the foul),2,826.0,foul_drawn,
+6650807,2nd Half,113,11:21,Buffalo,Marshall,Buffalo,Drew Steffe,"Drew Steffe, foul shooting",39-69,player_event,116,Drew Steffe shooting foul (Khaman Maker draws the foul),2,681.0,foul_committed,shooting
+6650807,2nd Half,114,11:21,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, foulon",39-69,player_event,116,Drew Steffe shooting foul (Khaman Maker draws the foul),2,681.0,foul_drawn,
+6650807,2nd Half,121,11:07,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, foul shooting",39-69,player_event,123,Khaman Maker shooting foul (Antoine Lorick III draws the foul),2,667.0,foul_committed,shooting
+6650807,2nd Half,122,11:07,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foulon",39-69,player_event,123,Khaman Maker shooting foul (Antoine Lorick III draws the foul),2,667.0,foul_drawn,
+6650807,2nd Half,141,09:54,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foul personal",40-69,player_event,145,Noah Otshudi personal foul (Antoine Lorick III draws the foul),2,594.0,foul_committed,personal
+6650807,2nd Half,142,09:54,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foulon",40-69,player_event,145,Noah Otshudi personal foul (Antoine Lorick III draws the foul),2,594.0,foul_drawn,
+6650807,2nd Half,148,09:30,Buffalo,Marshall,Buffalo,Kyle Jones,"Kyle Jones, foul personal",42-69,player_event,152,Kyle Jones personal foul (Fazl Oshodi draws the foul),2,570.0,foul_committed,personal
+6650807,2nd Half,149,09:30,Buffalo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, foulon",42-69,player_event,152,Kyle Jones personal foul (Fazl Oshodi draws the foul),2,570.0,foul_drawn,
+6650807,2nd Half,171,07:41,Buffalo,Marshall,Marshall,Erich Harding,"Erich Harding, foul shooting",47-75,player_event,176,Erich Harding shooting foul (Antoine Lorick III draws the foul),2,461.0,foul_committed,shooting
+6650807,2nd Half,172,07:41,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foulon",47-75,player_event,176,Erich Harding shooting foul (Antoine Lorick III draws the foul),2,461.0,foul_drawn,
+6650807,2nd Half,175,07:25,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, foul shooting",50-75,player_event,179,Dylan Ducommun shooting foul (Fazl Oshodi draws the foul),2,445.0,foul_committed,shooting
+6650807,2nd Half,176,07:25,Buffalo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, foulon",50-75,player_event,179,Dylan Ducommun shooting foul (Fazl Oshodi draws the foul),2,445.0,foul_drawn,
+6650807,2nd Half,179,07:09,Buffalo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, foul shooting",50-77,player_event,182,Fazl Oshodi shooting foul (Dylan Ducommun draws the foul),2,429.0,foul_committed,shooting
+6650807,2nd Half,180,07:09,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, foulon",50-77,player_event,182,Fazl Oshodi shooting foul (Dylan Ducommun draws the foul),2,429.0,foul_drawn,
+6650807,2nd Half,198,05:22,Buffalo,Marshall,Buffalo,Drew Steffe,"Drew Steffe, foul personal",51-79,player_event,204,Drew Steffe personal foul (Bryce Slay draws the foul),2,322.0,foul_committed,personal
+6650807,2nd Half,199,05:22,Buffalo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foulon",51-79,player_event,204,Drew Steffe personal foul (Bryce Slay draws the foul),2,322.0,foul_drawn,
+6650807,2nd Half,204,05:10,Buffalo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, foul shooting",51-81,player_event,209,Boubacar Djigo shooting foul (Antoine Lorick III draws the foul),2,310.0,foul_committed,shooting
+6650807,2nd Half,205,05:10,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foulon",51-81,player_event,209,Boubacar Djigo shooting foul (Antoine Lorick III draws the foul),2,310.0,foul_drawn,
+6650807,2nd Half,216,04:24,Buffalo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, foul shooting",56-84,player_event,221,Boubacar Djigo shooting foul (Antoine Lorick III draws the foul),2,264.0,foul_committed,shooting
+6650807,2nd Half,217,04:24,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, foulon",56-84,player_event,221,Boubacar Djigo shooting foul (Antoine Lorick III draws the foul),2,264.0,foul_drawn,

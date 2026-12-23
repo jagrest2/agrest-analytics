@@ -1,0 +1,31 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652853,1st Half,3,19:22,UIW,Oklahoma St.,UIW,Mekhi Connor,"Mekhi Connor, turnover lostball",0-3,player_event,3,Mekhi Connor turnover (lost ball),1,1162.0,turnover,player,lost_ball
+6652853,1st Half,8,18:59,UIW,Oklahoma St.,UIW,Mekhi Connor,"Mekhi Connor, turnover lostball",0-5,player_event,9,Mekhi Connor turnover (lost ball),1,1139.0,turnover,player,lost_ball
+6652853,1st Half,10,18:59,UIW,Oklahoma St.,Oklahoma St.,Kashie Natt,"Kashie Natt, turnover lostball",0-5,player_event,11,Kashie Natt turnover (lost ball),1,1139.0,turnover,player,lost_ball
+6652853,1st Half,15,18:10,UIW,Oklahoma St.,UIW,Mekhi Connor,"Mekhi Connor, turnover traveling",0-5,player_event,17,Mekhi Connor turnover (traveling),1,1090.0,turnover,player,travel
+6652853,1st Half,18,17:42,UIW,Oklahoma St.,UIW,Godswill Erheriene,"Godswill Erheriene, turnover offensive",0-5,player_event,21,Godswill Erheriene turnover (offensive foul),1,1062.0,turnover,player,offensive
+6652853,1st Half,20,17:05,UIW,Oklahoma St.,UIW,Mekhi Connor,"Mekhi Connor, turnover badpass",0-8,player_event,23,Mekhi Connor turnover (bad pass),1,1025.0,turnover,player,bad_pass
+6652853,1st Half,23,16:41,UIW,Oklahoma St.,UIW,Brandon McCreesh,"Brandon McCreesh, turnover lostball",0-10,player_event,26,Brandon McCreesh turnover (lost ball),1,1001.0,turnover,player,lost_ball
+6652853,1st Half,83,12:42,UIW,Oklahoma St.,UIW,Cardinals,"Cardinals, turnover shot clock violation",7-17,player_event,86,Cardinals turnover (shot clock violation),1,762.0,turnover,player,other
+6652853,1st Half,103,10:50,UIW,Oklahoma St.,UIW,Cardinals,"Cardinals, turnover shot clock violation",9-22,player_event,108,Cardinals turnover (shot clock violation),1,650.0,turnover,player,other
+6652853,1st Half,161,06:04,UIW,Oklahoma St.,UIW,Brandon McCreesh,"Brandon McCreesh, turnover badpass",12-36,player_event,172,Brandon McCreesh turnover (bad pass),1,364.0,turnover,player,bad_pass
+6652853,1st Half,206,02:29,UIW,Oklahoma St.,UIW,Brandon McCreesh,"Brandon McCreesh, turnover lostball",17-43,player_event,222,Brandon McCreesh turnover (lost ball),1,149.0,turnover,player,lost_ball
+6652853,1st Half,211,01:45,UIW,Oklahoma St.,UIW,Max Garcia-Plata,"Max Garcia-Plata, turnover lostball",17-43,player_event,228,Max Garcia-Plata turnover (lost ball),1,105.0,turnover,player,lost_ball
+6652853,1st Half,228,00:35,UIW,Oklahoma St.,UIW,DJ Cason,"DJ Cason, turnover badpass",17-49,player_event,244,DJ Cason turnover (bad pass),1,35.0,turnover,player,bad_pass
+6652853,2nd Half,18,19:28,UIW,Oklahoma St.,UIW,Krisnan-Cole Ioane,"Krisnan-Cole Ioane, turnover badpass",17-56,player_event,18,Krisnan-Cole Ioane turnover (bad pass),2,1168.0,turnover,player,bad_pass
+6652853,2nd Half,27,18:36,UIW,Oklahoma St.,UIW,Krisnan-Cole Ioane,"Krisnan-Cole Ioane, turnover badpass",20-56,player_event,28,Krisnan-Cole Ioane turnover (bad pass),2,1116.0,turnover,player,bad_pass
+6652853,2nd Half,49,16:01,UIW,Oklahoma St.,UIW,Godswill Erheriene,"Godswill Erheriene, turnover badpass",25-62,player_event,50,Godswill Erheriene turnover (bad pass),2,961.0,turnover,player,bad_pass
+6652853,2nd Half,74,14:42,UIW,Oklahoma St.,Oklahoma St.,Julius Halaifonua,"Julius Halaifonua, turnover offensive",28-64,player_event,75,Julius Halaifonua turnover (offensive foul),2,882.0,turnover,player,offensive
+6652853,2nd Half,89,13:15,UIW,Oklahoma St.,UIW,David Emetu,"David Emetu, turnover lostball",30-64,player_event,91,David Emetu turnover (lost ball),2,795.0,turnover,player,lost_ball
+6652853,2nd Half,107,11:50,UIW,Oklahoma St.,Oklahoma St.,Latrell Allmond,"Latrell Allmond, turnover offensive",34-69,player_event,108,Latrell Allmond turnover (offensive foul),2,710.0,turnover,player,offensive
+6652853,2nd Half,127,10:35,UIW,Oklahoma St.,UIW,Cardinals,"Cardinals, turnover shot clock violation",34-69,player_event,127,Cardinals turnover (shot clock violation),2,635.0,turnover,player,other
+6652853,2nd Half,134,10:06,UIW,Oklahoma St.,Oklahoma St.,Benjamin Ahmed,"Benjamin Ahmed, turnover offensive",34-69,player_event,135,Benjamin Ahmed turnover (offensive foul),2,606.0,turnover,player,offensive
+6652853,2nd Half,156,08:31,UIW,Oklahoma St.,UIW,Mekhi Connor,"Mekhi Connor, turnover badpass",36-73,player_event,154,Mekhi Connor turnover (bad pass),2,511.0,turnover,player,bad_pass
+6652853,2nd Half,161,08:10,UIW,Oklahoma St.,Oklahoma St.,Benjamin Ahmed,"Benjamin Ahmed, turnover offensive",38-75,player_event,159,Benjamin Ahmed turnover (offensive foul),2,490.0,turnover,player,offensive
+6652853,2nd Half,181,06:50,UIW,Oklahoma St.,Oklahoma St.,Benjamin Ahmed,"Benjamin Ahmed, turnover offensive",42-79,player_event,177,Benjamin Ahmed turnover (offensive foul),2,410.0,turnover,player,offensive
+6652853,2nd Half,207,04:54,UIW,Oklahoma St.,UIW,Mekhi Connor,"Mekhi Connor, turnover lostball",46-83,player_event,203,Mekhi Connor turnover (lost ball),2,294.0,turnover,player,lost_ball
+6652853,2nd Half,209,04:48,UIW,Oklahoma St.,Oklahoma St.,Jacob Walker,"Jacob Walker, turnover lostball",46-83,player_event,205,Jacob Walker turnover (lost ball),2,288.0,turnover,player,lost_ball
+6652853,2nd Half,212,04:30,UIW,Oklahoma St.,Oklahoma St.,Anthony Felesi,"Anthony Felesi, turnover lostball",48-83,player_event,208,Anthony Felesi turnover (lost ball),2,270.0,turnover,player,lost_ball
+6652853,2nd Half,219,04:14,UIW,Oklahoma St.,UIW,DJ Cason,"DJ Cason, turnover badpass",48-83,player_event,215,DJ Cason turnover (bad pass),2,254.0,turnover,player,bad_pass
+6652853,2nd Half,236,02:47,UIW,Oklahoma St.,UIW,Cardinals,"Cardinals, turnover shot clock violation",50-87,player_event,233,Cardinals turnover (shot clock violation),2,167.0,turnover,player,other
+6652853,2nd Half,246,01:43,UIW,Oklahoma St.,Oklahoma St.,Latrell Allmond,"Latrell Allmond, turnover offensive",54-91,player_event,242,Latrell Allmond turnover (offensive foul),2,103.0,turnover,player,offensive

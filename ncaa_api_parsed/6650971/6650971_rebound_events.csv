@@ -1,0 +1,69 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650971,1st Half,7,18:48,Saint Peter's,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, rebound defensive",3-0,player_event,7,Elijah Fisher defensive rebound,1,1128.0,rebound,defensive,player,False
+6650971,1st Half,23,17:54,Saint Peter's,Seton Hall,Saint Peter's,Xavier Thomas,"Xavier Thomas, rebound defensive",5-2,player_event,22,Xavier Thomas defensive rebound,1,1074.0,rebound,defensive,player,False
+6650971,1st Half,27,17:20,Saint Peter's,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, rebound defensive",5-2,player_event,26,Elijah Fisher defensive rebound,1,1040.0,rebound,defensive,player,False
+6650971,1st Half,32,17:10,Saint Peter's,Seton Hall,Saint Peter's,Shaedon Simpson,"Shaedon Simpson, rebound defensive",5-2,player_event,32,Shaedon Simpson defensive rebound,1,1030.0,rebound,defensive,player,False
+6650971,1st Half,34,16:51,Saint Peter's,Seton Hall,Saint Peter's,Jonathan Noudjihidi,"Jonathan Noudjihidi, rebound defensive",5-2,player_event,35,Jonathan Noudjihidi defensive rebound,1,1011.0,rebound,defensive,player,False
+6650971,1st Half,40,16:28,Saint Peter's,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",5-2,player_event,41,Simeon Wilcher defensive rebound,1,988.0,rebound,defensive,player,False
+6650971,1st Half,42,16:18,Saint Peter's,Seton Hall,Saint Peter's,Mason Santiago,"Mason Santiago, rebound defensive",5-2,player_event,44,Mason Santiago defensive rebound,1,978.0,rebound,defensive,player,False
+6650971,1st Half,47,15:29,Saint Peter's,Seton Hall,Saint Peter's,Team,"Team, rebound defensive",8-4,player_event,50,Team defensive rebound,1,929.0,rebound,defensive,team,False
+6650971,1st Half,57,14:08,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",8-8,player_event,61,Team defensive rebound,1,848.0,rebound,defensive,team,False
+6650971,1st Half,69,13:54,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",8-8,player_event,72,Team defensive rebound,1,834.0,rebound,defensive,team,False
+6650971,1st Half,71,13:22,Saint Peter's,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, rebound defensive",8-9,player_event,75,Elijah Fisher defensive rebound,1,802.0,rebound,defensive,player,False
+6650971,1st Half,73,13:03,Saint Peter's,Seton Hall,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",8-9,player_event,78,Jordan Mathews defensive rebound,1,783.0,rebound,defensive,player,False
+6650971,1st Half,75,12:50,Saint Peter's,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, rebound defensive",8-9,player_event,81,Trey Parker defensive rebound,1,770.0,rebound,defensive,player,False
+6650971,1st Half,79,11:50,Saint Peter's,Seton Hall,Saint Peter's,Team,"Team, rebound defensive",8-12,player_event,86,Team defensive rebound,1,710.0,rebound,defensive,team,False
+6650971,1st Half,97,10:50,Saint Peter's,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, rebound defensive",8-15,player_event,105,Devin Williams defensive rebound,1,650.0,rebound,defensive,player,False
+6650971,1st Half,101,10:02,Saint Peter's,Seton Hall,Seton Hall,Mayar Wol,"Mayar Wol, rebound defensive",8-17,player_event,110,Mayar Wol defensive rebound,1,602.0,rebound,defensive,player,False
+6650971,1st Half,103,09:45,Saint Peter's,Seton Hall,Saint Peter's,Ken Walker,"Ken Walker, rebound defensive",8-17,player_event,113,Ken Walker defensive rebound,1,585.0,rebound,defensive,player,False
+6650971,1st Half,105,09:27,Saint Peter's,Seton Hall,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",8-17,player_event,116,Jordan Mathews defensive rebound,1,567.0,rebound,defensive,player,False
+6650971,1st Half,107,09:11,Saint Peter's,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, rebound defensive",8-17,player_event,119,Mihailo Petrovic defensive rebound,1,551.0,rebound,defensive,player,False
+6650971,1st Half,109,09:04,Saint Peter's,Seton Hall,Seton Hall,Mayar Wol,"Mayar Wol, rebound defensive",8-17,player_event,122,Mayar Wol defensive rebound,1,544.0,rebound,defensive,player,False
+6650971,1st Half,132,07:20,Saint Peter's,Seton Hall,Saint Peter's,Team,"Team, rebound defensive",10-19,player_event,144,Team defensive rebound,1,440.0,rebound,defensive,team,False
+6650971,1st Half,152,06:10,Saint Peter's,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, rebound defensive",12-22,player_event,164,Elijah Fisher defensive rebound,1,370.0,rebound,defensive,player,False
+6650971,1st Half,156,05:35,Saint Peter's,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",12-25,player_event,169,Simeon Wilcher defensive rebound,1,335.0,rebound,defensive,player,False
+6650971,1st Half,163,04:47,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",15-25,player_event,175,Team defensive rebound,1,287.0,rebound,defensive,team,False
+6650971,1st Half,169,04:14,Saint Peter's,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",15-27,player_event,182,Simeon Wilcher defensive rebound,1,254.0,rebound,defensive,player,False
+6650971,1st Half,177,03:40,Saint Peter's,Seton Hall,Seton Hall,Del Jones,"Del Jones, rebound defensive",15-29,player_event,190,Del Jones defensive rebound,1,220.0,rebound,defensive,player,False
+6650971,1st Half,184,03:06,Saint Peter's,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, rebound defensive",15-31,player_event,197,Roddie Anderson III defensive rebound,1,186.0,rebound,defensive,player,False
+6650971,1st Half,187,02:08,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",15-31,player_event,201,Team defensive rebound,1,128.0,rebound,defensive,team,False
+6650971,1st Half,191,01:44,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",15-31,player_event,204,Team defensive rebound,1,104.0,rebound,defensive,team,False
+6650971,1st Half,195,01:17,Saint Peter's,Seton Hall,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",15-32,player_event,209,Jordan Mathews defensive rebound,1,77.0,rebound,defensive,player,False
+6650971,1st Half,214,00:44,Saint Peter's,Seton Hall,Seton Hall,Rodney Brown Jr.,"Rodney Brown Jr., rebound defensive",18-36,player_event,227,Rodney Brown Jr. defensive rebound,1,44.0,rebound,defensive,player,False
+6650971,1st Half,222,00:00,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",18-36,player_event,236,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6650971,2nd Half,18,19:24,Saint Peter's,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., rebound defensive",18-39,player_event,19,Terry Copeland Jr. defensive rebound,2,1164.0,rebound,defensive,player,False
+6650971,2nd Half,20,19:09,Saint Peter's,Seton Hall,Saint Peter's,Bryce Eaton,"Bryce Eaton, rebound defensive",18-39,player_event,22,Bryce Eaton defensive rebound,2,1149.0,rebound,defensive,player,False
+6650971,2nd Half,29,18:08,Saint Peter's,Seton Hall,Saint Peter's,Xavier Thomas,"Xavier Thomas, rebound defensive",20-42,player_event,31,Xavier Thomas defensive rebound,2,1088.0,rebound,defensive,player,False
+6650971,2nd Half,32,17:48,Saint Peter's,Seton Hall,Saint Peter's,Bryce Eaton,"Bryce Eaton, rebound defensive",23-42,player_event,35,Bryce Eaton defensive rebound,2,1068.0,rebound,defensive,player,False
+6650971,2nd Half,34,17:39,Saint Peter's,Seton Hall,Seton Hall,Del Jones,"Del Jones, rebound defensive",23-42,player_event,38,Del Jones defensive rebound,2,1059.0,rebound,defensive,player,False
+6650971,2nd Half,38,17:27,Saint Peter's,Seton Hall,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",23-42,player_event,43,Trey Patterson defensive rebound,2,1047.0,rebound,defensive,player,False
+6650971,2nd Half,51,16:35,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",25-44,player_event,55,Team defensive rebound,2,995.0,rebound,defensive,team,False
+6650971,2nd Half,53,16:33,Saint Peter's,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, rebound defensive",25-44,player_event,57,Roddie Anderson III defensive rebound,2,993.0,rebound,defensive,player,False
+6650971,2nd Half,64,15:03,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",27-46,player_event,68,Team defensive rebound,2,903.0,rebound,defensive,team,False
+6650971,2nd Half,71,14:33,Saint Peter's,Seton Hall,Saint Peter's,Mason Santiago,"Mason Santiago, rebound defensive",27-46,player_event,76,Mason Santiago defensive rebound,2,873.0,rebound,defensive,player,False
+6650971,2nd Half,73,14:07,Saint Peter's,Seton Hall,Saint Peter's,Xavier Thomas,"Xavier Thomas, rebound defensive",27-46,player_event,79,Xavier Thomas defensive rebound,2,847.0,rebound,defensive,player,False
+6650971,2nd Half,85,13:42,Saint Peter's,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, rebound defensive",27-46,player_event,91,Devin Williams defensive rebound,2,822.0,rebound,defensive,player,False
+6650971,2nd Half,92,13:12,Saint Peter's,Seton Hall,Saint Peter's,Bourgeois Tshilobo,"Bourgeois Tshilobo, rebound defensive",27-46,player_event,99,Bourgeois Tshilobo defensive rebound,2,792.0,rebound,defensive,player,False
+6650971,2nd Half,97,12:06,Saint Peter's,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, rebound defensive",29-46,player_event,105,Trey Parker defensive rebound,2,726.0,rebound,defensive,player,False
+6650971,2nd Half,105,12:01,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",29-46,player_event,111,Team defensive rebound,2,721.0,rebound,defensive,team,False
+6650971,2nd Half,109,11:38,Saint Peter's,Seton Hall,Saint Peter's,Bourgeois Tshilobo,"Bourgeois Tshilobo, rebound defensive",29-47,player_event,116,Bourgeois Tshilobo defensive rebound,2,698.0,rebound,defensive,player,False
+6650971,2nd Half,118,11:38,Saint Peter's,Seton Hall,Saint Peter's,Team,"Team, rebound defensive",29-47,player_event,124,Team defensive rebound,2,698.0,rebound,defensive,team,False
+6650971,2nd Half,120,11:35,Saint Peter's,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, rebound defensive",29-47,player_event,126,Kareem Thomas defensive rebound,2,695.0,rebound,defensive,player,False
+6650971,2nd Half,126,10:58,Saint Peter's,Seton Hall,Saint Peter's,Bryson Wilson,"Bryson Wilson, rebound defensive",29-47,player_event,133,Bryson Wilson defensive rebound,2,658.0,rebound,defensive,player,False
+6650971,2nd Half,128,10:25,Saint Peter's,Seton Hall,Seton Hall,Mayar Wol,"Mayar Wol, rebound defensive",29-47,player_event,136,Mayar Wol defensive rebound,2,625.0,rebound,defensive,player,False
+6650971,2nd Half,132,10:06,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",29-47,player_event,139,Team defensive rebound,2,606.0,rebound,defensive,team,False
+6650971,2nd Half,154,07:56,Saint Peter's,Seton Hall,Saint Peter's,Team,"Team, rebound defensive",31-54,player_event,159,Team defensive rebound,2,476.0,rebound,defensive,team,False
+6650971,2nd Half,156,07:33,Saint Peter's,Seton Hall,Seton Hall,Mayar Wol,"Mayar Wol, rebound defensive",31-54,player_event,161,Mayar Wol defensive rebound,2,453.0,rebound,defensive,player,False
+6650971,2nd Half,185,04:26,Saint Peter's,Seton Hall,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",34-60,player_event,190,Jordan Mathews defensive rebound,2,266.0,rebound,defensive,player,False
+6650971,2nd Half,189,03:58,Saint Peter's,Seton Hall,Seton Hall,Ilay Dolinski,"Ilay Dolinski, rebound defensive",36-60,player_event,194,Ilay Dolinski defensive rebound,2,238.0,rebound,defensive,player,False
+6650971,2nd Half,196,03:40,Saint Peter's,Seton Hall,Saint Peter's,Xavier Thomas,"Xavier Thomas, rebound defensive",36-62,player_event,199,Xavier Thomas defensive rebound,2,220.0,rebound,defensive,player,False
+6650971,2nd Half,204,02:44,Saint Peter's,Seton Hall,Saint Peter's,Ken Walker,"Ken Walker, rebound defensive",39-62,player_event,208,Ken Walker defensive rebound,2,164.0,rebound,defensive,player,False
+6650971,2nd Half,209,02:37,Saint Peter's,Seton Hall,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",39-62,player_event,212,Trey Patterson defensive rebound,2,157.0,rebound,defensive,player,False
+6650971,2nd Half,212,02:28,Saint Peter's,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, rebound defensive",39-62,player_event,215,Mihailo Petrovic defensive rebound,2,148.0,rebound,defensive,player,False
+6650971,2nd Half,215,02:03,Saint Peter's,Seton Hall,Seton Hall,Theo Airhienbuwa,"Theo Airhienbuwa, rebound defensive",39-62,player_event,219,Theo Airhienbuwa defensive rebound,2,123.0,rebound,defensive,player,False
+6650971,2nd Half,219,02:03,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",39-62,player_event,222,Team defensive rebound,2,123.0,rebound,defensive,team,False
+6650971,2nd Half,227,01:10,Saint Peter's,Seton Hall,Seton Hall,Rodney Brown Jr.,"Rodney Brown Jr., rebound defensive",42-63,player_event,231,Rodney Brown Jr. defensive rebound,2,70.0,rebound,defensive,player,False
+6650971,2nd Half,236,00:38,Saint Peter's,Seton Hall,Seton Hall,Darien Moore Jr.,"Darien Moore Jr., rebound defensive",42-66,player_event,240,Darien Moore Jr. defensive rebound,2,38.0,rebound,defensive,player,False
+6650971,2nd Half,239,00:31,Saint Peter's,Seton Hall,Seton Hall,Team,"Team, rebound defensive",42-66,player_event,244,Team defensive rebound,2,31.0,rebound,defensive,team,False
+6650971,2nd Half,241,00:15,Saint Peter's,Seton Hall,Saint Peter's,Team,"Team, rebound defensive",42-66,player_event,247,Team defensive rebound,2,15.0,rebound,defensive,team,False
+6650971,2nd Half,242,00:00,Saint Peter's,Seton Hall,Seton Hall,Abdulai Fanta Kabba,"Abdulai Fanta Kabba, rebound defensive",42-66,player_event,248,Abdulai Fanta Kabba defensive rebound,2,0.0,rebound,defensive,player,False

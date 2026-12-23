@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6637021,1st Half,20,18:15:00,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, freethrow 1of1   missed",4-2,player_event,1,1095.0,free_throw,1,1,missed,False,False,False
+6637021,1st Half,25,18:02:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, freethrow 1of2   missed",4-2,player_event,1,1082.0,free_throw,1,2,missed,False,False,False
+6637021,1st Half,28,18:02:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, freethrow 2of2   missed",4-2,player_event,1,1082.0,free_throw,2,2,missed,False,False,False
+6637021,1st Half,71,14:39:00,Massachusetts,Troy,Troy,Caden Diggs,"Caden Diggs, freethrow 2of2   made",6-9,player_event,1,879.0,free_throw,2,2,made,False,False,False
+6637021,1st Half,72,14:39:00,Massachusetts,Troy,Troy,Caden Diggs,"Caden Diggs, freethrow 1of2   made",6-8,player_event,1,879.0,free_throw,1,2,made,False,False,False
+6637021,1st Half,128,09:20:00,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, freethrow 1of1   missed",13-18,player_event,1,560.0,free_throw,1,1,missed,False,False,False
+6637021,1st Half,152,08:31:00,Massachusetts,Troy,Massachusetts,Noa Zemljić,"Noa Zemljić, freethrow 1of1 fastbreak;  made",16-20,player_event,1,511.0,free_throw,1,1,made,True,False,False
+6637021,1st Half,199,03:56:00,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, freethrow 1of1   missed",30-27,player_event,1,236.0,free_throw,1,1,missed,False,False,False
+6637021,1st Half,207,03:45:00,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, freethrow 1of1 2ndchance;  missed",32-27,player_event,1,225.0,free_throw,1,1,missed,False,True,False
+6637021,1st Half,222,01:53:00,Massachusetts,Troy,Troy,Caden Diggs,"Caden Diggs, freethrow 1of2 2ndchance;  missed",36-27,player_event,1,113.0,free_throw,1,2,missed,False,True,False
+6637021,1st Half,226,01:53:00,Massachusetts,Troy,Troy,Caden Diggs,"Caden Diggs, freethrow 2of2 2ndchance;  made",36-28,player_event,1,113.0,free_throw,2,2,made,False,True,False
+6637021,1st Half,229,01:05:00,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, freethrow 1of1 fastbreak;  missed",38-28,player_event,1,65.0,free_throw,1,1,missed,True,False,False
+6637021,2nd Half,13,19:35:00,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, freethrow 1of1 2ndchance;  made",41-28,player_event,2,1175.0,free_throw,1,1,made,False,True,False
+6637021,2nd Half,71,14:43:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, freethrow 2of2   made",53-33,player_event,2,883.0,free_throw,2,2,made,False,False,False
+6637021,2nd Half,74,14:43:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, freethrow 1of2   made",53-32,player_event,2,883.0,free_throw,1,2,made,False,False,False
+6637021,2nd Half,127,10:12:00,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, freethrow 1of1 2ndchance;  missed",60-42,player_event,2,612.0,free_throw,1,1,missed,False,True,False
+6637021,2nd Half,136,09:09:00,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, freethrow 1of2   missed",63-45,player_event,2,549.0,free_throw,1,2,missed,False,False,False
+6637021,2nd Half,141,09:09:00,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, freethrow 2of2   made",63-46,player_event,2,549.0,free_throw,2,2,made,False,False,False
+6637021,2nd Half,149,08:36:00,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., freethrow 2of2 fastbreak;  made",65-46,player_event,2,516.0,free_throw,2,2,made,True,False,False
+6637021,2nd Half,152,08:36:00,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., freethrow 1of2 fastbreak;  made",64-46,player_event,2,516.0,free_throw,1,2,made,True,False,False
+6637021,2nd Half,179,06:59:00,Massachusetts,Troy,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, freethrow 2of2 fastbreak;  made",65-50,player_event,2,419.0,free_throw,2,2,made,True,False,False
+6637021,2nd Half,180,06:59:00,Massachusetts,Troy,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, freethrow 1of2 fastbreak;  made",65-49,player_event,2,419.0,free_throw,1,2,made,True,False,False
+6637021,2nd Half,242,00:59:90,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, freethrow 1of1 2ndchance;  missed",67-57,player_event,2,59.9,free_throw,1,1,missed,False,True,False
+6637021,2nd Half,244,00:49:90,Massachusetts,Troy,Troy,Willie Piggott Jr,"Willie Piggott Jr, freethrow 1of2   missed",67-57,player_event,2,49.9,free_throw,1,2,missed,False,False,False
+6637021,2nd Half,246,00:49:90,Massachusetts,Troy,Troy,Willie Piggott Jr,"Willie Piggott Jr, freethrow 2of2   made",67-58,player_event,2,49.9,free_throw,2,2,made,False,False,False
+6637021,2nd Half,253,00:27:60,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, freethrow 1of2   made",68-58,player_event,2,27.6,free_throw,1,2,made,False,False,False
+6637021,2nd Half,255,00:27:60,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, freethrow 2of2   made",69-58,player_event,2,27.6,free_throw,2,2,made,False,False,False
+6637021,2nd Half,261,00:13:50,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, freethrow 2of2 fastbreak;  made",71-58,player_event,2,13.5,free_throw,2,2,made,True,False,False
+6637021,2nd Half,262,00:13:50,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, freethrow 1of2 fastbreak;  made",70-58,player_event,2,13.5,free_throw,1,2,made,True,False,False

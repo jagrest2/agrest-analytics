@@ -1,0 +1,53 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654447,1st Half,23,17:03,New Haven,Syracuse,New Haven,Danny Young,"Danny Young, foul personal",0-3,player_event,30,Danny Young personal foul (Gavin Doty draws the foul),1,1023.0,foul_committed,personal
+6654447,1st Half,24,17:03,New Haven,Syracuse,Syracuse,Gavin Doty,"Gavin Doty, foulon",0-3,player_event,30,Danny Young personal foul (Gavin Doty draws the foul),1,1023.0,foul_drawn,
+6654447,1st Half,28,16:23,New Haven,Syracuse,New Haven,Teshaun Steele,"Teshaun Steele, foul shooting",0-5,player_event,35,Teshaun Steele shooting foul (Sadiq White Jr. draws the foul),1,983.0,foul_committed,shooting
+6654447,1st Half,29,16:23,New Haven,Syracuse,Syracuse,Sadiq White Jr.,"Sadiq White Jr., foulon",0-5,player_event,35,Teshaun Steele shooting foul (Sadiq White Jr. draws the foul),1,983.0,foul_drawn,
+6654447,1st Half,63,12:32,New Haven,Syracuse,New Haven,Andy Ramirez Novas,"Andy Ramirez Novas, foul shooting",0-16,player_event,74,Andy Ramirez Novas shooting foul (Kiyan Anthony draws the foul),1,752.0,foul_committed,shooting
+6654447,1st Half,64,12:32,New Haven,Syracuse,Syracuse,Kiyan Anthony,"Kiyan Anthony, foulon",0-16,player_event,74,Andy Ramirez Novas shooting foul (Kiyan Anthony draws the foul),1,752.0,foul_drawn,
+6654447,1st Half,109,09:09,New Haven,Syracuse,Syracuse,Abdramane Siby,"Abdramane Siby, foul personal",7-24,player_event,123,Abdramane Siby personal foul (Danny Young draws the foul),1,549.0,foul_committed,personal
+6654447,1st Half,110,09:09,New Haven,Syracuse,New Haven,Danny Young,"Danny Young, foulon",7-24,player_event,123,Abdramane Siby personal foul (Danny Young draws the foul),1,549.0,foul_drawn,
+6654447,1st Half,142,05:50,New Haven,Syracuse,Syracuse,Mark Morano,"Mark Morano, foul shooting",12-29,player_event,161,Mark Morano shooting foul (Danny Young draws the foul),1,350.0,foul_committed,shooting
+6654447,1st Half,143,05:50,New Haven,Syracuse,New Haven,Danny Young,"Danny Young, foulon",12-29,player_event,161,Mark Morano shooting foul (Danny Young draws the foul),1,350.0,foul_drawn,
+6654447,1st Half,162,04:07,New Haven,Syracuse,New Haven,Teshaun Steele,"Teshaun Steele, foul personal",15-29,player_event,185,Teshaun Steele personal foul (Abdramane Siby draws the foul),1,247.0,foul_committed,personal
+6654447,1st Half,163,04:07,New Haven,Syracuse,Syracuse,Abdramane Siby,"Abdramane Siby, foulon",15-29,player_event,185,Teshaun Steele personal foul (Abdramane Siby draws the foul),1,247.0,foul_drawn,
+6654447,1st Half,174,03:44,New Haven,Syracuse,New Haven,Teshaun Steele,"Teshaun Steele, foul shooting",15-31,player_event,196,Teshaun Steele shooting foul (Gavin Doty draws the foul),1,224.0,foul_committed,shooting
+6654447,1st Half,175,03:44,New Haven,Syracuse,Syracuse,Gavin Doty,"Gavin Doty, foulon",15-31,player_event,196,Teshaun Steele shooting foul (Gavin Doty draws the foul),1,224.0,foul_drawn,
+6654447,1st Half,190,01:57,New Haven,Syracuse,New Haven,Zoumana Traore,"Zoumana Traore, foul shooting",17-32,player_event,213,Zoumana Traore shooting foul (Sadiq White Jr. draws the foul),1,117.0,foul_committed,shooting
+6654447,1st Half,191,01:57,New Haven,Syracuse,Syracuse,Sadiq White Jr.,"Sadiq White Jr., foulon",17-32,player_event,213,Zoumana Traore shooting foul (Sadiq White Jr. draws the foul),1,117.0,foul_drawn,
+6654447,1st Half,202,01:22,New Haven,Syracuse,New Haven,Danny Young,"Danny Young, foul personal",17-34,player_event,226,Danny Young personal foul (Gavin Doty draws the foul),1,82.0,foul_committed,personal
+6654447,1st Half,203,01:22,New Haven,Syracuse,Syracuse,Gavin Doty,"Gavin Doty, foulon",17-34,player_event,226,Danny Young personal foul (Gavin Doty draws the foul),1,82.0,foul_drawn,
+6654447,1st Half,207,00:44,New Haven,Syracuse,Syracuse,Sadiq White Jr.,"Sadiq White Jr., foul personal",17-39,player_event,230,Sadiq White Jr. personal foul (Bradley Ballinger draws the foul),1,44.0,foul_committed,personal
+6654447,1st Half,208,00:44,New Haven,Syracuse,New Haven,Bradley Ballinger,"Bradley Ballinger, foulon",17-39,player_event,230,Sadiq White Jr. personal foul (Bradley Ballinger draws the foul),1,44.0,foul_drawn,
+6654447,2nd Half,6,18:33,New Haven,Syracuse,New Haven,Tristan Burth,"Tristan Burth, foul shooting",21-41,player_event,6,Tristan Burth shooting foul (Gavin Doty draws the foul),2,1113.0,foul_committed,shooting
+6654447,2nd Half,7,18:33,New Haven,Syracuse,Syracuse,Gavin Doty,"Gavin Doty, foulon",21-41,player_event,6,Tristan Burth shooting foul (Gavin Doty draws the foul),2,1113.0,foul_drawn,
+6654447,2nd Half,8,18:18,New Haven,Syracuse,Syracuse,Garwey Dual,"Garwey Dual, foul personal",21-43,player_event,7,Garwey Dual personal foul (Danny Young draws the foul),2,1098.0,foul_committed,personal
+6654447,2nd Half,9,18:18,New Haven,Syracuse,New Haven,Danny Young,"Danny Young, foulon",21-43,player_event,7,Garwey Dual personal foul (Danny Young draws the foul),2,1098.0,foul_drawn,
+6654447,2nd Half,14,17:55,New Haven,Syracuse,New Haven,Faquir Mosley,"Faquir Mosley, foul shooting",21-43,player_event,13,Faquir Mosley shooting foul (Gavin Doty draws the foul),2,1075.0,foul_committed,shooting
+6654447,2nd Half,15,17:55,New Haven,Syracuse,Syracuse,Gavin Doty,"Gavin Doty, foulon",21-43,player_event,13,Faquir Mosley shooting foul (Gavin Doty draws the foul),2,1075.0,foul_drawn,
+6654447,2nd Half,18,17:28,New Haven,Syracuse,Syracuse,Luke Wilson,"Luke Wilson, foul shooting",21-45,player_event,17,Luke Wilson shooting foul (Teshaun Steele draws the foul),2,1048.0,foul_committed,shooting
+6654447,2nd Half,19,17:28,New Haven,Syracuse,New Haven,Teshaun Steele,"Teshaun Steele, foulon",21-45,player_event,17,Luke Wilson shooting foul (Teshaun Steele draws the foul),2,1048.0,foul_drawn,
+6654447,2nd Half,30,16:37,New Haven,Syracuse,New Haven,Faquir Mosley,"Faquir Mosley, foul personal",22-47,player_event,30,Faquir Mosley personal foul (Gavin Doty draws the foul),2,997.0,foul_committed,personal
+6654447,2nd Half,31,16:37,New Haven,Syracuse,Syracuse,Gavin Doty,"Gavin Doty, foulon",22-47,player_event,30,Faquir Mosley personal foul (Gavin Doty draws the foul),2,997.0,foul_drawn,
+6654447,2nd Half,32,16:27,New Haven,Syracuse,New Haven,Tristan Burth,"Tristan Burth, foul shooting",22-47,player_event,31,Tristan Burth shooting foul (Sadiq White Jr. draws the foul),2,987.0,foul_committed,shooting
+6654447,2nd Half,33,16:27,New Haven,Syracuse,Syracuse,Sadiq White Jr.,"Sadiq White Jr., foulon",22-47,player_event,31,Tristan Burth shooting foul (Sadiq White Jr. draws the foul),2,987.0,foul_drawn,
+6654447,2nd Half,53,14:34,New Haven,Syracuse,New Haven,Tim Walker,"Tim Walker, foul shooting",25-51,player_event,53,Tim Walker shooting foul (Sadiq White Jr. draws the foul),2,874.0,foul_committed,shooting
+6654447,2nd Half,54,14:34,New Haven,Syracuse,Syracuse,Sadiq White Jr.,"Sadiq White Jr., foulon",25-51,player_event,53,Tim Walker shooting foul (Sadiq White Jr. draws the foul),2,874.0,foul_drawn,
+6654447,2nd Half,83,11:50,New Haven,Syracuse,Syracuse,Abdramane Siby,"Abdramane Siby, foul shooting",33-55,player_event,87,Abdramane Siby shooting foul (Teshaun Steele draws the foul),2,710.0,foul_committed,shooting
+6654447,2nd Half,84,11:50,New Haven,Syracuse,New Haven,Teshaun Steele,"Teshaun Steele, foulon",33-55,player_event,87,Abdramane Siby shooting foul (Teshaun Steele draws the foul),2,710.0,foul_drawn,
+6654447,2nd Half,98,10:05,New Haven,Syracuse,New Haven,Tim Walker,"Tim Walker, foul shooting",36-57,player_event,103,Tim Walker shooting foul (Kiyan Anthony draws the foul),2,605.0,foul_committed,shooting
+6654447,2nd Half,99,10:05,New Haven,Syracuse,Syracuse,Kiyan Anthony,"Kiyan Anthony, foulon",36-57,player_event,103,Tim Walker shooting foul (Kiyan Anthony draws the foul),2,605.0,foul_drawn,
+6654447,2nd Half,152,05:18,New Haven,Syracuse,New Haven,Aidan Losiewicz,"Aidan Losiewicz, foul shooting",47-68,player_event,163,Aidan Losiewicz shooting foul (Garwey Dual draws the foul),2,318.0,foul_committed,shooting
+6654447,2nd Half,153,05:18,New Haven,Syracuse,Syracuse,Garwey Dual,"Garwey Dual, foulon",47-68,player_event,163,Aidan Losiewicz shooting foul (Garwey Dual draws the foul),2,318.0,foul_drawn,
+6654447,2nd Half,161,04:34,New Haven,Syracuse,New Haven,Teshaun Steele,"Teshaun Steele, foul shooting",49-68,player_event,171,Teshaun Steele shooting foul (Kiyan Anthony draws the foul),2,274.0,foul_committed,shooting
+6654447,2nd Half,162,04:34,New Haven,Syracuse,Syracuse,Kiyan Anthony,"Kiyan Anthony, foulon",49-68,player_event,171,Teshaun Steele shooting foul (Kiyan Anthony draws the foul),2,274.0,foul_drawn,
+6654447,2nd Half,165,04:14,New Haven,Syracuse,Syracuse,Garwey Dual,"Garwey Dual, foul personal",49-69,player_event,174,Garwey Dual personal foul (Tim Walker draws the foul),2,254.0,foul_committed,personal
+6654447,2nd Half,166,04:14,New Haven,Syracuse,New Haven,Tim Walker,"Tim Walker, foulon",49-69,player_event,174,Garwey Dual personal foul (Tim Walker draws the foul),2,254.0,foul_drawn,
+6654447,2nd Half,176,03:24,New Haven,Syracuse,New Haven,Faquir Mosley,"Faquir Mosley, foul personal",54-69,player_event,184,Faquir Mosley personal foul (Luke Wilson draws the foul),2,204.0,foul_committed,personal
+6654447,2nd Half,177,03:24,New Haven,Syracuse,Syracuse,Luke Wilson,"Luke Wilson, foulon",54-69,player_event,184,Faquir Mosley personal foul (Luke Wilson draws the foul),2,204.0,foul_drawn,
+6654447,2nd Half,191,01:09,New Haven,Syracuse,Syracuse,Luke Wilson,"Luke Wilson, foul personal",56-74,player_event,201,Luke Wilson personal foul (Teshaun Steele draws the foul),2,69.0,foul_committed,personal
+6654447,2nd Half,192,01:09,New Haven,Syracuse,New Haven,Teshaun Steele,"Teshaun Steele, foulon",56-74,player_event,201,Luke Wilson personal foul (Teshaun Steele draws the foul),2,69.0,foul_drawn,
+6654447,2nd Half,195,01:07,New Haven,Syracuse,Syracuse,Ryan Moesch,"Ryan Moesch, foul shooting",56-74,player_event,204,Ryan Moesch shooting foul (Danny Young draws the foul),2,67.0,foul_committed,shooting
+6654447,2nd Half,196,01:07,New Haven,Syracuse,New Haven,Danny Young,"Danny Young, foulon",56-74,player_event,204,Ryan Moesch shooting foul (Danny Young draws the foul),2,67.0,foul_drawn,
+6654447,2nd Half,213,00:35,New Haven,Syracuse,Syracuse,Iker Martinez,"Iker Martinez, foul shooting",58-74,player_event,223,Iker Martinez shooting foul (Jagger Bascombe draws the foul),2,35.0,foul_committed,shooting
+6654447,2nd Half,214,00:35,New Haven,Syracuse,New Haven,Jagger Bascombe,"Jagger Bascombe, foulon",58-74,player_event,223,Iker Martinez shooting foul (Jagger Bascombe draws the foul),2,35.0,foul_drawn,

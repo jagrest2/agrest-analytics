@@ -1,0 +1,18 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650322,1st Half,50,15:19,Oakland,UC Santa Barbara,Oakland,Ryder Bradley,"Ryder Bradley, turnover badpass",11-10,player_event,52,Ryder Bradley turnover (bad pass),1,919.0,turnover,player,bad_pass
+6650322,1st Half,86,12:35,Oakland,UC Santa Barbara,UC Santa Barbara,Viljami Vartiainen,"Viljami Vartiainen, turnover traveling",14-13,player_event,92,Viljami Vartiainen turnover (traveling),1,755.0,turnover,player,travel
+6650322,1st Half,114,10:14,Oakland,UC Santa Barbara,Oakland,RJ Taylor,"RJ Taylor, turnover badpass",17-18,player_event,121,RJ Taylor turnover (bad pass),1,614.0,turnover,player,bad_pass
+6650322,1st Half,116,10:10,Oakland,UC Santa Barbara,UC Santa Barbara,Eric Dibami,"Eric Dibami, turnover lostball",17-18,player_event,123,Eric Dibami turnover (lost ball),1,610.0,turnover,player,lost_ball
+6650322,1st Half,119,09:57,Oakland,UC Santa Barbara,Oakland,Ryder Bradley,"Ryder Bradley, turnover badpass",17-18,player_event,126,Ryder Bradley turnover (bad pass),1,597.0,turnover,player,bad_pass
+6650322,1st Half,124,09:28,Oakland,UC Santa Barbara,UC Santa Barbara,Aidan Mahaney,"Aidan Mahaney, turnover badpass",17-18,player_event,131,Aidan Mahaney turnover (bad pass),1,568.0,turnover,player,bad_pass
+6650322,1st Half,126,09:04,Oakland,UC Santa Barbara,Oakland,William Kassi,"William Kassi, turnover offensive",17-18,player_event,133,William Kassi turnover (offensive foul),1,544.0,turnover,player,offensive
+6650322,1st Half,154,07:39,Oakland,UC Santa Barbara,Oakland,Chris Fields Jr.,"Chris Fields Jr., turnover out of bounds",17-18,player_event,164,Chris Fields Jr. turnover (out of bounds),1,459.0,turnover,player,other
+6650322,1st Half,210,02:57,Oakland,UC Santa Barbara,Oakland,William Kassi,"William Kassi, turnover traveling",25-29,player_event,218,William Kassi turnover (traveling),1,177.0,turnover,player,travel
+6650322,1st Half,221,01:57,Oakland,UC Santa Barbara,UC Santa Barbara,Miro Little,"Miro Little, turnover lostball",25-32,player_event,232,Miro Little turnover (lost ball),1,117.0,turnover,player,lost_ball
+6650322,1st Half,258,00:19,Oakland,UC Santa Barbara,Oakland,Nassim Mashhour,"Nassim Mashhour, turnover offensive",27-36,player_event,269,Nassim Mashhour turnover (offensive foul),1,19.0,turnover,player,offensive
+6650322,2nd Half,15,18:28,Oakland,UC Santa Barbara,UC Santa Barbara,Marvin McGhee IV,"Marvin McGhee IV, turnover badpass",30-41,player_event,14,Marvin McGhee IV turnover (bad pass),2,1108.0,turnover,player,bad_pass
+6650322,2nd Half,23,17:37,Oakland,UC Santa Barbara,Oakland,Chris Fields Jr.,"Chris Fields Jr., turnover badpass",30-44,player_event,23,Chris Fields Jr. turnover (bad pass),2,1057.0,turnover,player,bad_pass
+6650322,2nd Half,62,15:01,Oakland,UC Santa Barbara,UC Santa Barbara,Miro Little,"Miro Little, turnover badpass",37-47,player_event,64,Miro Little turnover (bad pass),2,901.0,turnover,player,bad_pass
+6650322,2nd Half,103,11:20,Oakland,UC Santa Barbara,Oakland,Chris Fields Jr.,"Chris Fields Jr., turnover lostball",43-62,player_event,103,Chris Fields Jr. turnover (lost ball),2,680.0,turnover,player,lost_ball
+6650322,2nd Half,185,05:01,Oakland,UC Santa Barbara,Oakland,Deuce Hamilton,"Deuce Hamilton, turnover badpass",55-77,player_event,186,Deuce Hamilton turnover (bad pass),2,301.0,turnover,player,bad_pass
+6650322,2nd Half,210,03:20,Oakland,UC Santa Barbara,Oakland,Chris Fields Jr.,"Chris Fields Jr., turnover lostball",57-83,player_event,213,Chris Fields Jr. turnover (lost ball),2,200.0,turnover,player,lost_ball

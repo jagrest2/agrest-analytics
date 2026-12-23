@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654767,1st Half,2,19:45,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, foul personal",0-0,player_event,2,Kam Burton personal foul (Ryan Bewley draws the foul),1,1185.0,foul_committed,personal
+6654767,1st Half,3,19:45,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, foulon",0-0,player_event,2,Kam Burton personal foul (Ryan Bewley draws the foul),1,1185.0,foul_drawn,
+6654767,1st Half,8,19:18,LIU,La Salle,LIU,Justin Johnson,"Justin Johnson, foul shooting",0-0,player_event,9,Justin Johnson shooting foul (Noah Collier draws the foul),1,1158.0,foul_committed,shooting
+6654767,1st Half,9,19:18,LIU,La Salle,La Salle,Noah Collier,"Noah Collier, foulon",0-0,player_event,9,Justin Johnson shooting foul (Noah Collier draws the foul),1,1158.0,foul_drawn,
+6654767,1st Half,16,18:47,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, foul personal",0-1,player_event,17,Daquan Davis personal foul (Rob Dockery draws the foul),1,1127.0,foul_committed,personal
+6654767,1st Half,17,18:47,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, foulon",0-1,player_event,17,Daquan Davis personal foul (Rob Dockery draws the foul),1,1127.0,foul_drawn,
+6654767,1st Half,26,18:09,LIU,La Salle,La Salle,Devin Booker,"Devin Booker, foul shooting",3-4,player_event,26,Devin Booker shooting foul (Tyrell Bowles draws the foul),1,1089.0,foul_committed,shooting
+6654767,1st Half,27,18:09,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, foulon",3-4,player_event,26,Devin Booker shooting foul (Tyrell Bowles draws the foul),1,1089.0,foul_drawn,
+6654767,1st Half,50,15:36,LIU,La Salle,La Salle,Noah Collier,"Noah Collier, foul shooting",9-6,player_event,55,Noah Collier shooting foul (Vasean Allette draws the foul),1,936.0,foul_committed,shooting
+6654767,1st Half,51,15:36,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, foulon",9-6,player_event,55,Noah Collier shooting foul (Vasean Allette draws the foul),1,936.0,foul_drawn,
+6654767,1st Half,74,14:14,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, foul personal",16-8,player_event,80,Daquan Davis personal foul (RJ Smith draws the foul),1,854.0,foul_committed,personal
+6654767,1st Half,75,14:14,LIU,La Salle,La Salle,RJ Smith,"RJ Smith, foulon",16-8,player_event,80,Daquan Davis personal foul (RJ Smith draws the foul),1,854.0,foul_drawn,
+6654767,1st Half,88,13:29,LIU,La Salle,LIU,Xinyi Li,"Xinyi Li, foul personal",16-11,player_event,95,Xinyi Li personal foul (Bowyn Beatty draws the foul),1,809.0,foul_committed,personal
+6654767,1st Half,89,13:29,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, foulon",16-11,player_event,95,Xinyi Li personal foul (Bowyn Beatty draws the foul),1,809.0,foul_drawn,
+6654767,1st Half,109,12:04,LIU,La Salle,LIU,Xinyi Li,"Xinyi Li, foul shooting",18-13,player_event,120,Xinyi Li shooting foul (Rob Dockery draws the foul),1,724.0,foul_committed,shooting
+6654767,1st Half,110,12:04,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, foulon",18-13,player_event,120,Xinyi Li shooting foul (Rob Dockery draws the foul),1,724.0,foul_drawn,
+6654767,1st Half,144,10:40,LIU,La Salle,La Salle,Trey Moss,"Trey Moss, foul personal",18-16,player_event,157,Trey Moss personal foul (Ryan Bewley draws the foul),1,640.0,foul_committed,personal
+6654767,1st Half,145,10:40,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, foulon",18-16,player_event,157,Trey Moss personal foul (Ryan Bewley draws the foul),1,640.0,foul_drawn,
+6654767,1st Half,155,10:07,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, foul personal",18-16,player_event,168,Ryan Bewley personal foul (Bowyn Beatty draws the foul),1,607.0,foul_committed,personal
+6654767,1st Half,156,10:07,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, foulon",18-16,player_event,168,Ryan Bewley personal foul (Bowyn Beatty draws the foul),1,607.0,foul_drawn,
+6654767,1st Half,201,06:28,LIU,La Salle,La Salle,Francois Nkoy-Eale,"Francois Nkoy-Eale, foul personal",23-28,player_event,217,Francois Nkoy-Eale personal foul (Daquan Davis draws the foul),1,388.0,foul_committed,personal
+6654767,1st Half,202,06:28,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, foulon",23-28,player_event,217,Francois Nkoy-Eale personal foul (Daquan Davis draws the foul),1,388.0,foul_drawn,
+6654767,1st Half,240,03:13,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, foul personal",27-33,player_event,261,Daquan Davis personal foul (Bowyn Beatty draws the foul),1,193.0,foul_committed,personal
+6654767,1st Half,241,03:13,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, foulon",27-33,player_event,261,Daquan Davis personal foul (Bowyn Beatty draws the foul),1,193.0,foul_drawn,
+6654767,1st Half,250,02:26,LIU,La Salle,LIU,Justin Johnson,"Justin Johnson, foul shooting",29-33,player_event,272,Justin Johnson shooting foul (RJ Smith draws the foul),1,146.0,foul_committed,shooting
+6654767,1st Half,251,02:26,LIU,La Salle,La Salle,RJ Smith,"RJ Smith, foulon",29-33,player_event,272,Justin Johnson shooting foul (RJ Smith draws the foul),1,146.0,foul_drawn,
+6654767,1st Half,260,01:44,LIU,La Salle,LIU,Justin Johnson,"Justin Johnson, foul shooting",31-34,player_event,281,Justin Johnson shooting foul (Bowyn Beatty draws the foul),1,104.0,foul_committed,shooting
+6654767,1st Half,261,01:44,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, foulon",31-34,player_event,281,Justin Johnson shooting foul (Bowyn Beatty draws the foul),1,104.0,foul_drawn,
+6654767,1st Half,273,01:33,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, foul shooting",33-35,player_event,293,Anthony Finkley shooting foul (Xinyi Li draws the foul),1,93.0,foul_committed,shooting
+6654767,1st Half,274,01:33,LIU,La Salle,LIU,Xinyi Li,"Xinyi Li, foulon",33-35,player_event,293,Anthony Finkley shooting foul (Xinyi Li draws the foul),1,93.0,foul_drawn,
+6654767,1st Half,276,00:48,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, foul personal",34-35,player_event,295,Kam Burton personal foul (Xinyi Li draws the foul),1,48.0,foul_committed,personal
+6654767,1st Half,277,00:48,LIU,La Salle,LIU,Xinyi Li,"Xinyi Li, foulon",34-35,player_event,295,Kam Burton personal foul (Xinyi Li draws the foul),1,48.0,foul_drawn,
+6654767,1st Half,287,00:04,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, foul shooting",36-38,player_event,306,Vasean Allette shooting foul (Jaden Johnson draws the foul),1,4.0,foul_committed,shooting
+6654767,1st Half,288,00:04,LIU,La Salle,La Salle,Jaden Johnson,"Jaden Johnson, foulon",36-38,player_event,306,Vasean Allette shooting foul (Jaden Johnson draws the foul),1,4.0,foul_drawn,
+6654767,1st Half,293,00:00,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, foul personal",36-39,player_event,311,Bowyn Beatty personal foul (Vasean Allette draws the foul),1,0.0,foul_committed,personal
+6654767,1st Half,294,00:00,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, foulon",36-39,player_event,311,Bowyn Beatty personal foul (Vasean Allette draws the foul),1,0.0,foul_drawn,
+6654767,2nd Half,19,19:06,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, foul shooting",37-41,player_event,19,Ryan Bewley shooting foul (Anthony Finkley draws the foul),2,1146.0,foul_committed,shooting
+6654767,2nd Half,20,19:06,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, foulon",37-41,player_event,19,Ryan Bewley shooting foul (Anthony Finkley draws the foul),2,1146.0,foul_drawn,
+6654767,2nd Half,23,18:44,LIU,La Salle,LIU,Justin Johnson,"Justin Johnson, foul shooting",37-43,player_event,23,Justin Johnson shooting foul (Noah Collier draws the foul),2,1124.0,foul_committed,shooting
+6654767,2nd Half,24,18:44,LIU,La Salle,La Salle,Noah Collier,"Noah Collier, foulon",37-43,player_event,23,Justin Johnson shooting foul (Noah Collier draws the foul),2,1124.0,foul_drawn,
+6654767,2nd Half,49,15:49,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, foul personal",44-48,player_event,51,Vasean Allette personal foul (Rob Dockery draws the foul),2,949.0,foul_committed,personal
+6654767,2nd Half,50,15:49,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, foulon",44-48,player_event,51,Vasean Allette personal foul (Rob Dockery draws the foul),2,949.0,foul_drawn,
+6654767,2nd Half,62,14:51,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, foul personal",44-51,player_event,64,Vasean Allette personal foul (Rob Dockery draws the foul),2,891.0,foul_committed,personal
+6654767,2nd Half,63,14:51,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, foulon",44-51,player_event,64,Vasean Allette personal foul (Rob Dockery draws the foul),2,891.0,foul_drawn,
+6654767,2nd Half,69,14:27,LIU,La Salle,La Salle,Devin Booker,"Devin Booker, foul shooting",44-51,player_event,71,Devin Booker shooting foul (Daquan Davis draws the foul),2,867.0,foul_committed,shooting
+6654767,2nd Half,70,14:27,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, foulon",44-51,player_event,71,Devin Booker shooting foul (Daquan Davis draws the foul),2,867.0,foul_drawn,
+6654767,2nd Half,99,12:54,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, foul shooting",50-51,player_event,102,Joshua Skinner shooting foul (Anthony Finkley draws the foul),2,774.0,foul_committed,shooting
+6654767,2nd Half,100,12:54,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, foulon",50-51,player_event,102,Joshua Skinner shooting foul (Anthony Finkley draws the foul),2,774.0,foul_drawn,
+6654767,2nd Half,126,10:59,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, foul shooting",56-55,player_event,133,Kam Burton shooting foul (Ryan Bewley draws the foul),2,659.0,foul_committed,shooting
+6654767,2nd Half,127,10:59,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, foulon",56-55,player_event,133,Kam Burton shooting foul (Ryan Bewley draws the foul),2,659.0,foul_drawn,
+6654767,2nd Half,151,08:59,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, foul personal",57-65,player_event,159,Rob Dockery personal foul (Daquan Davis draws the foul),2,539.0,foul_committed,personal
+6654767,2nd Half,152,08:59,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, foulon",57-65,player_event,159,Rob Dockery personal foul (Daquan Davis draws the foul),2,539.0,foul_drawn,
+6654767,2nd Half,154,08:27,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, foul personal",59-65,player_event,161,Tyrell Bowles personal foul (Devin Booker draws the foul),2,507.0,foul_committed,personal
+6654767,2nd Half,155,08:27,LIU,La Salle,La Salle,Devin Booker,"Devin Booker, foulon",59-65,player_event,161,Tyrell Bowles personal foul (Devin Booker draws the foul),2,507.0,foul_drawn,
+6654767,2nd Half,173,06:16,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, foul shooting",61-70,player_event,181,Tyrell Bowles shooting foul (Devin Booker draws the foul),2,376.0,foul_committed,shooting
+6654767,2nd Half,174,06:16,LIU,La Salle,La Salle,Devin Booker,"Devin Booker, foulon",61-70,player_event,181,Tyrell Bowles shooting foul (Devin Booker draws the foul),2,376.0,foul_drawn,
+6654767,2nd Half,201,03:40,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, foul shooting",67-77,player_event,211,Anthony Finkley shooting foul (Daquan Davis draws the foul),2,220.0,foul_committed,shooting
+6654767,2nd Half,202,03:40,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, foulon",67-77,player_event,211,Anthony Finkley shooting foul (Daquan Davis draws the foul),2,220.0,foul_drawn,
+6654767,2nd Half,211,03:16,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, foul personal",69-77,player_event,221,Joshua Skinner personal foul (Kam Burton draws the foul),2,196.0,foul_committed,personal
+6654767,2nd Half,212,03:16,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, foulon",69-77,player_event,221,Joshua Skinner personal foul (Kam Burton draws the foul),2,196.0,foul_drawn,
+6654767,2nd Half,224,01:42,LIU,La Salle,La Salle,Jaden Johnson,"Jaden Johnson, foul personal",73-81,player_event,234,Jaden Johnson personal foul (Vasean Allette draws the foul),2,102.0,foul_committed,personal
+6654767,2nd Half,225,01:42,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, foulon",73-81,player_event,234,Jaden Johnson personal foul (Vasean Allette draws the foul),2,102.0,foul_drawn,
+6654767,2nd Half,231,01:28,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, foul personal",76-81,player_event,241,Joshua Skinner personal foul (Rob Dockery draws the foul),2,88.0,foul_committed,personal
+6654767,2nd Half,232,01:28,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, foulon",76-81,player_event,241,Joshua Skinner personal foul (Rob Dockery draws the foul),2,88.0,foul_drawn,
+6654767,2nd Half,233,01:23,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, foul personal",76-83,player_event,242,Anthony Finkley personal foul (Vasean Allette draws the foul),2,83.0,foul_committed,personal
+6654767,2nd Half,234,01:23,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, foulon",76-83,player_event,242,Anthony Finkley personal foul (Vasean Allette draws the foul),2,83.0,foul_drawn,
+6654767,2nd Half,244,00:36,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, foul personal",80-85,player_event,252,Daquan Davis personal foul (Jaden Johnson draws the foul),2,36.0,foul_committed,personal
+6654767,2nd Half,245,00:36,LIU,La Salle,La Salle,Jaden Johnson,"Jaden Johnson, foulon",80-85,player_event,252,Daquan Davis personal foul (Jaden Johnson draws the foul),2,36.0,foul_drawn,
+6654767,2nd Half,252,00:23,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, foul personal",80-86,player_event,260,Joshua Skinner personal foul (Rob Dockery draws the foul),2,23.0,foul_committed,personal
+6654767,2nd Half,253,00:23,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, foulon",80-86,player_event,260,Joshua Skinner personal foul (Rob Dockery draws the foul),2,23.0,foul_drawn,

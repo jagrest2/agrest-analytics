@@ -1,0 +1,27 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652862,1st Half,4,19:34,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, turnover traveling",0-0,player_event,5,Mason Porter-Brown turnover (traveling),1,1174.0,turnover,player,travel
+6652862,1st Half,5,19:27,LIU,Fla. Atlantic,LIU,Jahki Howard,"Jahki Howard, turnover offensive",0-0,player_event,6,Jahki Howard turnover (offensive foul),1,1167.0,turnover,player,offensive
+6652862,1st Half,12,18:35,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, turnover lostball",0-2,player_event,12,Daquan Davis turnover (lost ball),1,1115.0,turnover,player,lost_ball
+6652862,1st Half,16,18:10,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, turnover lostball",0-2,player_event,15,Kanaan Carlyle turnover (lost ball),1,1090.0,turnover,player,lost_ball
+6652862,1st Half,37,17:11,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, turnover badpass",0-4,player_event,38,Mason Porter-Brown turnover (bad pass),1,1031.0,turnover,player,bad_pass
+6652862,1st Half,58,15:36,LIU,Fla. Atlantic,LIU,Joshua Skinner,"Joshua Skinner, turnover lostball",4-6,player_event,61,Joshua Skinner turnover (lost ball),1,936.0,turnover,player,lost_ball
+6652862,1st Half,60,15:23,LIU,Fla. Atlantic,Fla. Atlantic,Kieran Mullen,"Kieran Mullen, turnover offensive",4-6,player_event,63,Kieran Mullen turnover (offensive foul),1,923.0,turnover,player,offensive
+6652862,1st Half,75,14:23,LIU,Fla. Atlantic,LIU,Vasean Allette,"Vasean Allette, turnover lostball",4-6,player_event,81,Vasean Allette turnover (lost ball),1,863.0,turnover,player,lost_ball
+6652862,1st Half,96,13:11,LIU,Fla. Atlantic,LIU,Deshawn Jean-Charles,"Deshawn Jean-Charles, turnover offensive",6-9,player_event,102,Deshawn Jean-Charles turnover (offensive foul),1,791.0,turnover,player,offensive
+6652862,1st Half,170,08:34,LIU,Fla. Atlantic,LIU,Justin Johnson,"Justin Johnson, turnover offensive",14-22,player_event,175,Justin Johnson turnover (offensive foul),1,514.0,turnover,player,offensive
+6652862,1st Half,193,05:41,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, turnover out of bounds",21-26,player_event,203,Mason Porter-Brown turnover (out of bounds),1,341.0,turnover,player,other
+6652862,1st Half,198,05:28,LIU,Fla. Atlantic,LIU,Vasean Allette,"Vasean Allette, turnover lostball",21-26,player_event,208,Vasean Allette turnover (lost ball),1,328.0,turnover,player,lost_ball
+6652862,1st Half,239,02:58,LIU,Fla. Atlantic,Fla. Atlantic,Josh Harris,"Josh Harris, turnover lostball",24-29,player_event,248,Josh Harris turnover (lost ball),1,178.0,turnover,player,lost_ball
+6652862,1st Half,277,00:52,LIU,Fla. Atlantic,LIU,Vasean Allette,"Vasean Allette, turnover offensive",28-37,player_event,287,Vasean Allette turnover (offensive foul),1,52.0,turnover,player,offensive
+6652862,1st Half,278,00:47,LIU,Fla. Atlantic,Fla. Atlantic,Milhan Charles,"Milhan Charles, turnover badpass",28-37,player_event,288,Milhan Charles turnover (bad pass),1,47.0,turnover,player,bad_pass
+6652862,1st Half,280,00:43,LIU,Fla. Atlantic,LIU,Justin Johnson,"Justin Johnson, turnover badpass",28-37,player_event,290,Justin Johnson turnover (bad pass),1,43.0,turnover,player,bad_pass
+6652862,2nd Half,16,19:01,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, turnover badpass",32-39,player_event,14,Kanaan Carlyle turnover (bad pass),2,1141.0,turnover,player,bad_pass
+6652862,2nd Half,20,18:20,LIU,Fla. Atlantic,Fla. Atlantic,Owls,"Owls, turnover shot clock violation",34-39,player_event,18,Owls turnover (shot clock violation),2,1100.0,turnover,player,other
+6652862,2nd Half,30,17:11,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, turnover badpass",38-39,player_event,29,Daquan Davis turnover (bad pass),2,1031.0,turnover,player,bad_pass
+6652862,2nd Half,82,12:56,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, turnover lostball",44-48,player_event,78,Daquan Davis turnover (lost ball),2,776.0,turnover,player,lost_ball
+6652862,2nd Half,99,11:21,LIU,Fla. Atlantic,Fla. Atlantic,Kieran Mullen,"Kieran Mullen, turnover lostball",49-50,player_event,95,Kieran Mullen turnover (lost ball),2,681.0,turnover,player,lost_ball
+6652862,2nd Half,108,10:56,LIU,Fla. Atlantic,LIU,Kamari Jones,"Kamari Jones, turnover lostball",49-50,player_event,104,Kamari Jones turnover (lost ball),2,656.0,turnover,player,lost_ball
+6652862,2nd Half,114,10:07,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, turnover badpass",49-50,player_event,112,Daquan Davis turnover (bad pass),2,607.0,turnover,player,bad_pass
+6652862,2nd Half,137,07:43,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, turnover lostball",52-58,player_event,136,Daquan Davis turnover (lost ball),2,463.0,turnover,player,lost_ball
+6652862,2nd Half,163,04:33,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, turnover lostball",57-64,player_event,167,Daquan Davis turnover (lost ball),2,273.0,turnover,player,lost_ball
+6652862,2nd Half,179,02:39,LIU,Fla. Atlantic,LIU,Deshawn Jean-Charles,"Deshawn Jean-Charles, turnover badpass",58-70,player_event,184,Deshawn Jean-Charles turnover (bad pass),2,159.0,turnover,player,bad_pass

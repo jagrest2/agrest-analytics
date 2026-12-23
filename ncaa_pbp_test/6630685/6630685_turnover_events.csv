@@ -1,0 +1,32 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6630685,1st Half,8,19:17:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, turnover lostball",0-0,player_event,1,1157.0,turnover,player,lost_ball
+6630685,1st Half,11,19:10:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, turnover offensive",0-0,player_event,1,1150.0,turnover,player,offensive
+6630685,1st Half,25,17:21:00,Notre Dame,Villanova,Villanova,Luigi Suigo,"Luigi Suigo, turnover badpass",5-2,player_event,1,1041.0,turnover,player,bad_pass
+6630685,1st Half,42,15:38:00,Notre Dame,Villanova,Villanova,Darryl Simmons II,"Darryl Simmons II, turnover lostball",8-10,player_event,1,938.0,turnover,player,lost_ball
+6630685,1st Half,66,14:38:00,Notre Dame,Villanova,Villanova,Luigi Suigo,"Luigi Suigo, turnover lostball",13-13,player_event,1,878.0,turnover,player,lost_ball
+6630685,1st Half,72,14:01:00,Notre Dame,Villanova,Villanova,Luigi Suigo,"Luigi Suigo, turnover 3sec",16-13,player_event,1,841.0,turnover,player,other
+6630685,1st Half,74,13:48:00,Notre Dame,Villanova,Notre Dame,Jonathan Sanderson,"Jonathan Sanderson, turnover travel",16-13,player_event,1,828.0,turnover,player,travel
+6630685,1st Half,96,12:03:00,Notre Dame,Villanova,Notre Dame,Tommy Ahneman,"Tommy Ahneman, turnover outofbounds",16-22,player_event,1,723.0,turnover,player,other
+6630685,1st Half,100,11:53:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, turnover badpass",16-22,player_event,1,713.0,turnover,player,bad_pass
+6630685,1st Half,101,11:47:00,Notre Dame,Villanova,Notre Dame,Logan Imes,"Logan Imes, turnover lostball",16-22,player_event,1,707.0,turnover,player,lost_ball
+6630685,1st Half,110,11:45:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, turnover outofbounds",16-22,player_event,1,705.0,turnover,player,other
+6630685,1st Half,115,11:30:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, turnover badpass",16-22,player_event,1,690.0,turnover,player,bad_pass
+6630685,1st Half,122,10:46:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, turnover dribbling",18-25,player_event,1,646.0,turnover,player,dribbling
+6630685,1st Half,157,08:22:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., turnover badpass",20-25,player_event,1,502.0,turnover,player,bad_pass
+6630685,1st Half,179,07:16:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., turnover lostball",22-27,player_event,1,436.0,turnover,player,lost_ball
+6630685,1st Half,180,07:09:00,Notre Dame,Villanova,Notre Dame,Jonathan Sanderson,"Jonathan Sanderson, turnover lostball",22-27,player_event,1,429.0,turnover,player,lost_ball
+6630685,1st Half,182,06:58:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., turnover lostball",22-27,player_event,1,418.0,turnover,player,lost_ball
+6630685,1st Half,188,06:30:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, turnover badpass",24-27,player_event,1,390.0,turnover,player,bad_pass
+6630685,1st Half,215,04:48:00,Notre Dame,Villanova,Notre Dame,Devin Brown,"Devin Brown, turnover lostball",26-31,player_event,1,288.0,turnover,player,lost_ball
+6630685,1st Half,246,03:13:00,Notre Dame,Villanova,Notre Dame,Ethan Roberts,"Ethan Roberts, turnover lostball",27-33,player_event,1,193.0,turnover,player,lost_ball
+6630685,1st Half,248,03:02:00,Notre Dame,Villanova,Villanova,Adam Oumiddoch,"Adam Oumiddoch, turnover badpass",27-33,player_event,1,182.0,turnover,player,bad_pass
+6630685,1st Half,249,02:57:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, turnover lostball",27-33,player_event,1,177.0,turnover,player,lost_ball
+6630685,1st Half,261,02:26:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., turnover lostball",27-33,player_event,1,146.0,turnover,player,lost_ball
+6630685,2nd Half,21,18:35:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, turnover offensive",33-38,player_event,2,1115.0,turnover,player,offensive
+6630685,2nd Half,33,17:03:00,Notre Dame,Villanova,Villanova,Darryl Simmons II,"Darryl Simmons II, turnover lostball",35-44,player_event,2,1023.0,turnover,player,lost_ball
+6630685,2nd Half,112,11:22:00,Notre Dame,Villanova,Villanova,Adam Oumiddoch,"Adam Oumiddoch, turnover lostball",45-54,player_event,2,682.0,turnover,player,lost_ball
+6630685,2nd Half,147,09:12:00,Notre Dame,Villanova,Notre Dame,Team,"Team, turnover shotclock team;",53-60,player_event,2,552.0,turnover,team,other
+6630685,2nd Half,189,07:15:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., turnover lostball",58-62,player_event,2,435.0,turnover,player,lost_ball
+6630685,2nd Half,228,03:18:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, turnover lostball",63-66,player_event,2,198.0,turnover,player,lost_ball
+6630685,2nd Half,240,02:06:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, turnover badpass",65-68,player_event,2,126.0,turnover,player,bad_pass
+6630685,2nd Half,247,01:29:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, turnover lostball",67-68,player_event,2,89.0,turnover,player,lost_ball

@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649420,1st Half,14,17:58,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, turnover badpass",5-6,player_event,13,Nassim Mashhour turnover (bad pass),1,1078.0,turnover,player,bad_pass
+6649420,1st Half,62,13:36,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, turnover badpass",11-13,player_event,65,Elliot Cadeau turnover (bad pass),1,816.0,turnover,player,bad_pass
+6649420,1st Half,81,12:34,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, turnover badpass",14-13,player_event,83,Jalen Reed turnover (bad pass),1,754.0,turnover,player,bad_pass
+6649420,1st Half,105,10:27,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, turnover lostball",18-15,player_event,110,Ryder Bradley turnover (lost ball),1,627.0,turnover,player,lost_ball
+6649420,1st Half,108,09:59,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, turnover badpass",18-17,player_event,113,Nassim Mashhour turnover (bad pass),1,599.0,turnover,player,bad_pass
+6649420,1st Half,178,05:41,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, turnover badpass",22-30,player_event,187,Warren Marshall IV turnover (bad pass),1,341.0,turnover,player,bad_pass
+6649420,1st Half,202,02:35,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, turnover badpass",34-39,player_event,212,Warren Marshall IV turnover (bad pass),1,155.0,turnover,player,bad_pass
+6649420,1st Half,231,00:46,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, turnover badpass",36-43,player_event,241,Nassim Mashhour turnover (bad pass),1,46.0,turnover,player,bad_pass
+6649420,2nd Half,15,19:07,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, turnover badpass",36-47,player_event,16,Elliot Cadeau turnover (bad pass),2,1147.0,turnover,player,bad_pass
+6649420,2nd Half,21,18:41,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, turnover lostball",38-47,player_event,21,Trey McKenney turnover (lost ball),2,1121.0,turnover,player,lost_ball
+6649420,2nd Half,36,18:08,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., turnover offensive",41-49,player_event,35,Chris Fields Jr. turnover (offensive foul),2,1088.0,turnover,player,offensive
+6649420,2nd Half,42,17:36,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, turnover lostball",41-49,player_event,41,Warren Marshall IV turnover (lost ball),2,1056.0,turnover,player,lost_ball
+6649420,2nd Half,48,17:26,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, turnover badpass",41-49,player_event,47,Elliot Cadeau turnover (bad pass),2,1046.0,turnover,player,bad_pass
+6649420,2nd Half,52,17:11,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, turnover badpass",41-49,player_event,52,Elliot Cadeau turnover (bad pass),2,1031.0,turnover,player,bad_pass
+6649420,2nd Half,59,16:40,Oakland,Michigan,Oakland,Hamoudy Mashhour,"Hamoudy Mashhour, turnover badpass",41-49,player_event,60,Hamoudy Mashhour turnover (bad pass),2,1000.0,turnover,player,bad_pass
+6649420,2nd Half,61,16:32,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, turnover lostball",41-49,player_event,62,Trey McKenney turnover (lost ball),2,992.0,turnover,player,lost_ball
+6649420,2nd Half,91,13:52,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, turnover badpass",43-52,player_event,92,Elliot Cadeau turnover (bad pass),2,832.0,turnover,player,bad_pass
+6649420,2nd Half,94,13:42,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, turnover badpass",43-52,player_event,95,Nassim Mashhour turnover (bad pass),2,822.0,turnover,player,bad_pass
+6649420,2nd Half,101,13:18,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, turnover badpass",43-52,player_event,102,Ryder Bradley turnover (bad pass),2,798.0,turnover,player,bad_pass
+6649420,2nd Half,171,09:43,Oakland,Michigan,Oakland,RJ Taylor,"RJ Taylor, turnover traveling",48-62,player_event,178,RJ Taylor turnover (traveling),2,583.0,turnover,player,travel
+6649420,2nd Half,188,08:50,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, turnover badpass",53-62,player_event,195,Trey McKenney turnover (bad pass),2,530.0,turnover,player,bad_pass
+6649420,2nd Half,200,07:54,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, turnover badpass",55-65,player_event,206,Ryder Bradley turnover (bad pass),2,474.0,turnover,player,bad_pass
+6649420,2nd Half,211,07:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., turnover lostball",55-67,player_event,218,Chris Fields Jr. turnover (lost ball),2,420.0,turnover,player,lost_ball
+6649420,2nd Half,242,05:20,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, turnover lostball",58-72,player_event,248,Belal El Shakery turnover (lost ball),2,320.0,turnover,player,lost_ball

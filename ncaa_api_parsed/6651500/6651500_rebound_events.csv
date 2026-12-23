@@ -1,0 +1,80 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651500,1st Half,9,18:58,UCLA,Arizona,UCLA,Xavier Booker,"Xavier Booker, rebound defensive",0-2,player_event,10,Xavier Booker defensive rebound,1,1138.0,rebound,defensive,player,False
+6651500,1st Half,19,18:06,UCLA,Arizona,UCLA,Brandon Williams,"Brandon Williams, rebound defensive",4-4,player_event,19,Brandon Williams defensive rebound,1,1086.0,rebound,defensive,player,False
+6651500,1st Half,21,17:55,UCLA,Arizona,UCLA,Team,"Team, rebound defensive",4-4,player_event,22,Team defensive rebound,1,1075.0,rebound,defensive,team,False
+6651500,1st Half,23,17:40,UCLA,Arizona,UCLA,Jaylen Petty,"Jaylen Petty, rebound defensive",4-4,player_event,25,Jaylen Petty defensive rebound,1,1060.0,rebound,defensive,player,False
+6651500,1st Half,27,17:28,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, rebound defensive",4-4,player_event,30,Motiejus Krivas defensive rebound,1,1048.0,rebound,defensive,player,False
+6651500,1st Half,29,17:16,UCLA,Arizona,UCLA,Trent Perry,"Trent Perry, rebound defensive",4-4,player_event,33,Trent Perry defensive rebound,1,1036.0,rebound,defensive,player,False
+6651500,1st Half,41,16:43,UCLA,Arizona,UCLA,Team,"Team, rebound defensive",7-4,player_event,44,Team defensive rebound,1,1003.0,rebound,defensive,team,False
+6651500,1st Half,47,16:18,UCLA,Arizona,Arizona,Cameron Holmes,"Cameron Holmes, rebound defensive",10-4,player_event,50,Cameron Holmes defensive rebound,1,978.0,rebound,defensive,player,False
+6651500,1st Half,55,15:38,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",10-6,player_event,58,Ivan Kharchenkov defensive rebound,1,938.0,rebound,defensive,player,False
+6651500,1st Half,63,14:53,UCLA,Arizona,UCLA,Team,"Team, rebound defensive",10-6,player_event,66,Team defensive rebound,1,893.0,rebound,defensive,team,False
+6651500,1st Half,67,14:42,UCLA,Arizona,UCLA,Sergej Macura,"Sergej Macura, rebound defensive",10-6,player_event,71,Sergej Macura defensive rebound,1,882.0,rebound,defensive,player,False
+6651500,1st Half,73,14:17,UCLA,Arizona,Arizona,Maksim Brnovic,"Maksim Brnovic, rebound defensive",10-6,player_event,78,Maksim Brnovic defensive rebound,1,857.0,rebound,defensive,player,False
+6651500,1st Half,81,13:46,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",10-8,player_event,86,Ivan Kharchenkov defensive rebound,1,826.0,rebound,defensive,player,False
+6651500,1st Half,85,13:35,UCLA,Arizona,Arizona,Maksim Brnovic,"Maksim Brnovic, rebound defensive",10-8,player_event,89,Maksim Brnovic defensive rebound,1,815.0,rebound,defensive,player,False
+6651500,1st Half,95,13:08,UCLA,Arizona,UCLA,Joe Philon III,"Joe Philon III, rebound defensive",11-11,player_event,98,Joe Philon III defensive rebound,1,788.0,rebound,defensive,player,False
+6651500,1st Half,99,13:08,UCLA,Arizona,UCLA,Team,"Team, rebound defensive",11-11,player_event,101,Team defensive rebound,1,788.0,rebound,defensive,team,False
+6651500,1st Half,101,13:08,UCLA,Arizona,UCLA,Nikola Kusturica,"Nikola Kusturica, rebound defensive",11-11,player_event,103,Nikola Kusturica defensive rebound,1,788.0,rebound,defensive,player,False
+6651500,1st Half,110,12:26,UCLA,Arizona,Arizona,Ugnius Jarusevicius,"Ugnius Jarusevicius, rebound defensive",13-13,player_event,113,Ugnius Jarusevicius defensive rebound,1,746.0,rebound,defensive,player,False
+6651500,1st Half,122,11:55,UCLA,Arizona,UCLA,Eric Dailey Jr.,"Eric Dailey Jr., rebound defensive",15-13,player_event,126,Eric Dailey Jr. defensive rebound,1,715.0,rebound,defensive,player,False
+6651500,1st Half,126,11:24,UCLA,Arizona,UCLA,Joe Philon III,"Joe Philon III, rebound defensive",18-13,player_event,131,Joe Philon III defensive rebound,1,684.0,rebound,defensive,player,False
+6651500,1st Half,135,10:43,UCLA,Arizona,UCLA,Jaylen Petty,"Jaylen Petty, rebound defensive",22-13,player_event,140,Jaylen Petty defensive rebound,1,643.0,rebound,defensive,player,False
+6651500,1st Half,146,10:05,UCLA,Arizona,Arizona,Team,"Team, rebound defensive",27-13,player_event,150,Team defensive rebound,1,605.0,rebound,defensive,team,False
+6651500,1st Half,152,09:37,UCLA,Arizona,Arizona,Team,"Team, rebound defensive",27-14,player_event,157,Team defensive rebound,1,577.0,rebound,defensive,team,False
+6651500,1st Half,165,08:43,UCLA,Arizona,Arizona,Caleb Holt,"Caleb Holt, rebound defensive",27-16,player_event,170,Caleb Holt defensive rebound,1,523.0,rebound,defensive,player,False
+6651500,1st Half,171,08:27,UCLA,Arizona,Arizona,Ugnius Jarusevicius,"Ugnius Jarusevicius, rebound defensive",27-18,player_event,176,Ugnius Jarusevicius defensive rebound,1,507.0,rebound,defensive,player,False
+6651500,1st Half,178,08:03,UCLA,Arizona,Arizona,Team,"Team, rebound defensive",27-21,player_event,183,Team defensive rebound,1,483.0,rebound,defensive,team,False
+6651500,1st Half,180,07:48,UCLA,Arizona,UCLA,Eric Dailey Jr.,"Eric Dailey Jr., rebound defensive",27-21,player_event,186,Eric Dailey Jr. defensive rebound,1,468.0,rebound,defensive,player,False
+6651500,1st Half,182,07:41,UCLA,Arizona,UCLA,Team,"Team, rebound defensive",27-21,player_event,189,Team defensive rebound,1,461.0,rebound,defensive,team,False
+6651500,1st Half,190,06:54,UCLA,Arizona,UCLA,Jaylen Petty,"Jaylen Petty, rebound defensive",29-21,player_event,198,Jaylen Petty defensive rebound,1,414.0,rebound,defensive,player,False
+6651500,1st Half,203,05:31,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, rebound defensive",33-23,player_event,211,Motiejus Krivas defensive rebound,1,331.0,rebound,defensive,player,False
+6651500,1st Half,205,05:20,UCLA,Arizona,UCLA,Eric Dailey Jr.,"Eric Dailey Jr., rebound defensive",33-23,player_event,214,Eric Dailey Jr. defensive rebound,1,320.0,rebound,defensive,player,False
+6651500,1st Half,207,05:13,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, rebound defensive",33-23,player_event,217,Motiejus Krivas defensive rebound,1,313.0,rebound,defensive,player,False
+6651500,1st Half,215,05:07,UCLA,Arizona,UCLA,Eric Dailey Jr.,"Eric Dailey Jr., rebound defensive",33-24,player_event,224,Eric Dailey Jr. defensive rebound,1,307.0,rebound,defensive,player,False
+6651500,1st Half,218,04:12,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",35-24,player_event,228,Ivan Kharchenkov defensive rebound,1,252.0,rebound,defensive,player,False
+6651500,1st Half,222,04:06,UCLA,Arizona,UCLA,Team,"Team, rebound defensive",35-24,player_event,233,Team defensive rebound,1,246.0,rebound,defensive,team,False
+6651500,1st Half,224,03:45,UCLA,Arizona,Arizona,Derek Dixon,"Derek Dixon, rebound defensive",35-24,player_event,236,Derek Dixon defensive rebound,1,225.0,rebound,defensive,player,False
+6651500,1st Half,226,03:31,UCLA,Arizona,UCLA,Jaylen Petty,"Jaylen Petty, rebound defensive",35-24,player_event,239,Jaylen Petty defensive rebound,1,211.0,rebound,defensive,player,False
+6651500,1st Half,242,02:13,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",37-28,player_event,254,Ivan Kharchenkov defensive rebound,1,133.0,rebound,defensive,player,False
+6651500,1st Half,248,01:39,UCLA,Arizona,UCLA,Joe Philon III,"Joe Philon III, rebound defensive",37-28,player_event,261,Joe Philon III defensive rebound,1,99.0,rebound,defensive,player,False
+6651500,1st Half,251,01:21,UCLA,Arizona,UCLA,Nikola Kusturica,"Nikola Kusturica, rebound defensive",39-28,player_event,265,Nikola Kusturica defensive rebound,1,81.0,rebound,defensive,player,False
+6651500,1st Half,253,00:58,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",39-28,player_event,268,Ivan Kharchenkov defensive rebound,1,58.0,rebound,defensive,player,False
+6651500,1st Half,262,00:32,UCLA,Arizona,Arizona,Team,"Team, rebound defensive",41-28,player_event,276,Team defensive rebound,1,32.0,rebound,defensive,team,False
+6651500,1st Half,267,00:00,UCLA,Arizona,Arizona,Team,"Team, rebound defensive",43-29,player_event,282,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6651500,2nd Half,11,19:26,UCLA,Arizona,Arizona,Team,"Team, rebound defensive",43-29,player_event,12,Team defensive rebound,2,1166.0,rebound,defensive,team,False
+6651500,2nd Half,18,18:15,UCLA,Arizona,Arizona,Caleb Holt,"Caleb Holt, rebound defensive",45-31,player_event,20,Caleb Holt defensive rebound,2,1095.0,rebound,defensive,player,False
+6651500,2nd Half,29,17:25,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, rebound defensive",48-33,player_event,30,Motiejus Krivas defensive rebound,2,1045.0,rebound,defensive,player,False
+6651500,2nd Half,39,16:52,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",48-35,player_event,39,Ivan Kharchenkov defensive rebound,2,1012.0,rebound,defensive,player,False
+6651500,2nd Half,47,16:19,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, rebound defensive",48-38,player_event,47,Motiejus Krivas defensive rebound,2,979.0,rebound,defensive,player,False
+6651500,2nd Half,50,15:41,UCLA,Arizona,UCLA,Eric Dailey Jr.,"Eric Dailey Jr., rebound defensive",48-40,player_event,51,Eric Dailey Jr. defensive rebound,2,941.0,rebound,defensive,player,False
+6651500,2nd Half,57,15:16,UCLA,Arizona,UCLA,Brandon Williams,"Brandon Williams, rebound defensive",51-40,player_event,58,Brandon Williams defensive rebound,2,916.0,rebound,defensive,player,False
+6651500,2nd Half,59,14:45,UCLA,Arizona,Arizona,Derek Dixon,"Derek Dixon, rebound defensive",51-40,player_event,61,Derek Dixon defensive rebound,2,885.0,rebound,defensive,player,False
+6651500,2nd Half,67,14:23,UCLA,Arizona,UCLA,Trent Perry,"Trent Perry, rebound defensive",51-42,player_event,68,Trent Perry defensive rebound,2,863.0,rebound,defensive,player,False
+6651500,2nd Half,75,12:56,UCLA,Arizona,Arizona,JJ Mandaquit,"JJ Mandaquit, rebound defensive",55-48,player_event,77,JJ Mandaquit defensive rebound,2,776.0,rebound,defensive,player,False
+6651500,2nd Half,77,12:38,UCLA,Arizona,Arizona,Team,"Team, rebound defensive",55-48,player_event,80,Team defensive rebound,2,758.0,rebound,defensive,team,False
+6651500,2nd Half,81,12:32,UCLA,Arizona,UCLA,Jaylen Petty,"Jaylen Petty, rebound defensive",55-48,player_event,85,Jaylen Petty defensive rebound,2,752.0,rebound,defensive,player,False
+6651500,2nd Half,86,12:17,UCLA,Arizona,UCLA,Nikola Kusturica,"Nikola Kusturica, rebound defensive",55-48,player_event,91,Nikola Kusturica defensive rebound,2,737.0,rebound,defensive,player,False
+6651500,2nd Half,90,12:00,UCLA,Arizona,UCLA,Team,"Team, rebound defensive",57-48,player_event,95,Team defensive rebound,2,720.0,rebound,defensive,team,False
+6651500,2nd Half,101,11:34,UCLA,Arizona,UCLA,Sergej Macura,"Sergej Macura, rebound defensive",57-48,player_event,105,Sergej Macura defensive rebound,2,694.0,rebound,defensive,player,False
+6651500,2nd Half,107,11:06,UCLA,Arizona,UCLA,Joe Philon III,"Joe Philon III, rebound defensive",59-48,player_event,109,Joe Philon III defensive rebound,2,666.0,rebound,defensive,player,False
+6651500,2nd Half,116,09:48,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, rebound defensive",59-50,player_event,119,Motiejus Krivas defensive rebound,2,588.0,rebound,defensive,player,False
+6651500,2nd Half,118,09:40,UCLA,Arizona,UCLA,Nikola Kusturica,"Nikola Kusturica, rebound defensive",59-50,player_event,122,Nikola Kusturica defensive rebound,2,580.0,rebound,defensive,player,False
+6651500,2nd Half,128,08:36,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",62-53,player_event,133,Ivan Kharchenkov defensive rebound,2,516.0,rebound,defensive,player,False
+6651500,2nd Half,136,08:14,UCLA,Arizona,Arizona,Derek Dixon,"Derek Dixon, rebound defensive",62-56,player_event,142,Derek Dixon defensive rebound,2,494.0,rebound,defensive,player,False
+6651500,2nd Half,138,07:48,UCLA,Arizona,UCLA,Jaylen Petty,"Jaylen Petty, rebound defensive",62-56,player_event,145,Jaylen Petty defensive rebound,2,468.0,rebound,defensive,player,False
+6651500,2nd Half,149,06:16,UCLA,Arizona,Arizona,Caleb Holt,"Caleb Holt, rebound defensive",67-60,player_event,156,Caleb Holt defensive rebound,2,376.0,rebound,defensive,player,False
+6651500,2nd Half,151,06:04,UCLA,Arizona,UCLA,Eric Dailey Jr.,"Eric Dailey Jr., rebound defensive",67-60,player_event,159,Eric Dailey Jr. defensive rebound,2,364.0,rebound,defensive,player,False
+6651500,2nd Half,157,05:37,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",68-60,player_event,164,Ivan Kharchenkov defensive rebound,2,337.0,rebound,defensive,player,False
+6651500,2nd Half,159,05:28,UCLA,Arizona,UCLA,Xavier Booker,"Xavier Booker, rebound defensive",68-60,player_event,167,Xavier Booker defensive rebound,2,328.0,rebound,defensive,player,False
+6651500,2nd Half,169,04:20,UCLA,Arizona,Arizona,Caleb Holt,"Caleb Holt, rebound defensive",71-62,player_event,178,Caleb Holt defensive rebound,2,260.0,rebound,defensive,player,False
+6651500,2nd Half,173,04:15,UCLA,Arizona,Arizona,Team,"Team, rebound defensive",71-62,player_event,181,Team defensive rebound,2,255.0,rebound,defensive,team,False
+6651500,2nd Half,177,04:02,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, rebound defensive",71-63,player_event,186,Ivan Kharchenkov defensive rebound,2,242.0,rebound,defensive,player,False
+6651500,2nd Half,183,03:57,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, rebound defensive",71-65,player_event,191,Motiejus Krivas defensive rebound,2,237.0,rebound,defensive,player,False
+6651500,2nd Half,193,02:35,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, rebound defensive",74-70,player_event,201,Motiejus Krivas defensive rebound,2,155.0,rebound,defensive,player,False
+6651500,2nd Half,195,02:30,UCLA,Arizona,UCLA,Trent Perry,"Trent Perry, rebound defensive",74-70,player_event,204,Trent Perry defensive rebound,2,150.0,rebound,defensive,player,False
+6651500,2nd Half,197,02:05,UCLA,Arizona,Arizona,Derek Dixon,"Derek Dixon, rebound defensive",74-70,player_event,207,Derek Dixon defensive rebound,2,125.0,rebound,defensive,player,False
+6651500,2nd Half,199,01:48,UCLA,Arizona,Arizona,Caleb Holt,"Caleb Holt, rebound defensive",74-70,player_event,210,Caleb Holt defensive rebound,2,108.0,rebound,defensive,player,False
+6651500,2nd Half,201,01:41,UCLA,Arizona,UCLA,Xavier Booker,"Xavier Booker, rebound defensive",74-70,player_event,213,Xavier Booker defensive rebound,2,101.0,rebound,defensive,player,False
+6651500,2nd Half,203,01:33,UCLA,Arizona,UCLA,Eric Dailey Jr.,"Eric Dailey Jr., rebound defensive",74-70,player_event,216,Eric Dailey Jr. defensive rebound,2,93.0,rebound,defensive,player,False
+6651500,2nd Half,238,00:21,UCLA,Arizona,UCLA,Azavier Robinson,"Azavier Robinson, rebound defensive",82-75,player_event,249,Azavier Robinson defensive rebound,2,21.0,rebound,defensive,player,False

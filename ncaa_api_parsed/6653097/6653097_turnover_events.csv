@@ -1,0 +1,17 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653097,1st Half,6,19:17,Holy Cross,Villanova,Villanova,Devin Royal,"Devin Royal, turnover lostball",0-0,player_event,8,Devin Royal turnover (lost ball),1,1157.0,turnover,player,lost_ball
+6653097,1st Half,21,17:26,Holy Cross,Villanova,Holy Cross,Tristen Wilson,"Tristen Wilson, turnover out of bounds",3-4,player_event,27,Tristen Wilson turnover (out of bounds),1,1046.0,turnover,player,other
+6653097,1st Half,29,16:08,Holy Cross,Villanova,Holy Cross,Aidan Richard,"Aidan Richard, turnover lostball",6-7,player_event,35,Aidan Richard turnover (lost ball),1,968.0,turnover,player,lost_ball
+6653097,1st Half,33,15:34,Holy Cross,Villanova,Holy Cross,Tristen Wilson,"Tristen Wilson, turnover badpass",6-9,player_event,39,Tristen Wilson turnover (bad pass),1,934.0,turnover,player,bad_pass
+6653097,1st Half,119,09:35,Holy Cross,Villanova,Holy Cross,Crusaders,"Crusaders, turnover shot clock violation",11-26,player_event,132,Crusaders turnover (shot clock violation),1,575.0,turnover,player,other
+6653097,1st Half,122,09:22,Holy Cross,Villanova,Villanova,Luigi Suigo,"Luigi Suigo, turnover lostball",11-26,player_event,135,Luigi Suigo turnover (lost ball),1,562.0,turnover,player,lost_ball
+6653097,1st Half,150,08:09,Holy Cross,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, turnover lostball",15-29,player_event,165,Elijah Crawford turnover (lost ball),1,489.0,turnover,player,lost_ball
+6653097,1st Half,177,06:21,Holy Cross,Villanova,Holy Cross,Crusaders,"Crusaders, turnover shot clock violation",17-31,player_event,194,Crusaders turnover (shot clock violation),1,381.0,turnover,player,other
+6653097,1st Half,203,04:44,Holy Cross,Villanova,Holy Cross,John St. Germain III,"John St. Germain III, turnover lostball",19-35,player_event,219,John St. Germain III turnover (lost ball),1,284.0,turnover,player,lost_ball
+6653097,2nd Half,42,16:01,Holy Cross,Villanova,Holy Cross,Aidan Richard,"Aidan Richard, turnover badpass",33-50,player_event,44,Aidan Richard turnover (bad pass),2,961.0,turnover,player,bad_pass
+6653097,2nd Half,136,09:46,Holy Cross,Villanova,Villanova,Luigi Suigo,"Luigi Suigo, turnover lostball",43-70,player_event,143,Luigi Suigo turnover (lost ball),2,586.0,turnover,player,lost_ball
+6653097,2nd Half,148,09:06,Holy Cross,Villanova,Holy Cross,Tristen Wilson,"Tristen Wilson, turnover lostball",45-73,player_event,153,Tristen Wilson turnover (lost ball),2,546.0,turnover,player,lost_ball
+6653097,2nd Half,172,08:11,Holy Cross,Villanova,Holy Cross,John St. Germain III,"John St. Germain III, turnover badpass",45-77,player_event,178,John St. Germain III turnover (bad pass),2,491.0,turnover,player,bad_pass
+6653097,2nd Half,176,07:36,Holy Cross,Villanova,Holy Cross,Chuck Hare,"Chuck Hare, turnover lostball",45-79,player_event,182,Chuck Hare turnover (lost ball),2,456.0,turnover,player,lost_ball
+6653097,2nd Half,228,04:03,Holy Cross,Villanova,Holy Cross,Chuck Hare,"Chuck Hare, turnover badpass",52-85,player_event,238,Chuck Hare turnover (bad pass),2,243.0,turnover,player,bad_pass
+6653097,2nd Half,247,02:32,Holy Cross,Villanova,Villanova,Nico Onyekwere,"Nico Onyekwere, turnover badpass",56-87,player_event,259,Nico Onyekwere turnover (bad pass),2,152.0,turnover,player,bad_pass

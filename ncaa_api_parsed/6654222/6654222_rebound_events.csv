@@ -1,0 +1,86 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654222,1st Half,3,19:45,Bob Jones,Furman,Furman,Charles Johnston,"Charles Johnston, rebound defensive",0-0,player_event,4,Charles Johnston defensive rebound,1,1185.0,rebound,defensive,player,False
+6654222,1st Half,9,19:06,Bob Jones,Furman,Furman,Tom House,"Tom House, rebound defensive",0-3,player_event,9,Tom House defensive rebound,1,1146.0,rebound,defensive,player,False
+6654222,1st Half,12,18:56,Bob Jones,Furman,Furman,Abijah Franklin,"Abijah Franklin, rebound defensive",0-3,player_event,13,Abijah Franklin defensive rebound,1,1136.0,rebound,defensive,player,False
+6654222,1st Half,14,18:54,Bob Jones,Furman,Bob Jones,Trevor Gearhart,"Trevor Gearhart, rebound defensive",0-3,player_event,16,Trevor Gearhart defensive rebound,1,1134.0,rebound,defensive,player,False
+6654222,1st Half,18,17:56,Bob Jones,Furman,Furman,Luka Toews,"Luka Toews, rebound defensive",0-5,player_event,20,Luka Toews defensive rebound,1,1076.0,rebound,defensive,player,False
+6654222,1st Half,21,17:46,Bob Jones,Furman,Furman,Tom House,"Tom House, rebound defensive",0-5,player_event,24,Tom House defensive rebound,1,1066.0,rebound,defensive,player,False
+6654222,1st Half,31,16:49,Bob Jones,Furman,Bob Jones,Trevor Gearhart,"Trevor Gearhart, rebound defensive",3-9,player_event,34,Trevor Gearhart defensive rebound,1,1009.0,rebound,defensive,player,False
+6654222,1st Half,35,16:21,Bob Jones,Furman,Furman,Luka Toews,"Luka Toews, rebound defensive",3-9,player_event,38,Luka Toews defensive rebound,1,981.0,rebound,defensive,player,False
+6654222,1st Half,55,15:32,Bob Jones,Furman,Furman,Jordan Butler,"Jordan Butler, rebound defensive",5-11,player_event,57,Jordan Butler defensive rebound,1,932.0,rebound,defensive,player,False
+6654222,1st Half,59,14:59,Bob Jones,Furman,Furman,Team,"Team, rebound defensive",5-13,player_event,61,Team defensive rebound,1,899.0,rebound,defensive,team,False
+6654222,1st Half,66,14:18,Bob Jones,Furman,Furman,Jordan Butler,"Jordan Butler, rebound defensive",5-15,player_event,68,Jordan Butler defensive rebound,1,858.0,rebound,defensive,player,False
+6654222,1st Half,75,14:03,Bob Jones,Furman,Bob Jones,Nick Cooreman,"Nick Cooreman, rebound defensive",5-15,player_event,77,Nick Cooreman defensive rebound,1,843.0,rebound,defensive,player,False
+6654222,1st Half,113,11:37,Bob Jones,Furman,Bob Jones,Lewis Robertson,"Lewis Robertson, rebound defensive",10-21,player_event,113,Lewis Robertson defensive rebound,1,697.0,rebound,defensive,player,False
+6654222,1st Half,115,11:25,Bob Jones,Furman,Furman,Charles Johnston,"Charles Johnston, rebound defensive",10-21,player_event,116,Charles Johnston defensive rebound,1,685.0,rebound,defensive,player,False
+6654222,1st Half,125,10:31,Bob Jones,Furman,Furman,Charles Johnston,"Charles Johnston, rebound defensive",10-24,player_event,125,Charles Johnston defensive rebound,1,631.0,rebound,defensive,player,False
+6654222,1st Half,137,08:58,Bob Jones,Furman,Furman,Charles Johnston,"Charles Johnston, rebound defensive",13-32,player_event,137,Charles Johnston defensive rebound,1,538.0,rebound,defensive,player,False
+6654222,1st Half,140,08:31,Bob Jones,Furman,Furman,Marcus Kell,"Marcus Kell, rebound defensive",13-34,player_event,140,Marcus Kell defensive rebound,1,511.0,rebound,defensive,player,False
+6654222,1st Half,165,07:41,Bob Jones,Furman,Bob Jones,Team,"Team, rebound defensive",16-39,player_event,164,Team defensive rebound,1,461.0,rebound,defensive,team,False
+6654222,1st Half,168,07:17,Bob Jones,Furman,Furman,Davis Molnar,"Davis Molnar, rebound defensive",16-39,player_event,167,Davis Molnar defensive rebound,1,437.0,rebound,defensive,player,False
+6654222,1st Half,171,07:03,Bob Jones,Furman,Furman,Jordan Butler,"Jordan Butler, rebound defensive",16-39,player_event,171,Jordan Butler defensive rebound,1,423.0,rebound,defensive,player,False
+6654222,1st Half,175,06:43,Bob Jones,Furman,Furman,Davis Molnar,"Davis Molnar, rebound defensive",16-41,player_event,174,Davis Molnar defensive rebound,1,403.0,rebound,defensive,player,False
+6654222,1st Half,182,05:54,Bob Jones,Furman,Bob Jones,Braxton Murray,"Braxton Murray, rebound defensive",19-44,player_event,182,Braxton Murray defensive rebound,1,354.0,rebound,defensive,player,False
+6654222,1st Half,189,05:11,Bob Jones,Furman,Bob Jones,Team,"Team, rebound defensive",21-46,player_event,189,Team defensive rebound,1,311.0,rebound,defensive,team,False
+6654222,1st Half,191,04:54,Bob Jones,Furman,Furman,Davis Molnar,"Davis Molnar, rebound defensive",21-46,player_event,191,Davis Molnar defensive rebound,1,294.0,rebound,defensive,player,False
+6654222,1st Half,214,03:55,Bob Jones,Furman,Furman,Marcus Kell,"Marcus Kell, rebound defensive",23-48,player_event,214,Marcus Kell defensive rebound,1,235.0,rebound,defensive,player,False
+6654222,1st Half,217,03:45,Bob Jones,Furman,Bob Jones,Braxton Murray,"Braxton Murray, rebound defensive",23-48,player_event,218,Braxton Murray defensive rebound,1,225.0,rebound,defensive,player,False
+6654222,1st Half,219,03:35,Bob Jones,Furman,Furman,Marcus Kell,"Marcus Kell, rebound defensive",23-48,player_event,220,Marcus Kell defensive rebound,1,215.0,rebound,defensive,player,False
+6654222,1st Half,225,02:36,Bob Jones,Furman,Furman,Abijah Franklin,"Abijah Franklin, rebound defensive",23-51,player_event,227,Abijah Franklin defensive rebound,1,156.0,rebound,defensive,player,False
+6654222,1st Half,228,02:15,Bob Jones,Furman,Furman,Team,"Team, rebound defensive",23-53,player_event,230,Team defensive rebound,1,135.0,rebound,defensive,team,False
+6654222,1st Half,232,01:38,Bob Jones,Furman,Furman,Abijah Franklin,"Abijah Franklin, rebound defensive",23-55,player_event,234,Abijah Franklin defensive rebound,1,98.0,rebound,defensive,player,False
+6654222,1st Half,237,01:32,Bob Jones,Furman,Furman,Team,"Team, rebound defensive",23-55,player_event,238,Team defensive rebound,1,92.0,rebound,defensive,team,False
+6654222,1st Half,243,01:11,Bob Jones,Furman,Bob Jones,Trevor Gearhart,"Trevor Gearhart, rebound defensive",23-56,player_event,245,Trevor Gearhart defensive rebound,1,71.0,rebound,defensive,player,False
+6654222,1st Half,249,00:34,Bob Jones,Furman,Furman,Jaxson Bell,"Jaxson Bell, rebound defensive",26-58,player_event,251,Jaxson Bell defensive rebound,1,34.0,rebound,defensive,player,False
+6654222,1st Half,252,00:27,Bob Jones,Furman,Furman,Abijah Franklin,"Abijah Franklin, rebound defensive",26-58,player_event,255,Abijah Franklin defensive rebound,1,27.0,rebound,defensive,player,False
+6654222,1st Half,255,00:00,Bob Jones,Furman,Furman,Luka Toews,"Luka Toews, rebound defensive",26-60,player_event,258,Luka Toews defensive rebound,1,0.0,rebound,defensive,player,False
+6654222,1st Half,258,00:00,Bob Jones,Furman,Bob Jones,Team,"Team, rebound defensive",26-60,player_event,262,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6654222,2nd Half,12,19:23,Bob Jones,Furman,Bob Jones,Brandon Wilkins,"Brandon Wilkins, rebound defensive",29-60,player_event,13,Brandon Wilkins defensive rebound,2,1163.0,rebound,defensive,player,False
+6654222,2nd Half,16,18:56,Bob Jones,Furman,Furman,Charles Johnston,"Charles Johnston, rebound defensive",31-60,player_event,18,Charles Johnston defensive rebound,2,1136.0,rebound,defensive,player,False
+6654222,2nd Half,22,18:18,Bob Jones,Furman,Furman,Charles Johnston,"Charles Johnston, rebound defensive",31-62,player_event,25,Charles Johnston defensive rebound,2,1098.0,rebound,defensive,player,False
+6654222,2nd Half,29,17:23,Bob Jones,Furman,Bob Jones,Lewis Robertson,"Lewis Robertson, rebound defensive",34-67,player_event,33,Lewis Robertson defensive rebound,2,1043.0,rebound,defensive,player,False
+6654222,2nd Half,33,17:00,Bob Jones,Furman,Furman,Luka Toews,"Luka Toews, rebound defensive",36-69,player_event,37,Luka Toews defensive rebound,2,1020.0,rebound,defensive,player,False
+6654222,2nd Half,37,16:40,Bob Jones,Furman,Bob Jones,Team,"Team, rebound defensive",36-71,player_event,41,Team defensive rebound,2,1000.0,rebound,defensive,team,False
+6654222,2nd Half,55,15:27,Bob Jones,Furman,Bob Jones,Trevor Gearhart,"Trevor Gearhart, rebound defensive",38-77,player_event,59,Trevor Gearhart defensive rebound,2,927.0,rebound,defensive,player,False
+6654222,2nd Half,57,15:26,Bob Jones,Furman,Furman,Marcus Kell,"Marcus Kell, rebound defensive",38-77,player_event,61,Marcus Kell defensive rebound,2,926.0,rebound,defensive,player,False
+6654222,2nd Half,67,15:25,Bob Jones,Furman,Furman,Team,"Team, rebound defensive",38-77,player_event,70,Team defensive rebound,2,925.0,rebound,defensive,team,False
+6654222,2nd Half,73,15:02,Bob Jones,Furman,Bob Jones,Braxton Murray,"Braxton Murray, rebound defensive",38-78,player_event,77,Braxton Murray defensive rebound,2,902.0,rebound,defensive,player,False
+6654222,2nd Half,75,14:45,Bob Jones,Furman,Furman,Davis Molnar,"Davis Molnar, rebound defensive",38-78,player_event,79,Davis Molnar defensive rebound,2,885.0,rebound,defensive,player,False
+6654222,2nd Half,80,14:19,Bob Jones,Furman,Furman,Cameron Elwer,"Cameron Elwer, rebound defensive",38-81,player_event,85,Cameron Elwer defensive rebound,2,859.0,rebound,defensive,player,False
+6654222,2nd Half,82,14:09,Bob Jones,Furman,Bob Jones,Lewis Robertson,"Lewis Robertson, rebound defensive",38-81,player_event,88,Lewis Robertson defensive rebound,2,849.0,rebound,defensive,player,False
+6654222,2nd Half,84,14:00,Bob Jones,Furman,Furman,Davis Molnar,"Davis Molnar, rebound defensive",38-81,player_event,90,Davis Molnar defensive rebound,2,840.0,rebound,defensive,player,False
+6654222,2nd Half,87,13:52,Bob Jones,Furman,Furman,Jerrin Samuel,"Jerrin Samuel, rebound defensive",38-81,player_event,94,Jerrin Samuel defensive rebound,2,832.0,rebound,defensive,player,False
+6654222,2nd Half,94,13:06,Bob Jones,Furman,Bob Jones,Lewis Robertson,"Lewis Robertson, rebound defensive",38-84,player_event,101,Lewis Robertson defensive rebound,2,786.0,rebound,defensive,player,False
+6654222,2nd Half,112,12:25,Bob Jones,Furman,Furman,Jaxson Bell,"Jaxson Bell, rebound defensive",38-86,player_event,118,Jaxson Bell defensive rebound,2,745.0,rebound,defensive,player,False
+6654222,2nd Half,115,12:15,Bob Jones,Furman,Bob Jones,Amari McCalope,"Amari McCalope, rebound defensive",38-86,player_event,122,Amari McCalope defensive rebound,2,735.0,rebound,defensive,player,False
+6654222,2nd Half,117,12:07,Bob Jones,Furman,Bob Jones,Landon Sullivan,"Landon Sullivan, rebound defensive",38-86,player_event,125,Landon Sullivan defensive rebound,2,727.0,rebound,defensive,player,False
+6654222,2nd Half,119,11:55,Bob Jones,Furman,Bob Jones,Landon Sullivan,"Landon Sullivan, rebound defensive",38-86,player_event,128,Landon Sullivan defensive rebound,2,715.0,rebound,defensive,player,False
+6654222,2nd Half,125,11:03,Bob Jones,Furman,Furman,Jordan Butler,"Jordan Butler, rebound defensive",41-89,player_event,134,Jordan Butler defensive rebound,2,663.0,rebound,defensive,player,False
+6654222,2nd Half,129,10:27,Bob Jones,Furman,Furman,Jordan Butler,"Jordan Butler, rebound defensive",41-91,player_event,138,Jordan Butler defensive rebound,2,627.0,rebound,defensive,player,False
+6654222,2nd Half,134,09:57,Bob Jones,Furman,Bob Jones,Amari McCalope,"Amari McCalope, rebound defensive",41-94,player_event,144,Amari McCalope defensive rebound,2,597.0,rebound,defensive,player,False
+6654222,2nd Half,136,09:51,Bob Jones,Furman,Furman,Nikos Koulisianis,"Nikos Koulisianis, rebound defensive",41-94,player_event,146,Nikos Koulisianis defensive rebound,2,591.0,rebound,defensive,player,False
+6654222,2nd Half,149,09:00,Bob Jones,Furman,Furman,Jaxson Bell,"Jaxson Bell, rebound defensive",41-96,player_event,158,Jaxson Bell defensive rebound,2,540.0,rebound,defensive,player,False
+6654222,2nd Half,152,08:51,Bob Jones,Furman,Furman,Davis Molnar,"Davis Molnar, rebound defensive",41-96,player_event,162,Davis Molnar defensive rebound,2,531.0,rebound,defensive,player,False
+6654222,2nd Half,160,08:33,Bob Jones,Furman,Furman,Jaxson Bell,"Jaxson Bell, rebound defensive",41-99,player_event,169,Jaxson Bell defensive rebound,2,513.0,rebound,defensive,player,False
+6654222,2nd Half,165,08:03,Bob Jones,Furman,Furman,Jerrin Samuel,"Jerrin Samuel, rebound defensive",41-102,player_event,174,Jerrin Samuel defensive rebound,2,483.0,rebound,defensive,player,False
+6654222,2nd Half,176,07:49,Bob Jones,Furman,Bob Jones,Landon Sullivan,"Landon Sullivan, rebound defensive",41-102,player_event,185,Landon Sullivan defensive rebound,2,469.0,rebound,defensive,player,False
+6654222,2nd Half,185,07:00,Bob Jones,Furman,Furman,Cameron Elwer,"Cameron Elwer, rebound defensive",43-105,player_event,193,Cameron Elwer defensive rebound,2,420.0,rebound,defensive,player,False
+6654222,2nd Half,187,06:55,Bob Jones,Furman,Bob Jones,Zachary Ladner,"Zachary Ladner, rebound defensive",43-105,player_event,196,Zachary Ladner defensive rebound,2,415.0,rebound,defensive,player,False
+6654222,2nd Half,193,06:19,Bob Jones,Furman,Bob Jones,Lewis Robertson,"Lewis Robertson, rebound defensive",43-105,player_event,202,Lewis Robertson defensive rebound,2,379.0,rebound,defensive,player,False
+6654222,2nd Half,196,06:11,Bob Jones,Furman,Bob Jones,Zachary Ladner,"Zachary Ladner, rebound defensive",45-105,player_event,206,Zachary Ladner defensive rebound,2,371.0,rebound,defensive,player,False
+6654222,2nd Half,200,05:30,Bob Jones,Furman,Furman,Jaxson Bell,"Jaxson Bell, rebound defensive",45-107,player_event,210,Jaxson Bell defensive rebound,2,330.0,rebound,defensive,player,False
+6654222,2nd Half,206,05:12,Bob Jones,Furman,Furman,Cameron Elwer,"Cameron Elwer, rebound defensive",45-107,player_event,217,Cameron Elwer defensive rebound,2,312.0,rebound,defensive,player,False
+6654222,2nd Half,208,05:04,Bob Jones,Furman,Bob Jones,Zachary Ladner,"Zachary Ladner, rebound defensive",45-107,player_event,220,Zachary Ladner defensive rebound,2,304.0,rebound,defensive,player,False
+6654222,2nd Half,213,04:47,Bob Jones,Furman,Furman,Team,"Team, rebound defensive",47-107,player_event,224,Team defensive rebound,2,287.0,rebound,defensive,team,False
+6654222,2nd Half,215,04:42,Bob Jones,Furman,Furman,Jaxson Bell,"Jaxson Bell, rebound defensive",47-107,player_event,226,Jaxson Bell defensive rebound,2,282.0,rebound,defensive,player,False
+6654222,2nd Half,218,04:23,Bob Jones,Furman,Bob Jones,Zachary Ladner,"Zachary Ladner, rebound defensive",47-109,player_event,230,Zachary Ladner defensive rebound,2,263.0,rebound,defensive,player,False
+6654222,2nd Half,220,04:18,Bob Jones,Furman,Furman,Nikos Koulisianis,"Nikos Koulisianis, rebound defensive",47-109,player_event,232,Nikos Koulisianis defensive rebound,2,258.0,rebound,defensive,player,False
+6654222,2nd Half,229,03:42,Bob Jones,Furman,Furman,Nikos Koulisianis,"Nikos Koulisianis, rebound defensive",47-111,player_event,240,Nikos Koulisianis defensive rebound,2,222.0,rebound,defensive,player,False
+6654222,2nd Half,232,03:20,Bob Jones,Furman,Furman,Nikos Koulisianis,"Nikos Koulisianis, rebound defensive",47-111,player_event,244,Nikos Koulisianis defensive rebound,2,200.0,rebound,defensive,player,False
+6654222,2nd Half,240,02:40,Bob Jones,Furman,Furman,Nikos Koulisianis,"Nikos Koulisianis, rebound defensive",48-113,player_event,251,Nikos Koulisianis defensive rebound,2,160.0,rebound,defensive,player,False
+6654222,2nd Half,243,02:26,Bob Jones,Furman,Furman,Jaxson Bell,"Jaxson Bell, rebound defensive",48-113,player_event,255,Jaxson Bell defensive rebound,2,146.0,rebound,defensive,player,False
+6654222,2nd Half,245,02:19,Bob Jones,Furman,Furman,Nate Wilbourne,"Nate Wilbourne, rebound defensive",48-113,player_event,257,Nate Wilbourne defensive rebound,2,139.0,rebound,defensive,player,False
+6654222,2nd Half,254,01:46,Bob Jones,Furman,Furman,Team,"Team, rebound defensive",50-116,player_event,264,Team defensive rebound,2,106.0,rebound,defensive,team,False
+6654222,2nd Half,256,01:24,Bob Jones,Furman,Furman,Jaxson Bell,"Jaxson Bell, rebound defensive",50-117,player_event,266,Jaxson Bell defensive rebound,2,84.0,rebound,defensive,player,False
+6654222,2nd Half,267,00:35,Bob Jones,Furman,Furman,Nikos Koulisianis,"Nikos Koulisianis, rebound defensive",52-119,player_event,277,Nikos Koulisianis defensive rebound,2,35.0,rebound,defensive,player,False
+6654222,2nd Half,270,00:22,Bob Jones,Furman,Furman,Jordan Butler,"Jordan Butler, rebound defensive",52-121,player_event,280,Jordan Butler defensive rebound,2,22.0,rebound,defensive,player,False

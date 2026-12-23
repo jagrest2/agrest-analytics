@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652178,1st Half,8,19:16,Colgate,Drexel,Colgate,Josh Ahayere,"Josh Ahayere, turnover lostball",0-0,player_event,11,Josh Ahayere turnover (lost ball),1,1156.0,turnover,player,lost_ball
+6652178,1st Half,66,12:27,Colgate,Drexel,Drexel,LaDricus Pittman,"LaDricus Pittman, turnover lostball",14-9,player_event,78,LaDricus Pittman turnover (lost ball),1,747.0,turnover,player,lost_ball
+6652178,1st Half,70,12:12,Colgate,Drexel,Drexel,David Simonovic,"David Simonovic, turnover badpass",14-9,player_event,83,David Simonovic turnover (bad pass),1,732.0,turnover,player,bad_pass
+6652178,1st Half,106,09:56,Colgate,Drexel,Colgate,Isaiah Skinn,"Isaiah Skinn, turnover offensive",16-13,player_event,125,Isaiah Skinn turnover (offensive foul),1,596.0,turnover,player,offensive
+6652178,1st Half,114,08:58,Colgate,Drexel,Drexel,Dillon Tingler,"Dillon Tingler, turnover badpass",16-15,player_event,133,Dillon Tingler turnover (bad pass),1,538.0,turnover,player,bad_pass
+6652178,1st Half,144,07:13,Colgate,Drexel,Colgate,Jayden Harrington,"Jayden Harrington, turnover lostball",16-18,player_event,166,Jayden Harrington turnover (lost ball),1,433.0,turnover,player,lost_ball
+6652178,1st Half,178,04:29,Colgate,Drexel,Drexel,David Simonovic,"David Simonovic, turnover offensive",19-22,player_event,207,David Simonovic turnover (offensive foul),1,269.0,turnover,player,offensive
+6652178,1st Half,185,04:14,Colgate,Drexel,Colgate,Jayden Harrington,"Jayden Harrington, turnover out of bounds",19-22,player_event,214,Jayden Harrington turnover (out of bounds),1,254.0,turnover,player,other
+6652178,1st Half,199,03:10,Colgate,Drexel,Colgate,Sam Wright,"Sam Wright, turnover lostball",19-24,player_event,227,Sam Wright turnover (lost ball),1,190.0,turnover,player,lost_ball
+6652178,2nd Half,33,17:17,Colgate,Drexel,Drexel,David Simonovic,"David Simonovic, turnover offensive",32-31,player_event,38,David Simonovic turnover (offensive foul),2,1037.0,turnover,player,offensive
+6652178,2nd Half,41,16:47,Colgate,Drexel,Drexel,Clem Edomwonyin,"Clem Edomwonyin, turnover offensive",34-31,player_event,46,Clem Edomwonyin turnover (offensive foul),2,1007.0,turnover,player,offensive
+6652178,2nd Half,69,14:44,Colgate,Drexel,Drexel,Dillon Tingler,"Dillon Tingler, turnover lostball",42-31,player_event,77,Dillon Tingler turnover (lost ball),2,884.0,turnover,player,lost_ball
+6652178,2nd Half,75,14:20,Colgate,Drexel,Colgate,Andrew Alekseyenko,"Andrew Alekseyenko, turnover lostball",42-31,player_event,83,Andrew Alekseyenko turnover (lost ball),2,860.0,turnover,player,lost_ball
+6652178,2nd Half,127,09:59,Colgate,Drexel,Colgate,Andrew Alekseyenko,"Andrew Alekseyenko, turnover badpass",47-50,player_event,138,Andrew Alekseyenko turnover (bad pass),2,599.0,turnover,player,bad_pass
+6652178,2nd Half,134,09:01,Colgate,Drexel,Colgate,Josh Ahayere,"Josh Ahayere, turnover offensive",50-55,player_event,145,Josh Ahayere turnover (offensive foul),2,541.0,turnover,player,offensive
+6652178,2nd Half,146,07:04,Colgate,Drexel,Drexel,LaDricus Pittman,"LaDricus Pittman, turnover badpass",53-57,player_event,160,LaDricus Pittman turnover (bad pass),2,424.0,turnover,player,bad_pass
+6652178,2nd Half,164,05:38,Colgate,Drexel,Drexel,David Simonovic,"David Simonovic, turnover offensive",56-59,player_event,182,David Simonovic turnover (offensive foul),2,338.0,turnover,player,offensive
+6652178,2nd Half,202,01:34,Colgate,Drexel,Colgate,Andrew Alekseyenko,"Andrew Alekseyenko, turnover lostball",63-70,player_event,222,Andrew Alekseyenko turnover (lost ball),2,94.0,turnover,player,lost_ball

@@ -1,0 +1,37 @@
+Reading ncaa_html_backfill\6661787_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+     team  points  est_possessions  off_eff  def_eff
+   Mercer      90             75.5    119.3     71.5
+Reinhardt      53             74.2     71.5    119.3
+
+TEAM MINUTES VALIDATION
+     team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+   Mercer        12000.0       13             12000            0.0          200.0       PASS
+Reinhardt        12000.0       16             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 13:11:00 (31-55)
+Sustained analytically final: 2nd Half 12:30:00 (33-57)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 13:11:00 (31-55) — Derek Goodman, 3pt jumpshot   made
+Left analytically final: 2nd Half 12:58:00 (33-55) — Arael Jones, 2pt layup pointsinthepaint;  made
+Entered analytically final: 2nd Half 12:30:00 (33-57) — Shane Cherry, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+     team  points est_possessions  off_eff  def_eff
+   Mercer      57          50.550    112.8     66.2
+Reinhardt      31          46.850     66.2    112.8
+Game ID: 6661787
+Total records: 543
+Periods found: 2

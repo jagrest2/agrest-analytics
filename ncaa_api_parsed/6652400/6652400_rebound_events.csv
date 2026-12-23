@@ -1,0 +1,79 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652400,1st Half,3,19:35,Indiana St.,Ball St.,Ball St.,Mason Jones,"Mason Jones, rebound defensive",0-0,player_event,4,Mason Jones defensive rebound,1,1175.0,rebound,defensive,player,False
+6652400,1st Half,6,18:47,Indiana St.,Ball St.,Ball St.,Sean Blake,"Sean Blake, rebound defensive",0-2,player_event,8,Sean Blake defensive rebound,1,1127.0,rebound,defensive,player,False
+6652400,1st Half,11,17:54,Indiana St.,Ball St.,Indiana St.,Alessio Calamita,"Alessio Calamita, rebound defensive",3-4,player_event,14,Alessio Calamita defensive rebound,1,1074.0,rebound,defensive,player,False
+6652400,1st Half,14,17:33,Indiana St.,Ball St.,Indiana St.,Alessio Calamita,"Alessio Calamita, rebound defensive",3-4,player_event,18,Alessio Calamita defensive rebound,1,1053.0,rebound,defensive,player,False
+6652400,1st Half,16,17:25,Indiana St.,Ball St.,Ball St.,Babatunde Durodola,"Babatunde Durodola, rebound defensive",3-4,player_event,21,Babatunde Durodola defensive rebound,1,1045.0,rebound,defensive,player,False
+6652400,1st Half,44,14:48,Indiana St.,Ball St.,Ball St.,Kai McGrew,"Kai McGrew, rebound defensive",11-8,player_event,48,Kai McGrew defensive rebound,1,888.0,rebound,defensive,player,False
+6652400,1st Half,67,13:34,Indiana St.,Ball St.,Ball St.,Trey Lewis,"Trey Lewis, rebound defensive",13-10,player_event,70,Trey Lewis defensive rebound,1,814.0,rebound,defensive,player,False
+6652400,1st Half,69,13:30,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",13-10,player_event,73,Duce Paschal defensive rebound,1,810.0,rebound,defensive,player,False
+6652400,1st Half,77,12:59,Indiana St.,Ball St.,Ball St.,Team,"Team, rebound defensive",15-10,player_event,79,Team defensive rebound,1,779.0,rebound,defensive,team,False
+6652400,1st Half,81,12:56,Indiana St.,Ball St.,Indiana St.,Kade Speckman,"Kade Speckman, rebound defensive",15-10,player_event,83,Kade Speckman defensive rebound,1,776.0,rebound,defensive,player,False
+6652400,1st Half,83,12:31,Indiana St.,Ball St.,Indiana St.,Kade Speckman,"Kade Speckman, rebound defensive",15-10,player_event,86,Kade Speckman defensive rebound,1,751.0,rebound,defensive,player,False
+6652400,1st Half,85,12:30,Indiana St.,Ball St.,Ball St.,Javion Guy-King,"Javion Guy-King, rebound defensive",15-10,player_event,89,Javion Guy-King defensive rebound,1,750.0,rebound,defensive,player,False
+6652400,1st Half,90,12:10,Indiana St.,Ball St.,Ball St.,Sean Blake,"Sean Blake, rebound defensive",15-10,player_event,95,Sean Blake defensive rebound,1,730.0,rebound,defensive,player,False
+6652400,1st Half,105,10:30,Indiana St.,Ball St.,Indiana St.,EJ McQuillan,"EJ McQuillan, rebound defensive",20-12,player_event,111,EJ McQuillan defensive rebound,1,630.0,rebound,defensive,player,False
+6652400,1st Half,112,09:46,Indiana St.,Ball St.,Indiana St.,Team,"Team, rebound defensive",22-14,player_event,119,Team defensive rebound,1,586.0,rebound,defensive,team,False
+6652400,1st Half,123,08:50,Indiana St.,Ball St.,Ball St.,Kai McGrew,"Kai McGrew, rebound defensive",22-17,player_event,130,Kai McGrew defensive rebound,1,530.0,rebound,defensive,player,False
+6652400,1st Half,135,08:19,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",22-17,player_event,142,Duce Paschal defensive rebound,1,499.0,rebound,defensive,player,False
+6652400,1st Half,150,07:25,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",24-17,player_event,157,Duce Paschal defensive rebound,1,445.0,rebound,defensive,player,False
+6652400,1st Half,162,06:03,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",26-21,player_event,169,Duce Paschal defensive rebound,1,363.0,rebound,defensive,player,False
+6652400,1st Half,164,05:59,Indiana St.,Ball St.,Ball St.,Sean Blake,"Sean Blake, rebound defensive",26-21,player_event,172,Sean Blake defensive rebound,1,359.0,rebound,defensive,player,False
+6652400,1st Half,174,05:51,Indiana St.,Ball St.,Indiana St.,Alessio Calamita,"Alessio Calamita, rebound defensive",26-23,player_event,181,Alessio Calamita defensive rebound,1,351.0,rebound,defensive,player,False
+6652400,1st Half,176,05:30,Indiana St.,Ball St.,Ball St.,Sean Blake,"Sean Blake, rebound defensive",26-23,player_event,184,Sean Blake defensive rebound,1,330.0,rebound,defensive,player,False
+6652400,1st Half,180,05:15,Indiana St.,Ball St.,Ball St.,Mason Jones,"Mason Jones, rebound defensive",26-23,player_event,189,Mason Jones defensive rebound,1,315.0,rebound,defensive,player,False
+6652400,1st Half,182,04:58,Indiana St.,Ball St.,Ball St.,Team,"Team, rebound defensive",26-23,player_event,192,Team defensive rebound,1,298.0,rebound,defensive,team,False
+6652400,1st Half,186,04:49,Indiana St.,Ball St.,Indiana St.,Team,"Team, rebound defensive",26-23,player_event,197,Team defensive rebound,1,289.0,rebound,defensive,team,False
+6652400,1st Half,190,04:16,Indiana St.,Ball St.,Ball St.,Babatunde Durodola,"Babatunde Durodola, rebound defensive",26-23,player_event,202,Babatunde Durodola defensive rebound,1,256.0,rebound,defensive,player,False
+6652400,1st Half,205,03:31,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",28-26,player_event,216,Duce Paschal defensive rebound,1,211.0,rebound,defensive,player,False
+6652400,1st Half,210,03:11,Indiana St.,Ball St.,Ball St.,Javion Guy-King,"Javion Guy-King, rebound defensive",28-26,player_event,221,Javion Guy-King defensive rebound,1,191.0,rebound,defensive,player,False
+6652400,1st Half,212,02:48,Indiana St.,Ball St.,Indiana St.,Jackson Cooper,"Jackson Cooper, rebound defensive",28-26,player_event,224,Jackson Cooper defensive rebound,1,168.0,rebound,defensive,player,False
+6652400,1st Half,228,01:10,Indiana St.,Ball St.,Indiana St.,Aleksa Vlajic,"Aleksa Vlajic, rebound defensive",30-32,player_event,240,Aleksa Vlajic defensive rebound,1,70.0,rebound,defensive,player,False
+6652400,1st Half,230,01:08,Indiana St.,Ball St.,Ball St.,K'Jei Parker,"K'Jei Parker, rebound defensive",30-32,player_event,243,K'Jei Parker defensive rebound,1,68.0,rebound,defensive,player,False
+6652400,1st Half,247,00:05,Indiana St.,Ball St.,Ball St.,Babatunde Durodola,"Babatunde Durodola, rebound defensive",30-35,player_event,261,Babatunde Durodola defensive rebound,1,5.0,rebound,defensive,player,False
+6652400,2nd Half,12,19:45,Indiana St.,Ball St.,Ball St.,Trey Lewis,"Trey Lewis, rebound defensive",32-37,player_event,13,Trey Lewis defensive rebound,2,1185.0,rebound,defensive,player,False
+6652400,2nd Half,25,18:03,Indiana St.,Ball St.,Ball St.,Sean Blake,"Sean Blake, rebound defensive",35-43,player_event,27,Sean Blake defensive rebound,2,1083.0,rebound,defensive,player,False
+6652400,2nd Half,29,17:27,Indiana St.,Ball St.,Ball St.,Mason Jones,"Mason Jones, rebound defensive",35-45,player_event,31,Mason Jones defensive rebound,2,1047.0,rebound,defensive,player,False
+6652400,2nd Half,31,17:15,Indiana St.,Ball St.,Indiana St.,Alessio Calamita,"Alessio Calamita, rebound defensive",35-45,player_event,34,Alessio Calamita defensive rebound,2,1035.0,rebound,defensive,player,False
+6652400,2nd Half,35,17:06,Indiana St.,Ball St.,Indiana St.,Team,"Team, rebound defensive",35-45,player_event,37,Team defensive rebound,2,1026.0,rebound,defensive,team,False
+6652400,2nd Half,37,17:04,Indiana St.,Ball St.,Ball St.,Trey Lewis,"Trey Lewis, rebound defensive",35-45,player_event,39,Trey Lewis defensive rebound,2,1024.0,rebound,defensive,player,False
+6652400,2nd Half,46,16:34,Indiana St.,Ball St.,Ball St.,Team,"Team, rebound defensive",36-47,player_event,47,Team defensive rebound,2,994.0,rebound,defensive,team,False
+6652400,2nd Half,53,15:48,Indiana St.,Ball St.,Ball St.,Kai McGrew,"Kai McGrew, rebound defensive",36-49,player_event,55,Kai McGrew defensive rebound,2,948.0,rebound,defensive,player,False
+6652400,2nd Half,55,15:35,Indiana St.,Ball St.,Indiana St.,Chance Puryear,"Chance Puryear, rebound defensive",36-49,player_event,58,Chance Puryear defensive rebound,2,935.0,rebound,defensive,player,False
+6652400,2nd Half,57,15:14,Indiana St.,Ball St.,Ball St.,Sean Blake,"Sean Blake, rebound defensive",36-49,player_event,61,Sean Blake defensive rebound,2,914.0,rebound,defensive,player,False
+6652400,2nd Half,64,14:55,Indiana St.,Ball St.,Ball St.,Mason Jones,"Mason Jones, rebound defensive",36-49,player_event,69,Mason Jones defensive rebound,2,895.0,rebound,defensive,player,False
+6652400,2nd Half,67,14:33,Indiana St.,Ball St.,Ball St.,Javion Guy-King,"Javion Guy-King, rebound defensive",36-51,player_event,73,Javion Guy-King defensive rebound,2,873.0,rebound,defensive,player,False
+6652400,2nd Half,69,14:22,Indiana St.,Ball St.,Ball St.,Mason Jones,"Mason Jones, rebound defensive",36-51,player_event,76,Mason Jones defensive rebound,2,862.0,rebound,defensive,player,False
+6652400,2nd Half,77,13:11,Indiana St.,Ball St.,Ball St.,K'Jei Parker,"K'Jei Parker, rebound defensive",40-51,player_event,85,K'Jei Parker defensive rebound,2,791.0,rebound,defensive,player,False
+6652400,2nd Half,104,11:21,Indiana St.,Ball St.,Indiana St.,Team,"Team, rebound defensive",45-55,player_event,109,Team defensive rebound,2,681.0,rebound,defensive,team,False
+6652400,2nd Half,106,10:51,Indiana St.,Ball St.,Ball St.,Team,"Team, rebound defensive",46-55,player_event,112,Team defensive rebound,2,651.0,rebound,defensive,team,False
+6652400,2nd Half,119,09:58,Indiana St.,Ball St.,Indiana St.,Aleksa Vlajic,"Aleksa Vlajic, rebound defensive",48-58,player_event,124,Aleksa Vlajic defensive rebound,2,598.0,rebound,defensive,player,False
+6652400,2nd Half,125,09:23,Indiana St.,Ball St.,Indiana St.,Aleksa Vlajic,"Aleksa Vlajic, rebound defensive",50-60,player_event,129,Aleksa Vlajic defensive rebound,2,563.0,rebound,defensive,player,False
+6652400,2nd Half,127,09:03,Indiana St.,Ball St.,Ball St.,Javion Guy-King,"Javion Guy-King, rebound defensive",50-60,player_event,132,Javion Guy-King defensive rebound,2,543.0,rebound,defensive,player,False
+6652400,2nd Half,129,08:53,Indiana St.,Ball St.,Indiana St.,Team,"Team, rebound defensive",50-60,player_event,135,Team defensive rebound,2,533.0,rebound,defensive,team,False
+6652400,2nd Half,137,08:21,Indiana St.,Ball St.,Indiana St.,EJ McQuillan,"EJ McQuillan, rebound defensive",50-60,player_event,144,EJ McQuillan defensive rebound,2,501.0,rebound,defensive,player,False
+6652400,2nd Half,143,07:59,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",50-60,player_event,150,Duce Paschal defensive rebound,2,479.0,rebound,defensive,player,False
+6652400,2nd Half,150,07:37,Indiana St.,Ball St.,Ball St.,Javion Guy-King,"Javion Guy-King, rebound defensive",52-60,player_event,157,Javion Guy-King defensive rebound,2,457.0,rebound,defensive,player,False
+6652400,2nd Half,163,07:29,Indiana St.,Ball St.,Ball St.,K'Jei Parker,"K'Jei Parker, rebound defensive",54-60,player_event,169,K'Jei Parker defensive rebound,2,449.0,rebound,defensive,player,False
+6652400,2nd Half,169,06:36,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",57-62,player_event,175,Duce Paschal defensive rebound,2,396.0,rebound,defensive,player,False
+6652400,2nd Half,174,06:13,Indiana St.,Ball St.,Ball St.,Mason Jones,"Mason Jones, rebound defensive",57-62,player_event,181,Mason Jones defensive rebound,2,373.0,rebound,defensive,player,False
+6652400,2nd Half,176,05:55,Indiana St.,Ball St.,Indiana St.,Karmani Gregory,"Karmani Gregory, rebound defensive",57-62,player_event,184,Karmani Gregory defensive rebound,2,355.0,rebound,defensive,player,False
+6652400,2nd Half,183,05:02,Indiana St.,Ball St.,Indiana St.,Chance Puryear,"Chance Puryear, rebound defensive",60-62,player_event,190,Chance Puryear defensive rebound,2,302.0,rebound,defensive,player,False
+6652400,2nd Half,187,04:43,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",60-62,player_event,195,Duce Paschal defensive rebound,2,283.0,rebound,defensive,player,False
+6652400,2nd Half,189,04:38,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",60-62,player_event,198,Duce Paschal defensive rebound,2,278.0,rebound,defensive,player,False
+6652400,2nd Half,193,04:15,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",62-62,player_event,202,Duce Paschal defensive rebound,2,255.0,rebound,defensive,player,False
+6652400,2nd Half,196,03:34,Indiana St.,Ball St.,Indiana St.,Jackson Cooper,"Jackson Cooper, rebound defensive",64-62,player_event,206,Jackson Cooper defensive rebound,2,214.0,rebound,defensive,player,False
+6652400,2nd Half,198,03:04,Indiana St.,Ball St.,Ball St.,Mason Jones,"Mason Jones, rebound defensive",64-62,player_event,209,Mason Jones defensive rebound,2,184.0,rebound,defensive,player,False
+6652400,2nd Half,204,02:31,Indiana St.,Ball St.,Indiana St.,Team,"Team, rebound defensive",64-62,player_event,216,Team defensive rebound,2,151.0,rebound,defensive,team,False
+6652400,2nd Half,206,02:19,Indiana St.,Ball St.,Indiana St.,Jackson Cooper,"Jackson Cooper, rebound defensive",64-62,player_event,219,Jackson Cooper defensive rebound,2,139.0,rebound,defensive,player,False
+6652400,2nd Half,210,02:08,Indiana St.,Ball St.,Ball St.,Javion Guy-King,"Javion Guy-King, rebound defensive",64-62,player_event,224,Javion Guy-King defensive rebound,2,128.0,rebound,defensive,player,False
+6652400,2nd Half,214,01:54,Indiana St.,Ball St.,Indiana St.,Jackson Cooper,"Jackson Cooper, rebound defensive",64-63,player_event,227,Jackson Cooper defensive rebound,2,114.0,rebound,defensive,player,False
+6652400,2nd Half,216,01:32,Indiana St.,Ball St.,Indiana St.,Jackson Cooper,"Jackson Cooper, rebound defensive",64-63,player_event,230,Jackson Cooper defensive rebound,2,92.0,rebound,defensive,player,False
+6652400,2nd Half,221,01:18,Indiana St.,Ball St.,Ball St.,Team,"Team, rebound defensive",66-63,player_event,234,Team defensive rebound,2,78.0,rebound,defensive,team,False
+6652400,2nd Half,225,00:48,Indiana St.,Ball St.,Ball St.,Team,"Team, rebound defensive",66-64,player_event,239,Team defensive rebound,2,48.0,rebound,defensive,team,False
+6652400,2nd Half,230,00:36,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, rebound defensive",66-65,player_event,243,Duce Paschal defensive rebound,2,36.0,rebound,defensive,player,False
+6652400,2nd Half,232,00:09,Indiana St.,Ball St.,Indiana St.,Jackson Cooper,"Jackson Cooper, rebound defensive",66-65,player_event,246,Jackson Cooper defensive rebound,2,9.0,rebound,defensive,player,False
+6652400,2nd Half,239,00:04,Indiana St.,Ball St.,Ball St.,Team,"Team, rebound defensive",68-65,player_event,252,Team defensive rebound,2,4.0,rebound,defensive,team,False
+6652400,2nd Half,241,00:04,Indiana St.,Ball St.,Ball St.,Team,"Team, rebound defensive",68-65,player_event,254,Team defensive rebound,2,4.0,rebound,defensive,team,False
+6652400,2nd Half,247,00:03,Indiana St.,Ball St.,Indiana St.,Team,"Team, rebound defensive",68-66,player_event,259,Team defensive rebound,2,3.0,rebound,defensive,team,False
+6652400,2nd Half,249,00:01,Indiana St.,Ball St.,Indiana St.,Team,"Team, rebound defensive",69-66,player_event,262,Team defensive rebound,2,1.0,rebound,defensive,team,False

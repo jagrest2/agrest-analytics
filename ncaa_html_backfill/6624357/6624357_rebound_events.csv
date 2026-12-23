@@ -1,0 +1,78 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6624357,1st Half,8,19:06:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, rebound defensive",0-0,player_event,1,1146.0,rebound,defensive,player,False
+6624357,1st Half,12,18:19:00,Merrimack,App State,App State,Jaylen Colon,"Jaylen Colon, rebound defensive",2-0,player_event,1,1099.0,rebound,defensive,player,False
+6624357,1st Half,15,18:05:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, rebound offensive",2-0,player_event,1,1085.0,rebound,offensive,player,False
+6624357,1st Half,20,18:04:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, rebound offensive",3-0,player_event,1,1084.0,rebound,offensive,player,False
+6624357,1st Half,27,17:40:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, rebound defensive",5-0,player_event,1,1060.0,rebound,defensive,player,False
+6624357,1st Half,29,17:21:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, rebound offensive",5-0,player_event,1,1041.0,rebound,offensive,player,False
+6624357,1st Half,36,16:50:00,Merrimack,App State,App State,Team,"Team, rebound defensive team;",8-1,player_event,1,1010.0,rebound,defensive,team,False
+6624357,1st Half,40,16:05:00,Merrimack,App State,Merrimack,Dylan Veillette,"Dylan Veillette, rebound offensive",10-1,player_event,1,965.0,rebound,offensive,player,False
+6624357,1st Half,52,15:12:00,Merrimack,App State,App State,Team,"Team, rebound defensive team;",16-3,player_event,1,912.0,rebound,defensive,team,False
+6624357,1st Half,54,14:52:00,Merrimack,App State,Merrimack,Denver Anglin,"Denver Anglin, rebound defensive",16-3,player_event,1,892.0,rebound,defensive,player,False
+6624357,1st Half,56,14:42:00,Merrimack,App State,Merrimack,Clen David Jacob Moore,"Clen David Jacob Moore, rebound offensive",16-3,player_event,1,882.0,rebound,offensive,player,False
+6624357,1st Half,58,14:32:00,Merrimack,App State,App State,Jaylen Colon,"Jaylen Colon, rebound defensive",16-3,player_event,1,872.0,rebound,defensive,player,False
+6624357,1st Half,60,14:20:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, rebound offensive",16-3,player_event,1,860.0,rebound,offensive,player,False
+6624357,1st Half,63,13:42:00,Merrimack,App State,App State,Ben Kopetzki,"Ben Kopetzki, rebound defensive",18-3,player_event,1,822.0,rebound,defensive,player,False
+6624357,1st Half,82,12:32:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, rebound defensive",23-3,player_event,1,752.0,rebound,defensive,player,False
+6624357,1st Half,97,11:23:00,Merrimack,App State,Merrimack,Jeremiah Anderson,"Jeremiah Anderson, rebound defensive",23-5,player_event,1,683.0,rebound,defensive,player,False
+6624357,1st Half,99,11:17:00,Merrimack,App State,App State,Mason Costello,"Mason Costello, rebound defensive",23-5,player_event,1,677.0,rebound,defensive,player,False
+6624357,1st Half,101,11:03:00,Merrimack,App State,App State,Hermann Koffi,"Hermann Koffi, rebound offensive",23-5,player_event,1,663.0,rebound,offensive,player,False
+6624357,1st Half,103,10:46:00,Merrimack,App State,Merrimack,Clen David Jacob Moore,"Clen David Jacob Moore, rebound defensive",23-5,player_event,1,646.0,rebound,defensive,player,False
+6624357,1st Half,106,10:00:00,Merrimack,App State,Merrimack,Clen David Jacob Moore,"Clen David Jacob Moore, rebound defensive",23-7,player_event,1,600.0,rebound,defensive,player,False
+6624357,1st Half,117,09:38:00,Merrimack,App State,Merrimack,Team,"Team, rebound offensivedeadball",23-7,player_event,1,578.0,rebound,offensive,team,True
+6624357,1st Half,123,09:36:00,Merrimack,App State,Merrimack,Team,"Team, rebound offensive team;",23-7,player_event,1,576.0,rebound,offensive,team,False
+6624357,1st Half,130,08:50:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, rebound defensive",26-7,player_event,1,530.0,rebound,defensive,player,False
+6624357,1st Half,136,08:15:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, rebound defensive",28-7,player_event,1,495.0,rebound,defensive,player,False
+6624357,1st Half,140,08:01:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, rebound defensive",28-7,player_event,1,481.0,rebound,defensive,player,False
+6624357,1st Half,142,07:44:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, rebound offensive",28-7,player_event,1,464.0,rebound,offensive,player,False
+6624357,1st Half,169,05:47:00,Merrimack,App State,Merrimack,Dylan Veillette,"Dylan Veillette, rebound offensive",32-14,player_event,1,347.0,rebound,offensive,player,False
+6624357,1st Half,186,04:35:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, rebound offensive",32-19,player_event,1,275.0,rebound,offensive,player,False
+6624357,1st Half,190,04:33:00,Merrimack,App State,Merrimack,Dylan Veillette,"Dylan Veillette, rebound defensive",33-19,player_event,1,273.0,rebound,defensive,player,False
+6624357,1st Half,192,04:13:00,Merrimack,App State,App State,Ben Kopetzki,"Ben Kopetzki, rebound defensive",33-19,player_event,1,253.0,rebound,defensive,player,False
+6624357,1st Half,197,03:46:00,Merrimack,App State,Merrimack,Dylan Veillette,"Dylan Veillette, rebound offensive",33-19,player_event,1,226.0,rebound,offensive,player,False
+6624357,1st Half,199,03:33:00,Merrimack,App State,Merrimack,Jeremiah Anderson,"Jeremiah Anderson, rebound offensive",33-19,player_event,1,213.0,rebound,offensive,player,False
+6624357,1st Half,201,03:29:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., rebound offensive",33-19,player_event,1,209.0,rebound,offensive,player,False
+6624357,1st Half,214,02:40:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, rebound defensive",35-19,player_event,1,160.0,rebound,defensive,player,False
+6624357,1st Half,233,00:51:50,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, rebound offensive",41-21,player_event,1,51.5,rebound,offensive,player,False
+6624357,1st Half,239,00:36:40,Merrimack,App State,Merrimack,John Skoric,"John Skoric, rebound offensive",43-21,player_event,1,36.4,rebound,offensive,player,False
+6624357,1st Half,241,00:22:70,Merrimack,App State,App State,Ben Kopetzki,"Ben Kopetzki, rebound defensive",43-21,player_event,1,22.7,rebound,defensive,player,False
+6624357,1st Half,243,00:00:20,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, rebound defensive",43-21,player_event,1,0.2,rebound,defensive,player,False
+6624357,2nd Half,16,18:07:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, rebound offensive",45-28,player_event,2,1087.0,rebound,offensive,player,False
+6624357,2nd Half,18,17:38:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, rebound offensive",45-28,player_event,2,1058.0,rebound,offensive,player,False
+6624357,2nd Half,27,16:59:00,Merrimack,App State,Merrimack,Denver Anglin,"Denver Anglin, rebound defensive",45-30,player_event,2,1019.0,rebound,defensive,player,False
+6624357,2nd Half,31,16:42:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, rebound offensive",45-30,player_event,2,1002.0,rebound,offensive,player,False
+6624357,2nd Half,33,16:30:00,Merrimack,App State,App State,Jaylen Colon,"Jaylen Colon, rebound defensive",47-30,player_event,2,990.0,rebound,defensive,player,False
+6624357,2nd Half,44,15:30:00,Merrimack,App State,App State,Ben Kopetzki,"Ben Kopetzki, rebound defensive",51-30,player_event,2,930.0,rebound,defensive,player,False
+6624357,2nd Half,52,15:00:00,Merrimack,App State,Merrimack,Dylan Veillette,"Dylan Veillette, rebound offensive",51-30,player_event,2,900.0,rebound,offensive,player,False
+6624357,2nd Half,58,14:41:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, rebound defensive",52-32,player_event,2,881.0,rebound,defensive,player,False
+6624357,2nd Half,60,14:16:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, rebound defensive",52-32,player_event,2,856.0,rebound,defensive,player,False
+6624357,2nd Half,62,13:46:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, rebound offensive",52-32,player_event,2,826.0,rebound,offensive,player,False
+6624357,2nd Half,65,13:30:00,Merrimack,App State,Merrimack,Jeremiah Anderson,"Jeremiah Anderson, rebound defensive",52-32,player_event,2,810.0,rebound,defensive,player,False
+6624357,2nd Half,67,13:25:00,Merrimack,App State,App State,Jaylen Colon,"Jaylen Colon, rebound defensive",52-32,player_event,2,805.0,rebound,defensive,player,False
+6624357,2nd Half,79,12:56:00,Merrimack,App State,App State,Hermann Koffi,"Hermann Koffi, rebound defensive",55-32,player_event,2,776.0,rebound,defensive,player,False
+6624357,2nd Half,80,12:39:00,Merrimack,App State,App State,Team,"Team, rebound offensivedeadball",55-32,player_event,2,759.0,rebound,offensive,team,True
+6624357,2nd Half,82,12:39:00,Merrimack,App State,App State,Team,"Team, rebound offensivedeadball",55-32,player_event,2,759.0,rebound,offensive,team,True
+6624357,2nd Half,91,12:38:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, rebound offensive",55-32,player_event,2,758.0,rebound,offensive,player,False
+6624357,2nd Half,93,12:34:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, rebound offensive",55-32,player_event,2,754.0,rebound,offensive,player,False
+6624357,2nd Half,95,12:29:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., rebound defensive",55-32,player_event,2,749.0,rebound,defensive,player,False
+6624357,2nd Half,97,12:16:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, rebound defensive",55-32,player_event,2,736.0,rebound,defensive,player,False
+6624357,2nd Half,99,11:45:00,Merrimack,App State,Merrimack,Ayden Johnson,"Ayden Johnson, rebound defensive",55-32,player_event,2,705.0,rebound,defensive,player,False
+6624357,2nd Half,102,10:43:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, rebound offensive",55-34,player_event,2,643.0,rebound,offensive,player,False
+6624357,2nd Half,112,10:35:00,Merrimack,App State,Merrimack,Team,"Team, rebound offensivedeadball",55-34,player_event,2,635.0,rebound,offensive,team,True
+6624357,2nd Half,119,10:32:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, rebound defensive",55-34,player_event,2,632.0,rebound,defensive,player,False
+6624357,2nd Half,121,10:03:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, rebound offensive",55-34,player_event,2,603.0,rebound,offensive,player,False
+6624357,2nd Half,123,09:44:00,Merrimack,App State,Merrimack,John Skoric,"John Skoric, rebound defensive",55-34,player_event,2,584.0,rebound,defensive,player,False
+6624357,2nd Half,131,08:04:00,Merrimack,App State,Merrimack,John Skoric,"John Skoric, rebound defensive",55-39,player_event,2,484.0,rebound,defensive,player,False
+6624357,2nd Half,158,07:00:00,Merrimack,App State,App State,Team,"Team, rebound offensivedeadball",58-39,player_event,2,420.0,rebound,offensive,team,True
+6624357,2nd Half,166,06:09:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, rebound offensive",59-41,player_event,2,369.0,rebound,offensive,player,False
+6624357,2nd Half,173,04:45:00,Merrimack,App State,App State,Team,"Team, rebound defensive team;",59-43,player_event,2,285.0,rebound,defensive,team,False
+6624357,2nd Half,177,04:14:00,Merrimack,App State,Merrimack,Jeremiah Anderson,"Jeremiah Anderson, rebound defensive",59-43,player_event,2,254.0,rebound,defensive,player,False
+6624357,2nd Half,181,04:09:00,Merrimack,App State,App State,Team,"Team, rebound defensive team;",59-43,player_event,2,249.0,rebound,defensive,team,False
+6624357,2nd Half,183,03:41:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, rebound offensive",59-43,player_event,2,221.0,rebound,offensive,player,False
+6624357,2nd Half,191,03:15:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, rebound offensive",59-43,player_event,2,195.0,rebound,offensive,player,False
+6624357,2nd Half,193,03:13:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, rebound defensive",59-44,player_event,2,193.0,rebound,defensive,player,False
+6624357,2nd Half,195,02:39:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., rebound defensive",59-44,player_event,2,159.0,rebound,defensive,player,False
+6624357,2nd Half,200,01:38:00,Merrimack,App State,App State,Ben Kopetzki,"Ben Kopetzki, rebound defensive",61-46,player_event,2,98.0,rebound,defensive,player,False
+6624357,2nd Half,202,01:13:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, rebound defensive",61-46,player_event,2,73.0,rebound,defensive,player,False
+6624357,2nd Half,210,00:52:00,Merrimack,App State,Merrimack,Todd Brogna,"Todd Brogna, rebound offensive",61-46,player_event,2,52.0,rebound,offensive,player,False
+6624357,2nd Half,220,00:01:30,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, rebound defensive",63-49,player_event,2,1.3,rebound,defensive,player,False

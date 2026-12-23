@@ -1,0 +1,47 @@
+Downloading NCAA game 6624355 from https://stats.ncaa.org/contests/6624355/play_by_play
+'1st Half'
+'2nd Half'
+Raw HTML saved to C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6624355\6624355_raw.html
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+     team  points  est_possessions  off_eff  def_eff
+Grambling      89             67.8    131.3    127.1
+      NIU      87             68.5    127.1    131.3
+
+TEAM MINUTES VALIDATION
+     team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Grambling        12006.3        9             12000            6.3        200.105       FAIL
+      NIU        12006.3       10             12000            6.3        200.105       FAIL
+
+LINEUP VALIDATION
+FAIL
+
+LINEUP ERRORS
+     team  period  clock                                           error
+      NIU       2    9.3    Colin Hardrick subbed out but was not active
+      NIU       2    9.3 Bennett Basich subbed in but was already active
+      NIU       2    6.3    Bennett Basich subbed out but was not active
+      NIU       2    6.3                     Expected 5 players, found 6
+      NIU       2    4.5                     Expected 5 players, found 6
+      NIU       2    3.1                     Expected 5 players, found 6
+      NIU       2    0.0                     Period ended with 6 players
+Grambling       2    6.3       Mekhi Fitts subbed out but was not active
+Grambling       2    6.3                     Expected 5 players, found 6
+Grambling       2    3.1                     Expected 5 players, found 6
+Grambling       2    0.0                     Period ended with 6 players
+
+First analytically final: 2nd Half 01:57:00 (83-79)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 01:57:00 (83-79) — Max Weisbrod, assist
+Left analytically final: 2nd Half 01:57:00 (83-79) — Trevor Polite, 2pt layup pointsinthepaint;  made
+Entered analytically final: 2nd Half 01:41:00 (85-79) — Dwayne Pierce, 2pt dunk pointsinthepaint;  made
+Left analytically final: 2nd Half 01:31:00 (85-82) — David Douglas Jr., 3pt jumpshot   made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+     team  points est_possessions  off_eff  def_eff
+Grambling      89          67.775    131.3    123.4
+      NIU      82          66.450    123.4    131.3
+Game ID: 6624355
+Total records: 572
+Periods found: 2

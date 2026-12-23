@@ -1,0 +1,101 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654138,1st Half,6,19:41:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, foulon",0-0,player_event,1,1181.0,foul_drawn,
+6654138,1st Half,9,19:41:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, foul personal shooting;2freethrow;",0-0,player_event,1,1181.0,foul_committed,shooting
+6654138,1st Half,14,19:09:00,Memphis,Iowa St.,Memphis,Maxim Logue,"Maxim Logue, foul personal",2-0,player_event,1,1149.0,foul_committed,personal
+6654138,1st Half,15,19:09:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, foulon",2-0,player_event,1,1149.0,foul_drawn,
+6654138,1st Half,18,18:44:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foulon",2-0,player_event,1,1124.0,foul_drawn,
+6654138,1st Half,20,18:44:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foul personal shooting;2freethrow;",2-0,player_event,1,1124.0,foul_committed,shooting
+6654138,1st Half,33,17:29:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foulon",6-4,player_event,1,1049.0,foul_drawn,
+6654138,1st Half,34,17:29:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, foul personal shooting;2freethrow;",6-4,player_event,1,1049.0,foul_committed,shooting
+6654138,1st Half,44,16:52:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foul personal",7-4,player_event,1,1012.0,foul_committed,personal
+6654138,1st Half,45,16:52:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, foulon",7-4,player_event,1,1012.0,foul_drawn,
+6654138,1st Half,49,16:20:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, foul personal",7-4,player_event,1,980.0,foul_committed,personal
+6654138,1st Half,51,16:20:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, foulon",7-4,player_event,1,980.0,foul_drawn,
+6654138,1st Half,59,15:34:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foulon",7-9,player_event,1,934.0,foul_drawn,
+6654138,1st Half,66,15:34:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, foul personal shooting;2freethrow;",7-9,player_event,1,934.0,foul_committed,shooting
+6654138,1st Half,74,15:02:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, foul personal shooting;2freethrow;",11-9,player_event,1,902.0,foul_committed,shooting
+6654138,1st Half,76,15:02:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, foulon",11-9,player_event,1,902.0,foul_drawn,
+6654138,1st Half,81,14:31:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foulon",11-9,player_event,1,871.0,foul_drawn,
+6654138,1st Half,85,14:31:00,Memphis,Iowa St.,Memphis,Maxim Logue,"Maxim Logue, foul personal shooting;2freethrow;",11-9,player_event,1,871.0,foul_committed,shooting
+6654138,1st Half,103,13:32:00,Memphis,Iowa St.,Memphis,Jerry Deng,"Jerry Deng, foul personal",13-10,player_event,1,812.0,foul_committed,personal
+6654138,1st Half,105,13:32:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, foulon",13-10,player_event,1,812.0,foul_drawn,
+6654138,1st Half,112,12:55:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foul personal",13-10,player_event,1,775.0,foul_committed,personal
+6654138,1st Half,113,12:55:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, foulon",13-10,player_event,1,775.0,foul_drawn,
+6654138,1st Half,128,11:15:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, foul personal shooting;2freethrow;",18-14,player_event,1,675.0,foul_committed,shooting
+6654138,1st Half,130,11:15:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foulon",18-14,player_event,1,675.0,foul_drawn,
+6654138,1st Half,151,10:29:00,Memphis,Iowa St.,Memphis,Josh Holloway,"Josh Holloway, foul personal shooting;2freethrow;",19-14,player_event,1,629.0,foul_committed,shooting
+6654138,1st Half,152,10:29:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foulon",19-14,player_event,1,629.0,foul_drawn,
+6654138,1st Half,161,09:43:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, foul personal shooting;oneandone;",19-16,player_event,1,583.0,foul_committed,shooting
+6654138,1st Half,162,09:43:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, foulon",19-16,player_event,1,583.0,foul_drawn,
+6654138,1st Half,170,09:18:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, foul personal shooting;2freethrow;",19-19,player_event,1,558.0,foul_committed,shooting
+6654138,1st Half,174,09:18:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foulon",19-19,player_event,1,558.0,foul_drawn,
+6654138,1st Half,175,09:07:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, foul personal shooting;1freethrow;",21-21,player_event,1,547.0,foul_committed,shooting
+6654138,1st Half,177,09:07:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., foulon",21-21,player_event,1,547.0,foul_drawn,
+6654138,1st Half,199,06:19:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, foulon",30-29,player_event,1,379.0,foul_drawn,
+6654138,1st Half,200,06:19:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foul personal shooting;1freethrow;",30-29,player_event,1,379.0,foul_committed,shooting
+6654138,1st Half,210,06:09:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foul personal shooting;2freethrow;",30-30,player_event,1,369.0,foul_committed,shooting
+6654138,1st Half,211,06:09:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foulon",30-30,player_event,1,369.0,foul_drawn,
+6654138,1st Half,223,05:47:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., foulon",32-30,player_event,1,347.0,foul_drawn,
+6654138,1st Half,224,05:47:00,Memphis,Iowa St.,Memphis,Brandin Cummings,"Brandin Cummings, foul personal shooting;2freethrow;",32-30,player_event,1,347.0,foul_committed,shooting
+6654138,1st Half,249,04:32:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, foulon",32-31,player_event,1,272.0,foul_drawn,
+6654138,1st Half,252,04:32:00,Memphis,Iowa St.,Memphis,Brandin Cummings,"Brandin Cummings, foul personal 2freethrow;",32-31,player_event,1,272.0,foul_committed,personal
+6654138,1st Half,262,04:18:00,Memphis,Iowa St.,Memphis,Jerry Deng,"Jerry Deng, foul offensive",32-32,player_event,1,258.0,foul_committed,offensive
+6654138,1st Half,263,04:18:00,Memphis,Iowa St.,Iowa St.,Leon Bond III,"Leon Bond III, foulon",32-32,player_event,1,258.0,foul_drawn,
+6654138,1st Half,265,04:04:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, foul personal shooting;2freethrow;",32-32,player_event,1,244.0,foul_committed,shooting
+6654138,1st Half,268,04:04:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, foulon",32-32,player_event,1,244.0,foul_drawn,
+6654138,1st Half,271,03:44:00,Memphis,Iowa St.,Memphis,Jerry Deng,"Jerry Deng, foul personal shooting;2freethrow;",32-33,player_event,1,224.0,foul_committed,shooting
+6654138,1st Half,273,03:44:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, foulon",32-33,player_event,1,224.0,foul_drawn,
+6654138,1st Half,294,01:57:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, foul offensive",34-37,player_event,1,117.0,foul_committed,offensive
+6654138,1st Half,296,01:57:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, foulon",34-37,player_event,1,117.0,foul_drawn,
+6654138,1st Half,301,01:28:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, foul personal 2freethrow;",34-37,player_event,1,88.0,foul_committed,personal
+6654138,1st Half,304,01:28:00,Memphis,Iowa St.,Memphis,Josh Holloway,"Josh Holloway, foulon",34-37,player_event,1,88.0,foul_drawn,
+6654138,1st Half,308,01:04:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, foul personal 2freethrow;",36-37,player_event,1,64.0,foul_committed,personal
+6654138,1st Half,312,01:04:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, foulon",36-37,player_event,1,64.0,foul_drawn,
+6654138,2nd Half,15,19:17:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, foulon",40-39,player_event,2,1157.0,foul_drawn,
+6654138,2nd Half,17,19:17:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, foul personal",40-39,player_event,2,1157.0,foul_committed,personal
+6654138,2nd Half,29,17:57:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, foulon",40-39,player_event,2,1077.0,foul_drawn,
+6654138,2nd Half,31,17:57:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foul personal",40-39,player_event,2,1077.0,foul_committed,personal
+6654138,2nd Half,44,16:53:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, foul personal",43-39,player_event,2,1013.0,foul_committed,personal
+6654138,2nd Half,45,16:53:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foulon",43-39,player_event,2,1013.0,foul_drawn,
+6654138,2nd Half,51,16:16:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, foul offensive",45-39,player_event,2,976.0,foul_committed,offensive
+6654138,2nd Half,55,16:16:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foulon",45-39,player_event,2,976.0,foul_drawn,
+6654138,2nd Half,57,16:01:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, foul personal",45-39,player_event,2,961.0,foul_committed,personal
+6654138,2nd Half,60,16:01:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, foulon",45-39,player_event,2,961.0,foul_drawn,
+6654138,2nd Half,69,15:09:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, foulon",45-42,player_event,2,909.0,foul_drawn,
+6654138,2nd Half,70,15:09:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, foul personal shooting;2freethrow;",45-42,player_event,2,909.0,foul_committed,shooting
+6654138,2nd Half,91,13:10:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foul personal shooting;1freethrow;",48-48,player_event,2,790.0,foul_committed,shooting
+6654138,2nd Half,92,13:10:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., foulon",48-48,player_event,2,790.0,foul_drawn,
+6654138,2nd Half,95,13:00:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, foul personal shooting;2freethrow;",48-48,player_event,2,780.0,foul_committed,shooting
+6654138,2nd Half,96,13:00:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, foulon",48-48,player_event,2,780.0,foul_drawn,
+6654138,2nd Half,116,12:04:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foul personal shooting;2freethrow;",53-50,player_event,2,724.0,foul_committed,shooting
+6654138,2nd Half,118,12:04:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foulon",53-50,player_event,2,724.0,foul_drawn,
+6654138,2nd Half,121,11:16:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foulon",55-52,player_event,2,676.0,foul_drawn,
+6654138,2nd Half,123,11:16:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, foul personal shooting;2freethrow;",55-52,player_event,2,676.0,foul_committed,shooting
+6654138,2nd Half,128,11:08:00,Memphis,Iowa St.,Memphis,Cello Jackson Jr,"Cello Jackson Jr, foul personal",56-52,player_event,2,668.0,foul_committed,personal
+6654138,2nd Half,129,11:08:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foulon",56-52,player_event,2,668.0,foul_drawn,
+6654138,2nd Half,142,09:50:00,Memphis,Iowa St.,Memphis,Cello Jackson Jr,"Cello Jackson Jr, foul personal",58-54,player_event,2,590.0,foul_committed,personal
+6654138,2nd Half,143,09:50:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, foulon",58-54,player_event,2,590.0,foul_drawn,
+6654138,2nd Half,165,08:12:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, foul personal shooting;2freethrow;",63-58,player_event,2,492.0,foul_committed,shooting
+6654138,2nd Half,166,08:12:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foulon",63-58,player_event,2,492.0,foul_drawn,
+6654138,2nd Half,182,07:05:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foulon",63-60,player_event,2,425.0,foul_drawn,
+6654138,2nd Half,183,07:05:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foul personal oneandone;",63-60,player_event,2,425.0,foul_committed,personal
+6654138,2nd Half,193,05:57:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, foulon",66-62,player_event,2,357.0,foul_drawn,
+6654138,2nd Half,195,05:57:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foul personal oneandone;",66-62,player_event,2,357.0,foul_committed,personal
+6654138,2nd Half,213,04:19:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, foul personal 2freethrow;",69-64,player_event,2,259.0,foul_committed,personal
+6654138,2nd Half,214,04:19:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, foulon",69-64,player_event,2,259.0,foul_drawn,
+6654138,2nd Half,225,03:36:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, foul offensive",69-66,player_event,2,216.0,foul_committed,offensive
+6654138,2nd Half,233,03:36:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., foulon",69-66,player_event,2,216.0,foul_drawn,
+6654138,2nd Half,237,03:23:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, foul personal shooting;2freethrow;",69-66,player_event,2,203.0,foul_committed,shooting
+6654138,2nd Half,239,03:23:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, foulon",69-66,player_event,2,203.0,foul_drawn,
+6654138,2nd Half,246,03:15:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., foulon",69-67,player_event,2,195.0,foul_drawn,
+6654138,2nd Half,250,03:15:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, foul personal shooting;2freethrow;",69-67,player_event,2,195.0,foul_committed,shooting
+6654138,2nd Half,257,02:39:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, foul personal shooting;2freethrow;",71-69,player_event,2,159.0,foul_committed,shooting
+6654138,2nd Half,258,02:39:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foulon",71-69,player_event,2,159.0,foul_drawn,
+6654138,2nd Half,278,01:00:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, foulon",75-71,player_event,2,60.0,foul_drawn,
+6654138,2nd Half,279,01:00:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, foul personal 2freethrow;",75-71,player_event,2,60.0,foul_committed,personal
+6654138,2nd Half,284,00:34:60,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, foul personal shooting;2freethrow;",78-73,player_event,2,34.6,foul_committed,shooting
+6654138,2nd Half,285,00:34:60,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, foulon",78-73,player_event,2,34.6,foul_drawn,
+6654138,2nd Half,291,00:20:90,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, foul personal oneandone;",78-74,player_event,2,20.9,foul_committed,personal
+6654138,2nd Half,292,00:20:90,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, foulon",78-74,player_event,2,20.9,foul_drawn,
+6654138,2nd Half,307,00:09:60,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, foulon",80-76,player_event,2,9.6,foul_drawn,
+6654138,2nd Half,310,00:09:60,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, foul personal 2freethrow;",80-76,player_event,2,9.6,foul_committed,personal

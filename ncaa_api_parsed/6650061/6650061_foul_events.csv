@@ -1,0 +1,39 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650061,1st Half,19,17:05,Harvard,UChicago,UChicago,DJ Harvey,"DJ Harvey, foul personal",5-4,player_event,24,DJ Harvey personal foul (Robert Hinton draws the foul),1,1025.0,foul_committed,personal
+6650061,1st Half,20,17:05,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, foulon",5-4,player_event,24,DJ Harvey personal foul (Robert Hinton draws the foul),1,1025.0,foul_drawn,
+6650061,1st Half,55,13:10,Harvard,UChicago,Harvard,Ben Eisendrath,"Ben Eisendrath, foul shooting",7-9,player_event,66,Ben Eisendrath shooting foul (DJ Harvey draws the foul),1,790.0,foul_committed,shooting
+6650061,1st Half,56,13:10,Harvard,UChicago,UChicago,DJ Harvey,"DJ Harvey, foulon",7-9,player_event,66,Ben Eisendrath shooting foul (DJ Harvey draws the foul),1,790.0,foul_drawn,
+6650061,1st Half,63,13:02,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, foul personal",7-11,player_event,73,Arhan Lapsiwala personal foul (Tey Barbour draws the foul),1,782.0,foul_committed,personal
+6650061,1st Half,64,13:02,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, foulon",7-11,player_event,73,Arhan Lapsiwala personal foul (Tey Barbour draws the foul),1,782.0,foul_drawn,
+6650061,1st Half,85,09:46,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, foul personal",15-11,player_event,98,Arhan Lapsiwala personal foul (Tey Barbour draws the foul),1,586.0,foul_committed,personal
+6650061,1st Half,86,09:46,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, foulon",15-11,player_event,98,Arhan Lapsiwala personal foul (Tey Barbour draws the foul),1,586.0,foul_drawn,
+6650061,1st Half,105,07:48,Harvard,UChicago,UChicago,Shane Wellman,"Shane Wellman, foul personal",22-11,player_event,120,Shane Wellman personal foul (Tey Barbour draws the foul),1,468.0,foul_committed,personal
+6650061,1st Half,106,07:48,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, foulon",22-11,player_event,120,Shane Wellman personal foul (Tey Barbour draws the foul),1,468.0,foul_drawn,
+6650061,1st Half,116,05:57,Harvard,UChicago,Harvard,Frankie Mannino,"Frankie Mannino, foul personal",27-14,player_event,131,Frankie Mannino personal foul (Luke Smith draws the foul),1,357.0,foul_committed,personal
+6650061,1st Half,117,05:57,Harvard,UChicago,UChicago,Luke Smith,"Luke Smith, foulon",27-14,player_event,131,Frankie Mannino personal foul (Luke Smith draws the foul),1,357.0,foul_drawn,
+6650061,1st Half,131,04:42,Harvard,UChicago,UChicago,Luke Smith,"Luke Smith, foul shooting",29-14,player_event,147,Luke Smith shooting foul (Ben Eisendrath draws the foul),1,282.0,foul_committed,shooting
+6650061,1st Half,132,04:42,Harvard,UChicago,Harvard,Ben Eisendrath,"Ben Eisendrath, foulon",29-14,player_event,147,Luke Smith shooting foul (Ben Eisendrath draws the foul),1,282.0,foul_drawn,
+6650061,1st Half,139,04:27,Harvard,UChicago,Harvard,Brandon Burrell,"Brandon Burrell, foul personal",31-14,player_event,154,Brandon Burrell personal foul (DJ Harvey draws the foul),1,267.0,foul_committed,personal
+6650061,1st Half,140,04:27,Harvard,UChicago,UChicago,DJ Harvey,"DJ Harvey, foulon",31-14,player_event,154,Brandon Burrell personal foul (DJ Harvey draws the foul),1,267.0,foul_drawn,
+6650061,1st Half,143,04:11,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, foul personal",31-14,player_event,158,Robert Hinton personal foul (Luke Smith draws the foul),1,251.0,foul_committed,personal
+6650061,1st Half,144,04:11,Harvard,UChicago,UChicago,Luke Smith,"Luke Smith, foulon",31-14,player_event,158,Robert Hinton personal foul (Luke Smith draws the foul),1,251.0,foul_drawn,
+6650061,2nd Half,9,19:23,Harvard,UChicago,UChicago,Phillip Lawrence,"Phillip Lawrence, foul shooting",38-20,player_event,10,Phillip Lawrence shooting foul (Tey Barbour draws the foul),2,1163.0,foul_committed,shooting
+6650061,2nd Half,10,19:23,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, foulon",38-20,player_event,10,Phillip Lawrence shooting foul (Tey Barbour draws the foul),2,1163.0,foul_drawn,
+6650061,2nd Half,33,16:45,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, foul shooting",43-23,player_event,35,Robert Hinton shooting foul (Arhan Lapsiwala draws the foul),2,1005.0,foul_committed,shooting
+6650061,2nd Half,34,16:45,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, foulon",43-23,player_event,35,Robert Hinton shooting foul (Arhan Lapsiwala draws the foul),2,1005.0,foul_drawn,
+6650061,2nd Half,59,12:56,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, foul personal",47-30,player_event,64,Daniel Cochran personal foul (Julian Adigun draws the foul),2,776.0,foul_committed,personal
+6650061,2nd Half,60,12:56,Harvard,UChicago,Harvard,Julian Adigun,"Julian Adigun, foulon",47-30,player_event,64,Daniel Cochran personal foul (Julian Adigun draws the foul),2,776.0,foul_drawn,
+6650061,2nd Half,96,08:37,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, foul personal",51-35,player_event,109,Thomas Batties II personal foul (Jacob Randall draws the foul),2,517.0,foul_committed,personal
+6650061,2nd Half,97,08:37,Harvard,UChicago,UChicago,Jacob Randall,"Jacob Randall, foulon",51-35,player_event,109,Thomas Batties II personal foul (Jacob Randall draws the foul),2,517.0,foul_drawn,
+6650061,2nd Half,106,07:31,Harvard,UChicago,UChicago,Jacob Randall,"Jacob Randall, foul personal",53-35,player_event,118,Jacob Randall personal foul (Tey Barbour draws the foul),2,451.0,foul_committed,personal
+6650061,2nd Half,107,07:31,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, foulon",53-35,player_event,118,Jacob Randall personal foul (Tey Barbour draws the foul),2,451.0,foul_drawn,
+6650061,2nd Half,119,06:58,Harvard,UChicago,Harvard,Frankie Mannino,"Frankie Mannino, foul shooting",55-35,player_event,130,Frankie Mannino shooting foul (Noah Pit draws the foul),2,418.0,foul_committed,shooting
+6650061,2nd Half,120,06:58,Harvard,UChicago,UChicago,Noah Pit,"Noah Pit, foulon",55-35,player_event,130,Frankie Mannino shooting foul (Noah Pit draws the foul),2,418.0,foul_drawn,
+6650061,2nd Half,125,06:31,Harvard,UChicago,Harvard,Jason Singleton,"Jason Singleton, foul shooting",55-36,player_event,136,Jason Singleton shooting foul (Arhan Lapsiwala draws the foul),2,391.0,foul_committed,shooting
+6650061,2nd Half,126,06:31,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, foulon",55-36,player_event,136,Jason Singleton shooting foul (Arhan Lapsiwala draws the foul),2,391.0,foul_drawn,
+6650061,2nd Half,153,03:02,Harvard,UChicago,Harvard,Frankie Mannino,"Frankie Mannino, foul personal",57-39,player_event,167,Frankie Mannino personal foul (Arhan Lapsiwala draws the foul),2,182.0,foul_committed,personal
+6650061,2nd Half,154,03:02,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, foulon",57-39,player_event,167,Frankie Mannino personal foul (Arhan Lapsiwala draws the foul),2,182.0,foul_drawn,
+6650061,2nd Half,162,02:26,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, foul shooting",57-41,player_event,176,Arhan Lapsiwala shooting foul (Xavier Nesbitt draws the foul),2,146.0,foul_committed,shooting
+6650061,2nd Half,163,02:26,Harvard,UChicago,Harvard,Xavier Nesbitt,"Xavier Nesbitt, foulon",57-41,player_event,176,Arhan Lapsiwala shooting foul (Xavier Nesbitt draws the foul),2,146.0,foul_drawn,
+6650061,2nd Half,182,01:19,Harvard,UChicago,UChicago,Stanyslas Dhondt,"Stanyslas Dhondt, foul shooting",61-44,player_event,197,Stanyslas Dhondt shooting foul (Jason Singleton draws the foul),2,79.0,foul_committed,shooting
+6650061,2nd Half,183,01:19,Harvard,UChicago,Harvard,Jason Singleton,"Jason Singleton, foulon",61-44,player_event,197,Stanyslas Dhondt shooting foul (Jason Singleton draws the foul),2,79.0,foul_drawn,

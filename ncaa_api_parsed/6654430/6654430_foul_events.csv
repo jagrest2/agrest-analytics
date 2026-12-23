@@ -1,0 +1,59 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654430,1st Half,30,16:07,Montana,Oregon,Montana,Jalen Brown,"Jalen Brown, foul personal",12-4,player_event,36,Jalen Brown personal foul (Taylor Bol Bowen draws the foul),1,967.0,foul_committed,personal
+6654430,1st Half,31,16:07,Montana,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, foulon",12-4,player_event,36,Jalen Brown personal foul (Taylor Bol Bowen draws the foul),1,967.0,foul_drawn,
+6654430,1st Half,57,14:48,Montana,Oregon,Montana,Josiah Sanders,"Josiah Sanders, foul personal",12-9,player_event,64,Josiah Sanders personal foul (Tyrone Riley IV draws the foul),1,888.0,foul_committed,personal
+6654430,1st Half,58,14:48,Montana,Oregon,Oregon,Tyrone Riley IV,"Tyrone Riley IV, foulon",12-9,player_event,64,Josiah Sanders personal foul (Tyrone Riley IV draws the foul),1,888.0,foul_drawn,
+6654430,1st Half,65,13:53,Montana,Oregon,Montana,Semaj Carter,"Semaj Carter, foul shooting",12-13,player_event,72,Semaj Carter shooting foul (Tyrone Riley IV draws the foul),1,833.0,foul_committed,shooting
+6654430,1st Half,66,13:53,Montana,Oregon,Oregon,Tyrone Riley IV,"Tyrone Riley IV, foulon",12-13,player_event,72,Semaj Carter shooting foul (Tyrone Riley IV draws the foul),1,833.0,foul_drawn,
+6654430,1st Half,79,13:05,Montana,Oregon,Oregon,Wei Lin,"Wei Lin, foul personal",12-13,player_event,87,Wei Lin personal foul (Josiah Sanders draws the foul),1,785.0,foul_committed,personal
+6654430,1st Half,80,13:05,Montana,Oregon,Montana,Josiah Sanders,"Josiah Sanders, foulon",12-13,player_event,87,Wei Lin personal foul (Josiah Sanders draws the foul),1,785.0,foul_drawn,
+6654430,1st Half,87,12:42,Montana,Oregon,Montana,Clayton Mpiana,"Clayton Mpiana, foul personal",14-13,player_event,94,Clayton Mpiana personal foul (Sean Stewart draws the foul),1,762.0,foul_committed,personal
+6654430,1st Half,88,12:42,Montana,Oregon,Oregon,Sean Stewart,"Sean Stewart, foulon",14-13,player_event,94,Clayton Mpiana personal foul (Sean Stewart draws the foul),1,762.0,foul_drawn,
+6654430,1st Half,132,08:39,Montana,Oregon,Montana,Connor Dick,"Connor Dick, foul personal",14-24,player_event,144,Connor Dick personal foul (Jasper Johnson draws the foul),1,519.0,foul_committed,personal
+6654430,1st Half,133,08:39,Montana,Oregon,Oregon,Jasper Johnson,"Jasper Johnson, foulon",14-24,player_event,144,Connor Dick personal foul (Jasper Johnson draws the foul),1,519.0,foul_drawn,
+6654430,1st Half,147,07:54,Montana,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, foul personal",16-25,player_event,158,Taylor Bol Bowen personal foul (Josiah Sanders draws the foul),1,474.0,foul_committed,personal
+6654430,1st Half,148,07:54,Montana,Oregon,Montana,Josiah Sanders,"Josiah Sanders, foulon",16-25,player_event,158,Taylor Bol Bowen personal foul (Josiah Sanders draws the foul),1,474.0,foul_drawn,
+6654430,1st Half,156,07:49,Montana,Oregon,Oregon,Pharaoh Compton,"Pharaoh Compton, foul shooting",16-25,player_event,166,Pharaoh Compton shooting foul (Josiah Sanders draws the foul),1,469.0,foul_committed,shooting
+6654430,1st Half,157,07:49,Montana,Oregon,Montana,Josiah Sanders,"Josiah Sanders, foulon",16-25,player_event,166,Pharaoh Compton shooting foul (Josiah Sanders draws the foul),1,469.0,foul_drawn,
+6654430,1st Half,179,04:57,Montana,Oregon,Oregon,Fred Payne,"Fred Payne, foul personal",23-29,player_event,192,Fred Payne personal foul (LoLo Rudolph draws the foul),1,297.0,foul_committed,personal
+6654430,1st Half,180,04:57,Montana,Oregon,Montana,LoLo Rudolph,"LoLo Rudolph, foulon",23-29,player_event,192,Fred Payne personal foul (LoLo Rudolph draws the foul),1,297.0,foul_drawn,
+6654430,1st Half,187,04:06,Montana,Oregon,Oregon,Seven Spurlock,"Seven Spurlock, foul personal",23-29,player_event,201,Seven Spurlock personal foul (Jordan Clark draws the foul),1,246.0,foul_committed,personal
+6654430,1st Half,188,04:06,Montana,Oregon,Montana,Jordan Clark,"Jordan Clark, foulon",23-29,player_event,201,Seven Spurlock personal foul (Jordan Clark draws the foul),1,246.0,foul_drawn,
+6654430,1st Half,194,03:03,Montana,Oregon,Montana,Tyler Thompson,"Tyler Thompson, foul shooting",26-31,player_event,208,Tyler Thompson shooting foul (Taylor Bol Bowen draws the foul),1,183.0,foul_committed,shooting
+6654430,1st Half,195,03:03,Montana,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, foulon",26-31,player_event,208,Tyler Thompson shooting foul (Taylor Bol Bowen draws the foul),1,183.0,foul_drawn,
+6654430,1st Half,208,02:04,Montana,Oregon,Montana,LoLo Rudolph,"LoLo Rudolph, foul shooting",26-35,player_event,223,LoLo Rudolph shooting foul (Tyrone Riley IV draws the foul),1,124.0,foul_committed,shooting
+6654430,1st Half,209,02:04,Montana,Oregon,Oregon,Tyrone Riley IV,"Tyrone Riley IV, foulon",26-35,player_event,223,LoLo Rudolph shooting foul (Tyrone Riley IV draws the foul),1,124.0,foul_drawn,
+6654430,1st Half,218,01:29,Montana,Oregon,Montana,LoLo Rudolph,"LoLo Rudolph, foul personal",29-37,player_event,232,LoLo Rudolph personal foul (Malique Ewin draws the foul),1,89.0,foul_committed,personal
+6654430,1st Half,219,01:29,Montana,Oregon,Oregon,Malique Ewin,"Malique Ewin, foulon",29-37,player_event,232,LoLo Rudolph personal foul (Malique Ewin draws the foul),1,89.0,foul_drawn,
+6654430,1st Half,236,00:03,Montana,Oregon,Montana,Tyler Thompson,"Tyler Thompson, foul shooting",31-38,player_event,250,Tyler Thompson shooting foul (Tajh Ariza draws the foul),1,3.0,foul_committed,shooting
+6654430,1st Half,237,00:03,Montana,Oregon,Oregon,Tajh Ariza,"Tajh Ariza, foulon",31-38,player_event,250,Tyler Thompson shooting foul (Tajh Ariza draws the foul),1,3.0,foul_drawn,
+6654430,2nd Half,13,19:48,Montana,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, foul shooting",34-40,player_event,13,Taylor Bol Bowen shooting foul (Tyler Thompson draws the foul),2,1188.0,foul_committed,shooting
+6654430,2nd Half,14,19:48,Montana,Oregon,Montana,Tyler Thompson,"Tyler Thompson, foulon",34-40,player_event,13,Taylor Bol Bowen shooting foul (Tyler Thompson draws the foul),2,1188.0,foul_drawn,
+6654430,2nd Half,19,19:06,Montana,Oregon,Oregon,Tyrone Riley IV,"Tyrone Riley IV, foul personal",34-43,player_event,18,Tyrone Riley IV personal foul (Jalen Brown draws the foul),2,1146.0,foul_committed,personal
+6654430,2nd Half,20,19:06,Montana,Oregon,Montana,Jalen Brown,"Jalen Brown, foulon",34-43,player_event,18,Tyrone Riley IV personal foul (Jalen Brown draws the foul),2,1146.0,foul_drawn,
+6654430,2nd Half,28,18:06,Montana,Oregon,Montana,Connor Dick,"Connor Dick, foul personal",34-45,player_event,28,Connor Dick personal foul (Taylor Bol Bowen draws the foul),2,1086.0,foul_committed,personal
+6654430,2nd Half,29,18:06,Montana,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, foulon",34-45,player_event,28,Connor Dick personal foul (Taylor Bol Bowen draws the foul),2,1086.0,foul_drawn,
+6654430,2nd Half,30,18:03,Montana,Oregon,Montana,Clayton Mpiana,"Clayton Mpiana, foul personal",34-45,player_event,29,Clayton Mpiana personal foul (Malique Ewin draws the foul),2,1083.0,foul_committed,personal
+6654430,2nd Half,31,18:03,Montana,Oregon,Oregon,Malique Ewin,"Malique Ewin, foulon",34-45,player_event,29,Clayton Mpiana personal foul (Malique Ewin draws the foul),2,1083.0,foul_drawn,
+6654430,2nd Half,57,16:06,Montana,Oregon,Oregon,Andrew Meadow,"Andrew Meadow, foul personal",38-52,player_event,57,Andrew Meadow personal foul (Semaj Carter draws the foul),2,966.0,foul_committed,personal
+6654430,2nd Half,58,16:06,Montana,Oregon,Montana,Semaj Carter,"Semaj Carter, foulon",38-52,player_event,57,Andrew Meadow personal foul (Semaj Carter draws the foul),2,966.0,foul_drawn,
+6654430,2nd Half,61,15:55,Montana,Oregon,Montana,Semaj Carter,"Semaj Carter, foul shooting",38-52,player_event,61,Semaj Carter shooting foul (Tajh Ariza draws the foul),2,955.0,foul_committed,shooting
+6654430,2nd Half,62,15:55,Montana,Oregon,Oregon,Tajh Ariza,"Tajh Ariza, foulon",38-52,player_event,61,Semaj Carter shooting foul (Tajh Ariza draws the foul),2,955.0,foul_drawn,
+6654430,2nd Half,77,14:39,Montana,Oregon,Oregon,Tyrone Riley IV,"Tyrone Riley IV, foul shooting",43-55,player_event,77,Tyrone Riley IV shooting foul (Jalen Brown draws the foul),2,879.0,foul_committed,shooting
+6654430,2nd Half,78,14:39,Montana,Oregon,Montana,Jalen Brown,"Jalen Brown, foulon",43-55,player_event,77,Tyrone Riley IV shooting foul (Jalen Brown draws the foul),2,879.0,foul_drawn,
+6654430,2nd Half,99,12:44,Montana,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, foul personal",50-55,player_event,101,Taylor Bol Bowen personal foul (Semaj Carter draws the foul),2,764.0,foul_committed,personal
+6654430,2nd Half,100,12:44,Montana,Oregon,Montana,Semaj Carter,"Semaj Carter, foulon",50-55,player_event,101,Taylor Bol Bowen personal foul (Semaj Carter draws the foul),2,764.0,foul_drawn,
+6654430,2nd Half,107,11:49,Montana,Oregon,Oregon,Andrew Meadow,"Andrew Meadow, foul shooting",50-57,player_event,109,Andrew Meadow shooting foul (Jalen Brown draws the foul),2,709.0,foul_committed,shooting
+6654430,2nd Half,108,11:49,Montana,Oregon,Montana,Jalen Brown,"Jalen Brown, foulon",50-57,player_event,109,Andrew Meadow shooting foul (Jalen Brown draws the foul),2,709.0,foul_drawn,
+6654430,2nd Half,126,10:25,Montana,Oregon,Montana,Semaj Carter,"Semaj Carter, foul personal",57-57,player_event,129,Semaj Carter personal foul (Taylor Bol Bowen draws the foul),2,625.0,foul_committed,personal
+6654430,2nd Half,127,10:25,Montana,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, foulon",57-57,player_event,129,Semaj Carter personal foul (Taylor Bol Bowen draws the foul),2,625.0,foul_drawn,
+6654430,2nd Half,135,09:50,Montana,Oregon,Montana,Clayton Mpiana,"Clayton Mpiana, foul shooting",57-61,player_event,138,Clayton Mpiana shooting foul (Tyrone Riley IV draws the foul),2,590.0,foul_committed,shooting
+6654430,2nd Half,136,09:50,Montana,Oregon,Oregon,Tyrone Riley IV,"Tyrone Riley IV, foulon",57-61,player_event,138,Clayton Mpiana shooting foul (Tyrone Riley IV draws the foul),2,590.0,foul_drawn,
+6654430,2nd Half,141,09:31,Montana,Oregon,Oregon,Tyrone Riley IV,"Tyrone Riley IV, foul personal",57-62,player_event,143,Tyrone Riley IV personal foul (Jordan Clark draws the foul),2,571.0,foul_committed,personal
+6654430,2nd Half,142,09:31,Montana,Oregon,Montana,Jordan Clark,"Jordan Clark, foulon",57-62,player_event,143,Tyrone Riley IV personal foul (Jordan Clark draws the foul),2,571.0,foul_drawn,
+6654430,2nd Half,143,09:18,Montana,Oregon,Montana,Connor Dick,"Connor Dick, foul shooting",59-62,player_event,144,Connor Dick shooting foul (Malique Ewin draws the foul),2,558.0,foul_committed,shooting
+6654430,2nd Half,144,09:18,Montana,Oregon,Oregon,Malique Ewin,"Malique Ewin, foulon",59-62,player_event,144,Connor Dick shooting foul (Malique Ewin draws the foul),2,558.0,foul_drawn,
+6654430,2nd Half,149,08:52,Montana,Oregon,Montana,Connor Dick,"Connor Dick, foul personal",59-63,player_event,149,Connor Dick personal foul (Tyrone Riley IV draws the foul),2,532.0,foul_committed,personal
+6654430,2nd Half,150,08:52,Montana,Oregon,Oregon,Tyrone Riley IV,"Tyrone Riley IV, foulon",59-63,player_event,149,Connor Dick personal foul (Tyrone Riley IV draws the foul),2,532.0,foul_drawn,
+6654430,2nd Half,200,02:53,Montana,Oregon,Oregon,Wei Lin,"Wei Lin, foul personal",67-83,player_event,203,Wei Lin personal foul (Jordan Clark draws the foul),2,173.0,foul_committed,personal
+6654430,2nd Half,201,02:53,Montana,Oregon,Montana,Jordan Clark,"Jordan Clark, foulon",67-83,player_event,203,Wei Lin personal foul (Jordan Clark draws the foul),2,173.0,foul_drawn,

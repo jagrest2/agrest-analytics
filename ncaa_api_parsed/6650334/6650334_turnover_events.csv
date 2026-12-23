@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650334,1st Half,10,18:43,Long Beach St.,Utah,Utah,Malek Gomma,"Malek Gomma, turnover badpass",3-0,player_event,11,Malek Gomma turnover (bad pass),1,1123.0,turnover,player,bad_pass
+6650334,1st Half,13,18:03,Long Beach St.,Utah,Utah,Trey Campbell,"Trey Campbell, turnover lostball",5-0,player_event,14,Trey Campbell turnover (lost ball),1,1083.0,turnover,player,lost_ball
+6650334,1st Half,21,17:04,Long Beach St.,Utah,Long Beach St.,Yohann Sissoko,"Yohann Sissoko, turnover badpass",5-2,player_event,22,Yohann Sissoko turnover (bad pass),1,1024.0,turnover,player,bad_pass
+6650334,1st Half,38,15:45,Long Beach St.,Utah,Long Beach St.,Jack Payne,"Jack Payne, turnover badpass",5-10,player_event,41,Jack Payne turnover (bad pass),1,945.0,turnover,player,bad_pass
+6650334,1st Half,88,11:37,Long Beach St.,Utah,Utah,Jackson Holcombe,"Jackson Holcombe, turnover badpass",12-16,player_event,96,Jackson Holcombe turnover (bad pass),1,697.0,turnover,player,bad_pass
+6650334,1st Half,113,09:17,Long Beach St.,Utah,Utah,Malek Gomma,"Malek Gomma, turnover badpass",19-20,player_event,120,Malek Gomma turnover (bad pass),1,557.0,turnover,player,bad_pass
+6650334,1st Half,123,07:33,Long Beach St.,Utah,Utah,Trey Campbell,"Trey Campbell, turnover badpass",24-22,player_event,132,Trey Campbell turnover (bad pass),1,453.0,turnover,player,bad_pass
+6650334,1st Half,153,05:24,Long Beach St.,Utah,Utah,Malek Gomma,"Malek Gomma, turnover badpass",26-23,player_event,162,Malek Gomma turnover (bad pass),1,324.0,turnover,player,bad_pass
+6650334,1st Half,162,04:56,Long Beach St.,Utah,Utah,Zati Loubaki,"Zati Loubaki, turnover lostball",26-23,player_event,172,Zati Loubaki turnover (lost ball),1,296.0,turnover,player,lost_ball
+6650334,1st Half,170,04:31,Long Beach St.,Utah,Utah,Taison Chatman,"Taison Chatman, turnover out of bounds",29-23,player_event,179,Taison Chatman turnover (out of bounds),1,271.0,turnover,player,other
+6650334,1st Half,180,03:58,Long Beach St.,Utah,Utah,Taison Chatman,"Taison Chatman, turnover offensive",32-23,player_event,189,Taison Chatman turnover (offensive foul),1,238.0,turnover,player,offensive
+6650334,1st Half,188,03:19,Long Beach St.,Utah,Utah,TJ Burch,"TJ Burch, turnover badpass",35-23,player_event,197,TJ Burch turnover (bad pass),1,199.0,turnover,player,bad_pass
+6650334,1st Half,197,01:59,Long Beach St.,Utah,Long Beach St.,Yohann Sissoko,"Yohann Sissoko, turnover traveling",35-25,player_event,209,Yohann Sissoko turnover (traveling),1,119.0,turnover,player,travel
+6650334,2nd Half,17,18:30,Long Beach St.,Utah,Utah,Jackson Holcombe,"Jackson Holcombe, turnover lostball",47-30,player_event,17,Jackson Holcombe turnover (lost ball),2,1110.0,turnover,player,lost_ball
+6650334,2nd Half,28,17:51,Long Beach St.,Utah,Long Beach St.,McCaden Adams,"McCaden Adams, turnover traveling",47-33,player_event,28,McCaden Adams turnover (traveling),2,1071.0,turnover,player,travel
+6650334,2nd Half,39,16:21,Long Beach St.,Utah,Long Beach St.,Max Vanlaningham,"Max Vanlaningham, turnover badpass",47-38,player_event,41,Max Vanlaningham turnover (bad pass),2,981.0,turnover,player,bad_pass
+6650334,2nd Half,66,13:50,Long Beach St.,Utah,Long Beach St.,Yohann Sissoko,"Yohann Sissoko, turnover lostball",52-45,player_event,68,Yohann Sissoko turnover (lost ball),2,830.0,turnover,player,lost_ball
+6650334,2nd Half,74,13:14,Long Beach St.,Utah,Utah,Alec Anigbata,"Alec Anigbata, turnover lostball",52-45,player_event,76,Alec Anigbata turnover (lost ball),2,794.0,turnover,player,lost_ball
+6650334,2nd Half,89,12:07,Long Beach St.,Utah,Utah,Jackson Holcombe,"Jackson Holcombe, turnover lostball",56-48,player_event,90,Jackson Holcombe turnover (lost ball),2,727.0,turnover,player,lost_ball
+6650334,2nd Half,106,11:22,Long Beach St.,Utah,Long Beach St.,Yohann Sissoko,"Yohann Sissoko, turnover badpass",56-48,player_event,105,Yohann Sissoko turnover (bad pass),2,682.0,turnover,player,bad_pass
+6650334,2nd Half,110,10:47,Long Beach St.,Utah,Long Beach St.,Yohann Sissoko,"Yohann Sissoko, turnover lostball",56-51,player_event,109,Yohann Sissoko turnover (lost ball),2,647.0,turnover,player,lost_ball
+6650334,2nd Half,176,05:21,Long Beach St.,Utah,Utah,Alec Anigbata,"Alec Anigbata, turnover badpass",57-60,player_event,181,Alec Anigbata turnover (bad pass),2,321.0,turnover,player,bad_pass
+6650334,2nd Half,196,03:39,Long Beach St.,Utah,Long Beach St.,McCaden Adams,"McCaden Adams, turnover lostball",59-62,player_event,198,McCaden Adams turnover (lost ball),2,219.0,turnover,player,lost_ball
+6650334,2nd Half,211,02:55,Long Beach St.,Utah,Utah,Utes,"Utes, turnover shot clock violation",59-64,player_event,214,Utes turnover (shot clock violation),2,175.0,turnover,player,other
+6650334,2nd Half,212,02:35,Long Beach St.,Utah,Long Beach St.,McCaden Adams,"McCaden Adams, turnover lostball",59-64,player_event,215,McCaden Adams turnover (lost ball),2,155.0,turnover,player,lost_ball

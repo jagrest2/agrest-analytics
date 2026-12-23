@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654615,1st Half,8,19:16,Davidson,Washington St.,Davidson,Josh Scovens,"Josh Scovens, block",2-1,player_event,7,Josh Scovens blocks Tyler Kropp's two point layup,1,1156.0,block
+6654615,1st Half,18,17:44,Davidson,Washington St.,Davidson,Ian Platteeuw,"Ian Platteeuw, block",5-1,player_event,19,Ian Platteeuw blocks Ladji Dembele's two point layup,1,1064.0,block
+6654615,1st Half,121,08:44,Davidson,Washington St.,Washington St.,Mohamed Sankhe,"Mohamed Sankhe, block",16-13,player_event,133,Mohamed Sankhe blocks Josh Scovens's two point layup,1,524.0,block
+6654615,2nd Half,122,09:39,Davidson,Washington St.,Davidson,Ian Platteeuw,"Ian Platteeuw, block",51-40,player_event,124,Ian Platteeuw blocks Ladji Dembele's two point layup,2,579.0,block

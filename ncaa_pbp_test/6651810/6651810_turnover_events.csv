@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651810,1st Half,13,18:47:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, turnover badpass",2-2,player_event,1,1127.0,turnover,player,bad_pass
+6651810,1st Half,20,18:24:00,Illinois,Duke,Duke,Dame Sarr,"Dame Sarr, turnover offensive",2-4,player_event,1,1104.0,turnover,player,offensive
+6651810,1st Half,29,17:49:00,Illinois,Duke,Duke,Cayden Boozer,"Cayden Boozer, turnover offensive",3-4,player_event,1,1069.0,turnover,player,offensive
+6651810,1st Half,49,16:41:00,Illinois,Duke,Illinois,Tomislav Ivisic,"Tomislav Ivisic, turnover travel",5-5,player_event,1,1001.0,turnover,player,travel
+6651810,1st Half,71,14:27:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, turnover lostball",7-8,player_event,1,867.0,turnover,player,lost_ball
+6651810,1st Half,91,13:40:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, turnover badpass",7-10,player_event,1,820.0,turnover,player,bad_pass
+6651810,1st Half,109,12:34:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, turnover offensive",11-15,player_event,1,754.0,turnover,player,offensive
+6651810,1st Half,115,12:27:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, turnover travel",11-17,player_event,1,747.0,turnover,player,travel
+6651810,1st Half,123,12:04:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, turnover lostball",13-17,player_event,1,724.0,turnover,player,lost_ball
+6651810,1st Half,186,08:06:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, turnover offensive",22-22,player_event,1,486.0,turnover,player,offensive
+6651810,1st Half,210,06:16:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, turnover badpass",31-24,player_event,1,376.0,turnover,player,bad_pass
+6651810,1st Half,267,02:22:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, turnover lostball",34-29,player_event,1,142.0,turnover,player,lost_ball
+6651810,1st Half,274,01:41:00,Illinois,Duke,Duke,Cayden Boozer,"Cayden Boozer, turnover lostball",36-29,player_event,1,101.0,turnover,player,lost_ball
+6651810,2nd Half,8,19:53:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, turnover badpass",42-32,player_event,2,1193.0,turnover,player,bad_pass
+6651810,2nd Half,20,19:15:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, turnover badpass",42-32,player_event,2,1155.0,turnover,player,bad_pass
+6651810,2nd Half,32,18:34:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, turnover lostball",44-34,player_event,2,1114.0,turnover,player,lost_ball
+6651810,2nd Half,102,14:56:00,Illinois,Duke,Duke,Dame Sarr,"Dame Sarr, turnover badpass",58-42,player_event,2,896.0,turnover,player,bad_pass
+6651810,2nd Half,174,12:42:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, turnover lostball",69-46,player_event,2,762.0,turnover,player,lost_ball
+6651810,2nd Half,221,10:01:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, turnover travel",74-57,player_event,2,601.0,turnover,player,travel
+6651810,2nd Half,224,09:49:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, turnover travel",74-57,player_event,2,589.0,turnover,player,travel
+6651810,2nd Half,250,08:22:00,Illinois,Duke,Duke,Deron Rippey Jr.,"Deron Rippey Jr., turnover lostball",78-64,player_event,2,502.0,turnover,player,lost_ball
+6651810,2nd Half,274,07:14:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, turnover badpass",81-64,player_event,2,434.0,turnover,player,bad_pass
+6651810,2nd Half,310,04:22:00,Illinois,Duke,Duke,Dame Sarr,"Dame Sarr, turnover lostball",90-71,player_event,2,262.0,turnover,player,lost_ball
+6651810,2nd Half,343,02:39:00,Illinois,Duke,Duke,Deron Rippey Jr.,"Deron Rippey Jr., turnover badpass",94-76,player_event,2,159.0,turnover,player,bad_pass
+6651810,2nd Half,359,00:58:60,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, turnover badpass",99-76,player_event,2,58.6,turnover,player,bad_pass
+6651810,2nd Half,362,00:36:80,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, turnover badpass",99-76,player_event,2,36.8,turnover,player,bad_pass
+6651810,2nd Half,364,00:05:80,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, turnover lostball",99-78,player_event,2,5.8,turnover,player,lost_ball

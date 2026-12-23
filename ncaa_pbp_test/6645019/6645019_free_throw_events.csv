@@ -1,0 +1,78 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6645019,1st Half,21,17:43:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",3-4,player_event,1,1063.0,free_throw,2,2,made,False,False,False
+6645019,1st Half,24,17:43:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   made",3-3,player_event,1,1063.0,free_throw,1,2,made,False,False,False
+6645019,1st Half,28,17:26:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, freethrow 2of2   made",5-4,player_event,1,1046.0,free_throw,2,2,made,False,False,False
+6645019,1st Half,30,17:26:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, freethrow 1of2   made",4-4,player_event,1,1046.0,free_throw,1,2,made,False,False,False
+6645019,1st Half,39,16:50:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 1of2 fastbreak;  made",5-5,player_event,1,1010.0,free_throw,1,2,made,True,False,False
+6645019,1st Half,40,16:50:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 2of2 fastbreak;  made",5-6,player_event,1,1010.0,free_throw,2,2,made,True,False,False
+6645019,1st Half,78,13:30:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, freethrow 1of1 fastbreak;fromturnover;  missed",7-6,player_event,1,810.0,free_throw,1,1,missed,True,False,True
+6645019,1st Half,96,12:35:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of1   missed",9-8,player_event,1,755.0,free_throw,1,1,missed,False,False,False
+6645019,1st Half,100,12:19:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of2   made",10-8,player_event,1,739.0,free_throw,1,2,made,False,False,False
+6645019,1st Half,102,12:19:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 2of2   missed",10-8,player_event,1,739.0,free_throw,2,2,missed,False,False,False
+6645019,1st Half,109,11:58:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, freethrow 2of2   made",10-9,player_event,1,718.0,free_throw,2,2,made,False,False,False
+6645019,1st Half,122,11:58:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, freethrow 1of2   missed",10-8,player_event,1,718.0,free_throw,1,2,missed,False,False,False
+6645019,1st Half,127,11:36:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 2of2   made",12-9,player_event,1,696.0,free_throw,2,2,made,False,False,False
+6645019,1st Half,130,11:36:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 1of2   made",11-9,player_event,1,696.0,free_throw,1,2,made,False,False,False
+6645019,1st Half,139,10:46:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, freethrow 2of2 2ndchance;  made",14-12,player_event,1,646.0,free_throw,2,2,made,False,True,False
+6645019,1st Half,142,10:46:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, freethrow 1of2 2ndchance;  made",13-12,player_event,1,646.0,free_throw,1,2,made,False,True,False
+6645019,1st Half,146,10:13:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 1of2 fromturnover;  missed",14-15,player_event,1,613.0,free_throw,1,2,missed,False,False,True
+6645019,1st Half,152,10:12:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 2of2 fromturnover;  missed",14-15,player_event,1,612.0,free_throw,2,2,missed,False,False,True
+6645019,1st Half,175,08:11:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 2of2 fastbreak;fromturnover;  missed",21-15,player_event,1,491.0,free_throw,2,2,missed,True,False,True
+6645019,1st Half,179,08:11:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of2 fastbreak;fromturnover;  made",21-15,player_event,1,491.0,free_throw,1,2,made,True,False,True
+6645019,1st Half,187,07:57:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of1   made",21-18,player_event,1,477.0,free_throw,1,1,made,False,False,False
+6645019,1st Half,197,07:11:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of1   made",21-21,player_event,1,431.0,free_throw,1,1,made,False,False,False
+6645019,1st Half,213,05:30:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of2 2ndchance;  missed",25-23,player_event,1,330.0,free_throw,1,2,missed,False,True,False
+6645019,1st Half,222,05:29:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 2of2 2ndchance;  missed",25-23,player_event,1,329.0,free_throw,2,2,missed,False,True,False
+6645019,1st Half,228,04:46:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 2of2   made",25-25,player_event,1,286.0,free_throw,2,2,made,False,False,False
+6645019,1st Half,232,04:46:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 1of2   made",25-24,player_event,1,286.0,free_throw,1,2,made,False,False,False
+6645019,1st Half,251,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of1   made",28-30,player_event,1,188.0,free_throw,1,1,made,False,False,False
+6645019,2nd Half,14,19:07:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, freethrow 1of2 fastbreak;  missed",37-39,player_event,2,1147.0,free_throw,1,2,missed,True,False,False
+6645019,2nd Half,17,19:07:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, freethrow 2of2 fastbreak;  made",38-39,player_event,2,1147.0,free_throw,2,2,made,True,False,False
+6645019,2nd Half,23,18:13:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 2of2 fastbreak;fromturnover;  missed",38-42,player_event,2,1093.0,free_throw,2,2,missed,True,False,True
+6645019,2nd Half,24,18:13:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of2 fastbreak;fromturnover;  missed",38-42,player_event,2,1093.0,free_throw,1,2,missed,True,False,True
+6645019,2nd Half,34,17:45:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of2   missed",40-42,player_event,2,1065.0,free_throw,1,2,missed,False,False,False
+6645019,2nd Half,38,17:45:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 2of2   missed",40-42,player_event,2,1065.0,free_throw,2,2,missed,False,False,False
+6645019,2nd Half,83,13:00:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of1   made",57-51,player_event,2,780.0,free_throw,1,1,made,False,False,False
+6645019,2nd Half,90,12:26:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, freethrow 2of2   missed",57-53,player_event,2,746.0,free_throw,2,2,missed,False,False,False
+6645019,2nd Half,92,12:26:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, freethrow 1of2   missed",57-53,player_event,2,746.0,free_throw,1,2,missed,False,False,False
+6645019,2nd Half,109,11:05:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of1   made",61-55,player_event,2,665.0,free_throw,1,1,made,False,False,False
+6645019,2nd Half,130,09:02:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of2 fastbreak;  made",66-58,player_event,2,542.0,free_throw,1,2,made,True,False,False
+6645019,2nd Half,138,09:02:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 2of2 fastbreak;  made",66-59,player_event,2,542.0,free_throw,2,2,made,True,False,False
+6645019,2nd Half,153,07:56:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of1   missed",66-61,player_event,2,476.0,free_throw,1,1,missed,False,False,False
+6645019,2nd Half,159,07:39:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2 fastbreak;fromturnover;  made",66-63,player_event,2,459.0,free_throw,2,2,made,True,False,True
+6645019,2nd Half,162,07:39:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2 fastbreak;fromturnover;  made",66-62,player_event,2,459.0,free_throw,1,2,made,True,False,True
+6645019,2nd Half,169,07:02:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 2of2   made",66-65,player_event,2,422.0,free_throw,2,2,made,False,False,False
+6645019,2nd Half,170,07:02:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of2   made",66-64,player_event,2,422.0,free_throw,1,2,made,False,False,False
+6645019,2nd Half,182,06:14:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of1   made",69-68,player_event,2,374.0,free_throw,1,1,made,False,False,False
+6645019,2nd Half,186,05:36:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of2   made",69-69,player_event,2,336.0,free_throw,1,2,made,False,False,False
+6645019,2nd Half,191,05:36:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 2of2   made",69-70,player_event,2,336.0,free_throw,2,2,made,False,False,False
+6645019,2nd Half,223,03:02:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",71-74,player_event,2,182.0,free_throw,2,2,made,False,False,False
+6645019,2nd Half,230,03:02:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   made",71-73,player_event,2,182.0,free_throw,1,2,made,False,False,False
+6645019,2nd Half,239,01:38:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",77-78,player_event,2,98.0,free_throw,2,2,made,False,False,False
+6645019,2nd Half,242,01:38:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   made",77-77,player_event,2,98.0,free_throw,1,2,made,False,False,False
+6645019,1st OT,11,03:30:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of2   missed",85-82,player_event,3,210.0,free_throw,1,2,missed,False,False,False
+6645019,1st OT,15,03:30:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 2of2   missed",85-82,player_event,3,210.0,free_throw,2,2,missed,False,False,False
+6645019,1st OT,21,03:11:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   missed",85-82,player_event,3,191.0,free_throw,1,2,missed,False,False,False
+6645019,1st OT,24,03:11:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",85-83,player_event,3,191.0,free_throw,2,2,made,False,False,False
+6645019,1st OT,29,02:54:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of2   made",86-83,player_event,3,174.0,free_throw,1,2,made,False,False,False
+6645019,1st OT,33,02:52:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 2of2   missed",86-83,player_event,3,172.0,free_throw,2,2,missed,False,False,False
+6645019,1st OT,45,02:20:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of2 2ndchance;  made",86-84,player_event,3,140.0,free_throw,1,2,made,False,True,False
+6645019,1st OT,47,02:20:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 2of2 2ndchance;  made",86-85,player_event,3,140.0,free_throw,2,2,made,False,True,False
+6645019,1st OT,53,01:51:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 2of2   made",88-85,player_event,3,111.0,free_throw,2,2,made,False,False,False
+6645019,1st OT,56,01:51:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 1of2   made",87-85,player_event,3,111.0,free_throw,1,2,made,False,False,False
+6645019,1st OT,63,01:41:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of1   made",88-88,player_event,3,101.0,free_throw,1,1,made,False,False,False
+6645019,1st OT,77,00:06:20,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, freethrow 2of2 fromturnover;  made",91-91,player_event,3,6.2,free_throw,2,2,made,False,False,True
+6645019,1st OT,84,00:06:20,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, freethrow 1of2 fromturnover;  missed",90-91,player_event,3,6.2,free_throw,1,2,missed,False,False,True
+6645019,2nd OT,15,04:04:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, freethrow 2of2 2ndchance;  missed",91-93,player_event,4,244.0,free_throw,2,2,missed,False,True,False
+6645019,2nd OT,19,04:04:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, freethrow 1of2 2ndchance;  missed",91-93,player_event,4,244.0,free_throw,1,2,missed,False,True,False
+6645019,2nd OT,33,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of1   made",94-96,player_event,4,188.0,free_throw,1,1,made,False,False,False
+6645019,2nd OT,38,02:44:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 2of2   made",96-96,player_event,4,164.0,free_throw,2,2,made,False,False,False
+6645019,2nd OT,40,02:44:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 1of2   made",95-96,player_event,4,164.0,free_throw,1,2,made,False,False,False
+6645019,2nd OT,47,02:29:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   made",96-97,player_event,4,149.0,free_throw,1,2,made,False,False,False
+6645019,2nd OT,48,02:29:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",96-98,player_event,4,149.0,free_throw,2,2,made,False,False,False
+6645019,2nd OT,61,01:29:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, freethrow 1of2 2ndchance;  made",97-98,player_event,4,89.0,free_throw,1,2,made,False,True,False
+6645019,2nd OT,63,01:28:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, freethrow 2of2 2ndchance;  missed",97-98,player_event,4,88.0,free_throw,2,2,missed,False,True,False
+6645019,2nd OT,85,00:05:90,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 2of2 fromturnover;  made",98-98,player_event,4,5.9,free_throw,2,2,made,False,False,True
+6645019,2nd OT,88,00:05:90,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 1of2 fromturnover;  missed",97-98,player_event,4,5.9,free_throw,1,2,missed,False,False,True
+6645019,2nd OT,97,00:00:70,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2 fastbreak;  made",98-99,player_event,4,0.7,free_throw,1,2,made,True,False,False
+6645019,2nd OT,98,00:00:70,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2 fastbreak;  made",98-100,player_event,4,0.7,free_throw,2,2,made,True,False,False

@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654788,1st Half,3,19:28,NJIT,Iona,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., rebound defensive",0-0,player_event,4,"Mario Tatum, Jr. defensive rebound",1,1168.0,rebound,defensive,player,False
+6654788,1st Half,9,19:01,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",0-0,player_event,9,Keyshawn Mitchell defensive rebound,1,1141.0,rebound,defensive,player,False
+6654788,1st Half,11,18:32,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, rebound defensive",0-0,player_event,12,Aiden Disu defensive rebound,1,1112.0,rebound,defensive,player,False
+6654788,1st Half,13,18:27,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",0-0,player_event,15,Victor Vanderstraeten defensive rebound,1,1107.0,rebound,defensive,player,False
+6654788,1st Half,19,18:09,NJIT,Iona,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., rebound defensive",0-1,player_event,20,"Mario Tatum, Jr. defensive rebound",1,1089.0,rebound,defensive,player,False
+6654788,1st Half,21,17:43,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, rebound defensive",0-1,player_event,23,Aiden Disu defensive rebound,1,1063.0,rebound,defensive,player,False
+6654788,1st Half,24,17:23,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, rebound defensive",0-1,player_event,27,Aiden Disu defensive rebound,1,1043.0,rebound,defensive,player,False
+6654788,1st Half,27,17:00,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",0-1,player_event,31,Keyshawn Mitchell defensive rebound,1,1020.0,rebound,defensive,player,False
+6654788,1st Half,29,16:47,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",0-1,player_event,34,Victor Vanderstraeten defensive rebound,1,1007.0,rebound,defensive,player,False
+6654788,1st Half,39,15:16,NJIT,Iona,NJIT,David Bolden,"David Bolden, rebound defensive",5-3,player_event,45,David Bolden defensive rebound,1,916.0,rebound,defensive,player,False
+6654788,1st Half,44,14:28,NJIT,Iona,Iona,Oliver Sassella,"Oliver Sassella, rebound defensive",8-5,player_event,51,Oliver Sassella defensive rebound,1,868.0,rebound,defensive,player,False
+6654788,1st Half,57,14:08,NJIT,Iona,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",8-5,player_event,64,Matheo Coffi defensive rebound,1,848.0,rebound,defensive,player,False
+6654788,1st Half,63,12:31,NJIT,Iona,Iona,Ore Odutayo,"Ore Odutayo, rebound defensive",11-7,player_event,71,Ore Odutayo defensive rebound,1,751.0,rebound,defensive,player,False
+6654788,1st Half,69,11:50,NJIT,Iona,NJIT,Team,"Team, rebound defensive",11-9,player_event,78,Team defensive rebound,1,710.0,rebound,defensive,team,False
+6654788,1st Half,91,10:39,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",13-9,player_event,100,Victor Vanderstraeten defensive rebound,1,639.0,rebound,defensive,player,False
+6654788,1st Half,93,10:16,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",13-9,player_event,103,Keyshawn Mitchell defensive rebound,1,616.0,rebound,defensive,player,False
+6654788,1st Half,103,08:58,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",15-13,player_event,113,Keyshawn Mitchell defensive rebound,1,538.0,rebound,defensive,player,False
+6654788,1st Half,133,07:01,NJIT,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, rebound defensive",15-21,player_event,143,Sadiku Ibine Ayo defensive rebound,1,421.0,rebound,defensive,player,False
+6654788,1st Half,135,06:47,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",15-21,player_event,146,Keyshawn Mitchell defensive rebound,1,407.0,rebound,defensive,player,False
+6654788,1st Half,137,06:46,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",15-21,player_event,149,Victor Vanderstraeten defensive rebound,1,406.0,rebound,defensive,player,False
+6654788,1st Half,143,05:46,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",15-24,player_event,156,Keyshawn Mitchell defensive rebound,1,346.0,rebound,defensive,player,False
+6654788,1st Half,146,05:08,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, rebound defensive",15-26,player_event,160,Kevon Vanderhorst defensive rebound,1,308.0,rebound,defensive,player,False
+6654788,1st Half,150,04:29,NJIT,Iona,Iona,Team,"Team, rebound defensive",15-28,player_event,165,Team defensive rebound,1,269.0,rebound,defensive,team,False
+6654788,1st Half,166,03:23,NJIT,Iona,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",15-32,player_event,181,Matheo Coffi defensive rebound,1,203.0,rebound,defensive,player,False
+6654788,1st Half,180,03:00,NJIT,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, rebound defensive",15-35,player_event,196,Sadiku Ibine Ayo defensive rebound,1,180.0,rebound,defensive,player,False
+6654788,1st Half,187,02:10,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, rebound defensive",15-37,player_event,204,Kevon Vanderhorst defensive rebound,1,130.0,rebound,defensive,player,False
+6654788,1st Half,207,01:12,NJIT,Iona,NJIT,John Kelly,"John Kelly, rebound defensive",15-39,player_event,223,John Kelly defensive rebound,1,72.0,rebound,defensive,player,False
+6654788,1st Half,215,01:10,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",16-39,player_event,230,Keyshawn Mitchell defensive rebound,1,70.0,rebound,defensive,player,False
+6654788,1st Half,217,00:47,NJIT,Iona,NJIT,David Bolden,"David Bolden, rebound defensive",16-39,player_event,233,David Bolden defensive rebound,1,47.0,rebound,defensive,player,False
+6654788,1st Half,225,00:26,NJIT,Iona,NJIT,Team,"Team, rebound defensive",19-39,player_event,241,Team defensive rebound,1,26.0,rebound,defensive,team,False
+6654788,1st Half,229,00:02,NJIT,Iona,NJIT,Rocco Awad,"Rocco Awad, rebound defensive",19-39,player_event,246,Rocco Awad defensive rebound,1,2.0,rebound,defensive,player,False
+6654788,2nd Half,10,19:34,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",19-39,player_event,11,Victor Vanderstraeten defensive rebound,2,1174.0,rebound,defensive,player,False
+6654788,2nd Half,12,19:33,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",19-39,player_event,14,Victor Vanderstraeten defensive rebound,2,1173.0,rebound,defensive,player,False
+6654788,2nd Half,23,18:05,NJIT,Iona,Iona,Kosy Akametu,"Kosy Akametu, rebound defensive",25-41,player_event,26,Kosy Akametu defensive rebound,2,1085.0,rebound,defensive,player,False
+6654788,2nd Half,28,17:06,NJIT,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, rebound defensive",27-44,player_event,32,Sadiku Ibine Ayo defensive rebound,2,1026.0,rebound,defensive,player,False
+6654788,2nd Half,30,16:58,NJIT,Iona,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",27-44,player_event,35,Matheo Coffi defensive rebound,2,1018.0,rebound,defensive,player,False
+6654788,2nd Half,32,16:46,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, rebound defensive",27-44,player_event,38,Kevon Vanderhorst defensive rebound,2,1006.0,rebound,defensive,player,False
+6654788,2nd Half,42,16:22,NJIT,Iona,NJIT,Team,"Team, rebound defensive",27-44,player_event,47,Team defensive rebound,2,982.0,rebound,defensive,team,False
+6654788,2nd Half,53,15:54,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",29-45,player_event,57,Victor Vanderstraeten defensive rebound,2,954.0,rebound,defensive,player,False
+6654788,2nd Half,55,15:33,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, rebound defensive",29-45,player_event,60,Aiden Disu defensive rebound,2,933.0,rebound,defensive,player,False
+6654788,2nd Half,57,15:26,NJIT,Iona,Iona,Alliou Fall,"Alliou Fall, rebound defensive",29-45,player_event,63,Alliou Fall defensive rebound,2,926.0,rebound,defensive,player,False
+6654788,2nd Half,60,15:04,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, rebound defensive",29-47,player_event,67,Kevon Vanderhorst defensive rebound,2,904.0,rebound,defensive,player,False
+6654788,2nd Half,70,14:16,NJIT,Iona,Iona,Team,"Team, rebound defensive",31-49,player_event,75,Team defensive rebound,2,856.0,rebound,defensive,team,False
+6654788,2nd Half,72,13:46,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, rebound defensive",31-50,player_event,78,Kevon Vanderhorst defensive rebound,2,826.0,rebound,defensive,player,False
+6654788,2nd Half,74,13:31,NJIT,Iona,NJIT,Jayonni Durrough,"Jayonni Durrough, rebound defensive",31-50,player_event,81,Jayonni Durrough defensive rebound,2,811.0,rebound,defensive,player,False
+6654788,2nd Half,76,13:23,NJIT,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, rebound defensive",31-50,player_event,84,Sadiku Ibine Ayo defensive rebound,2,803.0,rebound,defensive,player,False
+6654788,2nd Half,78,13:01,NJIT,Iona,NJIT,David Bolden,"David Bolden, rebound defensive",31-50,player_event,87,David Bolden defensive rebound,2,781.0,rebound,defensive,player,False
+6654788,2nd Half,80,12:47,NJIT,Iona,Iona,Alliou Fall,"Alliou Fall, rebound defensive",31-50,player_event,90,Alliou Fall defensive rebound,2,767.0,rebound,defensive,player,False
+6654788,2nd Half,90,12:15,NJIT,Iona,Iona,Martin Kheil,"Martin Kheil, rebound defensive",31-50,player_event,101,Martin Kheil defensive rebound,2,735.0,rebound,defensive,player,False
+6654788,2nd Half,107,10:43,NJIT,Iona,NJIT,David Bolden,"David Bolden, rebound defensive",35-53,player_event,119,David Bolden defensive rebound,2,643.0,rebound,defensive,player,False
+6654788,2nd Half,109,10:35,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",35-53,player_event,122,Keyshawn Mitchell defensive rebound,2,635.0,rebound,defensive,player,False
+6654788,2nd Half,119,10:00,NJIT,Iona,Iona,Luke Jungers,"Luke Jungers, rebound defensive",35-56,player_event,132,Luke Jungers defensive rebound,2,600.0,rebound,defensive,player,False
+6654788,2nd Half,121,09:34,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",35-56,player_event,135,Keyshawn Mitchell defensive rebound,2,574.0,rebound,defensive,player,False
+6654788,2nd Half,125,09:13,NJIT,Iona,NJIT,Jayonni Durrough,"Jayonni Durrough, rebound defensive",35-56,player_event,140,Jayonni Durrough defensive rebound,2,553.0,rebound,defensive,player,False
+6654788,2nd Half,131,08:43,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",37-56,player_event,147,Keyshawn Mitchell defensive rebound,2,523.0,rebound,defensive,player,False
+6654788,2nd Half,155,07:03,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, rebound defensive",43-60,player_event,172,Aiden Disu defensive rebound,2,423.0,rebound,defensive,player,False
+6654788,2nd Half,159,06:54,NJIT,Iona,NJIT,Team,"Team, rebound defensive",43-60,player_event,177,Team defensive rebound,2,414.0,rebound,defensive,team,False
+6654788,2nd Half,161,06:50,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, rebound defensive",43-60,player_event,180,Keyshawn Mitchell defensive rebound,2,410.0,rebound,defensive,player,False
+6654788,2nd Half,168,06:16,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, rebound defensive",43-60,player_event,188,Kevon Vanderhorst defensive rebound,2,376.0,rebound,defensive,player,False
+6654788,2nd Half,173,05:07,NJIT,Iona,Iona,Alliou Fall,"Alliou Fall, rebound defensive",45-60,player_event,194,Alliou Fall defensive rebound,2,307.0,rebound,defensive,player,False
+6654788,2nd Half,175,05:03,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, rebound defensive",45-60,player_event,197,Aiden Disu defensive rebound,2,303.0,rebound,defensive,player,False
+6654788,2nd Half,177,04:49,NJIT,Iona,NJIT,AJ Altobelli,"AJ Altobelli, rebound defensive",45-60,player_event,200,AJ Altobelli defensive rebound,2,289.0,rebound,defensive,player,False
+6654788,2nd Half,183,04:06,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, rebound defensive",47-63,player_event,207,Kevon Vanderhorst defensive rebound,2,246.0,rebound,defensive,player,False
+6654788,2nd Half,195,03:27,NJIT,Iona,Iona,Martin Kheil,"Martin Kheil, rebound defensive",47-65,player_event,220,Martin Kheil defensive rebound,2,207.0,rebound,defensive,player,False
+6654788,2nd Half,204,02:37,NJIT,Iona,Iona,Team,"Team, rebound defensive",49-65,player_event,227,Team defensive rebound,2,157.0,rebound,defensive,team,False
+6654788,2nd Half,206,02:16,NJIT,Iona,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., rebound defensive",49-66,player_event,230,Brandon Stores Jr. defensive rebound,2,136.0,rebound,defensive,player,False
+6654788,2nd Half,210,02:08,NJIT,Iona,Iona,Martin Kheil,"Martin Kheil, rebound defensive",49-66,player_event,235,Martin Kheil defensive rebound,2,128.0,rebound,defensive,player,False
+6654788,2nd Half,233,01:31,NJIT,Iona,Iona,Team,"Team, rebound defensive",49-70,player_event,259,Team defensive rebound,2,91.0,rebound,defensive,team,False
+6654788,2nd Half,239,00:44,NJIT,Iona,NJIT,Jayonni Durrough,"Jayonni Durrough, rebound defensive",49-70,player_event,265,Jayonni Durrough defensive rebound,2,44.0,rebound,defensive,player,False
+6654788,2nd Half,241,00:43,NJIT,Iona,Iona,Alliou Fall,"Alliou Fall, rebound defensive",49-70,player_event,268,Alliou Fall defensive rebound,2,43.0,rebound,defensive,player,False
+6654788,2nd Half,245,00:30,NJIT,Iona,Iona,Ore Odutayo,"Ore Odutayo, rebound defensive",49-72,player_event,273,Ore Odutayo defensive rebound,2,30.0,rebound,defensive,player,False

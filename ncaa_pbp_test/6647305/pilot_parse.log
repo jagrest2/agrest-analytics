@@ -1,0 +1,34 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6647305\6647305_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points  est_possessions  off_eff  def_eff
+   Cornell      86             73.8    116.6    114.4
+Pepperdine      85             74.3    114.4    116.6
+
+TEAM MINUTES VALIDATION
+      team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+   Cornell        12000.0       13             12000   1.818989e-12          200.0       PASS
+Pepperdine        12000.0        9             12000   1.818989e-12          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+Analytically final: no qualifying play
+
+ANALYTICALLY FINAL TRANSITIONS
+No changes in status.
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points est_possessions  off_eff  def_eff
+   Cornell      86          73.750    116.6    114.4
+Pepperdine      85          74.300    114.4    116.6
+Game ID: 6647305
+Total records: 664
+Periods found: 2

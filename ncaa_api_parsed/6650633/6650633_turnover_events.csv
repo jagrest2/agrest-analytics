@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650633,1st Half,17,18:07,Cleveland St.,Missouri,Cleveland St.,Jordan Lowery,"Jordan Lowery, turnover badpass",0-7,player_event,18,Jordan Lowery turnover (bad pass),1,1087.0,turnover,player,bad_pass
+6650633,1st Half,66,13:35,Cleveland St.,Missouri,Cleveland St.,Jordan Lowery,"Jordan Lowery, turnover lostball",7-24,player_event,69,Jordan Lowery turnover (lost ball),1,815.0,turnover,player,lost_ball
+6650633,1st Half,107,11:19,Cleveland St.,Missouri,Cleveland St.,Deandre Jones,"Deandre Jones, turnover lostball",9-28,player_event,113,Deandre Jones turnover (lost ball),1,679.0,turnover,player,lost_ball
+6650633,1st Half,132,08:45,Cleveland St.,Missouri,Cleveland St.,Gavin Headings,"Gavin Headings, turnover badpass",9-32,player_event,144,Gavin Headings turnover (bad pass),1,525.0,turnover,player,bad_pass
+6650633,1st Half,135,08:17,Cleveland St.,Missouri,Cleveland St.,Curtis Stinson Jr.,"Curtis Stinson Jr., turnover badpass",9-34,player_event,147,Curtis Stinson Jr. turnover (bad pass),1,497.0,turnover,player,bad_pass
+6650633,1st Half,143,07:40,Cleveland St.,Missouri,Cleveland St.,"Owen Bronston, Jr.","Owen Bronston, Jr., turnover lostball",11-36,player_event,156,"Owen Bronston, Jr. turnover (lost ball)",1,460.0,turnover,player,lost_ball
+6650633,1st Half,154,07:28,Cleveland St.,Missouri,Missouri,Mark Mitchell,"Mark Mitchell, turnover badpass",11-36,player_event,167,Mark Mitchell turnover (bad pass),1,448.0,turnover,player,bad_pass
+6650633,1st Half,162,06:38,Cleveland St.,Missouri,Cleveland St.,Jordan Lowery,"Jordan Lowery, turnover badpass",13-39,player_event,175,Jordan Lowery turnover (bad pass),1,398.0,turnover,player,bad_pass
+6650633,1st Half,189,04:12,Cleveland St.,Missouri,Missouri,Jason Crowe Jr,"Jason Crowe Jr, turnover lostball",13-46,player_event,205,Jason Crowe Jr turnover (lost ball),1,252.0,turnover,player,lost_ball
+6650633,1st Half,236,00:37,Cleveland St.,Missouri,Cleveland St.,Curtis Stinson Jr.,"Curtis Stinson Jr., turnover badpass",18-53,player_event,254,Curtis Stinson Jr. turnover (bad pass),1,37.0,turnover,player,bad_pass
+6650633,2nd Half,15,19:01,Cleveland St.,Missouri,Cleveland St.,Curtis Stinson Jr.,"Curtis Stinson Jr., turnover badpass",21-58,player_event,14,Curtis Stinson Jr. turnover (bad pass),2,1141.0,turnover,player,bad_pass
+6650633,2nd Half,24,18:19,Cleveland St.,Missouri,Missouri,Jason Crowe Jr,"Jason Crowe Jr, turnover badpass",21-60,player_event,23,Jason Crowe Jr turnover (bad pass),2,1099.0,turnover,player,bad_pass
+6650633,2nd Half,26,17:58,Cleveland St.,Missouri,Cleveland St.,Rayvon Griffith,"Rayvon Griffith, turnover badpass",21-60,player_event,25,Rayvon Griffith turnover (bad pass),2,1078.0,turnover,player,bad_pass
+6650633,2nd Half,42,15:23,Cleveland St.,Missouri,Cleveland St.,Rayvon Griffith,"Rayvon Griffith, turnover badpass",25-71,player_event,42,Rayvon Griffith turnover (bad pass),2,923.0,turnover,player,bad_pass
+6650633,2nd Half,101,11:42,Cleveland St.,Missouri,Cleveland St.,Micah Bays,"Micah Bays, turnover badpass",32-77,player_event,101,Micah Bays turnover (bad pass),2,702.0,turnover,player,bad_pass
+6650633,2nd Half,104,11:17,Cleveland St.,Missouri,Cleveland St.,Micah Bays,"Micah Bays, turnover lostball",32-79,player_event,104,Micah Bays turnover (lost ball),2,677.0,turnover,player,lost_ball
+6650633,2nd Half,210,04:14,Cleveland St.,Missouri,Missouri,Aaron Rowe,"Aaron Rowe, turnover badpass",42-99,player_event,215,Aaron Rowe turnover (bad pass),2,254.0,turnover,player,bad_pass
+6650633,2nd Half,228,02:22,Cleveland St.,Missouri,Cleveland St.,Brandon White,"Brandon White, turnover lostball",44-104,player_event,235,Brandon White turnover (lost ball),2,142.0,turnover,player,lost_ball

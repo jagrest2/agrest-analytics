@@ -1,0 +1,69 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6656175,1st Half,11,19:12:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound defensive",0-2,player_event,1,1152.0,rebound,defensive,player,False
+6656175,1st Half,16,18:49:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, rebound offensive",0-3,player_event,1,1129.0,rebound,offensive,player,False
+6656175,1st Half,28,17:44:00,St. Francis (IL),UIC,UIC,Ahmad Henderson II,"Ahmad Henderson II, rebound defensive",3-5,player_event,1,1064.0,rebound,defensive,player,False
+6656175,1st Half,34,17:10:00,St. Francis (IL),UIC,St. Francis (IL),Nick Niego,"Nick Niego, rebound offensive",3-7,player_event,1,1030.0,rebound,offensive,player,False
+6656175,1st Half,36,16:51:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, rebound defensive",3-7,player_event,1,1011.0,rebound,defensive,player,False
+6656175,1st Half,43,15:49:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, rebound defensive",3-11,player_event,1,949.0,rebound,defensive,player,False
+6656175,1st Half,64,14:17:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, rebound offensive",6-16,player_event,1,857.0,rebound,offensive,player,False
+6656175,1st Half,69,14:00:00,St. Francis (IL),UIC,St. Francis (IL),Greyson Harrington,"Greyson Harrington, rebound defensive",6-16,player_event,1,840.0,rebound,defensive,player,False
+6656175,1st Half,71,13:59:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, rebound defensive",6-16,player_event,1,839.0,rebound,defensive,player,False
+6656175,1st Half,75,13:21:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound defensive",6-18,player_event,1,801.0,rebound,defensive,player,False
+6656175,1st Half,77,13:06:00,St. Francis (IL),UIC,St. Francis (IL),JaMil Wilson,"JaMil Wilson, rebound defensive",6-18,player_event,1,786.0,rebound,defensive,player,False
+6656175,1st Half,82,12:57:00,St. Francis (IL),UIC,UIC,Team,"Team, rebound offensive team;",6-18,player_event,1,777.0,rebound,offensive,team,False
+6656175,1st Half,90,12:17:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, rebound defensive",6-20,player_event,1,737.0,rebound,defensive,player,False
+6656175,1st Half,92,12:08:00,St. Francis (IL),UIC,St. Francis (IL),Greyson Harrington,"Greyson Harrington, rebound defensive",6-20,player_event,1,728.0,rebound,defensive,player,False
+6656175,1st Half,96,11:39:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound offensive",9-20,player_event,1,699.0,rebound,offensive,player,False
+6656175,1st Half,98,11:15:00,St. Francis (IL),UIC,St. Francis (IL),Team,"Team, rebound offensive team;",9-22,player_event,1,675.0,rebound,offensive,team,False
+6656175,1st Half,118,10:32:00,St. Francis (IL),UIC,UIC,Team,"Team, rebound defensivedeadball",9-24,player_event,1,632.0,rebound,defensive,team,True
+6656175,1st Half,122,10:01:00,St. Francis (IL),UIC,St. Francis (IL),Greyson Harrington,"Greyson Harrington, rebound defensive",9-24,player_event,1,601.0,rebound,defensive,player,False
+6656175,1st Half,138,09:03:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, rebound offensive",9-26,player_event,1,543.0,rebound,offensive,player,False
+6656175,1st Half,161,07:33:00,St. Francis (IL),UIC,St. Francis (IL),Team,"Team, rebound offensivedeadball",11-30,player_event,1,453.0,rebound,offensive,team,True
+6656175,1st Half,169,07:30:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, rebound defensive",12-30,player_event,1,450.0,rebound,defensive,player,False
+6656175,1st Half,174,06:34:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, rebound offensive",15-32,player_event,1,394.0,rebound,offensive,player,False
+6656175,1st Half,187,05:34:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, rebound offensive",18-34,player_event,1,334.0,rebound,offensive,player,False
+6656175,1st Half,213,03:19:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, rebound defensive",27-37,player_event,1,199.0,rebound,defensive,player,False
+6656175,1st Half,233,01:31:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, rebound defensive",29-43,player_event,1,91.0,rebound,defensive,player,False
+6656175,1st Half,242,01:19:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound offensive",29-43,player_event,1,79.0,rebound,offensive,player,False
+6656175,1st Half,250,00:35:80,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound defensive",31-48,player_event,1,35.8,rebound,defensive,player,False
+6656175,1st Half,260,00:18:10,St. Francis (IL),UIC,UIC,Team,"Team, rebound offensivedeadball",31-48,player_event,1,18.1,rebound,offensive,team,True
+6656175,2nd Half,20,18:14:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound offensive",34-55,player_event,2,1094.0,rebound,offensive,player,False
+6656175,2nd Half,21,18:12:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, rebound defensive",34-55,player_event,2,1092.0,rebound,defensive,player,False
+6656175,2nd Half,23,18:03:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, rebound defensive",34-55,player_event,2,1083.0,rebound,defensive,player,False
+6656175,2nd Half,31,17:57:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, rebound defensive",34-57,player_event,2,1077.0,rebound,defensive,player,False
+6656175,2nd Half,34,17:46:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, rebound offensive",34-57,player_event,2,1066.0,rebound,offensive,player,False
+6656175,2nd Half,37,17:31:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, rebound defensive",36-57,player_event,2,1051.0,rebound,defensive,player,False
+6656175,2nd Half,46,16:50:00,St. Francis (IL),UIC,UIC,Team,"Team, rebound defensive team;",36-61,player_event,2,1010.0,rebound,defensive,team,False
+6656175,2nd Half,62,15:21:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, rebound defensive",36-65,player_event,2,921.0,rebound,defensive,player,False
+6656175,2nd Half,64,15:04:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound defensive",36-65,player_event,2,904.0,rebound,defensive,player,False
+6656175,2nd Half,78,14:34:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, rebound defensive",36-65,player_event,2,874.0,rebound,defensive,player,False
+6656175,2nd Half,96,13:15:00,St. Francis (IL),UIC,St. Francis (IL),Joe Niego,"Joe Niego, rebound defensive",36-68,player_event,2,795.0,rebound,defensive,player,False
+6656175,2nd Half,105,11:57:00,St. Francis (IL),UIC,St. Francis (IL),Team,"Team, rebound offensive team;",38-70,player_event,2,717.0,rebound,offensive,team,False
+6656175,2nd Half,107,11:43:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, rebound defensive",38-70,player_event,2,703.0,rebound,defensive,player,False
+6656175,2nd Half,117,11:04:00,St. Francis (IL),UIC,St. Francis (IL),Joe Niego,"Joe Niego, rebound offensive",38-72,player_event,2,664.0,rebound,offensive,player,False
+6656175,2nd Half,124,10:30:00,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, rebound defensive",38-72,player_event,2,630.0,rebound,defensive,player,False
+6656175,2nd Half,142,09:29:00,St. Francis (IL),UIC,UIC,Team,"Team, rebound offensive team;",40-74,player_event,2,569.0,rebound,offensive,team,False
+6656175,2nd Half,145,09:17:00,St. Francis (IL),UIC,St. Francis (IL),Team,"Team, rebound defensive team;",40-74,player_event,2,557.0,rebound,defensive,team,False
+6656175,2nd Half,147,08:58:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, rebound defensive",40-74,player_event,2,538.0,rebound,defensive,player,False
+6656175,2nd Half,150,08:33:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, rebound offensive",40-74,player_event,2,513.0,rebound,offensive,player,False
+6656175,2nd Half,152,08:30:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, rebound defensive",40-74,player_event,2,510.0,rebound,defensive,player,False
+6656175,2nd Half,154,08:10:00,St. Francis (IL),UIC,UIC,Elijah Garrett,"Elijah Garrett, rebound defensive",40-74,player_event,2,490.0,rebound,defensive,player,False
+6656175,2nd Half,160,07:42:00,St. Francis (IL),UIC,UIC,Team,"Team, rebound offensive team;",40-74,player_event,2,462.0,rebound,offensive,team,False
+6656175,2nd Half,165,07:19:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, rebound offensive",40-74,player_event,2,439.0,rebound,offensive,player,False
+6656175,2nd Half,172,06:42:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, rebound defensive",42-77,player_event,2,402.0,rebound,defensive,player,False
+6656175,2nd Half,182,06:18:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound defensive",42-80,player_event,2,378.0,rebound,defensive,player,False
+6656175,2nd Half,187,05:53:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound offensive",42-80,player_event,2,353.0,rebound,offensive,player,False
+6656175,2nd Half,192,05:28:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, rebound defensive",42-83,player_event,2,328.0,rebound,defensive,player,False
+6656175,2nd Half,194,05:21:00,St. Francis (IL),UIC,St. Francis (IL),Nick Niego,"Nick Niego, rebound defensive",42-83,player_event,2,321.0,rebound,defensive,player,False
+6656175,2nd Half,198,05:07:00,St. Francis (IL),UIC,UIC,Ahmad Henderson II,"Ahmad Henderson II, rebound offensive",42-83,player_event,2,307.0,rebound,offensive,player,False
+6656175,2nd Half,204,04:57:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, rebound offensive",42-83,player_event,2,297.0,rebound,offensive,player,False
+6656175,2nd Half,215,04:36:00,St. Francis (IL),UIC,St. Francis (IL),Team,"Team, rebound defensive team;",42-85,player_event,2,276.0,rebound,defensive,team,False
+6656175,2nd Half,217,04:20:00,St. Francis (IL),UIC,St. Francis (IL),Team,"Team, rebound offensive team;",42-85,player_event,2,260.0,rebound,offensive,team,False
+6656175,2nd Half,233,03:54:00,St. Francis (IL),UIC,UIC,Team,"Team, rebound offensivedeadball",42-87,player_event,2,234.0,rebound,offensive,team,True
+6656175,2nd Half,235,03:54:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, rebound offensive",42-87,player_event,2,234.0,rebound,offensive,player,False
+6656175,2nd Half,239,03:30:00,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, rebound defensive",42-88,player_event,2,210.0,rebound,defensive,player,False
+6656175,2nd Half,253,02:18:00,St. Francis (IL),UIC,UIC,Team,"Team, rebound offensivedeadball",44-90,player_event,2,138.0,rebound,offensive,team,True
+6656175,2nd Half,260,02:05:00,St. Francis (IL),UIC,UIC,Team,"Team, rebound offensivedeadball",44-91,player_event,2,125.0,rebound,offensive,team,True
+6656175,2nd Half,270,01:28:00,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, rebound defensive",44-94,player_event,2,88.0,rebound,defensive,player,False
+6656175,2nd Half,278,00:43:20,St. Francis (IL),UIC,St. Francis (IL),Team,"Team, rebound offensivedeadball",44-96,player_event,2,43.2,rebound,offensive,team,True
+6656175,2nd Half,286,00:12:80,St. Francis (IL),UIC,UIC,Dikembe Shaw,"Dikembe Shaw, rebound defensive",47-96,player_event,2,12.8,rebound,defensive,player,False

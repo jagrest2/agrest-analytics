@@ -1,0 +1,77 @@
+period,source_row,clock,team,issue,detail,api_text
+1st Half,10,18:55,Liberty,duplicate_missed_field_goal,,Eli Herbertmisses three point jump shot
+1st Half,18,17:58,Liberty,duplicate_missed_field_goal,,Cooper Campbell misses two point layup
+1st Half,22,17:43,Boyce,duplicate_missed_field_goal,,Josh Sangallimisses two point jump shot
+1st Half,25,17:24,Liberty,duplicate_missed_field_goal,,Cooper Campbellmisses three point jump shot
+1st Half,33,16:39,Boyce,duplicate_missed_field_goal,,Josh Sangallimisses three point jump shot
+1st Half,38,16:18,Boyce,duplicate_missed_field_goal,,Boston Boikemisses three point jump shot
+1st Half,43,16:03,Boyce,duplicate_missed_field_goal,,Josh Sangallimisses three point jump shot
+1st Half,51,15:20,Boyce,duplicate_missed_field_goal,,Boston Boikemisses two point jump shot
+1st Half,55,15:14,Boyce,unmapped_event,,turnover (shot clock violation)
+1st Half,59,14:35,Boyce,duplicate_missed_field_goal,,Andrew Thomasmisses three point jump shot
+1st Half,74,13:09,Boyce,duplicate_missed_field_goal,,Andrew Thomas misses two point layup
+1st Half,81,12:22,Liberty,duplicate_missed_field_goal,,Cobi Campbellmisses three point jump shot
+1st Half,84,12:12,Liberty,duplicate_missed_field_goal,,Eli Herbertmisses three point jump shot
+1st Half,87,11:45,Boyce,duplicate_missed_field_goal,,Andrew Thomasmisses two point jump shot
+1st Half,111,10:40,Liberty,duplicate_missed_field_goal,,Cobi Campbellmisses three point jump shot
+1st Half,118,09:23,Boyce,duplicate_missed_field_goal,,Boston Boikemisses two point jump shot
+1st Half,121,09:16,Liberty,duplicate_missed_field_goal,,Cobi Campbellmisses three point jump shot
+1st Half,128,08:30,Boyce,duplicate_missed_field_goal,,Andrew Thomasmisses two point jump shot
+1st Half,141,08:25,Liberty,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Liberty-Drew Grimes
+1st Half,144,08:07,Boyce,duplicate_missed_field_goal,,Garrett Hatcher misses two point layup
+1st Half,147,08:05,Boyce,duplicate_missed_field_goal,,Garrett Hatcher misses two point layup
+1st Half,157,07:12,Boyce,duplicate_missed_field_goal,,Garrett Hatchermisses three point jump shot
+1st Half,160,07:00,Liberty,duplicate_missed_field_goal,,Ryan Jones Jr.misses three point jump shot
+1st Half,170,06:40,Boyce,duplicate_missed_field_goal,,Josh Sangallimisses two point jump shot
+1st Half,173,06:18,Liberty,duplicate_missed_field_goal,,TJ Drain misses two point layup
+1st Half,176,06:00,Boyce,duplicate_missed_field_goal,,Andrew Thomasmisses three point jump shot
+1st Half,179,05:55,Liberty,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Eli Herbert misses regular free throw 2 of 2
+1st Half,186,05:30,Boyce,duplicate_missed_field_goal,,Josh Sangallimisses three point jump shot
+1st Half,195,05:15,Boyce,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Matthew Shelton personal foul (Josh Sangalli draws the foul)
+1st Half,201,04:39,Boyce,duplicate_missed_field_goal,,Ben Coxmisses three point jump shot
+1st Half,207,04:01,Liberty,duplicate_missed_field_goal,,Matthew Sheltonmisses three point jump shot
+1st Half,210,03:43,Boyce,duplicate_missed_field_goal,,Seth Corbettmisses three point jump shot
+1st Half,232,02:53,Boyce,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Subbing out for Boyce-Josh Sangalli
+1st Half,241,01:56,Boyce,duplicate_missed_field_goal,,Ben Cox misses two point layup
+1st Half,257,00:51,Boyce,duplicate_missed_field_goal,,Landon Wellsmisses three point jump shot
+1st Half,260,00:39,Boyce,duplicate_missed_field_goal,,Boston Boikemisses three point jump shot
+1st Half,267,00:09,Liberty,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Subbing out for Liberty-Drew Grimes
+1st Half,276,00:09,Boyce,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Subbing out for Boyce-Andrew Thomas
+1st Half,278,00:09,Liberty,score_change_differs_from_play,"score change (-1, 0); play points (0, 0)",Subbing out for Liberty-Eli Herbert
+1st Half,279,00:03,Liberty,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Louis Monroe personal foul (Cooper Campbell draws the foul)
+1st Half,282,00:03,Boyce,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Boyce-Louis Monroe
+1st Half,286,00:00,Boyce,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",End of 1st.
+2nd Half,12,19:44,Boyce,duplicate_missed_field_goal,,Josh Sangalli misses two point layup
+2nd Half,17,19:11,Boyce,duplicate_missed_field_goal,,Andrew Thomasmisses three point jump shot
+2nd Half,20,19:03,Liberty,duplicate_missed_field_goal,,Eli Herbertmisses three point jump shot
+2nd Half,25,18:23,Liberty,duplicate_missed_field_goal,,Ryan Jones Jr.misses three point jump shot
+2nd Half,28,18:04,Boyce,duplicate_missed_field_goal,,Josh Sangallimisses two point jump shot
+2nd Half,33,17:40,Boyce,duplicate_missed_field_goal,,Boston Boikemisses three point jump shot
+2nd Half,36,17:30,Liberty,duplicate_missed_field_goal,,Cooper Campbell misses two point layup
+2nd Half,39,17:11,Boyce,duplicate_missed_field_goal,,Josh Sangallimisses two point jump shot
+2nd Half,46,16:39,Liberty,duplicate_missed_field_goal,,Eli Sancomb misses two point layup
+2nd Half,50,16:21,Liberty,duplicate_missed_field_goal,,Eli Herbertmisses three point jump shot
+2nd Half,53,16:14,Liberty,duplicate_missed_field_goal,,Eli Herbertmisses three point jump shot
+2nd Half,65,15:20,Liberty,score_change_differs_from_play,"score change (1, 3); play points (0, 3)",Cooper Campbell makes three point jump shot
+2nd Half,68,15:03,Boyce,duplicate_missed_field_goal,,Landon Wellsmisses three point jump shot
+2nd Half,82,14:08,Liberty,score_change_differs_from_play,"score change (1, 2); play points (0, 2)",Matthew Shelton makes two point layup
+2nd Half,88,13:24,Boyce,duplicate_missed_field_goal,,Andrew Thomas misses two point layup
+2nd Half,109,11:58,Liberty,duplicate_missed_field_goal,,Eli Sancombmisses three point jump shot
+2nd Half,112,11:50,Liberty,duplicate_missed_field_goal,,Drew Grimesmisses three point jump shot
+2nd Half,119,11:11,Liberty,score_change_differs_from_play,"score change (1, 2); play points (0, 2)",Cobi Campbell makes two point layup
+2nd Half,121,10:58,Boyce,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Boston Boike misses two point jump shot
+2nd Half,122,10:58,Boyce,duplicate_missed_field_goal,,Boston Boikemisses two point jump shot
+2nd Half,125,10:47,Liberty,duplicate_missed_field_goal,,Cobi Campbellmisses three point jump shot
+2nd Half,131,10:12,Boyce,duplicate_missed_field_goal,,Josh Sangallimisses three point jump shot
+2nd Half,157,08:46,Liberty,duplicate_missed_field_goal,,Zander Cartermisses three point jump shot
+2nd Half,168,07:24,Boyce,duplicate_missed_field_goal,,Luke Beemisses two point jump shot
+2nd Half,171,07:08,Liberty,duplicate_missed_field_goal,,Zander Cartermisses two point jump shot
+2nd Half,178,06:30,Boyce,duplicate_missed_field_goal,,Jaxon Morrismisses three point jump shot
+2nd Half,196,05:43,Liberty,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Zander Carter turnover (bad pass)
+2nd Half,199,05:18,Boyce,duplicate_missed_field_goal,,Luke Beemisses three point jump shot
+2nd Half,204,04:42,Boyce,duplicate_missed_field_goal,,Andrew Thomas misses two point layup
+2nd Half,261,02:30,Boyce,duplicate_missed_field_goal,,Luke Beemisses three point jump shot
+2nd Half,264,02:22,Boyce,duplicate_missed_field_goal,,Seth Corbettmisses two point jump shot
+2nd Half,270,01:03,Boyce,duplicate_missed_field_goal,,Louis Monroemisses two point jump shot
+2nd Half,280,00:08,Liberty,duplicate_missed_field_goal,,Drew Grimes misses two point layup
+2nd Half,284,00:00,Boyce,duplicate_missed_field_goal,,Deacon Molesmisses three point jump shot

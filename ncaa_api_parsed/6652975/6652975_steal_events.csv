@@ -1,0 +1,18 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6652975,1st Half,3,19:45,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, steal",0-0,player_event,3,Wyatt Mowery turnover (bad pass) (Ben Eisendrath steals),1,1185.0,steal
+6652975,1st Half,16,18:30,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, steal",2-4,player_event,17,Parker Spann turnover (lost ball) (Ben Eisendrath steals),1,1110.0,steal
+6652975,1st Half,47,16:53,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, steal",4-5,player_event,51,Aiden Li turnover (bad pass) (Robert Hinton steals),1,1013.0,steal
+6652975,1st Half,51,16:36,MIT,Harvard,Harvard,Julian Adigun,"Julian Adigun, steal",4-7,player_event,55,Isaac Dobie turnover (bad pass) (Julian Adigun steals),1,996.0,steal
+6652975,1st Half,60,15:59,MIT,Harvard,MIT,Steele Labagh,"Steele Labagh, steal",4-7,player_event,64,Ben Eisendrath turnover (bad pass) (Steele Labagh steals),1,959.0,steal
+6652975,1st Half,105,12:38,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, steal",6-15,player_event,111,Rome Delgado-Gonzalez turnover (bad pass) (Luca Ace-Nasteski steals),1,758.0,steal
+6652975,1st Half,112,11:52,MIT,Harvard,Harvard,Jason Singleton,"Jason Singleton, steal",6-17,player_event,118,Wyatt Mowery turnover (bad pass) (Jason Singleton steals),1,712.0,steal
+6652975,1st Half,165,07:50,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, steal",9-26,player_event,179,Michael Zhang turnover (bad pass) (Robert Hinton steals),1,470.0,steal
+6652975,1st Half,178,05:37,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, steal",11-30,player_event,193,Brandon Burrell turnover (bad pass) (Isaac Dobie steals),1,337.0,steal
+6652975,2nd Half,45,15:48,MIT,Harvard,MIT,Aiden Li,"Aiden Li, steal",28-51,player_event,43,Ben Eisendrath turnover (bad pass) (Aiden Li steals),2,948.0,steal
+6652975,2nd Half,76,13:17,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, steal",30-54,player_event,75,Noah Hicks turnover (lost ball) (Ben Eisendrath steals),2,797.0,steal
+6652975,2nd Half,89,12:26,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, steal",33-57,player_event,87,Isaac Dobie turnover (lost ball) (Ben Eisendrath steals),2,746.0,steal
+6652975,2nd Half,132,09:01,MIT,Harvard,MIT,Aiden Li,"Aiden Li, steal",35-64,player_event,134,Ben Eisendrath turnover (bad pass) (Aiden Li steals),2,541.0,steal
+6652975,2nd Half,166,06:47,MIT,Harvard,Harvard,Xavier Nesbitt,"Xavier Nesbitt, steal",39-67,player_event,170,Wyatt Mowery turnover (bad pass) (Xavier Nesbitt steals),2,407.0,steal
+6652975,2nd Half,188,05:52,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, steal",39-67,player_event,194,Dylan Campbell turnover (bad pass) (Luca Ace-Nasteski steals),2,352.0,steal
+6652975,2nd Half,196,05:19,MIT,Harvard,Harvard,Brandon Burrell,"Brandon Burrell, steal",39-67,player_event,203,Dylan Campbell turnover (bad pass) (Brandon Burrell steals),2,319.0,steal
+6652975,2nd Half,248,01:26,MIT,Harvard,Harvard,Payton Pitts,"Payton Pitts, steal",42-71,player_event,262,Cavan Pasek turnover (bad pass) (Payton Pitts steals),2,86.0,steal

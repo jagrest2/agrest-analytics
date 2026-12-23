@@ -1,0 +1,125 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,shot_value,shot_result,shot_fastbreak,shot_second_chance,shot_from_turnover,shot_in_paint,shot_blocked
+6661787,1st Half,6,19:48:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 2pt layup pointsinthepaint;  missed",0-0,player_event,1,1188.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,8,19:37:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 3pt jumpshot   made",3-0,player_event,1,1177.0,three_point_shot,3,made,False,False,False,False,False
+6661787,1st Half,14,18:49:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 2pt layup fromturnover;pointsinthepaint;  missed",3-0,player_event,1,1129.0,two_point_shot,2,missed,False,False,True,True,False
+6661787,1st Half,16,18:41:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 3pt jumpshot   missed",3-0,player_event,1,1121.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,20,18:25:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 2pt layup pointsinthepaint;  made",3-2,player_event,1,1105.0,two_point_shot,2,made,False,False,False,True,False
+6661787,1st Half,24,18:10:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 3pt jumpshot   made",6-2,player_event,1,1090.0,three_point_shot,3,made,False,False,False,False,False
+6661787,1st Half,25,17:57:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 3pt jumpshot   missed",6-2,player_event,1,1077.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,27,17:44:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, 2pt dunk 2ndchance;pointsinthepaint;  made",6-4,player_event,1,1064.0,two_point_shot,2,made,False,True,False,True,False
+6661787,1st Half,28,17:23:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 3pt jumpshot   missed",6-4,player_event,1,1043.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,30,17:17:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 2pt layup pointsinthepaint;fastbreak;  made",6-6,player_event,1,1037.0,two_point_shot,2,made,True,False,False,True,False
+6661787,1st Half,33,17:03:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, 3pt jumpshot fromturnover;  missed",6-6,player_event,1,1023.0,three_point_shot,3,missed,False,False,True,False,False
+6661787,1st Half,35,16:31:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 3pt jumpshot   missed",6-6,player_event,1,991.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,40,16:05:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, 3pt jumpshot fromturnover;blocked;  missed",6-6,player_event,1,965.0,three_point_shot,3,missed,False,False,True,False,True
+6661787,1st Half,46,15:55:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 3pt jumpshot 2ndchance;fromturnover;  missed",6-6,player_event,1,955.0,three_point_shot,3,missed,False,True,True,False,False
+6661787,1st Half,48,15:36:00,Reinhardt,Mercer,Reinhardt,Joseph Raines,"Joseph Raines, 2pt pullupjumpshot   missed",6-6,player_event,1,936.0,two_point_shot,2,missed,False,False,False,False,False
+6661787,1st Half,52,15:14:00,Reinhardt,Mercer,Mercer,Quinton Perkins II,"Quinton Perkins II, 3pt jumpshot   missed",6-6,player_event,1,914.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,54,15:09:00,Reinhardt,Mercer,Mercer,Quinton Perkins II,"Quinton Perkins II, 3pt jumpshot 2ndchance;  missed",6-6,player_event,1,909.0,three_point_shot,3,missed,False,True,False,False,False
+6661787,1st Half,56,14:41:00,Reinhardt,Mercer,Reinhardt,Chance Wilson,"Chance Wilson, 3pt jumpshot   missed",6-6,player_event,1,881.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,58,14:32:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 3pt jumpshot 2ndchance;  made",9-6,player_event,1,872.0,three_point_shot,3,made,False,True,False,False,False
+6661787,1st Half,66,13:58:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 3pt jumpshot fromturnover;  missed",9-6,player_event,1,838.0,three_point_shot,3,missed,False,False,True,False,False
+6661787,1st Half,68,13:43:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 3pt jumpshot   made",9-9,player_event,1,823.0,three_point_shot,3,made,False,False,False,False,False
+6661787,1st Half,75,12:55:00,Reinhardt,Mercer,Mercer,Ryder Cate,"Ryder Cate, 3pt jumpshot   missed",11-9,player_event,1,775.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,79,12:38:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 2pt floatingjumpshot   missed",11-9,player_event,1,758.0,two_point_shot,2,missed,False,False,False,False,False
+6661787,1st Half,88,11:58:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, 2pt hookshot fromturnover;pointsinthepaint;  missed",11-9,player_event,1,718.0,two_point_shot,2,missed,False,False,True,True,False
+6661787,1st Half,96,11:32:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 2pt hookshot fromturnover;  missed",11-9,player_event,1,692.0,two_point_shot,2,missed,False,False,True,False,False
+6661787,1st Half,104,10:59:00,Reinhardt,Mercer,Mercer,Petras Padegimas,"Petras Padegimas, 2pt layup fromturnover;pointsinthepaint;  made",11-11,player_event,1,659.0,two_point_shot,2,made,False,False,True,True,False
+6661787,1st Half,105,10:45:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 2pt layup pointsinthepaint;  missed",11-11,player_event,1,645.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,107,10:35:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 3pt jumpshot   made",11-14,player_event,1,635.0,three_point_shot,3,made,False,False,False,False,False
+6661787,1st Half,108,10:22:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, 2pt jumpshot   missed",11-14,player_event,1,622.0,two_point_shot,2,missed,False,False,False,False,False
+6661787,1st Half,118,10:04:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 3pt jumpshot   missed",13-14,player_event,1,604.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,128,09:14:00,Reinhardt,Mercer,Mercer,Ryder Cate,"Ryder Cate, 3pt jumpshot fromturnover;  missed",13-16,player_event,1,554.0,three_point_shot,3,missed,False,False,True,False,False
+6661787,1st Half,146,08:45:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 2pt layup pointsinthepaint;  missed",15-16,player_event,1,525.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,160,07:55:00,Reinhardt,Mercer,Reinhardt,Chance Wilson,"Chance Wilson, 2pt floatingjumpshot   made",17-20,player_event,1,475.0,two_point_shot,2,made,False,False,False,False,False
+6661787,1st Half,169,07:16:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 3pt jumpshot   missed",17-21,player_event,1,436.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,183,06:41:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",17-25,player_event,1,401.0,two_point_shot,2,made,True,False,True,True,False
+6661787,1st Half,184,06:28:00,Reinhardt,Mercer,Reinhardt,Chance Wilson,"Chance Wilson, 2pt layup pointsinthepaint;  missed",17-25,player_event,1,388.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,190,05:48:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 3pt jumpshot fromturnover;  missed",17-25,player_event,1,348.0,three_point_shot,3,missed,False,False,True,False,False
+6661787,1st Half,192,05:28:00,Reinhardt,Mercer,Mercer,Quinton Perkins II,"Quinton Perkins II, 2pt turnaroundjumpshot pointsinthepaint;  missed",17-25,player_event,1,328.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,198,05:22:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 3pt jumpshot 2ndchance;  missed",17-25,player_event,1,322.0,three_point_shot,3,missed,False,True,False,False,False
+6661787,1st Half,206,04:46:00,Reinhardt,Mercer,Reinhardt,Solo Mustafa-Reid,"Solo Mustafa-Reid, 2pt turnaroundjumpshot   missed",17-27,player_event,1,286.0,two_point_shot,2,missed,False,False,False,False,False
+6661787,1st Half,208,04:30:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 2pt layup pointsinthepaint;  made",17-29,player_event,1,270.0,two_point_shot,2,made,False,False,False,True,False
+6661787,1st Half,215,04:11:00,Reinhardt,Mercer,Reinhardt,Ben Abernathy,"Ben Abernathy, 2pt layup pointsinthepaint;  made",19-30,player_event,1,251.0,two_point_shot,2,made,False,False,False,True,False
+6661787,1st Half,216,03:53:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, 2pt layup pointsinthepaint;  missed",19-30,player_event,1,233.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,217,03:48:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",19-30,player_event,1,228.0,two_point_shot,2,missed,False,True,False,True,False
+6661787,1st Half,220,03:40:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, 2pt hookshot pointsinthepaint;  missed",19-30,player_event,1,220.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,234,03:25:00,Reinhardt,Mercer,Reinhardt,Kaleb Morgan,"Kaleb Morgan, 2pt jumpshot fromturnover;  missed",19-30,player_event,1,205.0,two_point_shot,2,missed,False,False,True,False,False
+6661787,1st Half,236,03:09:00,Reinhardt,Mercer,Mercer,Karon Boyd,"Karon Boyd, 3pt jumpshot   missed",19-30,player_event,1,189.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,237,03:01:00,Reinhardt,Mercer,Mercer,Ryder Cate,"Ryder Cate, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",19-32,player_event,1,181.0,two_point_shot,2,made,False,True,False,True,False
+6661787,1st Half,244,02:15:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 2pt layup fromturnover;pointsinthepaint;  made",19-34,player_event,1,135.0,two_point_shot,2,made,False,False,True,True,False
+6661787,1st Half,245,01:49:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 2pt stepbackjumpshot   missed",19-34,player_event,1,109.0,two_point_shot,2,missed,False,False,False,False,False
+6661787,1st Half,249,01:38:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 2pt layup fromturnover;pointsinthepaint;  made",19-36,player_event,1,98.0,two_point_shot,2,made,False,False,True,True,False
+6661787,1st Half,253,01:14:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 2pt stepbackjumpshot   made",21-36,player_event,1,74.0,two_point_shot,2,made,False,False,False,False,False
+6661787,1st Half,255,00:51:20,Reinhardt,Mercer,Mercer,Ryder Cate,"Ryder Cate, 3pt jumpshot   missed",21-36,player_event,1,51.2,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,257,00:41:50,Reinhardt,Mercer,Reinhardt,Ben Abernathy,"Ben Abernathy, 3pt jumpshot   missed",21-36,player_event,1,41.5,three_point_shot,3,missed,False,False,False,False,False
+6661787,1st Half,266,00:08:80,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 2pt stepbackjumpshot pointsinthepaint;  missed",21-37,player_event,1,8.8,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,268,00:00:80,Reinhardt,Mercer,Mercer,Ryder Cate,"Ryder Cate, 2pt layup pointsinthepaint;  missed",21-37,player_event,1,0.8,two_point_shot,2,missed,False,False,False,True,False
+6661787,1st Half,270,00:00:10,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",21-39,player_event,1,0.1,two_point_shot,2,made,False,True,False,True,False
+6661787,2nd Half,16,19:41:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 3pt jumpshot   missed",21-39,player_event,2,1181.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,18,19:19:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 3pt jumpshot   missed",21-39,player_event,2,1159.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,20,19:07:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 3pt jumpshot   missed",21-39,player_event,2,1147.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,22,18:59:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 3pt jumpshot 2ndchance;  made",21-42,player_event,2,1139.0,three_point_shot,3,made,False,True,False,False,False
+6661787,2nd Half,26,18:19:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 3pt jumpshot fromturnover;  missed",21-42,player_event,2,1099.0,three_point_shot,3,missed,False,False,True,False,False
+6661787,2nd Half,27,18:13:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 2pt tipinlayup 2ndchance;fromturnover;pointsinthepaint;  made",21-44,player_event,2,1093.0,two_point_shot,2,made,False,True,True,True,False
+6661787,2nd Half,31,17:50:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 2pt hookshot   made",23-44,player_event,2,1070.0,two_point_shot,2,made,False,False,False,False,False
+6661787,2nd Half,32,17:39:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 2pt jumpshot pointsinthepaint;  made",23-46,player_event,2,1059.0,two_point_shot,2,made,False,False,False,True,False
+6661787,2nd Half,33,17:15:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 2pt layup pointsinthepaint;  made",25-46,player_event,2,1035.0,two_point_shot,2,made,False,False,False,True,False
+6661787,2nd Half,37,16:37:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 2pt stepbackjumpshot fromturnover;pointsinthepaint;  missed",25-46,player_event,2,997.0,two_point_shot,2,missed,False,False,True,True,False
+6661787,2nd Half,39,16:19:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 2pt layup pointsinthepaint;  missed",25-46,player_event,2,979.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,2nd Half,41,16:14:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 3pt jumpshot   missed",25-46,player_event,2,974.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,43,15:50:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, 2pt jumpshot   made",25-48,player_event,2,950.0,two_point_shot,2,made,False,False,False,False,False
+6661787,2nd Half,44,15:39:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 2pt layup pointsinthepaint;  made",27-48,player_event,2,939.0,two_point_shot,2,made,False,False,False,True,False
+6661787,2nd Half,46,15:26:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, 3pt jumpshot   missed",27-48,player_event,2,926.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,52,15:11:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 2pt layup pointsinthepaint;  made",29-48,player_event,2,911.0,two_point_shot,2,made,False,False,False,True,False
+6661787,2nd Half,63,14:52:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 2pt jumpshot fastbreak;  made",31-49,player_event,2,892.0,two_point_shot,2,made,True,False,False,False,False
+6661787,2nd Half,64,14:33:00,Reinhardt,Mercer,Mercer,Quinton Perkins II,"Quinton Perkins II, 3pt jumpshot   missed",31-49,player_event,2,873.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,66,14:28:00,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",31-49,player_event,2,868.0,two_point_shot,2,missed,False,True,False,True,False
+6661787,2nd Half,70,14:16:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 3pt jumpshot fromturnover;  missed",31-49,player_event,2,856.0,three_point_shot,3,missed,False,False,True,False,False
+6661787,2nd Half,72,14:08:00,Reinhardt,Mercer,Reinhardt,Charles Reisman,"Charles Reisman, 3pt jumpshot 2ndchance;fromturnover;  missed",31-49,player_event,2,848.0,three_point_shot,3,missed,False,True,True,False,False
+6661787,2nd Half,75,13:53:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 3pt jumpshot   made",31-52,player_event,2,833.0,three_point_shot,3,made,False,False,False,False,False
+6661787,2nd Half,76,13:37:00,Reinhardt,Mercer,Reinhardt,Charles Reisman,"Charles Reisman, 2pt layup pointsinthepaint;blocked;  missed",31-52,player_event,2,817.0,two_point_shot,2,missed,False,False,False,True,True
+6661787,2nd Half,84,13:11:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, 3pt jumpshot   made",31-55,player_event,2,791.0,three_point_shot,3,made,False,False,False,False,False
+6661787,2nd Half,85,12:58:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 2pt layup pointsinthepaint;  made",33-55,player_event,2,778.0,two_point_shot,2,made,False,False,False,True,False
+6661787,2nd Half,90,12:45:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 3pt jumpshot   missed",33-55,player_event,2,765.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,98,12:30:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",33-57,player_event,2,750.0,two_point_shot,2,made,True,False,True,True,False
+6661787,2nd Half,99,12:03:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 2pt hookshot   missed",33-57,player_event,2,723.0,two_point_shot,2,missed,False,False,False,False,False
+6661787,2nd Half,101,11:56:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 2pt layup pointsinthepaint;fastbreak;  made",33-59,player_event,2,716.0,two_point_shot,2,made,True,False,False,True,False
+6661787,2nd Half,111,11:28:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, 3pt jumpshot   missed",35-59,player_event,2,688.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,113,11:13:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 3pt jumpshot 2ndchance;  made",35-62,player_event,2,673.0,three_point_shot,3,made,False,True,False,False,False
+6661787,2nd Half,115,10:58:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, 2pt jumpshot   made",37-62,player_event,2,658.0,two_point_shot,2,made,False,False,False,False,False
+6661787,2nd Half,117,10:41:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, 3pt jumpshot   missed",37-62,player_event,2,641.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,119,10:27:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, 3pt jumpshot 2ndchance;  made",37-65,player_event,2,627.0,three_point_shot,3,made,False,True,False,False,False
+6661787,2nd Half,122,10:05:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, 3pt jumpshot fromturnover;  made",37-68,player_event,2,605.0,three_point_shot,3,made,False,False,True,False,False
+6661787,2nd Half,128,09:46:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, 2pt layup pointsinthepaint;  missed",37-68,player_event,2,586.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,2nd Half,130,09:41:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, 2pt jumpshot 2ndchance;pointsinthepaint;  made",39-68,player_event,2,581.0,two_point_shot,2,made,False,True,False,True,False
+6661787,2nd Half,131,09:23:00,Reinhardt,Mercer,Mercer,Karon Boyd,"Karon Boyd, 2pt layup pointsinthepaint;  made",39-70,player_event,2,563.0,two_point_shot,2,made,False,False,False,True,False
+6661787,2nd Half,132,09:03:00,Reinhardt,Mercer,Reinhardt,Charles Reisman,"Charles Reisman, 3pt jumpshot   missed",39-70,player_event,2,543.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,135,08:53:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, 2pt layup pointsinthepaint;fastbreak;  made",39-72,player_event,2,533.0,two_point_shot,2,made,True,False,False,True,False
+6661787,2nd Half,140,08:30:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, 2pt jumpshot   missed",39-72,player_event,2,510.0,two_point_shot,2,missed,False,False,False,False,False
+6661787,2nd Half,142,08:01:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 3pt jumpshot   missed",39-72,player_event,2,481.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,155,06:50:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, 2pt layup fromturnover;pointsinthepaint;  made",39-74,player_event,2,410.0,two_point_shot,2,made,False,False,True,True,False
+6661787,2nd Half,157,06:29:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, 2pt pullupjumpshot   missed",39-74,player_event,2,389.0,two_point_shot,2,missed,False,False,False,False,False
+6661787,2nd Half,159,06:18:00,Reinhardt,Mercer,Mercer,Quinton Perkins II,"Quinton Perkins II, 2pt floatingjumpshot pointsinthepaint;  made",39-76,player_event,2,378.0,two_point_shot,2,made,False,False,False,True,False
+6661787,2nd Half,161,06:06:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, 2pt layup pointsinthepaint;blocked;  missed",39-76,player_event,2,366.0,two_point_shot,2,missed,False,False,False,True,True
+6661787,2nd Half,163,05:59:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, 3pt jumpshot 2ndchance;  made",42-76,player_event,2,359.0,three_point_shot,3,made,False,True,False,False,False
+6661787,2nd Half,167,05:41:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",44-76,player_event,2,341.0,two_point_shot,2,made,True,False,True,True,False
+6661787,2nd Half,185,05:05:00,Reinhardt,Mercer,Reinhardt,AJ Shaw,"AJ Shaw, 2pt jumpshot fromturnover;  made",46-76,player_event,2,305.0,two_point_shot,2,made,False,False,True,False,False
+6661787,2nd Half,186,04:53:00,Reinhardt,Mercer,Mercer,Quinton Perkins II,"Quinton Perkins II, 3pt jumpshot   made",46-79,player_event,2,293.0,three_point_shot,3,made,False,False,False,False,False
+6661787,2nd Half,187,04:42:00,Reinhardt,Mercer,Reinhardt,Blake Seitz,"Blake Seitz, 3pt jumpshot   missed",46-79,player_event,2,282.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,189,04:29:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 3pt jumpshot   missed",46-79,player_event,2,269.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,196,04:03:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, 2pt pullupjumpshot pointsinthepaint;  missed",46-80,player_event,2,243.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,2nd Half,198,03:54:00,Reinhardt,Mercer,Mercer,Karon Boyd,"Karon Boyd, 3pt jumpshot   made",46-83,player_event,2,234.0,three_point_shot,3,made,False,False,False,False,False
+6661787,2nd Half,200,03:34:00,Reinhardt,Mercer,Reinhardt,Kaleb Morgan,"Kaleb Morgan, 3pt jumpshot   missed",46-83,player_event,2,214.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,202,03:24:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, 2pt layup pointsinthepaint;  missed",46-83,player_event,2,204.0,two_point_shot,2,missed,False,False,False,True,False
+6661787,2nd Half,218,02:56:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",48-83,player_event,2,176.0,two_point_shot,2,made,True,False,True,True,False
+6661787,2nd Half,219,02:45:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 3pt jumpshot   missed",48-83,player_event,2,165.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,222,02:39:00,Reinhardt,Mercer,Reinhardt,Amir Green-Jones,"Amir Green-Jones, 2pt layup pointsinthepaint;fastbreak;  made",50-83,player_event,2,159.0,two_point_shot,2,made,True,False,False,True,False
+6661787,2nd Half,228,02:20:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, 2pt jumpshot pointsinthepaint;  made",51-85,player_event,2,140.0,two_point_shot,2,made,False,False,False,True,False
+6661787,2nd Half,234,01:42:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, 2pt layup fromturnover;pointsinthepaint;  made",51-87,player_event,2,102.0,two_point_shot,2,made,False,False,True,True,False
+6661787,2nd Half,250,01:19:00,Reinhardt,Mercer,Reinhardt,AJ Shaw,"AJ Shaw, 2pt layup fromturnover;pointsinthepaint;  missed",51-88,player_event,2,79.0,two_point_shot,2,missed,False,False,True,True,False
+6661787,2nd Half,253,01:13:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, 3pt jumpshot   missed",51-88,player_event,2,73.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,255,01:05:00,Reinhardt,Mercer,Reinhardt,Mason McMillan,"Mason McMillan, 3pt jumpshot   missed",51-88,player_event,2,65.0,three_point_shot,3,missed,False,False,False,False,False
+6661787,2nd Half,261,00:30:70,Reinhardt,Mercer,Mercer,Manos Koveos,"Manos Koveos, 3pt jumpshot 2ndchance;  missed",51-88,player_event,2,30.7,three_point_shot,3,missed,False,True,False,False,False
+6661787,2nd Half,263,00:24:40,Reinhardt,Mercer,Reinhardt,Mason McMillan,"Mason McMillan, 2pt jumpshot   missed",51-88,player_event,2,24.4,two_point_shot,2,missed,False,False,False,False,False
+6661787,2nd Half,265,00:18:40,Reinhardt,Mercer,Mercer,Harrison Lyttle,"Harrison Lyttle, 2pt layup pointsinthepaint;fastbreak;  made",51-90,player_event,2,18.4,two_point_shot,2,made,True,False,False,True,False

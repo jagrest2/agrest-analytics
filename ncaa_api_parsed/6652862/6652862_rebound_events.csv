@@ -1,0 +1,74 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652862,1st Half,3,19:40,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",0-0,player_event,4,Kanaan Carlyle defensive rebound,1,1180.0,rebound,defensive,player,False
+6652862,1st Half,19,18:02,LIU,Fla. Atlantic,Fla. Atlantic,Josh Harris,"Josh Harris, rebound defensive",0-2,player_event,19,Josh Harris defensive rebound,1,1082.0,rebound,defensive,player,False
+6652862,1st Half,22,17:35,LIU,Fla. Atlantic,Fla. Atlantic,Felipe Quinones,"Felipe Quinones, rebound defensive",0-4,player_event,23,Felipe Quinones defensive rebound,1,1055.0,rebound,defensive,player,False
+6652862,1st Half,24,17:28,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, rebound defensive",0-4,player_event,26,Daquan Davis defensive rebound,1,1048.0,rebound,defensive,player,False
+6652862,1st Half,36,17:12,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, rebound defensive",0-4,player_event,37,Mason Porter-Brown defensive rebound,1,1032.0,rebound,defensive,player,False
+6652862,1st Half,41,16:41,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, rebound defensive",2-4,player_event,43,Daquan Davis defensive rebound,1,1001.0,rebound,defensive,player,False
+6652862,1st Half,43,16:37,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, rebound defensive",2-4,player_event,46,Mason Porter-Brown defensive rebound,1,997.0,rebound,defensive,player,False
+6652862,1st Half,57,15:41,LIU,Fla. Atlantic,LIU,Justin Johnson,"Justin Johnson, rebound defensive",4-6,player_event,60,Justin Johnson defensive rebound,1,941.0,rebound,defensive,player,False
+6652862,1st Half,64,15:23,LIU,Fla. Atlantic,Fla. Atlantic,"Fawaz ""Tacko"" Ifaola","Fawaz ""Tacko"" Ifaola, rebound defensive",4-6,player_event,68,"Fawaz ""Tacko"" Ifaola defensive rebound",1,923.0,rebound,defensive,player,False
+6652862,1st Half,72,14:34,LIU,Fla. Atlantic,Fla. Atlantic,"Fawaz ""Tacko"" Ifaola","Fawaz ""Tacko"" Ifaola, rebound defensive",4-6,player_event,77,"Fawaz ""Tacko"" Ifaola defensive rebound",1,874.0,rebound,defensive,player,False
+6652862,1st Half,74,14:27,LIU,Fla. Atlantic,LIU,Justin Johnson,"Justin Johnson, rebound defensive",4-6,player_event,80,Justin Johnson defensive rebound,1,867.0,rebound,defensive,player,False
+6652862,1st Half,88,14:17,LIU,Fla. Atlantic,LIU,Deshawn Jean-Charles,"Deshawn Jean-Charles, rebound defensive",4-7,player_event,93,Deshawn Jean-Charles defensive rebound,1,857.0,rebound,defensive,player,False
+6652862,1st Half,94,13:34,LIU,Fla. Atlantic,Fla. Atlantic,"Fawaz ""Tacko"" Ifaola","Fawaz ""Tacko"" Ifaola, rebound defensive",6-7,player_event,100,"Fawaz ""Tacko"" Ifaola defensive rebound",1,814.0,rebound,defensive,player,False
+6652862,1st Half,111,12:00,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",8-14,player_event,116,Kanaan Carlyle defensive rebound,1,720.0,rebound,defensive,player,False
+6652862,1st Half,118,11:35,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",8-16,player_event,123,Kanaan Carlyle defensive rebound,1,695.0,rebound,defensive,player,False
+6652862,1st Half,133,10:44,LIU,Fla. Atlantic,Fla. Atlantic,Felipe Quinones,"Felipe Quinones, rebound defensive",11-18,player_event,137,Felipe Quinones defensive rebound,1,644.0,rebound,defensive,player,False
+6652862,1st Half,143,09:59,LIU,Fla. Atlantic,LIU,Team,"Team, rebound defensive",11-20,player_event,147,Team defensive rebound,1,599.0,rebound,defensive,team,False
+6652862,1st Half,145,09:57,LIU,Fla. Atlantic,Fla. Atlantic,Josh Harris,"Josh Harris, rebound defensive",11-20,player_event,150,Josh Harris defensive rebound,1,597.0,rebound,defensive,player,False
+6652862,1st Half,163,08:57,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, rebound defensive",14-22,player_event,168,Mason Porter-Brown defensive rebound,1,537.0,rebound,defensive,player,False
+6652862,1st Half,165,08:36,LIU,Fla. Atlantic,LIU,Joshua Skinner,"Joshua Skinner, rebound defensive",14-22,player_event,171,Joshua Skinner defensive rebound,1,516.0,rebound,defensive,player,False
+6652862,1st Half,174,08:13,LIU,Fla. Atlantic,Fla. Atlantic,Kieran Mullen,"Kieran Mullen, rebound defensive",14-22,player_event,180,Kieran Mullen defensive rebound,1,493.0,rebound,defensive,player,False
+6652862,1st Half,183,06:54,LIU,Fla. Atlantic,LIU,Joshua Skinner,"Joshua Skinner, rebound defensive",19-26,player_event,189,Joshua Skinner defensive rebound,1,414.0,rebound,defensive,player,False
+6652862,1st Half,185,06:38,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",19-26,player_event,192,Tyrell Bowles defensive rebound,1,398.0,rebound,defensive,player,False
+6652862,1st Half,188,06:03,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",21-26,player_event,196,Tyrell Bowles defensive rebound,1,363.0,rebound,defensive,player,False
+6652862,1st Half,190,05:52,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",21-26,player_event,199,Tyrell Bowles defensive rebound,1,352.0,rebound,defensive,player,False
+6652862,1st Half,192,05:47,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",21-26,player_event,202,Kanaan Carlyle defensive rebound,1,347.0,rebound,defensive,player,False
+6652862,1st Half,207,05:24,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",21-27,player_event,216,Tyrell Bowles defensive rebound,1,324.0,rebound,defensive,player,False
+6652862,1st Half,209,05:00,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",21-27,player_event,219,Tyrell Bowles defensive rebound,1,300.0,rebound,defensive,player,False
+6652862,1st Half,213,05:00,LIU,Fla. Atlantic,Fla. Atlantic,Team,"Team, rebound defensive",21-27,player_event,222,Team defensive rebound,1,300.0,rebound,defensive,team,False
+6652862,1st Half,215,05:00,LIU,Fla. Atlantic,LIU,Team,"Team, rebound defensive",21-27,player_event,224,Team defensive rebound,1,300.0,rebound,defensive,team,False
+6652862,1st Half,221,04:59,LIU,Fla. Atlantic,Fla. Atlantic,Josh Harris,"Josh Harris, rebound defensive",22-27,player_event,229,Josh Harris defensive rebound,1,299.0,rebound,defensive,player,False
+6652862,1st Half,225,04:34,LIU,Fla. Atlantic,Fla. Atlantic,Team,"Team, rebound defensive",22-27,player_event,232,Team defensive rebound,1,274.0,rebound,defensive,team,False
+6652862,1st Half,227,04:33,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",22-27,player_event,234,Tyrell Bowles defensive rebound,1,273.0,rebound,defensive,player,False
+6652862,1st Half,229,04:06,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",22-27,player_event,237,Kanaan Carlyle defensive rebound,1,246.0,rebound,defensive,player,False
+6652862,1st Half,231,03:53,LIU,Fla. Atlantic,LIU,Daquan Davis,"Daquan Davis, rebound defensive",22-27,player_event,240,Daquan Davis defensive rebound,1,233.0,rebound,defensive,player,False
+6652862,1st Half,242,02:51,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",24-29,player_event,252,Kanaan Carlyle defensive rebound,1,171.0,rebound,defensive,player,False
+6652862,1st Half,250,02:49,LIU,Fla. Atlantic,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",24-30,player_event,259,Ryan Bewley defensive rebound,1,169.0,rebound,defensive,player,False
+6652862,1st Half,258,01:58,LIU,Fla. Atlantic,Fla. Atlantic,Josh Harris,"Josh Harris, rebound defensive",26-30,player_event,267,Josh Harris defensive rebound,1,118.0,rebound,defensive,player,False
+6652862,1st Half,260,01:58,LIU,Fla. Atlantic,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",26-30,player_event,270,Ryan Bewley defensive rebound,1,118.0,rebound,defensive,player,False
+6652862,1st Half,262,01:45,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, rebound defensive",26-30,player_event,273,Mason Porter-Brown defensive rebound,1,105.0,rebound,defensive,player,False
+6652862,1st Half,275,01:08,LIU,Fla. Atlantic,Fla. Atlantic,Kieran Mullen,"Kieran Mullen, rebound defensive",28-35,player_event,285,Kieran Mullen defensive rebound,1,68.0,rebound,defensive,player,False
+6652862,1st Half,283,00:30,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",28-37,player_event,294,Tyrell Bowles defensive rebound,1,30.0,rebound,defensive,player,False
+6652862,1st Half,289,00:30,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",29-37,player_event,299,Kanaan Carlyle defensive rebound,1,30.0,rebound,defensive,player,False
+6652862,1st Half,292,00:01,LIU,Fla. Atlantic,Fla. Atlantic,Kieran Mullen,"Kieran Mullen, rebound defensive",29-37,player_event,302,Kieran Mullen defensive rebound,1,1.0,rebound,defensive,player,False
+6652862,1st Half,294,00:00,LIU,Fla. Atlantic,Fla. Atlantic,Kieran Mullen,"Kieran Mullen, rebound defensive",29-37,player_event,304,Kieran Mullen defensive rebound,1,0.0,rebound,defensive,player,False
+6652862,1st Half,296,00:00,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",29-37,player_event,307,Tyrell Bowles defensive rebound,1,0.0,rebound,defensive,player,False
+6652862,2nd Half,10,19:40,LIU,Fla. Atlantic,LIU,Team,"Team, rebound defensive",29-37,player_event,9,Team defensive rebound,2,1180.0,rebound,defensive,team,False
+6652862,2nd Half,14,19:22,LIU,Fla. Atlantic,LIU,Deshawn Jean-Charles,"Deshawn Jean-Charles, rebound defensive",30-39,player_event,12,Deshawn Jean-Charles defensive rebound,2,1162.0,rebound,defensive,player,False
+6652862,2nd Half,26,17:43,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",36-39,player_event,24,Tyrell Bowles defensive rebound,2,1063.0,rebound,defensive,player,False
+6652862,2nd Half,29,17:14,LIU,Fla. Atlantic,LIU,Vasean Allette,"Vasean Allette, rebound defensive",38-39,player_event,28,Vasean Allette defensive rebound,2,1034.0,rebound,defensive,player,False
+6652862,2nd Half,45,16:07,LIU,Fla. Atlantic,Fla. Atlantic,Josh Harris,"Josh Harris, rebound defensive",39-42,player_event,41,Josh Harris defensive rebound,2,967.0,rebound,defensive,player,False
+6652862,2nd Half,62,15:06,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, rebound defensive",40-44,player_event,55,Mason Porter-Brown defensive rebound,2,906.0,rebound,defensive,player,False
+6652862,2nd Half,65,14:05,LIU,Fla. Atlantic,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",40-46,player_event,59,Ryan Bewley defensive rebound,2,845.0,rebound,defensive,player,False
+6652862,2nd Half,71,13:59,LIU,Fla. Atlantic,LIU,Team,"Team, rebound defensive",42-46,player_event,66,Team defensive rebound,2,839.0,rebound,defensive,team,False
+6652862,2nd Half,76,13:19,LIU,Fla. Atlantic,LIU,Matt Bewley,"Matt Bewley, rebound defensive",44-46,player_event,71,Matt Bewley defensive rebound,2,799.0,rebound,defensive,player,False
+6652862,2nd Half,78,13:06,LIU,Fla. Atlantic,Fla. Atlantic,Mason Porter-Brown,"Mason Porter-Brown, rebound defensive",44-46,player_event,74,Mason Porter-Brown defensive rebound,2,786.0,rebound,defensive,player,False
+6652862,2nd Half,97,11:41,LIU,Fla. Atlantic,LIU,Matt Bewley,"Matt Bewley, rebound defensive",47-50,player_event,93,Matt Bewley defensive rebound,2,701.0,rebound,defensive,player,False
+6652862,2nd Half,111,10:47,LIU,Fla. Atlantic,LIU,Josh Pickett,"Josh Pickett, rebound defensive",49-50,player_event,108,Josh Pickett defensive rebound,2,647.0,rebound,defensive,player,False
+6652862,2nd Half,113,10:20,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",49-50,player_event,111,Tyrell Bowles defensive rebound,2,620.0,rebound,defensive,player,False
+6652862,2nd Half,126,08:54,LIU,Fla. Atlantic,Fla. Atlantic,Felipe Quinones,"Felipe Quinones, rebound defensive",52-54,player_event,125,Felipe Quinones defensive rebound,2,534.0,rebound,defensive,player,False
+6652862,2nd Half,130,08:15,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",52-56,player_event,130,Kanaan Carlyle defensive rebound,2,495.0,rebound,defensive,player,False
+6652862,2nd Half,142,07:22,LIU,Fla. Atlantic,Fla. Atlantic,Felipe Quinones,"Felipe Quinones, rebound defensive",52-58,player_event,142,Felipe Quinones defensive rebound,2,442.0,rebound,defensive,player,False
+6652862,2nd Half,144,07:05,LIU,Fla. Atlantic,LIU,Matt Bewley,"Matt Bewley, rebound defensive",52-58,player_event,145,Matt Bewley defensive rebound,2,425.0,rebound,defensive,player,False
+6652862,2nd Half,146,06:43,LIU,Fla. Atlantic,Fla. Atlantic,Kanaan Carlyle,"Kanaan Carlyle, rebound defensive",52-58,player_event,148,Kanaan Carlyle defensive rebound,2,403.0,rebound,defensive,player,False
+6652862,2nd Half,154,05:24,LIU,Fla. Atlantic,Fla. Atlantic,Milhan Charles,"Milhan Charles, rebound defensive",55-62,player_event,157,Milhan Charles defensive rebound,2,324.0,rebound,defensive,player,False
+6652862,2nd Half,162,04:37,LIU,Fla. Atlantic,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",57-64,player_event,166,Tyrell Bowles defensive rebound,2,277.0,rebound,defensive,player,False
+6652862,2nd Half,167,04:02,LIU,Fla. Atlantic,Fla. Atlantic,"Fawaz ""Tacko"" Ifaola","Fawaz ""Tacko"" Ifaola, rebound defensive",57-66,player_event,172,"Fawaz ""Tacko"" Ifaola defensive rebound",2,242.0,rebound,defensive,player,False
+6652862,2nd Half,175,03:30,LIU,Fla. Atlantic,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",58-68,player_event,179,Ryan Bewley defensive rebound,2,210.0,rebound,defensive,player,False
+6652862,2nd Half,177,03:13,LIU,Fla. Atlantic,Fla. Atlantic,Felipe Quinones,"Felipe Quinones, rebound defensive",58-68,player_event,182,Felipe Quinones defensive rebound,2,193.0,rebound,defensive,player,False
+6652862,2nd Half,182,02:13,LIU,Fla. Atlantic,Fla. Atlantic,"Fawaz ""Tacko"" Ifaola","Fawaz ""Tacko"" Ifaola, rebound defensive",58-70,player_event,188,"Fawaz ""Tacko"" Ifaola defensive rebound",2,133.0,rebound,defensive,player,False
+6652862,2nd Half,184,02:09,LIU,Fla. Atlantic,Fla. Atlantic,Milhan Charles,"Milhan Charles, rebound defensive",58-70,player_event,191,Milhan Charles defensive rebound,2,129.0,rebound,defensive,player,False
+6652862,2nd Half,192,01:48,LIU,Fla. Atlantic,Fla. Atlantic,Josh Harris,"Josh Harris, rebound defensive",58-70,player_event,198,Josh Harris defensive rebound,2,108.0,rebound,defensive,player,False
+6652862,2nd Half,199,00:08,LIU,Fla. Atlantic,Fla. Atlantic,Felipe Quinones,"Felipe Quinones, rebound defensive",60-74,player_event,205,Felipe Quinones defensive rebound,2,8.0,rebound,defensive,player,False

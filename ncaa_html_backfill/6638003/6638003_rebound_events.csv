@@ -1,0 +1,101 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6638003,1st Half,12,19:09:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, rebound offensive",0-2,player_event,1,1149.0,rebound,offensive,player,False
+6638003,1st Half,18,18:13:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, rebound defensive",2-4,player_event,1,1093.0,rebound,defensive,player,False
+6638003,1st Half,32,18:02:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensivedeadball",2-6,player_event,1,1082.0,rebound,offensive,team,True
+6638003,1st Half,59,16:35:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound defensive team;",7-11,player_event,1,995.0,rebound,defensive,team,False
+6638003,1st Half,74,15:52:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound defensive",7-13,player_event,1,952.0,rebound,defensive,player,False
+6638003,1st Half,77,15:46:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, rebound offensive",7-13,player_event,1,946.0,rebound,offensive,player,False
+6638003,1st Half,82,14:51:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensive team;",7-15,player_event,1,891.0,rebound,offensive,team,False
+6638003,1st Half,88,14:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensive team;",7-15,player_event,1,866.0,rebound,offensive,team,False
+6638003,1st Half,93,14:13:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensivedeadball",7-15,player_event,1,853.0,rebound,offensive,team,True
+6638003,1st Half,94,14:11:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound defensive",7-15,player_event,1,851.0,rebound,defensive,player,False
+6638003,1st Half,96,13:55:00,Miami-Middletown,IU Indy,IU Indy,Gus Etchison,"Gus Etchison, rebound offensive",7-15,player_event,1,835.0,rebound,offensive,player,False
+6638003,1st Half,106,13:19:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, rebound offensive",8-21,player_event,1,799.0,rebound,offensive,player,False
+6638003,1st Half,126,12:31:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, rebound defensive",8-23,player_event,1,751.0,rebound,defensive,player,False
+6638003,1st Half,142,11:13:00,Miami-Middletown,IU Indy,IU Indy,Billy Smith,"Billy Smith, rebound defensive",11-27,player_event,1,673.0,rebound,defensive,player,False
+6638003,1st Half,145,10:48:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, rebound defensive",11-27,player_event,1,648.0,rebound,defensive,player,False
+6638003,1st Half,152,10:46:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, rebound defensive",11-28,player_event,1,646.0,rebound,defensive,player,False
+6638003,1st Half,156,09:58:00,Miami-Middletown,IU Indy,Miami-Middletown,Hakeem Smith,"Hakeem Smith, rebound defensive",14-28,player_event,1,598.0,rebound,defensive,player,False
+6638003,1st Half,158,09:52:00,Miami-Middletown,IU Indy,Miami-Middletown,Hakeem Smith,"Hakeem Smith, rebound offensive",14-28,player_event,1,592.0,rebound,offensive,player,False
+6638003,1st Half,176,09:24:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, rebound defensive",16-28,player_event,1,564.0,rebound,defensive,player,False
+6638003,1st Half,178,09:11:00,Miami-Middletown,IU Indy,IU Indy,Tarik Fadel Mula,"Tarik Fadel Mula, rebound defensive",16-28,player_event,1,551.0,rebound,defensive,player,False
+6638003,1st Half,183,08:48:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, rebound defensive",16-30,player_event,1,528.0,rebound,defensive,player,False
+6638003,1st Half,193,08:46:00,Miami-Middletown,IU Indy,Miami-Middletown,Hakeem Smith,"Hakeem Smith, rebound offensive",16-32,player_event,1,526.0,rebound,offensive,player,False
+6638003,1st Half,195,08:35:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound defensive",16-32,player_event,1,515.0,rebound,defensive,player,False
+6638003,1st Half,197,08:26:00,Miami-Middletown,IU Indy,IU Indy,Tarik Fadel Mula,"Tarik Fadel Mula, rebound offensive",16-32,player_event,1,506.0,rebound,offensive,player,False
+6638003,1st Half,199,08:16:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, rebound defensive",16-32,player_event,1,496.0,rebound,defensive,player,False
+6638003,1st Half,202,08:00:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, rebound defensive",16-32,player_event,1,480.0,rebound,defensive,player,False
+6638003,1st Half,212,07:43:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound defensive",17-34,player_event,1,463.0,rebound,defensive,player,False
+6638003,1st Half,240,06:03:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, rebound defensive",19-37,player_event,1,363.0,rebound,defensive,player,False
+6638003,1st Half,253,05:15:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound offensivedeadball",23-39,player_event,1,315.0,rebound,offensive,team,True
+6638003,1st Half,264,04:53:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, rebound offensive",25-40,player_event,1,293.0,rebound,offensive,player,False
+6638003,1st Half,266,04:50:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, rebound offensive",25-40,player_event,1,290.0,rebound,offensive,player,False
+6638003,1st Half,270,04:20:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, rebound defensive",25-42,player_event,1,260.0,rebound,defensive,player,False
+6638003,1st Half,280,04:11:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound defensive team;",25-42,player_event,1,251.0,rebound,defensive,team,False
+6638003,1st Half,288,03:52:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, rebound defensive",27-42,player_event,1,232.0,rebound,defensive,player,False
+6638003,1st Half,291,03:40:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, rebound offensive",27-42,player_event,1,220.0,rebound,offensive,player,False
+6638003,1st Half,295,03:20:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, rebound offensive",29-42,player_event,1,200.0,rebound,offensive,player,False
+6638003,1st Half,304,02:55:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound defensive team;",31-44,player_event,1,175.0,rebound,defensive,team,False
+6638003,1st Half,306,02:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, rebound defensive",31-44,player_event,1,146.0,rebound,defensive,player,False
+6638003,1st Half,308,02:07:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, rebound offensive",31-44,player_event,1,127.0,rebound,offensive,player,False
+6638003,1st Half,321,01:55:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, rebound defensive",35-45,player_event,1,115.0,rebound,defensive,player,False
+6638003,1st Half,328,01:14:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound offensive",37-48,player_event,1,74.0,rebound,offensive,player,False
+6638003,1st Half,330,01:07:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, rebound defensive",37-48,player_event,1,67.0,rebound,defensive,player,False
+6638003,1st Half,333,01:00:00,Miami-Middletown,IU Indy,IU Indy,Gus Etchison,"Gus Etchison, rebound offensive",37-48,player_event,1,60.0,rebound,offensive,player,False
+6638003,1st Half,337,00:34:30,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensive team;",37-50,player_event,1,34.3,rebound,offensive,team,False
+6638003,1st Half,342,00:15:10,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, rebound defensive",37-50,player_event,1,15.1,rebound,defensive,player,False
+6638003,1st Half,355,00:13:40,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, rebound defensive",37-52,player_event,1,13.4,rebound,defensive,player,False
+6638003,2nd Half,18,19:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound defensive team;",37-56,player_event,2,1187.0,rebound,defensive,team,False
+6638003,2nd Half,28,19:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensive team;",37-59,player_event,2,1166.0,rebound,offensive,team,False
+6638003,2nd Half,42,17:58:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensivedeadball",39-64,player_event,2,1078.0,rebound,offensive,team,True
+6638003,2nd Half,49,17:57:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound defensive",39-64,player_event,2,1077.0,rebound,defensive,player,False
+6638003,2nd Half,51,17:45:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound offensive",39-64,player_event,2,1065.0,rebound,offensive,player,False
+6638003,2nd Half,53,17:40:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, rebound defensive",39-64,player_event,2,1060.0,rebound,defensive,player,False
+6638003,2nd Half,66,17:19:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, rebound offensive",39-64,player_event,2,1039.0,rebound,offensive,player,False
+6638003,2nd Half,69,17:11:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, rebound defensive",39-64,player_event,2,1031.0,rebound,defensive,player,False
+6638003,2nd Half,75,16:53:00,Miami-Middletown,IU Indy,IU Indy,Jason Clarke Jr.,"Jason Clarke Jr., rebound defensive",39-64,player_event,2,1013.0,rebound,defensive,player,False
+6638003,2nd Half,77,16:42:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, rebound offensive",39-64,player_event,2,1002.0,rebound,offensive,player,False
+6638003,2nd Half,79,16:39:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, rebound defensive",39-64,player_event,2,999.0,rebound,defensive,player,False
+6638003,2nd Half,93,16:25:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, rebound defensive",40-67,player_event,2,985.0,rebound,defensive,player,False
+6638003,2nd Half,96,16:00:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound defensive team;",40-69,player_event,2,960.0,rebound,defensive,team,False
+6638003,2nd Half,114,15:38:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensivedeadball",40-69,player_event,2,938.0,rebound,offensive,team,True
+6638003,2nd Half,117,15:24:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, rebound defensive",41-69,player_event,2,924.0,rebound,defensive,player,False
+6638003,2nd Half,119,15:05:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, rebound offensive",41-69,player_event,2,905.0,rebound,offensive,player,False
+6638003,2nd Half,122,14:46:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, rebound defensive",41-69,player_event,2,886.0,rebound,defensive,player,False
+6638003,2nd Half,138,13:22:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, rebound defensive",45-75,player_event,2,802.0,rebound,defensive,player,False
+6638003,2nd Half,140,13:15:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, rebound defensive",45-75,player_event,2,795.0,rebound,defensive,player,False
+6638003,2nd Half,142,13:06:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, rebound offensive",45-75,player_event,2,786.0,rebound,offensive,player,False
+6638003,2nd Half,144,13:02:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, rebound defensive",45-75,player_event,2,782.0,rebound,defensive,player,False
+6638003,2nd Half,154,12:45:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensive team;",45-77,player_event,2,765.0,rebound,offensive,team,False
+6638003,2nd Half,163,12:19:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensive team;",47-79,player_event,2,739.0,rebound,offensive,team,False
+6638003,2nd Half,164,12:19:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, rebound defensive",47-79,player_event,2,739.0,rebound,defensive,player,False
+6638003,2nd Half,170,12:06:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound offensive team;",47-79,player_event,2,726.0,rebound,offensive,team,False
+6638003,2nd Half,174,11:55:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound defensive team;",47-79,player_event,2,715.0,rebound,defensive,team,False
+6638003,2nd Half,178,11:24:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, rebound offensive",47-79,player_event,2,684.0,rebound,offensive,player,False
+6638003,2nd Half,181,11:18:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound defensive team;",47-79,player_event,2,678.0,rebound,defensive,team,False
+6638003,2nd Half,189,11:04:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, rebound offensive",47-81,player_event,2,664.0,rebound,offensive,player,False
+6638003,2nd Half,191,11:01:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, rebound defensive",47-81,player_event,2,661.0,rebound,defensive,player,False
+6638003,2nd Half,201,10:44:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound offensivedeadball",49-81,player_event,2,644.0,rebound,offensive,team,True
+6638003,2nd Half,227,09:23:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound offensive team;",57-87,player_event,2,563.0,rebound,offensive,team,False
+6638003,2nd Half,232,08:48:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, rebound offensive",59-89,player_event,2,528.0,rebound,offensive,player,False
+6638003,2nd Half,234,08:43:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, rebound defensive",59-89,player_event,2,523.0,rebound,defensive,player,False
+6638003,2nd Half,241,08:36:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, rebound defensive",61-89,player_event,2,516.0,rebound,defensive,player,False
+6638003,2nd Half,244,08:25:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, rebound defensive",61-89,player_event,2,505.0,rebound,defensive,player,False
+6638003,2nd Half,249,08:04:00,Miami-Middletown,IU Indy,IU Indy,Tarik Fadel Mula,"Tarik Fadel Mula, rebound offensive",63-89,player_event,2,484.0,rebound,offensive,player,False
+6638003,2nd Half,258,07:53:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound defensive",64-91,player_event,2,473.0,rebound,defensive,player,False
+6638003,2nd Half,262,07:15:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, rebound defensive",64-93,player_event,2,435.0,rebound,defensive,player,False
+6638003,2nd Half,267,06:54:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, rebound defensive",64-95,player_event,2,414.0,rebound,defensive,player,False
+6638003,2nd Half,282,06:11:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, rebound offensive",66-97,player_event,2,371.0,rebound,offensive,player,False
+6638003,2nd Half,299,05:12:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound offensivedeadball",68-101,player_event,2,312.0,rebound,offensive,team,True
+6638003,2nd Half,303,04:57:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, rebound offensive",69-101,player_event,2,297.0,rebound,offensive,player,False
+6638003,2nd Half,308,04:29:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, rebound defensive",71-103,player_event,2,269.0,rebound,defensive,player,False
+6638003,2nd Half,310,04:23:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, rebound defensive",71-103,player_event,2,263.0,rebound,defensive,player,False
+6638003,2nd Half,312,04:15:00,Miami-Middletown,IU Indy,IU Indy,Billy Smith,"Billy Smith, rebound offensive",71-103,player_event,2,255.0,rebound,offensive,player,False
+6638003,2nd Half,330,03:36:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, rebound defensive",71-108,player_event,2,216.0,rebound,defensive,player,False
+6638003,2nd Half,351,02:23:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, rebound defensive team;",76-113,player_event,2,143.0,rebound,defensive,team,False
+6638003,2nd Half,357,01:51:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound offensivedeadball",76-113,player_event,2,111.0,rebound,offensive,team,True
+6638003,2nd Half,360,01:49:00,Miami-Middletown,IU Indy,Miami-Middletown,Nate Besingi,"Nate Besingi, rebound defensive",76-113,player_event,2,109.0,rebound,defensive,player,False
+6638003,2nd Half,364,01:14:00,Miami-Middletown,IU Indy,IU Indy,Team,"Team, rebound defensive team;",76-113,player_event,2,74.0,rebound,defensive,team,False
+6638003,2nd Half,366,01:05:00,Miami-Middletown,IU Indy,Miami-Middletown,Hakeem Smith,"Hakeem Smith, rebound defensive",76-113,player_event,2,65.0,rebound,defensive,player,False
+6638003,2nd Half,373,00:29:00,Miami-Middletown,IU Indy,IU Indy,Landon Osswald,"Landon Osswald, rebound offensive",76-113,player_event,2,29.0,rebound,offensive,player,False
+6638003,2nd Half,375,00:24:80,Miami-Middletown,IU Indy,Miami-Middletown,James Moore,"James Moore, rebound defensive",76-113,player_event,2,24.8,rebound,defensive,player,False

@@ -1,0 +1,77 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654126,1st Half,25,16:10,Menlo,UC Davis,Menlo,Daniel Huerta,"Daniel Huerta, foul shooting",9-7,player_event,29,Daniel Huerta shooting foul (Jalen Stokes draws the foul),1,970.0,foul_committed,shooting
+6654126,1st Half,26,16:10,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, foulon",9-7,player_event,29,Daniel Huerta shooting foul (Jalen Stokes draws the foul),1,970.0,foul_drawn,
+6654126,1st Half,51,13:47,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, foul shooting",13-12,player_event,59,Kai Brown shooting foul (Veniamin Abosi draws the foul),1,827.0,foul_committed,shooting
+6654126,1st Half,52,13:47,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, foulon",13-12,player_event,59,Kai Brown shooting foul (Veniamin Abosi draws the foul),1,827.0,foul_drawn,
+6654126,1st Half,78,12:06,Menlo,UC Davis,Menlo,Devon Woods,"Devon Woods, foul shooting",16-13,player_event,89,Devon Woods shooting foul (Jalen Stokes draws the foul),1,726.0,foul_committed,shooting
+6654126,1st Half,79,12:06,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, foulon",16-13,player_event,89,Devon Woods shooting foul (Jalen Stokes draws the foul),1,726.0,foul_drawn,
+6654126,1st Half,88,11:31,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, foul shooting",16-15,player_event,99,Kai Brown shooting foul (Chase Rawlins draws the foul),1,691.0,foul_committed,shooting
+6654126,1st Half,89,11:31,Menlo,UC Davis,UC Davis,Chase Rawlins,"Chase Rawlins, foulon",16-15,player_event,99,Kai Brown shooting foul (Chase Rawlins draws the foul),1,691.0,foul_drawn,
+6654126,1st Half,100,11:15,Menlo,UC Davis,UC Davis,Omer Suljanovic,"Omer Suljanovic, foul shooting",16-17,player_event,110,Omer Suljanovic shooting foul (Amani Johnson draws the foul),1,675.0,foul_committed,shooting
+6654126,1st Half,101,11:15,Menlo,UC Davis,Menlo,Amani Johnson,"Amani Johnson, foulon",16-17,player_event,110,Omer Suljanovic shooting foul (Amani Johnson draws the foul),1,675.0,foul_drawn,
+6654126,1st Half,108,10:42,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, foul personal",16-17,player_event,118,Jalen Stokes personal foul (Quentin Thompson draws the foul),1,642.0,foul_committed,personal
+6654126,1st Half,109,10:42,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foulon",16-17,player_event,118,Jalen Stokes personal foul (Quentin Thompson draws the foul),1,642.0,foul_drawn,
+6654126,1st Half,114,10:42,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, foul personal",16-17,player_event,123,Veniamin Abosi personal foul (Amani Johnson draws the foul),1,642.0,foul_committed,personal
+6654126,1st Half,115,10:42,Menlo,UC Davis,Menlo,Amani Johnson,"Amani Johnson, foulon",16-17,player_event,123,Veniamin Abosi personal foul (Amani Johnson draws the foul),1,642.0,foul_drawn,
+6654126,1st Half,132,08:37,Menlo,UC Davis,Menlo,Jonathan Moxie,"Jonathan Moxie, foul personal",18-21,player_event,143,Jonathan Moxie personal foul (Omer Suljanovic draws the foul),1,517.0,foul_committed,personal
+6654126,1st Half,133,08:37,Menlo,UC Davis,UC Davis,Omer Suljanovic,"Omer Suljanovic, foulon",18-21,player_event,143,Jonathan Moxie personal foul (Omer Suljanovic draws the foul),1,517.0,foul_drawn,
+6654126,1st Half,140,08:01,Menlo,UC Davis,UC Davis,Connor Sevilla,"Connor Sevilla, foul personal",18-21,player_event,153,Connor Sevilla personal foul (Salim Arikat draws the foul),1,481.0,foul_committed,personal
+6654126,1st Half,141,08:01,Menlo,UC Davis,Menlo,Salim Arikat,"Salim Arikat, foulon",18-21,player_event,153,Connor Sevilla personal foul (Salim Arikat draws the foul),1,481.0,foul_drawn,
+6654126,1st Half,157,06:39,Menlo,UC Davis,UC Davis,Connor Sevilla,"Connor Sevilla, foul shooting",18-21,player_event,172,Connor Sevilla shooting foul (Quentin Thompson draws the foul),1,399.0,foul_committed,shooting
+6654126,1st Half,158,06:39,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foulon",18-21,player_event,172,Connor Sevilla shooting foul (Quentin Thompson draws the foul),1,399.0,foul_drawn,
+6654126,1st Half,172,05:34,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, foul personal",21-21,player_event,188,Veniamin Abosi personal foul (Quentin Thompson draws the foul),1,334.0,foul_committed,personal
+6654126,1st Half,173,05:34,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foulon",21-21,player_event,188,Veniamin Abosi personal foul (Quentin Thompson draws the foul),1,334.0,foul_drawn,
+6654126,1st Half,182,05:05,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, foul shooting",21-21,player_event,197,Jalen Stokes shooting foul (Devon Woods draws the foul),1,305.0,foul_committed,shooting
+6654126,1st Half,183,05:05,Menlo,UC Davis,Menlo,Devon Woods,"Devon Woods, foulon",21-21,player_event,197,Jalen Stokes shooting foul (Devon Woods draws the foul),1,305.0,foul_drawn,
+6654126,1st Half,192,05:03,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, foul shooting",21-21,player_event,206,Jalen Stokes shooting foul (Quentin Thompson draws the foul),1,303.0,foul_committed,shooting
+6654126,1st Half,193,05:03,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foulon",21-21,player_event,206,Jalen Stokes shooting foul (Quentin Thompson draws the foul),1,303.0,foul_drawn,
+6654126,1st Half,202,04:48,Menlo,UC Davis,Menlo,Devon Woods,"Devon Woods, foul personal",22-21,player_event,216,Devon Woods personal foul (Aleks Szymczyk draws the foul),1,288.0,foul_committed,personal
+6654126,1st Half,203,04:48,Menlo,UC Davis,UC Davis,Aleks Szymczyk,"Aleks Szymczyk, foulon",22-21,player_event,216,Devon Woods personal foul (Aleks Szymczyk draws the foul),1,288.0,foul_drawn,
+6654126,1st Half,249,00:47,Menlo,UC Davis,Menlo,James Porter III,"James Porter III, foul personal",24-25,player_event,269,James Porter III personal foul (Omer Suljanovic draws the foul),1,47.0,foul_committed,personal
+6654126,1st Half,250,00:47,Menlo,UC Davis,UC Davis,Omer Suljanovic,"Omer Suljanovic, foulon",24-25,player_event,269,James Porter III personal foul (Omer Suljanovic draws the foul),1,47.0,foul_drawn,
+6654126,2nd Half,19,18:20,Menlo,UC Davis,Menlo,James Porter III,"James Porter III, foul shooting",26-28,player_event,21,James Porter III shooting foul (Jalen Stokes draws the foul),2,1100.0,foul_committed,shooting
+6654126,2nd Half,20,18:20,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, foulon",26-28,player_event,21,James Porter III shooting foul (Jalen Stokes draws the foul),2,1100.0,foul_drawn,
+6654126,2nd Half,24,17:51,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, foul personal",26-29,player_event,25,Kai Brown personal foul (Brayden Fagbemi draws the foul),2,1071.0,foul_committed,personal
+6654126,2nd Half,25,17:51,Menlo,UC Davis,UC Davis,Brayden Fagbemi,"Brayden Fagbemi, foulon",26-29,player_event,25,Kai Brown personal foul (Brayden Fagbemi draws the foul),2,1071.0,foul_drawn,
+6654126,2nd Half,36,16:43,Menlo,UC Davis,Menlo,Amani Johnson,"Amani Johnson, foul shooting",28-31,player_event,38,Amani Johnson shooting foul (Brayden Fagbemi draws the foul),2,1003.0,foul_committed,shooting
+6654126,2nd Half,37,16:43,Menlo,UC Davis,UC Davis,Brayden Fagbemi,"Brayden Fagbemi, foulon",28-31,player_event,38,Amani Johnson shooting foul (Brayden Fagbemi draws the foul),2,1003.0,foul_drawn,
+6654126,2nd Half,54,16:06,Menlo,UC Davis,UC Davis,Ylan Esso Essis,"Ylan Esso Essis, foul personal",28-32,player_event,58,Ylan Esso Essis personal foul (Quentin Thompson draws the foul),2,966.0,foul_committed,personal
+6654126,2nd Half,55,16:06,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foulon",28-32,player_event,58,Ylan Esso Essis personal foul (Quentin Thompson draws the foul),2,966.0,foul_drawn,
+6654126,2nd Half,58,15:21,Menlo,UC Davis,Menlo,James Porter III,"James Porter III, foul shooting",30-32,player_event,61,James Porter III shooting foul (Brayden Fagbemi draws the foul),2,921.0,foul_committed,shooting
+6654126,2nd Half,59,15:21,Menlo,UC Davis,UC Davis,Brayden Fagbemi,"Brayden Fagbemi, foulon",30-32,player_event,61,James Porter III shooting foul (Brayden Fagbemi draws the foul),2,921.0,foul_drawn,
+6654126,2nd Half,73,14:52,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, foul shooting",32-33,player_event,76,Veniamin Abosi shooting foul (Daniel Huerta draws the foul),2,892.0,foul_committed,shooting
+6654126,2nd Half,74,14:52,Menlo,UC Davis,Menlo,Daniel Huerta,"Daniel Huerta, foulon",32-33,player_event,76,Veniamin Abosi shooting foul (Daniel Huerta draws the foul),2,892.0,foul_drawn,
+6654126,2nd Half,82,13:40,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foul shooting",35-35,player_event,85,Quentin Thompson shooting foul (Veniamin Abosi draws the foul),2,820.0,foul_committed,shooting
+6654126,2nd Half,83,13:40,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, foulon",35-35,player_event,85,Quentin Thompson shooting foul (Veniamin Abosi draws the foul),2,820.0,foul_drawn,
+6654126,2nd Half,91,12:53,Menlo,UC Davis,UC Davis,Omer Suljanovic,"Omer Suljanovic, foul personal",35-38,player_event,94,Omer Suljanovic personal foul (Salim Arikat draws the foul),2,773.0,foul_committed,personal
+6654126,2nd Half,92,12:53,Menlo,UC Davis,Menlo,Salim Arikat,"Salim Arikat, foulon",35-38,player_event,94,Omer Suljanovic personal foul (Salim Arikat draws the foul),2,773.0,foul_drawn,
+6654126,2nd Half,102,12:05,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foul shooting",37-40,player_event,105,Quentin Thompson shooting foul (Veniamin Abosi draws the foul),2,725.0,foul_committed,shooting
+6654126,2nd Half,103,12:05,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, foulon",37-40,player_event,105,Quentin Thompson shooting foul (Veniamin Abosi draws the foul),2,725.0,foul_drawn,
+6654126,2nd Half,110,11:54,Menlo,UC Davis,UC Davis,Omer Suljanovic,"Omer Suljanovic, foul shooting",37-41,player_event,112,Omer Suljanovic shooting foul (Quentin Thompson draws the foul),2,714.0,foul_committed,shooting
+6654126,2nd Half,111,11:54,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foulon",37-41,player_event,112,Omer Suljanovic shooting foul (Quentin Thompson draws the foul),2,714.0,foul_drawn,
+6654126,2nd Half,117,11:44,Menlo,UC Davis,Menlo,Devon Woods,"Devon Woods, foul personal",38-41,player_event,118,Devon Woods personal foul (Chase Rawlins draws the foul),2,704.0,foul_committed,personal
+6654126,2nd Half,118,11:44,Menlo,UC Davis,UC Davis,Chase Rawlins,"Chase Rawlins, foulon",38-41,player_event,118,Devon Woods personal foul (Chase Rawlins draws the foul),2,704.0,foul_drawn,
+6654126,2nd Half,131,10:53,Menlo,UC Davis,UC Davis,Connor Sevilla,"Connor Sevilla, foul shooting",40-43,player_event,133,Connor Sevilla shooting foul (James Porter III draws the foul),2,653.0,foul_committed,shooting
+6654126,2nd Half,132,10:53,Menlo,UC Davis,Menlo,James Porter III,"James Porter III, foulon",40-43,player_event,133,Connor Sevilla shooting foul (James Porter III draws the foul),2,653.0,foul_drawn,
+6654126,2nd Half,137,10:24,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foul shooting",41-45,player_event,139,Quentin Thompson shooting foul (Veniamin Abosi draws the foul),2,624.0,foul_committed,shooting
+6654126,2nd Half,138,10:24,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, foulon",41-45,player_event,139,Quentin Thompson shooting foul (Veniamin Abosi draws the foul),2,624.0,foul_drawn,
+6654126,2nd Half,147,10:07,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, foul shooting",41-46,player_event,148,Jalen Stokes shooting foul (Quentin Thompson draws the foul),2,607.0,foul_committed,shooting
+6654126,2nd Half,148,10:07,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foulon",41-46,player_event,148,Jalen Stokes shooting foul (Quentin Thompson draws the foul),2,607.0,foul_drawn,
+6654126,2nd Half,162,09:22,Menlo,UC Davis,UC Davis,Connor Sevilla,"Connor Sevilla, foul personal",43-48,player_event,165,Connor Sevilla personal foul (Kai Brown draws the foul),2,562.0,foul_committed,personal
+6654126,2nd Half,163,09:22,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, foulon",43-48,player_event,165,Connor Sevilla personal foul (Kai Brown draws the foul),2,562.0,foul_drawn,
+6654126,2nd Half,200,06:39,Menlo,UC Davis,UC Davis,Isaiah Chappell,"Isaiah Chappell, foul personal",43-55,player_event,209,Isaiah Chappell personal foul (Quentin Thompson draws the foul),2,399.0,foul_committed,personal
+6654126,2nd Half,201,06:39,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, foulon",43-55,player_event,209,Isaiah Chappell personal foul (Quentin Thompson draws the foul),2,399.0,foul_drawn,
+6654126,2nd Half,208,06:20,Menlo,UC Davis,Menlo,Salim Arikat,"Salim Arikat, foul shooting",45-55,player_event,216,Salim Arikat shooting foul (Omer Suljanovic draws the foul),2,380.0,foul_committed,shooting
+6654126,2nd Half,209,06:20,Menlo,UC Davis,UC Davis,Omer Suljanovic,"Omer Suljanovic, foulon",45-55,player_event,216,Salim Arikat shooting foul (Omer Suljanovic draws the foul),2,380.0,foul_drawn,
+6654126,2nd Half,236,04:02,Menlo,UC Davis,UC Davis,Ylan Esso Essis,"Ylan Esso Essis, foul shooting",47-58,player_event,249,Ylan Esso Essis shooting foul (Jonathan Moxie draws the foul),2,242.0,foul_committed,shooting
+6654126,2nd Half,237,04:02,Menlo,UC Davis,Menlo,Jonathan Moxie,"Jonathan Moxie, foulon",47-58,player_event,249,Ylan Esso Essis shooting foul (Jonathan Moxie draws the foul),2,242.0,foul_drawn,
+6654126,2nd Half,254,02:38,Menlo,UC Davis,Menlo,Amani Johnson,"Amani Johnson, foul personal",48-58,player_event,269,Amani Johnson personal foul (Jalen Stokes draws the foul),2,158.0,foul_committed,personal
+6654126,2nd Half,255,02:38,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, foulon",48-58,player_event,269,Amani Johnson personal foul (Jalen Stokes draws the foul),2,158.0,foul_drawn,
+6654126,2nd Half,264,02:07,Menlo,UC Davis,Menlo,Devon Woods,"Devon Woods, foul shooting",50-59,player_event,278,Devon Woods shooting foul (Aleks Szymczyk draws the foul),2,127.0,foul_committed,shooting
+6654126,2nd Half,265,02:07,Menlo,UC Davis,UC Davis,Aleks Szymczyk,"Aleks Szymczyk, foulon",50-59,player_event,278,Devon Woods shooting foul (Aleks Szymczyk draws the foul),2,127.0,foul_drawn,
+6654126,2nd Half,282,00:55,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, foul shooting",50-62,player_event,296,Veniamin Abosi shooting foul (Kai Brown draws the foul),2,55.0,foul_committed,shooting
+6654126,2nd Half,283,00:55,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, foulon",50-62,player_event,296,Veniamin Abosi shooting foul (Kai Brown draws the foul),2,55.0,foul_drawn,
+6654126,2nd Half,286,00:49,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, foul personal",52-62,player_event,299,Kai Brown personal foul (Brayden Fagbemi draws the foul),2,49.0,foul_committed,personal
+6654126,2nd Half,287,00:49,Menlo,UC Davis,UC Davis,Brayden Fagbemi,"Brayden Fagbemi, foulon",52-62,player_event,299,Kai Brown personal foul (Brayden Fagbemi draws the foul),2,49.0,foul_drawn,
+6654126,2nd Half,293,00:28,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, foul personal",52-64,player_event,305,Kai Brown personal foul (Brayden Fagbemi draws the foul),2,28.0,foul_committed,personal
+6654126,2nd Half,294,00:28,Menlo,UC Davis,UC Davis,Brayden Fagbemi,"Brayden Fagbemi, foulon",52-64,player_event,305,Kai Brown personal foul (Brayden Fagbemi draws the foul),2,28.0,foul_drawn,

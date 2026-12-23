@@ -1,0 +1,64 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649506,1st Half,3,19:40,Gardner-Webb,Texas,Texas,Matas Vokietaitis,"Matas Vokietaitis, rebound defensive",0-0,player_event,4,Matas Vokietaitis defensive rebound,1,1180.0,rebound,defensive,player,False
+6649506,1st Half,9,19:09,Gardner-Webb,Texas,Gardner-Webb,Samuel Nosakhare,"Samuel Nosakhare, rebound defensive",2-3,player_event,9,Samuel Nosakhare defensive rebound,1,1149.0,rebound,defensive,player,False
+6649506,1st Half,12,18:39,Gardner-Webb,Texas,Gardner-Webb,Samuel Nosakhare,"Samuel Nosakhare, rebound defensive",4-3,player_event,13,Samuel Nosakhare defensive rebound,1,1119.0,rebound,defensive,player,False
+6649506,1st Half,25,17:04,Gardner-Webb,Texas,Gardner-Webb,Ginuwine Tropnas,"Ginuwine Tropnas, rebound defensive",6-7,player_event,27,Ginuwine Tropnas defensive rebound,1,1024.0,rebound,defensive,player,False
+6649506,1st Half,33,16:23,Gardner-Webb,Texas,Texas,David Punch,"David Punch, rebound defensive",6-7,player_event,35,David Punch defensive rebound,1,983.0,rebound,defensive,player,False
+6649506,1st Half,36,15:53,Gardner-Webb,Texas,Texas,Elyjah Freeman,"Elyjah Freeman, rebound defensive",6-10,player_event,39,Elyjah Freeman defensive rebound,1,953.0,rebound,defensive,player,False
+6649506,1st Half,42,15:17,Gardner-Webb,Texas,Texas,David Punch,"David Punch, rebound defensive",6-12,player_event,46,David Punch defensive rebound,1,917.0,rebound,defensive,player,False
+6649506,1st Half,57,14:49,Gardner-Webb,Texas,Texas,Matas Vokietaitis,"Matas Vokietaitis, rebound defensive",6-14,player_event,61,Matas Vokietaitis defensive rebound,1,889.0,rebound,defensive,player,False
+6649506,1st Half,61,14:23,Gardner-Webb,Texas,Gardner-Webb,Seth Brown,"Seth Brown, rebound defensive",6-14,player_event,66,Seth Brown defensive rebound,1,863.0,rebound,defensive,player,False
+6649506,1st Half,63,14:08,Gardner-Webb,Texas,Texas,Matas Vokietaitis,"Matas Vokietaitis, rebound defensive",6-14,player_event,69,Matas Vokietaitis defensive rebound,1,848.0,rebound,defensive,player,False
+6649506,1st Half,67,13:33,Gardner-Webb,Texas,Texas,Matas Vokietaitis,"Matas Vokietaitis, rebound defensive",6-16,player_event,74,Matas Vokietaitis defensive rebound,1,813.0,rebound,defensive,player,False
+6649506,1st Half,87,12:10,Gardner-Webb,Texas,Texas,Team,"Team, rebound defensive",9-19,player_event,93,Team defensive rebound,1,730.0,rebound,defensive,team,False
+6649506,1st Half,89,11:55,Gardner-Webb,Texas,Gardner-Webb,DJ Daniel,"DJ Daniel, rebound defensive",9-19,player_event,96,DJ Daniel defensive rebound,1,715.0,rebound,defensive,player,False
+6649506,1st Half,91,11:43,Gardner-Webb,Texas,Texas,David Punch,"David Punch, rebound defensive",9-19,player_event,99,David Punch defensive rebound,1,703.0,rebound,defensive,player,False
+6649506,1st Half,93,11:33,Gardner-Webb,Texas,Gardner-Webb,Samuel Nosakhare,"Samuel Nosakhare, rebound defensive",9-19,player_event,102,Samuel Nosakhare defensive rebound,1,693.0,rebound,defensive,player,False
+6649506,1st Half,115,09:03,Gardner-Webb,Texas,Texas,Bo Ogden,"Bo Ogden, rebound defensive",15-27,player_event,124,Bo Ogden defensive rebound,1,543.0,rebound,defensive,player,False
+6649506,1st Half,117,08:50,Gardner-Webb,Texas,Texas,Bo Ogden,"Bo Ogden, rebound defensive",15-27,player_event,127,Bo Ogden defensive rebound,1,530.0,rebound,defensive,player,False
+6649506,1st Half,120,08:22,Gardner-Webb,Texas,Texas,Marcus Spears Jr.,"Marcus Spears Jr., rebound defensive",15-29,player_event,131,Marcus Spears Jr. defensive rebound,1,502.0,rebound,defensive,player,False
+6649506,1st Half,145,07:17,Gardner-Webb,Texas,Texas,Matas Vokietaitis,"Matas Vokietaitis, rebound defensive",18-31,player_event,155,Matas Vokietaitis defensive rebound,1,437.0,rebound,defensive,player,False
+6649506,1st Half,147,07:05,Gardner-Webb,Texas,Gardner-Webb,Team,"Team, rebound defensive",18-31,player_event,158,Team defensive rebound,1,425.0,rebound,defensive,team,False
+6649506,1st Half,156,06:17,Gardner-Webb,Texas,Texas,Matas Vokietaitis,"Matas Vokietaitis, rebound defensive",18-33,player_event,167,Matas Vokietaitis defensive rebound,1,377.0,rebound,defensive,player,False
+6649506,1st Half,167,05:54,Gardner-Webb,Texas,Texas,Elyjah Freeman,"Elyjah Freeman, rebound defensive",20-33,player_event,177,Elyjah Freeman defensive rebound,1,354.0,rebound,defensive,player,False
+6649506,1st Half,173,05:04,Gardner-Webb,Texas,Gardner-Webb,Team,"Team, rebound defensive",20-35,player_event,183,Team defensive rebound,1,304.0,rebound,defensive,team,False
+6649506,1st Half,179,05:01,Gardner-Webb,Texas,Texas,Team,"Team, rebound defensive",20-35,player_event,188,Team defensive rebound,1,301.0,rebound,defensive,team,False
+6649506,1st Half,186,04:20,Gardner-Webb,Texas,Texas,Austin Goosby,"Austin Goosby, rebound defensive",20-38,player_event,196,Austin Goosby defensive rebound,1,260.0,rebound,defensive,player,False
+6649506,1st Half,202,03:14,Gardner-Webb,Texas,Texas,David Punch,"David Punch, rebound defensive",20-41,player_event,212,David Punch defensive rebound,1,194.0,rebound,defensive,player,False
+6649506,1st Half,204,03:10,Gardner-Webb,Texas,Texas,Amari Evans,"Amari Evans, rebound defensive",20-41,player_event,215,Amari Evans defensive rebound,1,190.0,rebound,defensive,player,False
+6649506,1st Half,207,02:41,Gardner-Webb,Texas,Texas,Austin Goosby,"Austin Goosby, rebound defensive",20-43,player_event,219,Austin Goosby defensive rebound,1,161.0,rebound,defensive,player,False
+6649506,1st Half,220,02:00,Gardner-Webb,Texas,Texas,Marcus Spears Jr.,"Marcus Spears Jr., rebound defensive",20-45,player_event,232,Marcus Spears Jr. defensive rebound,1,120.0,rebound,defensive,player,False
+6649506,1st Half,224,01:34,Gardner-Webb,Texas,Texas,Matas Vokietaitis,"Matas Vokietaitis, rebound defensive",20-48,player_event,237,Matas Vokietaitis defensive rebound,1,94.0,rebound,defensive,player,False
+6649506,1st Half,228,01:25,Gardner-Webb,Texas,Texas,Team,"Team, rebound defensive",20-48,player_event,240,Team defensive rebound,1,85.0,rebound,defensive,team,False
+6649506,1st Half,238,00:29,Gardner-Webb,Texas,Texas,Amari Evans,"Amari Evans, rebound defensive",20-51,player_event,250,Amari Evans defensive rebound,1,29.0,rebound,defensive,player,False
+6649506,2nd Half,22,18:12,Gardner-Webb,Texas,Gardner-Webb,Team,"Team, rebound defensive",21-59,player_event,20,Team defensive rebound,2,1092.0,rebound,defensive,team,False
+6649506,2nd Half,24,18:10,Gardner-Webb,Texas,Texas,Austin Goosby,"Austin Goosby, rebound defensive",21-59,player_event,22,Austin Goosby defensive rebound,2,1090.0,rebound,defensive,player,False
+6649506,2nd Half,28,17:48,Gardner-Webb,Texas,Gardner-Webb,Jacob Hudson,"Jacob Hudson, rebound defensive",21-59,player_event,26,Jacob Hudson defensive rebound,2,1068.0,rebound,defensive,player,False
+6649506,2nd Half,30,17:36,Gardner-Webb,Texas,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, rebound defensive",21-59,player_event,29,Mikhail Pocknett defensive rebound,2,1056.0,rebound,defensive,player,False
+6649506,2nd Half,32,17:33,Gardner-Webb,Texas,Gardner-Webb,Seth Brown,"Seth Brown, rebound defensive",21-59,player_event,32,Seth Brown defensive rebound,2,1053.0,rebound,defensive,player,False
+6649506,2nd Half,36,17:26,Gardner-Webb,Texas,Gardner-Webb,Team,"Team, rebound defensive",21-59,player_event,35,Team defensive rebound,2,1046.0,rebound,defensive,team,False
+6649506,2nd Half,45,16:42,Gardner-Webb,Texas,Texas,Elyjah Freeman,"Elyjah Freeman, rebound defensive",22-59,player_event,45,Elyjah Freeman defensive rebound,2,1002.0,rebound,defensive,player,False
+6649506,2nd Half,50,16:19,Gardner-Webb,Texas,Texas,Elyjah Freeman,"Elyjah Freeman, rebound defensive",22-62,player_event,50,Elyjah Freeman defensive rebound,2,979.0,rebound,defensive,player,False
+6649506,2nd Half,76,14:28,Gardner-Webb,Texas,Gardner-Webb,Team,"Team, rebound defensive",22-66,player_event,74,Team defensive rebound,2,868.0,rebound,defensive,team,False
+6649506,2nd Half,98,12:45,Gardner-Webb,Texas,Gardner-Webb,DJ Daniel,"DJ Daniel, rebound defensive",24-70,player_event,95,DJ Daniel defensive rebound,2,765.0,rebound,defensive,player,False
+6649506,2nd Half,100,12:32,Gardner-Webb,Texas,Gardner-Webb,Team,"Team, rebound defensive",24-70,player_event,98,Team defensive rebound,2,752.0,rebound,defensive,team,False
+6649506,2nd Half,102,12:19,Gardner-Webb,Texas,Texas,Austin Goosby,"Austin Goosby, rebound defensive",24-70,player_event,101,Austin Goosby defensive rebound,2,739.0,rebound,defensive,player,False
+6649506,2nd Half,105,11:56,Gardner-Webb,Texas,Texas,Bo Ogden,"Bo Ogden, rebound defensive",24-72,player_event,105,Bo Ogden defensive rebound,2,716.0,rebound,defensive,player,False
+6649506,2nd Half,107,11:42,Gardner-Webb,Texas,Texas,Lewis Obiorah,"Lewis Obiorah, rebound defensive",24-72,player_event,108,Lewis Obiorah defensive rebound,2,702.0,rebound,defensive,player,False
+6649506,2nd Half,116,11:39,Gardner-Webb,Texas,Gardner-Webb,Ace Talbert,"Ace Talbert, rebound defensive",24-72,player_event,116,Ace Talbert defensive rebound,2,699.0,rebound,defensive,player,False
+6649506,2nd Half,119,11:05,Gardner-Webb,Texas,Gardner-Webb,Ace Talbert,"Ace Talbert, rebound defensive",24-72,player_event,120,Ace Talbert defensive rebound,2,665.0,rebound,defensive,player,False
+6649506,2nd Half,124,10:26,Gardner-Webb,Texas,Texas,Marcus Spears Jr.,"Marcus Spears Jr., rebound defensive",24-74,player_event,126,Marcus Spears Jr. defensive rebound,2,626.0,rebound,defensive,player,False
+6649506,2nd Half,131,09:01,Gardner-Webb,Texas,Texas,Marcus Spears Jr.,"Marcus Spears Jr., rebound defensive",27-79,player_event,134,Marcus Spears Jr. defensive rebound,2,541.0,rebound,defensive,player,False
+6649506,2nd Half,153,08:29,Gardner-Webb,Texas,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, rebound defensive",30-80,player_event,153,Mikhail Pocknett defensive rebound,2,509.0,rebound,defensive,player,False
+6649506,2nd Half,164,07:41,Gardner-Webb,Texas,Texas,Team,"Team, rebound defensive",32-80,player_event,162,Team defensive rebound,2,461.0,rebound,defensive,team,False
+6649506,2nd Half,168,07:29,Gardner-Webb,Texas,Texas,David Punch,"David Punch, rebound defensive",33-81,player_event,165,David Punch defensive rebound,2,449.0,rebound,defensive,player,False
+6649506,2nd Half,179,06:48,Gardner-Webb,Texas,Texas,Team,"Team, rebound defensive",35-83,player_event,174,Team defensive rebound,2,408.0,rebound,defensive,team,False
+6649506,2nd Half,181,06:32,Gardner-Webb,Texas,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, rebound defensive",35-84,player_event,177,Mikhail Pocknett defensive rebound,2,392.0,rebound,defensive,player,False
+6649506,2nd Half,193,05:44,Gardner-Webb,Texas,Texas,Lewis Obiorah,"Lewis Obiorah, rebound defensive",39-87,player_event,189,Lewis Obiorah defensive rebound,2,344.0,rebound,defensive,player,False
+6649506,2nd Half,195,05:33,Gardner-Webb,Texas,Gardner-Webb,Team,"Team, rebound defensive",39-87,player_event,192,Team defensive rebound,2,333.0,rebound,defensive,team,False
+6649506,2nd Half,202,04:24,Gardner-Webb,Texas,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, rebound defensive",39-89,player_event,200,Mikhail Pocknett defensive rebound,2,264.0,rebound,defensive,player,False
+6649506,2nd Half,204,04:03,Gardner-Webb,Texas,Texas,Amari Evans,"Amari Evans, rebound defensive",39-89,player_event,203,Amari Evans defensive rebound,2,243.0,rebound,defensive,player,False
+6649506,2nd Half,211,03:02,Gardner-Webb,Texas,Texas,Bo Ogden,"Bo Ogden, rebound defensive",42-91,player_event,211,Bo Ogden defensive rebound,2,182.0,rebound,defensive,player,False
+6649506,2nd Half,235,01:14,Gardner-Webb,Texas,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, rebound defensive",48-96,player_event,234,Mikhail Pocknett defensive rebound,2,74.0,rebound,defensive,player,False
+6649506,2nd Half,242,00:42,Gardner-Webb,Texas,Texas,Joe Sterling,"Joe Sterling, rebound defensive",49-96,player_event,240,Joe Sterling defensive rebound,2,42.0,rebound,defensive,player,False
+6649506,2nd Half,248,00:23,Gardner-Webb,Texas,Gardner-Webb,Team,"Team, rebound defensive",49-98,player_event,245,Team defensive rebound,2,23.0,rebound,defensive,team,False

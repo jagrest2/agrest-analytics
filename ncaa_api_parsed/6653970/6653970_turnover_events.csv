@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653970,1st Half,2,19:53,New Hampshire,Rider,Rider,Ty Bevins,"Ty Bevins, turnover traveling",0-0,player_event,2,Ty Bevins turnover (traveling),1,1193.0,turnover,player,travel
+6653970,1st Half,19,17:14,New Hampshire,Rider,New Hampshire,Drew McKenna,"Drew McKenna, turnover offensive",4-1,player_event,22,Drew McKenna turnover (offensive foul),1,1034.0,turnover,player,offensive
+6653970,1st Half,22,17:00,New Hampshire,Rider,Rider,Ty Bevins,"Ty Bevins, turnover lostball",4-3,player_event,24,Ty Bevins turnover (lost ball),1,1020.0,turnover,player,lost_ball
+6653970,1st Half,42,15:29,New Hampshire,Rider,New Hampshire,Myles Blackley,"Myles Blackley, turnover out of bounds",7-6,player_event,44,Myles Blackley turnover (out of bounds),1,929.0,turnover,player,other
+6653970,1st Half,56,14:01,New Hampshire,Rider,New Hampshire,Ryan Zan,"Ryan Zan, turnover lostball",10-6,player_event,59,Ryan Zan turnover (lost ball),1,841.0,turnover,player,lost_ball
+6653970,1st Half,76,13:28,New Hampshire,Rider,New Hampshire,Drew McKenna,"Drew McKenna, turnover traveling",10-9,player_event,78,Drew McKenna turnover (traveling),1,808.0,turnover,player,travel
+6653970,1st Half,77,13:10,New Hampshire,Rider,Rider,Richie Rosa,"Richie Rosa, turnover badpass",10-9,player_event,79,Richie Rosa turnover (bad pass),1,790.0,turnover,player,bad_pass
+6653970,1st Half,86,12:03,New Hampshire,Rider,Rider,Rich Brisco,"Rich Brisco, turnover offensive",10-11,player_event,91,Rich Brisco turnover (offensive foul),1,723.0,turnover,player,offensive
+6653970,1st Half,100,11:02,New Hampshire,Rider,New Hampshire,Drew McKenna,"Drew McKenna, turnover badpass",10-11,player_event,106,Drew McKenna turnover (bad pass),1,662.0,turnover,player,bad_pass
+6653970,1st Half,102,10:48,New Hampshire,Rider,Rider,Khalil Farmer,"Khalil Farmer, turnover offensive",10-11,player_event,108,Khalil Farmer turnover (offensive foul),1,648.0,turnover,player,offensive
+6653970,1st Half,124,09:38,New Hampshire,Rider,New Hampshire,Drew McKenna,"Drew McKenna, turnover badpass",10-13,player_event,131,Drew McKenna turnover (bad pass),1,578.0,turnover,player,bad_pass
+6653970,1st Half,215,01:45,New Hampshire,Rider,New Hampshire,Drew McKenna,"Drew McKenna, turnover traveling",24-24,player_event,228,Drew McKenna turnover (traveling),1,105.0,turnover,player,travel
+6653970,1st Half,229,00:11,New Hampshire,Rider,Rider,Richie Rosa,"Richie Rosa, turnover offensive",25-26,player_event,244,Richie Rosa turnover (offensive foul),1,11.0,turnover,player,offensive
+6653970,2nd Half,52,15:32,New Hampshire,Rider,Rider,Rich Brisco,"Rich Brisco, turnover lostball",37-33,player_event,57,Rich Brisco turnover (lost ball),2,932.0,turnover,player,lost_ball
+6653970,2nd Half,57,15:05,New Hampshire,Rider,New Hampshire,Tyler Bike,"Tyler Bike, turnover badpass",39-33,player_event,63,Tyler Bike turnover (bad pass),2,905.0,turnover,player,bad_pass
+6653970,2nd Half,61,14:49,New Hampshire,Rider,Rider,Rich Brisco,"Rich Brisco, turnover lostball",39-33,player_event,66,Rich Brisco turnover (lost ball),2,889.0,turnover,player,lost_ball
+6653970,2nd Half,83,13:23,New Hampshire,Rider,Rider,Mark Butler,"Mark Butler, turnover lostball",41-34,player_event,85,Mark Butler turnover (lost ball),2,803.0,turnover,player,lost_ball
+6653970,2nd Half,95,12:45,New Hampshire,Rider,New Hampshire,Drew McKenna,"Drew McKenna, turnover badpass",41-34,player_event,96,Drew McKenna turnover (bad pass),2,765.0,turnover,player,bad_pass
+6653970,2nd Half,98,12:23,New Hampshire,Rider,Rider,Richie Rosa,"Richie Rosa, turnover lostball",41-34,player_event,99,Richie Rosa turnover (lost ball),2,743.0,turnover,player,lost_ball
+6653970,2nd Half,125,10:02,New Hampshire,Rider,New Hampshire,Drew McKenna,"Drew McKenna, turnover lostball",41-37,player_event,126,Drew McKenna turnover (lost ball),2,602.0,turnover,player,lost_ball
+6653970,2nd Half,170,06:56,New Hampshire,Rider,New Hampshire,Ryan Zan,"Ryan Zan, turnover offensive",45-41,player_event,173,Ryan Zan turnover (offensive foul),2,416.0,turnover,player,offensive
+6653970,2nd Half,185,06:28,New Hampshire,Rider,Rider,Rich Brisco,"Rich Brisco, turnover offensive",47-41,player_event,188,Rich Brisco turnover (offensive foul),2,388.0,turnover,player,offensive
+6653970,2nd Half,186,06:17,New Hampshire,Rider,New Hampshire,Tyler Bike,"Tyler Bike, turnover out of bounds",47-41,player_event,189,Tyler Bike turnover (out of bounds),2,377.0,turnover,player,other
+6653970,2nd Half,191,05:54,New Hampshire,Rider,New Hampshire,Josiah Coleman,"Josiah Coleman, turnover badpass",47-43,player_event,194,Josiah Coleman turnover (bad pass),2,354.0,turnover,player,bad_pass
+6653970,2nd Half,206,05:04,New Hampshire,Rider,Rider,Rich Brisco,"Rich Brisco, turnover traveling",48-46,player_event,208,Rich Brisco turnover (traveling),2,304.0,turnover,player,travel
+6653970,2nd Half,234,03:08,New Hampshire,Rider,Rider,Bryce Baker,"Bryce Baker, turnover badpass",55-48,player_event,235,Bryce Baker turnover (bad pass),2,188.0,turnover,player,bad_pass
+6653970,2nd Half,252,01:31,New Hampshire,Rider,New Hampshire,Tyler Bike,"Tyler Bike, turnover badpass",59-49,player_event,255,Tyler Bike turnover (bad pass),2,91.0,turnover,player,bad_pass

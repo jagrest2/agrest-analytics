@@ -1,0 +1,59 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653547,1st Half,9,18:48,Ottawa (KS),Tulsa,Tulsa,Macon Emory,"Macon Emory, foul shooting",0-2,player_event,12,Macon Emory shooting foul (Josiah Pattinson draws the foul),1,1128.0,foul_committed,shooting
+6653547,1st Half,10,18:48,Ottawa (KS),Tulsa,Ottawa (KS),Josiah Pattinson,"Josiah Pattinson, foulon",0-2,player_event,12,Macon Emory shooting foul (Josiah Pattinson draws the foul),1,1128.0,foul_drawn,
+6653547,1st Half,21,18:09,Ottawa (KS),Tulsa,Ottawa (KS),Seb Khan,"Seb Khan, foul shooting",1-2,player_event,27,Seb Khan shooting foul (Jaylen Lawal draws the foul),1,1089.0,foul_committed,shooting
+6653547,1st Half,22,18:09,Ottawa (KS),Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, foulon",1-2,player_event,27,Seb Khan shooting foul (Jaylen Lawal draws the foul),1,1089.0,foul_drawn,
+6653547,1st Half,39,16:00,Ottawa (KS),Tulsa,Tulsa,Kobi Williams,"Kobi Williams, foul personal",1-7,player_event,47,Kobi Williams personal foul (Aries Hull draws the foul),1,960.0,foul_committed,personal
+6653547,1st Half,40,16:00,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, foulon",1-7,player_event,47,Kobi Williams personal foul (Aries Hull draws the foul),1,960.0,foul_drawn,
+6653547,1st Half,129,08:38,Ottawa (KS),Tulsa,Ottawa (KS),Micah Willis,"Micah Willis, foul shooting",6-21,player_event,152,Micah Willis shooting foul (Denton Forsythe draws the foul),1,518.0,foul_committed,shooting
+6653547,1st Half,130,08:38,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, foulon",6-21,player_event,152,Micah Willis shooting foul (Denton Forsythe draws the foul),1,518.0,foul_drawn,
+6653547,1st Half,147,08:04,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, foul personal",6-22,player_event,169,Aries Hull personal foul (Kobi Williams draws the foul),1,484.0,foul_committed,personal
+6653547,1st Half,148,08:04,Ottawa (KS),Tulsa,Tulsa,Kobi Williams,"Kobi Williams, foulon",6-22,player_event,169,Aries Hull personal foul (Kobi Williams draws the foul),1,484.0,foul_drawn,
+6653547,1st Half,161,06:15,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foul shooting",6-33,player_event,183,Chris Loofe shooting foul (Aries Hull draws the foul),1,375.0,foul_committed,shooting
+6653547,1st Half,162,06:15,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, foulon",6-33,player_event,183,Chris Loofe shooting foul (Aries Hull draws the foul),1,375.0,foul_drawn,
+6653547,1st Half,181,04:23,Ottawa (KS),Tulsa,Ottawa (KS),Landon Braun,"Landon Braun, foul shooting",10-35,player_event,206,Landon Braun shooting foul (Jaylen Lawal draws the foul),1,263.0,foul_committed,shooting
+6653547,1st Half,182,04:23,Ottawa (KS),Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, foulon",10-35,player_event,206,Landon Braun shooting foul (Jaylen Lawal draws the foul),1,263.0,foul_drawn,
+6653547,1st Half,201,03:35,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, foul personal",10-36,player_event,226,Aiden Olmestead personal foul (Aleksa Dimitrijevic draws the foul),1,215.0,foul_committed,personal
+6653547,1st Half,202,03:35,Ottawa (KS),Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, foulon",10-36,player_event,226,Aiden Olmestead personal foul (Aleksa Dimitrijevic draws the foul),1,215.0,foul_drawn,
+6653547,1st Half,221,02:01,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, foul personal",12-36,player_event,246,Aries Hull personal foul (Aleksa Dimitrijevic draws the foul),1,121.0,foul_committed,personal
+6653547,1st Half,222,02:01,Ottawa (KS),Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, foulon",12-36,player_event,246,Aries Hull personal foul (Aleksa Dimitrijevic draws the foul),1,121.0,foul_drawn,
+6653547,1st Half,227,01:39,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foul personal",12-39,player_event,251,Myles Rigsby personal foul (Seb Khan draws the foul),1,99.0,foul_committed,personal
+6653547,1st Half,228,01:39,Ottawa (KS),Tulsa,Ottawa (KS),Seb Khan,"Seb Khan, foulon",12-39,player_event,251,Myles Rigsby personal foul (Seb Khan draws the foul),1,99.0,foul_drawn,
+6653547,1st Half,239,00:23,Ottawa (KS),Tulsa,Tulsa,Kaleb Banks,"Kaleb Banks, foul personal",12-42,player_event,264,Kaleb Banks personal foul (Aries Hull draws the foul),1,23.0,foul_committed,personal
+6653547,1st Half,240,00:23,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, foulon",12-42,player_event,264,Kaleb Banks personal foul (Aries Hull draws the foul),1,23.0,foul_drawn,
+6653547,2nd Half,21,18:14,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, foul personal",15-48,player_event,23,Aries Hull personal foul (Chris Loofe draws the foul),2,1094.0,foul_committed,personal
+6653547,2nd Half,22,18:14,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",15-48,player_event,23,Aries Hull personal foul (Chris Loofe draws the foul),2,1094.0,foul_drawn,
+6653547,2nd Half,27,17:39,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, foul personal",15-51,player_event,28,Jackson Harding personal foul (Myles Rigsby draws the foul),2,1059.0,foul_committed,personal
+6653547,2nd Half,28,17:39,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foulon",15-51,player_event,28,Jackson Harding personal foul (Myles Rigsby draws the foul),2,1059.0,foul_drawn,
+6653547,2nd Half,33,16:58,Ottawa (KS),Tulsa,Ottawa (KS),Micah Willis,"Micah Willis, foul personal",18-53,player_event,33,Micah Willis personal foul (Chris Loofe draws the foul),2,1018.0,foul_committed,personal
+6653547,2nd Half,34,16:58,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",18-53,player_event,33,Micah Willis personal foul (Chris Loofe draws the foul),2,1018.0,foul_drawn,
+6653547,2nd Half,41,15:51,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, foul personal",21-56,player_event,41,Jackson Harding personal foul (Myles Rigsby draws the foul),2,951.0,foul_committed,personal
+6653547,2nd Half,42,15:51,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foulon",21-56,player_event,41,Jackson Harding personal foul (Myles Rigsby draws the foul),2,951.0,foul_drawn,
+6653547,2nd Half,51,15:25,Ottawa (KS),Tulsa,Tulsa,Macon Emory,"Macon Emory, foul shooting",21-58,player_event,51,Macon Emory shooting foul (Jackson Harding draws the foul),2,925.0,foul_committed,shooting
+6653547,2nd Half,52,15:25,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, foulon",21-58,player_event,51,Macon Emory shooting foul (Jackson Harding draws the foul),2,925.0,foul_drawn,
+6653547,2nd Half,55,15:15,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, foul shooting",23-58,player_event,54,Aries Hull shooting foul (Kaleb Banks draws the foul),2,915.0,foul_committed,shooting
+6653547,2nd Half,56,15:15,Ottawa (KS),Tulsa,Tulsa,Kaleb Banks,"Kaleb Banks, foulon",23-58,player_event,54,Aries Hull shooting foul (Kaleb Banks draws the foul),2,915.0,foul_drawn,
+6653547,2nd Half,67,14:45,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, foul shooting",23-61,player_event,65,Jayven Price shooting foul (Myles Rigsby draws the foul),2,885.0,foul_committed,shooting
+6653547,2nd Half,68,14:45,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foulon",23-61,player_event,65,Jayven Price shooting foul (Myles Rigsby draws the foul),2,885.0,foul_drawn,
+6653547,2nd Half,73,14:29,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foul personal",23-61,player_event,70,Myles Rigsby personal foul (Landon Braun draws the foul),2,869.0,foul_committed,personal
+6653547,2nd Half,74,14:29,Ottawa (KS),Tulsa,Ottawa (KS),Landon Braun,"Landon Braun, foulon",23-61,player_event,70,Myles Rigsby personal foul (Landon Braun draws the foul),2,869.0,foul_drawn,
+6653547,2nd Half,109,10:32,Ottawa (KS),Tulsa,Tulsa,Kaleb Banks,"Kaleb Banks, foul personal",35-68,player_event,108,Kaleb Banks personal foul (Jackson Harding draws the foul),2,632.0,foul_committed,personal
+6653547,2nd Half,110,10:32,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, foulon",35-68,player_event,108,Kaleb Banks personal foul (Jackson Harding draws the foul),2,632.0,foul_drawn,
+6653547,2nd Half,120,10:29,Ottawa (KS),Tulsa,Tulsa,Mike Williams III,"Mike Williams III, foul personal",35-68,player_event,118,Mike Williams III personal foul (Jayven Price draws the foul),2,629.0,foul_committed,personal
+6653547,2nd Half,121,10:29,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, foulon",35-68,player_event,118,Mike Williams III personal foul (Jayven Price draws the foul),2,629.0,foul_drawn,
+6653547,2nd Half,126,10:07,Ottawa (KS),Tulsa,Ottawa (KS),Heustin Stroops,"Heustin Stroops, foul personal",35-68,player_event,124,Heustin Stroops personal foul (Derelle Desire draws the foul),2,607.0,foul_committed,personal
+6653547,2nd Half,127,10:07,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, foulon",35-68,player_event,124,Heustin Stroops personal foul (Derelle Desire draws the foul),2,607.0,foul_drawn,
+6653547,2nd Half,173,06:05,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foul shooting",42-80,player_event,176,Myles Rigsby shooting foul (Heustin Stroops draws the foul),2,365.0,foul_committed,shooting
+6653547,2nd Half,174,06:05,Ottawa (KS),Tulsa,Ottawa (KS),Heustin Stroops,"Heustin Stroops, foulon",42-80,player_event,176,Myles Rigsby shooting foul (Heustin Stroops draws the foul),2,365.0,foul_drawn,
+6653547,2nd Half,177,05:42,Ottawa (KS),Tulsa,Ottawa (KS),Aaron Lewis,"Aaron Lewis, foul shooting",43-80,player_event,180,Aaron Lewis shooting foul (Chris Loofe draws the foul),2,342.0,foul_committed,shooting
+6653547,2nd Half,178,05:42,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",43-80,player_event,180,Aaron Lewis shooting foul (Chris Loofe draws the foul),2,342.0,foul_drawn,
+6653547,2nd Half,198,04:32,Ottawa (KS),Tulsa,Ottawa (KS),Deng Luwal,"Deng Luwal, foul personal",43-84,player_event,201,Deng Luwal personal foul (Denton Forsythe draws the foul),2,272.0,foul_committed,personal
+6653547,2nd Half,199,04:32,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, foulon",43-84,player_event,201,Deng Luwal personal foul (Denton Forsythe draws the foul),2,272.0,foul_drawn,
+6653547,2nd Half,208,04:08,Ottawa (KS),Tulsa,Ottawa (KS),Heustin Stroops,"Heustin Stroops, foul shooting",43-86,player_event,210,Heustin Stroops shooting foul (Kaleb Banks draws the foul),2,248.0,foul_committed,shooting
+6653547,2nd Half,209,04:08,Ottawa (KS),Tulsa,Tulsa,Kaleb Banks,"Kaleb Banks, foulon",43-86,player_event,210,Heustin Stroops shooting foul (Kaleb Banks draws the foul),2,248.0,foul_drawn,
+6653547,2nd Half,212,03:37,Ottawa (KS),Tulsa,Ottawa (KS),Heustin Stroops,"Heustin Stroops, foul shooting",43-88,player_event,214,Heustin Stroops shooting foul (Brent Moss draws the foul),2,217.0,foul_committed,shooting
+6653547,2nd Half,213,03:37,Ottawa (KS),Tulsa,Tulsa,Brent Moss,"Brent Moss, foulon",43-88,player_event,214,Heustin Stroops shooting foul (Brent Moss draws the foul),2,217.0,foul_drawn,
+6653547,2nd Half,233,01:56,Ottawa (KS),Tulsa,Ottawa (KS),Heustin Stroops,"Heustin Stroops, foul shooting",45-94,player_event,235,Heustin Stroops shooting foul (Derelle Desire draws the foul),2,116.0,foul_committed,shooting
+6653547,2nd Half,234,01:56,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, foulon",45-94,player_event,235,Heustin Stroops shooting foul (Derelle Desire draws the foul),2,116.0,foul_drawn,
+6653547,2nd Half,250,00:43,Ottawa (KS),Tulsa,Ottawa (KS),Caleb Hepner,"Caleb Hepner, foul personal",48-96,player_event,253,Caleb Hepner personal foul (Leon Sifferlin draws the foul),2,43.0,foul_committed,personal
+6653547,2nd Half,251,00:43,Ottawa (KS),Tulsa,Tulsa,Leon Sifferlin,"Leon Sifferlin, foulon",48-96,player_event,253,Caleb Hepner personal foul (Leon Sifferlin draws the foul),2,43.0,foul_drawn,

@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654090,1st Half,6,19:14,VMI,UTSA,UTSA,Preston Turner,"Preston Turner, foul shooting",0-0,player_event,8,Preston Turner shooting foul (Rickey Bradley draws the foul),1,1154.0,foul_committed,shooting
+6654090,1st Half,7,19:14,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, foulon",0-0,player_event,8,Preston Turner shooting foul (Rickey Bradley draws the foul),1,1154.0,foul_drawn,
+6654090,1st Half,8,19:09,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, foul personal",2-0,player_event,9,TJ Johnson personal foul (KJ Tenner draws the foul),1,1149.0,foul_committed,personal
+6654090,1st Half,9,19:09,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, foulon",2-0,player_event,9,TJ Johnson personal foul (KJ Tenner draws the foul),1,1149.0,foul_drawn,
+6654090,1st Half,18,17:32,VMI,UTSA,UTSA,Chinedum Okpukpara,"Chinedum Okpukpara, foul shooting",5-5,player_event,19,Chinedum Okpukpara shooting foul (Alexander Daushvili draws the foul),1,1052.0,foul_committed,shooting
+6654090,1st Half,19,17:32,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, foulon",5-5,player_event,19,Chinedum Okpukpara shooting foul (Alexander Daushvili draws the foul),1,1052.0,foul_drawn,
+6654090,1st Half,26,17:09,VMI,UTSA,UTSA,Isaiah Watts,"Isaiah Watts, foul personal",6-5,player_event,27,Isaiah Watts personal foul (Rickey Bradley draws the foul),1,1029.0,foul_committed,personal
+6654090,1st Half,27,17:09,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, foulon",6-5,player_event,27,Isaiah Watts personal foul (Rickey Bradley draws the foul),1,1029.0,foul_drawn,
+6654090,1st Half,28,17:05,VMI,UTSA,UTSA,Isaiah Watts,"Isaiah Watts, foul shooting",6-5,player_event,28,Isaiah Watts shooting foul (Trap Johnson draws the foul),1,1025.0,foul_committed,shooting
+6654090,1st Half,29,17:05,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, foulon",6-5,player_event,28,Isaiah Watts shooting foul (Trap Johnson draws the foul),1,1025.0,foul_drawn,
+6654090,1st Half,45,16:19,VMI,UTSA,VMI,Paulius Narvilas,"Paulius Narvilas, foul personal",7-5,player_event,45,Paulius Narvilas personal foul (Jayson Peterson draws the foul),1,979.0,foul_committed,personal
+6654090,1st Half,46,16:19,VMI,UTSA,UTSA,Jayson Peterson,"Jayson Peterson, foulon",7-5,player_event,45,Paulius Narvilas personal foul (Jayson Peterson draws the foul),1,979.0,foul_drawn,
+6654090,1st Half,49,15:57,VMI,UTSA,UTSA,Jayson Peterson,"Jayson Peterson, foul personal",7-5,player_event,49,Jayson Peterson personal foul (Rickey Bradley draws the foul),1,957.0,foul_committed,personal
+6654090,1st Half,50,15:57,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, foulon",7-5,player_event,49,Jayson Peterson personal foul (Rickey Bradley draws the foul),1,957.0,foul_drawn,
+6654090,1st Half,60,15:42,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, foul personal",9-5,player_event,59,Joao Panzo personal foul (Preston Turner draws the foul),1,942.0,foul_committed,personal
+6654090,1st Half,61,15:42,VMI,UTSA,UTSA,Preston Turner,"Preston Turner, foulon",9-5,player_event,59,Joao Panzo personal foul (Preston Turner draws the foul),1,942.0,foul_drawn,
+6654090,1st Half,71,14:30,VMI,UTSA,UTSA,Jayson Peterson,"Jayson Peterson, foul personal",9-7,player_event,71,Jayson Peterson personal foul (Joao Panzo draws the foul),1,870.0,foul_committed,personal
+6654090,1st Half,72,14:30,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, foulon",9-7,player_event,71,Jayson Peterson personal foul (Joao Panzo draws the foul),1,870.0,foul_drawn,
+6654090,1st Half,82,13:50,VMI,UTSA,UTSA,Shey Eberwein,"Shey Eberwein, foul personal",9-9,player_event,82,Shey Eberwein personal foul (Rokas Zilys draws the foul),1,830.0,foul_committed,personal
+6654090,1st Half,83,13:50,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, foulon",9-9,player_event,82,Shey Eberwein personal foul (Rokas Zilys draws the foul),1,830.0,foul_drawn,
+6654090,1st Half,99,11:26,VMI,UTSA,UTSA,Mike Broxton jr,"Mike Broxton jr, foul shooting",15-14,player_event,102,Mike Broxton jr shooting foul (Rokas Zilys draws the foul),1,686.0,foul_committed,shooting
+6654090,1st Half,100,11:26,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, foulon",15-14,player_event,102,Mike Broxton jr shooting foul (Rokas Zilys draws the foul),1,686.0,foul_drawn,
+6654090,1st Half,130,08:38,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, foul personal",21-19,player_event,135,KJ Tenner personal foul (Zion Vaamonde draws the foul),1,518.0,foul_committed,personal
+6654090,1st Half,131,08:38,VMI,UTSA,VMI,Zion Vaamonde,"Zion Vaamonde, foulon",21-19,player_event,135,KJ Tenner personal foul (Zion Vaamonde draws the foul),1,518.0,foul_drawn,
+6654090,1st Half,151,06:40,VMI,UTSA,VMI,Zion Vaamonde,"Zion Vaamonde, foul shooting",25-23,player_event,157,Zion Vaamonde shooting foul (Mike Broxton jr draws the foul),1,400.0,foul_committed,shooting
+6654090,1st Half,152,06:40,VMI,UTSA,UTSA,Mike Broxton jr,"Mike Broxton jr, foulon",25-23,player_event,157,Zion Vaamonde shooting foul (Mike Broxton jr draws the foul),1,400.0,foul_drawn,
+6654090,1st Half,171,05:07,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, foul shooting",28-26,player_event,179,Trap Johnson shooting foul (KJ Tenner draws the foul),1,307.0,foul_committed,shooting
+6654090,1st Half,172,05:07,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, foulon",28-26,player_event,179,Trap Johnson shooting foul (KJ Tenner draws the foul),1,307.0,foul_drawn,
+6654090,1st Half,184,04:11,VMI,UTSA,UTSA,Mike Broxton jr,"Mike Broxton jr, foul personal",30-27,player_event,193,Mike Broxton jr personal foul (Joao Panzo draws the foul),1,251.0,foul_committed,personal
+6654090,1st Half,185,04:11,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, foulon",30-27,player_event,193,Mike Broxton jr personal foul (Joao Panzo draws the foul),1,251.0,foul_drawn,
+6654090,1st Half,226,00:25,VMI,UTSA,UTSA,Jayson Peterson,"Jayson Peterson, foul personal",34-31,player_event,243,Jayson Peterson personal foul (Joao Panzo draws the foul),1,25.0,foul_committed,personal
+6654090,1st Half,227,00:25,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, foulon",34-31,player_event,243,Jayson Peterson personal foul (Joao Panzo draws the foul),1,25.0,foul_drawn,
+6654090,2nd Half,24,18:59,VMI,UTSA,UTSA,Preston Turner,"Preston Turner, foul personal",37-31,player_event,26,Preston Turner personal foul (Rickey Bradley draws the foul),2,1139.0,foul_committed,personal
+6654090,2nd Half,25,18:59,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, foulon",37-31,player_event,26,Preston Turner personal foul (Rickey Bradley draws the foul),2,1139.0,foul_drawn,
+6654090,2nd Half,26,18:43,VMI,UTSA,UTSA,Chinedum Okpukpara,"Chinedum Okpukpara, foul personal",37-31,player_event,27,Chinedum Okpukpara personal foul (TJ Johnson draws the foul),2,1123.0,foul_committed,personal
+6654090,2nd Half,27,18:43,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, foulon",37-31,player_event,27,Chinedum Okpukpara personal foul (TJ Johnson draws the foul),2,1123.0,foul_drawn,
+6654090,2nd Half,30,18:35,VMI,UTSA,UTSA,Chinedum Okpukpara,"Chinedum Okpukpara, foul personal",37-31,player_event,31,Chinedum Okpukpara personal foul (Paulius Narvilas draws the foul),2,1115.0,foul_committed,personal
+6654090,2nd Half,31,18:35,VMI,UTSA,VMI,Paulius Narvilas,"Paulius Narvilas, foulon",37-31,player_event,31,Chinedum Okpukpara personal foul (Paulius Narvilas draws the foul),2,1115.0,foul_drawn,
+6654090,2nd Half,36,18:09,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, foul shooting",37-31,player_event,37,Trap Johnson shooting foul (KJ Tenner draws the foul),2,1089.0,foul_committed,shooting
+6654090,2nd Half,37,18:09,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, foulon",37-31,player_event,37,Trap Johnson shooting foul (KJ Tenner draws the foul),2,1089.0,foul_drawn,
+6654090,2nd Half,65,15:41,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, foul personal",39-34,player_event,67,Trap Johnson personal foul (KJ Tenner draws the foul),2,941.0,foul_committed,personal
+6654090,2nd Half,66,15:41,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, foulon",39-34,player_event,67,Trap Johnson personal foul (KJ Tenner draws the foul),2,941.0,foul_drawn,
+6654090,2nd Half,80,14:32,VMI,UTSA,UTSA,Mike Broxton jr,"Mike Broxton jr, foul personal",39-34,player_event,83,Mike Broxton jr personal foul (Joao Panzo draws the foul),2,872.0,foul_committed,personal
+6654090,2nd Half,81,14:32,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, foulon",39-34,player_event,83,Mike Broxton jr personal foul (Joao Panzo draws the foul),2,872.0,foul_drawn,
+6654090,2nd Half,105,11:30,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, foul shooting",44-45,player_event,110,Rokas Zilys shooting foul (KJ Tenner draws the foul),2,690.0,foul_committed,shooting
+6654090,2nd Half,106,11:30,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, foulon",44-45,player_event,110,Rokas Zilys shooting foul (KJ Tenner draws the foul),2,690.0,foul_drawn,
+6654090,2nd Half,115,10:49,VMI,UTSA,UTSA,Mike Broxton jr,"Mike Broxton jr, foul personal",46-48,player_event,119,Mike Broxton jr personal foul (Rickey Bradley draws the foul),2,649.0,foul_committed,personal
+6654090,2nd Half,116,10:49,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, foulon",46-48,player_event,119,Mike Broxton jr personal foul (Rickey Bradley draws the foul),2,649.0,foul_drawn,
+6654090,2nd Half,131,09:43,VMI,UTSA,VMI,Cal Liston,"Cal Liston, foul shooting",46-50,player_event,138,Cal Liston shooting foul (Isaiah Coleman draws the foul),2,583.0,foul_committed,shooting
+6654090,2nd Half,132,09:43,VMI,UTSA,UTSA,Isaiah Coleman,"Isaiah Coleman, foulon",46-50,player_event,138,Cal Liston shooting foul (Isaiah Coleman draws the foul),2,583.0,foul_drawn,
+6654090,2nd Half,141,09:23,VMI,UTSA,UTSA,Jayson Peterson,"Jayson Peterson, foul shooting",46-50,player_event,148,Jayson Peterson shooting foul (Rokas Zilys draws the foul),2,563.0,foul_committed,shooting
+6654090,2nd Half,142,09:23,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, foulon",46-50,player_event,148,Jayson Peterson shooting foul (Rokas Zilys draws the foul),2,563.0,foul_drawn,
+6654090,2nd Half,146,08:44,VMI,UTSA,UTSA,Josiah LeGree,"Josiah LeGree, foul personal",48-52,player_event,152,Josiah LeGree personal foul (Rokas Zilys draws the foul),2,524.0,foul_committed,personal
+6654090,2nd Half,147,08:44,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, foulon",48-52,player_event,152,Josiah LeGree personal foul (Rokas Zilys draws the foul),2,524.0,foul_drawn,
+6654090,2nd Half,164,06:39,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, foul shooting",53-57,player_event,173,KJ Tenner shooting foul (Rickey Bradley draws the foul),2,399.0,foul_committed,shooting
+6654090,2nd Half,165,06:39,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, foulon",53-57,player_event,173,KJ Tenner shooting foul (Rickey Bradley draws the foul),2,399.0,foul_drawn,
+6654090,2nd Half,190,04:48,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, foul shooting",58-59,player_event,202,TJ Johnson shooting foul (Demari Williams draws the foul),2,288.0,foul_committed,shooting
+6654090,2nd Half,191,04:48,VMI,UTSA,UTSA,Demari Williams,"Demari Williams, foulon",58-59,player_event,202,TJ Johnson shooting foul (Demari Williams draws the foul),2,288.0,foul_drawn,
+6654090,2nd Half,196,04:22,VMI,UTSA,UTSA,Preston Turner,"Preston Turner, foul shooting",58-60,player_event,207,Preston Turner shooting foul (Rickey Bradley draws the foul),2,262.0,foul_committed,shooting
+6654090,2nd Half,197,04:22,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, foulon",58-60,player_event,207,Preston Turner shooting foul (Rickey Bradley draws the foul),2,262.0,foul_drawn,
+6654090,2nd Half,200,04:14,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, foul personal",59-60,player_event,210,Rickey Bradley personal foul (KJ Tenner draws the foul),2,254.0,foul_committed,personal
+6654090,2nd Half,201,04:14,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, foulon",59-60,player_event,210,Rickey Bradley personal foul (KJ Tenner draws the foul),2,254.0,foul_drawn,
+6654090,2nd Half,242,00:00,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, foul personal",68-70,player_event,260,TJ Johnson personal foul (Preston Turner draws the foul),2,0.0,foul_committed,personal
+6654090,2nd Half,243,00:00,VMI,UTSA,UTSA,Preston Turner,"Preston Turner, foulon",68-70,player_event,260,TJ Johnson personal foul (Preston Turner draws the foul),2,0.0,foul_drawn,

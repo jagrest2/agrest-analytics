@@ -1,0 +1,42 @@
+Reading ncaa_pbp_test\6637021\6637021_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+         team  points  est_possessions  off_eff  def_eff
+Massachusetts      71             69.1    102.7     88.7
+         Troy      60             67.7     88.7    102.7
+
+TEAM MINUTES VALIDATION
+         team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Massachusetts        12000.0       11             12000            0.0          200.0       PASS
+         Troy        12000.0       10             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 08:36:00 (64-46)
+Sustained analytically final: 2nd Half 05:38:00 (65-52)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 08:36:00 (64-46) — Dwayne Wimbley, Jr., freethrow 1of2 fastbreak;  made
+Left analytically final: 2nd Half 07:45:00 (65-48) — Evan Griffin, 2pt layup fromturnover;pointsinthepaint;  made
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 2674, in <module>
+    print(
+    ~~~~~^
+        f"{action} analytically final: {play.period} {play.clock_raw} "
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        f"({play.score}) — {play.event_text}"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0107' in position 66: character maps to <undefined>

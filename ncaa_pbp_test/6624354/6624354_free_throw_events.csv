@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6624354,1st Half,14,18:49:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, freethrow 2of2 2ndchance;  made",2-4,player_event,1,1129.0,free_throw,2,2,made,False,True,False
+6624354,1st Half,17,18:49:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, freethrow 1of2 2ndchance;  made",1-4,player_event,1,1129.0,free_throw,1,2,made,False,True,False
+6624354,1st Half,101,11:02:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, freethrow 2of2   made",17-20,player_event,1,662.0,free_throw,2,2,made,False,False,False
+6624354,1st Half,104,11:02:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, freethrow 1of2   made",16-20,player_event,1,662.0,free_throw,1,2,made,False,False,False
+6624354,1st Half,124,09:40:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, freethrow 1of2 2ndchance;  made",20-21,player_event,1,580.0,free_throw,1,2,made,False,True,False
+6624354,1st Half,125,09:39:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, freethrow 2of2 2ndchance;  missed",20-21,player_event,1,579.0,free_throw,2,2,missed,False,True,False
+6624354,1st Half,138,08:51:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, freethrow 2of2 fromturnover;  made",20-25,player_event,1,531.0,free_throw,2,2,made,False,False,True
+6624354,1st Half,139,08:51:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, freethrow 1of2 fromturnover;  made",20-24,player_event,1,531.0,free_throw,1,2,made,False,False,True
+6624354,1st Half,161,07:08:00,Liberty,High Point,Liberty,Cooper Campbell,"Cooper Campbell, freethrow 1of2 fromturnover;  missed",22-25,player_event,1,428.0,free_throw,1,2,missed,False,False,True
+6624354,1st Half,162,07:08:00,Liberty,High Point,Liberty,Cooper Campbell,"Cooper Campbell, freethrow 2of2 fromturnover;  made",23-25,player_event,1,428.0,free_throw,2,2,made,False,False,True
+6624354,1st Half,171,06:30:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, freethrow 1of2 2ndchance;  missed",23-25,player_event,1,390.0,free_throw,1,2,missed,False,True,False
+6624354,1st Half,179,06:29:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, freethrow 2of2 2ndchance;  missed",23-25,player_event,1,389.0,free_throw,2,2,missed,False,True,False
+6624354,1st Half,192,05:08:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, freethrow 2of2   made",25-27,player_event,1,308.0,free_throw,2,2,made,False,False,False
+6624354,1st Half,195,05:08:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, freethrow 1of2   made",25-26,player_event,1,308.0,free_throw,1,2,made,False,False,False
+6624354,1st Half,214,02:55:00,Liberty,High Point,High Point,Trey Pearson,"Trey Pearson, freethrow 1of2   made",27-32,player_event,1,175.0,free_throw,1,2,made,False,False,False
+6624354,1st Half,220,02:55:00,Liberty,High Point,High Point,Trey Pearson,"Trey Pearson, freethrow 2of2   missed",27-32,player_event,1,175.0,free_throw,2,2,missed,False,False,False
+6624354,1st Half,236,01:16:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, freethrow 1of1 fromturnover;  missed",32-34,player_event,1,76.0,free_throw,1,1,missed,False,False,True
+6624354,2nd Half,93,12:57:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, freethrow 1of2   made",42-50,player_event,2,777.0,free_throw,1,2,made,False,False,False
+6624354,2nd Half,97,12:57:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, freethrow 2of2   made",42-51,player_event,2,777.0,free_throw,2,2,made,False,False,False
+6624354,2nd Half,170,06:49:00,Liberty,High Point,High Point,CJ Brown,"CJ Brown, freethrow 1of2 2ndchance;  made",48-63,player_event,2,409.0,free_throw,1,2,made,False,True,False
+6624354,2nd Half,171,06:49:00,Liberty,High Point,High Point,CJ Brown,"CJ Brown, freethrow 2of2 2ndchance;  made",48-64,player_event,2,409.0,free_throw,2,2,made,False,True,False
+6624354,2nd Half,178,06:29:00,Liberty,High Point,Liberty,Osmar Garcia-Araujo,"Osmar Garcia-Araujo, freethrow 1of2   made",49-64,player_event,2,389.0,free_throw,1,2,made,False,False,False
+6624354,2nd Half,179,06:29:00,Liberty,High Point,Liberty,Osmar Garcia-Araujo,"Osmar Garcia-Araujo, freethrow 2of2   made",50-64,player_event,2,389.0,free_throw,2,2,made,False,False,False
+6624354,2nd Half,211,04:05:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, freethrow 2of2   missed",53-70,player_event,2,245.0,free_throw,2,2,missed,False,False,False
+6624354,2nd Half,214,04:05:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, freethrow 1of2   made",53-70,player_event,2,245.0,free_throw,1,2,made,False,False,False
+6624354,2nd Half,226,03:12:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, freethrow 1of2   made",54-70,player_event,2,192.0,free_throw,1,2,made,False,False,False
+6624354,2nd Half,227,03:12:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, freethrow 2of2   made",55-70,player_event,2,192.0,free_throw,2,2,made,False,False,False

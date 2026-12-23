@@ -1,0 +1,33 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651502,1st Half,9,19:15,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, turnover offensive",2-1,player_event,9,Cayden Ward turnover (offensive foul),1,1155.0,turnover,player,offensive
+6651502,1st Half,20,18:30,Cal Poly,Arizona,Cal Poly,Hamad Mousa,"Hamad Mousa, turnover lostball",2-4,player_event,17,Hamad Mousa turnover (lost ball),1,1110.0,turnover,player,lost_ball
+6651502,1st Half,24,18:23,Cal Poly,Arizona,Arizona,Derek Dixon,"Derek Dixon, turnover out of bounds",2-4,player_event,22,Derek Dixon turnover (out of bounds),1,1103.0,turnover,player,other
+6651502,1st Half,37,17:31,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, turnover lostball",3-6,player_event,34,Cayden Ward turnover (lost ball),1,1051.0,turnover,player,lost_ball
+6651502,1st Half,41,17:05,Cal Poly,Arizona,Cal Poly,"Aaron Price, Jr.","Aaron Price, Jr., turnover offensive",3-9,player_event,38,"Aaron Price, Jr. turnover (offensive foul)",1,1025.0,turnover,player,offensive
+6651502,1st Half,60,15:39,Cal Poly,Arizona,Arizona,Bryce James,"Bryce James, turnover badpass",8-13,player_event,57,Bryce James turnover (bad pass),1,939.0,turnover,player,bad_pass
+6651502,1st Half,63,15:22,Cal Poly,Arizona,Cal Poly,Hamad Mousa,"Hamad Mousa, turnover traveling",8-13,player_event,60,Hamad Mousa turnover (traveling),1,922.0,turnover,player,travel
+6651502,1st Half,64,15:11,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, turnover offensive",8-13,player_event,61,Motiejus Krivas turnover (offensive foul),1,911.0,turnover,player,offensive
+6651502,1st Half,70,14:45,Cal Poly,Arizona,Arizona,JJ Mandaquit,"JJ Mandaquit, turnover badpass",11-13,player_event,67,JJ Mandaquit turnover (bad pass),1,885.0,turnover,player,bad_pass
+6651502,1st Half,99,13:29,Cal Poly,Arizona,Cal Poly,Ali Assran,"Ali Assran, turnover lostball",12-14,player_event,98,Ali Assran turnover (lost ball),1,809.0,turnover,player,lost_ball
+6651502,1st Half,106,12:58,Cal Poly,Arizona,Cal Poly,Ali Assran,"Ali Assran, turnover offensive",15-18,player_event,104,Ali Assran turnover (offensive foul),1,778.0,turnover,player,offensive
+6651502,1st Half,117,12:33,Cal Poly,Arizona,Cal Poly,Austin Goode,"Austin Goode, turnover lostball",15-20,player_event,115,Austin Goode turnover (lost ball),1,753.0,turnover,player,lost_ball
+6651502,1st Half,121,12:15,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, turnover badpass",15-22,player_event,119,Cayden Ward turnover (bad pass),1,735.0,turnover,player,bad_pass
+6651502,1st Half,133,11:34,Cal Poly,Arizona,Cal Poly,"Aaron Price, Jr.","Aaron Price, Jr., turnover lostball",15-23,player_event,130,"Aaron Price, Jr. turnover (lost ball)",1,694.0,turnover,player,lost_ball
+6651502,1st Half,137,11:06,Cal Poly,Arizona,Cal Poly,Hamad Mousa,"Hamad Mousa, turnover offensive",15-25,player_event,133,Hamad Mousa turnover (offensive foul),1,666.0,turnover,player,offensive
+6651502,1st Half,140,10:51,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, turnover badpass",15-25,player_event,136,Motiejus Krivas turnover (bad pass),1,651.0,turnover,player,bad_pass
+6651502,1st Half,187,07:50,Cal Poly,Arizona,Cal Poly,Troy Plumtree,"Troy Plumtree, turnover badpass",20-37,player_event,187,Troy Plumtree turnover (bad pass),1,470.0,turnover,player,bad_pass
+6651502,1st Half,207,05:51,Cal Poly,Arizona,Cal Poly,Braden Freeman,"Braden Freeman, turnover badpass",22-41,player_event,209,Braden Freeman turnover (bad pass),1,351.0,turnover,player,bad_pass
+6651502,1st Half,248,04:17,Cal Poly,Arizona,Arizona,Evan Otten,"Evan Otten, turnover offensive",25-46,player_event,248,Evan Otten turnover (offensive foul),1,257.0,turnover,player,offensive
+6651502,1st Half,258,03:06,Cal Poly,Arizona,Cal Poly,Jess Esso Essis,"Jess Esso Essis, turnover badpass",30-50,player_event,258,Jess Esso Essis turnover (bad pass),1,186.0,turnover,player,bad_pass
+6651502,1st Half,262,02:50,Cal Poly,Arizona,Arizona,Derek Dixon,"Derek Dixon, turnover out of bounds",30-50,player_event,263,Derek Dixon turnover (out of bounds),1,170.0,turnover,player,other
+6651502,2nd Half,15,19:43,Cal Poly,Arizona,Cal Poly,Austin Goode,"Austin Goode, turnover badpass",41-61,player_event,15,Austin Goode turnover (bad pass),2,1183.0,turnover,player,bad_pass
+6651502,2nd Half,19,19:18,Cal Poly,Arizona,Cal Poly,Hamad Mousa,"Hamad Mousa, turnover lostball",41-61,player_event,20,Hamad Mousa turnover (lost ball),2,1158.0,turnover,player,lost_ball
+6651502,2nd Half,30,18:24,Cal Poly,Arizona,Arizona,Derek Dixon,"Derek Dixon, turnover lostball",43-63,player_event,31,Derek Dixon turnover (lost ball),2,1104.0,turnover,player,lost_ball
+6651502,2nd Half,38,17:44,Cal Poly,Arizona,Cal Poly,Hamad Mousa,"Hamad Mousa, turnover lostball",45-63,player_event,39,Hamad Mousa turnover (lost ball),2,1064.0,turnover,player,lost_ball
+6651502,2nd Half,40,17:25,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, turnover lostball",45-63,player_event,41,Caleb Holt turnover (lost ball),2,1045.0,turnover,player,lost_ball
+6651502,2nd Half,52,17:01,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, turnover badpass",45-63,player_event,51,Motiejus Krivas turnover (bad pass),2,1021.0,turnover,player,bad_pass
+6651502,2nd Half,156,10:36,Cal Poly,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, turnover lostball",56-75,player_event,163,Ivan Kharchenkov turnover (lost ball),2,636.0,turnover,player,lost_ball
+6651502,2nd Half,193,08:15,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, turnover badpass",56-81,player_event,204,Caleb Holt turnover (bad pass),2,495.0,turnover,player,bad_pass
+6651502,2nd Half,195,08:11,Cal Poly,Arizona,Cal Poly,Hamad Mousa,"Hamad Mousa, turnover lostball",56-81,player_event,206,Hamad Mousa turnover (lost ball),2,491.0,turnover,player,lost_ball
+6651502,2nd Half,229,05:38,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, turnover badpass",63-89,player_event,245,Caleb Holt turnover (bad pass),2,338.0,turnover,player,bad_pass
+6651502,2nd Half,257,04:11,Cal Poly,Arizona,Cal Poly,"Aaron Price, Jr.","Aaron Price, Jr., turnover lostball",71-96,player_event,273,"Aaron Price, Jr. turnover (lost ball)",2,251.0,turnover,player,lost_ball

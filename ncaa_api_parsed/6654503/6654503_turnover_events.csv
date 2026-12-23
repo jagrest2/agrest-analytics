@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654503,1st Half,2,19:51,Carnegie Mellon,Princeton,Carnegie Mellon,Isaac Higgs,"Isaac Higgs, turnover lostball",0-0,player_event,2,Isaac Higgs turnover (lost ball),1,1191.0,turnover,player,lost_ball
+6654503,1st Half,6,19:19,Carnegie Mellon,Princeton,Carnegie Mellon,Isaac Higgs,"Isaac Higgs, turnover badpass",0-0,player_event,7,Isaac Higgs turnover (bad pass),1,1159.0,turnover,player,bad_pass
+6654503,1st Half,24,17:45,Carnegie Mellon,Princeton,Princeton,Malik Abdullahi,"Malik Abdullahi, turnover traveling",1-4,player_event,25,Malik Abdullahi turnover (traveling),1,1065.0,turnover,player,travel
+6654503,1st Half,25,17:15,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, turnover out of bounds",1-4,player_event,26,Evan Mirazimi turnover (out of bounds),1,1035.0,turnover,player,other
+6654503,1st Half,31,16:36,Carnegie Mellon,Princeton,Carnegie Mellon,Isaac Higgs,"Isaac Higgs, turnover lostball",1-6,player_event,32,Isaac Higgs turnover (lost ball),1,996.0,turnover,player,lost_ball
+6654503,1st Half,49,14:29,Carnegie Mellon,Princeton,Carnegie Mellon,Brandon Coury,"Brandon Coury, turnover lostball",6-9,player_event,49,Brandon Coury turnover (lost ball),1,869.0,turnover,player,lost_ball
+6654503,1st Half,59,14:01,Carnegie Mellon,Princeton,Carnegie Mellon,Tosin Oyegade,"Tosin Oyegade, turnover lostball",6-12,player_event,59,Tosin Oyegade turnover (lost ball),1,841.0,turnover,player,lost_ball
+6654503,1st Half,72,13:22,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, turnover lostball",6-14,player_event,71,Evan Mirazimi turnover (lost ball),1,802.0,turnover,player,lost_ball
+6654503,1st Half,76,12:55,Carnegie Mellon,Princeton,Carnegie Mellon,Aidan Mess,"Aidan Mess, turnover traveling",6-16,player_event,75,Aidan Mess turnover (traveling),1,775.0,turnover,player,travel
+6654503,1st Half,144,06:50,Carnegie Mellon,Princeton,Princeton,Malik Abdullahi,"Malik Abdullahi, turnover traveling",11-25,player_event,157,Malik Abdullahi turnover (traveling),1,410.0,turnover,player,travel
+6654503,1st Half,154,06:18,Carnegie Mellon,Princeton,Carnegie Mellon,Alex Lee,"Alex Lee, turnover lostball",11-25,player_event,167,Alex Lee turnover (lost ball),1,378.0,turnover,player,lost_ball
+6654503,1st Half,168,04:32,Carnegie Mellon,Princeton,Princeton,Jacob Huggins,"Jacob Huggins, turnover badpass",13-30,player_event,182,Jacob Huggins turnover (bad pass),1,272.0,turnover,player,bad_pass
+6654503,1st Half,190,03:34,Carnegie Mellon,Princeton,Carnegie Mellon,Caleb Polanco,"Caleb Polanco, turnover lostball",16-33,player_event,204,Caleb Polanco turnover (lost ball),1,214.0,turnover,player,lost_ball
+6654503,1st Half,201,02:08,Carnegie Mellon,Princeton,Carnegie Mellon,Alex Lee,"Alex Lee, turnover badpass",19-36,player_event,215,Alex Lee turnover (bad pass),1,128.0,turnover,player,bad_pass
+6654503,2nd Half,14,18:38,Carnegie Mellon,Princeton,Carnegie Mellon,Isaac Higgs,"Isaac Higgs, turnover out of bounds",21-40,player_event,14,Isaac Higgs turnover (out of bounds),2,1118.0,turnover,player,other
+6654503,2nd Half,27,17:31,Carnegie Mellon,Princeton,Carnegie Mellon,Tosin Oyegade,"Tosin Oyegade, turnover badpass",21-46,player_event,26,Tosin Oyegade turnover (bad pass),2,1051.0,turnover,player,bad_pass
+6654503,2nd Half,36,17:01,Carnegie Mellon,Princeton,Carnegie Mellon,Alex Lee,"Alex Lee, turnover traveling",21-48,player_event,35,Alex Lee turnover (traveling),2,1021.0,turnover,player,travel
+6654503,2nd Half,54,15:11,Carnegie Mellon,Princeton,Carnegie Mellon,Tosin Oyegade,"Tosin Oyegade, turnover badpass",23-50,player_event,55,Tosin Oyegade turnover (bad pass),2,911.0,turnover,player,bad_pass
+6654503,2nd Half,114,09:20,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, turnover badpass",30-61,player_event,123,Evan Mirazimi turnover (bad pass),2,560.0,turnover,player,bad_pass
+6654503,2nd Half,119,08:36,Carnegie Mellon,Princeton,Princeton,Dalen Davis,"Dalen Davis, turnover badpass",30-63,player_event,129,Dalen Davis turnover (bad pass),2,516.0,turnover,player,bad_pass
+6654503,2nd Half,127,08:34,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, turnover badpass",30-63,player_event,137,Evan Mirazimi turnover (bad pass),2,514.0,turnover,player,bad_pass
+6654503,2nd Half,131,07:57,Carnegie Mellon,Princeton,Carnegie Mellon,Kayden Goss,"Kayden Goss, turnover lostball",30-65,player_event,141,Kayden Goss turnover (lost ball),2,477.0,turnover,player,lost_ball
+6654503,2nd Half,146,07:36,Carnegie Mellon,Princeton,Carnegie Mellon,Ian Brown,"Ian Brown, turnover badpass",30-67,player_event,155,Ian Brown turnover (bad pass),2,456.0,turnover,player,bad_pass
+6654503,2nd Half,148,07:30,Carnegie Mellon,Princeton,Princeton,CJ Happy,"CJ Happy, turnover traveling",30-67,player_event,157,CJ Happy turnover (traveling),2,450.0,turnover,player,travel
+6654503,2nd Half,155,06:37,Carnegie Mellon,Princeton,Princeton,Jacob Hammond,"Jacob Hammond, turnover lostball",34-67,player_event,164,Jacob Hammond turnover (lost ball),2,397.0,turnover,player,lost_ball
+6654503,2nd Half,166,05:40,Carnegie Mellon,Princeton,Princeton,CJ Happy,"CJ Happy, turnover badpass",38-67,player_event,175,CJ Happy turnover (bad pass),2,340.0,turnover,player,bad_pass
+6654503,2nd Half,189,03:55,Carnegie Mellon,Princeton,Carnegie Mellon,Tosin Oyegade,"Tosin Oyegade, turnover badpass",39-71,player_event,195,Tosin Oyegade turnover (bad pass),2,235.0,turnover,player,bad_pass
+6654503,2nd Half,231,01:55,Carnegie Mellon,Princeton,Carnegie Mellon,Caleb Polanco,"Caleb Polanco, turnover lostball",40-74,player_event,236,Caleb Polanco turnover (lost ball),2,115.0,turnover,player,lost_ball
+6654503,2nd Half,248,00:24,Carnegie Mellon,Princeton,Princeton,William Kutzler,"William Kutzler, turnover lostball",45-78,player_event,252,William Kutzler turnover (lost ball),2,24.0,turnover,player,lost_ball

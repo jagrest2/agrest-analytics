@@ -1,0 +1,58 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650061,1st Half,6,18:44,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",3-2,player_event,7,Robert Hinton defensive rebound,1,1124.0,rebound,defensive,player,False
+6650061,1st Half,9,18:08,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",5-2,player_event,11,Robert Hinton defensive rebound,1,1088.0,rebound,defensive,player,False
+6650061,1st Half,11,17:59,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, rebound defensive",5-2,player_event,14,Arhan Lapsiwala defensive rebound,1,1079.0,rebound,defensive,player,False
+6650061,1st Half,14,17:15,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",5-4,player_event,18,Daniel Cochran defensive rebound,1,1035.0,rebound,defensive,player,False
+6650061,1st Half,16,17:09,Harvard,UChicago,UChicago,Team,"Team, rebound defensive",5-4,player_event,21,Team defensive rebound,1,1029.0,rebound,defensive,team,False
+6650061,1st Half,22,16:45,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",5-4,player_event,27,Daniel Cochran defensive rebound,1,1005.0,rebound,defensive,player,False
+6650061,1st Half,26,16:07,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",5-6,player_event,32,Daniel Cochran defensive rebound,1,967.0,rebound,defensive,player,False
+6650061,1st Half,28,15:49,Harvard,UChicago,Harvard,Payton Pitts,"Payton Pitts, rebound defensive",5-6,player_event,35,Payton Pitts defensive rebound,1,949.0,rebound,defensive,player,False
+6650061,1st Half,30,15:30,Harvard,UChicago,UChicago,DJ Harvey,"DJ Harvey, rebound defensive",5-6,player_event,38,DJ Harvey defensive rebound,1,930.0,rebound,defensive,player,False
+6650061,1st Half,48,14:04,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",5-9,player_event,57,Tey Barbour defensive rebound,1,844.0,rebound,defensive,player,False
+6650061,1st Half,52,13:39,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",7-9,player_event,62,Tey Barbour defensive rebound,1,819.0,rebound,defensive,player,False
+6650061,1st Half,54,13:15,Harvard,UChicago,UChicago,Luke Smith,"Luke Smith, rebound defensive",7-9,player_event,65,Luke Smith defensive rebound,1,795.0,rebound,defensive,player,False
+6650061,1st Half,68,12:10,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",9-11,player_event,78,Thomas Batties II defensive rebound,1,730.0,rebound,defensive,player,False
+6650061,1st Half,71,11:27,Harvard,UChicago,Harvard,Julian Adigun,"Julian Adigun, rebound defensive",11-11,player_event,82,Julian Adigun defensive rebound,1,687.0,rebound,defensive,player,False
+6650061,1st Half,77,10:38,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",13-11,player_event,89,Thomas Batties II defensive rebound,1,638.0,rebound,defensive,player,False
+6650061,1st Half,84,09:48,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",15-11,player_event,97,Thomas Batties II defensive rebound,1,588.0,rebound,defensive,player,False
+6650061,1st Half,92,09:19,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",18-11,player_event,105,Tey Barbour defensive rebound,1,559.0,rebound,defensive,player,False
+6650061,1st Half,96,08:41,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",20-11,player_event,110,Thomas Batties II defensive rebound,1,521.0,rebound,defensive,player,False
+6650061,1st Half,98,08:26,Harvard,UChicago,Harvard,Frankie Mannino,"Frankie Mannino, rebound defensive",20-11,player_event,113,Frankie Mannino defensive rebound,1,506.0,rebound,defensive,player,False
+6650061,1st Half,109,07:11,Harvard,UChicago,Harvard,Frankie Mannino,"Frankie Mannino, rebound defensive",24-11,player_event,124,Frankie Mannino defensive rebound,1,431.0,rebound,defensive,player,False
+6650061,1st Half,125,05:36,Harvard,UChicago,Harvard,Jason Singleton,"Jason Singleton, rebound defensive",27-14,player_event,140,Jason Singleton defensive rebound,1,336.0,rebound,defensive,player,False
+6650061,1st Half,130,05:04,Harvard,UChicago,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, rebound defensive",29-14,player_event,146,Luca Ace-Nasteski defensive rebound,1,304.0,rebound,defensive,player,False
+6650061,1st Half,142,04:11,Harvard,UChicago,UChicago,Team,"Team, rebound defensive",31-14,player_event,157,Team defensive rebound,1,251.0,rebound,defensive,team,False
+6650061,1st Half,149,02:51,Harvard,UChicago,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, rebound defensive",33-17,player_event,164,Luca Ace-Nasteski defensive rebound,1,171.0,rebound,defensive,player,False
+6650061,1st Half,151,02:43,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",33-17,player_event,167,Robert Hinton defensive rebound,1,163.0,rebound,defensive,player,False
+6650061,1st Half,163,01:07,Harvard,UChicago,UChicago,Team,"Team, rebound defensive",35-20,player_event,180,Team defensive rebound,1,67.0,rebound,defensive,team,False
+6650061,1st Half,171,00:29,Harvard,UChicago,UChicago,Jacob Randall,"Jacob Randall, rebound defensive",35-20,player_event,189,Jacob Randall defensive rebound,1,29.0,rebound,defensive,player,False
+6650061,1st Half,175,00:00,Harvard,UChicago,UChicago,DJ Harvey,"DJ Harvey, rebound defensive",35-20,player_event,194,DJ Harvey defensive rebound,1,0.0,rebound,defensive,player,False
+6650061,2nd Half,6,19:29,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",35-20,player_event,7,Robert Hinton defensive rebound,2,1169.0,rebound,defensive,player,False
+6650061,2nd Half,18,18:23,Harvard,UChicago,Harvard,Ben Eisendrath,"Ben Eisendrath, rebound defensive",41-20,player_event,19,Ben Eisendrath defensive rebound,2,1103.0,rebound,defensive,player,False
+6650061,2nd Half,23,17:35,Harvard,UChicago,UChicago,Noah Pit,"Noah Pit, rebound defensive",43-20,player_event,25,Noah Pit defensive rebound,2,1055.0,rebound,defensive,player,False
+6650061,2nd Half,36,16:45,Harvard,UChicago,UChicago,Team,"Team, rebound defensive",43-23,player_event,37,Team defensive rebound,2,1005.0,rebound,defensive,team,False
+6650061,2nd Half,42,14:54,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",45-27,player_event,44,Tey Barbour defensive rebound,2,894.0,rebound,defensive,player,False
+6650061,2nd Half,44,14:28,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",45-27,player_event,47,Daniel Cochran defensive rebound,2,868.0,rebound,defensive,player,False
+6650061,2nd Half,46,14:10,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",45-27,player_event,50,Tey Barbour defensive rebound,2,850.0,rebound,defensive,player,False
+6650061,2nd Half,58,12:56,Harvard,UChicago,Harvard,Team,"Team, rebound defensive",47-30,player_event,63,Team defensive rebound,2,776.0,rebound,defensive,team,False
+6650061,2nd Half,62,12:38,Harvard,UChicago,Harvard,Julian Adigun,"Julian Adigun, rebound defensive",47-30,player_event,67,Julian Adigun defensive rebound,2,758.0,rebound,defensive,player,False
+6650061,2nd Half,64,12:21,Harvard,UChicago,Harvard,Jason Singleton,"Jason Singleton, rebound defensive",47-30,player_event,70,Jason Singleton defensive rebound,2,741.0,rebound,defensive,player,False
+6650061,2nd Half,66,12:18,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, rebound defensive",47-30,player_event,73,Arhan Lapsiwala defensive rebound,2,738.0,rebound,defensive,player,False
+6650061,2nd Half,68,11:51,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",47-30,player_event,76,Daniel Cochran defensive rebound,2,711.0,rebound,defensive,player,False
+6650061,2nd Half,70,11:47,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, rebound defensive",47-30,player_event,79,Thomas Batties II defensive rebound,2,707.0,rebound,defensive,player,False
+6650061,2nd Half,74,11:20,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, rebound defensive",49-30,player_event,84,Tey Barbour defensive rebound,2,680.0,rebound,defensive,player,False
+6650061,2nd Half,76,11:13,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",49-30,player_event,87,Daniel Cochran defensive rebound,2,673.0,rebound,defensive,player,False
+6650061,2nd Half,79,10:28,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",49-32,player_event,91,Daniel Cochran defensive rebound,2,628.0,rebound,defensive,player,False
+6650061,2nd Half,94,09:13,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",49-35,player_event,107,Robert Hinton defensive rebound,2,553.0,rebound,defensive,player,False
+6650061,2nd Half,122,06:58,Harvard,UChicago,Harvard,Jason Singleton,"Jason Singleton, rebound defensive",55-36,player_event,132,Jason Singleton defensive rebound,2,418.0,rebound,defensive,player,False
+6650061,2nd Half,124,06:44,Harvard,UChicago,UChicago,Noah Pit,"Noah Pit, rebound defensive",55-36,player_event,135,Noah Pit defensive rebound,2,404.0,rebound,defensive,player,False
+6650061,2nd Half,128,06:31,Harvard,UChicago,UChicago,Team,"Team, rebound defensive",55-36,player_event,138,Team defensive rebound,2,391.0,rebound,defensive,team,False
+6650061,2nd Half,130,06:16,Harvard,UChicago,UChicago,Team,"Team, rebound defensive",55-37,player_event,141,Team defensive rebound,2,376.0,rebound,defensive,team,False
+6650061,2nd Half,132,05:46,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, rebound defensive",55-37,player_event,144,Robert Hinton defensive rebound,2,346.0,rebound,defensive,player,False
+6650061,2nd Half,143,03:41,Harvard,UChicago,UChicago,DJ Harvey,"DJ Harvey, rebound defensive",57-39,player_event,156,DJ Harvey defensive rebound,2,221.0,rebound,defensive,player,False
+6650061,2nd Half,152,03:02,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, rebound defensive",57-39,player_event,166,Arhan Lapsiwala defensive rebound,2,182.0,rebound,defensive,player,False
+6650061,2nd Half,159,02:41,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",57-41,player_event,173,Daniel Cochran defensive rebound,2,161.0,rebound,defensive,player,False
+6650061,2nd Half,165,02:03,Harvard,UChicago,Harvard,Julian Adigun,"Julian Adigun, rebound defensive",59-41,player_event,179,Julian Adigun defensive rebound,2,123.0,rebound,defensive,player,False
+6650061,2nd Half,167,01:47,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, rebound defensive",59-41,player_event,182,Daniel Cochran defensive rebound,2,107.0,rebound,defensive,player,False
+6650061,2nd Half,185,01:19,Harvard,UChicago,Harvard,Team,"Team, rebound defensive",61-44,player_event,199,Team defensive rebound,2,79.0,rebound,defensive,team,False
+6650061,2nd Half,190,00:40,Harvard,UChicago,Harvard,Julian Adigun,"Julian Adigun, rebound defensive",63-44,player_event,205,Julian Adigun defensive rebound,2,40.0,rebound,defensive,player,False

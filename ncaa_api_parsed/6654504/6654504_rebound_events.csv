@@ -1,0 +1,75 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654504,1st Half,3,19:27,Hofstra,Princeton,Princeton,Jacob Huggins,"Jacob Huggins, rebound defensive",0-0,player_event,4,Jacob Huggins defensive rebound,1,1167.0,rebound,defensive,player,False
+6654504,1st Half,9,18:41,Hofstra,Princeton,Hofstra,Trey Boyd III,"Trey Boyd III, rebound defensive",0-3,player_event,10,Trey Boyd III defensive rebound,1,1121.0,rebound,defensive,player,False
+6654504,1st Half,11,18:29,Hofstra,Princeton,Hofstra,Joshua DeCady,"Joshua DeCady, rebound defensive",0-3,player_event,13,Joshua DeCady defensive rebound,1,1109.0,rebound,defensive,player,False
+6654504,1st Half,13,18:15,Hofstra,Princeton,Princeton,Team,"Team, rebound defensive",0-3,player_event,16,Team defensive rebound,1,1095.0,rebound,defensive,team,False
+6654504,1st Half,15,18:03,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, rebound defensive",0-3,player_event,19,Justin Moore defensive rebound,1,1083.0,rebound,defensive,player,False
+6654504,1st Half,23,16:48,Hofstra,Princeton,Hofstra,Spence Wewe,"Spence Wewe, rebound defensive",5-6,player_event,28,Spence Wewe defensive rebound,1,1008.0,rebound,defensive,player,False
+6654504,1st Half,28,15:17,Hofstra,Princeton,Hofstra,Joshua DeCady,"Joshua DeCady, rebound defensive",9-9,player_event,34,Joshua DeCady defensive rebound,1,917.0,rebound,defensive,player,False
+6654504,1st Half,39,15:01,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, rebound defensive",9-9,player_event,45,Landon Clark defensive rebound,1,901.0,rebound,defensive,player,False
+6654504,1st Half,41,14:39,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound defensive",9-9,player_event,48,Imanuel Zorgvol defensive rebound,1,879.0,rebound,defensive,player,False
+6654504,1st Half,48,14:14,Hofstra,Princeton,Hofstra,Nick Jefferson,"Nick Jefferson, rebound defensive",9-9,player_event,56,Nick Jefferson defensive rebound,1,854.0,rebound,defensive,player,False
+6654504,1st Half,56,13:53,Hofstra,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, rebound defensive",9-9,player_event,63,Christopher Kirkpatrick defensive rebound,1,833.0,rebound,defensive,player,False
+6654504,1st Half,64,13:04,Hofstra,Princeton,Princeton,CJ Happy,"CJ Happy, rebound defensive",9-11,player_event,72,CJ Happy defensive rebound,1,784.0,rebound,defensive,player,False
+6654504,1st Half,66,12:49,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",9-11,player_event,75,Tanner Thomas defensive rebound,1,769.0,rebound,defensive,player,False
+6654504,1st Half,88,10:58,Hofstra,Princeton,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, rebound defensive",11-14,player_event,98,Deywilk Tavarez defensive rebound,1,658.0,rebound,defensive,player,False
+6654504,1st Half,97,09:59,Hofstra,Princeton,Princeton,Team,"Team, rebound defensive",13-14,player_event,107,Team defensive rebound,1,599.0,rebound,defensive,team,False
+6654504,1st Half,111,08:55,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, rebound defensive",13-16,player_event,120,Landon Clark defensive rebound,1,535.0,rebound,defensive,player,False
+6654504,1st Half,113,08:49,Hofstra,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, rebound defensive",13-16,player_event,123,Ethan Sabec defensive rebound,1,529.0,rebound,defensive,player,False
+6654504,1st Half,120,08:19,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, rebound defensive",13-18,player_event,130,Justin Moore defensive rebound,1,499.0,rebound,defensive,player,False
+6654504,1st Half,122,08:11,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, rebound defensive",13-18,player_event,133,Dalen Davis defensive rebound,1,491.0,rebound,defensive,player,False
+6654504,1st Half,124,07:51,Hofstra,Princeton,Hofstra,Nick Jefferson,"Nick Jefferson, rebound defensive",13-18,player_event,136,Nick Jefferson defensive rebound,1,471.0,rebound,defensive,player,False
+6654504,1st Half,140,06:14,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",15-18,player_event,153,Tanner Thomas defensive rebound,1,374.0,rebound,defensive,player,False
+6654504,1st Half,142,05:51,Hofstra,Princeton,Hofstra,Nick Jefferson,"Nick Jefferson, rebound defensive",15-18,player_event,156,Nick Jefferson defensive rebound,1,351.0,rebound,defensive,player,False
+6654504,1st Half,145,05:12,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, rebound defensive",17-18,player_event,160,Justin Moore defensive rebound,1,312.0,rebound,defensive,player,False
+6654504,1st Half,158,04:34,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, rebound defensive",19-18,player_event,174,Landon Clark defensive rebound,1,274.0,rebound,defensive,player,False
+6654504,1st Half,160,04:29,Hofstra,Princeton,Hofstra,Riley Dunn,"Riley Dunn, rebound defensive",19-18,player_event,177,Riley Dunn defensive rebound,1,269.0,rebound,defensive,player,False
+6654504,1st Half,168,03:13,Hofstra,Princeton,Hofstra,Team,"Team, rebound defensive",21-21,player_event,186,Team defensive rebound,1,193.0,rebound,defensive,team,False
+6654504,1st Half,182,02:11,Hofstra,Princeton,Princeton,Louis OKeefe,"Louis OKeefe, rebound defensive",24-21,player_event,200,Louis OKeefe defensive rebound,1,131.0,rebound,defensive,player,False
+6654504,1st Half,184,01:58,Hofstra,Princeton,Hofstra,Riley Dunn,"Riley Dunn, rebound defensive",24-21,player_event,203,Riley Dunn defensive rebound,1,118.0,rebound,defensive,player,False
+6654504,1st Half,187,01:35,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, rebound defensive",26-21,player_event,207,Jackson Hicke defensive rebound,1,95.0,rebound,defensive,player,False
+6654504,1st Half,198,01:02,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, rebound defensive",28-23,player_event,218,Landon Clark defensive rebound,1,62.0,rebound,defensive,player,False
+6654504,1st Half,203,00:34,Hofstra,Princeton,Princeton,Team,"Team, rebound defensive",28-23,player_event,224,Team defensive rebound,1,34.0,rebound,defensive,team,False
+6654504,1st Half,209,00:26,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, rebound defensive",28-23,player_event,229,Jackson Hicke defensive rebound,1,26.0,rebound,defensive,player,False
+6654504,1st Half,211,00:26,Hofstra,Princeton,Hofstra,Team,"Team, rebound defensive",28-23,player_event,232,Team defensive rebound,1,26.0,rebound,defensive,team,False
+6654504,1st Half,213,00:26,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, rebound defensive",28-23,player_event,235,Jackson Hicke defensive rebound,1,26.0,rebound,defensive,player,False
+6654504,2nd Half,12,19:08,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, rebound defensive",30-25,player_event,12,Dalen Davis defensive rebound,2,1148.0,rebound,defensive,player,False
+6654504,2nd Half,14,18:55,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, rebound defensive",30-25,player_event,15,Justin Moore defensive rebound,2,1135.0,rebound,defensive,player,False
+6654504,2nd Half,16,18:46,Hofstra,Princeton,Princeton,Jacob Huggins,"Jacob Huggins, rebound defensive",30-25,player_event,18,Jacob Huggins defensive rebound,2,1126.0,rebound,defensive,player,False
+6654504,2nd Half,18,18:29,Hofstra,Princeton,Hofstra,Spence Wewe,"Spence Wewe, rebound defensive",30-25,player_event,21,Spence Wewe defensive rebound,2,1109.0,rebound,defensive,player,False
+6654504,2nd Half,21,17:46,Hofstra,Princeton,Hofstra,Spence Wewe,"Spence Wewe, rebound defensive",32-25,player_event,25,Spence Wewe defensive rebound,2,1066.0,rebound,defensive,player,False
+6654504,2nd Half,27,17:21,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, rebound defensive",32-25,player_event,31,Jackson Hicke defensive rebound,2,1041.0,rebound,defensive,player,False
+6654504,2nd Half,35,16:47,Hofstra,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, rebound defensive",32-28,player_event,38,Ethan Sabec defensive rebound,2,1007.0,rebound,defensive,player,False
+6654504,2nd Half,47,16:02,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound defensive",35-28,player_event,51,Imanuel Zorgvol defensive rebound,2,962.0,rebound,defensive,player,False
+6654504,2nd Half,51,15:37,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",35-28,player_event,56,Tanner Thomas defensive rebound,2,937.0,rebound,defensive,player,False
+6654504,2nd Half,58,15:12,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",35-28,player_event,64,Tanner Thomas defensive rebound,2,912.0,rebound,defensive,player,False
+6654504,2nd Half,78,14:31,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",38-31,player_event,84,Tanner Thomas defensive rebound,2,871.0,rebound,defensive,player,False
+6654504,2nd Half,80,14:16,Hofstra,Princeton,Hofstra,Team,"Team, rebound defensive",38-31,player_event,87,Team defensive rebound,2,856.0,rebound,defensive,team,False
+6654504,2nd Half,88,13:57,Hofstra,Princeton,Princeton,Team,"Team, rebound defensive",40-31,player_event,93,Team defensive rebound,2,837.0,rebound,defensive,team,False
+6654504,2nd Half,92,13:54,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",40-31,player_event,97,Tanner Thomas defensive rebound,2,834.0,rebound,defensive,player,False
+6654504,2nd Half,96,13:14,Hofstra,Princeton,Princeton,Team,"Team, rebound defensive",43-31,player_event,102,Team defensive rebound,2,794.0,rebound,defensive,team,False
+6654504,2nd Half,106,12:16,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",43-31,player_event,113,Tanner Thomas defensive rebound,2,736.0,rebound,defensive,player,False
+6654504,2nd Half,108,12:09,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, rebound defensive",43-31,player_event,116,Dalen Davis defensive rebound,2,729.0,rebound,defensive,player,False
+6654504,2nd Half,125,10:52,Hofstra,Princeton,Hofstra,Nick Jefferson,"Nick Jefferson, rebound defensive",47-36,player_event,133,Nick Jefferson defensive rebound,2,652.0,rebound,defensive,player,False
+6654504,2nd Half,127,10:29,Hofstra,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, rebound defensive",47-36,player_event,136,Ethan Sabec defensive rebound,2,629.0,rebound,defensive,player,False
+6654504,2nd Half,130,09:36,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, rebound defensive",47-39,player_event,140,Landon Clark defensive rebound,2,576.0,rebound,defensive,player,False
+6654504,2nd Half,134,08:59,Hofstra,Princeton,Princeton,Jack Stanton,"Jack Stanton, rebound defensive",47-39,player_event,145,Jack Stanton defensive rebound,2,539.0,rebound,defensive,player,False
+6654504,2nd Half,153,07:18,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",49-44,player_event,164,Tanner Thomas defensive rebound,2,438.0,rebound,defensive,player,False
+6654504,2nd Half,158,06:24,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, rebound defensive",49-44,player_event,170,Justin Moore defensive rebound,2,384.0,rebound,defensive,player,False
+6654504,2nd Half,164,06:07,Hofstra,Princeton,Princeton,Team,"Team, rebound defensive",49-44,player_event,176,Team defensive rebound,2,367.0,rebound,defensive,team,False
+6654504,2nd Half,170,05:51,Hofstra,Princeton,Princeton,Team,"Team, rebound defensive",49-44,player_event,181,Team defensive rebound,2,351.0,rebound,defensive,team,False
+6654504,2nd Half,174,05:36,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound defensive",49-45,player_event,186,Imanuel Zorgvol defensive rebound,2,336.0,rebound,defensive,player,False
+6654504,2nd Half,177,05:10,Hofstra,Princeton,Hofstra,Joshua DeCady,"Joshua DeCady, rebound defensive",49-45,player_event,190,Joshua DeCady defensive rebound,2,310.0,rebound,defensive,player,False
+6654504,2nd Half,185,04:16,Hofstra,Princeton,Hofstra,Joshua DeCady,"Joshua DeCady, rebound defensive",49-45,player_event,198,Joshua DeCady defensive rebound,2,256.0,rebound,defensive,player,False
+6654504,2nd Half,187,04:12,Hofstra,Princeton,Hofstra,Trey Boyd III,"Trey Boyd III, rebound defensive",49-45,player_event,201,Trey Boyd III defensive rebound,2,252.0,rebound,defensive,player,False
+6654504,2nd Half,190,03:52,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",51-45,player_event,205,Tanner Thomas defensive rebound,2,232.0,rebound,defensive,player,False
+6654504,2nd Half,192,03:21,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, rebound defensive",51-45,player_event,208,Landon Clark defensive rebound,2,201.0,rebound,defensive,player,False
+6654504,2nd Half,201,03:21,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, rebound defensive",51-45,player_event,216,Justin Moore defensive rebound,2,201.0,rebound,defensive,player,False
+6654504,2nd Half,209,02:40,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, rebound defensive",53-45,player_event,225,Justin Moore defensive rebound,2,160.0,rebound,defensive,player,False
+6654504,2nd Half,211,02:12,Hofstra,Princeton,Princeton,Jack Stanton,"Jack Stanton, rebound defensive",53-45,player_event,228,Jack Stanton defensive rebound,2,132.0,rebound,defensive,player,False
+6654504,2nd Half,213,01:55,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound defensive",53-45,player_event,231,Imanuel Zorgvol defensive rebound,2,115.0,rebound,defensive,player,False
+6654504,2nd Half,219,01:53,Hofstra,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, rebound defensive",53-45,player_event,236,Christopher Kirkpatrick defensive rebound,2,113.0,rebound,defensive,player,False
+6654504,2nd Half,221,01:34,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, rebound defensive",53-45,player_event,239,Justin Moore defensive rebound,2,94.0,rebound,defensive,player,False
+6654504,2nd Half,233,01:13,Hofstra,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, rebound defensive",55-47,player_event,251,Christopher Kirkpatrick defensive rebound,2,73.0,rebound,defensive,player,False
+6654504,2nd Half,235,01:06,Hofstra,Princeton,Princeton,Jack Stanton,"Jack Stanton, rebound defensive",55-47,player_event,254,Jack Stanton defensive rebound,2,66.0,rebound,defensive,player,False
+6654504,2nd Half,283,00:00,Hofstra,Princeton,Princeton,Team,"Team, rebound defensive",58-60,player_event,299,Team defensive rebound,2,0.0,rebound,defensive,team,False

@@ -1,0 +1,36 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653866,1st Half,9,19:11,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Ashton Williamson,"Ashton Williamson, turnover badpass",0-3,player_event,10,Ashton Williamson turnover (bad pass),1,1151.0,turnover,player,bad_pass
+6653866,1st Half,28,17:07,Albion,Purdue Fort Wayne,Albion,Dwayne Ray Jr.,"Dwayne Ray Jr., turnover badpass",4-11,player_event,30,Dwayne Ray Jr. turnover (bad pass),1,1027.0,turnover,player,bad_pass
+6653866,1st Half,31,16:50,Albion,Purdue Fort Wayne,Albion,Colin Whalen,"Colin Whalen, turnover badpass",4-13,player_event,33,Colin Whalen turnover (bad pass),1,1010.0,turnover,player,bad_pass
+6653866,1st Half,35,16:28,Albion,Purdue Fort Wayne,Albion,Dwayne Ray Jr.,"Dwayne Ray Jr., turnover badpass",4-16,player_event,37,Dwayne Ray Jr. turnover (bad pass),1,988.0,turnover,player,bad_pass
+6653866,1st Half,43,16:03,Albion,Purdue Fort Wayne,Albion,Colin Whalen,"Colin Whalen, turnover badpass",4-19,player_event,45,Colin Whalen turnover (bad pass),1,963.0,turnover,player,bad_pass
+6653866,1st Half,53,14:19,Albion,Purdue Fort Wayne,Albion,Kurtis Rhodes,"Kurtis Rhodes, turnover badpass",6-24,player_event,57,Kurtis Rhodes turnover (bad pass),1,859.0,turnover,player,bad_pass
+6653866,1st Half,57,13:58,Albion,Purdue Fort Wayne,Albion,Kurtis Rhodes,"Kurtis Rhodes, turnover lostball",6-24,player_event,62,Kurtis Rhodes turnover (lost ball),1,838.0,turnover,player,lost_ball
+6653866,1st Half,82,12:48,Albion,Purdue Fort Wayne,Albion,Austin Miller,"Austin Miller, turnover lostball",6-27,player_event,89,Austin Miller turnover (lost ball),1,768.0,turnover,player,lost_ball
+6653866,1st Half,91,12:32,Albion,Purdue Fort Wayne,Albion,Mason Brodi,"Mason Brodi, turnover badpass",6-29,player_event,96,Mason Brodi turnover (bad pass),1,752.0,turnover,player,bad_pass
+6653866,1st Half,102,11:36,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Chris Morgan,"Chris Morgan, turnover lostball",8-29,player_event,107,Chris Morgan turnover (lost ball),1,696.0,turnover,player,lost_ball
+6653866,1st Half,118,10:44,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Tamaje Izuagbe,"Tamaje Izuagbe, turnover badpass",8-31,player_event,126,Tamaje Izuagbe turnover (bad pass),1,644.0,turnover,player,bad_pass
+6653866,1st Half,143,09:16,Albion,Purdue Fort Wayne,Albion,Kaleb Brown,"Kaleb Brown, turnover lostball",10-33,player_event,152,Kaleb Brown turnover (lost ball),1,556.0,turnover,player,lost_ball
+6653866,1st Half,164,07:09,Albion,Purdue Fort Wayne,Albion,Dwayne Ray Jr.,"Dwayne Ray Jr., turnover lostball",10-40,player_event,177,Dwayne Ray Jr. turnover (lost ball),1,429.0,turnover,player,lost_ball
+6653866,1st Half,175,05:25,Albion,Purdue Fort Wayne,Albion,Dwayne Ray Jr.,"Dwayne Ray Jr., turnover lostball",13-44,player_event,190,Dwayne Ray Jr. turnover (lost ball),1,325.0,turnover,player,lost_ball
+6653866,1st Half,221,02:52,Albion,Purdue Fort Wayne,Albion,Kurtis Rhodes,"Kurtis Rhodes, turnover badpass",20-53,player_event,235,Kurtis Rhodes turnover (bad pass),1,172.0,turnover,player,bad_pass
+6653866,1st Half,228,02:07,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Mason Shrout,"Mason Shrout, turnover badpass",20-55,player_event,244,Mason Shrout turnover (bad pass),1,127.0,turnover,player,bad_pass
+6653866,1st Half,239,01:01,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Tamaje Izuagbe,"Tamaje Izuagbe, turnover out of bounds",24-58,player_event,256,Tamaje Izuagbe turnover (out of bounds),1,61.0,turnover,player,other
+6653866,1st Half,242,00:27,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Chris Morgan,"Chris Morgan, turnover badpass",24-58,player_event,260,Chris Morgan turnover (bad pass),1,27.0,turnover,player,bad_pass
+6653866,2nd Half,15,19:37,Albion,Purdue Fort Wayne,Albion,Kurtis Rhodes,"Kurtis Rhodes, turnover badpass",26-60,player_event,15,Kurtis Rhodes turnover (bad pass),2,1177.0,turnover,player,bad_pass
+6653866,2nd Half,23,18:46,Albion,Purdue Fort Wayne,Albion,Mason Brodi,"Mason Brodi, turnover badpass",29-60,player_event,24,Mason Brodi turnover (bad pass),2,1126.0,turnover,player,bad_pass
+6653866,2nd Half,25,18:43,Albion,Purdue Fort Wayne,Purdue Fort Wayne,EJ Mosley,"EJ Mosley, turnover badpass",29-60,player_event,26,EJ Mosley turnover (bad pass),2,1123.0,turnover,player,bad_pass
+6653866,2nd Half,46,17:13,Albion,Purdue Fort Wayne,Albion,Dwayne Ray Jr.,"Dwayne Ray Jr., turnover badpass",35-64,player_event,46,Dwayne Ray Jr. turnover (bad pass),2,1033.0,turnover,player,bad_pass
+6653866,2nd Half,72,14:35,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Chris Morgan,"Chris Morgan, turnover lostball",39-68,player_event,75,Chris Morgan turnover (lost ball),2,875.0,turnover,player,lost_ball
+6653866,2nd Half,77,13:58,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Chris Morgan,"Chris Morgan, turnover badpass",39-68,player_event,82,Chris Morgan turnover (bad pass),2,838.0,turnover,player,bad_pass
+6653866,2nd Half,80,13:40,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Chris Morgan,"Chris Morgan, turnover lostball",41-68,player_event,85,Chris Morgan turnover (lost ball),2,820.0,turnover,player,lost_ball
+6653866,2nd Half,109,11:38,Albion,Purdue Fort Wayne,Albion,Austin Miller,"Austin Miller, turnover lostball",46-74,player_event,114,Austin Miller turnover (lost ball),2,698.0,turnover,player,lost_ball
+6653866,2nd Half,112,11:21,Albion,Purdue Fort Wayne,Albion,Kameron Bean,"Kameron Bean, turnover lostball",46-76,player_event,117,Kameron Bean turnover (lost ball),2,681.0,turnover,player,lost_ball
+6653866,2nd Half,114,11:17,Albion,Purdue Fort Wayne,Purdue Fort Wayne,DeAndre Craig,"DeAndre Craig, turnover badpass",46-76,player_event,119,DeAndre Craig turnover (bad pass),2,677.0,turnover,player,bad_pass
+6653866,2nd Half,116,11:12,Albion,Purdue Fort Wayne,Albion,Bowen Moore,"Bowen Moore, turnover lostball",46-76,player_event,121,Bowen Moore turnover (lost ball),2,672.0,turnover,player,lost_ball
+6653866,2nd Half,144,10:14,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Jaiden Arnold,"Jaiden Arnold, turnover lostball",48-79,player_event,149,Jaiden Arnold turnover (lost ball),2,614.0,turnover,player,lost_ball
+6653866,2nd Half,167,07:38,Albion,Purdue Fort Wayne,Albion,Kameron Bean,"Kameron Bean, turnover badpass",53-88,player_event,176,Kameron Bean turnover (bad pass),2,458.0,turnover,player,bad_pass
+6653866,2nd Half,195,05:59,Albion,Purdue Fort Wayne,Albion,Kurtis Rhodes,"Kurtis Rhodes, turnover lostball",54-93,player_event,206,Kurtis Rhodes turnover (lost ball),2,359.0,turnover,player,lost_ball
+6653866,2nd Half,217,03:41,Albion,Purdue Fort Wayne,Albion,Mason Brodi,"Mason Brodi, turnover badpass",59-99,player_event,230,Mason Brodi turnover (bad pass),2,221.0,turnover,player,bad_pass
+6653866,2nd Half,227,03:26,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Tamaje Izuagbe,"Tamaje Izuagbe, turnover badpass",59-99,player_event,240,Tamaje Izuagbe turnover (bad pass),2,206.0,turnover,player,bad_pass
+6653866,2nd Half,247,01:46,Albion,Purdue Fort Wayne,Purdue Fort Wayne,Luke Balanis,"Luke Balanis, turnover lostball",63-103,player_event,262,Luke Balanis turnover (lost ball),2,106.0,turnover,player,lost_ball

@@ -1,0 +1,91 @@
+period,source_row,clock,team,issue,detail,api_text
+1st Half,1,20:00,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Desmond Atkins vs Mambourou Mara (Houston Christian gains possesion)
+1st Half,3,19:45,Houston Christian,duplicate_missed_field_goal,,Chris Mubirumisses three point jump shot
+1st Half,11,18:35,Houston Christian,duplicate_missed_field_goal,,Aiden Millermisses two point jump shot
+1st Half,16,18:15,La. Christian,invalid_or_out_of_order_clock,,Tomario Thomas Jrmisses three point jump shot
+1st Half,18,18:03,Houston Christian,duplicate_missed_field_goal,,Aiden Millermisses three point jump shot
+1st Half,22,17:42,La. Christian,invalid_or_out_of_order_clock,,Zaydrien Sewellmisses three point jump shot
+1st Half,39,16:39,Houston Christian,duplicate_missed_field_goal,,D'Aundre Samuelsmisses three point jump shot
+1st Half,43,16:19,La. Christian,invalid_or_out_of_order_clock,,Cam Nedmisses two point jump shot
+1st Half,58,15:28,La. Christian,invalid_or_out_of_order_clock,,Daniel Mitchellmisses two point jump shot
+1st Half,60,15:18,Houston Christian,duplicate_missed_field_goal,,Max Alexander misses two point layup
+1st Half,73,13:41,La. Christian,invalid_or_out_of_order_clock,,Zaydrien Sewellmisses three point jump shot
+1st Half,87,13:04,Houston Christian,duplicate_missed_field_goal,,Bubz Alvarezmisses three point jump shot
+1st Half,90,13:01,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Shawn Simmons II misses regular free throw 2 of 2
+1st Half,100,12:06,Houston Christian,duplicate_missed_field_goal,,Kam Clark misses two point layup
+1st Half,105,11:47,La. Christian,invalid_or_out_of_order_clock,,Bubba Weedonmisses three point jump shot
+1st Half,107,11:31,Houston Christian,duplicate_missed_field_goal,,Bubz Alvarezmisses three point jump shot
+1st Half,112,11:14,Houston Christian,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Subbing out for Houston Christian-Bubz Alvarez
+1st Half,114,11:14,La. Christian,score_change_differs_from_play,"score change (-1, 0); play points (0, 0)",Esyah Pippa-White shooting foul (Rambo Eagins draws the foul)
+1st Half,115,10:55,Houston Christian,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Zaydrien Sewell shooting foul (Shawn Simmons II draws the foul)
+1st Half,122,10:43,La. Christian,score_change_differs_from_play,"score change (3, 1); play points (3, 0)",Rambo Eagins makes three point jump shot
+1st Half,135,09:26,Houston Christian,duplicate_missed_field_goal,,Jonas Nicholsmisses three point jump shot
+1st Half,143,08:18,La. Christian,invalid_or_out_of_order_clock,,Bubba Weedon misses two point layup
+1st Half,151,08:12,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Houston Christian-Shawn Simmons II
+1st Half,163,07:20,Houston Christian,score_change_differs_from_play,"score change (2, 3); play points (0, 3)",Max Alexander makes three point jump shot
+1st Half,167,06:56,La. Christian,invalid_or_out_of_order_clock,,Cam Nedmisses two point jump shot
+1st Half,172,06:19,Houston Christian,duplicate_missed_field_goal,,Jonas Nicholsmisses three point jump shot
+1st Half,181,05:21,La. Christian,unmapped_event,,turnover (shot clock violation)
+1st Half,191,05:09,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Chris Mubiru misses regular free throw 2 of 2
+1st Half,199,04:28,La. Christian,invalid_or_out_of_order_clock,,James Stampley IVmisses three point jump shot
+1st Half,201,04:20,Houston Christian,duplicate_missed_field_goal,,Esyah Pippa-Whitemisses three point jump shot
+1st Half,206,03:45,La. Christian,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Cam Ned misses two point layup
+1st Half,208,03:45,La. Christian,invalid_or_out_of_order_clock,,Cam Ned misses two point layup
+1st Half,213,03:02,La. Christian,unmapped_event,,turnover (shot clock violation)
+1st Half,222,02:47,La. Christian,invalid_or_out_of_order_clock,,Tomario Thomas Jrmisses three point jump shot
+1st Half,226,02:10,La. Christian,invalid_or_out_of_order_clock,,Tomario Thomas Jrmisses two point jump shot
+1st Half,228,01:57,Houston Christian,duplicate_missed_field_goal,,Max Alexander misses two point layup
+1st Half,233,01:15,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Houston Christian-Max Alexander
+1st Half,235,01:15,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Houston Christian-Mambourou Mara
+1st Half,237,01:15,La. Christian,score_change_differs_from_play,"score change (0, -1); play points (0, 0)",Subbing out for La. Christian-Tim Ferguson III
+1st Half,239,00:58,La. Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Cam Ned misses two point jump shot
+1st Half,241,00:58,La. Christian,invalid_or_out_of_order_clock,,Cam Nedmisses two point jump shot
+1st Half,250,00:11,Houston Christian,duplicate_missed_field_goal,,Esyah Pippa-White misses two point layup
+2nd Half,14,19:03,Houston Christian,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Cam Ned turnover (bad pass) (Max Alexander steals)
+2nd Half,17,18:37,La. Christian,score_change_differs_from_play,"score change (2, 2); play points (2, 0)",Daniel Mitchell makes two point jump shot
+2nd Half,21,17:57,La. Christian,invalid_or_out_of_order_clock,,Daniel Mitchellmisses three point jump shot
+2nd Half,28,17:20,La. Christian,duplicate_missed_field_goal,,Cam Nedmisses three point jump shot
+2nd Half,37,16:26,La. Christian,unmapped_event,,turnover (shot clock violation)
+2nd Half,39,15:36,La. Christian,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Daniel Mitchell misses three point jump shot
+2nd Half,41,15:36,La. Christian,invalid_or_out_of_order_clock,,Daniel Mitchellmisses three point jump shot
+2nd Half,43,15:14,Houston Christian,duplicate_missed_field_goal,,Max Alexandermisses three point jump shot
+2nd Half,47,14:59,La. Christian,invalid_or_out_of_order_clock,,Cam Nedmisses three point jump shot
+2nd Half,49,14:45,Houston Christian,duplicate_missed_field_goal,,D'Aundre Samuelsmisses two point jump shot
+2nd Half,56,14:21,La. Christian,invalid_or_out_of_order_clock,,Daniel Mitchellmisses three point jump shot
+2nd Half,73,13:15,Houston Christian,duplicate_missed_field_goal,,Bubz Alvarezmisses three point jump shot
+2nd Half,77,12:50,Houston Christian,duplicate_missed_field_goal,,Bubz Alvarezmisses three point jump shot
+2nd Half,82,12:24,Houston Christian,duplicate_missed_field_goal,,Kris Keinys misses two point layup
+2nd Half,85,12:17,Houston Christian,duplicate_missed_field_goal,,Bubz Alvarezmisses two point jump shot
+2nd Half,93,11:49,La. Christian,invalid_or_out_of_order_clock,,Rambo Eaginsmisses two point jump shot
+2nd Half,97,11:27,La. Christian,score_change_differs_from_play,"score change (3, 1); play points (3, 0)",Cam Ned makes three point jump shot
+2nd Half,99,11:09,Houston Christian,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Subbing out for Houston Christian-Kris Keinys
+2nd Half,106,10:48,La. Christian,invalid_or_out_of_order_clock,,Cam Nedmisses two point jump shot
+2nd Half,111,10:35,La. Christian,invalid_or_out_of_order_clock,,Bubba Weedonmisses three point jump shot
+2nd Half,119,10:24,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Houston Christian-Kam Clark
+2nd Half,121,10:24,La. Christian,score_change_differs_from_play,"score change (0, -1); play points (0, 0)",Subbing out for La. Christian-Desmond Atkins
+2nd Half,123,10:00,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Daniel Mitchell turnover (lost ball) (Shawn Simmons II steals)
+2nd Half,129,09:30,La. Christian,invalid_or_out_of_order_clock,,Cam Nedmisses two point jump shot
+2nd Half,131,09:19,Houston Christian,duplicate_missed_field_goal,,Jonas Nicholsmisses three point jump shot
+2nd Half,135,09:07,La. Christian,invalid_or_out_of_order_clock,,Zaydrien Sewellmisses three point jump shot
+2nd Half,141,08:16,La. Christian,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Cam Ned misses two point jump shot
+2nd Half,143,08:16,La. Christian,invalid_or_out_of_order_clock,,Cam Nedmisses two point jump shot
+2nd Half,145,08:08,Houston Christian,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Subbing out for Houston Christian-Max Alexander
+2nd Half,148,07:53,La. Christian,duplicate_missed_field_goal,,Cam Nedmisses two point jump shot
+2nd Half,158,07:19,La. Christian,duplicate_missed_field_goal,,Cam Nedmisses two point jump shot
+2nd Half,162,07:15,La. Christian,invalid_or_out_of_order_clock,,Daniel Mitchell misses two point layup
+2nd Half,166,06:41,Houston Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Houston Christian-Jonas Nichols
+2nd Half,177,05:42,Houston Christian,score_change_differs_from_play,"score change (1, 2); play points (0, 2)",Esyah Pippa-White makes two point jump shot
+2nd Half,182,05:31,Houston Christian,duplicate_missed_field_goal,,Aiden Millermisses three point jump shot
+2nd Half,192,04:42,Houston Christian,duplicate_missed_field_goal,,Kam Clarkmisses three point jump shot
+2nd Half,196,04:32,La. Christian,invalid_or_out_of_order_clock,,Bubba Weedonmisses three point jump shot
+2nd Half,198,04:23,Houston Christian,duplicate_missed_field_goal,,Esyah Pippa-Whitemisses three point jump shot
+2nd Half,201,04:18,La. Christian,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for La. Christian-Zaydrien Sewell
+2nd Half,210,03:51,Houston Christian,duplicate_missed_field_goal,,Bubz Alvarez misses two point layup
+2nd Half,234,02:56,La. Christian,invalid_or_out_of_order_clock,,Rambo Eagins misses two point layup
+2nd Half,242,02:35,La. Christian,invalid_or_out_of_order_clock,,Tomario Thomas Jrmisses three point jump shot
+2nd Half,246,02:09,La. Christian,invalid_or_out_of_order_clock,,Zaydrien Sewellmisses three point jump shot
+2nd Half,248,01:56,Houston Christian,duplicate_missed_field_goal,,Shawn Simmons II misses two point layup
+2nd Half,251,01:51,Houston Christian,duplicate_missed_field_goal,,King Andersonmisses three point jump shot
+2nd Half,258,00:44,Houston Christian,duplicate_missed_field_goal,,Malone Gros misses two point layup
+2nd Half,262,00:40,La. Christian,invalid_or_out_of_order_clock,,Tomario Thomas Jrmisses three point jump shot
+2nd Half,271,00:07,La. Christian,invalid_or_out_of_order_clock,,Daniel Mitchellmisses two point jump shot

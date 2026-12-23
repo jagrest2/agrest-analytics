@@ -1,0 +1,64 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653591,1st Half,7,19:24,Navy,George Washington,Navy,Team,"Team, rebound defensive",0-3,player_event,6,Team defensive rebound,1,1164.0,rebound,defensive,team,False
+6653591,1st Half,9,19:24,Navy,George Washington,George Washington,Dylan James,"Dylan James, rebound defensive",1-3,player_event,8,Dylan James defensive rebound,1,1164.0,rebound,defensive,player,False
+6653591,1st Half,15,18:38,Navy,George Washington,Navy,David Burnett,"David Burnett, rebound defensive",1-6,player_event,15,David Burnett defensive rebound,1,1118.0,rebound,defensive,player,False
+6653591,1st Half,17,18:24,Navy,George Washington,George Washington,Lovro Urbiha,"Lovro Urbiha, rebound defensive",1-6,player_event,18,Lovro Urbiha defensive rebound,1,1104.0,rebound,defensive,player,False
+6653591,1st Half,21,17:56,Navy,George Washington,George Washington,Dylan James,"Dylan James, rebound defensive",1-6,player_event,22,Dylan James defensive rebound,1,1076.0,rebound,defensive,player,False
+6653591,1st Half,23,17:54,Navy,George Washington,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",1-6,player_event,25,Jinwoo Kim defensive rebound,1,1074.0,rebound,defensive,player,False
+6653591,1st Half,29,17:04,Navy,George Washington,George Washington,Terrance Arceneaux,"Terrance Arceneaux, rebound defensive",3-8,player_event,32,Terrance Arceneaux defensive rebound,1,1024.0,rebound,defensive,player,False
+6653591,1st Half,31,16:54,Navy,George Washington,George Washington,Dylan James,"Dylan James, rebound defensive",3-8,player_event,35,Dylan James defensive rebound,1,1014.0,rebound,defensive,player,False
+6653591,1st Half,34,16:27,Navy,George Washington,George Washington,Lovro Urbiha,"Lovro Urbiha, rebound defensive",3-10,player_event,39,Lovro Urbiha defensive rebound,1,987.0,rebound,defensive,player,False
+6653591,1st Half,49,15:31,Navy,George Washington,Navy,Team,"Team, rebound defensive",3-12,player_event,55,Team defensive rebound,1,931.0,rebound,defensive,team,False
+6653591,1st Half,55,15:16,Navy,George Washington,Navy,Team,"Team, rebound defensive",3-12,player_event,60,Team defensive rebound,1,916.0,rebound,defensive,team,False
+6653591,1st Half,57,14:42,Navy,George Washington,Navy,Drew Timmons,"Drew Timmons, rebound defensive",4-12,player_event,63,Drew Timmons defensive rebound,1,882.0,rebound,defensive,player,False
+6653591,1st Half,59,14:35,Navy,George Washington,Navy,Drew Timmons,"Drew Timmons, rebound defensive",4-12,player_event,66,Drew Timmons defensive rebound,1,875.0,rebound,defensive,player,False
+6653591,1st Half,72,14:15,Navy,George Washington,George Washington,Andrija Vukovic,"Andrija Vukovic, rebound defensive",7-12,player_event,78,Andrija Vukovic defensive rebound,1,855.0,rebound,defensive,player,False
+6653591,1st Half,76,13:44,Navy,George Washington,Navy,Sean Griffin,"Sean Griffin, rebound defensive",7-15,player_event,83,Sean Griffin defensive rebound,1,824.0,rebound,defensive,player,False
+6653591,1st Half,78,13:39,Navy,George Washington,George Washington,Promis N'Landu,"Promis N'Landu, rebound defensive",7-15,player_event,86,Promis N'Landu defensive rebound,1,819.0,rebound,defensive,player,False
+6653591,1st Half,82,13:23,Navy,George Washington,George Washington,Promis N'Landu,"Promis N'Landu, rebound defensive",7-15,player_event,91,Promis N'Landu defensive rebound,1,803.0,rebound,defensive,player,False
+6653591,1st Half,86,12:51,Navy,George Washington,George Washington,Felix Kossaras,"Felix Kossaras, rebound defensive",7-18,player_event,96,Felix Kossaras defensive rebound,1,771.0,rebound,defensive,player,False
+6653591,1st Half,103,12:09,Navy,George Washington,George Washington,Jean Aranguren,"Jean Aranguren, rebound defensive",7-21,player_event,114,Jean Aranguren defensive rebound,1,729.0,rebound,defensive,player,False
+6653591,1st Half,106,12:02,Navy,George Washington,George Washington,Andrija Vukovic,"Andrija Vukovic, rebound defensive",7-21,player_event,118,Andrija Vukovic defensive rebound,1,722.0,rebound,defensive,player,False
+6653591,1st Half,183,07:11,Navy,George Washington,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",17-37,player_event,188,Jinwoo Kim defensive rebound,1,431.0,rebound,defensive,player,False
+6653591,1st Half,185,07:06,Navy,George Washington,George Washington,Ryder Frost,"Ryder Frost, rebound defensive",17-37,player_event,191,Ryder Frost defensive rebound,1,426.0,rebound,defensive,player,False
+6653591,1st Half,187,06:47,Navy,George Washington,Navy,Drew Timmons,"Drew Timmons, rebound defensive",17-37,player_event,194,Drew Timmons defensive rebound,1,407.0,rebound,defensive,player,False
+6653591,1st Half,197,06:15,Navy,George Washington,Navy,Drew Timmons,"Drew Timmons, rebound defensive",17-37,player_event,203,Drew Timmons defensive rebound,1,375.0,rebound,defensive,player,False
+6653591,1st Half,199,05:52,Navy,George Washington,George Washington,Felix Kossaras,"Felix Kossaras, rebound defensive",17-37,player_event,206,Felix Kossaras defensive rebound,1,352.0,rebound,defensive,player,False
+6653591,1st Half,214,04:48,Navy,George Washington,George Washington,Andrija Vukovic,"Andrija Vukovic, rebound defensive",20-39,player_event,221,Andrija Vukovic defensive rebound,1,288.0,rebound,defensive,player,False
+6653591,1st Half,217,04:15,Navy,George Washington,George Washington,Jean Aranguren,"Jean Aranguren, rebound defensive",20-39,player_event,225,Jean Aranguren defensive rebound,1,255.0,rebound,defensive,player,False
+6653591,1st Half,224,02:31,Navy,George Washington,George Washington,Andrija Vukovic,"Andrija Vukovic, rebound defensive",22-44,player_event,233,Andrija Vukovic defensive rebound,1,151.0,rebound,defensive,player,False
+6653591,1st Half,228,02:02,Navy,George Washington,Navy,Cam Cole,"Cam Cole, rebound defensive",22-44,player_event,238,Cam Cole defensive rebound,1,122.0,rebound,defensive,player,False
+6653591,1st Half,230,01:40,Navy,George Washington,Navy,David Burnett,"David Burnett, rebound defensive",22-44,player_event,241,David Burnett defensive rebound,1,100.0,rebound,defensive,player,False
+6653591,1st Half,247,01:08,Navy,George Washington,George Washington,Dylan James,"Dylan James, rebound defensive",24-44,player_event,259,Dylan James defensive rebound,1,68.0,rebound,defensive,player,False
+6653591,1st Half,249,01:03,Navy,George Washington,Navy,Justin Nordin,"Justin Nordin, rebound defensive",24-44,player_event,262,Justin Nordin defensive rebound,1,63.0,rebound,defensive,player,False
+6653591,1st Half,251,00:39,Navy,George Washington,George Washington,Omari Witherspoon,"Omari Witherspoon, rebound defensive",24-44,player_event,265,Omari Witherspoon defensive rebound,1,39.0,rebound,defensive,player,False
+6653591,1st Half,253,00:32,Navy,George Washington,Navy,Akim Iscandari,"Akim Iscandari, rebound defensive",24-44,player_event,268,Akim Iscandari defensive rebound,1,32.0,rebound,defensive,player,False
+6653591,1st Half,255,00:03,Navy,George Washington,Navy,Team,"Team, rebound defensive",24-44,player_event,271,Team defensive rebound,1,3.0,rebound,defensive,team,False
+6653591,1st Half,258,00:01,Navy,George Washington,Navy,Team,"Team, rebound defensive",24-44,player_event,275,Team defensive rebound,1,1.0,rebound,defensive,team,False
+6653591,2nd Half,12,19:03,Navy,George Washington,George Washington,Omari Witherspoon,"Omari Witherspoon, rebound defensive",24-47,player_event,13,Omari Witherspoon defensive rebound,2,1143.0,rebound,defensive,player,False
+6653591,2nd Half,18,18:41,Navy,George Washington,Navy,Team,"Team, rebound defensive",24-47,player_event,19,Team defensive rebound,2,1121.0,rebound,defensive,team,False
+6653591,2nd Half,20,18:26,Navy,George Washington,George Washington,Dylan James,"Dylan James, rebound defensive",24-47,player_event,22,Dylan James defensive rebound,2,1106.0,rebound,defensive,player,False
+6653591,2nd Half,32,17:43,Navy,George Washington,George Washington,Omari Witherspoon,"Omari Witherspoon, rebound defensive",24-47,player_event,35,Omari Witherspoon defensive rebound,2,1063.0,rebound,defensive,player,False
+6653591,2nd Half,34,17:31,Navy,George Washington,George Washington,Felix Kossaras,"Felix Kossaras, rebound defensive",24-47,player_event,38,Felix Kossaras defensive rebound,2,1051.0,rebound,defensive,player,False
+6653591,2nd Half,73,14:57,Navy,George Washington,George Washington,Andrew Phillips,"Andrew Phillips, rebound defensive",24-59,player_event,77,Andrew Phillips defensive rebound,2,897.0,rebound,defensive,player,False
+6653591,2nd Half,75,14:48,Navy,George Washington,Navy,Drew Timmons,"Drew Timmons, rebound defensive",24-59,player_event,80,Drew Timmons defensive rebound,2,888.0,rebound,defensive,player,False
+6653591,2nd Half,79,14:19,Navy,George Washington,Navy,Sean Griffin,"Sean Griffin, rebound defensive",24-59,player_event,85,Sean Griffin defensive rebound,2,859.0,rebound,defensive,player,False
+6653591,2nd Half,81,13:53,Navy,George Washington,George Washington,Felix Kossaras,"Felix Kossaras, rebound defensive",24-59,player_event,88,Felix Kossaras defensive rebound,2,833.0,rebound,defensive,player,False
+6653591,2nd Half,83,13:35,Navy,George Washington,Navy,Cam Cole,"Cam Cole, rebound defensive",24-59,player_event,91,Cam Cole defensive rebound,2,815.0,rebound,defensive,player,False
+6653591,2nd Half,113,11:33,Navy,George Washington,George Washington,Andrija Vukovic,"Andrija Vukovic, rebound defensive",26-64,player_event,122,Andrija Vukovic defensive rebound,2,693.0,rebound,defensive,player,False
+6653591,2nd Half,118,10:58,Navy,George Washington,Navy,David Burnett,"David Burnett, rebound defensive",28-64,player_event,128,David Burnett defensive rebound,2,658.0,rebound,defensive,player,False
+6653591,2nd Half,120,10:51,Navy,George Washington,George Washington,Lovro Urbiha,"Lovro Urbiha, rebound defensive",28-64,player_event,131,Lovro Urbiha defensive rebound,2,651.0,rebound,defensive,player,False
+6653591,2nd Half,132,09:51,Navy,George Washington,George Washington,Omari Witherspoon,"Omari Witherspoon, rebound defensive",28-67,player_event,143,Omari Witherspoon defensive rebound,2,591.0,rebound,defensive,player,False
+6653591,2nd Half,136,09:27,Navy,George Washington,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",28-69,player_event,147,Jerry Ashley Jr. defensive rebound,2,567.0,rebound,defensive,player,False
+6653591,2nd Half,138,09:20,Navy,George Washington,George Washington,Jean Aranguren,"Jean Aranguren, rebound defensive",28-69,player_event,150,Jean Aranguren defensive rebound,2,560.0,rebound,defensive,player,False
+6653591,2nd Half,145,08:19,Navy,George Washington,Navy,David Burnett,"David Burnett, rebound defensive",32-73,player_event,157,David Burnett defensive rebound,2,499.0,rebound,defensive,player,False
+6653591,2nd Half,147,07:58,Navy,George Washington,George Washington,Andrija Vukovic,"Andrija Vukovic, rebound defensive",32-73,player_event,160,Andrija Vukovic defensive rebound,2,478.0,rebound,defensive,player,False
+6653591,2nd Half,151,07:27,Navy,George Washington,George Washington,Jean Aranguren,"Jean Aranguren, rebound defensive",32-76,player_event,165,Jean Aranguren defensive rebound,2,447.0,rebound,defensive,player,False
+6653591,2nd Half,169,06:46,Navy,George Washington,Navy,David Burnett,"David Burnett, rebound defensive",32-76,player_event,183,David Burnett defensive rebound,2,406.0,rebound,defensive,player,False
+6653591,2nd Half,172,06:26,Navy,George Washington,Navy,Team,"Team, rebound defensive",34-76,player_event,187,Team defensive rebound,2,386.0,rebound,defensive,team,False
+6653591,2nd Half,180,05:45,Navy,George Washington,George Washington,Dylan James,"Dylan James, rebound defensive",34-76,player_event,195,Dylan James defensive rebound,2,345.0,rebound,defensive,player,False
+6653591,2nd Half,194,04:37,Navy,George Washington,George Washington,Andrija Vukovic,"Andrija Vukovic, rebound defensive",34-82,player_event,209,Andrija Vukovic defensive rebound,2,277.0,rebound,defensive,player,False
+6653591,2nd Half,204,04:07,Navy,George Washington,George Washington,Andrija Vukovic,"Andrija Vukovic, rebound defensive",34-84,player_event,219,Andrija Vukovic defensive rebound,2,247.0,rebound,defensive,player,False
+6653591,2nd Half,223,01:58,Navy,George Washington,George Washington,Terrance Arceneaux,"Terrance Arceneaux, rebound defensive",36-89,player_event,239,Terrance Arceneaux defensive rebound,2,118.0,rebound,defensive,player,False
+6653591,2nd Half,234,00:46,Navy,George Washington,Navy,Team,"Team, rebound defensive",38-91,player_event,251,Team defensive rebound,2,46.0,rebound,defensive,team,False
+6653591,2nd Half,238,00:27,Navy,George Washington,Navy,Team,"Team, rebound defensive",38-91,player_event,254,Team defensive rebound,2,27.0,rebound,defensive,team,False

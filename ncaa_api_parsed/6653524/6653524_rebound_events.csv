@@ -1,0 +1,59 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653524,1st Half,5,19:20,Seattle U,Hawaii,Hawaii,Zack Davidson,"Zack Davidson, rebound defensive",0-3,player_event,6,Zack Davidson defensive rebound,1,1160.0,rebound,defensive,player,False
+6653524,1st Half,8,18:32,Seattle U,Hawaii,Hawaii,Jaden Matingou,"Jaden Matingou, rebound defensive",0-5,player_event,10,Jaden Matingou defensive rebound,1,1112.0,rebound,defensive,player,False
+6653524,1st Half,16,17:45,Seattle U,Hawaii,Seattle U,Mason Williams,"Mason Williams, rebound defensive",2-5,player_event,18,Mason Williams defensive rebound,1,1065.0,rebound,defensive,player,False
+6653524,1st Half,20,16:55,Seattle U,Hawaii,Hawaii,Tanner Cuff,"Tanner Cuff, rebound defensive",4-7,player_event,23,Tanner Cuff defensive rebound,1,1015.0,rebound,defensive,player,False
+6653524,1st Half,30,16:16,Seattle U,Hawaii,Hawaii,Team,"Team, rebound defensive",4-9,player_event,32,Team defensive rebound,1,976.0,rebound,defensive,team,False
+6653524,1st Half,32,15:59,Seattle U,Hawaii,Hawaii,Zack Davidson,"Zack Davidson, rebound defensive",4-10,player_event,35,Zack Davidson defensive rebound,1,959.0,rebound,defensive,player,False
+6653524,1st Half,52,14:50,Seattle U,Hawaii,Seattle U,Will Heimbrodt,"Will Heimbrodt, rebound defensive",6-11,player_event,53,Will Heimbrodt defensive rebound,1,890.0,rebound,defensive,player,False
+6653524,1st Half,56,14:37,Seattle U,Hawaii,Seattle U,Team,"Team, rebound defensive",6-11,player_event,58,Team defensive rebound,1,877.0,rebound,defensive,team,False
+6653524,1st Half,62,14:24,Seattle U,Hawaii,Seattle U,Ladji Coulibaly,"Ladji Coulibaly, rebound defensive",6-11,player_event,64,Ladji Coulibaly defensive rebound,1,864.0,rebound,defensive,player,False
+6653524,1st Half,71,13:47,Seattle U,Hawaii,Hawaii,Marcus Adams Jr.,"Marcus Adams Jr., rebound defensive",6-13,player_event,73,Marcus Adams Jr. defensive rebound,1,827.0,rebound,defensive,player,False
+6653524,1st Half,76,12:47,Seattle U,Hawaii,Hawaii,Marcus Adams Jr.,"Marcus Adams Jr., rebound defensive",8-13,player_event,79,Marcus Adams Jr. defensive rebound,1,767.0,rebound,defensive,player,False
+6653524,1st Half,96,10:58,Seattle U,Hawaii,Hawaii,Kellen Hampton,"Kellen Hampton, rebound defensive",8-20,player_event,98,Kellen Hampton defensive rebound,1,658.0,rebound,defensive,player,False
+6653524,1st Half,101,10:43,Seattle U,Hawaii,Seattle U,Will Heimbrodt,"Will Heimbrodt, rebound defensive",8-20,player_event,104,Will Heimbrodt defensive rebound,1,643.0,rebound,defensive,player,False
+6653524,1st Half,115,10:20,Seattle U,Hawaii,Hawaii,Team,"Team, rebound defensive",10-20,player_event,116,Team defensive rebound,1,620.0,rebound,defensive,team,False
+6653524,1st Half,117,10:01,Seattle U,Hawaii,Hawaii,Bol Dengdit,"Bol Dengdit, rebound defensive",10-21,player_event,119,Bol Dengdit defensive rebound,1,601.0,rebound,defensive,player,False
+6653524,1st Half,119,09:52,Seattle U,Hawaii,Seattle U,Will Heimbrodt,"Will Heimbrodt, rebound defensive",10-21,player_event,122,Will Heimbrodt defensive rebound,1,592.0,rebound,defensive,player,False
+6653524,1st Half,146,08:00,Seattle U,Hawaii,Hawaii,Tanner Cuff,"Tanner Cuff, rebound defensive",17-28,player_event,148,Tanner Cuff defensive rebound,1,480.0,rebound,defensive,player,False
+6653524,1st Half,175,05:40,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",25-36,player_event,177,Halvine Dzellat defensive rebound,1,340.0,rebound,defensive,player,False
+6653524,1st Half,178,05:05,Seattle U,Hawaii,Hawaii,Chance Trujillo,"Chance Trujillo, rebound defensive",27-36,player_event,181,Chance Trujillo defensive rebound,1,305.0,rebound,defensive,player,False
+6653524,1st Half,180,04:59,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",27-36,player_event,184,Halvine Dzellat defensive rebound,1,299.0,rebound,defensive,player,False
+6653524,1st Half,182,04:48,Seattle U,Hawaii,Hawaii,Team,"Team, rebound defensive",27-36,player_event,187,Team defensive rebound,1,288.0,rebound,defensive,team,False
+6653524,1st Half,190,04:33,Seattle U,Hawaii,Hawaii,Tanner Cuff,"Tanner Cuff, rebound defensive",27-38,player_event,195,Tanner Cuff defensive rebound,1,273.0,rebound,defensive,player,False
+6653524,1st Half,207,03:13,Seattle U,Hawaii,Hawaii,Marcus Adams Jr.,"Marcus Adams Jr., rebound defensive",30-42,player_event,211,Marcus Adams Jr. defensive rebound,1,193.0,rebound,defensive,player,False
+6653524,1st Half,222,01:55,Seattle U,Hawaii,Seattle U,Team,"Team, rebound defensive",35-47,player_event,227,Team defensive rebound,1,115.0,rebound,defensive,team,False
+6653524,1st Half,226,01:44,Seattle U,Hawaii,Hawaii,Team,"Team, rebound defensive",35-47,player_event,230,Team defensive rebound,1,104.0,rebound,defensive,team,False
+6653524,1st Half,235,00:49,Seattle U,Hawaii,Seattle U,Ray Adams,"Ray Adams, rebound defensive",37-47,player_event,240,Ray Adams defensive rebound,1,49.0,rebound,defensive,player,False
+6653524,1st Half,237,00:40,Seattle U,Hawaii,Hawaii,Marcus Adams Jr.,"Marcus Adams Jr., rebound defensive",37-47,player_event,243,Marcus Adams Jr. defensive rebound,1,40.0,rebound,defensive,player,False
+6653524,1st Half,239,00:13,Seattle U,Hawaii,Seattle U,Mason Williams,"Mason Williams, rebound defensive",37-47,player_event,246,Mason Williams defensive rebound,1,13.0,rebound,defensive,player,False
+6653524,2nd Half,11,19:27,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",39-47,player_event,12,Halvine Dzellat defensive rebound,2,1167.0,rebound,defensive,player,False
+6653524,2nd Half,13,19:06,Seattle U,Hawaii,Seattle U,Team,"Team, rebound defensive",39-47,player_event,15,Team defensive rebound,2,1146.0,rebound,defensive,team,False
+6653524,2nd Half,17,19:02,Seattle U,Hawaii,Hawaii,Tanner Cuff,"Tanner Cuff, rebound defensive",39-47,player_event,19,Tanner Cuff defensive rebound,2,1142.0,rebound,defensive,player,False
+6653524,2nd Half,23,18:23,Seattle U,Hawaii,Seattle U,Team,"Team, rebound defensive",39-50,player_event,24,Team defensive rebound,2,1103.0,rebound,defensive,team,False
+6653524,2nd Half,28,17:25,Seattle U,Hawaii,Hawaii,Jaden Matingou,"Jaden Matingou, rebound defensive",40-52,player_event,30,Jaden Matingou defensive rebound,2,1045.0,rebound,defensive,player,False
+6653524,2nd Half,53,15:04,Seattle U,Hawaii,Hawaii,Marcus Adams Jr.,"Marcus Adams Jr., rebound defensive",45-52,player_event,55,Marcus Adams Jr. defensive rebound,2,904.0,rebound,defensive,player,False
+6653524,2nd Half,57,14:41,Seattle U,Hawaii,Seattle U,Mason Williams,"Mason Williams, rebound defensive",45-54,player_event,60,Mason Williams defensive rebound,2,881.0,rebound,defensive,player,False
+6653524,2nd Half,59,14:33,Seattle U,Hawaii,Hawaii,Marcus Adams Jr.,"Marcus Adams Jr., rebound defensive",45-54,player_event,63,Marcus Adams Jr. defensive rebound,2,873.0,rebound,defensive,player,False
+6653524,2nd Half,71,13:27,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",45-56,player_event,75,Halvine Dzellat defensive rebound,2,807.0,rebound,defensive,player,False
+6653524,2nd Half,75,12:52,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",48-56,player_event,80,Halvine Dzellat defensive rebound,2,772.0,rebound,defensive,player,False
+6653524,2nd Half,77,12:40,Seattle U,Hawaii,Hawaii,Bol Dengdit,"Bol Dengdit, rebound defensive",48-56,player_event,83,Bol Dengdit defensive rebound,2,760.0,rebound,defensive,player,False
+6653524,2nd Half,79,12:17,Seattle U,Hawaii,Seattle U,Tyler Boston,"Tyler Boston, rebound defensive",48-56,player_event,86,Tyler Boston defensive rebound,2,737.0,rebound,defensive,player,False
+6653524,2nd Half,81,11:59,Seattle U,Hawaii,Seattle U,Team,"Team, rebound defensive",48-56,player_event,89,Team defensive rebound,2,719.0,rebound,defensive,team,False
+6653524,2nd Half,91,11:48,Seattle U,Hawaii,Hawaii,Jaden Matingou,"Jaden Matingou, rebound defensive",48-56,player_event,100,Jaden Matingou defensive rebound,2,708.0,rebound,defensive,player,False
+6653524,2nd Half,127,08:48,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",55-61,player_event,134,Halvine Dzellat defensive rebound,2,528.0,rebound,defensive,player,False
+6653524,2nd Half,136,07:56,Seattle U,Hawaii,Seattle U,Team,"Team, rebound defensive",57-61,player_event,143,Team defensive rebound,2,476.0,rebound,defensive,team,False
+6653524,2nd Half,139,07:39,Seattle U,Hawaii,Hawaii,Chance Trujillo,"Chance Trujillo, rebound defensive",57-61,player_event,147,Chance Trujillo defensive rebound,2,459.0,rebound,defensive,player,False
+6653524,2nd Half,143,07:06,Seattle U,Hawaii,Seattle U,Ray Adams,"Ray Adams, rebound defensive",57-63,player_event,151,Ray Adams defensive rebound,2,426.0,rebound,defensive,player,False
+6653524,2nd Half,146,06:44,Seattle U,Hawaii,Seattle U,Will Heimbrodt,"Will Heimbrodt, rebound defensive",59-63,player_event,155,Will Heimbrodt defensive rebound,2,404.0,rebound,defensive,player,False
+6653524,2nd Half,160,06:17,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",59-64,player_event,168,Halvine Dzellat defensive rebound,2,377.0,rebound,defensive,player,False
+6653524,2nd Half,168,05:34,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",61-64,player_event,176,Halvine Dzellat defensive rebound,2,334.0,rebound,defensive,player,False
+6653524,2nd Half,172,05:01,Seattle U,Hawaii,Hawaii,Tiger Cuff,"Tiger Cuff, rebound defensive",61-64,player_event,181,Tiger Cuff defensive rebound,2,301.0,rebound,defensive,player,False
+6653524,2nd Half,174,04:41,Seattle U,Hawaii,Seattle U,Halvine Dzellat,"Halvine Dzellat, rebound defensive",61-64,player_event,184,Halvine Dzellat defensive rebound,2,281.0,rebound,defensive,player,False
+6653524,2nd Half,187,03:49,Seattle U,Hawaii,Seattle U,Tyler Boston,"Tyler Boston, rebound defensive",63-64,player_event,198,Tyler Boston defensive rebound,2,229.0,rebound,defensive,player,False
+6653524,2nd Half,190,03:10,Seattle U,Hawaii,Seattle U,Maleek Arington,"Maleek Arington, rebound defensive",65-64,player_event,202,Maleek Arington defensive rebound,2,190.0,rebound,defensive,player,False
+6653524,2nd Half,210,01:06,Seattle U,Hawaii,Seattle U,Tyler Boston,"Tyler Boston, rebound defensive",73-71,player_event,218,Tyler Boston defensive rebound,2,66.0,rebound,defensive,player,False
+6653524,2nd Half,212,00:39,Seattle U,Hawaii,Hawaii,Team,"Team, rebound defensive",73-71,player_event,221,Team defensive rebound,2,39.0,rebound,defensive,team,False
+6653524,2nd Half,216,00:39,Seattle U,Hawaii,Hawaii,Team,"Team, rebound defensive",73-71,player_event,224,Team defensive rebound,2,39.0,rebound,defensive,team,False
+6653524,2nd Half,221,00:13,Seattle U,Hawaii,Seattle U,Team,"Team, rebound defensive",73-72,player_event,228,Team defensive rebound,2,13.0,rebound,defensive,team,False
+6653524,2nd Half,227,00:13,Seattle U,Hawaii,Hawaii,Zack Davidson,"Zack Davidson, rebound defensive",73-72,player_event,234,Zack Davidson defensive rebound,2,13.0,rebound,defensive,player,False

@@ -1,0 +1,121 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,shot_value,shot_result,shot_fastbreak,shot_second_chance,shot_from_turnover,shot_in_paint,shot_blocked
+6624363,1st Half,6,19:46:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt layup pointsinthepaint;  missed",0-0,player_event,1,1186.0,two_point_shot,2,missed,False,False,False,True,False
+6624363,1st Half,9,19:23:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 3pt jumpshot   made",3-0,player_event,1,1163.0,three_point_shot,3,made,False,False,False,False,False
+6624363,1st Half,10,19:01:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 2pt layup pointsinthepaint;  missed",3-0,player_event,1,1141.0,two_point_shot,2,missed,False,False,False,True,False
+6624363,1st Half,12,18:45:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, 3pt jumpshot   missed",3-0,player_event,1,1125.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,14,18:37:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt dunk pointsinthepaint;fastbreak;  made",3-2,player_event,1,1117.0,two_point_shot,2,made,True,False,False,True,False
+6624363,1st Half,18,18:20:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 3pt jumpshot   made",6-2,player_event,1,1100.0,three_point_shot,3,made,False,False,False,False,False
+6624363,1st Half,20,18:00:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt drivinglayup pointsinthepaint;  made",6-4,player_event,1,1080.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,26,17:30:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   missed",7-4,player_event,1,1050.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,32,17:04:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot pointsinthepaint;  made",9-4,player_event,1,1024.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,33,16:56:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, 2pt layup pointsinthepaint;  missed",9-4,player_event,1,1016.0,two_point_shot,2,missed,False,False,False,True,False
+6624363,1st Half,35,16:46:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 2pt drivinglayup pointsinthepaint;  made",11-4,player_event,1,1006.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,36,16:27:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 3pt jumpshot   missed",11-4,player_event,1,987.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,38,16:22:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot 2ndchance;  missed",11-4,player_event,1,982.0,three_point_shot,3,missed,False,True,False,False,False
+6624363,1st Half,41,15:41:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 2pt jumpshot fromturnover;  missed",11-4,player_event,1,941.0,two_point_shot,2,missed,False,False,True,False,False
+6624363,1st Half,51,15:26:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 2pt alleyoop fromturnover;pointsinthepaint;fastbreak;  made",11-6,player_event,1,926.0,two_point_shot,2,made,True,False,True,True,False
+6624363,1st Half,67,14:33:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot   missed",13-6,player_event,1,873.0,two_point_shot,2,missed,False,False,False,False,False
+6624363,1st Half,71,14:21:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, 2pt dunk pointsinthepaint;  made",15-6,player_event,1,861.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,73,13:59:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   missed",15-6,player_event,1,839.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,75,13:44:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt layup pointsinthepaint;blocked;  missed",15-6,player_event,1,824.0,two_point_shot,2,missed,False,False,False,True,True
+6624363,1st Half,82,13:29:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 2pt hookshot 2ndchance;  missed",15-6,player_event,1,809.0,two_point_shot,2,missed,False,True,False,False,False
+6624363,1st Half,84,13:10:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot   made",15-8,player_event,1,790.0,two_point_shot,2,made,False,False,False,False,False
+6624363,1st Half,85,12:40:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 3pt jumpshot   missed",15-8,player_event,1,760.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,95,12:20:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 3pt jumpshot   missed",15-8,player_event,1,740.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,97,12:15:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot 2ndchance;  made",15-11,player_event,1,735.0,three_point_shot,3,made,False,True,False,False,False
+6624363,1st Half,99,12:02:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot   missed",15-11,player_event,1,722.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,101,11:55:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot 2ndchance;  missed",15-11,player_event,1,715.0,two_point_shot,2,missed,False,True,False,False,False
+6624363,1st Half,103,11:37:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot   missed",15-11,player_event,1,697.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,105,11:32:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 2pt jumpshot 2ndchance;  missed",15-11,player_event,1,692.0,two_point_shot,2,missed,False,True,False,False,False
+6624363,1st Half,109,10:58:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, 2pt jumpshot fromturnover;  missed",15-11,player_event,1,658.0,two_point_shot,2,missed,False,False,True,False,False
+6624363,1st Half,128,10:21:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt layup fromturnover;pointsinthepaint;  missed",15-13,player_event,1,621.0,two_point_shot,2,missed,False,False,True,True,False
+6624363,1st Half,130,10:12:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot pointsinthepaint;  missed",15-13,player_event,1,612.0,two_point_shot,2,missed,False,False,False,True,False
+6624363,1st Half,132,10:02:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt drivinglayup pointsinthepaint;  made",15-15,player_event,1,602.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,134,09:25:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot pointsinthepaint;  missed",15-15,player_event,1,565.0,two_point_shot,2,missed,False,False,False,True,False
+6624363,1st Half,138,09:12:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   made",15-18,player_event,1,552.0,three_point_shot,3,made,False,False,False,False,False
+6624363,1st Half,154,08:53:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 2pt jumpshot pointsinthepaint;  made",16-20,player_event,1,533.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,164,08:23:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt hookshot fromturnover;  made",16-23,player_event,1,503.0,two_point_shot,2,made,False,False,True,False,False
+6624363,1st Half,177,07:39:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",16-25,player_event,1,459.0,two_point_shot,2,made,True,False,True,True,False
+6624363,1st Half,185,07:09:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot   missed",18-25,player_event,1,429.0,two_point_shot,2,missed,False,False,False,False,False
+6624363,1st Half,186,07:03:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",18-27,player_event,1,423.0,two_point_shot,2,made,False,True,False,True,False
+6624363,1st Half,188,06:36:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 3pt jumpshot   missed",18-27,player_event,1,396.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,190,06:17:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup pointsinthepaint;  made",18-29,player_event,1,377.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,191,05:52:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt layup pointsinthepaint;blocked;  missed",18-29,player_event,1,352.0,two_point_shot,2,missed,False,False,False,True,True
+6624363,1st Half,195,05:42:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup pointsinthepaint;  made",18-31,player_event,1,342.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,205,05:25:00,McNeese,UAB,UAB,Salim London,"Salim London, 2pt layup pointsinthepaint;  made",20-32,player_event,1,325.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,206,04:51:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   missed",20-32,player_event,1,291.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,208,04:35:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot   made",23-32,player_event,1,275.0,three_point_shot,3,made,False,False,False,False,False
+6624363,1st Half,210,04:15:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot pointsinthepaint;  missed",23-32,player_event,1,255.0,two_point_shot,2,missed,False,False,False,True,False
+6624363,1st Half,211,04:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 2pt dunk 2ndchance;pointsinthepaint;  made",23-34,player_event,1,252.0,two_point_shot,2,made,False,True,False,True,False
+6624363,1st Half,221,04:06:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot   missed",23-34,player_event,1,246.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,223,03:57:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 2pt layup pointsinthepaint;  made",23-36,player_event,1,237.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,224,03:42:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt jumpshot pointsinthepaint;blocked;  missed",23-36,player_event,1,222.0,two_point_shot,2,missed,False,False,False,True,True
+6624363,1st Half,228,03:38:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 2pt layup 2ndchance;pointsinthepaint;blocked;  missed",23-36,player_event,1,218.0,two_point_shot,2,missed,False,True,False,True,True
+6624363,1st Half,230,03:32:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 3pt jumpshot 2ndchance;  missed",23-36,player_event,1,212.0,three_point_shot,3,missed,False,True,False,False,False
+6624363,1st Half,242,03:05:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt layup fromturnover;pointsinthepaint;  made",23-40,player_event,1,185.0,two_point_shot,2,made,False,False,True,True,False
+6624363,1st Half,249,02:44:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   missed",25-40,player_event,1,164.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,1st Half,251,02:26:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt dunk pointsinthepaint;  made",27-40,player_event,1,146.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,254,02:11:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt dunk pointsinthepaint;  made",27-42,player_event,1,131.0,two_point_shot,2,made,False,False,False,True,False
+6624363,1st Half,258,01:57:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, 3pt jumpshot   made",30-42,player_event,1,117.0,three_point_shot,3,made,False,False,False,False,False
+6624363,1st Half,260,01:34:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, 2pt jumpshot pointsinthepaint;blocked;  missed",30-42,player_event,1,94.0,two_point_shot,2,missed,False,False,False,True,True
+6624363,1st Half,263,01:30:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot 2ndchance;  missed",30-42,player_event,1,90.0,three_point_shot,3,missed,False,True,False,False,False
+6624363,1st Half,265,01:21:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 3pt jumpshot   made",33-42,player_event,1,81.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,9,19:38:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, 2pt layup pointsinthepaint;  made",37-44,player_event,2,1178.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,12,19:12:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt layup fromturnover;pointsinthepaint;blocked;  missed",37-44,player_event,2,1152.0,two_point_shot,2,missed,False,False,True,True,True
+6624363,2nd Half,16,19:05:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup pointsinthepaint;fastbreak;  made",37-46,player_event,2,1145.0,two_point_shot,2,made,True,False,False,True,False
+6624363,2nd Half,22,18:36:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 2pt dunk pointsinthepaint;  made",39-48,player_event,2,1116.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,33,18:10:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 2pt jumpshot pointsinthepaint;  made",41-48,player_event,2,1090.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,36,17:48:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, 3pt jumpshot fromturnover;  missed",41-48,player_event,2,1068.0,three_point_shot,3,missed,False,False,True,False,False
+6624363,2nd Half,38,17:42:00,McNeese,UAB,UAB,Salim London,"Salim London, 3pt jumpshot 2ndchance;fromturnover;  missed",41-48,player_event,2,1062.0,three_point_shot,3,missed,False,True,True,False,False
+6624363,2nd Half,40,17:35:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 2pt dunk pointsinthepaint;fastbreak;  made",41-50,player_event,2,1055.0,two_point_shot,2,made,True,False,False,True,False
+6624363,2nd Half,46,17:17:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt jumpshot   missed",41-50,player_event,2,1037.0,two_point_shot,2,missed,False,False,False,False,False
+6624363,2nd Half,48,17:09:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, 2pt drivinglayup pointsinthepaint;fastbreak;  made",41-52,player_event,2,1029.0,two_point_shot,2,made,True,False,False,True,False
+6624363,2nd Half,49,16:53:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, 2pt hookshot pointsinthepaint;  made",43-52,player_event,2,1013.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,50,16:45:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup pointsinthepaint;blocked;  missed",43-52,player_event,2,1005.0,two_point_shot,2,missed,False,False,False,True,True
+6624363,2nd Half,59,16:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 3pt jumpshot   made",45-55,player_event,2,972.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,67,15:48:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, 2pt alleyoop fromturnover;pointsinthepaint;  made",45-57,player_event,2,948.0,two_point_shot,2,made,False,False,True,True,False
+6624363,2nd Half,69,15:31:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt jumpshot pointsinthepaint;  missed",45-57,player_event,2,931.0,two_point_shot,2,missed,False,False,False,True,False
+6624363,2nd Half,71,15:27:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot 2ndchance;pointsinthepaint;blocked;  missed",45-57,player_event,2,927.0,two_point_shot,2,missed,False,True,False,True,True
+6624363,2nd Half,80,14:55:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 3pt jumpshot   missed",47-57,player_event,2,895.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,2nd Half,91,14:13:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt jumpshot fromturnover;  made",50-57,player_event,2,853.0,two_point_shot,2,made,False,False,True,False,False
+6624363,2nd Half,93,14:00:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot   made",50-60,player_event,2,840.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,100,13:07:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 3pt jumpshot   made",52-63,player_event,2,787.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,102,12:52:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt jumpshot   missed",52-63,player_event,2,772.0,two_point_shot,2,missed,False,False,False,False,False
+6624363,2nd Half,104,12:44:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, 2pt jumpshot   missed",52-63,player_event,2,764.0,two_point_shot,2,missed,False,False,False,False,False
+6624363,2nd Half,116,12:10:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot fromturnover;  made",52-65,player_event,2,730.0,two_point_shot,2,made,False,False,True,False,False
+6624363,2nd Half,117,11:49:00,McNeese,UAB,UAB,Salim London,"Salim London, 3pt jumpshot   missed",52-65,player_event,2,709.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,2nd Half,125,11:28:00,McNeese,UAB,UAB,Salim London,"Salim London, 2pt jumpshot pointsinthepaint;  made",54-65,player_event,2,688.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,127,11:07:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   made",54-68,player_event,2,667.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,128,10:56:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt jumpshot   made",56-68,player_event,2,656.0,two_point_shot,2,made,False,False,False,False,False
+6624363,2nd Half,144,10:11:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 2pt layup pointsinthepaint;  made",58-68,player_event,2,611.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,154,09:41:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot 2ndchance;  made",58-72,player_event,2,581.0,three_point_shot,3,made,False,True,False,False,False
+6624363,2nd Half,161,09:22:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt jumpshot fromturnover;  made",58-74,player_event,2,562.0,two_point_shot,2,made,False,False,True,False,False
+6624363,2nd Half,162,08:58:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 2pt jumpshot blocked;  missed",58-74,player_event,2,538.0,two_point_shot,2,missed,False,False,False,False,True
+6624363,2nd Half,170,08:54:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 3pt jumpshot 2ndchance;  missed",58-74,player_event,2,534.0,three_point_shot,3,missed,False,True,False,False,False
+6624363,2nd Half,172,08:30:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   made",60-77,player_event,2,510.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,174,08:14:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt layup pointsinthepaint;  made",62-77,player_event,2,494.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,175,07:48:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   made",62-80,player_event,2,468.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,178,07:34:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot blocked;  missed",62-80,player_event,2,454.0,three_point_shot,3,missed,False,False,False,False,True
+6624363,2nd Half,187,07:12:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, 2pt jumpshot pointsinthepaint;  missed",62-82,player_event,2,432.0,two_point_shot,2,missed,False,False,False,True,False
+6624363,2nd Half,189,06:43:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, 3pt jumpshot   missed",62-82,player_event,2,403.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,2nd Half,191,06:38:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 3pt jumpshot 2ndchance;  missed",62-82,player_event,2,398.0,three_point_shot,3,missed,False,True,False,False,False
+6624363,2nd Half,193,06:34:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt layup 2ndchance;pointsinthepaint;  missed",62-82,player_event,2,394.0,two_point_shot,2,missed,False,True,False,True,False
+6624363,2nd Half,195,06:30:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",62-84,player_event,2,390.0,two_point_shot,2,made,False,True,False,True,False
+6624363,2nd Half,198,06:14:00,McNeese,UAB,UAB,Salim London,"Salim London, 3pt jumpshot   missed",62-84,player_event,2,374.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,2nd Half,208,05:47:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   made",62-87,player_event,2,347.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,210,05:34:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, 2pt jumpshot   missed",62-87,player_event,2,334.0,two_point_shot,2,missed,False,False,False,False,False
+6624363,2nd Half,212,05:08:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   missed",62-87,player_event,2,308.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,2nd Half,214,04:55:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, 2pt pullupjumpshot pointsinthepaint;  made",64-87,player_event,2,295.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,215,04:22:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, 3pt jumpshot   made",64-90,player_event,2,262.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,225,03:39:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, 3pt jumpshot   made",65-93,player_event,2,219.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,227,03:26:00,McNeese,UAB,UAB,Tim Holliday,"Tim Holliday, 3pt jumpshot   missed",65-93,player_event,2,206.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,2nd Half,250,02:37:00,McNeese,UAB,McNeese,JJ Rembert,"JJ Rembert, 3pt jumpshot   missed",67-93,player_event,2,157.0,three_point_shot,3,missed,False,False,False,False,False
+6624363,2nd Half,252,02:26:00,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, 2pt jumpshot 2ndchance;pointsinthepaint;  missed",67-93,player_event,2,146.0,two_point_shot,2,missed,False,True,False,True,False
+6624363,2nd Half,254,02:21:00,McNeese,UAB,McNeese,MJ Madison,"MJ Madison, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",67-95,player_event,2,141.0,two_point_shot,2,made,False,True,False,True,False
+6624363,2nd Half,260,01:55:00,McNeese,UAB,McNeese,JJ Rembert,"JJ Rembert, 2pt layup pointsinthepaint;  made",69-97,player_event,2,115.0,two_point_shot,2,made,False,False,False,True,False
+6624363,2nd Half,262,01:39:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, 3pt jumpshot   made",72-97,player_event,2,99.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,263,01:21:00,McNeese,UAB,McNeese,Nicholas Devall,"Nicholas Devall, 2pt jumpshot   missed",72-97,player_event,2,81.0,two_point_shot,2,missed,False,False,False,False,False
+6624363,2nd Half,267,01:04:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, 3pt jumpshot   made",75-97,player_event,2,64.0,three_point_shot,3,made,False,False,False,False,False
+6624363,2nd Half,270,00:36:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, 3pt jumpshot fromturnover;  made",78-97,player_event,2,36.0,three_point_shot,3,made,False,False,True,False,False
+6624363,2nd Half,272,00:03:70,McNeese,UAB,McNeese,MJ Madison,"MJ Madison, 3pt jumpshot   missed",78-97,player_event,2,3.7,three_point_shot,3,missed,False,False,False,False,False
+6624363,2nd Half,273,00:00:50,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",78-99,player_event,2,0.5,two_point_shot,2,made,False,True,False,True,False

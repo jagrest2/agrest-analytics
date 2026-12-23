@@ -1,0 +1,35 @@
+Reading ncaa_pbp_test\6654707_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+    team  points  est_possessions  off_eff  def_eff
+     FDU      45             75.2     59.8    158.7
+Illinois     120             75.6    158.7     59.8
+
+TEAM MINUTES VALIDATION
+    team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+     FDU        12000.0       11             12000            0.0          200.0       PASS
+Illinois        12000.0       13             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 1st Half 03:39:00 (17-54)
+Sustained analytically final: 1st Half 03:39:00 (17-54)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 1st Half 03:39:00 (17-54) — Andrej Stojakovic, 2pt layup 2ndchance;pointsinthepaint;  made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+    team  points est_possessions  off_eff  def_eff
+     FDU      17          31.425     54.1    166.5
+Illinois      54          32.425    166.5     54.1
+Game ID: 6654707
+Total records: 596
+Periods found: 2

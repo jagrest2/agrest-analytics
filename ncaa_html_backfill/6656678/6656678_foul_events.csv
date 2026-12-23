@@ -1,0 +1,47 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6656678,1st Half,6,19:42:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, foulon",0-0,player_event,1,1182.0,foul_drawn,
+6656678,1st Half,7,19:42:00,North American,Nicholls,Nicholls,Christian Winborne,"Christian Winborne, foul personal shooting;2freethrow;",0-0,player_event,1,1182.0,foul_committed,shooting
+6656678,1st Half,57,14:37:00,North American,Nicholls,Nicholls,AJ McPeters,"AJ McPeters, foulon",9-14,player_event,1,877.0,foul_drawn,
+6656678,1st Half,63,14:37:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, foul offensive",9-14,player_event,1,877.0,foul_committed,offensive
+6656678,1st Half,67,14:16:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, foulon",9-16,player_event,1,856.0,foul_drawn,
+6656678,1st Half,68,14:16:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, foul offensive",9-16,player_event,1,856.0,foul_committed,offensive
+6656678,1st Half,99,11:47:00,North American,Nicholls,North American,Jylon Nobles,"Jylon Nobles, foul personal shooting;1freethrow;",11-21,player_event,1,707.0,foul_committed,shooting
+6656678,1st Half,103,11:47:00,North American,Nicholls,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, foulon",11-21,player_event,1,707.0,foul_drawn,
+6656678,1st Half,108,11:29:00,North American,Nicholls,Nicholls,Hunter Carter,"Hunter Carter, foulon",13-22,player_event,1,689.0,foul_drawn,
+6656678,1st Half,109,11:29:00,North American,Nicholls,North American,Jylon Nobles,"Jylon Nobles, foul personal",13-22,player_event,1,689.0,foul_committed,personal
+6656678,1st Half,114,10:34:00,North American,Nicholls,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, foulon",15-24,player_event,1,634.0,foul_drawn,
+6656678,1st Half,115,10:34:00,North American,Nicholls,North American,Gabe James,"Gabe James, foul personal shooting;2freethrow;",15-24,player_event,1,634.0,foul_committed,shooting
+6656678,1st Half,121,10:25:00,North American,Nicholls,North American,Caleb Barajas,"Caleb Barajas, foul personal",15-25,player_event,1,625.0,foul_committed,personal
+6656678,1st Half,125,10:25:00,North American,Nicholls,Nicholls,Hunter Carter,"Hunter Carter, foulon",15-25,player_event,1,625.0,foul_drawn,
+6656678,1st Half,142,08:25:00,North American,Nicholls,Nicholls,Cameron Simpson,"Cameron Simpson, foul personal",20-36,player_event,1,505.0,foul_committed,personal
+6656678,1st Half,143,08:25:00,North American,Nicholls,North American,Caleb Barajas,"Caleb Barajas, foulon",20-36,player_event,1,505.0,foul_drawn,
+6656678,1st Half,153,07:54:00,North American,Nicholls,Nicholls,Jah-Mel Bruce,"Jah-Mel Bruce, foul personal",20-38,player_event,1,474.0,foul_committed,personal
+6656678,1st Half,154,07:54:00,North American,Nicholls,North American,Gabe James,"Gabe James, foulon",20-38,player_event,1,474.0,foul_drawn,
+6656678,1st Half,175,05:56:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, foul personal shooting;2freethrow;",26-41,player_event,1,356.0,foul_committed,shooting
+6656678,1st Half,176,05:56:00,North American,Nicholls,North American,Donovan Fears,"Donovan Fears, foulon",26-41,player_event,1,356.0,foul_drawn,
+6656678,1st Half,200,04:19:00,North American,Nicholls,Nicholls,Sheridan Sharp,"Sheridan Sharp, foulon",28-45,player_event,1,259.0,foul_drawn,
+6656678,1st Half,201,04:19:00,North American,Nicholls,North American,Donovan Fears,"Donovan Fears, foul personal shooting;1freethrow;",28-45,player_event,1,259.0,foul_committed,shooting
+6656678,2nd Half,44,16:40:00,North American,Nicholls,North American,Ehiosasu Ogbomo,"Ehiosasu Ogbomo, foulon",42-63,player_event,2,1000.0,foul_drawn,
+6656678,2nd Half,45,16:40:00,North American,Nicholls,Nicholls,Hunter Carter,"Hunter Carter, foul offensive",42-63,player_event,2,1000.0,foul_committed,offensive
+6656678,2nd Half,60,15:18:00,North American,Nicholls,North American,Caleb Barajas,"Caleb Barajas, foul personal shooting;2freethrow;",42-63,player_event,2,918.0,foul_committed,shooting
+6656678,2nd Half,64,15:18:00,North American,Nicholls,Nicholls,AJ Dent,"AJ Dent, foulon",42-63,player_event,2,918.0,foul_drawn,
+6656678,2nd Half,72,14:34:00,North American,Nicholls,North American,Caleb Barajas,"Caleb Barajas, foul personal shooting;2freethrow;",42-65,player_event,2,874.0,foul_committed,shooting
+6656678,2nd Half,77,14:34:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, foulon",42-65,player_event,2,874.0,foul_drawn,
+6656678,2nd Half,89,14:20:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, foul personal shooting;2freethrow;",42-65,player_event,2,860.0,foul_committed,shooting
+6656678,2nd Half,90,14:20:00,North American,Nicholls,Nicholls,Hunter Carter,"Hunter Carter, foulon",42-65,player_event,2,860.0,foul_drawn,
+6656678,2nd Half,95,13:59:00,North American,Nicholls,North American,Ehiosasu Ogbomo,"Ehiosasu Ogbomo, foul offensive",42-69,player_event,2,839.0,foul_committed,offensive
+6656678,2nd Half,96,13:59:00,North American,Nicholls,Nicholls,Christian Winborne,"Christian Winborne, foulon",42-69,player_event,2,839.0,foul_drawn,
+6656678,2nd Half,117,12:58:00,North American,Nicholls,Nicholls,Christian Winborne,"Christian Winborne, foul personal shooting;2freethrow;",44-71,player_event,2,778.0,foul_committed,shooting
+6656678,2nd Half,118,12:58:00,North American,Nicholls,North American,Des'Raymond McKey,"Des'Raymond McKey, foulon",44-71,player_event,2,778.0,foul_drawn,
+6656678,2nd Half,124,12:38:00,North American,Nicholls,Nicholls,Cameron Simpson,"Cameron Simpson, foulon",45-71,player_event,2,758.0,foul_drawn,
+6656678,2nd Half,125,12:38:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, foul personal",45-71,player_event,2,758.0,foul_committed,personal
+6656678,2nd Half,156,10:57:00,North American,Nicholls,North American,Antone McNair,"Antone McNair, foul personal shooting;2freethrow;",45-75,player_event,2,657.0,foul_committed,shooting
+6656678,2nd Half,157,10:57:00,North American,Nicholls,Nicholls,AJ McPeters,"AJ McPeters, foulon",45-75,player_event,2,657.0,foul_drawn,
+6656678,2nd Half,160,10:53:00,North American,Nicholls,Nicholls,Jah-Mel Bruce,"Jah-Mel Bruce, foul personal",45-77,player_event,2,653.0,foul_committed,personal
+6656678,2nd Half,161,10:53:00,North American,Nicholls,North American,James Parker,"James Parker, foulon",45-77,player_event,2,653.0,foul_drawn,
+6656678,2nd Half,173,09:45:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, foulon",47-82,player_event,2,585.0,foul_drawn,
+6656678,2nd Half,178,09:45:00,North American,Nicholls,Nicholls,AJ McPeters,"AJ McPeters, foul personal shooting;2freethrow;",47-82,player_event,2,585.0,foul_committed,shooting
+6656678,2nd Half,184,09:10:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, foulon",47-84,player_event,2,550.0,foul_drawn,
+6656678,2nd Half,188,09:10:00,North American,Nicholls,Nicholls,Cheikh Biteye,"Cheikh Biteye, foul personal",47-84,player_event,2,550.0,foul_committed,personal
+6656678,2nd Half,209,06:19:00,North American,Nicholls,Nicholls,Sheridan Sharp,"Sheridan Sharp, foulon",51-92,player_event,2,379.0,foul_drawn,
+6656678,2nd Half,218,06:19:00,North American,Nicholls,North American,James Parker,"James Parker, foul personal oneandone;",51-92,player_event,2,379.0,foul_committed,personal

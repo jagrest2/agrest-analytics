@@ -1,0 +1,204 @@
+
+[2026-11-30T15:45:44-06:00] Refresh started
+Added 60 new contests to ncaa_mbb_pbp_2027.parquet.
+Processing 1,625 MBB contests for 2027
+100/1,625 contests checked
+200/1,625 contests checked
+300/1,625 contests checked
+400/1,625 contests checked
+Contest 6634732 failed: operation 'truediv' not supported for dtype 'str' with dtype 'int64'
+500/1,625 contests checked
+Contest 6638547 failed: operation 'truediv' not supported for dtype 'str' with dtype 'int64'
+600/1,625 contests checked
+700/1,625 contests checked
+800/1,625 contests checked
+900/1,625 contests checked
+1,000/1,625 contests checked
+1,100/1,625 contests checked
+1,200/1,625 contests checked
+1,300/1,625 contests checked
+1,400/1,625 contests checked
+Contest 6661061 failed: operation 'truediv' not supported for dtype 'str' with dtype 'int64'
+1,500/1,625 contests checked
+Contest 6634733 failed: operation 'truediv' not supported for dtype 'str' with dtype 'int64'
+1,600/1,625 contests checked
+1,625/1,625 contests checked
+1,621 contests included, 4 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Some contests failed to parse. See C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\contest_status.csv.
+Included 1,287 D1 vs D1 contests. Excluded 334 contests.
+Full efficiency converged after 102 iterations.
+Competitive efficiency converged after 96 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+4,994 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-11-30T16:04:51-06:00] Refresh started
+SportsDataverse release is unchanged.
+Season ratings are up to date.
+Refresh finished.
+
+[2026-11-30T16:11:55-06:00] Refresh started
+SportsDataverse release is unchanged.
+Processing 1,625 MBB contests for 2027
+100/1,625 contests checked
+200/1,625 contests checked
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 3077, in <module>
+    raise SystemExit(run_sportsdataverse_season(args))
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 3032, in run_sportsdataverse_season
+    frames = process_game(args, int(contest_id), records=records)
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 2622, in process_game
+    minutes_results = build_player_minutes(
+        df,
+        player_box_score=player_box_score
+    )
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 2322, in build_player_minutes
+    player_minutes, lineup_errors, lineup_history = reconstruct_player_minutes(
+                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        df, usable_subs, starting_lineups
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 2144, in reconstruct_player_minutes
+    for row in group.itertuples():
+               ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\.venv-sdv\Lib\site-packages\pandas\core\frame.py", line 1462, in itertuples
+    itertuple = collections.namedtuple(  # type: ignore[misc]
+        name, fields, rename=True
+    )
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\collections\__init__.py", line 444, in namedtuple
+    __new__ = eval(code, namespace)
+  File "<string>", line 0, in <module>
+KeyboardInterrupt
+
+[2026-11-30T16:19:14-06:00] Refresh started
+Added 0 new contests to ncaa_mbb_pbp_2027.parquet.
+Processing 1,625 MBB contests for 2027
+100/1,625 contests checked
+200/1,625 contests checked
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 3077, in <module>
+    raise SystemExit(run_sportsdataverse_season(args))
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 3032, in run_sportsdataverse_season
+    frames = process_game(args, int(contest_id), records=records)
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 1568, in process_game
+    player_field_goals["fg_percentage"] = (
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\.venv-sdv\Lib\site-packages\pandas\core\frame.py", line 4659, in __setitem__
+    self._set_item(key, value)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\.venv-sdv\Lib\site-packages\pandas\core\frame.py", line 4895, in _set_item
+    value, refs = self._sanitize_column(value)
+                  ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\.venv-sdv\Lib\site-packages\pandas\core\frame.py", line 6400, in _sanitize_column
+    if is_dict_like(value):
+       ~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\.venv-sdv\Lib\site-packages\pandas\core\dtypes\inference.py", line 306, in is_dict_like
+    @set_module("pandas.api.types")
+    
+KeyboardInterrupt
+
+[2026-11-30T16:21:43-06:00] Refresh started
+Added 0 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,625 MBB contests for 2027
+100/1,625 contests checked
+200/1,625 contests checked
+300/1,625 contests checked
+400/1,625 contests checked
+Contest 6634732 failed: operation 'truediv' not supported for dtype 'str' with dtype 'int64'
+500/1,625 contests checked
+
+[2026-11-30T16:28:59-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,625 MBB contests for 2027
+100/1,625 contests checked
+200/1,625 contests checked
+300/1,625 contests checked
+400/1,625 contests checked
+Contest 6634732 failed: Contest 6634732 has no recognized field-goal or free-throw attempts in the SportsDataverse feed. Excluding it from the ratings.
+500/1,625 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2505: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  how="outer"
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2697: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  points_for = point_change[index]
+600/1,625 contests checked
+700/1,625 contests checked
+800/1,625 contests checked
+900/1,625 contests checked
+1,000/1,625 contests checked
+1,100/1,625 contests checked
+1,200/1,625 contests checked
+1,300/1,625 contests checked
+1,400/1,625 contests checked
+Contest 6661061 failed: Contest 6661061 has no recognized field-goal or free-throw attempts in the SportsDataverse feed. Excluding it from the ratings.
+1,500/1,625 contests checked
+Contest 6634733 failed: Contest 6634733 has no recognized field-goal or free-throw attempts in the SportsDataverse feed. Excluding it from the ratings.
+1,600/1,625 contests checked
+1,625/1,625 contests checked
+1,622 contests included, 3 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Some contests failed to parse. See C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\contest_status.csv.
+Compiling season stats and ratings...
+Included 1,288 D1 vs D1 contests. Excluded 334 contests.
+Full efficiency converged after 102 iterations.
+Competitive efficiency converged after 96 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,012 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-11-30T16:45:33-06:00] Refresh started
+Added 0 new contests to ncaa_mbb_pbp_2027.parquet.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,625 MBB contests for 2027
+100/1,625 contests checked
+200/1,625 contests checked
+300/1,625 contests checked
+400/1,625 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2739: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+500/1,625 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2739: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+600/1,625 contests checked
+700/1,625 contests checked
+800/1,625 contests checked
+900/1,625 contests checked
+1,000/1,625 contests checked
+1,100/1,625 contests checked
+1,200/1,625 contests checked
+1,300/1,625 contests checked
+1,400/1,625 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2739: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+1,500/1,625 contests checked
+C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py:2739: Pandas4Warning: 'int' is not supported as a fill value for str dtype. In a future version, calling fillna with an incompatible value will raise. Explicitly cast to a common dtype before filling.
+  - team_box_score["offensive_rebounds"].fillna(0)
+1,600/1,625 contests checked
+1,625/1,625 contests checked
+1,625 contests included, 0 failed. Results: C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027
+Compiling season stats and ratings...
+Included 1,291 D1 vs D1 contests. Excluded 334 contests.
+Full efficiency converged after 102 iterations.
+Competitive efficiency converged after 96 iterations.
+365 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\team_season_stats.csv
+5,045 rows written to C:\Users\Josh Agrest\Desktop\agrest_analytics\sportsdataverse_pbp\mbb\2027\player_season_stats.csv
+Refresh finished.
+
+[2026-11-30T16:57:41-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,625 MBB contests for 2027
+100/1,625 contests checked
+
+[2026-11-30T17:47:15-06:00] Refresh started
+Checking the SportsDataverse release...
+SportsDataverse release is unchanged.
+Checking contest checkpoints and parsing games as needed...
+Processing 1,625 MBB contests for 2027
+100/1,625 contests checked
+200/1,625 contests checked

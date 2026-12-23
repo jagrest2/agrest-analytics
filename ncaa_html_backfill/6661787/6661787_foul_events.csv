@@ -1,0 +1,63 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6661787,1st Half,18,18:25:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, foulon",3-2,player_event,1,1105.0,foul_drawn,
+6661787,1st Half,21,18:25:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, foul personal shooting;1freethrow;",3-2,player_event,1,1105.0,foul_committed,shooting
+6661787,1st Half,70,13:20:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, foulon",9-9,player_event,1,800.0,foul_drawn,
+6661787,1st Half,73,13:20:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, foul personal shooting;2freethrow;",9-9,player_event,1,800.0,foul_committed,shooting
+6661787,1st Half,98,11:31:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, foul personal",11-9,player_event,1,691.0,foul_committed,personal
+6661787,1st Half,99,11:31:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, foulon",11-9,player_event,1,691.0,foul_drawn,
+6661787,1st Half,111,10:17:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, foulon",11-14,player_event,1,617.0,foul_drawn,
+6661787,1st Half,115,10:17:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, foul personal shooting;2freethrow;",11-14,player_event,1,617.0,foul_committed,shooting
+6661787,1st Half,116,10:12:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, foul personal",13-14,player_event,1,612.0,foul_committed,personal
+6661787,1st Half,117,10:12:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, foulon",13-14,player_event,1,612.0,foul_drawn,
+6661787,1st Half,123,09:50:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, foulon",13-14,player_event,1,590.0,foul_drawn,
+6661787,1st Half,125,09:50:00,Reinhardt,Mercer,Reinhardt,Solo Mustafa-Reid,"Solo Mustafa-Reid, foul personal shooting;2freethrow;",13-14,player_event,1,590.0,foul_committed,shooting
+6661787,1st Half,129,09:10:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, foulon",13-16,player_event,1,550.0,foul_drawn,
+6661787,1st Half,134,09:10:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, foul personal",13-16,player_event,1,550.0,foul_committed,personal
+6661787,1st Half,136,08:51:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, foul personal shooting;2freethrow;",13-16,player_event,1,531.0,foul_committed,shooting
+6661787,1st Half,137,08:51:00,Reinhardt,Mercer,Reinhardt,Joseph Raines,"Joseph Raines, foulon",13-16,player_event,1,531.0,foul_drawn,
+6661787,1st Half,151,08:28:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, foulon",15-16,player_event,1,508.0,foul_drawn,
+6661787,1st Half,153,08:28:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, foul personal flagrant1;2freethrow;",15-16,player_event,1,508.0,foul_committed,flagrant
+6661787,1st Half,154,08:19:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, foul personal shooting;2freethrow;",15-18,player_event,1,499.0,foul_committed,shooting
+6661787,1st Half,158,08:19:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, foulon",15-18,player_event,1,499.0,foul_drawn,
+6661787,1st Half,163,07:33:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, foulon",17-20,player_event,1,453.0,foul_drawn,
+6661787,1st Half,165,07:33:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, foul personal shooting;2freethrow;",17-20,player_event,1,453.0,foul_committed,shooting
+6661787,1st Half,171,07:07:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, foul personal oneandone;",17-21,player_event,1,427.0,foul_committed,personal
+6661787,1st Half,174,07:07:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, foulon",17-21,player_event,1,427.0,foul_drawn,
+6661787,1st Half,201,05:10:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, foulon",17-25,player_event,1,310.0,foul_drawn,
+6661787,1st Half,203,05:10:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, foul personal shooting;2freethrow;",17-25,player_event,1,310.0,foul_committed,shooting
+6661787,1st Half,211,04:30:00,Reinhardt,Mercer,Reinhardt,Kaleb Morgan,"Kaleb Morgan, foul personal shooting;1freethrow;",17-29,player_event,1,270.0,foul_committed,shooting
+6661787,1st Half,212,04:30:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, foulon",17-29,player_event,1,270.0,foul_drawn,
+6661787,1st Half,251,01:16:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, foulon",19-36,player_event,1,76.0,foul_drawn,
+6661787,1st Half,252,01:16:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, foul personal",19-36,player_event,1,76.0,foul_committed,personal
+6661787,1st Half,259,00:33:60,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, foulon",21-36,player_event,1,33.6,foul_drawn,
+6661787,1st Half,262,00:33:60,Reinhardt,Mercer,Reinhardt,Blake Seitz,"Blake Seitz, foul personal shooting;2freethrow;",21-36,player_event,1,33.6,foul_committed,shooting
+6661787,2nd Half,29,17:57:00,Reinhardt,Mercer,Mercer,Quinton Perkins II,"Quinton Perkins II, foul personal",21-44,player_event,2,1077.0,foul_committed,personal
+6661787,2nd Half,30,17:57:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, foulon",21-44,player_event,2,1077.0,foul_drawn,
+6661787,2nd Half,34,17:02:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, foulon",25-46,player_event,2,1022.0,foul_drawn,
+6661787,2nd Half,35,17:02:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, foul personal",25-46,player_event,2,1022.0,foul_committed,personal
+6661787,2nd Half,57,15:06:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, foulon",29-48,player_event,2,906.0,foul_drawn,
+6661787,2nd Half,58,15:06:00,Reinhardt,Mercer,Reinhardt,Ben Abernathy,"Ben Abernathy, foul personal shooting;2freethrow;",29-48,player_event,2,906.0,foul_committed,shooting
+6661787,2nd Half,86,12:50:00,Reinhardt,Mercer,Mercer,Karon Boyd,"Karon Boyd, foulon",33-55,player_event,2,770.0,foul_drawn,
+6661787,2nd Half,88,12:50:00,Reinhardt,Mercer,Reinhardt,Charles Reisman,"Charles Reisman, foul personal",33-55,player_event,2,770.0,foul_committed,personal
+6661787,2nd Half,92,12:43:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, foul personal",33-55,player_event,2,763.0,foul_committed,personal
+6661787,2nd Half,94,12:43:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, foulon",33-55,player_event,2,763.0,foul_drawn,
+6661787,2nd Half,105,11:38:00,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, foul personal shooting;2freethrow;",33-59,player_event,2,698.0,foul_committed,shooting
+6661787,2nd Half,110,11:38:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, foulon",33-59,player_event,2,698.0,foul_drawn,
+6661787,2nd Half,136,08:42:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, foul personal",39-72,player_event,2,522.0,foul_committed,personal
+6661787,2nd Half,137,08:42:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, foulon",39-72,player_event,2,522.0,foul_drawn,
+6661787,2nd Half,182,05:10:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, foulon",44-76,player_event,2,310.0,foul_drawn,
+6661787,2nd Half,184,05:10:00,Reinhardt,Mercer,Mercer,Quinton Perkins II,"Quinton Perkins II, foul personal",44-76,player_event,2,310.0,foul_committed,personal
+6661787,2nd Half,191,04:24:00,Reinhardt,Mercer,Reinhardt,Kaleb Morgan,"Kaleb Morgan, foul personal shooting;2freethrow;",46-79,player_event,2,264.0,foul_committed,shooting
+6661787,2nd Half,194,04:24:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, foulon",46-79,player_event,2,264.0,foul_drawn,
+6661787,2nd Half,211,03:09:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, foul personal",46-83,player_event,2,189.0,foul_committed,personal
+6661787,2nd Half,214,03:09:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, foulon",46-83,player_event,2,189.0,foul_drawn,
+6661787,2nd Half,224,02:33:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, foul personal shooting;1freethrow;",50-83,player_event,2,153.0,foul_committed,shooting
+6661787,2nd Half,226,02:33:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, foulon",50-83,player_event,2,153.0,foul_drawn,
+6661787,2nd Half,237,01:42:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, foulon",51-87,player_event,2,102.0,foul_drawn,
+6661787,2nd Half,238,01:42:00,Reinhardt,Mercer,Reinhardt,AJ Shaw,"AJ Shaw, foul personal shooting;1freethrow;",51-87,player_event,2,102.0,foul_committed,shooting
+6661787,2nd Half,243,01:20:00,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, foul personal shooting;2freethrow;",51-88,player_event,2,80.0,foul_committed,shooting
+6661787,2nd Half,244,01:20:00,Reinhardt,Mercer,Reinhardt,Blake Seitz,"Blake Seitz, foulon",51-88,player_event,2,80.0,foul_drawn,
+6661787,2nd Half,257,00:55:80,Reinhardt,Mercer,Mercer,Harrison Lyttle,"Harrison Lyttle, foulon",51-88,player_event,2,55.8,foul_drawn,
+6661787,2nd Half,258,00:55:80,Reinhardt,Mercer,Reinhardt,Nikos Koveos,"Nikos Koveos, foul personal oneandone;",51-88,player_event,2,55.8,foul_committed,personal
+6661787,2nd Half,267,00:08:50,Reinhardt,Mercer,Mercer,Manos Koveos,"Manos Koveos, foul personal oneandone;",51-90,player_event,2,8.5,foul_committed,personal
+6661787,2nd Half,270,00:08:50,Reinhardt,Mercer,Reinhardt,Nikos Koveos,"Nikos Koveos, foulon",51-90,player_event,2,8.5,foul_drawn,

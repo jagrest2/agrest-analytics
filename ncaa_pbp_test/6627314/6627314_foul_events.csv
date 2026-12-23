@@ -1,0 +1,95 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6627314,1st Half,20,17:11:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foulon",7-7,player_event,1,1031.0,foul_drawn,
+6627314,1st Half,24,17:11:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, foul personal shooting;2freethrow;",7-7,player_event,1,1031.0,foul_committed,shooting
+6627314,1st Half,29,16:29:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, foulon",9-8,player_event,1,989.0,foul_drawn,
+6627314,1st Half,34,16:29:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, foul personal shooting;2freethrow;",9-8,player_event,1,989.0,foul_committed,shooting
+6627314,1st Half,44,16:01:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, foul offensive",11-8,player_event,1,961.0,foul_committed,offensive
+6627314,1st Half,45,16:01:00,Miami (FL),Florida,Florida,Urban Klavzar,"Urban Klavzar, foulon",11-8,player_event,1,961.0,foul_drawn,
+6627314,1st Half,47,15:51:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, foul personal shooting;2freethrow;",11-8,player_event,1,951.0,foul_committed,shooting
+6627314,1st Half,51,15:51:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, foulon",11-8,player_event,1,951.0,foul_drawn,
+6627314,1st Half,53,15:26:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, foul personal shooting;2freethrow;",11-10,player_event,1,926.0,foul_committed,shooting
+6627314,1st Half,55,15:26:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, foulon",11-10,player_event,1,926.0,foul_drawn,
+6627314,1st Half,66,15:02:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, foulon",12-10,player_event,1,902.0,foul_drawn,
+6627314,1st Half,67,15:02:00,Miami (FL),Florida,Miami (FL),Nick Dorn,"Nick Dorn, foul personal",12-10,player_event,1,902.0,foul_committed,personal
+6627314,1st Half,102,12:16:00,Miami (FL),Florida,Florida,Isaiah Brown,"Isaiah Brown, foul personal shooting;1freethrow;",17-15,player_event,1,736.0,foul_committed,shooting
+6627314,1st Half,107,12:16:00,Miami (FL),Florida,Miami (FL),Brent Bland,"Brent Bland, foulon",17-15,player_event,1,736.0,foul_drawn,
+6627314,1st Half,120,11:10:00,Miami (FL),Florida,Florida,Denzel Aberdeen,"Denzel Aberdeen, foulon",17-20,player_event,1,670.0,foul_drawn,
+6627314,1st Half,125,11:10:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, foul personal shooting;1freethrow;",17-20,player_event,1,670.0,foul_committed,shooting
+6627314,1st Half,149,09:28:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, foulon",19-26,player_event,1,568.0,foul_drawn,
+6627314,1st Half,152,09:28:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, foul personal shooting;2freethrow;",19-26,player_event,1,568.0,foul_committed,shooting
+6627314,1st Half,162,07:46:00,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, foulon",23-30,player_event,1,466.0,foul_drawn,
+6627314,1st Half,163,07:46:00,Miami (FL),Florida,Florida,Arturas Butajevas,"Arturas Butajevas, foul offensive",23-30,player_event,1,466.0,foul_committed,offensive
+6627314,1st Half,174,07:36:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, foulon",23-30,player_event,1,456.0,foul_drawn,
+6627314,1st Half,175,07:36:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, foul personal",23-30,player_event,1,456.0,foul_committed,personal
+6627314,1st Half,187,06:42:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foulon",25-33,player_event,1,402.0,foul_drawn,
+6627314,1st Half,188,06:42:00,Miami (FL),Florida,Miami (FL),Egor Ryzhov,"Egor Ryzhov, foul personal",25-33,player_event,1,402.0,foul_committed,personal
+6627314,1st Half,197,06:03:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foulon",25-33,player_event,1,363.0,foul_drawn,
+6627314,1st Half,199,06:03:00,Miami (FL),Florida,Miami (FL),Egor Ryzhov,"Egor Ryzhov, foul personal oneandone;",25-33,player_event,1,363.0,foul_committed,personal
+6627314,1st Half,203,05:43:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, foul personal oneandone;",25-35,player_event,1,343.0,foul_committed,personal
+6627314,1st Half,205,05:43:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, foulon",25-35,player_event,1,343.0,foul_drawn,
+6627314,1st Half,221,04:45:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, foul personal oneandone;",25-38,player_event,1,285.0,foul_committed,personal
+6627314,1st Half,222,04:45:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, foulon",25-38,player_event,1,285.0,foul_drawn,
+6627314,1st Half,240,03:01:00,Miami (FL),Florida,Florida,Domen Petrovic,"Domen Petrovic, foul personal oneandone;",30-41,player_event,1,181.0,foul_committed,personal
+6627314,1st Half,242,03:01:00,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, foulon",30-41,player_event,1,181.0,foul_drawn,
+6627314,1st Half,247,02:27:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, foulon",32-41,player_event,1,147.0,foul_drawn,
+6627314,1st Half,248,02:27:00,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, foul personal 2freethrow;",32-41,player_event,1,147.0,foul_committed,personal
+6627314,1st Half,260,01:27:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foulon",32-44,player_event,1,87.0,foul_drawn,
+6627314,1st Half,266,01:27:00,Miami (FL),Florida,Florida,Team,"Team, foul coachTechnical",32-44,player_event,1,87.0,foul_committed,technical
+6627314,1st Half,267,01:27:00,Miami (FL),Florida,Florida,Isaiah Brown,"Isaiah Brown, foul personal oneandone;",32-44,player_event,1,87.0,foul_committed,personal
+6627314,1st Half,268,01:27:00,Miami (FL),Florida,Miami (FL),Team,"Team, foul coachTechnical",32-44,player_event,1,87.0,foul_committed,technical
+6627314,1st Half,271,01:01:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, foul personal shooting;2freethrow;",34-44,player_event,1,61.0,foul_committed,shooting
+6627314,1st Half,275,01:01:00,Miami (FL),Florida,Florida,Isaiah Brown,"Isaiah Brown, foulon",34-44,player_event,1,61.0,foul_drawn,
+6627314,1st Half,277,00:40:00,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, foul personal 2freethrow;",36-46,player_event,1,40.0,foul_committed,personal
+6627314,1st Half,278,00:40:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, foulon",36-46,player_event,1,40.0,foul_drawn,
+6627314,2nd Half,15,18:52:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foul personal flagrant1;2freethrow;",38-46,player_event,2,1132.0,foul_committed,flagrant
+6627314,2nd Half,17,18:52:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foulon",38-46,player_event,2,1132.0,foul_drawn,
+6627314,2nd Half,25,18:08:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, foul personal shooting;2freethrow;",41-46,player_event,2,1088.0,foul_committed,shooting
+6627314,2nd Half,27,18:08:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, foulon",41-46,player_event,2,1088.0,foul_drawn,
+6627314,2nd Half,43,16:46:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, foul personal shooting;",46-53,player_event,2,1006.0,foul_committed,shooting
+6627314,2nd Half,44,16:46:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, foulon",46-53,player_event,2,1006.0,foul_drawn,
+6627314,2nd Half,53,15:52:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foul personal shooting;2freethrow;",46-53,player_event,2,952.0,foul_committed,shooting
+6627314,2nd Half,60,15:52:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foulon",46-53,player_event,2,952.0,foul_drawn,
+6627314,2nd Half,67,15:07:00,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, foulon",48-53,player_event,2,907.0,foul_drawn,
+6627314,2nd Half,70,15:07:00,Miami (FL),Florida,Florida,Urban Klavzar,"Urban Klavzar, foul personal shooting;2freethrow;",48-53,player_event,2,907.0,foul_committed,shooting
+6627314,2nd Half,78,13:40:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, foul offensive",51-56,player_event,2,820.0,foul_committed,offensive
+6627314,2nd Half,85,13:40:00,Miami (FL),Florida,Florida,Domen Petrovic,"Domen Petrovic, foulon",51-56,player_event,2,820.0,foul_drawn,
+6627314,2nd Half,96,12:46:00,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, foul personal shooting;2freethrow;",51-59,player_event,2,766.0,foul_committed,shooting
+6627314,2nd Half,99,12:46:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, foulon",51-59,player_event,2,766.0,foul_drawn,
+6627314,2nd Half,120,11:37:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, foulon",53-60,player_event,2,697.0,foul_drawn,
+6627314,2nd Half,122,11:37:00,Miami (FL),Florida,Miami (FL),Nick Dorn,"Nick Dorn, foul personal shooting;2freethrow;",53-60,player_event,2,697.0,foul_committed,shooting
+6627314,2nd Half,124,11:22:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, foulon",53-61,player_event,2,682.0,foul_drawn,
+6627314,2nd Half,125,11:22:00,Miami (FL),Florida,Florida,Domen Petrovic,"Domen Petrovic, foul personal",53-61,player_event,2,682.0,foul_committed,personal
+6627314,2nd Half,128,11:15:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foulon",53-61,player_event,2,675.0,foul_drawn,
+6627314,2nd Half,130,11:15:00,Miami (FL),Florida,Florida,Isaiah Brown,"Isaiah Brown, foul personal flagrant1;2freethrow;",53-61,player_event,2,675.0,foul_committed,flagrant
+6627314,2nd Half,132,11:07:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foulon",55-61,player_event,2,667.0,foul_drawn,
+6627314,2nd Half,133,11:07:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foul personal",55-61,player_event,2,667.0,foul_committed,personal
+6627314,2nd Half,169,08:54:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, foul personal shooting;2freethrow;",55-66,player_event,2,534.0,foul_committed,shooting
+6627314,2nd Half,171,08:54:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, foulon",55-66,player_event,2,534.0,foul_drawn,
+6627314,2nd Half,183,08:41:00,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, foul personal oneandone;",56-66,player_event,2,521.0,foul_committed,personal
+6627314,2nd Half,184,08:41:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foulon",56-66,player_event,2,521.0,foul_drawn,
+6627314,2nd Half,186,08:15:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, foulon",56-66,player_event,2,495.0,foul_drawn,
+6627314,2nd Half,187,08:15:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, foul personal oneandone;",56-66,player_event,2,495.0,foul_committed,personal
+6627314,2nd Half,197,07:38:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, foulon",58-66,player_event,2,458.0,foul_drawn,
+6627314,2nd Half,199,07:38:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foul personal oneandone;",58-66,player_event,2,458.0,foul_committed,personal
+6627314,2nd Half,205,07:08:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foul personal oneandone;",60-68,player_event,2,428.0,foul_committed,personal
+6627314,2nd Half,206,07:08:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foulon",60-68,player_event,2,428.0,foul_drawn,
+6627314,2nd Half,224,05:53:00,Miami (FL),Florida,Florida,Urban Klavzar,"Urban Klavzar, foulon",60-68,player_event,2,353.0,foul_drawn,
+6627314,2nd Half,227,05:53:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foul personal flagrant1;2freethrow;",60-68,player_event,2,353.0,foul_committed,flagrant
+6627314,2nd Half,228,05:39:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, foulon",60-69,player_event,2,339.0,foul_drawn,
+6627314,2nd Half,232,05:39:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foul offensive",60-69,player_event,2,339.0,foul_committed,offensive
+6627314,2nd Half,235,05:05:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foul personal shooting;2freethrow;",60-69,player_event,2,305.0,foul_committed,shooting
+6627314,2nd Half,243,05:05:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, foulon",60-69,player_event,2,305.0,foul_drawn,
+6627314,2nd Half,248,04:35:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, foulon",61-69,player_event,2,275.0,foul_drawn,
+6627314,2nd Half,250,04:35:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, foul personal shooting;2freethrow;",61-69,player_event,2,275.0,foul_committed,shooting
+6627314,2nd Half,278,03:01:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, foulon",62-71,player_event,2,181.0,foul_drawn,
+6627314,2nd Half,280,03:01:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, foul personal 2freethrow;",62-71,player_event,2,181.0,foul_committed,personal
+6627314,2nd Half,288,01:50:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, foul personal 2freethrow;",63-71,player_event,2,110.0,foul_committed,personal
+6627314,2nd Half,294,01:50:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foulon",63-71,player_event,2,110.0,foul_drawn,
+6627314,2nd Half,298,01:21:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, foulon",65-74,player_event,2,81.0,foul_drawn,
+6627314,2nd Half,303,01:21:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, foul personal shooting;1freethrow;",65-74,player_event,2,81.0,foul_committed,shooting
+6627314,2nd Half,306,01:21:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, foulon",63-72,player_event,2,81.0,foul_drawn,
+6627314,2nd Half,307,01:21:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, foul personal 2freethrow;",63-72,player_event,2,81.0,foul_committed,personal
+6627314,2nd Half,322,01:03:00,Miami (FL),Florida,Miami (FL),Brent Bland,"Brent Bland, foul personal 2freethrow;",65-74,player_event,2,63.0,foul_committed,personal
+6627314,2nd Half,327,01:03:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, foulon",65-74,player_event,2,63.0,foul_drawn,
+6627314,2nd Half,333,00:55:20,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, foul personal 2freethrow;",67-75,player_event,2,55.2,foul_committed,personal
+6627314,2nd Half,338,00:55:20,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, foulon",67-75,player_event,2,55.2,foul_drawn,

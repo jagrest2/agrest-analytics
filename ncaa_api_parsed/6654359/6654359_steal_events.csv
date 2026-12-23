@@ -1,0 +1,15 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654359,1st Half,3,19:49,Christendom,App State,Christendom,Charlie Evich,"Charlie Evich, steal",0-0,player_event,3,Ben Kopetzki turnover (lost ball) (Charlie Evich steals),1,1189.0,steal
+6654359,1st Half,9,18:44,Christendom,App State,App State,Eren Banks,"Eren Banks, steal",0-0,player_event,10,Luke Vander Woude turnover (lost ball) (Eren Banks steals),1,1124.0,steal
+6654359,1st Half,65,14:22,Christendom,App State,App State,Andrin Njock,"Andrin Njock, steal",6-16,player_event,66,Michael Vander Woude turnover (bad pass) (Andrin Njock steals),1,862.0,steal
+6654359,1st Half,73,13:56,Christendom,App State,Christendom,John Fowler,"John Fowler, steal",6-18,player_event,74,Jaylen Colon turnover (bad pass) (John Fowler steals),1,836.0,steal
+6654359,1st Half,201,05:25,Christendom,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, steal",11-31,player_event,208,Luke Vander Woude turnover (lost ball) (Da'Mori Lytch steals),1,325.0,steal
+6654359,1st Half,229,03:07,Christendom,App State,App State,Andrin Njock,"Andrin Njock, steal",11-40,player_event,239,Daniel Shultz turnover (lost ball) (Andrin Njock steals),1,187.0,steal
+6654359,1st Half,256,00:22,Christendom,App State,App State,Ted Neal,"Ted Neal, steal",15-49,player_event,265,John Fowler turnover (lost ball) (Ted Neal steals),1,22.0,steal
+6654359,2nd Half,20,18:23,Christendom,App State,App State,Mason Costello,"Mason Costello, steal",17-51,player_event,23,John Fowler turnover (bad pass) (Mason Costello steals),2,1103.0,steal
+6654359,2nd Half,39,17:04,Christendom,App State,App State,Mason Costello,"Mason Costello, steal",17-57,player_event,41,Charlie Evich turnover (lost ball) (Mason Costello steals),2,1024.0,steal
+6654359,2nd Half,66,14:59,Christendom,App State,App State,Jonathan Moss,"Jonathan Moss, steal",17-63,player_event,70,Luke Vander Woude turnover (lost ball) (Jonathan Moss steals),2,899.0,steal
+6654359,2nd Half,113,12:29,Christendom,App State,Christendom,Luke Vander Woude,"Luke Vander Woude, steal",17-75,player_event,116,Bryan Chretien turnover (lost ball) (Luke Vander Woude steals),2,749.0,steal
+6654359,2nd Half,172,07:47,Christendom,App State,App State,Corbin Allen,"Corbin Allen, steal",22-88,player_event,174,Charlie Evich turnover (lost ball) (Corbin Allen steals),2,467.0,steal
+6654359,2nd Half,225,04:24,Christendom,App State,Christendom,John Fowler,"John Fowler, steal",26-96,player_event,227,Grant Clayton turnover (bad pass) (John Fowler steals),2,264.0,steal
+6654359,2nd Half,262,00:30,Christendom,App State,App State,Grant Clayton,"Grant Clayton, steal",43-106,player_event,267,Andrew Hoffman turnover (bad pass) (Grant Clayton steals),2,30.0,steal

@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653526,1st Half,4,19:30,Portland St.,Seattle U,Portland St.,Emil Skytta,"Emil Skytta, turnover badpass",0-0,player_event,5,Emil Skytta turnover (bad pass),1,1170.0,turnover,player,bad_pass
+6653526,1st Half,84,12:49,Portland St.,Seattle U,Portland St.,Charles Chukwu,"Charles Chukwu, turnover lostball",10-12,player_event,93,Charles Chukwu turnover (lost ball),1,769.0,turnover,player,lost_ball
+6653526,1st Half,114,11:01,Portland St.,Seattle U,Seattle U,Halvine Dzellat,"Halvine Dzellat, turnover offensive",14-14,player_event,124,Halvine Dzellat turnover (offensive foul),1,661.0,turnover,player,offensive
+6653526,1st Half,142,09:48,Portland St.,Seattle U,Seattle U,Mason Williams,"Mason Williams, turnover lostball",16-16,player_event,151,Mason Williams turnover (lost ball),1,588.0,turnover,player,lost_ball
+6653526,1st Half,166,08:11,Portland St.,Seattle U,Portland St.,Jaquay Randolph,"Jaquay Randolph, turnover badpass",16-18,player_event,175,Jaquay Randolph turnover (bad pass),1,491.0,turnover,player,bad_pass
+6653526,1st Half,180,07:30,Portland St.,Seattle U,Portland St.,Charles Chukwu,"Charles Chukwu, turnover traveling",16-18,player_event,189,Charles Chukwu turnover (traveling),1,450.0,turnover,player,travel
+6653526,1st Half,227,04:02,Portland St.,Seattle U,Portland St.,Yaroslav Nikonov,"Yaroslav Nikonov, turnover offensive",22-24,player_event,237,Yaroslav Nikonov turnover (offensive foul),1,242.0,turnover,player,offensive
+6653526,1st Half,237,03:35,Portland St.,Seattle U,Portland St.,Dennis Johnson III,"Dennis Johnson III, turnover lostball",22-24,player_event,246,Dennis Johnson III turnover (lost ball),1,215.0,turnover,player,lost_ball
+6653526,1st Half,265,01:15,Portland St.,Seattle U,Portland St.,Charles Chukwu,"Charles Chukwu, turnover lostball",27-27,player_event,278,Charles Chukwu turnover (lost ball),1,75.0,turnover,player,lost_ball
+6653526,1st Half,267,01:05,Portland St.,Seattle U,Seattle U,Tyler Boston,"Tyler Boston, turnover badpass",27-27,player_event,280,Tyler Boston turnover (bad pass),1,65.0,turnover,player,bad_pass
+6653526,1st Half,275,00:36,Portland St.,Seattle U,Seattle U,Junseok Yeo,"Junseok Yeo, turnover lostball",28-27,player_event,287,Junseok Yeo turnover (lost ball),1,36.0,turnover,player,lost_ball
+6653526,2nd Half,18,18:51,Portland St.,Seattle U,Seattle U,Mason Williams,"Mason Williams, turnover badpass",28-30,player_event,18,Mason Williams turnover (bad pass),2,1131.0,turnover,player,bad_pass
+6653526,2nd Half,20,18:17,Portland St.,Seattle U,Seattle U,Halvine Dzellat,"Halvine Dzellat, turnover lostball",31-30,player_event,20,Halvine Dzellat turnover (lost ball),2,1097.0,turnover,player,lost_ball
+6653526,2nd Half,58,14:27,Portland St.,Seattle U,Seattle U,Ray Adams,"Ray Adams, turnover offensive",35-36,player_event,59,Ray Adams turnover (offensive foul),2,867.0,turnover,player,offensive
+6653526,2nd Half,93,12:07,Portland St.,Seattle U,Portland St.,Trevor Frank,"Trevor Frank, turnover badpass",44-43,player_event,90,Trevor Frank turnover (bad pass),2,727.0,turnover,player,bad_pass
+6653526,2nd Half,105,11:17,Portland St.,Seattle U,Portland St.,KC Ibekwe,"KC Ibekwe, turnover traveling",44-47,player_event,102,KC Ibekwe turnover (traveling),2,677.0,turnover,player,travel
+6653526,2nd Half,142,08:58,Portland St.,Seattle U,Portland St.,Emil Skytta,"Emil Skytta, turnover offensive",46-59,player_event,136,Emil Skytta turnover (offensive foul),2,538.0,turnover,player,offensive
+6653526,2nd Half,157,08:19,Portland St.,Seattle U,Seattle U,Will Heimbrodt,"Will Heimbrodt, turnover lostball",49-61,player_event,150,Will Heimbrodt turnover (lost ball),2,499.0,turnover,player,lost_ball
+6653526,2nd Half,181,06:32,Portland St.,Seattle U,Seattle U,Mason Williams,"Mason Williams, turnover lostball",49-67,player_event,175,Mason Williams turnover (lost ball),2,392.0,turnover,player,lost_ball
+6653526,2nd Half,182,05:59,Portland St.,Seattle U,Portland St.,Vikings,"Vikings, turnover shot clock violation",49-67,player_event,176,Vikings turnover (shot clock violation),2,359.0,turnover,player,other
+6653526,2nd Half,184,05:32,Portland St.,Seattle U,Seattle U,Halvine Dzellat,"Halvine Dzellat, turnover traveling",49-67,player_event,178,Halvine Dzellat turnover (traveling),2,332.0,turnover,player,travel
+6653526,2nd Half,195,04:49,Portland St.,Seattle U,Portland St.,Yaroslav Nikonov,"Yaroslav Nikonov, turnover lostball",50-69,player_event,188,Yaroslav Nikonov turnover (lost ball),2,289.0,turnover,player,lost_ball
+6653526,2nd Half,197,04:31,Portland St.,Seattle U,Seattle U,Halvine Dzellat,"Halvine Dzellat, turnover lostball",50-69,player_event,190,Halvine Dzellat turnover (lost ball),2,271.0,turnover,player,lost_ball
+6653526,2nd Half,233,01:15,Portland St.,Seattle U,Portland St.,Gantas Krizanauskas,"Gantas Krizanauskas, turnover lostball",56-78,player_event,226,Gantas Krizanauskas turnover (lost ball),2,75.0,turnover,player,lost_ball
+6653526,2nd Half,254,00:37,Portland St.,Seattle U,Seattle U,Amare Larane,"Amare Larane, turnover traveling",58-79,player_event,246,Amare Larane turnover (traveling),2,37.0,turnover,player,travel

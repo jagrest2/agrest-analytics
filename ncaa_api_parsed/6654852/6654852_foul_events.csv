@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654852,1st Half,37,16:21,Siena,Bryant,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foul shooting",7-4,player_event,44,Tim Ibukunoluwa shooting foul (Duane Thompson draws the foul),1,981.0,foul_committed,shooting
+6654852,1st Half,38,16:21,Siena,Bryant,Bryant,Duane Thompson,"Duane Thompson, foulon",7-4,player_event,44,Tim Ibukunoluwa shooting foul (Duane Thompson draws the foul),1,981.0,foul_drawn,
+6654852,1st Half,54,14:08,Siena,Bryant,Siena,Brendan Coyle,"Brendan Coyle, foul shooting",12-11,player_event,62,Brendan Coyle shooting foul (Keegan Harvey draws the foul),1,848.0,foul_committed,shooting
+6654852,1st Half,55,14:08,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",12-11,player_event,62,Brendan Coyle shooting foul (Keegan Harvey draws the foul),1,848.0,foul_drawn,
+6654852,1st Half,74,12:56,Siena,Bryant,Bryant,Duane Thompson,"Duane Thompson, foul shooting",17-12,player_event,83,Duane Thompson shooting foul (Trent Egbiremolen draws the foul),1,776.0,foul_committed,shooting
+6654852,1st Half,75,12:56,Siena,Bryant,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",17-12,player_event,83,Duane Thompson shooting foul (Trent Egbiremolen draws the foul),1,776.0,foul_drawn,
+6654852,1st Half,84,12:34,Siena,Bryant,Bryant,Andre Pasha,"Andre Pasha, foul shooting",19-12,player_event,93,Andre Pasha shooting foul (Tim Ibukunoluwa draws the foul),1,754.0,foul_committed,shooting
+6654852,1st Half,85,12:34,Siena,Bryant,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",19-12,player_event,93,Andre Pasha shooting foul (Tim Ibukunoluwa draws the foul),1,754.0,foul_drawn,
+6654852,1st Half,96,11:55,Siena,Bryant,Siena,Pace Prosser,"Pace Prosser, foul personal",21-14,player_event,106,Pace Prosser personal foul (Roi Behar draws the foul),1,715.0,foul_committed,personal
+6654852,1st Half,97,11:55,Siena,Bryant,Bryant,Roi Behar,"Roi Behar, foulon",21-14,player_event,106,Pace Prosser personal foul (Roi Behar draws the foul),1,715.0,foul_drawn,
+6654852,1st Half,114,11:20,Siena,Bryant,Siena,Tan Yildizoglu,"Tan Yildizoglu, foul personal",21-17,player_event,126,Tan Yildizoglu personal foul (Keegan Harvey draws the foul),1,680.0,foul_committed,personal
+6654852,1st Half,115,11:20,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",21-17,player_event,126,Tan Yildizoglu personal foul (Keegan Harvey draws the foul),1,680.0,foul_drawn,
+6654852,1st Half,130,10:11,Siena,Bryant,Siena,Brendan Coyle,"Brendan Coyle, foul personal",26-20,player_event,143,Brendan Coyle personal foul (Keegan Harvey draws the foul),1,611.0,foul_committed,personal
+6654852,1st Half,131,10:11,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",26-20,player_event,143,Brendan Coyle personal foul (Keegan Harvey draws the foul),1,611.0,foul_drawn,
+6654852,1st Half,139,09:20,Siena,Bryant,Bryant,Roi Behar,"Roi Behar, foul personal",26-20,player_event,153,Roi Behar personal foul (Tan Yildizoglu draws the foul),1,560.0,foul_committed,personal
+6654852,1st Half,140,09:20,Siena,Bryant,Siena,Tan Yildizoglu,"Tan Yildizoglu, foulon",26-20,player_event,153,Roi Behar personal foul (Tan Yildizoglu draws the foul),1,560.0,foul_drawn,
+6654852,1st Half,146,08:50,Siena,Bryant,Bryant,Onyx Nnani,"Onyx Nnani, foul shooting",26-20,player_event,160,Onyx Nnani shooting foul (Tan Yildizoglu draws the foul),1,530.0,foul_committed,shooting
+6654852,1st Half,147,08:50,Siena,Bryant,Siena,Tan Yildizoglu,"Tan Yildizoglu, foulon",26-20,player_event,160,Onyx Nnani shooting foul (Tan Yildizoglu draws the foul),1,530.0,foul_drawn,
+6654852,1st Half,154,08:01,Siena,Bryant,Siena,Tan Yildizoglu,"Tan Yildizoglu, foul personal",28-20,player_event,168,Tan Yildizoglu personal foul (Keegan Harvey draws the foul),1,481.0,foul_committed,personal
+6654852,1st Half,155,08:01,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",28-20,player_event,168,Tan Yildizoglu personal foul (Keegan Harvey draws the foul),1,481.0,foul_drawn,
+6654852,1st Half,158,07:42,Siena,Bryant,Siena,Reid Ducharme,"Reid Ducharme, foul shooting",28-20,player_event,171,Reid Ducharme shooting foul (Duane Thompson draws the foul),1,462.0,foul_committed,shooting
+6654852,1st Half,159,07:42,Siena,Bryant,Bryant,Duane Thompson,"Duane Thompson, foulon",28-20,player_event,171,Reid Ducharme shooting foul (Duane Thompson draws the foul),1,462.0,foul_drawn,
+6654852,1st Half,184,05:29,Siena,Bryant,Bryant,Duane Thompson,"Duane Thompson, foul personal",30-24,player_event,202,Duane Thompson personal foul (Trent Egbiremolen draws the foul),1,329.0,foul_committed,personal
+6654852,1st Half,185,05:29,Siena,Bryant,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",30-24,player_event,202,Duane Thompson personal foul (Trent Egbiremolen draws the foul),1,329.0,foul_drawn,
+6654852,1st Half,199,03:53,Siena,Bryant,Bryant,Elijah Hayeems,"Elijah Hayeems, foul shooting",37-30,player_event,219,Elijah Hayeems shooting foul (Pace Prosser draws the foul),1,233.0,foul_committed,shooting
+6654852,1st Half,200,03:53,Siena,Bryant,Siena,Pace Prosser,"Pace Prosser, foulon",37-30,player_event,219,Elijah Hayeems shooting foul (Pace Prosser draws the foul),1,233.0,foul_drawn,
+6654852,2nd Half,7,19:51,Siena,Bryant,Bryant,Elijah Hayeems,"Elijah Hayeems, foul shooting",41-37,player_event,7,Elijah Hayeems shooting foul (Pace Prosser draws the foul),2,1191.0,foul_committed,shooting
+6654852,2nd Half,8,19:51,Siena,Bryant,Siena,Pace Prosser,"Pace Prosser, foulon",41-37,player_event,7,Elijah Hayeems shooting foul (Pace Prosser draws the foul),2,1191.0,foul_drawn,
+6654852,2nd Half,12,19:25,Siena,Bryant,Siena,Reid Ducharme,"Reid Ducharme, foul shooting",43-39,player_event,11,Reid Ducharme shooting foul (Onyx Nnani draws the foul),2,1165.0,foul_committed,shooting
+6654852,2nd Half,13,19:25,Siena,Bryant,Bryant,Onyx Nnani,"Onyx Nnani, foulon",43-39,player_event,11,Reid Ducharme shooting foul (Onyx Nnani draws the foul),2,1165.0,foul_drawn,
+6654852,2nd Half,24,18:03,Siena,Bryant,Bryant,Onyx Nnani,"Onyx Nnani, foul shooting",45-42,player_event,24,Onyx Nnani shooting foul (Reid Ducharme draws the foul),2,1083.0,foul_committed,shooting
+6654852,2nd Half,25,18:03,Siena,Bryant,Siena,Reid Ducharme,"Reid Ducharme, foulon",45-42,player_event,24,Onyx Nnani shooting foul (Reid Ducharme draws the foul),2,1083.0,foul_drawn,
+6654852,2nd Half,28,17:35,Siena,Bryant,Siena,Reid Ducharme,"Reid Ducharme, foul personal",45-42,player_event,27,Reid Ducharme personal foul (Keegan Harvey draws the foul),2,1055.0,foul_committed,personal
+6654852,2nd Half,29,17:35,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",45-42,player_event,27,Reid Ducharme personal foul (Keegan Harvey draws the foul),2,1055.0,foul_drawn,
+6654852,2nd Half,43,16:31,Siena,Bryant,Bryant,Elijah Hayeems,"Elijah Hayeems, foul shooting",45-44,player_event,44,Elijah Hayeems shooting foul (Trent Egbiremolen draws the foul),2,991.0,foul_committed,shooting
+6654852,2nd Half,44,16:31,Siena,Bryant,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",45-44,player_event,44,Elijah Hayeems shooting foul (Trent Egbiremolen draws the foul),2,991.0,foul_drawn,
+6654852,2nd Half,61,14:23,Siena,Bryant,Bryant,Andre Pasha,"Andre Pasha, foul shooting",47-44,player_event,65,Andre Pasha shooting foul (Trent Egbiremolen draws the foul),2,863.0,foul_committed,shooting
+6654852,2nd Half,62,14:23,Siena,Bryant,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",47-44,player_event,65,Andre Pasha shooting foul (Trent Egbiremolen draws the foul),2,863.0,foul_drawn,
+6654852,2nd Half,70,13:44,Siena,Bryant,Bryant,Andre Pasha,"Andre Pasha, foul personal",49-44,player_event,74,Andre Pasha personal foul (Tan Yildizoglu draws the foul),2,824.0,foul_committed,personal
+6654852,2nd Half,71,13:44,Siena,Bryant,Siena,Tan Yildizoglu,"Tan Yildizoglu, foulon",49-44,player_event,74,Andre Pasha personal foul (Tan Yildizoglu draws the foul),2,824.0,foul_drawn,
+6654852,2nd Half,89,12:25,Siena,Bryant,Bryant,Connor Lyons,"Connor Lyons, foul personal",49-50,player_event,94,Connor Lyons personal foul (Brendan Coyle draws the foul),2,745.0,foul_committed,personal
+6654852,2nd Half,90,12:25,Siena,Bryant,Siena,Brendan Coyle,"Brendan Coyle, foulon",49-50,player_event,94,Connor Lyons personal foul (Brendan Coyle draws the foul),2,745.0,foul_drawn,
+6654852,2nd Half,105,10:53,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foul shooting",51-53,player_event,113,Keegan Harvey shooting foul (Tim Ibukunoluwa draws the foul),2,653.0,foul_committed,shooting
+6654852,2nd Half,106,10:53,Siena,Bryant,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",51-53,player_event,113,Keegan Harvey shooting foul (Tim Ibukunoluwa draws the foul),2,653.0,foul_drawn,
+6654852,2nd Half,108,10:37,Siena,Bryant,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foul personal",53-53,player_event,115,Tim Ibukunoluwa personal foul (Keegan Harvey draws the foul),2,637.0,foul_committed,personal
+6654852,2nd Half,109,10:37,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",53-53,player_event,115,Tim Ibukunoluwa personal foul (Keegan Harvey draws the foul),2,637.0,foul_drawn,
+6654852,2nd Half,120,09:52,Siena,Bryant,Bryant,Duane Thompson,"Duane Thompson, foul shooting",53-53,player_event,127,"Duane Thompson shooting foul (Parrish Edmond, Jr. draws the foul)",2,592.0,foul_committed,shooting
+6654852,2nd Half,121,09:52,Siena,Bryant,Siena,"Parrish Edmond, Jr.","Parrish Edmond, Jr., foulon",53-53,player_event,127,"Duane Thompson shooting foul (Parrish Edmond, Jr. draws the foul)",2,592.0,foul_drawn,
+6654852,2nd Half,131,09:20,Siena,Bryant,Siena,"Parrish Edmond, Jr.","Parrish Edmond, Jr., foul personal",53-55,player_event,138,"Parrish Edmond, Jr. personal foul (Keegan Harvey draws the foul)",2,560.0,foul_committed,personal
+6654852,2nd Half,132,09:20,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",53-55,player_event,138,"Parrish Edmond, Jr. personal foul (Keegan Harvey draws the foul)",2,560.0,foul_drawn,
+6654852,2nd Half,150,07:30,Siena,Bryant,Siena,Trent Egbiremolen,"Trent Egbiremolen, foul shooting",55-58,player_event,158,Trent Egbiremolen shooting foul (Roi Behar draws the foul),2,450.0,foul_committed,shooting
+6654852,2nd Half,151,07:30,Siena,Bryant,Bryant,Roi Behar,"Roi Behar, foulon",55-58,player_event,158,Trent Egbiremolen shooting foul (Roi Behar draws the foul),2,450.0,foul_drawn,
+6654852,2nd Half,160,06:34,Siena,Bryant,Bryant,Ty Tabales,"Ty Tabales, foul personal",55-60,player_event,169,Ty Tabales personal foul (Trent Egbiremolen draws the foul),2,394.0,foul_committed,personal
+6654852,2nd Half,161,06:34,Siena,Bryant,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",55-60,player_event,169,Ty Tabales personal foul (Trent Egbiremolen draws the foul),2,394.0,foul_drawn,
+6654852,2nd Half,162,06:31,Siena,Bryant,Siena,Reid Ducharme,"Reid Ducharme, foul personal",57-60,player_event,170,Reid Ducharme personal foul (Ty Tabales draws the foul),2,391.0,foul_committed,personal
+6654852,2nd Half,163,06:31,Siena,Bryant,Bryant,Ty Tabales,"Ty Tabales, foulon",57-60,player_event,170,Reid Ducharme personal foul (Ty Tabales draws the foul),2,391.0,foul_drawn,
+6654852,2nd Half,175,05:40,Siena,Bryant,Bryant,Roi Behar,"Roi Behar, foul personal",57-60,player_event,185,Roi Behar personal foul (Tim Ibukunoluwa draws the foul),2,340.0,foul_committed,personal
+6654852,2nd Half,176,05:40,Siena,Bryant,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",57-60,player_event,185,Roi Behar personal foul (Tim Ibukunoluwa draws the foul),2,340.0,foul_drawn,
+6654852,2nd Half,183,05:24,Siena,Bryant,Siena,Brendan Coyle,"Brendan Coyle, foul shooting",58-62,player_event,192,Brendan Coyle shooting foul (Keegan Harvey draws the foul),2,324.0,foul_committed,shooting
+6654852,2nd Half,184,05:24,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",58-62,player_event,192,Brendan Coyle shooting foul (Keegan Harvey draws the foul),2,324.0,foul_drawn,
+6654852,2nd Half,189,04:55,Siena,Bryant,Siena,Trent Egbiremolen,"Trent Egbiremolen, foul personal",61-63,player_event,197,Trent Egbiremolen personal foul (Keegan Harvey draws the foul),2,295.0,foul_committed,personal
+6654852,2nd Half,190,04:55,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foulon",61-63,player_event,197,Trent Egbiremolen personal foul (Keegan Harvey draws the foul),2,295.0,foul_drawn,
+6654852,2nd Half,202,03:57,Siena,Bryant,Siena,Reid Ducharme,"Reid Ducharme, foul personal",63-67,player_event,212,Reid Ducharme personal foul (Ty Tabales draws the foul),2,237.0,foul_committed,personal
+6654852,2nd Half,203,03:57,Siena,Bryant,Bryant,Ty Tabales,"Ty Tabales, foulon",63-67,player_event,212,Reid Ducharme personal foul (Ty Tabales draws the foul),2,237.0,foul_drawn,
+6654852,2nd Half,216,02:28,Siena,Bryant,Bryant,Keegan Harvey,"Keegan Harvey, foul shooting",65-69,player_event,228,"Keegan Harvey shooting foul (Parrish Edmond, Jr. draws the foul)",2,148.0,foul_committed,shooting
+6654852,2nd Half,217,02:28,Siena,Bryant,Siena,"Parrish Edmond, Jr.","Parrish Edmond, Jr., foulon",65-69,player_event,228,"Keegan Harvey shooting foul (Parrish Edmond, Jr. draws the foul)",2,148.0,foul_drawn,
+6654852,2nd Half,230,01:45,Siena,Bryant,Bryant,Ty Tabales,"Ty Tabales, foul personal",65-74,player_event,241,Ty Tabales personal foul (Pace Prosser draws the foul),2,105.0,foul_committed,personal
+6654852,2nd Half,231,01:45,Siena,Bryant,Siena,Pace Prosser,"Pace Prosser, foulon",65-74,player_event,241,Ty Tabales personal foul (Pace Prosser draws the foul),2,105.0,foul_drawn,
+6654852,2nd Half,234,01:32,Siena,Bryant,Bryant,Roi Behar,"Roi Behar, foul shooting",67-74,player_event,244,"Roi Behar shooting foul (Parrish Edmond, Jr. draws the foul)",2,92.0,foul_committed,shooting
+6654852,2nd Half,235,01:32,Siena,Bryant,Siena,"Parrish Edmond, Jr.","Parrish Edmond, Jr., foulon",67-74,player_event,244,"Roi Behar shooting foul (Parrish Edmond, Jr. draws the foul)",2,92.0,foul_drawn,
+6654852,2nd Half,242,01:12,Siena,Bryant,Siena,"Parrish Edmond, Jr.","Parrish Edmond, Jr., foul personal",67-74,player_event,251,"Parrish Edmond, Jr. personal foul (Ty Tabales draws the foul)",2,72.0,foul_committed,personal
+6654852,2nd Half,243,01:12,Siena,Bryant,Bryant,Ty Tabales,"Ty Tabales, foulon",67-74,player_event,251,"Parrish Edmond, Jr. personal foul (Ty Tabales draws the foul)",2,72.0,foul_drawn,
+6654852,2nd Half,256,00:47,Siena,Bryant,Bryant,Onyx Nnani,"Onyx Nnani, foul personal",69-75,player_event,264,Onyx Nnani personal foul (Tim Ibukunoluwa draws the foul),2,47.0,foul_committed,personal
+6654852,2nd Half,257,00:47,Siena,Bryant,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",69-75,player_event,264,Onyx Nnani personal foul (Tim Ibukunoluwa draws the foul),2,47.0,foul_drawn,
+6654852,2nd Half,262,00:35,Siena,Bryant,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foul personal",70-75,player_event,269,Tim Ibukunoluwa personal foul (Ty Tabales draws the foul),2,35.0,foul_committed,personal
+6654852,2nd Half,263,00:35,Siena,Bryant,Bryant,Ty Tabales,"Ty Tabales, foulon",70-75,player_event,269,Tim Ibukunoluwa personal foul (Ty Tabales draws the foul),2,35.0,foul_drawn,
+6654852,2nd Half,269,00:24,Siena,Bryant,Bryant,Onyx Nnani,"Onyx Nnani, foul shooting",72-77,player_event,276,Onyx Nnani shooting foul (Trent Egbiremolen draws the foul),2,24.0,foul_committed,shooting
+6654852,2nd Half,270,00:24,Siena,Bryant,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",72-77,player_event,276,Onyx Nnani shooting foul (Trent Egbiremolen draws the foul),2,24.0,foul_drawn,
+6654852,2nd Half,275,00:24,Siena,Bryant,Siena,Tan Yildizoglu,"Tan Yildizoglu, foul personal",73-77,player_event,281,Tan Yildizoglu personal foul (Onyx Nnani draws the foul),2,24.0,foul_committed,personal
+6654852,2nd Half,276,00:24,Siena,Bryant,Bryant,Onyx Nnani,"Onyx Nnani, foulon",73-77,player_event,281,Tan Yildizoglu personal foul (Onyx Nnani draws the foul),2,24.0,foul_drawn,
+6654852,2nd Half,284,00:06,Siena,Bryant,Siena,Tan Yildizoglu,"Tan Yildizoglu, foul personal",75-78,player_event,290,Tan Yildizoglu personal foul (Onyx Nnani draws the foul),2,6.0,foul_committed,personal
+6654852,2nd Half,285,00:06,Siena,Bryant,Bryant,Onyx Nnani,"Onyx Nnani, foulon",75-78,player_event,290,Tan Yildizoglu personal foul (Onyx Nnani draws the foul),2,6.0,foul_drawn,

@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650997,1st Half,5,19:12,Wofford,Tennessee,Wofford,Terriers,"Terriers, turnover shot clock violation",0-2,player_event,6,Terriers turnover (shot clock violation),1,1152.0,turnover,player,other
+6650997,1st Half,26,16:49,Wofford,Tennessee,Tennessee,DeWayne Brown II,"DeWayne Brown II, turnover badpass",2-6,player_event,33,DeWayne Brown II turnover (bad pass),1,1009.0,turnover,player,bad_pass
+6650997,1st Half,47,15:17,Wofford,Tennessee,Tennessee,Braedan Lue,"Braedan Lue, turnover traveling",6-12,player_event,53,Braedan Lue turnover (traveling),1,917.0,turnover,player,travel
+6650997,1st Half,48,15:06,Wofford,Tennessee,Wofford,Cam Lowe,"Cam Lowe, turnover offensive",6-12,player_event,54,Cam Lowe turnover (offensive foul),1,906.0,turnover,player,offensive
+6650997,1st Half,87,12:35,Wofford,Tennessee,Tennessee,Braedan Lue,"Braedan Lue, turnover offensive",12-12,player_event,96,Braedan Lue turnover (offensive foul),1,755.0,turnover,player,offensive
+6650997,1st Half,95,12:00,Wofford,Tennessee,Wofford,Chris Arias,"Chris Arias, turnover badpass",12-15,player_event,104,Chris Arias turnover (bad pass),1,720.0,turnover,player,bad_pass
+6650997,1st Half,97,11:44,Wofford,Tennessee,Tennessee,Terrence Hill Jr.,"Terrence Hill Jr., turnover badpass",12-15,player_event,106,Terrence Hill Jr. turnover (bad pass),1,704.0,turnover,player,bad_pass
+6650997,1st Half,141,08:46,Wofford,Tennessee,Wofford,Luke Flynn,"Luke Flynn, turnover badpass",16-15,player_event,154,Luke Flynn turnover (bad pass),1,526.0,turnover,player,bad_pass
+6650997,1st Half,142,08:29,Wofford,Tennessee,Tennessee,Miles Rubin,"Miles Rubin, turnover badpass",16-15,player_event,155,Miles Rubin turnover (bad pass),1,509.0,turnover,player,bad_pass
+6650997,1st Half,167,06:15,Wofford,Tennessee,Wofford,Chace Watley,"Chace Watley, turnover lostball",19-23,player_event,180,Chace Watley turnover (lost ball),1,375.0,turnover,player,lost_ball
+6650997,1st Half,170,06:05,Wofford,Tennessee,Tennessee,DeWayne Brown II,"DeWayne Brown II, turnover traveling",19-23,player_event,184,DeWayne Brown II turnover (traveling),1,365.0,turnover,player,travel
+6650997,1st Half,182,04:34,Wofford,Tennessee,Tennessee,DeWayne Brown II,"DeWayne Brown II, turnover lostball",19-25,player_event,200,DeWayne Brown II turnover (lost ball),1,274.0,turnover,player,lost_ball
+6650997,2nd Half,31,17:34,Wofford,Tennessee,Wofford,Chace Watley,"Chace Watley, turnover lostball",34-41,player_event,33,Chace Watley turnover (lost ball),2,1054.0,turnover,player,lost_ball
+6650997,2nd Half,73,14:48,Wofford,Tennessee,Wofford,Cam Lowe,"Cam Lowe, turnover badpass",36-52,player_event,83,Cam Lowe turnover (bad pass),2,888.0,turnover,player,bad_pass
+6650997,2nd Half,82,14:03,Wofford,Tennessee,Tennessee,Terrence Hill Jr.,"Terrence Hill Jr., turnover badpass",38-54,player_event,92,Terrence Hill Jr. turnover (bad pass),2,843.0,turnover,player,bad_pass
+6650997,2nd Half,105,11:01,Wofford,Tennessee,Wofford,Luke Flynn,"Luke Flynn, turnover badpass",38-60,player_event,121,Luke Flynn turnover (bad pass),2,661.0,turnover,player,bad_pass
+6650997,2nd Half,113,09:44,Wofford,Tennessee,Wofford,Cutter Sisk,"Cutter Sisk, turnover lostball",41-64,player_event,129,Cutter Sisk turnover (lost ball),2,584.0,turnover,player,lost_ball
+6650997,2nd Half,145,07:25,Wofford,Tennessee,Wofford,Mihail Kalinov,"Mihail Kalinov, turnover badpass",41-68,player_event,162,Mihail Kalinov turnover (bad pass),2,445.0,turnover,player,bad_pass
+6650997,2nd Half,196,03:57,Wofford,Tennessee,Tennessee,DeWayne Brown II,"DeWayne Brown II, turnover lostball",49-77,player_event,214,DeWayne Brown II turnover (lost ball),2,237.0,turnover,player,lost_ball
+6650997,2nd Half,219,03:03,Wofford,Tennessee,Tennessee,Troy Henderson,"Troy Henderson, turnover badpass",52-79,player_event,235,Troy Henderson turnover (bad pass),2,183.0,turnover,player,bad_pass
+6650997,2nd Half,234,01:54,Wofford,Tennessee,Wofford,Jyi Dawkins,"Jyi Dawkins, turnover lostball",56-83,player_event,247,Jyi Dawkins turnover (lost ball),2,114.0,turnover,player,lost_ball
+6650997,2nd Half,253,00:38,Wofford,Tennessee,Wofford,Jhett Carter,"Jhett Carter, turnover badpass",58-88,player_event,266,Jhett Carter turnover (bad pass),2,38.0,turnover,player,bad_pass

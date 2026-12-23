@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653295,1st Half,5,19:28,Pfeiffer,Longwood,Pfeiffer,Sunni Wrice,"Sunni Wrice, foul shooting",0-4,player_event,5,Sunni Wrice shooting foul (MJ Williams draws the foul),1,1168.0,foul_committed,shooting
+6653295,1st Half,6,19:28,Pfeiffer,Longwood,Longwood,MJ Williams,"MJ Williams, foulon",0-4,player_event,5,Sunni Wrice shooting foul (MJ Williams draws the foul),1,1168.0,foul_drawn,
+6653295,1st Half,11,19:21,Pfeiffer,Longwood,Longwood,Lazar Milosevic,"Lazar Milosevic, foul personal",0-4,player_event,11,Lazar Milosevic personal foul (Mikayle Oliphant draws the foul),1,1161.0,foul_committed,personal
+6653295,1st Half,12,19:21,Pfeiffer,Longwood,Pfeiffer,Mikayle Oliphant,"Mikayle Oliphant, foulon",0-4,player_event,11,Lazar Milosevic personal foul (Mikayle Oliphant draws the foul),1,1161.0,foul_drawn,
+6653295,1st Half,25,17:29,Pfeiffer,Longwood,Longwood,Jaylen Benard,"Jaylen Benard, foul personal",6-8,player_event,27,Jaylen Benard personal foul (Sunni Wrice draws the foul),1,1049.0,foul_committed,personal
+6653295,1st Half,26,17:29,Pfeiffer,Longwood,Pfeiffer,Sunni Wrice,"Sunni Wrice, foulon",6-8,player_event,27,Jaylen Benard personal foul (Sunni Wrice draws the foul),1,1049.0,foul_drawn,
+6653295,1st Half,40,16:24,Pfeiffer,Longwood,Longwood,Isaiah Kalala,"Isaiah Kalala, foul personal",8-12,player_event,43,Isaiah Kalala personal foul (Brandon Alfonse draws the foul),1,984.0,foul_committed,personal
+6653295,1st Half,41,16:24,Pfeiffer,Longwood,Pfeiffer,Brandon Alfonse,"Brandon Alfonse, foulon",8-12,player_event,43,Isaiah Kalala personal foul (Brandon Alfonse draws the foul),1,984.0,foul_drawn,
+6653295,1st Half,63,15:44,Pfeiffer,Longwood,Pfeiffer,Antoine Piper,"Antoine Piper, foul shooting",10-14,player_event,65,Antoine Piper shooting foul (TJ Robinson draws the foul),1,944.0,foul_committed,shooting
+6653295,1st Half,64,15:44,Pfeiffer,Longwood,Longwood,TJ Robinson,"TJ Robinson, foulon",10-14,player_event,65,Antoine Piper shooting foul (TJ Robinson draws the foul),1,944.0,foul_drawn,
+6653295,1st Half,69,15:19,Pfeiffer,Longwood,Pfeiffer,Skyler Scull,"Skyler Scull, foul personal",10-15,player_event,70,Skyler Scull personal foul (Abu Yarmah draws the foul),1,919.0,foul_committed,personal
+6653295,1st Half,70,15:19,Pfeiffer,Longwood,Longwood,Abu Yarmah,"Abu Yarmah, foulon",10-15,player_event,70,Skyler Scull personal foul (Abu Yarmah draws the foul),1,919.0,foul_drawn,
+6653295,1st Half,74,14:49,Pfeiffer,Longwood,Pfeiffer,Ralph Monroe,"Ralph Monroe, foul personal",10-15,player_event,75,Ralph Monroe personal foul (Abu Yarmah draws the foul),1,889.0,foul_committed,personal
+6653295,1st Half,75,14:49,Pfeiffer,Longwood,Longwood,Abu Yarmah,"Abu Yarmah, foulon",10-15,player_event,75,Ralph Monroe personal foul (Abu Yarmah draws the foul),1,889.0,foul_drawn,
+6653295,1st Half,78,14:46,Pfeiffer,Longwood,Longwood,Isaiah Kalala,"Isaiah Kalala, foul personal",10-15,player_event,79,Isaiah Kalala personal foul (Dan Kalonji draws the foul),1,886.0,foul_committed,personal
+6653295,1st Half,79,14:46,Pfeiffer,Longwood,Pfeiffer,Dan Kalonji,"Dan Kalonji, foulon",10-15,player_event,79,Isaiah Kalala personal foul (Dan Kalonji draws the foul),1,886.0,foul_drawn,
+6653295,1st Half,88,14:04,Pfeiffer,Longwood,Pfeiffer,Skyler Scull,"Skyler Scull, foul shooting",12-15,player_event,90,Skyler Scull shooting foul (Jorke Aav draws the foul),1,844.0,foul_committed,shooting
+6653295,1st Half,89,14:04,Pfeiffer,Longwood,Longwood,Jorke Aav,"Jorke Aav, foulon",12-15,player_event,90,Skyler Scull shooting foul (Jorke Aav draws the foul),1,844.0,foul_drawn,
+6653295,1st Half,127,12:25,Pfeiffer,Longwood,Longwood,Lazar Milosevic,"Lazar Milosevic, foul personal",12-19,player_event,134,Lazar Milosevic personal foul (Sunni Wrice draws the foul),1,745.0,foul_committed,personal
+6653295,1st Half,128,12:25,Pfeiffer,Longwood,Pfeiffer,Sunni Wrice,"Sunni Wrice, foulon",12-19,player_event,134,Lazar Milosevic personal foul (Sunni Wrice draws the foul),1,745.0,foul_drawn,
+6653295,1st Half,141,11:20,Pfeiffer,Longwood,Longwood,Domas Kauzonas,"Domas Kauzonas, foul personal",12-24,player_event,149,Domas Kauzonas personal foul (Drake Stewart draws the foul),1,680.0,foul_committed,personal
+6653295,1st Half,142,11:20,Pfeiffer,Longwood,Pfeiffer,Drake Stewart,"Drake Stewart, foulon",12-24,player_event,149,Domas Kauzonas personal foul (Drake Stewart draws the foul),1,680.0,foul_drawn,
+6653295,1st Half,155,10:26,Pfeiffer,Longwood,Pfeiffer,Mikayle Oliphant,"Mikayle Oliphant, foul personal",14-26,player_event,166,Mikayle Oliphant personal foul (Kany Musungay Tchanda draws the foul),1,626.0,foul_committed,personal
+6653295,1st Half,156,10:26,Pfeiffer,Longwood,Longwood,Kany Musungay Tchanda,"Kany Musungay Tchanda, foulon",14-26,player_event,166,Mikayle Oliphant personal foul (Kany Musungay Tchanda draws the foul),1,626.0,foul_drawn,
+6653295,1st Half,187,08:41,Pfeiffer,Longwood,Longwood,Elijah Kelly,"Elijah Kelly, foul shooting",14-37,player_event,198,Elijah Kelly shooting foul (Antoine Piper draws the foul),1,521.0,foul_committed,shooting
+6653295,1st Half,188,08:41,Pfeiffer,Longwood,Pfeiffer,Antoine Piper,"Antoine Piper, foulon",14-37,player_event,198,Elijah Kelly shooting foul (Antoine Piper draws the foul),1,521.0,foul_drawn,
+6653295,1st Half,213,06:57,Pfeiffer,Longwood,Longwood,Jorke Aav,"Jorke Aav, foul shooting",15-41,player_event,228,Jorke Aav shooting foul (Skyler Scull draws the foul),1,417.0,foul_committed,shooting
+6653295,1st Half,214,06:57,Pfeiffer,Longwood,Pfeiffer,Skyler Scull,"Skyler Scull, foulon",15-41,player_event,228,Jorke Aav shooting foul (Skyler Scull draws the foul),1,417.0,foul_drawn,
+6653295,1st Half,293,02:17,Pfeiffer,Longwood,Longwood,Jorke Aav,"Jorke Aav, foul personal",19-52,player_event,319,Jorke Aav personal foul (Simeon Tokoto draws the foul),1,137.0,foul_committed,personal
+6653295,1st Half,294,02:17,Pfeiffer,Longwood,Pfeiffer,Simeon Tokoto,"Simeon Tokoto, foulon",19-52,player_event,319,Jorke Aav personal foul (Simeon Tokoto draws the foul),1,137.0,foul_drawn,
+6653295,1st Half,302,01:00,Pfeiffer,Longwood,Longwood,Ben Wesson,"Ben Wesson, foul personal",21-56,player_event,328,Ben Wesson personal foul (Sunni Wrice draws the foul),1,60.0,foul_committed,personal
+6653295,1st Half,303,01:00,Pfeiffer,Longwood,Pfeiffer,Sunni Wrice,"Sunni Wrice, foulon",21-56,player_event,328,Ben Wesson personal foul (Sunni Wrice draws the foul),1,60.0,foul_drawn,
+6653295,2nd Half,21,19:18,Pfeiffer,Longwood,Longwood,MJ Williams,"MJ Williams, foul personal",22-65,player_event,22,MJ Williams personal foul (Drake Stewart draws the foul),2,1158.0,foul_committed,personal
+6653295,2nd Half,22,19:18,Pfeiffer,Longwood,Pfeiffer,Drake Stewart,"Drake Stewart, foulon",22-65,player_event,22,MJ Williams personal foul (Drake Stewart draws the foul),2,1158.0,foul_drawn,
+6653295,2nd Half,26,18:42,Pfeiffer,Longwood,Pfeiffer,Drake Stewart,"Drake Stewart, foul shooting",22-67,player_event,27,Drake Stewart shooting foul (Jaylen Benard draws the foul),2,1122.0,foul_committed,shooting
+6653295,2nd Half,27,18:42,Pfeiffer,Longwood,Longwood,Jaylen Benard,"Jaylen Benard, foulon",22-67,player_event,27,Drake Stewart shooting foul (Jaylen Benard draws the foul),2,1122.0,foul_drawn,
+6653295,2nd Half,52,15:45,Pfeiffer,Longwood,Pfeiffer,Antoine Piper,"Antoine Piper, foul shooting",33-76,player_event,56,Antoine Piper shooting foul (Kany Musungay Tchanda draws the foul),2,945.0,foul_committed,shooting
+6653295,2nd Half,53,15:45,Pfeiffer,Longwood,Longwood,Kany Musungay Tchanda,"Kany Musungay Tchanda, foulon",33-76,player_event,56,Antoine Piper shooting foul (Kany Musungay Tchanda draws the foul),2,945.0,foul_drawn,
+6653295,2nd Half,74,15:15,Pfeiffer,Longwood,Pfeiffer,Howard Durant,"Howard Durant, foul shooting",33-77,player_event,77,Howard Durant shooting foul (TJ Robinson draws the foul),2,915.0,foul_committed,shooting
+6653295,2nd Half,75,15:15,Pfeiffer,Longwood,Longwood,TJ Robinson,"TJ Robinson, foulon",33-77,player_event,77,Howard Durant shooting foul (TJ Robinson draws the foul),2,915.0,foul_drawn,
+6653295,2nd Half,91,14:12,Pfeiffer,Longwood,Pfeiffer,Kandall Smith,"Kandall Smith, foul shooting",35-81,player_event,96,Kandall Smith shooting foul (TJ Robinson draws the foul),2,852.0,foul_committed,shooting
+6653295,2nd Half,92,14:12,Pfeiffer,Longwood,Longwood,TJ Robinson,"TJ Robinson, foulon",35-81,player_event,96,Kandall Smith shooting foul (TJ Robinson draws the foul),2,852.0,foul_drawn,
+6653295,2nd Half,99,14:08,Pfeiffer,Longwood,Longwood,Elijah Kelly,"Elijah Kelly, foul shooting",35-81,player_event,103,Elijah Kelly shooting foul (Ralph Monroe draws the foul),2,848.0,foul_committed,shooting
+6653295,2nd Half,100,14:08,Pfeiffer,Longwood,Pfeiffer,Ralph Monroe,"Ralph Monroe, foulon",35-81,player_event,103,Elijah Kelly shooting foul (Ralph Monroe draws the foul),2,848.0,foul_drawn,
+6653295,2nd Half,101,13:54,Pfeiffer,Longwood,Pfeiffer,Kandall Smith,"Kandall Smith, foul personal",37-81,player_event,104,Kandall Smith personal foul (Elijah Kelly draws the foul),2,834.0,foul_committed,personal
+6653295,2nd Half,102,13:54,Pfeiffer,Longwood,Longwood,Elijah Kelly,"Elijah Kelly, foulon",37-81,player_event,104,Kandall Smith personal foul (Elijah Kelly draws the foul),2,834.0,foul_drawn,
+6653295,2nd Half,112,12:50,Pfeiffer,Longwood,Longwood,TJ Robinson,"TJ Robinson, foul shooting",37-85,player_event,115,TJ Robinson shooting foul (Skyler Scull draws the foul),2,770.0,foul_committed,shooting
+6653295,2nd Half,113,12:50,Pfeiffer,Longwood,Pfeiffer,Skyler Scull,"Skyler Scull, foulon",37-85,player_event,115,TJ Robinson shooting foul (Skyler Scull draws the foul),2,770.0,foul_drawn,
+6653295,2nd Half,122,12:31,Pfeiffer,Longwood,Longwood,Will Dopfer,"Will Dopfer, foul shooting",38-85,player_event,124,Will Dopfer shooting foul (Jatavion Zellner draws the foul),2,751.0,foul_committed,shooting
+6653295,2nd Half,123,12:31,Pfeiffer,Longwood,Pfeiffer,Jatavion Zellner,"Jatavion Zellner, foulon",38-85,player_event,124,Will Dopfer shooting foul (Jatavion Zellner draws the foul),2,751.0,foul_drawn,
+6653295,2nd Half,146,10:20,Pfeiffer,Longwood,Longwood,Kany Musungay Tchanda,"Kany Musungay Tchanda, foul personal",43-91,player_event,152,Kany Musungay Tchanda personal foul (Skyler Scull draws the foul),2,620.0,foul_committed,personal
+6653295,2nd Half,147,10:20,Pfeiffer,Longwood,Pfeiffer,Skyler Scull,"Skyler Scull, foulon",43-91,player_event,152,Kany Musungay Tchanda personal foul (Skyler Scull draws the foul),2,620.0,foul_drawn,
+6653295,2nd Half,164,09:41,Pfeiffer,Longwood,Pfeiffer,Antoine Piper,"Antoine Piper, foul shooting",43-91,player_event,171,Antoine Piper shooting foul (Lazar Milosevic draws the foul),2,581.0,foul_committed,shooting
+6653295,2nd Half,165,09:41,Pfeiffer,Longwood,Longwood,Lazar Milosevic,"Lazar Milosevic, foulon",43-91,player_event,171,Antoine Piper shooting foul (Lazar Milosevic draws the foul),2,581.0,foul_drawn,
+6653295,2nd Half,173,09:14,Pfeiffer,Longwood,Longwood,Jorke Aav,"Jorke Aav, foul shooting",45-91,player_event,179,Jorke Aav shooting foul (Antoine Piper draws the foul),2,554.0,foul_committed,shooting
+6653295,2nd Half,174,09:14,Pfeiffer,Longwood,Pfeiffer,Antoine Piper,"Antoine Piper, foulon",45-91,player_event,179,Jorke Aav shooting foul (Antoine Piper draws the foul),2,554.0,foul_drawn,
+6653295,2nd Half,190,08:36,Pfeiffer,Longwood,Pfeiffer,Antoine Piper,"Antoine Piper, foul shooting",47-93,player_event,195,Antoine Piper shooting foul (TJ Robinson draws the foul),2,516.0,foul_committed,shooting
+6653295,2nd Half,191,08:36,Pfeiffer,Longwood,Longwood,TJ Robinson,"TJ Robinson, foulon",47-93,player_event,195,Antoine Piper shooting foul (TJ Robinson draws the foul),2,516.0,foul_drawn,
+6653295,2nd Half,196,08:12,Pfeiffer,Longwood,Longwood,Jaylen Benard,"Jaylen Benard, foul shooting",47-95,player_event,201,Jaylen Benard shooting foul (Antoine Piper draws the foul),2,492.0,foul_committed,shooting
+6653295,2nd Half,197,08:12,Pfeiffer,Longwood,Pfeiffer,Antoine Piper,"Antoine Piper, foulon",47-95,player_event,201,Jaylen Benard shooting foul (Antoine Piper draws the foul),2,492.0,foul_drawn,
+6653295,2nd Half,222,06:24,Pfeiffer,Longwood,Pfeiffer,Antoine Piper,"Antoine Piper, foul personal",53-102,player_event,227,Antoine Piper personal foul (Elijah Thomas draws the foul),2,384.0,foul_committed,personal
+6653295,2nd Half,223,06:24,Pfeiffer,Longwood,Longwood,Elijah Thomas,"Elijah Thomas, foulon",53-102,player_event,227,Antoine Piper personal foul (Elijah Thomas draws the foul),2,384.0,foul_drawn,
+6653295,2nd Half,275,04:10,Pfeiffer,Longwood,Longwood,Will Dopfer,"Will Dopfer, foul personal",55-109,player_event,284,Will Dopfer personal foul (Ben Allen draws the foul),2,250.0,foul_committed,personal
+6653295,2nd Half,276,04:10,Pfeiffer,Longwood,Pfeiffer,Ben Allen,"Ben Allen, foulon",55-109,player_event,284,Will Dopfer personal foul (Ben Allen draws the foul),2,250.0,foul_drawn,
+6653295,2nd Half,279,04:03,Pfeiffer,Longwood,Pfeiffer,Jaylan Bowen,"Jaylan Bowen, foul personal",57-109,player_event,287,Jaylan Bowen personal foul (Isaiah Kalala draws the foul),2,243.0,foul_committed,personal
+6653295,2nd Half,280,04:03,Pfeiffer,Longwood,Longwood,Isaiah Kalala,"Isaiah Kalala, foulon",57-109,player_event,287,Jaylan Bowen personal foul (Isaiah Kalala draws the foul),2,243.0,foul_drawn,
+6653295,2nd Half,302,02:18,Pfeiffer,Longwood,Longwood,Will Dopfer,"Will Dopfer, foul shooting",62-114,player_event,310,Will Dopfer shooting foul (Juice McIlwaine draws the foul),2,138.0,foul_committed,shooting
+6653295,2nd Half,303,02:18,Pfeiffer,Longwood,Pfeiffer,Juice McIlwaine,"Juice McIlwaine, foulon",62-114,player_event,310,Will Dopfer shooting foul (Juice McIlwaine draws the foul),2,138.0,foul_drawn,
+6653295,2nd Half,310,01:30,Pfeiffer,Longwood,Longwood,Gerald Burr III,"Gerald Burr III, foul personal",63-119,player_event,317,Gerald Burr III personal foul (Juice McIlwaine draws the foul),2,90.0,foul_committed,personal
+6653295,2nd Half,311,01:30,Pfeiffer,Longwood,Pfeiffer,Juice McIlwaine,"Juice McIlwaine, foulon",63-119,player_event,317,Gerald Burr III personal foul (Juice McIlwaine draws the foul),2,90.0,foul_drawn,

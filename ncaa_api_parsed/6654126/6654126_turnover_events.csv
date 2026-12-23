@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654126,1st Half,4,19:28,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, turnover out of bounds",0-0,player_event,4,Kai Brown turnover (out of bounds),1,1168.0,turnover,player,other
+6654126,1st Half,5,19:21,Menlo,UC Davis,UC Davis,Connor Sevilla,"Connor Sevilla, turnover lostball",0-0,player_event,5,Connor Sevilla turnover (lost ball),1,1161.0,turnover,player,lost_ball
+6654126,1st Half,33,16:02,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, turnover lostball",9-9,player_event,36,Kai Brown turnover (lost ball),1,962.0,turnover,player,lost_ball
+6654126,1st Half,69,13:05,Menlo,UC Davis,UC Davis,Ylan Esso Essis,"Ylan Esso Essis, turnover offensive",16-13,player_event,77,Ylan Esso Essis turnover (offensive foul),1,785.0,turnover,player,offensive
+6654126,1st Half,76,12:11,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, turnover lostball",16-13,player_event,87,Quentin Thompson turnover (lost ball),1,731.0,turnover,player,lost_ball
+6654126,1st Half,82,11:56,Menlo,UC Davis,Menlo,Devon Woods,"Devon Woods, turnover badpass",16-15,player_event,92,Devon Woods turnover (bad pass),1,716.0,turnover,player,bad_pass
+6654126,1st Half,86,11:35,Menlo,UC Davis,Menlo,Jonathan Moxie,"Jonathan Moxie, turnover lostball",16-15,player_event,97,Jonathan Moxie turnover (lost ball),1,695.0,turnover,player,lost_ball
+6654126,1st Half,117,10:01,Menlo,UC Davis,Menlo,James Porter III,"James Porter III, turnover badpass",18-19,player_event,125,James Porter III turnover (bad pass),1,601.0,turnover,player,bad_pass
+6654126,1st Half,124,09:26,Menlo,UC Davis,UC Davis,Brayden Fagbemi,"Brayden Fagbemi, turnover badpass",18-19,player_event,133,Brayden Fagbemi turnover (bad pass),1,566.0,turnover,player,bad_pass
+6654126,1st Half,155,06:42,Menlo,UC Davis,UC Davis,Isaiah Chappell,"Isaiah Chappell, turnover lostball",18-21,player_event,170,Isaiah Chappell turnover (lost ball),1,402.0,turnover,player,lost_ball
+6654126,1st Half,180,05:22,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, turnover badpass",21-21,player_event,195,Jalen Stokes turnover (bad pass),1,322.0,turnover,player,bad_pass
+6654126,1st Half,206,04:23,Menlo,UC Davis,Menlo,Quentin Thompson,"Quentin Thompson, turnover lostball",22-21,player_event,220,Quentin Thompson turnover (lost ball),1,263.0,turnover,player,lost_ball
+6654126,1st Half,210,04:08,Menlo,UC Davis,UC Davis,Aleks Szymczyk,"Aleks Szymczyk, turnover offensive",22-21,player_event,224,Aleks Szymczyk turnover (offensive foul),1,248.0,turnover,player,offensive
+6654126,1st Half,218,03:13,Menlo,UC Davis,Menlo,Salim Arikat,"Salim Arikat, turnover offensive",22-21,player_event,235,Salim Arikat turnover (offensive foul),1,193.0,turnover,player,offensive
+6654126,1st Half,223,02:07,Menlo,UC Davis,UC Davis,Ylan Esso Essis,"Ylan Esso Essis, turnover offensive",24-21,player_event,241,Ylan Esso Essis turnover (offensive foul),1,127.0,turnover,player,offensive
+6654126,1st Half,240,01:20,Menlo,UC Davis,Menlo,Jonathan Moxie,"Jonathan Moxie, turnover badpass",24-23,player_event,259,Jonathan Moxie turnover (bad pass),1,80.0,turnover,player,bad_pass
+6654126,1st Half,253,00:23,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, turnover badpass",24-26,player_event,272,Kai Brown turnover (bad pass),1,23.0,turnover,player,bad_pass
+6654126,1st Half,255,00:01,Menlo,UC Davis,UC Davis,Brayden Fagbemi,"Brayden Fagbemi, turnover badpass",24-26,player_event,274,Brayden Fagbemi turnover (bad pass),1,1.0,turnover,player,bad_pass
+6654126,2nd Half,22,17:55,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, turnover badpass",26-29,player_event,23,Kai Brown turnover (bad pass),2,1075.0,turnover,player,bad_pass
+6654126,2nd Half,97,12:34,Menlo,UC Davis,UC Davis,Chase Rawlins,"Chase Rawlins, turnover lostball",37-38,player_event,99,Chase Rawlins turnover (lost ball),2,754.0,turnover,player,lost_ball
+6654126,2nd Half,123,11:15,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, turnover lostball",38-41,player_event,124,Veniamin Abosi turnover (lost ball),2,675.0,turnover,player,lost_ball
+6654126,2nd Half,125,11:10,Menlo,UC Davis,Menlo,Amani Johnson,"Amani Johnson, turnover badpass",38-41,player_event,126,Amani Johnson turnover (bad pass),2,670.0,turnover,player,bad_pass
+6654126,2nd Half,176,08:22,Menlo,UC Davis,Menlo,Devon Woods,"Devon Woods, turnover badpass",43-51,player_event,180,Devon Woods turnover (bad pass),2,502.0,turnover,player,bad_pass
+6654126,2nd Half,188,07:57,Menlo,UC Davis,Menlo,James Porter III,"James Porter III, turnover offensive",43-53,player_event,193,James Porter III turnover (offensive foul),2,477.0,turnover,player,offensive
+6654126,2nd Half,193,07:19,Menlo,UC Davis,UC Davis,Aleks Szymczyk,"Aleks Szymczyk, turnover offensive",43-55,player_event,199,Aleks Szymczyk turnover (offensive foul),2,439.0,turnover,player,offensive
+6654126,2nd Half,214,06:12,Menlo,UC Davis,UC Davis,Jalen Stokes,"Jalen Stokes, turnover lostball",45-56,player_event,221,Jalen Stokes turnover (lost ball),2,372.0,turnover,player,lost_ball
+6654126,2nd Half,247,03:16,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, turnover offensive",48-58,player_event,261,Veniamin Abosi turnover (offensive foul),2,196.0,turnover,player,offensive
+6654126,2nd Half,272,01:46,Menlo,UC Davis,UC Davis,Veniamin Abosi,"Veniamin Abosi, turnover lostball",50-59,player_event,285,Veniamin Abosi turnover (lost ball),2,106.0,turnover,player,lost_ball
+6654126,2nd Half,291,00:35,Menlo,UC Davis,Menlo,Kai Brown,"Kai Brown, turnover lostball",52-64,player_event,303,Kai Brown turnover (lost ball),2,35.0,turnover,player,lost_ball

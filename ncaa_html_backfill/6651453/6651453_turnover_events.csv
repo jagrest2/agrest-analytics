@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651453,1st Half,6,19:48:00,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, turnover badpass",0-0,player_event,1,1188.0,turnover,player,bad_pass
+6651453,1st Half,12,18:52:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, turnover lostball",0-2,player_event,1,1132.0,turnover,player,lost_ball
+6651453,1st Half,15,18:25:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, turnover lostball",0-4,player_event,1,1105.0,turnover,player,lost_ball
+6651453,1st Half,22,17:45:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, turnover badpass",0-6,player_event,1,1065.0,turnover,player,bad_pass
+6651453,1st Half,41,16:06:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, turnover badpass",1-8,player_event,1,966.0,turnover,player,bad_pass
+6651453,1st Half,109,10:53:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, turnover lostball",10-19,player_event,1,653.0,turnover,player,lost_ball
+6651453,1st Half,127,10:11:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, turnover badpass",10-21,player_event,1,611.0,turnover,player,bad_pass
+6651453,1st Half,136,09:31:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, turnover badpass",10-23,player_event,1,571.0,turnover,player,bad_pass
+6651453,1st Half,147,07:58:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, turnover badpass",16-29,player_event,1,478.0,turnover,player,bad_pass
+6651453,1st Half,166,07:15:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, turnover badpass",16-29,player_event,1,435.0,turnover,player,bad_pass
+6651453,1st Half,175,06:51:00,Fisk,Middle Tenn.,Fisk,T CONNOLLY,"T CONNOLLY, turnover badpass",16-30,player_event,1,411.0,turnover,player,bad_pass
+6651453,1st Half,187,06:36:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, turnover lostball",16-31,player_event,1,396.0,turnover,player,lost_ball
+6651453,1st Half,203,05:02:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, turnover travel",21-35,player_event,1,302.0,turnover,player,travel
+6651453,1st Half,217,04:04:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, turnover lostball",24-41,player_event,1,244.0,turnover,player,lost_ball
+6651453,1st Half,227,03:48:00,Fisk,Middle Tenn.,Fisk,M MCDONNOUGH,"M MCDONNOUGH, turnover badpass",24-44,player_event,1,228.0,turnover,player,bad_pass
+6651453,1st Half,229,03:32:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, turnover badpass",24-44,player_event,1,212.0,turnover,player,bad_pass
+6651453,1st Half,240,03:02:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, turnover outofbounds",26-44,player_event,1,182.0,turnover,player,other
+6651453,2nd Half,80,15:20:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, turnover outofbounds",45-63,player_event,2,920.0,turnover,player,other
+6651453,2nd Half,102,13:39:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, turnover lostball",48-65,player_event,2,819.0,turnover,player,lost_ball
+6651453,2nd Half,127,12:05:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, turnover badpass",48-72,player_event,2,725.0,turnover,player,bad_pass
+6651453,2nd Half,163,09:19:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, turnover lostball",56-81,player_event,2,559.0,turnover,player,lost_ball
+6651453,2nd Half,187,08:05:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, turnover badpass",60-86,player_event,2,485.0,turnover,player,bad_pass
+6651453,2nd Half,225,05:40:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, turnover offensive",67-94,player_event,2,340.0,turnover,player,offensive
+6651453,2nd Half,235,04:58:00,Fisk,Middle Tenn.,Fisk,R EDWARDS,"R EDWARDS, turnover lostball",69-96,player_event,2,298.0,turnover,player,lost_ball
+6651453,2nd Half,239,04:28:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, turnover badpass",69-99,player_event,2,268.0,turnover,player,bad_pass
+6651453,2nd Half,252,04:05:00,Fisk,Middle Tenn.,Fisk,K WILLIAMS,"K WILLIAMS, turnover badpass",69-102,player_event,2,245.0,turnover,player,bad_pass
+6651453,2nd Half,261,03:41:00,Fisk,Middle Tenn.,Fisk,T COLEMAN,"T COLEMAN, turnover badpass",69-102,player_event,2,221.0,turnover,player,bad_pass
+6651453,2nd Half,296,01:51:00,Fisk,Middle Tenn.,Fisk,T COLEMAN,"T COLEMAN, turnover lostball",71-109,player_event,2,111.0,turnover,player,lost_ball

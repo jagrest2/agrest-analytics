@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649402,1st Half,4,19:31,UAlbany,Manhattan,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, turnover badpass",2-0,player_event,4,Ognjen Stankovic turnover (bad pass),1,1171.0,turnover,player,bad_pass
+6649402,1st Half,14,18:30,UAlbany,Manhattan,UAlbany,Zach Matulu,"Zach Matulu, turnover traveling",5-2,player_event,16,Zach Matulu turnover (traveling),1,1110.0,turnover,player,travel
+6649402,1st Half,17,18:22,UAlbany,Manhattan,Manhattan,Ben Pearce,"Ben Pearce, turnover lostball",5-2,player_event,19,Ben Pearce turnover (lost ball),1,1102.0,turnover,player,lost_ball
+6649402,1st Half,20,17:57,UAlbany,Manhattan,Manhattan,Novak Manojlovic,"Novak Manojlovic, turnover lostball",8-2,player_event,22,Novak Manojlovic turnover (lost ball),1,1077.0,turnover,player,lost_ball
+6649402,1st Half,53,15:30,UAlbany,Manhattan,Manhattan,Quron Elliott,"Quron Elliott, turnover badpass",10-3,player_event,58,Quron Elliott turnover (bad pass),1,930.0,turnover,player,bad_pass
+6649402,1st Half,87,13:11,UAlbany,Manhattan,UAlbany,Zach Matulu,"Zach Matulu, turnover offensive",14-10,player_event,95,Zach Matulu turnover (offensive foul),1,791.0,turnover,player,offensive
+6649402,1st Half,127,10:05,UAlbany,Manhattan,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, turnover lostball",22-17,player_event,136,Ognjen Stankovic turnover (lost ball),1,605.0,turnover,player,lost_ball
+6649402,1st Half,140,08:19,UAlbany,Manhattan,Manhattan,Ben Pearce,"Ben Pearce, turnover badpass",24-19,player_event,151,Ben Pearce turnover (bad pass),1,499.0,turnover,player,bad_pass
+6649402,1st Half,165,06:44,UAlbany,Manhattan,UAlbany,Papa Kounta,"Papa Kounta, turnover lostball",28-23,player_event,177,Papa Kounta turnover (lost ball),1,404.0,turnover,player,lost_ball
+6649402,1st Half,183,05:18,UAlbany,Manhattan,Manhattan,Kevin Kearney,"Kevin Kearney, turnover lostball",30-24,player_event,194,Kevin Kearney turnover (lost ball),1,318.0,turnover,player,lost_ball
+6649402,1st Half,234,00:32,UAlbany,Manhattan,Manhattan,Ben Pearce,"Ben Pearce, turnover lostball",32-31,player_event,249,Ben Pearce turnover (lost ball),1,32.0,turnover,player,lost_ball
+6649402,1st Half,236,00:28,UAlbany,Manhattan,UAlbany,Papa Kounta,"Papa Kounta, turnover out of bounds",32-31,player_event,251,Papa Kounta turnover (out of bounds),1,28.0,turnover,player,other
+6649402,2nd Half,11,19:40,UAlbany,Manhattan,Manhattan,Novak Manojlovic,"Novak Manojlovic, turnover traveling",32-31,player_event,10,Novak Manojlovic turnover (traveling),2,1180.0,turnover,player,travel
+6649402,2nd Half,14,19:11,UAlbany,Manhattan,UAlbany,Tyler Jones,"Tyler Jones, turnover badpass",32-31,player_event,12,Tyler Jones turnover (bad pass),2,1151.0,turnover,player,bad_pass
+6649402,2nd Half,16,19:03,UAlbany,Manhattan,Manhattan,Ben Pearce,"Ben Pearce, turnover badpass",32-31,player_event,14,Ben Pearce turnover (bad pass),2,1143.0,turnover,player,bad_pass
+6649402,2nd Half,26,18:01,UAlbany,Manhattan,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, turnover badpass",34-33,player_event,27,Ognjen Stankovic turnover (bad pass),2,1081.0,turnover,player,bad_pass
+6649402,2nd Half,81,14:28,UAlbany,Manhattan,UAlbany,U-Mier Graham,"U-Mier Graham, turnover badpass",41-35,player_event,85,U-Mier Graham turnover (bad pass),2,868.0,turnover,player,bad_pass
+6649402,2nd Half,150,08:45,UAlbany,Manhattan,UAlbany,Papa Kounta,"Papa Kounta, turnover out of bounds",48-46,player_event,159,Papa Kounta turnover (out of bounds),2,525.0,turnover,player,other
+6649402,2nd Half,166,06:42,UAlbany,Manhattan,Manhattan,Quron Elliott,"Quron Elliott, turnover lostball",52-50,player_event,174,Quron Elliott turnover (lost ball),2,402.0,turnover,player,lost_ball
+6649402,2nd Half,192,03:25,UAlbany,Manhattan,UAlbany,Tyler Jones,"Tyler Jones, turnover badpass",62-58,player_event,201,Tyler Jones turnover (bad pass),2,205.0,turnover,player,bad_pass
+6649402,2nd Half,200,02:18,UAlbany,Manhattan,UAlbany,Ollie Engen,"Ollie Engen, turnover lostball",64-60,player_event,210,Ollie Engen turnover (lost ball),2,138.0,turnover,player,lost_ball
+6649402,2nd Half,210,02:00,UAlbany,Manhattan,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, turnover lostball",64-62,player_event,219,Ognjen Stankovic turnover (lost ball),2,120.0,turnover,player,lost_ball
+6649402,2nd Half,223,00:48,UAlbany,Manhattan,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, turnover lostball",68-64,player_event,232,Ognjen Stankovic turnover (lost ball),2,48.0,turnover,player,lost_ball
+6649402,2nd Half,238,00:38,UAlbany,Manhattan,UAlbany,Tyler Jones,"Tyler Jones, turnover offensive",69-66,player_event,245,Tyler Jones turnover (offensive foul),2,38.0,turnover,player,offensive

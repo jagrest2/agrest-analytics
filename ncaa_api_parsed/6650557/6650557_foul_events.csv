@@ -1,0 +1,41 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650557,1st Half,39,15:35,Boyce,Liberty,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., foul personal",0-10,player_event,46,Ryan Jones Jr. personal foul (Boston Boike draws the foul),1,935.0,foul_committed,personal
+6650557,1st Half,40,15:35,Boyce,Liberty,Boyce,Boston Boike,"Boston Boike, foulon",0-10,player_event,46,Ryan Jones Jr. personal foul (Boston Boike draws the foul),1,935.0,foul_drawn,
+6650557,1st Half,97,10:51,Boyce,Liberty,Boyce,Landon Wells,"Landon Wells, foul personal",5-20,player_event,109,Landon Wells personal foul (Cobi Campbell draws the foul),1,651.0,foul_committed,personal
+6650557,1st Half,98,10:51,Boyce,Liberty,Liberty,Cobi Campbell,"Cobi Campbell, foulon",5-20,player_event,109,Landon Wells personal foul (Cobi Campbell draws the foul),1,651.0,foul_drawn,
+6650557,1st Half,115,08:25,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, foul shooting",7-26,player_event,130,Andrew Thomas shooting foul (Drew Grimes draws the foul),1,505.0,foul_committed,shooting
+6650557,1st Half,116,08:25,Boyce,Liberty,Liberty,Drew Grimes,"Drew Grimes, foulon",7-26,player_event,130,Andrew Thomas shooting foul (Drew Grimes draws the foul),1,505.0,foul_drawn,
+6650557,1st Half,157,05:55,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, foul shooting",7-29,player_event,178,Andrew Thomas shooting foul (Eli Herbert draws the foul),1,355.0,foul_committed,shooting
+6650557,1st Half,158,05:55,Boyce,Liberty,Liberty,Eli Herbert,"Eli Herbert, foulon",7-29,player_event,178,Andrew Thomas shooting foul (Eli Herbert draws the foul),1,355.0,foul_drawn,
+6650557,1st Half,168,05:25,Boyce,Liberty,Boyce,Josh Sangalli,"Josh Sangalli, foul shooting",7-32,player_event,189,Josh Sangalli shooting foul (Eli Sancomb draws the foul),1,325.0,foul_committed,shooting
+6650557,1st Half,169,05:25,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, foulon",7-32,player_event,189,Josh Sangalli shooting foul (Eli Sancomb draws the foul),1,325.0,foul_drawn,
+6650557,1st Half,175,05:15,Boyce,Liberty,Liberty,Matthew Shelton,"Matthew Shelton, foul personal",7-33,player_event,195,Matthew Shelton personal foul (Josh Sangalli draws the foul),1,315.0,foul_committed,personal
+6650557,1st Half,176,05:15,Boyce,Liberty,Boyce,Josh Sangalli,"Josh Sangalli, foulon",7-33,player_event,195,Matthew Shelton personal foul (Josh Sangalli draws the foul),1,315.0,foul_drawn,
+6650557,1st Half,196,02:53,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, foul shooting",11-40,player_event,218,Eli Sancomb shooting foul (Josh Sangalli draws the foul),1,173.0,foul_committed,shooting
+6650557,1st Half,197,02:53,Boyce,Liberty,Boyce,Josh Sangalli,"Josh Sangalli, foulon",11-40,player_event,218,Eli Sancomb shooting foul (Josh Sangalli draws the foul),1,173.0,foul_drawn,
+6650557,1st Half,221,01:49,Boyce,Liberty,Boyce,Garrett Hatcher,"Garrett Hatcher, foul personal",14-42,player_event,243,Garrett Hatcher personal foul (Drew Grimes draws the foul),1,109.0,foul_committed,personal
+6650557,1st Half,222,01:49,Boyce,Liberty,Liberty,Drew Grimes,"Drew Grimes, foulon",14-42,player_event,243,Garrett Hatcher personal foul (Drew Grimes draws the foul),1,109.0,foul_drawn,
+6650557,1st Half,243,00:09,Boyce,Liberty,Liberty,Drew Grimes,"Drew Grimes, foul shooting",17-49,player_event,266,Drew Grimes shooting foul (Andrew Thomas draws the foul),1,9.0,foul_committed,shooting
+6650557,1st Half,244,00:09,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, foulon",17-49,player_event,266,Drew Grimes shooting foul (Andrew Thomas draws the foul),1,9.0,foul_drawn,
+6650557,1st Half,257,00:03,Boyce,Liberty,Boyce,Louis Monroe,"Louis Monroe, foul personal",19-49,player_event,279,Louis Monroe personal foul (Cooper Campbell draws the foul),1,3.0,foul_committed,personal
+6650557,1st Half,258,00:03,Boyce,Liberty,Liberty,Cooper Campbell,"Cooper Campbell, foulon",19-49,player_event,279,Louis Monroe personal foul (Cooper Campbell draws the foul),1,3.0,foul_drawn,
+6650557,2nd Half,46,15:46,Boyce,Liberty,Liberty,Cooper Campbell,"Cooper Campbell, foul shooting",22-59,player_event,57,Cooper Campbell shooting foul (Boston Boike draws the foul),2,946.0,foul_committed,shooting
+6650557,2nd Half,47,15:46,Boyce,Liberty,Boyce,Boston Boike,"Boston Boike, foulon",22-59,player_event,57,Cooper Campbell shooting foul (Boston Boike draws the foul),2,946.0,foul_drawn,
+6650557,2nd Half,64,14:23,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, foul shooting",25-65,player_event,75,Zander Carter shooting foul (Andrew Thomas draws the foul),2,863.0,foul_committed,shooting
+6650557,2nd Half,65,14:23,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, foulon",25-65,player_event,75,Zander Carter shooting foul (Andrew Thomas draws the foul),2,863.0,foul_drawn,
+6650557,2nd Half,94,12:21,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, foul personal",31-73,player_event,105,Eli Sancomb personal foul (Boston Boike draws the foul),2,741.0,foul_committed,personal
+6650557,2nd Half,95,12:21,Boyce,Liberty,Boyce,Boston Boike,"Boston Boike, foulon",31-73,player_event,105,Eli Sancomb personal foul (Boston Boike draws the foul),2,741.0,foul_drawn,
+6650557,2nd Half,105,11:30,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, foul shooting",37-75,player_event,117,Eli Sancomb shooting foul (Boston Boike draws the foul),2,690.0,foul_committed,shooting
+6650557,2nd Half,106,11:30,Boyce,Liberty,Boyce,Boston Boike,"Boston Boike, foulon",37-75,player_event,117,Eli Sancomb shooting foul (Boston Boike draws the foul),2,690.0,foul_drawn,
+6650557,2nd Half,109,11:11,Boyce,Liberty,Boyce,Luke Bee,"Luke Bee, foul shooting",38-77,player_event,120,Luke Bee shooting foul (Cobi Campbell draws the foul),2,671.0,foul_committed,shooting
+6650557,2nd Half,110,11:11,Boyce,Liberty,Liberty,Cobi Campbell,"Cobi Campbell, foulon",38-77,player_event,120,Luke Bee shooting foul (Cobi Campbell draws the foul),2,671.0,foul_drawn,
+6650557,2nd Half,122,09:38,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, foul personal",41-80,player_event,135,Andrew Thomas personal foul (Drew Grimes draws the foul),2,578.0,foul_committed,personal
+6650557,2nd Half,123,09:38,Boyce,Liberty,Liberty,Drew Grimes,"Drew Grimes, foulon",41-80,player_event,135,Andrew Thomas personal foul (Drew Grimes draws the foul),2,578.0,foul_drawn,
+6650557,2nd Half,168,06:05,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, foul shooting",47-88,player_event,184,Zander Carter shooting foul (Garrett Hatcher draws the foul),2,365.0,foul_committed,shooting
+6650557,2nd Half,169,06:05,Boyce,Liberty,Boyce,Garrett Hatcher,"Garrett Hatcher, foulon",47-88,player_event,184,Zander Carter shooting foul (Garrett Hatcher draws the foul),2,365.0,foul_drawn,
+6650557,2nd Half,201,04:41,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, foul personal",48-91,player_event,218,Andrew Thomas personal foul (Reece Davidson draws the foul),2,281.0,foul_committed,personal
+6650557,2nd Half,202,04:41,Boyce,Liberty,Liberty,Reece Davidson,"Reece Davidson, foulon",48-91,player_event,218,Andrew Thomas personal foul (Reece Davidson draws the foul),2,281.0,foul_drawn,
+6650557,2nd Half,214,03:33,Boyce,Liberty,Liberty,Reece Davidson,"Reece Davidson, foul personal",48-99,player_event,230,Reece Davidson personal foul (Josh Sangalli draws the foul),2,213.0,foul_committed,personal
+6650557,2nd Half,215,03:33,Boyce,Liberty,Boyce,Josh Sangalli,"Josh Sangalli, foulon",48-99,player_event,230,Reece Davidson personal foul (Josh Sangalli draws the foul),2,213.0,foul_drawn,
+6650557,2nd Half,254,00:55,Boyce,Liberty,Boyce,Louis Monroe,"Louis Monroe, foul personal",54-109,player_event,272,Louis Monroe personal foul (Cobi Campbell draws the foul),2,55.0,foul_committed,personal
+6650557,2nd Half,255,00:55,Boyce,Liberty,Liberty,Cobi Campbell,"Cobi Campbell, foulon",54-109,player_event,272,Louis Monroe personal foul (Cobi Campbell draws the foul),2,55.0,foul_drawn,

@@ -1,0 +1,13 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653326,1st Half,61,13:54,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, steal",2-5,player_event,66,Rajan Roberts turnover (lost ball) (Daniel Jacobsen steals),1,834.0,steal
+6653326,1st Half,93,10:50,Valparaiso,Purdue,Purdue,Omer Mayer,"Omer Mayer, steal",4-10,player_event,101,Rajan Roberts turnover (bad pass) (Omer Mayer steals),1,650.0,steal
+6653326,1st Half,165,04:24,Valparaiso,Purdue,Valparaiso,Bruno Alocen,"Bruno Alocen, steal",9-23,player_event,180,Daniel Jacobsen turnover (lost ball) (Bruno Alocen steals),1,264.0,steal
+6653326,1st Half,187,01:48,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, steal",15-29,player_event,201,Luke Ertel turnover (lost ball) (JT Pettigrew steals),1,108.0,steal
+6653326,1st Half,194,00:43,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, steal",17-32,player_event,209,JT Pettigrew turnover (lost ball) (C.J. Cox steals),1,43.0,steal
+6653326,2nd Half,10,19:47,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, steal",20-32,player_event,10,Omer Mayer turnover (bad pass) (Rakim Chaney steals),2,1187.0,steal
+6653326,2nd Half,12,19:30,Valparaiso,Purdue,Purdue,Omer Mayer,"Omer Mayer, steal",20-32,player_event,12,Justus McNair turnover (bad pass) (Omer Mayer steals),2,1170.0,steal
+6653326,2nd Half,20,18:18,Valparaiso,Purdue,Valparaiso,Bruno Alocen,"Bruno Alocen, steal",22-34,player_event,21,Daniel Jacobsen turnover (lost ball) (Bruno Alocen steals),2,1098.0,steal
+6653326,2nd Half,46,15:25,Valparaiso,Purdue,Purdue,Omer Mayer,"Omer Mayer, steal",28-39,player_event,47,Sader Servilus turnover (lost ball) (Omer Mayer steals),2,925.0,steal
+6653326,2nd Half,112,10:28,Valparaiso,Purdue,Purdue,Jack Benter,"Jack Benter, steal",36-43,player_event,116,Terron Garrett turnover (lost ball) (Jack Benter steals),2,628.0,steal
+6653326,1 OT,50,00:50,Valparaiso,Purdue,Valparaiso,Justus McNair,"Justus McNair, steal",64-68,player_event,55,Gicarri Harris turnover (lost ball) (Justus McNair steals),3,50.0,steal
+6653326,2 OT,42,02:02,Valparaiso,Purdue,Purdue,Jack Benter,"Jack Benter, steal",77-76,player_event,41,Rajan Roberts turnover (lost ball) (Jack Benter steals),4,122.0,steal

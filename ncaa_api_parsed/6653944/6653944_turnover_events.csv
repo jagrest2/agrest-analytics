@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653944,1st Half,24,17:38,UNT Dallas,UT Arlington,UT Arlington,Niko Bundalo,"Niko Bundalo, turnover badpass",2-6,player_event,27,Niko Bundalo turnover (bad pass),1,1058.0,turnover,player,bad_pass
+6653944,1st Half,36,17:24,UNT Dallas,UT Arlington,UNT Dallas,Bryant Odunayo,"Bryant Odunayo, turnover lostball",2-8,player_event,39,Bryant Odunayo turnover (lost ball),1,1044.0,turnover,player,lost_ball
+6653944,1st Half,37,17:19,UNT Dallas,UT Arlington,UT Arlington,Niko Bundalo,"Niko Bundalo, turnover lostball",2-8,player_event,40,Niko Bundalo turnover (lost ball),1,1039.0,turnover,player,lost_ball
+6653944,1st Half,132,09:45,UNT Dallas,UT Arlington,UNT Dallas,Santana Spivey,"Santana Spivey, turnover badpass",12-21,player_event,135,Santana Spivey turnover (bad pass),1,585.0,turnover,player,bad_pass
+6653944,1st Half,133,09:32,UNT Dallas,UT Arlington,UT Arlington,Tycen McDaniels,"Tycen McDaniels, turnover lostball",12-21,player_event,136,Tycen McDaniels turnover (lost ball),1,572.0,turnover,player,lost_ball
+6653944,1st Half,166,07:47,UNT Dallas,UT Arlington,UT Arlington,Tycen McDaniels,"Tycen McDaniels, turnover badpass",14-21,player_event,168,Tycen McDaniels turnover (bad pass),1,467.0,turnover,player,bad_pass
+6653944,1st Half,170,07:25,UNT Dallas,UT Arlington,UNT Dallas,Christian Cranford,"Christian Cranford, turnover lostball",14-21,player_event,171,Christian Cranford turnover (lost ball),1,445.0,turnover,player,lost_ball
+6653944,1st Half,183,06:04,UNT Dallas,UT Arlington,UT Arlington,Noah Shelby,"Noah Shelby, turnover lostball",14-24,player_event,183,Noah Shelby turnover (lost ball),1,364.0,turnover,player,lost_ball
+6653944,1st Half,187,05:56,UNT Dallas,UT Arlington,UNT Dallas,Bryant Odunayo,"Bryant Odunayo, turnover badpass",14-24,player_event,187,Bryant Odunayo turnover (bad pass),1,356.0,turnover,player,bad_pass
+6653944,2nd Half,21,18:52,UNT Dallas,UT Arlington,UT Arlington,Tristan Hankins,"Tristan Hankins, turnover badpass",22-44,player_event,22,Tristan Hankins turnover (bad pass),2,1132.0,turnover,player,bad_pass
+6653944,2nd Half,30,17:45,UNT Dallas,UT Arlington,UT Arlington,Mier Panoam,"Mier Panoam, turnover badpass",25-46,player_event,32,Mier Panoam turnover (bad pass),2,1065.0,turnover,player,bad_pass
+6653944,2nd Half,32,17:16,UNT Dallas,UT Arlington,UT Arlington,Niko Bundalo,"Niko Bundalo, turnover badpass",27-46,player_event,34,Niko Bundalo turnover (bad pass),2,1036.0,turnover,player,bad_pass
+6653944,2nd Half,59,15:29,UNT Dallas,UT Arlington,UNT Dallas,Donnie Thomas,"Donnie Thomas, turnover lostball",29-48,player_event,63,Donnie Thomas turnover (lost ball),2,929.0,turnover,player,lost_ball
+6653944,2nd Half,91,13:00,UNT Dallas,UT Arlington,UT Arlington,Tycen McDaniels,"Tycen McDaniels, turnover badpass",31-56,player_event,95,Tycen McDaniels turnover (bad pass),2,780.0,turnover,player,bad_pass
+6653944,2nd Half,96,12:15,UNT Dallas,UT Arlington,UNT Dallas,Elijah Moraros,"Elijah Moraros, turnover badpass",33-58,player_event,99,Elijah Moraros turnover (bad pass),2,735.0,turnover,player,bad_pass
+6653944,2nd Half,110,10:51,UNT Dallas,UT Arlington,UT Arlington,Mier Panoam,"Mier Panoam, turnover lostball",35-62,player_event,116,Mier Panoam turnover (lost ball),2,651.0,turnover,player,lost_ball
+6653944,2nd Half,168,06:41,UNT Dallas,UT Arlington,UT Arlington,Mier Panoam,"Mier Panoam, turnover badpass",44-72,player_event,179,Mier Panoam turnover (bad pass),2,401.0,turnover,player,bad_pass
+6653944,2nd Half,175,06:29,UNT Dallas,UT Arlington,UT Arlington,Jayden Parker,"Jayden Parker, turnover badpass",44-72,player_event,185,Jayden Parker turnover (bad pass),2,389.0,turnover,player,bad_pass
+6653944,2nd Half,207,04:48,UNT Dallas,UT Arlington,UNT Dallas,Donnie Thomas,"Donnie Thomas, turnover badpass",46-74,player_event,222,Donnie Thomas turnover (bad pass),2,288.0,turnover,player,bad_pass
+6653944,2nd Half,243,02:45,UNT Dallas,UT Arlington,UNT Dallas,Trae Johnson,"Trae Johnson, turnover badpass",52-81,player_event,259,Trae Johnson turnover (bad pass),2,165.0,turnover,player,bad_pass

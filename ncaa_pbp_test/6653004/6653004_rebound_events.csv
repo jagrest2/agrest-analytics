@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653004,1st Half,11,18:59:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, rebound defensive",3-3,player_event,1,1139.0,rebound,defensive,player,False
+6653004,1st Half,13,18:46:00,Jackson St.,Texas Tech,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",3-3,player_event,1,1126.0,rebound,defensive,player,False
+6653004,1st Half,15,18:25:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, rebound defensive",3-3,player_event,1,1105.0,rebound,defensive,player,False
+6653004,1st Half,17,18:06:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, rebound defensive",3-3,player_event,1,1086.0,rebound,defensive,player,False
+6653004,1st Half,27,17:13:00,Jackson St.,Texas Tech,Jackson St.,Ebo Wilson,"Ebo Wilson, rebound defensive",6-3,player_event,1,1033.0,rebound,defensive,player,False
+6653004,1st Half,29,16:35:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, rebound defensive",6-3,player_event,1,995.0,rebound,defensive,player,False
+6653004,1st Half,42,15:49:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, rebound offensive",6-5,player_event,1,949.0,rebound,offensive,player,False
+6653004,1st Half,53,15:10:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, rebound defensive",6-9,player_event,1,910.0,rebound,defensive,player,False
+6653004,1st Half,55,15:00:00,Jackson St.,Texas Tech,Texas Tech,Team,"Team, rebound offensivedeadball",6-9,player_event,1,900.0,rebound,offensive,team,True
+6653004,1st Half,56,15:00:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",6-9,player_event,1,900.0,rebound,defensive,player,False
+6653004,1st Half,63,14:38:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, rebound defensive",6-9,player_event,1,878.0,rebound,defensive,player,False
+6653004,1st Half,72,14:24:00,Jackson St.,Texas Tech,Texas Tech,Team,"Team, rebound offensivedeadball",6-9,player_event,1,864.0,rebound,offensive,team,True
+6653004,1st Half,79,13:55:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, rebound defensive",7-10,player_event,1,835.0,rebound,defensive,player,False
+6653004,1st Half,82,13:14:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, rebound defensive",7-13,player_event,1,794.0,rebound,defensive,player,False
+6653004,1st Half,92,12:51:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, rebound offensive",7-13,player_event,1,771.0,rebound,offensive,player,False
+6653004,1st Half,94,12:45:00,Jackson St.,Texas Tech,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",7-13,player_event,1,765.0,rebound,defensive,player,False
+6653004,1st Half,96,12:33:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensive team;",7-13,player_event,1,753.0,rebound,offensive,team,False
+6653004,1st Half,101,11:52:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, rebound defensive",7-15,player_event,1,712.0,rebound,defensive,player,False
+6653004,1st Half,103,11:43:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, rebound defensive",7-15,player_event,1,703.0,rebound,defensive,player,False
+6653004,1st Half,107,11:07:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, rebound offensive",10-15,player_event,1,667.0,rebound,offensive,player,False
+6653004,1st Half,124,09:45:00,Jackson St.,Texas Tech,Jackson St.,DJ Davis,"DJ Davis, rebound defensive",12-19,player_event,1,585.0,rebound,defensive,player,False
+6653004,1st Half,126,09:35:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, rebound defensive",12-19,player_event,1,575.0,rebound,defensive,player,False
+6653004,1st Half,136,08:52:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",12-22,player_event,1,532.0,rebound,defensive,player,False
+6653004,1st Half,139,08:25:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound offensive",12-22,player_event,1,505.0,rebound,offensive,player,False
+6653004,1st Half,146,08:16:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, rebound defensive",12-22,player_event,1,496.0,rebound,defensive,player,False
+6653004,1st Half,149,08:08:00,Jackson St.,Texas Tech,Jackson St.,Delyle Williams,"Delyle Williams, rebound defensive",12-22,player_event,1,488.0,rebound,defensive,player,False
+6653004,1st Half,152,07:25:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",15-22,player_event,1,445.0,rebound,defensive,player,False
+6653004,1st Half,166,06:55:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensivedeadball",15-22,player_event,1,415.0,rebound,offensive,team,True
+6653004,1st Half,179,05:41:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, rebound defensive",16-27,player_event,1,341.0,rebound,defensive,player,False
+6653004,1st Half,186,05:41:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensivedeadball",16-27,player_event,1,341.0,rebound,offensive,team,True
+6653004,1st Half,193,05:21:00,Jackson St.,Texas Tech,Texas Tech,Damarion Dennis,"Damarion Dennis, rebound defensive",16-27,player_event,1,321.0,rebound,defensive,player,False
+6653004,1st Half,195,05:13:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",16-27,player_event,1,313.0,rebound,defensive,player,False
+6653004,1st Half,197,05:04:00,Jackson St.,Texas Tech,Texas Tech,Damarion Dennis,"Damarion Dennis, rebound defensive",16-27,player_event,1,304.0,rebound,defensive,player,False
+6653004,1st Half,200,04:19:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, rebound defensive",16-29,player_event,1,259.0,rebound,defensive,player,False
+6653004,1st Half,202,04:07:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",16-29,player_event,1,247.0,rebound,defensive,player,False
+6653004,1st Half,206,03:50:00,Jackson St.,Texas Tech,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",16-29,player_event,1,230.0,rebound,defensive,player,False
+6653004,1st Half,208,03:25:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, rebound defensive",16-29,player_event,1,205.0,rebound,defensive,player,False
+6653004,1st Half,218,02:49:00,Jackson St.,Texas Tech,Texas Tech,Team,"Team, rebound defensive team;",16-31,player_event,1,169.0,rebound,defensive,team,False
+6653004,1st Half,224,02:34:00,Jackson St.,Texas Tech,Texas Tech,Team,"Team, rebound offensivedeadball",16-32,player_event,1,154.0,rebound,offensive,team,True
+6653004,1st Half,241,01:12:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, rebound defensive",18-37,player_event,1,72.0,rebound,defensive,player,False
+6653004,1st Half,257,00:33:70,Jackson St.,Texas Tech,Texas Tech,Team,"Team, rebound offensivedeadball",18-37,player_event,1,33.7,rebound,offensive,team,True
+6653004,1st Half,261,00:16:50,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, rebound defensive",18-38,player_event,1,16.5,rebound,defensive,player,False
+6653004,1st Half,265,00:09:60,Jackson St.,Texas Tech,Texas Tech,Team,"Team, rebound offensivedeadball",18-38,player_event,1,9.6,rebound,offensive,team,True
+6653004,1st Half,269,00:07:50,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",18-38,player_event,1,7.5,rebound,defensive,player,False
+6653004,1st Half,271,00:00:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensivedeadball",18-38,player_event,1,0.0,rebound,offensive,team,True
+6653004,2nd Half,14,19:06:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound offensive",18-40,player_event,2,1146.0,rebound,offensive,player,False
+6653004,2nd Half,17,18:54:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound defensive team;",18-40,player_event,2,1134.0,rebound,defensive,team,False
+6653004,2nd Half,27,18:05:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, rebound offensive",20-40,player_event,2,1085.0,rebound,offensive,player,False
+6653004,2nd Half,34,17:19:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, rebound defensive",20-44,player_event,2,1039.0,rebound,defensive,player,False
+6653004,2nd Half,36,17:10:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, rebound offensive",20-44,player_event,2,1030.0,rebound,offensive,player,False
+6653004,2nd Half,38,17:06:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, rebound defensive",20-44,player_event,2,1026.0,rebound,defensive,player,False
+6653004,2nd Half,54,15:58:00,Jackson St.,Texas Tech,Texas Tech,Dra Gibbs-Lawhorn,"Dra Gibbs-Lawhorn, rebound defensive",22-50,player_event,2,958.0,rebound,defensive,player,False
+6653004,2nd Half,56,15:54:00,Jackson St.,Texas Tech,Texas Tech,Team,"Team, rebound offensivedeadball",22-50,player_event,2,954.0,rebound,offensive,team,True
+6653004,2nd Half,62,15:33:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, rebound defensive",22-51,player_event,2,933.0,rebound,defensive,player,False
+6653004,2nd Half,84,14:00:00,Jackson St.,Texas Tech,Jackson St.,Delyle Williams,"Delyle Williams, rebound offensive",22-55,player_event,2,840.0,rebound,offensive,player,False
+6653004,2nd Half,86,13:48:00,Jackson St.,Texas Tech,Texas Tech,Dra Gibbs-Lawhorn,"Dra Gibbs-Lawhorn, rebound defensive",22-55,player_event,2,828.0,rebound,defensive,player,False
+6653004,2nd Half,88,13:37:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, rebound offensive",22-55,player_event,2,817.0,rebound,offensive,player,False
+6653004,2nd Half,90,13:28:00,Jackson St.,Texas Tech,Jackson St.,Chip Brunt,"Chip Brunt, rebound defensive",22-55,player_event,2,808.0,rebound,defensive,player,False
+6653004,2nd Half,102,12:54:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensivedeadball",22-58,player_event,2,774.0,rebound,offensive,team,True
+6653004,2nd Half,109,12:27:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound defensive team;",23-58,player_event,2,747.0,rebound,defensive,team,False
+6653004,2nd Half,114,11:56:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, rebound defensive",23-58,player_event,2,716.0,rebound,defensive,player,False
+6653004,2nd Half,130,10:50:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, rebound offensive",25-61,player_event,2,650.0,rebound,offensive,player,False
+6653004,2nd Half,134,10:47:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, rebound defensive",25-61,player_event,2,647.0,rebound,defensive,player,False
+6653004,2nd Half,146,10:19:00,Jackson St.,Texas Tech,Jackson St.,AT Manyuon,"AT Manyuon, rebound offensive",25-61,player_event,2,619.0,rebound,offensive,player,False
+6653004,2nd Half,156,09:06:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound defensive team;",27-63,player_event,2,546.0,rebound,defensive,team,False
+6653004,2nd Half,177,08:07:00,Jackson St.,Texas Tech,Texas Tech,Team,"Team, rebound offensive team;",29-65,player_event,2,487.0,rebound,offensive,team,False
+6653004,2nd Half,179,08:01:00,Jackson St.,Texas Tech,Jackson St.,Chip Brunt,"Chip Brunt, rebound defensive",29-65,player_event,2,481.0,rebound,defensive,player,False
+6653004,2nd Half,189,07:18:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, rebound defensive",29-65,player_event,2,438.0,rebound,defensive,player,False
+6653004,2nd Half,194,06:22:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensivedeadball",31-67,player_event,2,382.0,rebound,offensive,team,True
+6653004,2nd Half,210,05:48:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, rebound defensive",32-69,player_event,2,348.0,rebound,defensive,player,False
+6653004,2nd Half,223,04:53:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, rebound defensive",34-69,player_event,2,293.0,rebound,defensive,player,False
+6653004,2nd Half,233,03:56:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensive team;",36-71,player_event,2,236.0,rebound,offensive,team,False
+6653004,2nd Half,240,03:49:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensive team;",36-71,player_event,2,229.0,rebound,offensive,team,False
+6653004,2nd Half,242,03:46:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound offensivedeadball",36-71,player_event,2,226.0,rebound,offensive,team,True
+6653004,2nd Half,258,02:01:00,Jackson St.,Texas Tech,Texas Tech,Amari Barrett,"Amari Barrett, rebound defensive",39-73,player_event,2,121.0,rebound,defensive,player,False
+6653004,2nd Half,260,01:51:00,Jackson St.,Texas Tech,Texas Tech,Marial Akuentok,"Marial Akuentok, rebound offensive",39-73,player_event,2,111.0,rebound,offensive,player,False
+6653004,2nd Half,262,01:41:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",39-73,player_event,2,101.0,rebound,defensive,player,False
+6653004,2nd Half,268,01:35:00,Jackson St.,Texas Tech,Texas Tech,Damarion Dennis,"Damarion Dennis, rebound defensive",39-73,player_event,2,95.0,rebound,defensive,player,False
+6653004,2nd Half,271,01:32:00,Jackson St.,Texas Tech,Texas Tech,Amari Barrett,"Amari Barrett, rebound offensive",39-74,player_event,2,92.0,rebound,offensive,player,False
+6653004,2nd Half,280,01:12:00,Jackson St.,Texas Tech,Jackson St.,Ebo Wilson,"Ebo Wilson, rebound defensive",39-76,player_event,2,72.0,rebound,defensive,player,False
+6653004,2nd Half,282,00:52:60,Jackson St.,Texas Tech,Jackson St.,Team,"Team, rebound defensive team;",39-76,player_event,2,52.6,rebound,defensive,team,False
+6653004,2nd Half,284,00:37:10,Jackson St.,Texas Tech,Texas Tech,Marial Akuentok,"Marial Akuentok, rebound defensive",39-76,player_event,2,37.1,rebound,defensive,player,False

@@ -1,0 +1,77 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652967,1st Half,6,19:18,Toledo,Marshall,Marshall,Khaman Maker,"Khaman Maker, foul shooting",0-0,player_event,7,Khaman Maker shooting foul (Austin Parks draws the foul),1,1158.0,foul_committed,shooting
+6652967,1st Half,7,19:18,Toledo,Marshall,Toledo,Austin Parks,"Austin Parks, foulon",0-0,player_event,7,Khaman Maker shooting foul (Austin Parks draws the foul),1,1158.0,foul_drawn,
+6652967,1st Half,18,18:01,Toledo,Marshall,Toledo,"Will James, Jr.","Will James, Jr., foul personal",1-0,player_event,21,"Will James, Jr. personal foul (Bryce Slay draws the foul)",1,1081.0,foul_committed,personal
+6652967,1st Half,19,18:01,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foulon",1-0,player_event,21,"Will James, Jr. personal foul (Bryce Slay draws the foul)",1,1081.0,foul_drawn,
+6652967,1st Half,22,17:49,Toledo,Marshall,Toledo,Sean Jones,"Sean Jones, foul shooting",1-0,player_event,24,Sean Jones shooting foul (Bryce Slay draws the foul),1,1069.0,foul_committed,shooting
+6652967,1st Half,23,17:49,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foulon",1-0,player_event,24,Sean Jones shooting foul (Bryce Slay draws the foul),1,1069.0,foul_drawn,
+6652967,1st Half,39,15:34,Toledo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, foul personal",7-8,player_event,43,Emmanuel Manyuon personal foul (Austin Parks draws the foul),1,934.0,foul_committed,personal
+6652967,1st Half,40,15:34,Toledo,Marshall,Toledo,Austin Parks,"Austin Parks, foulon",7-8,player_event,43,Emmanuel Manyuon personal foul (Austin Parks draws the foul),1,934.0,foul_drawn,
+6652967,1st Half,46,15:28,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foul personal",7-8,player_event,49,Noah Otshudi personal foul (Mynor Strong draws the foul),1,928.0,foul_committed,personal
+6652967,1st Half,47,15:28,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, foulon",7-8,player_event,49,Noah Otshudi personal foul (Mynor Strong draws the foul),1,928.0,foul_drawn,
+6652967,1st Half,50,15:21,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, foul personal",7-8,player_event,52,Erich Harding personal foul (Jaylan Ouwinga draws the foul),1,921.0,foul_committed,personal
+6652967,1st Half,51,15:21,Toledo,Marshall,Toledo,Jaylan Ouwinga,"Jaylan Ouwinga, foulon",7-8,player_event,52,Erich Harding personal foul (Jaylan Ouwinga draws the foul),1,921.0,foul_drawn,
+6652967,1st Half,53,15:03,Toledo,Marshall,Toledo,Rich Barron,"Rich Barron, foul personal",9-8,player_event,54,Rich Barron personal foul (Erich Harding draws the foul),1,903.0,foul_committed,personal
+6652967,1st Half,54,15:03,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, foulon",9-8,player_event,54,Rich Barron personal foul (Erich Harding draws the foul),1,903.0,foul_drawn,
+6652967,1st Half,69,13:21,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foul personal",9-14,player_event,73,Bryce Slay personal foul (Mynor Strong draws the foul),1,801.0,foul_committed,personal
+6652967,1st Half,70,13:21,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, foulon",9-14,player_event,73,Bryce Slay personal foul (Mynor Strong draws the foul),1,801.0,foul_drawn,
+6652967,1st Half,85,13:00,Toledo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul personal",9-14,player_event,89,"Luke Rasmussen personal foul (Will James, Jr. draws the foul)",1,780.0,foul_committed,personal
+6652967,1st Half,86,13:00,Toledo,Marshall,Toledo,"Will James, Jr.","Will James, Jr., foulon",9-14,player_event,89,"Luke Rasmussen personal foul (Will James, Jr. draws the foul)",1,780.0,foul_drawn,
+6652967,1st Half,91,12:56,Toledo,Marshall,Toledo,"Will James, Jr.","Will James, Jr., foul personal",9-14,player_event,94,"Will James, Jr. personal foul (Bryce Slay draws the foul)",1,776.0,foul_committed,personal
+6652967,1st Half,92,12:56,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foulon",9-14,player_event,94,"Will James, Jr. personal foul (Bryce Slay draws the foul)",1,776.0,foul_drawn,
+6652967,1st Half,120,10:57,Toledo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul personal",9-21,player_event,126,Luke Rasmussen personal foul (Jaylan Ouwinga draws the foul),1,657.0,foul_committed,personal
+6652967,1st Half,121,10:57,Toledo,Marshall,Toledo,Jaylan Ouwinga,"Jaylan Ouwinga, foulon",9-21,player_event,126,Luke Rasmussen personal foul (Jaylan Ouwinga draws the foul),1,657.0,foul_drawn,
+6652967,1st Half,139,09:48,Toledo,Marshall,Marshall,Khaman Maker,"Khaman Maker, foul shooting",11-21,player_event,148,Khaman Maker shooting foul (Austin Parks draws the foul),1,588.0,foul_committed,shooting
+6652967,1st Half,140,09:48,Toledo,Marshall,Toledo,Austin Parks,"Austin Parks, foulon",11-21,player_event,148,Khaman Maker shooting foul (Austin Parks draws the foul),1,588.0,foul_drawn,
+6652967,1st Half,159,08:35,Toledo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, foul personal",11-25,player_event,170,Emmanuel Manyuon personal foul (Mynor Strong draws the foul),1,515.0,foul_committed,personal
+6652967,1st Half,160,08:35,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, foulon",11-25,player_event,170,Emmanuel Manyuon personal foul (Mynor Strong draws the foul),1,515.0,foul_drawn,
+6652967,1st Half,167,08:11,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, foul personal",13-25,player_event,178,Erich Harding personal foul (Chris Riddle draws the foul),1,491.0,foul_committed,personal
+6652967,1st Half,168,08:11,Toledo,Marshall,Toledo,Chris Riddle,"Chris Riddle, foulon",13-25,player_event,178,Erich Harding personal foul (Chris Riddle draws the foul),1,491.0,foul_drawn,
+6652967,1st Half,184,07:50,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, foul personal",14-25,player_event,195,Mynor Strong personal foul (Erich Harding draws the foul),1,470.0,foul_committed,personal
+6652967,1st Half,185,07:50,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, foulon",14-25,player_event,195,Mynor Strong personal foul (Erich Harding draws the foul),1,470.0,foul_drawn,
+6652967,1st Half,202,06:10,Toledo,Marshall,Toledo,Austin Parks,"Austin Parks, foul personal",16-27,player_event,215,Austin Parks personal foul (Erich Harding draws the foul),1,370.0,foul_committed,personal
+6652967,1st Half,203,06:10,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, foulon",16-27,player_event,215,Austin Parks personal foul (Erich Harding draws the foul),1,370.0,foul_drawn,
+6652967,1st Half,206,06:04,Toledo,Marshall,Toledo,Austin Parks,"Austin Parks, foul personal",16-27,player_event,219,Austin Parks personal foul (Erich Harding draws the foul),1,364.0,foul_committed,personal
+6652967,1st Half,207,06:04,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, foulon",16-27,player_event,219,Austin Parks personal foul (Erich Harding draws the foul),1,364.0,foul_drawn,
+6652967,1st Half,247,02:42,Toledo,Marshall,Toledo,Rich Barron,"Rich Barron, foul shooting",24-31,player_event,265,Rich Barron shooting foul (Luke Rasmussen draws the foul),1,162.0,foul_committed,shooting
+6652967,1st Half,248,02:42,Toledo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foulon",24-31,player_event,265,Rich Barron shooting foul (Luke Rasmussen draws the foul),1,162.0,foul_drawn,
+6652967,1st Half,251,02:25,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foul shooting",24-32,player_event,268,Bryce Slay shooting foul (Rich Barron draws the foul),1,145.0,foul_committed,shooting
+6652967,1st Half,252,02:25,Toledo,Marshall,Toledo,Rich Barron,"Rich Barron, foulon",24-32,player_event,268,Bryce Slay shooting foul (Rich Barron draws the foul),1,145.0,foul_drawn,
+6652967,1st Half,270,00:56,Toledo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul personal",27-34,player_event,290,Luke Rasmussen personal foul (Rich Barron draws the foul),1,56.0,foul_committed,personal
+6652967,1st Half,271,00:56,Toledo,Marshall,Toledo,Rich Barron,"Rich Barron, foulon",27-34,player_event,290,Luke Rasmussen personal foul (Rich Barron draws the foul),1,56.0,foul_drawn,
+6652967,1st Half,280,00:42,Toledo,Marshall,Toledo,Rich Barron,"Rich Barron, foul shooting",27-34,player_event,299,Rich Barron shooting foul (Noah Otshudi draws the foul),1,42.0,foul_committed,shooting
+6652967,1st Half,281,00:42,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foulon",27-34,player_event,299,Rich Barron shooting foul (Noah Otshudi draws the foul),1,42.0,foul_drawn,
+6652967,2nd Half,15,19:07,Toledo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, foul shooting",27-38,player_event,18,Emmanuel Manyuon shooting foul (Mynor Strong draws the foul),2,1147.0,foul_committed,shooting
+6652967,2nd Half,16,19:07,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, foulon",27-38,player_event,18,Emmanuel Manyuon shooting foul (Mynor Strong draws the foul),2,1147.0,foul_drawn,
+6652967,2nd Half,29,17:42,Toledo,Marshall,Marshall,Colt Langdon,"Colt Langdon, foul shooting",31-40,player_event,33,"Colt Langdon shooting foul (Will James, Jr. draws the foul)",2,1062.0,foul_committed,shooting
+6652967,2nd Half,30,17:42,Toledo,Marshall,Toledo,"Will James, Jr.","Will James, Jr., foulon",31-40,player_event,33,"Colt Langdon shooting foul (Will James, Jr. draws the foul)",2,1062.0,foul_drawn,
+6652967,2nd Half,41,17:18,Toledo,Marshall,Toledo,"Will James, Jr.","Will James, Jr., foul personal",31-40,player_event,45,"Will James, Jr. personal foul (Bryce Slay draws the foul)",2,1038.0,foul_committed,personal
+6652967,2nd Half,42,17:18,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foulon",31-40,player_event,45,"Will James, Jr. personal foul (Bryce Slay draws the foul)",2,1038.0,foul_drawn,
+6652967,2nd Half,57,15:56,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foul shooting",33-42,player_event,63,Noah Otshudi shooting foul (Sean Jones draws the foul),2,956.0,foul_committed,shooting
+6652967,2nd Half,58,15:56,Toledo,Marshall,Toledo,Sean Jones,"Sean Jones, foulon",33-42,player_event,63,Noah Otshudi shooting foul (Sean Jones draws the foul),2,956.0,foul_drawn,
+6652967,2nd Half,70,15:13,Toledo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul personal",35-44,player_event,75,Luke Rasmussen personal foul (Rich Barron draws the foul),2,913.0,foul_committed,personal
+6652967,2nd Half,71,15:13,Toledo,Marshall,Toledo,Rich Barron,"Rich Barron, foulon",35-44,player_event,75,Luke Rasmussen personal foul (Rich Barron draws the foul),2,913.0,foul_drawn,
+6652967,2nd Half,77,14:51,Toledo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, foul shooting",37-44,player_event,82,Fazl Oshodi shooting foul (Jaylan Ouwinga draws the foul),2,891.0,foul_committed,shooting
+6652967,2nd Half,78,14:51,Toledo,Marshall,Toledo,Jaylan Ouwinga,"Jaylan Ouwinga, foulon",37-44,player_event,82,Fazl Oshodi shooting foul (Jaylan Ouwinga draws the foul),2,891.0,foul_drawn,
+6652967,2nd Half,127,10:22,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, foul shooting",54-54,player_event,137,Mynor Strong shooting foul (Khaman Maker draws the foul),2,622.0,foul_committed,shooting
+6652967,2nd Half,128,10:22,Toledo,Marshall,Marshall,Khaman Maker,"Khaman Maker, foulon",54-54,player_event,137,Mynor Strong shooting foul (Khaman Maker draws the foul),2,622.0,foul_drawn,
+6652967,2nd Half,136,09:57,Toledo,Marshall,Marshall,Khaman Maker,"Khaman Maker, foul shooting",56-55,player_event,146,Khaman Maker shooting foul (Austin Parks draws the foul),2,597.0,foul_committed,shooting
+6652967,2nd Half,137,09:57,Toledo,Marshall,Toledo,Austin Parks,"Austin Parks, foulon",56-55,player_event,146,Khaman Maker shooting foul (Austin Parks draws the foul),2,597.0,foul_drawn,
+6652967,2nd Half,151,08:32,Toledo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, foul shooting",60-60,player_event,162,Luke Rasmussen shooting foul (Mynor Strong draws the foul),2,512.0,foul_committed,shooting
+6652967,2nd Half,152,08:32,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, foulon",60-60,player_event,162,Luke Rasmussen shooting foul (Mynor Strong draws the foul),2,512.0,foul_drawn,
+6652967,2nd Half,187,04:11,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, foul personal",69-69,player_event,202,Erich Harding personal foul (Angel Montas Jr. draws the foul),2,251.0,foul_committed,personal
+6652967,2nd Half,188,04:11,Toledo,Marshall,Toledo,Angel Montas Jr.,"Angel Montas Jr., foulon",69-69,player_event,202,Erich Harding personal foul (Angel Montas Jr. draws the foul),2,251.0,foul_drawn,
+6652967,2nd Half,203,03:41,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foul personal",69-69,player_event,219,Noah Otshudi personal foul (Sean Jones draws the foul),2,221.0,foul_committed,personal
+6652967,2nd Half,204,03:41,Toledo,Marshall,Toledo,Sean Jones,"Sean Jones, foulon",69-69,player_event,219,Noah Otshudi personal foul (Sean Jones draws the foul),2,221.0,foul_drawn,
+6652967,2nd Half,217,02:45,Toledo,Marshall,Toledo,Rich Barron,"Rich Barron, foul shooting",73-71,player_event,233,Rich Barron shooting foul (Bryce Slay draws the foul),2,165.0,foul_committed,shooting
+6652967,2nd Half,218,02:45,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, foulon",73-71,player_event,233,Rich Barron shooting foul (Bryce Slay draws the foul),2,165.0,foul_drawn,
+6652967,2nd Half,223,02:19,Toledo,Marshall,Toledo,Rich Barron,"Rich Barron, foul personal",73-71,player_event,239,Rich Barron personal foul (Emmanuel Manyuon draws the foul),2,139.0,foul_committed,personal
+6652967,2nd Half,224,02:19,Toledo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, foulon",73-71,player_event,239,Rich Barron personal foul (Emmanuel Manyuon draws the foul),2,139.0,foul_drawn,
+6652967,2nd Half,230,01:33,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, foul shooting",75-73,player_event,245,Mynor Strong shooting foul (Noah Otshudi draws the foul),2,93.0,foul_committed,shooting
+6652967,2nd Half,231,01:33,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, foulon",75-73,player_event,245,Mynor Strong shooting foul (Noah Otshudi draws the foul),2,93.0,foul_drawn,
+6652967,2nd Half,253,00:24,Toledo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, foul personal",77-74,player_event,271,Boubacar Djigo personal foul (Angel Montas Jr. draws the foul),2,24.0,foul_committed,personal
+6652967,2nd Half,254,00:24,Toledo,Marshall,Toledo,Angel Montas Jr.,"Angel Montas Jr., foulon",77-74,player_event,271,Boubacar Djigo personal foul (Angel Montas Jr. draws the foul),2,24.0,foul_drawn,
+6652967,2nd Half,261,00:13,Toledo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, foul personal",78-76,player_event,278,Boubacar Djigo personal foul (Angel Montas Jr. draws the foul),2,13.0,foul_committed,personal
+6652967,2nd Half,262,00:13,Toledo,Marshall,Toledo,Angel Montas Jr.,"Angel Montas Jr., foulon",78-76,player_event,278,Boubacar Djigo personal foul (Angel Montas Jr. draws the foul),2,13.0,foul_drawn,
+6652967,2nd Half,265,00:04,Toledo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, foul personal",80-76,player_event,282,Emmanuel Manyuon personal foul (Sean Jones draws the foul),2,4.0,foul_committed,personal
+6652967,2nd Half,266,00:04,Toledo,Marshall,Toledo,Sean Jones,"Sean Jones, foulon",80-76,player_event,282,Emmanuel Manyuon personal foul (Sean Jones draws the foul),2,4.0,foul_drawn,

@@ -1,0 +1,14 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654788,1st Half,15,18:17,NJIT,Iona,Iona,Kosy Akametu,"Kosy Akametu, steal",0-0,player_event,17,Brandon Stores Jr. turnover (lost ball) (Kosy Akametu steals),1,1097.0,steal
+6654788,1st Half,82,11:09,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, steal",13-9,player_event,90,Alliou Fall turnover (lost ball) (Victor Vanderstraeten steals),1,669.0,steal
+6654788,1st Half,119,07:34,NJIT,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, steal",15-19,player_event,128,AJ Altobelli turnover (lost ball) (Sadiku Ibine Ayo steals),1,454.0,steal
+6654788,1st Half,162,04:02,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, steal",15-30,player_event,176,Rocco Awad turnover (lost ball) (Kevon Vanderhorst steals),1,242.0,steal
+6654788,1st Half,182,02:46,NJIT,Iona,NJIT,John Kelly,"John Kelly, steal",15-35,player_event,198,Alliou Fall turnover (bad pass) (John Kelly steals),1,166.0,steal
+6654788,2nd Half,16,19:18,NJIT,Iona,Iona,Kosy Akametu,"Kosy Akametu, steal",21-39,player_event,18,David Bolden turnover (bad pass) (Kosy Akametu steals),2,1158.0,steal
+6654788,2nd Half,34,16:31,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, steal",27-44,player_event,40,Kosy Akametu turnover (lost ball) (Victor Vanderstraeten steals),2,991.0,steal
+6654788,2nd Half,123,09:33,NJIT,Iona,NJIT,John Kelly,"John Kelly, steal",35-56,player_event,137,Keyshawn Mitchell turnover (lost ball) (John Kelly steals),2,573.0,steal
+6654788,2nd Half,129,08:56,NJIT,Iona,NJIT,David Bolden,"David Bolden, steal",37-56,player_event,144,Keyshawn Mitchell turnover (lost ball) (David Bolden steals),2,536.0,steal
+6654788,2nd Half,148,07:22,NJIT,Iona,NJIT,AJ Altobelli,"AJ Altobelli, steal",43-60,player_event,164,Sadiku Ibine Ayo turnover (lost ball) (AJ Altobelli steals),2,442.0,steal
+6654788,2nd Half,157,07:03,NJIT,Iona,NJIT,AJ Altobelli,"AJ Altobelli, steal",43-60,player_event,174,Aiden Disu turnover (lost ball) (AJ Altobelli steals),2,423.0,steal
+6654788,2nd Half,213,01:49,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, steal",49-68,player_event,238,"Mario Tatum, Jr. turnover (lost ball) (Aiden Disu steals)",2,109.0,steal
+6654788,2nd Half,237,00:54,NJIT,Iona,NJIT,AJ Altobelli,"AJ Altobelli, steal",49-70,player_event,262,Nathan Kirk turnover (lost ball) (AJ Altobelli steals),2,54.0,steal

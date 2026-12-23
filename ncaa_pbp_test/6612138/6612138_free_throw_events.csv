@@ -1,0 +1,20 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6612138,1st Half,103,11:47:00,Loyola Maryland,Georgetown,Georgetown,Chol Machot,"Chol Machot, freethrow 1of1   made",8-21,player_event,1,707.0,free_throw,1,1,made,False,False,False
+6612138,1st Half,174,05:42:00,Loyola Maryland,Georgetown,Loyola Maryland,D'Andre Harrison,"D'Andre Harrison, freethrow 1of2   missed",15-30,player_event,1,342.0,free_throw,1,2,missed,False,False,False
+6612138,1st Half,180,05:42:00,Loyola Maryland,Georgetown,Loyola Maryland,D'Andre Harrison,"D'Andre Harrison, freethrow 2of2   missed",15-30,player_event,1,342.0,free_throw,2,2,missed,False,False,False
+6612138,1st Half,189,05:17:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 1of2   made",15-31,player_event,1,317.0,free_throw,1,2,made,False,False,False
+6612138,1st Half,195,05:17:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 2of2   made",15-32,player_event,1,317.0,free_throw,2,2,made,False,False,False
+6612138,1st Half,200,05:05:00,Loyola Maryland,Georgetown,Georgetown,Elmarko Jackson,"Elmarko Jackson, freethrow 2of2 fastbreak;fromturnover;  made",15-34,player_event,1,305.0,free_throw,2,2,made,True,False,True
+6612138,1st Half,203,05:05:00,Loyola Maryland,Georgetown,Georgetown,Elmarko Jackson,"Elmarko Jackson, freethrow 1of2 fastbreak;fromturnover;  made",15-33,player_event,1,305.0,free_throw,1,2,made,True,False,True
+6612138,2nd Half,154,07:29:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 2of2 fromturnover;  missed",45-63,player_event,2,449.0,free_throw,2,2,missed,False,False,True
+6612138,2nd Half,157,07:29:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 1of2 fromturnover;  made",45-63,player_event,2,449.0,free_throw,1,2,made,False,False,True
+6612138,2nd Half,173,06:17:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 2of2 2ndchance;  made",45-65,player_event,2,377.0,free_throw,2,2,made,False,True,False
+6612138,2nd Half,176,06:17:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 1of2 2ndchance;  made",45-64,player_event,2,377.0,free_throw,1,2,made,False,True,False
+6612138,2nd Half,195,05:41:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 1of1 fromturnover;  made",45-68,player_event,2,341.0,free_throw,1,1,made,False,False,True
+6612138,2nd Half,201,05:10:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 1of2 fromturnover;  made",45-69,player_event,2,310.0,free_throw,1,2,made,False,False,True
+6612138,2nd Half,205,05:10:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 2of2 fromturnover;  made",45-70,player_event,2,310.0,free_throw,2,2,made,False,False,True
+6612138,2nd Half,210,04:35:00,Loyola Maryland,Georgetown,Georgetown,Caleb Williams,"Caleb Williams, freethrow 2of2   made",45-72,player_event,2,275.0,free_throw,2,2,made,False,False,False
+6612138,2nd Half,213,04:35:00,Loyola Maryland,Georgetown,Georgetown,Caleb Williams,"Caleb Williams, freethrow 1of2   made",45-71,player_event,2,275.0,free_throw,1,2,made,False,False,False
+6612138,2nd Half,222,03:30:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 1of2   made",47-73,player_event,2,210.0,free_throw,1,2,made,False,False,False
+6612138,2nd Half,229,03:30:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, freethrow 2of2   missed",47-73,player_event,2,210.0,free_throw,2,2,missed,False,False,False
+6612138,2nd Half,270,01:27:00,Loyola Maryland,Georgetown,Georgetown,Elmarko Jackson,"Elmarko Jackson, freethrow 1of1   made",49-80,player_event,2,87.0,free_throw,1,1,made,False,False,False

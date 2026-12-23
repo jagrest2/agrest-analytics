@@ -1,0 +1,35 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650065,1st Half,10,18:41,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, turnover lostball",3-0,player_event,13,Mike Nwoko turnover (lost ball),1,1121.0,turnover,player,lost_ball
+6650065,1st Half,31,16:49,Eastern Mich.,Xavier,Xavier,Filip Borovicanin,"Filip Borovicanin, turnover badpass",7-2,player_event,36,Filip Borovicanin turnover (bad pass),1,1009.0,turnover,player,bad_pass
+6650065,1st Half,57,15:26,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, turnover badpass",10-7,player_event,61,Mohammad Habhab turnover (bad pass),1,926.0,turnover,player,bad_pass
+6650065,1st Half,72,14:19,Eastern Mich.,Xavier,Xavier,Musketeers,"Musketeers, turnover shot clock violation",13-7,player_event,78,Musketeers turnover (shot clock violation),1,859.0,turnover,player,other
+6650065,1st Half,91,13:23,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, turnover badpass",13-9,player_event,96,Emanuel Richards turnover (bad pass),1,803.0,turnover,player,bad_pass
+6650065,1st Half,122,11:25,Eastern Mich.,Xavier,Eastern Mich.,Jaiden Martin,"Jaiden Martin, turnover out of bounds",18-12,player_event,125,Jaiden Martin turnover (out of bounds),1,685.0,turnover,player,other
+6650065,1st Half,123,11:08,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, turnover offensive",18-12,player_event,126,Mike Nwoko turnover (offensive foul),1,668.0,turnover,player,offensive
+6650065,1st Half,134,10:06,Eastern Mich.,Xavier,Eastern Mich.,Braelon Green,"Braelon Green, turnover badpass",18-15,player_event,138,Braelon Green turnover (bad pass),1,606.0,turnover,player,bad_pass
+6650065,1st Half,138,09:20,Eastern Mich.,Xavier,Eastern Mich.,Eagles,"Eagles, turnover shot clock violation",18-17,player_event,142,Eagles turnover (shot clock violation),1,560.0,turnover,player,other
+6650065,1st Half,169,06:33,Eastern Mich.,Xavier,Eastern Mich.,Kaden Johnson,"Kaden Johnson, turnover badpass",20-21,player_event,177,Kaden Johnson turnover (bad pass),1,393.0,turnover,player,bad_pass
+6650065,1st Half,173,06:05,Eastern Mich.,Xavier,Eastern Mich.,Gregory Lawson,"Gregory Lawson, turnover out of bounds",20-21,player_event,182,Gregory Lawson turnover (out of bounds),1,365.0,turnover,player,other
+6650065,1st Half,184,05:19,Eastern Mich.,Xavier,Eastern Mich.,Eagles,"Eagles, turnover shot clock violation",20-21,player_event,195,Eagles turnover (shot clock violation),1,319.0,turnover,player,other
+6650065,1st Half,200,04:03,Eastern Mich.,Xavier,Eastern Mich.,Braelon Green,"Braelon Green, turnover badpass",20-25,player_event,212,Braelon Green turnover (bad pass),1,243.0,turnover,player,bad_pass
+6650065,1st Half,215,03:14,Eastern Mich.,Xavier,Eastern Mich.,Eagles,"Eagles, turnover shot clock violation",20-25,player_event,226,Eagles turnover (shot clock violation),1,194.0,turnover,player,other
+6650065,1st Half,218,02:36,Eastern Mich.,Xavier,Eastern Mich.,DaCory Porter,"DaCory Porter, turnover lostball",20-28,player_event,229,DaCory Porter turnover (lost ball),1,156.0,turnover,player,lost_ball
+6650065,1st Half,234,01:54,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, turnover lostball",20-29,player_event,243,Emanuel Richards turnover (lost ball),1,114.0,turnover,player,lost_ball
+6650065,1st Half,242,01:36,Eastern Mich.,Xavier,Eastern Mich.,Braelon Green,"Braelon Green, turnover traveling",20-32,player_event,250,Braelon Green turnover (traveling),1,96.0,turnover,player,travel
+6650065,1st Half,249,01:05,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, turnover lostball",23-32,player_event,258,Mike Nwoko turnover (lost ball),1,65.0,turnover,player,lost_ball
+6650065,2nd Half,21,18:43,Eastern Mich.,Xavier,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, turnover offensive",29-36,player_event,22,Jabri Fitzpatrick turnover (offensive foul),2,1123.0,turnover,player,offensive
+6650065,2nd Half,47,16:25,Eastern Mich.,Xavier,Xavier,Tru Washington,"Tru Washington, turnover badpass",29-39,player_event,51,Tru Washington turnover (bad pass),2,985.0,turnover,player,bad_pass
+6650065,2nd Half,86,13:45,Eastern Mich.,Xavier,Xavier,Gabriel Pozzato,"Gabriel Pozzato, turnover out of bounds",32-44,player_event,93,Gabriel Pozzato turnover (out of bounds),2,825.0,turnover,player,other
+6650065,2nd Half,87,13:27,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, turnover badpass",32-44,player_event,94,Mohammad Habhab turnover (bad pass),2,807.0,turnover,player,bad_pass
+6650065,2nd Half,104,12:36,Eastern Mich.,Xavier,Xavier,Rolyns Aligbe,"Rolyns Aligbe, turnover badpass",35-45,player_event,113,Rolyns Aligbe turnover (bad pass),2,756.0,turnover,player,bad_pass
+6650065,2nd Half,111,11:50,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, turnover lostball",35-47,player_event,122,Mohammad Habhab turnover (lost ball),2,710.0,turnover,player,lost_ball
+6650065,2nd Half,147,09:38,Eastern Mich.,Xavier,Eastern Mich.,Gregory Lawson,"Gregory Lawson, turnover lostball",40-53,player_event,161,Gregory Lawson turnover (lost ball),2,578.0,turnover,player,lost_ball
+6650065,2nd Half,161,08:35,Eastern Mich.,Xavier,Xavier,Filip Borovicanin,"Filip Borovicanin, turnover badpass",42-55,player_event,176,Filip Borovicanin turnover (bad pass),2,515.0,turnover,player,bad_pass
+6650065,2nd Half,201,05:37,Eastern Mich.,Xavier,Xavier,Tru Washington,"Tru Washington, turnover lostball",46-62,player_event,218,Tru Washington turnover (lost ball),2,337.0,turnover,player,lost_ball
+6650065,2nd Half,241,03:24,Eastern Mich.,Xavier,Eastern Mich.,Jordan Wright,"Jordan Wright, turnover badpass",48-68,player_event,259,Jordan Wright turnover (bad pass),2,204.0,turnover,player,bad_pass
+6650065,2nd Half,248,03:01,Eastern Mich.,Xavier,Eastern Mich.,Kaden Johnson,"Kaden Johnson, turnover lostball",48-70,player_event,265,Kaden Johnson turnover (lost ball),2,181.0,turnover,player,lost_ball
+6650065,2nd Half,260,02:23,Eastern Mich.,Xavier,Xavier,Chance Westry,"Chance Westry, turnover badpass",51-72,player_event,277,Chance Westry turnover (bad pass),2,143.0,turnover,player,bad_pass
+6650065,2nd Half,262,02:06,Eastern Mich.,Xavier,Eastern Mich.,DaCory Porter,"DaCory Porter, turnover badpass",51-72,player_event,279,DaCory Porter turnover (bad pass),2,126.0,turnover,player,bad_pass
+6650065,2nd Half,266,01:29,Eastern Mich.,Xavier,Eastern Mich.,DaCory Porter,"DaCory Porter, turnover lostball",51-74,player_event,283,DaCory Porter turnover (lost ball),2,89.0,turnover,player,lost_ball
+6650065,2nd Half,273,00:40,Eastern Mich.,Xavier,Xavier,Kalek House,"Kalek House, turnover lostball",53-76,player_event,289,Kalek House turnover (lost ball),2,40.0,turnover,player,lost_ball
+6650065,2nd Half,277,00:15,Eastern Mich.,Xavier,Eastern Mich.,Aviv Aronov,"Aviv Aronov, turnover badpass",53-76,player_event,293,Aviv Aronov turnover (bad pass),2,15.0,turnover,player,bad_pass

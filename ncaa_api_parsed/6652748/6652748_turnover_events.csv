@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652748,1st Half,2,19:43,Monmouth (IL),Bradley,Bradley,Xander Alarie,"Xander Alarie, turnover lostball",0-0,player_event,2,Xander Alarie turnover (lost ball),1,1183.0,turnover,player,lost_ball
+6652748,1st Half,7,18:58,Monmouth (IL),Bradley,Bradley,Dietrich Richardson,"Dietrich Richardson, turnover badpass",2-0,player_event,8,Dietrich Richardson turnover (bad pass),1,1138.0,turnover,player,bad_pass
+6652748,1st Half,8,18:30,Monmouth (IL),Bradley,Monmouth (IL),Julian Samuels,"Julian Samuels, turnover badpass",2-0,player_event,9,Julian Samuels turnover (bad pass),1,1110.0,turnover,player,bad_pass
+6652748,1st Half,28,16:21,Monmouth (IL),Bradley,Monmouth (IL),Zay Brown,"Zay Brown, turnover traveling",2-0,player_event,32,Zay Brown turnover (traveling),1,981.0,turnover,player,travel
+6652748,1st Half,60,13:11,Monmouth (IL),Bradley,Monmouth (IL),Jackson Drew,"Jackson Drew, turnover out of bounds",11-5,player_event,66,Jackson Drew turnover (out of bounds),1,791.0,turnover,player,other
+6652748,1st Half,68,12:10,Monmouth (IL),Bradley,Monmouth (IL),Zay Brown,"Zay Brown, turnover offensive",11-9,player_event,76,Zay Brown turnover (offensive foul),1,730.0,turnover,player,offensive
+6652748,1st Half,104,09:42,Monmouth (IL),Bradley,Monmouth (IL),Kamran Banks,"Kamran Banks, turnover traveling",14-11,player_event,114,Kamran Banks turnover (traveling),1,582.0,turnover,player,travel
+6652748,1st Half,109,08:58,Monmouth (IL),Bradley,Monmouth (IL),Fighting Scots,"Fighting Scots, turnover shot clock violation",14-11,player_event,120,Fighting Scots turnover (shot clock violation),1,538.0,turnover,player,other
+6652748,1st Half,116,08:17,Monmouth (IL),Bradley,Bradley,Dietrich Richardson,"Dietrich Richardson, turnover badpass",14-14,player_event,128,Dietrich Richardson turnover (bad pass),1,497.0,turnover,player,bad_pass
+6652748,1st Half,147,05:59,Monmouth (IL),Bradley,Monmouth (IL),LJ Ashby,"LJ Ashby, turnover badpass",14-20,player_event,159,LJ Ashby turnover (bad pass),1,359.0,turnover,player,bad_pass
+6652748,1st Half,221,01:52,Monmouth (IL),Bradley,Monmouth (IL),Jackson Drew,"Jackson Drew, turnover badpass",17-33,player_event,233,Jackson Drew turnover (bad pass),1,112.0,turnover,player,bad_pass
+6652748,1st Half,227,01:19,Monmouth (IL),Bradley,Bradley,Noah Williams,"Noah Williams, turnover traveling",17-35,player_event,239,Noah Williams turnover (traveling),1,79.0,turnover,player,travel
+6652748,1st Half,232,00:32,Monmouth (IL),Bradley,Monmouth (IL),Cameron Thomas,"Cameron Thomas, turnover badpass",17-35,player_event,246,Cameron Thomas turnover (bad pass),1,32.0,turnover,player,bad_pass
+6652748,2nd Half,14,19:08,Monmouth (IL),Bradley,Monmouth (IL),Cameron Thomas,"Cameron Thomas, turnover lostball",21-40,player_event,13,Cameron Thomas turnover (lost ball),2,1148.0,turnover,player,lost_ball
+6652748,2nd Half,26,17:51,Monmouth (IL),Bradley,Bradley,Dietrich Richardson,"Dietrich Richardson, turnover badpass",25-42,player_event,26,Dietrich Richardson turnover (bad pass),2,1071.0,turnover,player,bad_pass
+6652748,2nd Half,28,17:43,Monmouth (IL),Bradley,Monmouth (IL),Jase Whiteman,"Jase Whiteman, turnover traveling",25-42,player_event,28,Jase Whiteman turnover (traveling),2,1063.0,turnover,player,travel
+6652748,2nd Half,84,12:48,Monmouth (IL),Bradley,Monmouth (IL),Jase Whiteman,"Jase Whiteman, turnover lostball",29-55,player_event,91,Jase Whiteman turnover (lost ball),2,768.0,turnover,player,lost_ball
+6652748,2nd Half,118,09:32,Monmouth (IL),Bradley,Monmouth (IL),Kamran Banks,"Kamran Banks, turnover lostball",30-66,player_event,125,Kamran Banks turnover (lost ball),2,572.0,turnover,player,lost_ball
+6652748,2nd Half,130,08:27,Monmouth (IL),Bradley,Monmouth (IL),Kamran Banks,"Kamran Banks, turnover lostball",32-70,player_event,136,Kamran Banks turnover (lost ball),2,507.0,turnover,player,lost_ball
+6652748,2nd Half,138,07:20,Monmouth (IL),Bradley,Monmouth (IL),Kamran Banks,"Kamran Banks, turnover badpass",32-72,player_event,146,Kamran Banks turnover (bad pass),2,440.0,turnover,player,bad_pass
+6652748,2nd Half,160,06:25,Monmouth (IL),Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, turnover badpass",34-74,player_event,169,Gustavo Guimaraes turnover (bad pass),2,385.0,turnover,player,bad_pass
+6652748,2nd Half,172,05:29,Monmouth (IL),Bradley,Monmouth (IL),LJ Ashby,"LJ Ashby, turnover lostball",36-75,player_event,181,LJ Ashby turnover (lost ball),2,329.0,turnover,player,lost_ball
+6652748,2nd Half,176,04:57,Monmouth (IL),Bradley,Monmouth (IL),LJ Ashby,"LJ Ashby, turnover badpass",36-77,player_event,185,LJ Ashby turnover (bad pass),2,297.0,turnover,player,bad_pass
+6652748,2nd Half,182,04:08,Monmouth (IL),Bradley,Bradley,Dietrich Richardson,"Dietrich Richardson, turnover badpass",38-79,player_event,191,Dietrich Richardson turnover (bad pass),2,248.0,turnover,player,bad_pass

@@ -1,0 +1,38 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6664457,1st Half,15,19:10:00,Morris,South Carolina St.,South Carolina St.,Teon Tindal,"Teon Tindal, freethrow 2of2 2ndchance;fromturnover;  made",0-1,player_event,1,1150.0,free_throw,2,2,made,False,True,True
+6664457,1st Half,18,19:10:00,Morris,South Carolina St.,South Carolina St.,Teon Tindal,"Teon Tindal, freethrow 1of2 2ndchance;fromturnover;  missed",0-0,player_event,1,1150.0,free_throw,1,2,missed,False,True,True
+6664457,1st Half,117,12:10:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, freethrow 1of2 fastbreak;  made",9-11,player_event,1,730.0,free_throw,1,2,made,True,False,False
+6664457,1st Half,119,12:10:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, freethrow 2of2 fastbreak;  made",9-12,player_event,1,730.0,free_throw,2,2,made,True,False,False
+6664457,1st Half,179,08:29:00,Morris,South Carolina St.,South Carolina St.,Teon Tindal,"Teon Tindal, freethrow 1of1   missed",14-21,player_event,1,509.0,free_throw,1,1,missed,False,False,False
+6664457,1st Half,190,07:53:00,Morris,South Carolina St.,South Carolina St.,Braylon Jackson,"Braylon Jackson, freethrow 1of1   made",16-24,player_event,1,473.0,free_throw,1,1,made,False,False,False
+6664457,1st Half,204,06:44:00,Morris,South Carolina St.,Morris,Gary Blair,"Gary Blair, freethrow 2of2 fastbreak;fromturnover;  made",18-26,player_event,1,404.0,free_throw,2,2,made,True,False,True
+6664457,1st Half,212,06:44:00,Morris,South Carolina St.,Morris,Gary Blair,"Gary Blair, freethrow 1of2 fastbreak;fromturnover;  made",17-26,player_event,1,404.0,free_throw,1,2,made,True,False,True
+6664457,1st Half,238,04:43:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, freethrow 1of2   made",23-34,player_event,1,283.0,free_throw,1,2,made,False,False,False
+6664457,1st Half,239,04:43:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, freethrow 2of2   made",24-34,player_event,1,283.0,free_throw,2,2,made,False,False,False
+6664457,1st Half,259,03:41:00,Morris,South Carolina St.,South Carolina St.,Mitchell Taylor,"Mitchell Taylor, freethrow 1of2   made",24-37,player_event,1,221.0,free_throw,1,2,made,False,False,False
+6664457,1st Half,266,03:41:00,Morris,South Carolina St.,South Carolina St.,Mitchell Taylor,"Mitchell Taylor, freethrow 2of2   made",24-38,player_event,1,221.0,free_throw,2,2,made,False,False,False
+6664457,1st Half,294,01:57:00,Morris,South Carolina St.,South Carolina St.,Treven Raymon,"Treven Raymon, freethrow 1of1 fastbreak;fromturnover;  made",24-43,player_event,1,117.0,free_throw,1,1,made,True,False,True
+6664457,1st Half,300,01:21:00,Morris,South Carolina St.,South Carolina St.,Christopher Parker,"Christopher Parker, freethrow 2of2   made",26-44,player_event,1,81.0,free_throw,2,2,made,False,False,False
+6664457,1st Half,303,01:21:00,Morris,South Carolina St.,South Carolina St.,Christopher Parker,"Christopher Parker, freethrow 1of2   missed",26-43,player_event,1,81.0,free_throw,1,2,missed,False,False,False
+6664457,2nd Half,22,19:27:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, freethrow 1of2   missed",28-51,player_event,2,1167.0,free_throw,1,2,missed,False,False,False
+6664457,2nd Half,23,19:27:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, freethrow 2of2   made",29-51,player_event,2,1167.0,free_throw,2,2,made,False,False,False
+6664457,2nd Half,34,18:42:00,Morris,South Carolina St.,South Carolina St.,Noah Treadwell,"Noah Treadwell, freethrow 1of2 2ndchance;  made",29-52,player_event,2,1122.0,free_throw,1,2,made,False,True,False
+6664457,2nd Half,35,18:42:00,Morris,South Carolina St.,South Carolina St.,Noah Treadwell,"Noah Treadwell, freethrow 2of2 2ndchance;  made",29-53,player_event,2,1122.0,free_throw,2,2,made,False,True,False
+6664457,2nd Half,45,18:32:00,Morris,South Carolina St.,Morris,Jayden Hosien,"Jayden Hosien, freethrow 2of2   missed",30-53,player_event,2,1112.0,free_throw,2,2,missed,False,False,False
+6664457,2nd Half,47,18:32:00,Morris,South Carolina St.,Morris,Jayden Hosien,"Jayden Hosien, freethrow 1of2   made",30-53,player_event,2,1112.0,free_throw,1,2,made,False,False,False
+6664457,2nd Half,147,12:26:00,Morris,South Carolina St.,South Carolina St.,Bryce Adams,"Bryce Adams, freethrow 1of1 2ndchance;fromturnover;  made",34-66,player_event,2,746.0,free_throw,1,1,made,False,True,True
+6664457,2nd Half,153,11:59:00,Morris,South Carolina St.,South Carolina St.,Christopher Parker,"Christopher Parker, freethrow 1of1 2ndchance;  missed",34-68,player_event,2,719.0,free_throw,1,1,missed,False,True,False
+6664457,2nd Half,194,09:22:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, freethrow 1of1   missed",37-72,player_event,2,562.0,free_throw,1,1,missed,False,False,False
+6664457,2nd Half,231,06:34:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., freethrow 2of2 fastbreak;  made",42-81,player_event,2,394.0,free_throw,2,2,made,True,False,False
+6664457,2nd Half,232,06:34:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., freethrow 1of2 fastbreak;  missed",42-80,player_event,2,394.0,free_throw,1,2,missed,True,False,False
+6664457,2nd Half,252,05:41:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, freethrow 1of2 fastbreak;  missed",42-81,player_event,2,341.0,free_throw,1,2,missed,True,False,False
+6664457,2nd Half,254,05:41:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, freethrow 2of2 fastbreak;  made",43-81,player_event,2,341.0,free_throw,2,2,made,True,False,False
+6664457,2nd Half,267,04:29:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, freethrow 1of1 2ndchance;fromturnover;  made",45-84,player_event,2,269.0,free_throw,1,1,made,False,True,True
+6664457,2nd Half,283,03:56:00,Morris,South Carolina St.,Morris,Julian Miller,"Julian Miller, freethrow 2of2   made",46-84,player_event,2,236.0,free_throw,2,2,made,False,False,False
+6664457,2nd Half,285,03:56:00,Morris,South Carolina St.,Morris,Julian Miller,"Julian Miller, freethrow 1of2   missed",45-84,player_event,2,236.0,free_throw,1,2,missed,False,False,False
+6664457,2nd Half,299,02:58:00,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, freethrow 2of2   missed",48-85,player_event,2,178.0,free_throw,2,2,missed,False,False,False
+6664457,2nd Half,300,02:58:00,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, freethrow 1of2   made",48-85,player_event,2,178.0,free_throw,1,2,made,False,False,False
+6664457,2nd Half,306,02:24:00,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, freethrow 2of2 2ndchance;  missed",50-86,player_event,2,144.0,free_throw,2,2,missed,False,True,False
+6664457,2nd Half,307,02:24:00,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, freethrow 1of2 2ndchance;  made",50-86,player_event,2,144.0,free_throw,1,2,made,False,True,False
+6664457,2nd Half,330,00:37:10,Morris,South Carolina St.,Morris,Leith Kenon,"Leith Kenon, freethrow 2of2 fastbreak;  made",53-92,player_event,2,37.1,free_throw,2,2,made,True,False,False
+6664457,2nd Half,333,00:37:10,Morris,South Carolina St.,Morris,Leith Kenon,"Leith Kenon, freethrow 1of2 fastbreak;  missed",52-92,player_event,2,37.1,free_throw,1,2,missed,True,False,False

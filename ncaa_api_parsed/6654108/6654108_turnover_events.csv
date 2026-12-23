@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654108,1st Half,14,17:51,McNeese,North Texas,North Texas,Je'Shawn Stevenson,"Je'Shawn Stevenson, turnover badpass",6-3,player_event,17,Je'Shawn Stevenson turnover (bad pass),1,1071.0,turnover,player,bad_pass
+6654108,1st Half,18,17:15,McNeese,North Texas,North Texas,Mean Green,"Mean Green, turnover shot clock violation",8-3,player_event,20,Mean Green turnover (shot clock violation),1,1035.0,turnover,player,other
+6654108,1st Half,25,17:05,McNeese,North Texas,North Texas,Reece Robinson,"Reece Robinson, turnover badpass",9-3,player_event,26,Reece Robinson turnover (bad pass),1,1025.0,turnover,player,bad_pass
+6654108,1st Half,35,15:42,McNeese,North Texas,McNeese,Dellquan Warren,"Dellquan Warren, turnover badpass",13-3,player_event,38,Dellquan Warren turnover (bad pass),1,942.0,turnover,player,bad_pass
+6654108,1st Half,41,14:46,McNeese,North Texas,North Texas,Casmir Chavis,"Casmir Chavis, turnover badpass",15-6,player_event,44,Casmir Chavis turnover (bad pass),1,886.0,turnover,player,bad_pass
+6654108,1st Half,63,13:40,McNeese,North Texas,North Texas,Amar Amkou,"Amar Amkou, turnover traveling",15-8,player_event,68,Amar Amkou turnover (traveling),1,820.0,turnover,player,travel
+6654108,1st Half,66,13:09,McNeese,North Texas,McNeese,Larry Johnson,"Larry Johnson, turnover traveling",15-8,player_event,71,Larry Johnson turnover (traveling),1,789.0,turnover,player,travel
+6654108,1st Half,148,06:39,McNeese,North Texas,McNeese,Corey Chest,"Corey Chest, turnover badpass",25-21,player_event,158,Corey Chest turnover (bad pass),1,399.0,turnover,player,bad_pass
+6654108,1st Half,151,06:30,McNeese,North Texas,North Texas,Casmir Chavis,"Casmir Chavis, turnover lostball",25-21,player_event,161,Casmir Chavis turnover (lost ball),1,390.0,turnover,player,lost_ball
+6654108,1st Half,153,06:18,McNeese,North Texas,McNeese,Corey Chest,"Corey Chest, turnover badpass",25-21,player_event,163,Corey Chest turnover (bad pass),1,378.0,turnover,player,bad_pass
+6654108,1st Half,158,05:39,McNeese,North Texas,McNeese,Elijah Moore,"Elijah Moore, turnover lostball",25-21,player_event,170,Elijah Moore turnover (lost ball),1,339.0,turnover,player,lost_ball
+6654108,1st Half,170,04:55,McNeese,North Texas,North Texas,Casmir Chavis,"Casmir Chavis, turnover badpass",28-21,player_event,183,Casmir Chavis turnover (bad pass),1,295.0,turnover,player,bad_pass
+6654108,1st Half,172,04:50,McNeese,North Texas,McNeese,Dellquan Warren,"Dellquan Warren, turnover lostball",28-21,player_event,185,Dellquan Warren turnover (lost ball),1,290.0,turnover,player,lost_ball
+6654108,1st Half,229,00:26,McNeese,North Texas,McNeese,Alier Maluk,"Alier Maluk, turnover offensive",32-32,player_event,246,Alier Maluk turnover (offensive foul),1,26.0,turnover,player,offensive
+6654108,2nd Half,41,15:43,McNeese,North Texas,McNeese,Dellquan Warren,"Dellquan Warren, turnover badpass",41-46,player_event,42,Dellquan Warren turnover (bad pass),2,943.0,turnover,player,bad_pass
+6654108,2nd Half,47,15:04,McNeese,North Texas,McNeese,Team,"Team, turnover offensive",41-48,player_event,50,Team turnover (offensive foul),2,904.0,turnover,team,offensive
+6654108,2nd Half,54,14:48,McNeese,North Texas,McNeese,Dellquan Warren,"Dellquan Warren, turnover badpass",41-50,player_event,56,Dellquan Warren turnover (bad pass),2,888.0,turnover,player,bad_pass
+6654108,2nd Half,63,14:03,McNeese,North Texas,North Texas,Aeneas Alexander,"Aeneas Alexander, turnover badpass",44-53,player_event,64,Aeneas Alexander turnover (bad pass),2,843.0,turnover,player,bad_pass
+6654108,2nd Half,80,12:22,McNeese,North Texas,McNeese,Larry Johnson,"Larry Johnson, turnover offensive",48-53,player_event,83,Larry Johnson turnover (offensive foul),2,742.0,turnover,player,offensive
+6654108,2nd Half,82,11:49,McNeese,North Texas,North Texas,Je'Shawn Stevenson,"Je'Shawn Stevenson, turnover badpass",48-53,player_event,85,Je'Shawn Stevenson turnover (bad pass),2,709.0,turnover,player,bad_pass
+6654108,2nd Half,88,11:27,McNeese,North Texas,North Texas,Casmir Chavis,"Casmir Chavis, turnover lostball",48-53,player_event,93,Casmir Chavis turnover (lost ball),2,687.0,turnover,player,lost_ball
+6654108,2nd Half,92,11:07,McNeese,North Texas,North Texas,Reece Robinson,"Reece Robinson, turnover badpass",50-53,player_event,97,Reece Robinson turnover (bad pass),2,667.0,turnover,player,bad_pass
+6654108,2nd Half,118,09:25,McNeese,North Texas,McNeese,Alier Maluk,"Alier Maluk, turnover badpass",51-58,player_event,124,Alier Maluk turnover (bad pass),2,565.0,turnover,player,bad_pass
+6654108,2nd Half,127,08:47,McNeese,North Texas,McNeese,Cowboys,"Cowboys, turnover shot clock violation",51-60,player_event,133,Cowboys turnover (shot clock violation),2,527.0,turnover,player,other
+6654108,2nd Half,146,06:46,McNeese,North Texas,McNeese,Jerrell Colbert,"Jerrell Colbert, turnover badpass",55-65,player_event,152,Jerrell Colbert turnover (bad pass),2,406.0,turnover,player,bad_pass
+6654108,2nd Half,160,04:33,McNeese,North Texas,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, turnover lostball",58-67,player_event,170,Jaylon Dean-Vines turnover (lost ball),2,273.0,turnover,player,lost_ball
+6654108,2nd Half,199,02:06,McNeese,North Texas,North Texas,Casmir Chavis,"Casmir Chavis, turnover badpass",62-71,player_event,211,Casmir Chavis turnover (bad pass),2,126.0,turnover,player,bad_pass

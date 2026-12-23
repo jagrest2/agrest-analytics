@@ -1,0 +1,68 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654480,1st Half,7,19:40,VCU,Memphis,Memphis,Team,"Team, rebound defensive",0-0,player_event,6,Team defensive rebound,1,1180.0,rebound,defensive,team,False
+6654480,1st Half,9,19:36,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, rebound defensive",0-0,player_event,8,Lazar Djokovic defensive rebound,1,1176.0,rebound,defensive,player,False
+6654480,1st Half,13,19:01,VCU,Memphis,VCU,Team,"Team, rebound defensive",0-0,player_event,13,Team defensive rebound,1,1141.0,rebound,defensive,team,False
+6654480,1st Half,20,18:06,VCU,Memphis,Memphis,Team,"Team, rebound defensive",3-2,player_event,20,Team defensive rebound,1,1086.0,rebound,defensive,team,False
+6654480,1st Half,22,17:48,VCU,Memphis,Memphis,Maxim Logue,"Maxim Logue, rebound defensive",3-2,player_event,23,Maxim Logue defensive rebound,1,1068.0,rebound,defensive,player,False
+6654480,1st Half,28,17:10,VCU,Memphis,VCU,Michael Belle,"Michael Belle, rebound defensive",3-7,player_event,30,Michael Belle defensive rebound,1,1030.0,rebound,defensive,player,False
+6654480,1st Half,30,17:05,VCU,Memphis,Memphis,Maxim Logue,"Maxim Logue, rebound defensive",3-7,player_event,33,Maxim Logue defensive rebound,1,1025.0,rebound,defensive,player,False
+6654480,1st Half,33,16:19,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",3-9,player_event,37,Tylik Weeks defensive rebound,1,979.0,rebound,defensive,player,False
+6654480,1st Half,43,16:09,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, rebound defensive",3-9,player_event,48,Ahmad Nowell defensive rebound,1,969.0,rebound,defensive,player,False
+6654480,1st Half,55,14:50,VCU,Memphis,VCU,Team,"Team, rebound defensive",8-14,player_event,60,Team defensive rebound,1,890.0,rebound,defensive,team,False
+6654480,1st Half,61,14:27,VCU,Memphis,VCU,Blake Harper,"Blake Harper, rebound defensive",8-14,player_event,67,Blake Harper defensive rebound,1,867.0,rebound,defensive,player,False
+6654480,1st Half,71,14:01,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, rebound defensive",8-14,player_event,77,Ahmad Nowell defensive rebound,1,841.0,rebound,defensive,player,False
+6654480,1st Half,75,13:40,VCU,Memphis,VCU,Blake Harper,"Blake Harper, rebound defensive",11-14,player_event,82,Blake Harper defensive rebound,1,820.0,rebound,defensive,player,False
+6654480,1st Half,81,12:59,VCU,Memphis,VCU,Michael Belle,"Michael Belle, rebound defensive",14-14,player_event,89,Michael Belle defensive rebound,1,779.0,rebound,defensive,player,False
+6654480,1st Half,89,12:44,VCU,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, rebound defensive",14-14,player_event,97,Brandin Cummings defensive rebound,1,764.0,rebound,defensive,player,False
+6654480,1st Half,91,12:31,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, rebound defensive",14-14,player_event,100,Ahmad Nowell defensive rebound,1,751.0,rebound,defensive,player,False
+6654480,1st Half,101,12:07,VCU,Memphis,Memphis,Team,"Team, rebound defensive",17-14,player_event,109,Team defensive rebound,1,727.0,rebound,defensive,team,False
+6654480,1st Half,112,11:12,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, rebound defensive",17-15,player_event,121,Ahmad Nowell defensive rebound,1,672.0,rebound,defensive,player,False
+6654480,1st Half,114,11:06,VCU,Memphis,VCU,Tyrell Ward,"Tyrell Ward, rebound defensive",17-15,player_event,124,Tyrell Ward defensive rebound,1,666.0,rebound,defensive,player,False
+6654480,1st Half,119,10:57,VCU,Memphis,Memphis,Team,"Team, rebound defensive",19-15,player_event,128,Team defensive rebound,1,657.0,rebound,defensive,team,False
+6654480,1st Half,127,10:39,VCU,Memphis,Memphis,Josh Holloway,"Josh Holloway, rebound defensive",19-16,player_event,137,Josh Holloway defensive rebound,1,639.0,rebound,defensive,player,False
+6654480,1st Half,144,08:35,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, rebound defensive",26-19,player_event,154,Nyk Lewis defensive rebound,1,515.0,rebound,defensive,player,False
+6654480,1st Half,166,06:05,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",33-29,player_event,175,Rihards Vavers defensive rebound,1,365.0,rebound,defensive,player,False
+6654480,1st Half,168,05:52,VCU,Memphis,Memphis,Team,"Team, rebound defensive",33-29,player_event,178,Team defensive rebound,1,352.0,rebound,defensive,team,False
+6654480,1st Half,173,05:22,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",33-31,player_event,183,Rihards Vavers defensive rebound,1,322.0,rebound,defensive,player,False
+6654480,1st Half,183,05:14,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, rebound defensive",33-32,player_event,192,Ahmad Nowell defensive rebound,1,314.0,rebound,defensive,player,False
+6654480,1st Half,196,03:44,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, rebound defensive",39-36,player_event,205,Ahmad Nowell defensive rebound,1,224.0,rebound,defensive,player,False
+6654480,1st Half,198,03:35,VCU,Memphis,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",39-36,player_event,208,Luke Almodovar defensive rebound,1,215.0,rebound,defensive,player,False
+6654480,1st Half,210,02:37,VCU,Memphis,Memphis,William Whorton,"William Whorton, rebound defensive",41-40,player_event,219,William Whorton defensive rebound,1,157.0,rebound,defensive,player,False
+6654480,1st Half,225,01:16,VCU,Memphis,VCU,Torey Alston,"Torey Alston, rebound defensive",45-44,player_event,232,Torey Alston defensive rebound,1,76.0,rebound,defensive,player,False
+6654480,1st Half,227,01:05,VCU,Memphis,Memphis,Team,"Team, rebound defensive",45-44,player_event,235,Team defensive rebound,1,65.0,rebound,defensive,team,False
+6654480,1st Half,233,00:43,VCU,Memphis,Memphis,William Whorton,"William Whorton, rebound defensive",45-44,player_event,242,William Whorton defensive rebound,1,43.0,rebound,defensive,player,False
+6654480,1st Half,235,00:35,VCU,Memphis,VCU,Tyrell Ward,"Tyrell Ward, rebound defensive",45-44,player_event,245,Tyrell Ward defensive rebound,1,35.0,rebound,defensive,player,False
+6654480,1st Half,243,00:00,VCU,Memphis,Memphis,Team,"Team, rebound defensive",48-44,player_event,254,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6654480,2nd Half,31,18:19,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",54-44,player_event,30,Corneilous Williams defensive rebound,2,1099.0,rebound,defensive,player,False
+6654480,2nd Half,34,17:39,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, rebound defensive",54-46,player_event,34,Lazar Djokovic defensive rebound,2,1059.0,rebound,defensive,player,False
+6654480,2nd Half,44,16:55,VCU,Memphis,VCU,Team,"Team, rebound defensive",56-49,player_event,42,Team defensive rebound,2,1015.0,rebound,defensive,team,False
+6654480,2nd Half,76,13:33,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, rebound defensive",64-60,player_event,69,Nyk Lewis defensive rebound,2,813.0,rebound,defensive,player,False
+6654480,2nd Half,90,12:50,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",66-62,player_event,83,Corneilous Williams defensive rebound,2,770.0,rebound,defensive,player,False
+6654480,2nd Half,94,12:50,VCU,Memphis,Memphis,Team,"Team, rebound defensive",66-62,player_event,86,Team defensive rebound,2,770.0,rebound,defensive,team,False
+6654480,2nd Half,98,12:48,VCU,Memphis,VCU,Torey Alston,"Torey Alston, rebound defensive",66-62,player_event,90,Torey Alston defensive rebound,2,768.0,rebound,defensive,player,False
+6654480,2nd Half,100,12:27,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",66-62,player_event,93,Julius Thedford defensive rebound,2,747.0,rebound,defensive,player,False
+6654480,2nd Half,103,11:48,VCU,Memphis,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",66-64,player_event,97,Luke Almodovar defensive rebound,2,708.0,rebound,defensive,player,False
+6654480,2nd Half,105,11:38,VCU,Memphis,VCU,Team,"Team, rebound defensive",66-64,player_event,100,Team defensive rebound,2,698.0,rebound,defensive,team,False
+6654480,2nd Half,112,11:36,VCU,Memphis,Memphis,Josh Holloway,"Josh Holloway, rebound defensive",67-64,player_event,106,Josh Holloway defensive rebound,2,696.0,rebound,defensive,player,False
+6654480,2nd Half,115,11:01,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",67-66,player_event,110,Julius Thedford defensive rebound,2,661.0,rebound,defensive,player,False
+6654480,2nd Half,117,10:33,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",67-66,player_event,113,Julius Thedford defensive rebound,2,633.0,rebound,defensive,player,False
+6654480,2nd Half,119,10:32,VCU,Memphis,VCU,Tyrell Ward,"Tyrell Ward, rebound defensive",67-66,player_event,116,Tyrell Ward defensive rebound,2,632.0,rebound,defensive,player,False
+6654480,2nd Half,129,10:28,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",69-66,player_event,125,Julius Thedford defensive rebound,2,628.0,rebound,defensive,player,False
+6654480,2nd Half,133,10:18,VCU,Memphis,Memphis,Team,"Team, rebound defensive",69-66,player_event,128,Team defensive rebound,2,618.0,rebound,defensive,team,False
+6654480,2nd Half,147,09:33,VCU,Memphis,VCU,Brandon Jennings,"Brandon Jennings, rebound defensive",72-69,player_event,142,Brandon Jennings defensive rebound,2,573.0,rebound,defensive,player,False
+6654480,2nd Half,151,08:42,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",74-69,player_event,147,Corneilous Williams defensive rebound,2,522.0,rebound,defensive,player,False
+6654480,2nd Half,174,08:00,VCU,Memphis,Memphis,Team,"Team, rebound defensive",76-72,player_event,168,Team defensive rebound,2,480.0,rebound,defensive,team,False
+6654480,2nd Half,191,05:55,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, rebound defensive",81-78,player_event,185,Ahmad Nowell defensive rebound,2,355.0,rebound,defensive,player,False
+6654480,2nd Half,200,05:20,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",81-79,player_event,193,Rihards Vavers defensive rebound,2,320.0,rebound,defensive,player,False
+6654480,2nd Half,206,05:19,VCU,Memphis,VCU,Blake Harper,"Blake Harper, rebound defensive",81-80,player_event,198,Blake Harper defensive rebound,2,319.0,rebound,defensive,player,False
+6654480,2nd Half,219,03:47,VCU,Memphis,VCU,Torey Alston,"Torey Alston, rebound defensive",85-82,player_event,210,Torey Alston defensive rebound,2,227.0,rebound,defensive,player,False
+6654480,2nd Half,221,03:36,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",85-82,player_event,213,Corneilous Williams defensive rebound,2,216.0,rebound,defensive,player,False
+6654480,2nd Half,226,03:31,VCU,Memphis,Memphis,Team,"Team, rebound defensive",85-82,player_event,217,Team defensive rebound,2,211.0,rebound,defensive,team,False
+6654480,2nd Half,228,03:05,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",85-83,player_event,220,Jayden Reid defensive rebound,2,185.0,rebound,defensive,player,False
+6654480,2nd Half,234,03:00,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, rebound defensive",85-84,player_event,225,Lazar Djokovic defensive rebound,2,180.0,rebound,defensive,player,False
+6654480,2nd Half,242,02:01,VCU,Memphis,VCU,Michael Belle,"Michael Belle, rebound defensive",87-84,player_event,234,Michael Belle defensive rebound,2,121.0,rebound,defensive,player,False
+6654480,2nd Half,259,00:49,VCU,Memphis,VCU,Team,"Team, rebound defensive",87-87,player_event,250,Team defensive rebound,2,49.0,rebound,defensive,team,False
+6654480,2nd Half,267,00:24,VCU,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",88-87,player_event,259,Corneilous Williams defensive rebound,2,24.0,rebound,defensive,player,False
+6654480,2nd Half,269,00:24,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",88-87,player_event,262,Rihards Vavers defensive rebound,2,24.0,rebound,defensive,player,False
+6654480,2nd Half,271,00:19,VCU,Memphis,Memphis,Team,"Team, rebound defensive",88-87,player_event,265,Team defensive rebound,2,19.0,rebound,defensive,team,False
+6654480,2nd Half,280,00:00,VCU,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",88-89,player_event,274,Julius Thedford defensive rebound,2,0.0,rebound,defensive,player,False

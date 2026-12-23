@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652991,1st Half,19,17:40,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, foul personal",2-6,player_event,20,Jon Carroll personal foul (Anthony Gott draws the foul),1,1060.0,foul_committed,personal
+6652991,1st Half,20,17:40,Central (IA),Drake,Central (IA),Anthony Gott,"Anthony Gott, foulon",2-6,player_event,20,Jon Carroll personal foul (Anthony Gott draws the foul),1,1060.0,foul_drawn,
+6652991,1st Half,26,16:51,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, foul personal",2-8,player_event,28,Jon Carroll personal foul (Anthony Gott draws the foul),1,1011.0,foul_committed,personal
+6652991,1st Half,27,16:51,Central (IA),Drake,Central (IA),Anthony Gott,"Anthony Gott, foulon",2-8,player_event,28,Jon Carroll personal foul (Anthony Gott draws the foul),1,1011.0,foul_drawn,
+6652991,1st Half,40,16:46,Central (IA),Drake,Central (IA),Carson Jones,"Carson Jones, foul personal",2-8,player_event,42,Carson Jones personal foul (Griffen Goodbary draws the foul),1,1006.0,foul_committed,personal
+6652991,1st Half,41,16:46,Central (IA),Drake,Drake,Griffen Goodbary,"Griffen Goodbary, foulon",2-8,player_event,42,Carson Jones personal foul (Griffen Goodbary draws the foul),1,1006.0,foul_drawn,
+6652991,1st Half,58,14:31,Central (IA),Drake,Drake,Owen Larson,"Owen Larson, foul personal",5-12,player_event,63,Owen Larson personal foul (Braylon Thomsen draws the foul),1,871.0,foul_committed,personal
+6652991,1st Half,59,14:31,Central (IA),Drake,Central (IA),Braylon Thomsen,"Braylon Thomsen, foulon",5-12,player_event,63,Owen Larson personal foul (Braylon Thomsen draws the foul),1,871.0,foul_drawn,
+6652991,1st Half,79,13:06,Central (IA),Drake,Central (IA),Gilbert Flagel,"Gilbert Flagel, foul personal",5-15,player_event,85,Gilbert Flagel personal foul (Justin Burns draws the foul),1,786.0,foul_committed,personal
+6652991,1st Half,80,13:06,Central (IA),Drake,Drake,Justin Burns,"Justin Burns, foulon",5-15,player_event,85,Gilbert Flagel personal foul (Justin Burns draws the foul),1,786.0,foul_drawn,
+6652991,1st Half,97,11:53,Central (IA),Drake,Central (IA),Brad Curren,"Brad Curren, foul shooting",5-15,player_event,106,Brad Curren shooting foul (Dre Kindell draws the foul),1,713.0,foul_committed,shooting
+6652991,1st Half,98,11:53,Central (IA),Drake,Drake,Dre Kindell,"Dre Kindell, foulon",5-15,player_event,106,Brad Curren shooting foul (Dre Kindell draws the foul),1,713.0,foul_drawn,
+6652991,1st Half,105,11:21,Central (IA),Drake,Drake,Justin Burns,"Justin Burns, foul personal",5-18,player_event,113,Justin Burns personal foul (Ryker Sanders draws the foul),1,681.0,foul_committed,personal
+6652991,1st Half,106,11:21,Central (IA),Drake,Central (IA),Ryker Sanders,"Ryker Sanders, foulon",5-18,player_event,113,Justin Burns personal foul (Ryker Sanders draws the foul),1,681.0,foul_drawn,
+6652991,1st Half,124,10:04,Central (IA),Drake,Central (IA),Anthony Gott,"Anthony Gott, foul shooting",7-22,player_event,133,Anthony Gott shooting foul (Jon Carroll draws the foul),1,604.0,foul_committed,shooting
+6652991,1st Half,125,10:04,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, foulon",7-22,player_event,133,Anthony Gott shooting foul (Jon Carroll draws the foul),1,604.0,foul_drawn,
+6652991,1st Half,156,07:57,Central (IA),Drake,Drake,Bryson Bahl,"Bryson Bahl, foul shooting",7-28,player_event,168,Bryson Bahl shooting foul (Anthony Gott draws the foul),1,477.0,foul_committed,shooting
+6652991,1st Half,157,07:57,Central (IA),Drake,Central (IA),Anthony Gott,"Anthony Gott, foulon",7-28,player_event,168,Bryson Bahl shooting foul (Anthony Gott draws the foul),1,477.0,foul_drawn,
+6652991,1st Half,177,05:55,Central (IA),Drake,Central (IA),Braylon Thomsen,"Braylon Thomsen, foul personal",11-34,player_event,192,Braylon Thomsen personal foul (Griffen Goodbary draws the foul),1,355.0,foul_committed,personal
+6652991,1st Half,178,05:55,Central (IA),Drake,Drake,Griffen Goodbary,"Griffen Goodbary, foulon",11-34,player_event,192,Braylon Thomsen personal foul (Griffen Goodbary draws the foul),1,355.0,foul_drawn,
+6652991,1st Half,200,04:56,Central (IA),Drake,Central (IA),Gilbert Flagel,"Gilbert Flagel, foul shooting",11-39,player_event,217,Gilbert Flagel shooting foul (Jon Carroll draws the foul),1,296.0,foul_committed,shooting
+6652991,1st Half,201,04:56,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, foulon",11-39,player_event,217,Gilbert Flagel shooting foul (Jon Carroll draws the foul),1,296.0,foul_drawn,
+6652991,1st Half,211,04:15,Central (IA),Drake,Central (IA),Brad Curren,"Brad Curren, foul shooting",11-44,player_event,227,Brad Curren shooting foul (Owen Larson draws the foul),1,255.0,foul_committed,shooting
+6652991,1st Half,212,04:15,Central (IA),Drake,Drake,Owen Larson,"Owen Larson, foulon",11-44,player_event,227,Brad Curren shooting foul (Owen Larson draws the foul),1,255.0,foul_drawn,
+6652991,1st Half,226,03:09,Central (IA),Drake,Drake,Justin Burns,"Justin Burns, foul personal",14-45,player_event,243,Justin Burns personal foul (Sage Suntken draws the foul),1,189.0,foul_committed,personal
+6652991,1st Half,227,03:09,Central (IA),Drake,Central (IA),Sage Suntken,"Sage Suntken, foulon",14-45,player_event,243,Justin Burns personal foul (Sage Suntken draws the foul),1,189.0,foul_drawn,
+6652991,1st Half,243,01:11,Central (IA),Drake,Central (IA),Gilbert Flagel,"Gilbert Flagel, foul shooting",19-49,player_event,262,Gilbert Flagel shooting foul (Jon Carroll draws the foul),1,71.0,foul_committed,shooting
+6652991,1st Half,244,01:11,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, foulon",19-49,player_event,262,Gilbert Flagel shooting foul (Jon Carroll draws the foul),1,71.0,foul_drawn,
+6652991,2nd Half,21,19:06,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, foul personal",22-53,player_event,22,Jon Carroll personal foul (Anthony Gott draws the foul),2,1146.0,foul_committed,personal
+6652991,2nd Half,22,19:06,Central (IA),Drake,Central (IA),Anthony Gott,"Anthony Gott, foulon",22-53,player_event,22,Jon Carroll personal foul (Anthony Gott draws the foul),2,1146.0,foul_drawn,
+6652991,2nd Half,24,18:57,Central (IA),Drake,Drake,Owen Larson,"Owen Larson, foul shooting",24-53,player_event,24,Owen Larson shooting foul (Kyle Cason draws the foul),2,1137.0,foul_committed,shooting
+6652991,2nd Half,25,18:57,Central (IA),Drake,Central (IA),Kyle Cason,"Kyle Cason, foulon",24-53,player_event,24,Owen Larson shooting foul (Kyle Cason draws the foul),2,1137.0,foul_drawn,
+6652991,2nd Half,32,17:42,Central (IA),Drake,Drake,Owen Larson,"Owen Larson, foul personal",25-59,player_event,32,Owen Larson personal foul (Kyle Cason draws the foul),2,1062.0,foul_committed,personal
+6652991,2nd Half,33,17:42,Central (IA),Drake,Central (IA),Kyle Cason,"Kyle Cason, foulon",25-59,player_event,32,Owen Larson personal foul (Kyle Cason draws the foul),2,1062.0,foul_drawn,
+6652991,2nd Half,36,17:38,Central (IA),Drake,Drake,Eli Shetlar,"Eli Shetlar, foul personal",25-59,player_event,35,Eli Shetlar personal foul (Braylon Thomsen draws the foul),2,1058.0,foul_committed,personal
+6652991,2nd Half,37,17:38,Central (IA),Drake,Central (IA),Braylon Thomsen,"Braylon Thomsen, foulon",25-59,player_event,35,Eli Shetlar personal foul (Braylon Thomsen draws the foul),2,1058.0,foul_drawn,
+6652991,2nd Half,48,16:49,Central (IA),Drake,Central (IA),Owen Schipper,"Owen Schipper, foul shooting",25-61,player_event,46,Owen Schipper shooting foul (Griffen Goodbary draws the foul),2,1009.0,foul_committed,shooting
+6652991,2nd Half,49,16:49,Central (IA),Drake,Drake,Griffen Goodbary,"Griffen Goodbary, foulon",25-61,player_event,46,Owen Schipper shooting foul (Griffen Goodbary draws the foul),2,1009.0,foul_drawn,
+6652991,2nd Half,59,16:06,Central (IA),Drake,Central (IA),Owen Schipper,"Owen Schipper, foul shooting",25-65,player_event,56,Owen Schipper shooting foul (Dothan Ijadimbola draws the foul),2,966.0,foul_committed,shooting
+6652991,2nd Half,60,16:06,Central (IA),Drake,Drake,Dothan Ijadimbola,"Dothan Ijadimbola, foulon",25-65,player_event,56,Owen Schipper shooting foul (Dothan Ijadimbola draws the foul),2,966.0,foul_drawn,
+6652991,2nd Half,91,13:42,Central (IA),Drake,Drake,Owen Larson,"Owen Larson, foul personal",30-70,player_event,91,Owen Larson personal foul (Carson Jones draws the foul),2,822.0,foul_committed,personal
+6652991,2nd Half,92,13:42,Central (IA),Drake,Central (IA),Carson Jones,"Carson Jones, foulon",30-70,player_event,91,Owen Larson personal foul (Carson Jones draws the foul),2,822.0,foul_drawn,
+6652991,2nd Half,117,11:50,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, foul shooting",33-74,player_event,118,Jon Carroll shooting foul (Gilbert Flagel draws the foul),2,710.0,foul_committed,shooting
+6652991,2nd Half,118,11:50,Central (IA),Drake,Central (IA),Gilbert Flagel,"Gilbert Flagel, foulon",33-74,player_event,118,Jon Carroll shooting foul (Gilbert Flagel draws the foul),2,710.0,foul_drawn,
+6652991,2nd Half,134,11:15,Central (IA),Drake,Central (IA),Ryker Sanders,"Ryker Sanders, foul personal",34-76,player_event,135,Ryker Sanders personal foul (Jon Carroll draws the foul),2,675.0,foul_committed,personal
+6652991,2nd Half,135,11:15,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, foulon",34-76,player_event,135,Ryker Sanders personal foul (Jon Carroll draws the foul),2,675.0,foul_drawn,
+6652991,2nd Half,154,10:18,Central (IA),Drake,Central (IA),James Wilson,"James Wilson, foul shooting",34-80,player_event,158,James Wilson shooting foul (Justin Burns draws the foul),2,618.0,foul_committed,shooting
+6652991,2nd Half,155,10:18,Central (IA),Drake,Drake,Justin Burns,"Justin Burns, foulon",34-80,player_event,158,James Wilson shooting foul (Justin Burns draws the foul),2,618.0,foul_drawn,
+6652991,2nd Half,162,09:50,Central (IA),Drake,Drake,LJ Rush,"LJ Rush, foul personal",34-80,player_event,165,LJ Rush personal foul (James Wilson draws the foul),2,590.0,foul_committed,personal
+6652991,2nd Half,163,09:50,Central (IA),Drake,Central (IA),James Wilson,"James Wilson, foulon",34-80,player_event,165,LJ Rush personal foul (James Wilson draws the foul),2,590.0,foul_drawn,
+6652991,2nd Half,202,06:33,Central (IA),Drake,Central (IA),Ross Kusel,"Ross Kusel, foul shooting",37-88,player_event,210,Ross Kusel shooting foul (LJ Rush draws the foul),2,393.0,foul_committed,shooting
+6652991,2nd Half,203,06:33,Central (IA),Drake,Drake,LJ Rush,"LJ Rush, foulon",37-88,player_event,210,Ross Kusel shooting foul (LJ Rush draws the foul),2,393.0,foul_drawn,
+6652991,2nd Half,206,06:07,Central (IA),Drake,Drake,Mason Matulis,"Mason Matulis, foul shooting",37-90,player_event,213,Mason Matulis shooting foul (Logan McDole draws the foul),2,367.0,foul_committed,shooting
+6652991,2nd Half,207,06:07,Central (IA),Drake,Central (IA),Logan McDole,"Logan McDole, foulon",37-90,player_event,213,Mason Matulis shooting foul (Logan McDole draws the foul),2,367.0,foul_drawn,
+6652991,2nd Half,214,05:17,Central (IA),Drake,Central (IA),James Wilson,"James Wilson, foul shooting",39-90,player_event,222,James Wilson shooting foul (LJ Rush draws the foul),2,317.0,foul_committed,shooting
+6652991,2nd Half,215,05:17,Central (IA),Drake,Drake,LJ Rush,"LJ Rush, foulon",39-90,player_event,222,James Wilson shooting foul (LJ Rush draws the foul),2,317.0,foul_drawn,
+6652991,2nd Half,222,05:06,Central (IA),Drake,Central (IA),Derek Thissen,"Derek Thissen, foul shooting",39-91,player_event,229,Derek Thissen shooting foul (LJ Rush draws the foul),2,306.0,foul_committed,shooting
+6652991,2nd Half,223,05:06,Central (IA),Drake,Drake,LJ Rush,"LJ Rush, foulon",39-91,player_event,229,Derek Thissen shooting foul (LJ Rush draws the foul),2,306.0,foul_drawn,
+6652991,2nd Half,237,03:35,Central (IA),Drake,Central (IA),Sam Cooper,"Sam Cooper, foul personal",39-93,player_event,246,Sam Cooper personal foul (Bryson Bahl draws the foul),2,215.0,foul_committed,personal
+6652991,2nd Half,238,03:35,Central (IA),Drake,Drake,Bryson Bahl,"Bryson Bahl, foulon",39-93,player_event,246,Sam Cooper personal foul (Bryson Bahl draws the foul),2,215.0,foul_drawn,
+6652991,2nd Half,243,03:00,Central (IA),Drake,Drake,LJ Rush,"LJ Rush, foul personal",39-97,player_event,251,LJ Rush personal foul (Sam Cooper draws the foul),2,180.0,foul_committed,personal
+6652991,2nd Half,244,03:00,Central (IA),Drake,Central (IA),Sam Cooper,"Sam Cooper, foulon",39-97,player_event,251,LJ Rush personal foul (Sam Cooper draws the foul),2,180.0,foul_drawn,
+6652991,2nd Half,246,02:47,Central (IA),Drake,Central (IA),Henry Stremlow,"Henry Stremlow, foul shooting",41-99,player_event,253,Henry Stremlow shooting foul (LJ Rush draws the foul),2,167.0,foul_committed,shooting
+6652991,2nd Half,247,02:47,Central (IA),Drake,Drake,LJ Rush,"LJ Rush, foulon",41-99,player_event,253,Henry Stremlow shooting foul (LJ Rush draws the foul),2,167.0,foul_drawn,
+6652991,2nd Half,251,02:12,Central (IA),Drake,Central (IA),Ben Swanson,"Ben Swanson, foul personal",43-99,player_event,257,Ben Swanson personal foul (Dothan Ijadimbola draws the foul),2,132.0,foul_committed,personal
+6652991,2nd Half,252,02:12,Central (IA),Drake,Drake,Dothan Ijadimbola,"Dothan Ijadimbola, foulon",43-99,player_event,257,Ben Swanson personal foul (Dothan Ijadimbola draws the foul),2,132.0,foul_drawn,
+6652991,2nd Half,259,01:47,Central (IA),Drake,Drake,Mason Matulis,"Mason Matulis, foul personal",43-100,player_event,264,Mason Matulis personal foul (Henry Stremlow draws the foul),2,107.0,foul_committed,personal
+6652991,2nd Half,260,01:47,Central (IA),Drake,Central (IA),Henry Stremlow,"Henry Stremlow, foulon",43-100,player_event,264,Mason Matulis personal foul (Henry Stremlow draws the foul),2,107.0,foul_drawn,
+6652991,2nd Half,263,01:44,Central (IA),Drake,Drake,Mason Matulis,"Mason Matulis, foul personal",44-100,player_event,267,Mason Matulis personal foul (Derek Thissen draws the foul),2,104.0,foul_committed,personal
+6652991,2nd Half,264,01:44,Central (IA),Drake,Central (IA),Derek Thissen,"Derek Thissen, foulon",44-100,player_event,267,Mason Matulis personal foul (Derek Thissen draws the foul),2,104.0,foul_drawn,
+6652991,2nd Half,269,01:13,Central (IA),Drake,Central (IA),Henry Stremlow,"Henry Stremlow, foul shooting",46-100,player_event,273,Henry Stremlow shooting foul (LJ Rush draws the foul),2,73.0,foul_committed,shooting
+6652991,2nd Half,270,01:13,Central (IA),Drake,Drake,LJ Rush,"LJ Rush, foulon",46-100,player_event,273,Henry Stremlow shooting foul (LJ Rush draws the foul),2,73.0,foul_drawn,

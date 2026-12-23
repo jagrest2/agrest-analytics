@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6624363,1st Half,21,17:46:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, foulon",6-4,player_event,1,1066.0,foul_drawn,
+6624363,1st Half,22,17:46:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul personal shooting;2freethrow;",6-4,player_event,1,1066.0,foul_committed,shooting
+6624363,1st Half,53,15:16:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal",11-6,player_event,1,916.0,foul_committed,personal
+6624363,1st Half,54,15:16:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",11-6,player_event,1,916.0,foul_drawn,
+6624363,1st Half,65,14:51:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, foul personal shooting;2freethrow;",11-6,player_event,1,891.0,foul_committed,shooting
+6624363,1st Half,66,14:51:00,McNeese,UAB,UAB,Salim London,"Salim London, foulon",11-6,player_event,1,891.0,foul_drawn,
+6624363,1st Half,69,14:31:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, foul personal",13-6,player_event,1,871.0,foul_committed,personal
+6624363,1st Half,70,14:31:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foulon",13-6,player_event,1,871.0,foul_drawn,
+6624363,1st Half,87,12:29:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",15-8,player_event,1,749.0,foul_drawn,
+6624363,1st Half,90,12:29:00,McNeese,UAB,UAB,Salim London,"Salim London, foul personal",15-8,player_event,1,749.0,foul_committed,personal
+6624363,1st Half,111,10:56:00,McNeese,UAB,UAB,Salim London,"Salim London, foul personal shooting;2freethrow;",15-11,player_event,1,656.0,foul_committed,shooting
+6624363,1st Half,119,10:56:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foulon",15-11,player_event,1,656.0,foul_drawn,
+6624363,1st Half,126,10:45:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",15-13,player_event,1,645.0,foul_drawn,
+6624363,1st Half,127,10:45:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foul personal",15-13,player_event,1,645.0,foul_committed,personal
+6624363,1st Half,141,09:09:00,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, foulon",15-18,player_event,1,549.0,foul_drawn,
+6624363,1st Half,143,09:09:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal",15-18,player_event,1,549.0,foul_committed,personal
+6624363,1st Half,151,09:01:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal shooting;2freethrow;",15-18,player_event,1,541.0,foul_committed,shooting
+6624363,1st Half,153,09:01:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foulon",15-18,player_event,1,541.0,foul_drawn,
+6624363,1st Half,156,08:53:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foulon",16-20,player_event,1,533.0,foul_drawn,
+6624363,1st Half,159,08:53:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foul personal shooting;1freethrow;",16-20,player_event,1,533.0,foul_committed,shooting
+6624363,1st Half,182,07:21:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal shooting;oneandone;",16-25,player_event,1,441.0,foul_committed,shooting
+6624363,1st Half,184,07:21:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",16-25,player_event,1,441.0,foul_drawn,
+6624363,1st Half,194,05:42:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foul personal shooting;1freethrow;",18-31,player_event,1,342.0,foul_committed,shooting
+6624363,1st Half,197,05:42:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foulon",18-31,player_event,1,342.0,foul_drawn,
+6624363,1st Half,214,04:12:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul personal shooting;1freethrow;",23-34,player_event,1,252.0,foul_committed,shooting
+6624363,1st Half,219,04:12:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",23-34,player_event,1,252.0,foul_drawn,
+6624363,1st Half,236,03:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foulon",23-36,player_event,1,204.0,foul_drawn,
+6624363,1st Half,237,03:24:00,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foul personal oneandone;",23-36,player_event,1,204.0,foul_committed,personal
+6624363,1st Half,244,02:54:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal shooting;2freethrow;",23-40,player_event,1,174.0,foul_committed,shooting
+6624363,1st Half,245,02:54:00,McNeese,UAB,UAB,Salim London,"Salim London, foulon",23-40,player_event,1,174.0,foul_drawn,
+6624363,1st Half,279,00:55:60,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",33-42,player_event,1,55.6,foul_drawn,
+6624363,1st Half,280,00:55:60,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foul personal shooting;2freethrow;",33-42,player_event,1,55.6,foul_committed,shooting
+6624363,1st Half,281,00:49:70,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foul personal shooting;oneandone;",33-44,player_event,1,49.7,foul_committed,shooting
+6624363,1st Half,285,00:49:70,McNeese,UAB,UAB,Salim London,"Salim London, foulon",33-44,player_event,1,49.7,foul_drawn,
+6624363,2nd Half,17,18:54:00,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, foul personal shooting;2freethrow;",37-46,player_event,2,1134.0,foul_committed,shooting
+6624363,2nd Half,18,18:54:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",37-46,player_event,2,1134.0,foul_drawn,
+6624363,2nd Half,23,18:24:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foul personal",39-48,player_event,2,1104.0,foul_committed,personal
+6624363,2nd Half,25,18:24:00,McNeese,UAB,UAB,Salim London,"Salim London, foulon",39-48,player_event,2,1104.0,foul_drawn,
+6624363,2nd Half,27,18:24:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",39-48,player_event,2,1104.0,foul_drawn,
+6624363,2nd Half,30,18:24:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal",39-48,player_event,2,1104.0,foul_committed,personal
+6624363,2nd Half,54,16:35:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foul personal shooting;2freethrow;",43-52,player_event,2,995.0,foul_committed,shooting
+6624363,2nd Half,56,16:35:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",43-52,player_event,2,995.0,foul_drawn,
+6624363,2nd Half,74,15:25:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal shooting;2freethrow;",45-57,player_event,2,925.0,foul_committed,shooting
+6624363,2nd Half,76,15:25:00,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foulon",45-57,player_event,2,925.0,foul_drawn,
+6624363,2nd Half,82,14:43:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",47-57,player_event,2,883.0,foul_drawn,
+6624363,2nd Half,85,14:43:00,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foul personal shooting;2freethrow;",47-57,player_event,2,883.0,foul_committed,shooting
+6624363,2nd Half,94,13:40:00,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, foul personal shooting;2freethrow;",50-60,player_event,2,820.0,foul_committed,shooting
+6624363,2nd Half,95,13:40:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",50-60,player_event,2,820.0,foul_drawn,
+6624363,2nd Half,109,12:26:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul personal",52-63,player_event,2,746.0,foul_committed,personal
+6624363,2nd Half,110,12:26:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",52-63,player_event,2,746.0,foul_drawn,
+6624363,2nd Half,120,11:41:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul personal",52-65,player_event,2,701.0,foul_committed,personal
+6624363,2nd Half,121,11:41:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",52-65,player_event,2,701.0,foul_drawn,
+6624363,2nd Half,131,10:39:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, foul personal",56-68,player_event,2,639.0,foul_committed,personal
+6624363,2nd Half,132,10:39:00,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foulon",56-68,player_event,2,639.0,foul_drawn,
+6624363,2nd Half,137,10:38:00,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, foul personal shooting;2freethrow;",56-68,player_event,2,638.0,foul_committed,shooting
+6624363,2nd Half,141,10:38:00,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foulon",56-68,player_event,2,638.0,foul_drawn,
+6624363,2nd Half,148,09:45:00,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",58-68,player_event,2,585.0,foul_drawn,
+6624363,2nd Half,151,09:45:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul personal shooting;2freethrow;",58-68,player_event,2,585.0,foul_committed,shooting
+6624363,2nd Half,165,08:54:00,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foulon",58-74,player_event,2,534.0,foul_drawn,
+6624363,2nd Half,167,08:54:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul personal shooting;oneandone;",58-74,player_event,2,534.0,foul_committed,shooting
+6624363,2nd Half,180,07:28:00,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foulon",62-80,player_event,2,448.0,foul_drawn,
+6624363,2nd Half,181,07:28:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, foul personal shooting;2freethrow;",62-80,player_event,2,448.0,foul_committed,shooting
+6624363,2nd Half,206,05:56:00,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foul personal",62-84,player_event,2,356.0,foul_committed,personal
+6624363,2nd Half,207,05:56:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",62-84,player_event,2,356.0,foul_drawn,
+6624363,2nd Half,216,04:05:00,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, foulon",64-90,player_event,2,245.0,foul_drawn,
+6624363,2nd Half,220,04:05:00,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal shooting;2freethrow;",64-90,player_event,2,245.0,foul_committed,shooting
+6624363,2nd Half,242,03:06:00,McNeese,UAB,McNeese,JJ Rembert,"JJ Rembert, foul personal shooting;2freethrow;",65-93,player_event,2,186.0,foul_committed,shooting
+6624363,2nd Half,243,03:06:00,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, foulon",65-93,player_event,2,186.0,foul_drawn,
+6624363,2nd Half,256,02:13:00,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",67-95,player_event,2,133.0,foul_drawn,
+6624363,2nd Half,257,02:13:00,McNeese,UAB,McNeese,Erik Villarreal,"Erik Villarreal, foul personal shooting;2freethrow;",67-95,player_event,2,133.0,foul_committed,shooting

@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654915,1st Half,14,18:14,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, foul personal",0-4,player_event,16,J ALEXANDER personal foul (Kaleb Siler draws the foul),1,1094.0,foul_committed,personal
+6654915,1st Half,15,18:14,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, foulon",0-4,player_event,16,J ALEXANDER personal foul (Kaleb Siler draws the foul),1,1094.0,foul_drawn,
+6654915,1st Half,21,17:25,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, foul shooting",0-6,player_event,23,Ofri Naveh shooting foul (K JONES draws the foul),1,1045.0,foul_committed,shooting
+6654915,1st Half,22,17:25,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, foulon",0-6,player_event,23,Ofri Naveh shooting foul (K JONES draws the foul),1,1045.0,foul_drawn,
+6654915,1st Half,26,16:50,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, foul personal",1-8,player_event,27,Ofri Naveh personal foul (K JONES draws the foul),1,1010.0,foul_committed,personal
+6654915,1st Half,27,16:50,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, foulon",1-8,player_event,27,Ofri Naveh personal foul (K JONES draws the foul),1,1010.0,foul_drawn,
+6654915,1st Half,53,15:06,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, foul personal",1-10,player_event,59,L JACKSON personal foul (Landyn Colyer draws the foul),1,906.0,foul_committed,personal
+6654915,1st Half,54,15:06,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, foulon",1-10,player_event,59,L JACKSON personal foul (Landyn Colyer draws the foul),1,906.0,foul_drawn,
+6654915,1st Half,70,13:08,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, foul shooting",5-15,player_event,80,K JONES shooting foul (Luka Jovanovic draws the foul),1,788.0,foul_committed,shooting
+6654915,1st Half,71,13:08,Fisk,Middle Tenn.,Middle Tenn.,Luka Jovanovic,"Luka Jovanovic, foulon",5-15,player_event,80,K JONES shooting foul (Luka Jovanovic draws the foul),1,788.0,foul_drawn,
+6654915,1st Half,92,11:24,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, foul personal",10-19,player_event,104,Landyn Colyer personal foul (K JEFFRIES draws the foul),1,684.0,foul_committed,personal
+6654915,1st Half,93,11:24,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, foulon",10-19,player_event,104,Landyn Colyer personal foul (K JEFFRIES draws the foul),1,684.0,foul_drawn,
+6654915,1st Half,111,10:26,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, foul personal",10-21,player_event,125,EJ JOINER personal foul (Jahvin Carter draws the foul),1,626.0,foul_committed,personal
+6654915,1st Half,112,10:26,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, foulon",10-21,player_event,125,EJ JOINER personal foul (Jahvin Carter draws the foul),1,626.0,foul_drawn,
+6654915,1st Half,158,07:01,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, foul shooting",16-29,player_event,174,J ALEXANDER shooting foul (Kaleb Siler draws the foul),1,421.0,foul_committed,shooting
+6654915,1st Half,159,07:01,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, foulon",16-29,player_event,174,J ALEXANDER shooting foul (Kaleb Siler draws the foul),1,421.0,foul_drawn,
+6654915,1st Half,168,06:45,Fisk,Middle Tenn.,Fisk,T CONNOLLY,"T CONNOLLY, foul shooting",16-30,player_event,183,T CONNOLLY shooting foul (Ofri Naveh draws the foul),1,405.0,foul_committed,shooting
+6654915,1st Half,169,06:45,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, foulon",16-30,player_event,183,T CONNOLLY shooting foul (Ofri Naveh draws the foul),1,405.0,foul_drawn,
+6654915,1st Half,177,06:15,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, foul personal",16-33,player_event,191,Landyn Colyer personal foul (S WILLIAMS draws the foul),1,375.0,foul_committed,personal
+6654915,1st Half,178,06:15,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, foulon",16-33,player_event,191,Landyn Colyer personal foul (S WILLIAMS draws the foul),1,375.0,foul_drawn,
+6654915,1st Half,195,04:29,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, foul shooting",24-37,player_event,209,EJ JOINER shooting foul (Marcus Whitlock draws the foul),1,269.0,foul_committed,shooting
+6654915,1st Half,196,04:29,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, foulon",24-37,player_event,209,EJ JOINER shooting foul (Marcus Whitlock draws the foul),1,269.0,foul_drawn,
+6654915,1st Half,205,03:53,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, foul shooting",24-41,player_event,219,S WILLIAMS shooting foul (Eli Rice draws the foul),1,233.0,foul_committed,shooting
+6654915,1st Half,206,03:53,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, foulon",24-41,player_event,219,S WILLIAMS shooting foul (Eli Rice draws the foul),1,233.0,foul_drawn,
+6654915,1st Half,213,03:23,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, foul shooting",24-44,player_event,226,Marcus Whitlock shooting foul (K JEFFRIES draws the foul),1,203.0,foul_committed,shooting
+6654915,1st Half,214,03:23,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, foulon",24-44,player_event,226,Marcus Whitlock shooting foul (K JEFFRIES draws the foul),1,203.0,foul_drawn,
+6654915,1st Half,226,02:20,Fisk,Middle Tenn.,Fisk,M MCDONNOUGH,"M MCDONNOUGH, foul personal",26-44,player_event,240,M MCDONNOUGH personal foul (Jahvin Carter draws the foul),1,140.0,foul_committed,personal
+6654915,1st Half,227,02:20,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, foulon",26-44,player_event,240,M MCDONNOUGH personal foul (Jahvin Carter draws the foul),1,140.0,foul_drawn,
+6654915,1st Half,232,02:06,Fisk,Middle Tenn.,Middle Tenn.,Luka Jovanovic,"Luka Jovanovic, foul personal",26-46,player_event,246,Luka Jovanovic personal foul (EJ JOINER draws the foul),1,126.0,foul_committed,personal
+6654915,1st Half,233,02:06,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, foulon",26-46,player_event,246,Luka Jovanovic personal foul (EJ JOINER draws the foul),1,126.0,foul_drawn,
+6654915,1st Half,244,00:55,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, foul personal",28-49,player_event,259,Marcus Whitlock personal foul (K JEFFRIES draws the foul),1,55.0,foul_committed,personal
+6654915,1st Half,245,00:55,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, foulon",28-49,player_event,259,Marcus Whitlock personal foul (K JEFFRIES draws the foul),1,55.0,foul_drawn,
+6654915,2nd Half,14,19:11,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, foul personal",34-52,player_event,15,Kaleb Siler personal foul (J ALEXANDER draws the foul),2,1151.0,foul_committed,personal
+6654915,2nd Half,15,19:11,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, foulon",34-52,player_event,15,Kaleb Siler personal foul (J ALEXANDER draws the foul),2,1151.0,foul_drawn,
+6654915,2nd Half,16,19:01,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, foul personal",34-52,player_event,16,Ofri Naveh personal foul (K JEFFRIES draws the foul),2,1141.0,foul_committed,personal
+6654915,2nd Half,17,19:01,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, foulon",34-52,player_event,16,Ofri Naveh personal foul (K JEFFRIES draws the foul),2,1141.0,foul_drawn,
+6654915,2nd Half,23,18:49,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, foul personal",36-52,player_event,23,J ALEXANDER personal foul (Kaleb Siler draws the foul),2,1129.0,foul_committed,personal
+6654915,2nd Half,24,18:49,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, foulon",36-52,player_event,23,J ALEXANDER personal foul (Kaleb Siler draws the foul),2,1129.0,foul_drawn,
+6654915,2nd Half,61,16:05,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, foul shooting",43-61,player_event,65,EJ JOINER shooting foul (Quintero Barnett draws the foul),2,965.0,foul_committed,shooting
+6654915,2nd Half,62,16:05,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, foulon",43-61,player_event,65,EJ JOINER shooting foul (Quintero Barnett draws the foul),2,965.0,foul_drawn,
+6654915,2nd Half,68,15:22,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, foul personal",45-63,player_event,72,Marcus Whitlock personal foul (N PERRY draws the foul),2,922.0,foul_committed,personal
+6654915,2nd Half,69,15:22,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, foulon",45-63,player_event,72,Marcus Whitlock personal foul (N PERRY draws the foul),2,922.0,foul_drawn,
+6654915,2nd Half,80,14:58,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, foul personal",45-63,player_event,85,N PERRY personal foul (Landyn Colyer draws the foul),2,898.0,foul_committed,personal
+6654915,2nd Half,81,14:58,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, foulon",45-63,player_event,85,N PERRY personal foul (Landyn Colyer draws the foul),2,898.0,foul_drawn,
+6654915,2nd Half,107,12:41,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, foul shooting",48-68,player_event,116,S WILLIAMS shooting foul (Jahvin Carter draws the foul),2,761.0,foul_committed,shooting
+6654915,2nd Half,108,12:41,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, foulon",48-68,player_event,116,S WILLIAMS shooting foul (Jahvin Carter draws the foul),2,761.0,foul_drawn,
+6654915,2nd Half,125,11:19,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, foul personal",48-76,player_event,136,Jarred Hall personal foul (EJ JOINER draws the foul),2,679.0,foul_committed,personal
+6654915,2nd Half,126,11:19,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, foulon",48-76,player_event,136,Jarred Hall personal foul (EJ JOINER draws the foul),2,679.0,foul_drawn,
+6654915,2nd Half,146,10:03,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, foul personal",54-81,player_event,159,K JONES personal foul (Jarred Hall draws the foul),2,603.0,foul_committed,personal
+6654915,2nd Half,147,10:03,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, foulon",54-81,player_event,159,K JONES personal foul (Jarred Hall draws the foul),2,603.0,foul_drawn,
+6654915,2nd Half,156,09:07,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, foul personal",56-81,player_event,170,K JONES personal foul (Jarred Hall draws the foul),2,547.0,foul_committed,personal
+6654915,2nd Half,157,09:07,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, foulon",56-81,player_event,170,K JONES personal foul (Jarred Hall draws the foul),2,547.0,foul_drawn,
+6654915,2nd Half,169,08:49,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, foul shooting",56-83,player_event,182,Kaleb Siler shooting foul (J ALEXANDER draws the foul),2,529.0,foul_committed,shooting
+6654915,2nd Half,170,08:49,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, foulon",56-83,player_event,182,Kaleb Siler shooting foul (J ALEXANDER draws the foul),2,529.0,foul_drawn,
+6654915,2nd Half,173,08:17,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, foul shooting",58-86,player_event,185,Eli Rice shooting foul (J ALEXANDER draws the foul),2,497.0,foul_committed,shooting
+6654915,2nd Half,174,08:17,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, foulon",58-86,player_event,185,Eli Rice shooting foul (J ALEXANDER draws the foul),2,497.0,foul_drawn,
+6654915,2nd Half,182,07:39,Fisk,Middle Tenn.,Fisk,A HAMPTON,"A HAMPTON, foul shooting",60-88,player_event,195,A HAMPTON shooting foul (Kaleb Siler draws the foul),2,459.0,foul_committed,shooting
+6654915,2nd Half,183,07:39,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, foulon",60-88,player_event,195,A HAMPTON shooting foul (Kaleb Siler draws the foul),2,459.0,foul_drawn,
+6654915,2nd Half,199,06:27,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, foul personal",63-91,player_event,213,Eli Rice personal foul (S WILLIAMS draws the foul),2,387.0,foul_committed,personal
+6654915,2nd Half,200,06:27,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, foulon",63-91,player_event,213,Eli Rice personal foul (S WILLIAMS draws the foul),2,387.0,foul_drawn,
+6654915,2nd Half,212,05:09,Fisk,Middle Tenn.,Fisk,T COLEMAN,"T COLEMAN, foul shooting",69-94,player_event,226,T COLEMAN shooting foul (Quintero Barnett draws the foul),2,309.0,foul_committed,shooting
+6654915,2nd Half,213,05:09,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, foulon",69-94,player_event,226,T COLEMAN shooting foul (Quintero Barnett draws the foul),2,309.0,foul_drawn,
+6654915,2nd Half,222,04:20,Fisk,Middle Tenn.,Fisk,J MORRIS,"J MORRIS, foul shooting",69-101,player_event,235,J MORRIS shooting foul (Jahvin Carter draws the foul),2,260.0,foul_committed,shooting
+6654915,2nd Half,223,04:20,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, foulon",69-101,player_event,235,J MORRIS shooting foul (Jahvin Carter draws the foul),2,260.0,foul_drawn,
+6654915,2nd Half,245,03:19,Fisk,Middle Tenn.,Middle Tenn.,Aiden Bolden,"Aiden Bolden, foul personal",69-104,player_event,259,Aiden Bolden personal foul (N PERRY draws the foul),2,199.0,foul_committed,personal
+6654915,2nd Half,246,03:19,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, foulon",69-104,player_event,259,Aiden Bolden personal foul (N PERRY draws the foul),2,199.0,foul_drawn,
+6654915,2nd Half,257,02:49,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, foul personal",69-106,player_event,270,Jarred Hall personal foul (K WILLIAMS draws the foul),2,169.0,foul_committed,personal
+6654915,2nd Half,258,02:49,Fisk,Middle Tenn.,Fisk,K WILLIAMS,"K WILLIAMS, foulon",69-106,player_event,270,Jarred Hall personal foul (K WILLIAMS draws the foul),2,169.0,foul_drawn,
+6654915,2nd Half,263,02:15,Fisk,Middle Tenn.,Middle Tenn.,Braylin Davis,"Braylin Davis, foul shooting",70-108,player_event,275,Braylin Davis shooting foul (R EDWARDS draws the foul),2,135.0,foul_committed,shooting
+6654915,2nd Half,264,02:15,Fisk,Middle Tenn.,Fisk,R EDWARDS,"R EDWARDS, foulon",70-108,player_event,275,Braylin Davis shooting foul (R EDWARDS draws the foul),2,135.0,foul_drawn,
+6654915,2nd Half,269,02:04,Fisk,Middle Tenn.,Fisk,A HAMPTON,"A HAMPTON, foul shooting",71-108,player_event,280,A HAMPTON shooting foul (Aiden Bolden draws the foul),2,124.0,foul_committed,shooting
+6654915,2nd Half,270,02:04,Fisk,Middle Tenn.,Middle Tenn.,Aiden Bolden,"Aiden Bolden, foulon",71-108,player_event,280,A HAMPTON shooting foul (Aiden Bolden draws the foul),2,124.0,foul_drawn,

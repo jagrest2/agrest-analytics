@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6624355,1st Half,7,19:36:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",0-0,player_event,1,1176.0,rebound,defensive,player,False
+6624355,1st Half,11,19:24:00,Grambling,NIU,Grambling,Team,"Team, rebound offensivedeadball",0-0,player_event,1,1164.0,rebound,offensive,team,True
+6624355,1st Half,14,18:50:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, rebound defensive",1-0,player_event,1,1130.0,rebound,defensive,player,False
+6624355,1st Half,23,17:46:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound offensive",3-3,player_event,1,1066.0,rebound,offensive,player,False
+6624355,1st Half,33,17:00:00,Grambling,NIU,NIU,Team,"Team, rebound offensive team;",7-5,player_event,1,1020.0,rebound,offensive,team,False
+6624355,1st Half,36,16:49:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., rebound offensive",7-5,player_event,1,1009.0,rebound,offensive,player,False
+6624355,1st Half,42,15:46:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, rebound defensive",12-9,player_event,1,946.0,rebound,defensive,player,False
+6624355,1st Half,44,15:37:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",12-9,player_event,1,937.0,rebound,defensive,player,False
+6624355,1st Half,63,15:04:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, rebound defensive",12-9,player_event,1,904.0,rebound,defensive,player,False
+6624355,1st Half,66,14:19:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, rebound defensive",14-9,player_event,1,859.0,rebound,defensive,player,False
+6624355,1st Half,78,13:27:00,Grambling,NIU,Grambling,Team,"Team, rebound offensive team;",16-12,player_event,1,807.0,rebound,offensive,team,False
+6624355,1st Half,84,12:41:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, rebound defensive",18-15,player_event,1,761.0,rebound,defensive,player,False
+6624355,1st Half,96,11:38:00,Grambling,NIU,NIU,Team,"Team, rebound offensivedeadball",20-18,player_event,1,698.0,rebound,offensive,team,True
+6624355,1st Half,111,11:35:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",20-18,player_event,1,695.0,rebound,defensive,player,False
+6624355,1st Half,115,10:51:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, rebound defensive",22-18,player_event,1,651.0,rebound,defensive,player,False
+6624355,1st Half,118,10:41:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound offensive",22-18,player_event,1,641.0,rebound,offensive,player,False
+6624355,1st Half,121,10:25:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, rebound offensive",24-18,player_event,1,625.0,rebound,offensive,player,False
+6624355,1st Half,125,10:22:00,Grambling,NIU,Grambling,Team,"Team, rebound defensive team;",24-18,player_event,1,622.0,rebound,defensive,team,False
+6624355,1st Half,136,09:28:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",26-18,player_event,1,568.0,rebound,defensive,player,False
+6624355,1st Half,142,09:03:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, rebound offensive",26-21,player_event,1,543.0,rebound,offensive,player,False
+6624355,1st Half,144,08:59:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., rebound defensive",26-21,player_event,1,539.0,rebound,defensive,player,False
+6624355,1st Half,168,07:39:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, rebound defensive",26-24,player_event,1,459.0,rebound,defensive,player,False
+6624355,1st Half,178,05:57:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",30-27,player_event,1,357.0,rebound,defensive,player,False
+6624355,1st Half,182,05:26:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",33-27,player_event,1,326.0,rebound,defensive,player,False
+6624355,1st Half,187,05:17:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",35-27,player_event,1,317.0,rebound,defensive,player,False
+6624355,1st Half,204,04:34:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., rebound defensive",35-27,player_event,1,274.0,rebound,defensive,player,False
+6624355,1st Half,213,03:21:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, rebound offensive",37-27,player_event,1,201.0,rebound,offensive,player,False
+6624355,1st Half,215,03:07:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, rebound defensive",37-29,player_event,1,187.0,rebound,defensive,player,False
+6624355,1st Half,223,02:29:00,Grambling,NIU,Grambling,Team,"Team, rebound offensive team;",37-31,player_event,1,149.0,rebound,offensive,team,False
+6624355,1st Half,236,02:10:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, rebound defensive",38-33,player_event,1,130.0,rebound,defensive,player,False
+6624355,1st Half,238,01:42:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, rebound defensive",38-33,player_event,1,102.0,rebound,defensive,player,False
+6624355,1st Half,241,01:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, rebound offensive",40-33,player_event,1,64.0,rebound,offensive,player,False
+6624355,1st Half,243,01:03:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, rebound offensive",40-33,player_event,1,63.0,rebound,offensive,player,False
+6624355,1st Half,258,00:36:10,Grambling,NIU,NIU,Team,"Team, rebound offensivedeadball",43-35,player_event,1,36.1,rebound,offensive,team,True
+6624355,1st Half,267,00:04:30,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, rebound defensive",43-36,player_event,1,4.3,rebound,defensive,player,False
+6624355,1st Half,270,00:00:10,Grambling,NIU,NIU,Team,"Team, rebound defensivedeadball",43-36,player_event,1,0.1,rebound,defensive,team,True
+6624355,2nd Half,17,18:37:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",46-39,player_event,2,1117.0,rebound,defensive,player,False
+6624355,2nd Half,23,17:39:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, rebound defensive",48-42,player_event,2,1059.0,rebound,defensive,player,False
+6624355,2nd Half,35,17:01:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",48-45,player_event,2,1021.0,rebound,defensive,player,False
+6624355,2nd Half,39,16:39:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",48-45,player_event,2,999.0,rebound,defensive,player,False
+6624355,2nd Half,54,15:16:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",54-50,player_event,2,916.0,rebound,defensive,player,False
+6624355,2nd Half,56,14:59:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, rebound offensive",54-50,player_event,2,899.0,rebound,offensive,player,False
+6624355,2nd Half,81,14:08:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",56-50,player_event,2,848.0,rebound,defensive,player,False
+6624355,2nd Half,84,13:25:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, rebound defensive",56-50,player_event,2,805.0,rebound,defensive,player,False
+6624355,2nd Half,88,12:56:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",58-50,player_event,2,776.0,rebound,defensive,player,False
+6624355,2nd Half,103,12:24:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",60-50,player_event,2,744.0,rebound,defensive,player,False
+6624355,2nd Half,118,11:23:00,Grambling,NIU,Grambling,Team,"Team, rebound offensivedeadball",62-52,player_event,2,683.0,rebound,offensive,team,True
+6624355,2nd Half,124,11:05:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, rebound offensive",63-52,player_event,2,665.0,rebound,offensive,player,False
+6624355,2nd Half,127,11:04:00,Grambling,NIU,NIU,Team,"Team, rebound offensivedeadball",63-52,player_event,2,664.0,rebound,offensive,team,True
+6624355,2nd Half,132,10:49:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, rebound offensive",63-53,player_event,2,649.0,rebound,offensive,player,False
+6624355,2nd Half,134,10:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, rebound defensive",63-53,player_event,2,630.0,rebound,defensive,player,False
+6624355,2nd Half,146,09:19:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",65-55,player_event,2,559.0,rebound,defensive,player,False
+6624355,2nd Half,148,09:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",65-55,player_event,2,551.0,rebound,defensive,player,False
+6624355,2nd Half,153,08:31:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, rebound defensive",65-57,player_event,2,511.0,rebound,defensive,player,False
+6624355,2nd Half,189,05:29:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, rebound defensive",72-67,player_event,2,329.0,rebound,defensive,player,False
+6624355,2nd Half,198,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., rebound offensive",74-70,player_event,2,278.0,rebound,offensive,player,False
+6624355,2nd Half,213,02:28:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",80-77,player_event,2,148.0,rebound,defensive,player,False
+6624355,2nd Half,231,01:10:00,Grambling,NIU,Grambling,Team,"Team, rebound defensive team;",85-82,player_event,2,70.0,rebound,defensive,team,False
+6624355,2nd Half,241,00:37:80,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",87-82,player_event,2,37.8,rebound,defensive,player,False
+6624355,2nd Half,258,00:28:10,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",87-85,player_event,2,28.1,rebound,defensive,player,False
+6624355,2nd Half,268,00:09:30,Grambling,NIU,Grambling,Team,"Team, rebound defensivedeadball",87-85,player_event,2,9.3,rebound,defensive,team,True
+6624355,2nd Half,273,00:09:30,Grambling,NIU,Grambling,Team,"Team, rebound offensivedeadball",87-85,player_event,2,9.3,rebound,offensive,team,True
+6624355,2nd Half,288,00:04:50,Grambling,NIU,Grambling,Team,"Team, rebound offensivedeadball",88-87,player_event,2,4.5,rebound,offensive,team,True
+6624355,2nd Half,298,00:00:10,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",89-87,player_event,2,0.1,rebound,defensive,player,False

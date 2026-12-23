@@ -1,0 +1,15 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650807,1st Half,10,18:46,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, steal",2-3,player_event,12,Colt Langdon turnover (lost ball) (JJ Starling steals),1,1126.0,steal
+6650807,1st Half,112,10:59,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, steal",11-20,player_event,118,Boubacar Djigo turnover (lost ball) (Antoine Lorick III steals),1,659.0,steal
+6650807,1st Half,168,06:29,Buffalo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, steal",13-33,player_event,177,JJ Starling turnover (lost ball) (Boubacar Djigo steals),1,389.0,steal
+6650807,1st Half,170,06:24,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, steal",13-33,player_event,179,Noah Otshudi turnover (lost ball) (Dylan Ducommun steals),1,384.0,steal
+6650807,1st Half,192,05:12,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, steal",15-34,player_event,203,Noah Otshudi turnover (bad pass) (JJ Starling steals),1,312.0,steal
+6650807,1st Half,253,00:57,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, steal",23-43,player_event,266,Noah Otshudi turnover (lost ball) (JJ Starling steals),1,57.0,steal
+6650807,2nd Half,40,15:50,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, steal",31-55,player_event,41,Antoine Lorick III turnover (lost ball) (Luke Rasmussen steals),2,950.0,steal
+6650807,2nd Half,52,15:05,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, steal",31-61,player_event,53,JJ Starling turnover (lost ball) (Emmanuel Manyuon steals),2,905.0,steal
+6650807,2nd Half,86,13:08,Buffalo,Marshall,Marshall,Bryce Slay,"Bryce Slay, steal",35-67,player_event,86,Mikkel Tyne turnover (bad pass) (Bryce Slay steals),2,788.0,steal
+6650807,2nd Half,105,12:00,Buffalo,Marshall,Buffalo,Drew Steffe,"Drew Steffe, steal",39-69,player_event,106,Fazl Oshodi turnover (bad pass) (Drew Steffe steals),2,720.0,steal
+6650807,2nd Half,154,08:57,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, steal",42-71,player_event,157,JJ Starling turnover (bad pass) (Noah Otshudi steals),2,537.0,steal
+6650807,2nd Half,190,06:19,Buffalo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, steal",51-77,player_event,194,Antoine Lorick III turnover (lost ball) (Boubacar Djigo steals),2,379.0,steal
+6650807,2nd Half,214,04:31,Buffalo,Marshall,Buffalo,JJ Frakes,"JJ Frakes, steal",54-84,player_event,219,Fazl Oshodi turnover (bad pass) (JJ Frakes steals),2,271.0,steal
+6650807,2nd Half,233,03:12,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, steal",60-84,player_event,239,Bryce Slay turnover (bad pass) (Dylan Ducommun steals),2,192.0,steal

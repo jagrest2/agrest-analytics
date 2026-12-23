@@ -1,0 +1,33 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653490,1st Half,12,18:38,Cameron,Tarleton St.,Cameron,Arzhonte Dallas,"Arzhonte Dallas, turnover lostball",0-5,player_event,12,Arzhonte Dallas turnover (lost ball),1,1118.0,turnover,player,lost_ball
+6653490,1st Half,19,18:04,Cameron,Tarleton St.,Cameron,Aaron  Gashaw,"Aaron  Gashaw, turnover lostball",0-5,player_event,21,Aaron  Gashaw turnover (lost ball),1,1084.0,turnover,player,lost_ball
+6653490,1st Half,24,17:25,Cameron,Tarleton St.,Tarleton St.,Franck Emmou,"Franck Emmou, turnover lostball",0-7,player_event,27,Franck Emmou turnover (lost ball),1,1045.0,turnover,player,lost_ball
+6653490,1st Half,38,17:03,Cameron,Tarleton St.,Cameron,Jean Paul El Shamee,"Jean Paul El Shamee, turnover badpass",0-7,player_event,40,Jean Paul El Shamee turnover (bad pass),1,1023.0,turnover,player,bad_pass
+6653490,1st Half,116,13:00,Cameron,Tarleton St.,Cameron,Arzhonte Dallas,"Arzhonte Dallas, turnover lostball",2-12,player_event,128,Arzhonte Dallas turnover (lost ball),1,780.0,turnover,player,lost_ball
+6653490,1st Half,118,12:56,Cameron,Tarleton St.,Tarleton St.,Brett Freeman,"Brett Freeman, turnover lostball",2-12,player_event,130,Brett Freeman turnover (lost ball),1,776.0,turnover,player,lost_ball
+6653490,1st Half,121,12:49,Cameron,Tarleton St.,Cameron,Aaron  Gashaw,"Aaron  Gashaw, turnover badpass",2-12,player_event,133,Aaron  Gashaw turnover (bad pass),1,769.0,turnover,player,bad_pass
+6653490,1st Half,146,11:21,Cameron,Tarleton St.,Cameron,Jaden Juarez,"Jaden Juarez, turnover offensive",5-14,player_event,157,Jaden Juarez turnover (offensive foul),1,681.0,turnover,player,offensive
+6653490,1st Half,153,10:54,Cameron,Tarleton St.,Tarleton St.,Tavaj Cope,"Tavaj Cope, turnover badpass",5-16,player_event,164,Tavaj Cope turnover (bad pass),1,654.0,turnover,player,bad_pass
+6653490,1st Half,159,10:40,Cameron,Tarleton St.,Tarleton St.,Tavaj Cope,"Tavaj Cope, turnover badpass",5-16,player_event,171,Tavaj Cope turnover (bad pass),1,640.0,turnover,player,bad_pass
+6653490,1st Half,162,10:17,Cameron,Tarleton St.,Tarleton St.,Kade Douglas,"Kade Douglas, turnover lostball",5-16,player_event,175,Kade Douglas turnover (lost ball),1,617.0,turnover,player,lost_ball
+6653490,1st Half,184,08:20,Cameron,Tarleton St.,Cameron,Jonathan Mercera,"Jonathan Mercera, turnover lostball",12-25,player_event,196,Jonathan Mercera turnover (lost ball),1,500.0,turnover,player,lost_ball
+6653490,1st Half,190,07:57,Cameron,Tarleton St.,Tarleton St.,Franck Emmou,"Franck Emmou, turnover lostball",15-27,player_event,202,Franck Emmou turnover (lost ball),1,477.0,turnover,player,lost_ball
+6653490,1st Half,215,06:15,Cameron,Tarleton St.,Cameron,Jean Paul El Shamee,"Jean Paul El Shamee, turnover badpass",19-32,player_event,229,Jean Paul El Shamee turnover (bad pass),1,375.0,turnover,player,bad_pass
+6653490,1st Half,232,04:41,Cameron,Tarleton St.,Tarleton St.,Brett Freeman,"Brett Freeman, turnover badpass",20-36,player_event,247,Brett Freeman turnover (bad pass),1,281.0,turnover,player,bad_pass
+6653490,1st Half,243,03:42,Cameron,Tarleton St.,Tarleton St.,Franck Emmou,"Franck Emmou, turnover badpass",25-38,player_event,259,Franck Emmou turnover (bad pass),1,222.0,turnover,player,bad_pass
+6653490,1st Half,264,02:33,Cameron,Tarleton St.,Cameron,Arzhonte Dallas,"Arzhonte Dallas, turnover offensive",29-40,player_event,280,Arzhonte Dallas turnover (offensive foul),1,153.0,turnover,player,offensive
+6653490,1st Half,301,00:28,Cameron,Tarleton St.,Tarleton St.,Tavaj Cope,"Tavaj Cope, turnover badpass",34-45,player_event,316,Tavaj Cope turnover (bad pass),1,28.0,turnover,player,bad_pass
+6653490,1st Half,305,00:06,Cameron,Tarleton St.,Cameron,Isaiah McLemore,"Isaiah McLemore, turnover badpass",34-45,player_event,320,Isaiah McLemore turnover (bad pass),1,6.0,turnover,player,bad_pass
+6653490,2nd Half,41,16:24,Cameron,Tarleton St.,Tarleton St.,Franck Emmou,"Franck Emmou, turnover traveling",42-49,player_event,45,Franck Emmou turnover (traveling),2,984.0,turnover,player,travel
+6653490,2nd Half,59,14:55,Cameron,Tarleton St.,Cameron,Arzhonte Dallas,"Arzhonte Dallas, turnover badpass",44-53,player_event,61,Arzhonte Dallas turnover (bad pass),2,895.0,turnover,player,bad_pass
+6653490,2nd Half,75,13:22,Cameron,Tarleton St.,Tarleton St.,Ethan Carter,"Ethan Carter, turnover offensive",47-57,player_event,78,Ethan Carter turnover (offensive foul),2,802.0,turnover,player,offensive
+6653490,2nd Half,80,13:08,Cameron,Tarleton St.,Cameron,Jonathan Mercera,"Jonathan Mercera, turnover badpass",47-57,player_event,83,Jonathan Mercera turnover (bad pass),2,788.0,turnover,player,bad_pass
+6653490,2nd Half,94,12:17,Cameron,Tarleton St.,Cameron,Brennen Byrd,"Brennen Byrd, turnover offensive",47-61,player_event,96,Brennen Byrd turnover (offensive foul),2,737.0,turnover,player,offensive
+6653490,2nd Half,123,09:29,Cameron,Tarleton St.,Cameron,Brennen Byrd,"Brennen Byrd, turnover badpass",50-67,player_event,127,Brennen Byrd turnover (bad pass),2,569.0,turnover,player,bad_pass
+6653490,2nd Half,166,06:33,Cameron,Tarleton St.,Tarleton St.,Kade Douglas,"Kade Douglas, turnover badpass",52-76,player_event,175,Kade Douglas turnover (bad pass),2,393.0,turnover,player,bad_pass
+6653490,2nd Half,189,05:03,Cameron,Tarleton St.,Cameron,Jake Lohman,"Jake Lohman, turnover lostball",56-78,player_event,199,Jake Lohman turnover (lost ball),2,303.0,turnover,player,lost_ball
+6653490,2nd Half,196,04:29,Cameron,Tarleton St.,Cameron,Brennen Byrd,"Brennen Byrd, turnover badpass",56-78,player_event,207,Brennen Byrd turnover (bad pass),2,269.0,turnover,player,bad_pass
+6653490,2nd Half,197,04:23,Cameron,Tarleton St.,Tarleton St.,Brett Freeman,"Brett Freeman, turnover offensive",56-78,player_event,208,Brett Freeman turnover (offensive foul),2,263.0,turnover,player,offensive
+6653490,2nd Half,198,04:09,Cameron,Tarleton St.,Cameron,Brennen Byrd,"Brennen Byrd, turnover badpass",56-78,player_event,209,Brennen Byrd turnover (bad pass),2,249.0,turnover,player,bad_pass
+6653490,2nd Half,199,04:03,Cameron,Tarleton St.,Tarleton St.,Kade Douglas,"Kade Douglas, turnover badpass",56-78,player_event,210,Kade Douglas turnover (bad pass),2,243.0,turnover,player,bad_pass
+6653490,2nd Half,209,03:18,Cameron,Tarleton St.,Cameron,Champiere Brewer,"Champiere Brewer, turnover badpass",56-80,player_event,221,Champiere Brewer turnover (bad pass),2,198.0,turnover,player,bad_pass

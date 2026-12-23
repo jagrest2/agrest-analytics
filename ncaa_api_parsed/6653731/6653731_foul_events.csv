@@ -1,0 +1,63 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653731,1st Half,4,19:32,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, foul personal",0-0,player_event,5,Dillan Shaw personal foul (Tyran Mason draws the foul),1,1172.0,foul_committed,personal
+6653731,1st Half,5,19:32,ETSU,Arizona St.,ETSU,Tyran Mason,"Tyran Mason, foulon",0-0,player_event,5,Dillan Shaw personal foul (Tyran Mason draws the foul),1,1172.0,foul_drawn,
+6653731,1st Half,10,18:38,ETSU,Arizona St.,ETSU,Tyran Mason,"Tyran Mason, foul shooting",0-0,player_event,12,Tyran Mason shooting foul (Dillan Shaw draws the foul),1,1118.0,foul_committed,shooting
+6653731,1st Half,11,18:38,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, foulon",0-0,player_event,12,Tyran Mason shooting foul (Dillan Shaw draws the foul),1,1118.0,foul_drawn,
+6653731,1st Half,26,16:51,ETSU,Arizona St.,ETSU,Maki Johnson,"Maki Johnson, foul personal",2-3,player_event,30,Maki Johnson personal foul (Ben Defty draws the foul),1,1011.0,foul_committed,personal
+6653731,1st Half,27,16:51,ETSU,Arizona St.,Arizona St.,Ben Defty,"Ben Defty, foulon",2-3,player_event,30,Maki Johnson personal foul (Ben Defty draws the foul),1,1011.0,foul_drawn,
+6653731,1st Half,37,16:04,ETSU,Arizona St.,ETSU,Elton Smith,"Elton Smith, foul personal",2-5,player_event,43,Elton Smith personal foul (Filip Malesevic draws the foul),1,964.0,foul_committed,personal
+6653731,1st Half,38,16:04,ETSU,Arizona St.,Arizona St.,Filip Malesevic,"Filip Malesevic, foulon",2-5,player_event,43,Elton Smith personal foul (Filip Malesevic draws the foul),1,964.0,foul_drawn,
+6653731,1st Half,48,14:31,ETSU,Arizona St.,ETSU,Tyran Mason,"Tyran Mason, foul personal",5-7,player_event,55,Tyran Mason personal foul (Paulius Murauskas draws the foul),1,871.0,foul_committed,personal
+6653731,1st Half,49,14:31,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foulon",5-7,player_event,55,Tyran Mason personal foul (Paulius Murauskas draws the foul),1,871.0,foul_drawn,
+6653731,1st Half,60,13:48,ETSU,Arizona St.,ETSU,Kendall Campbell,"Kendall Campbell, foul shooting",5-7,player_event,67,Kendall Campbell shooting foul (Filip Malesevic draws the foul),1,828.0,foul_committed,shooting
+6653731,1st Half,61,13:48,ETSU,Arizona St.,Arizona St.,Filip Malesevic,"Filip Malesevic, foulon",5-7,player_event,67,Kendall Campbell shooting foul (Filip Malesevic draws the foul),1,828.0,foul_drawn,
+6653731,1st Half,70,12:39,ETSU,Arizona St.,ETSU,Kendall Campbell,"Kendall Campbell, foul personal",8-9,player_event,79,Kendall Campbell personal foul (Filip Malesevic draws the foul),1,759.0,foul_committed,personal
+6653731,1st Half,71,12:39,ETSU,Arizona St.,Arizona St.,Filip Malesevic,"Filip Malesevic, foulon",8-9,player_event,79,Kendall Campbell personal foul (Filip Malesevic draws the foul),1,759.0,foul_drawn,
+6653731,1st Half,95,09:41,ETSU,Arizona St.,ETSU,Colt Busse,"Colt Busse, foul shooting",12-16,player_event,104,Colt Busse shooting foul (Joel Foxwell draws the foul),1,581.0,foul_committed,shooting
+6653731,1st Half,96,09:41,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, foulon",12-16,player_event,104,Colt Busse shooting foul (Joel Foxwell draws the foul),1,581.0,foul_drawn,
+6653731,1st Half,114,07:45,ETSU,Arizona St.,ETSU,Trevor Hennig,"Trevor Hennig, foul personal",15-20,player_event,126,Trevor Hennig personal foul (Paulius Murauskas draws the foul),1,465.0,foul_committed,personal
+6653731,1st Half,115,07:45,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foulon",15-20,player_event,126,Trevor Hennig personal foul (Paulius Murauskas draws the foul),1,465.0,foul_drawn,
+6653731,1st Half,126,06:46,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, foul shooting",15-25,player_event,137,Dillan Shaw shooting foul (BJ Ward draws the foul),1,406.0,foul_committed,shooting
+6653731,1st Half,127,06:46,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, foulon",15-25,player_event,137,Dillan Shaw shooting foul (BJ Ward draws the foul),1,406.0,foul_drawn,
+6653731,1st Half,151,04:47,ETSU,Arizona St.,ETSU,Elton Smith,"Elton Smith, foul shooting",20-30,player_event,163,Elton Smith shooting foul (Paulius Murauskas draws the foul),1,287.0,foul_committed,shooting
+6653731,1st Half,152,04:47,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foulon",20-30,player_event,163,Elton Smith shooting foul (Paulius Murauskas draws the foul),1,287.0,foul_drawn,
+6653731,1st Half,187,01:56,ETSU,Arizona St.,ETSU,Colt Busse,"Colt Busse, foul shooting",26-34,player_event,204,Colt Busse shooting foul (Paulius Murauskas draws the foul),1,116.0,foul_committed,shooting
+6653731,1st Half,188,01:56,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foulon",26-34,player_event,204,Colt Busse shooting foul (Paulius Murauskas draws the foul),1,116.0,foul_drawn,
+6653731,1st Half,191,01:16,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, foul shooting",26-37,player_event,207,Joel Foxwell shooting foul (BJ Ward draws the foul),1,76.0,foul_committed,shooting
+6653731,1st Half,192,01:16,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, foulon",26-37,player_event,207,Joel Foxwell shooting foul (BJ Ward draws the foul),1,76.0,foul_drawn,
+6653731,2nd Half,11,19:06,ETSU,Arizona St.,ETSU,Marqus Marion,"Marqus Marion, foul personal",33-37,player_event,12,Marqus Marion personal foul (Dillan Shaw draws the foul),2,1146.0,foul_committed,personal
+6653731,2nd Half,12,19:06,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, foulon",33-37,player_event,12,Marqus Marion personal foul (Dillan Shaw draws the foul),2,1146.0,foul_drawn,
+6653731,2nd Half,43,15:48,ETSU,Arizona St.,ETSU,Tyran Mason,"Tyran Mason, foul personal",33-43,player_event,51,Tyran Mason personal foul (Joel Foxwell draws the foul),2,948.0,foul_committed,personal
+6653731,2nd Half,44,15:48,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, foulon",33-43,player_event,51,Tyran Mason personal foul (Joel Foxwell draws the foul),2,948.0,foul_drawn,
+6653731,2nd Half,48,15:36,ETSU,Arizona St.,ETSU,Tyran Mason,"Tyran Mason, foul personal",33-43,player_event,55,Tyran Mason personal foul (Paulius Murauskas draws the foul),2,936.0,foul_committed,personal
+6653731,2nd Half,49,15:36,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foulon",33-43,player_event,55,Tyran Mason personal foul (Paulius Murauskas draws the foul),2,936.0,foul_drawn,
+6653731,2nd Half,69,13:50,ETSU,Arizona St.,Arizona St.,Filip Malesevic,"Filip Malesevic, foul shooting",37-47,player_event,80,Filip Malesevic shooting foul (Trevor Hennig draws the foul),2,830.0,foul_committed,shooting
+6653731,2nd Half,70,13:50,ETSU,Arizona St.,ETSU,Trevor Hennig,"Trevor Hennig, foulon",37-47,player_event,80,Filip Malesevic shooting foul (Trevor Hennig draws the foul),2,830.0,foul_drawn,
+6653731,2nd Half,75,13:11,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foul shooting",38-49,player_event,85,Paulius Murauskas shooting foul (Trevor Hennig draws the foul),2,791.0,foul_committed,shooting
+6653731,2nd Half,76,13:11,ETSU,Arizona St.,ETSU,Trevor Hennig,"Trevor Hennig, foulon",38-49,player_event,85,Paulius Murauskas shooting foul (Trevor Hennig draws the foul),2,791.0,foul_drawn,
+6653731,2nd Half,95,10:46,ETSU,Arizona St.,ETSU,Kendall Campbell,"Kendall Campbell, foul personal",47-55,player_event,105,Kendall Campbell personal foul (Dillan Shaw draws the foul),2,646.0,foul_committed,personal
+6653731,2nd Half,96,10:46,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, foulon",47-55,player_event,105,Kendall Campbell personal foul (Dillan Shaw draws the foul),2,646.0,foul_drawn,
+6653731,2nd Half,101,10:30,ETSU,Arizona St.,Arizona St.,JRob Croy,"JRob Croy, foul shooting",47-55,player_event,110,JRob Croy shooting foul (Trevor Hennig draws the foul),2,630.0,foul_committed,shooting
+6653731,2nd Half,102,10:30,ETSU,Arizona St.,ETSU,Trevor Hennig,"Trevor Hennig, foulon",47-55,player_event,110,JRob Croy shooting foul (Trevor Hennig draws the foul),2,630.0,foul_drawn,
+6653731,2nd Half,111,09:41,ETSU,Arizona St.,ETSU,Marqus Marion,"Marqus Marion, foul personal",50-55,player_event,119,Marqus Marion personal foul (Joel Foxwell draws the foul),2,581.0,foul_committed,personal
+6653731,2nd Half,112,09:41,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, foulon",50-55,player_event,119,Marqus Marion personal foul (Joel Foxwell draws the foul),2,581.0,foul_drawn,
+6653731,2nd Half,115,08:58,ETSU,Arizona St.,Arizona St.,Filip Malesevic,"Filip Malesevic, foul shooting",50-55,player_event,123,Filip Malesevic shooting foul (Elton Smith draws the foul),2,538.0,foul_committed,shooting
+6653731,2nd Half,116,08:58,ETSU,Arizona St.,ETSU,Elton Smith,"Elton Smith, foulon",50-55,player_event,123,Filip Malesevic shooting foul (Elton Smith draws the foul),2,538.0,foul_drawn,
+6653731,2nd Half,126,08:21,ETSU,Arizona St.,ETSU,Elton Smith,"Elton Smith, foul personal",50-55,player_event,133,Elton Smith personal foul (Dillan Shaw draws the foul),2,501.0,foul_committed,personal
+6653731,2nd Half,127,08:21,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, foulon",50-55,player_event,133,Elton Smith personal foul (Dillan Shaw draws the foul),2,501.0,foul_drawn,
+6653731,2nd Half,128,08:09,ETSU,Arizona St.,ETSU,Elton Smith,"Elton Smith, foul personal",50-55,player_event,134,Elton Smith personal foul (Paulius Murauskas draws the foul),2,489.0,foul_committed,personal
+6653731,2nd Half,129,08:09,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foulon",50-55,player_event,134,Elton Smith personal foul (Paulius Murauskas draws the foul),2,489.0,foul_drawn,
+6653731,2nd Half,140,07:04,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, foul shooting",52-59,player_event,146,BJ Ward shooting foul (Joel Foxwell draws the foul),2,424.0,foul_committed,shooting
+6653731,2nd Half,141,07:04,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, foulon",52-59,player_event,146,BJ Ward shooting foul (Joel Foxwell draws the foul),2,424.0,foul_drawn,
+6653731,2nd Half,152,05:24,ETSU,Arizona St.,ETSU,Jayden Cooper,"Jayden Cooper, foul personal",54-61,player_event,159,Jayden Cooper personal foul (Dillan Shaw draws the foul),2,324.0,foul_committed,personal
+6653731,2nd Half,153,05:24,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, foulon",54-61,player_event,159,Jayden Cooper personal foul (Dillan Shaw draws the foul),2,324.0,foul_drawn,
+6653731,2nd Half,160,04:53,ETSU,Arizona St.,ETSU,Kendall Campbell,"Kendall Campbell, foul shooting",54-61,player_event,167,Kendall Campbell shooting foul (Paulius Murauskas draws the foul),2,293.0,foul_committed,shooting
+6653731,2nd Half,161,04:53,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foulon",54-61,player_event,167,Kendall Campbell shooting foul (Paulius Murauskas draws the foul),2,293.0,foul_drawn,
+6653731,2nd Half,173,03:50,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foul shooting",56-65,player_event,179,Paulius Murauskas shooting foul (Tyran Mason draws the foul),2,230.0,foul_committed,shooting
+6653731,2nd Half,174,03:50,ETSU,Arizona St.,ETSU,Tyran Mason,"Tyran Mason, foulon",56-65,player_event,179,Paulius Murauskas shooting foul (Tyran Mason draws the foul),2,230.0,foul_drawn,
+6653731,2nd Half,185,02:20,ETSU,Arizona St.,ETSU,Marqus Marion,"Marqus Marion, foul personal",59-65,player_event,193,Marqus Marion personal foul (Joel Foxwell draws the foul),2,140.0,foul_committed,personal
+6653731,2nd Half,186,02:20,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, foulon",59-65,player_event,193,Marqus Marion personal foul (Joel Foxwell draws the foul),2,140.0,foul_drawn,
+6653731,2nd Half,200,01:57,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, foul shooting",59-68,player_event,209,BJ Ward shooting foul (Paulius Murauskas draws the foul),2,117.0,foul_committed,shooting
+6653731,2nd Half,201,01:57,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, foulon",59-68,player_event,209,BJ Ward shooting foul (Paulius Murauskas draws the foul),2,117.0,foul_drawn,
+6653731,2nd Half,212,00:52,ETSU,Arizona St.,ETSU,Marqus Marion,"Marqus Marion, foul personal",61-72,player_event,220,Marqus Marion personal foul (Joel Foxwell draws the foul),2,52.0,foul_committed,personal
+6653731,2nd Half,213,00:52,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, foulon",61-72,player_event,220,Marqus Marion personal foul (Joel Foxwell draws the foul),2,52.0,foul_drawn,

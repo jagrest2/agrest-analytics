@@ -1,0 +1,84 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650474,1st Half,5,19:03,Centre,Belmont,Centre,Nolan Wahl,"Nolan Wahl, rebound defensive",3-2,player_event,6,Nolan Wahl defensive rebound,1,1143.0,rebound,defensive,player,False
+6650474,1st Half,7,18:55,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, rebound defensive",3-2,player_event,9,Jack Smiley defensive rebound,1,1135.0,rebound,defensive,player,False
+6650474,1st Half,9,18:36,Centre,Belmont,Centre,Breckman Oakley,"Breckman Oakley, rebound defensive",3-2,player_event,12,Breckman Oakley defensive rebound,1,1116.0,rebound,defensive,player,False
+6650474,1st Half,11,18:26,Centre,Belmont,Centre,Drake Ingram,"Drake Ingram, rebound defensive",3-2,player_event,15,Drake Ingram defensive rebound,1,1106.0,rebound,defensive,player,False
+6650474,1st Half,13,18:22,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, rebound defensive",3-2,player_event,18,Graham Krezmien defensive rebound,1,1102.0,rebound,defensive,player,False
+6650474,1st Half,15,18:06,Centre,Belmont,Belmont,Jabez Jenkins,"Jabez Jenkins, rebound defensive",3-2,player_event,21,Jabez Jenkins defensive rebound,1,1086.0,rebound,defensive,player,False
+6650474,1st Half,17,17:58,Centre,Belmont,Centre,Nolan Wahl,"Nolan Wahl, rebound defensive",3-2,player_event,24,Nolan Wahl defensive rebound,1,1078.0,rebound,defensive,player,False
+6650474,1st Half,21,17:17,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, rebound defensive",6-2,player_event,29,Vincent Neugebauer defensive rebound,1,1037.0,rebound,defensive,player,False
+6650474,1st Half,23,17:10,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, rebound defensive",6-2,player_event,32,Vincent Neugebauer defensive rebound,1,1030.0,rebound,defensive,player,False
+6650474,1st Half,31,17:00,Centre,Belmont,Centre,Nolan Wahl,"Nolan Wahl, rebound defensive",6-2,player_event,40,Nolan Wahl defensive rebound,1,1020.0,rebound,defensive,player,False
+6650474,1st Half,33,16:33,Centre,Belmont,Belmont,Isaiah West,"Isaiah West, rebound defensive",6-2,player_event,43,Isaiah West defensive rebound,1,993.0,rebound,defensive,player,False
+6650474,1st Half,35,16:21,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, rebound defensive",6-2,player_event,46,Graham Krezmien defensive rebound,1,981.0,rebound,defensive,player,False
+6650474,1st Half,39,16:13,Centre,Belmont,Centre,Team,"Team, rebound defensive",6-2,player_event,49,Team defensive rebound,1,973.0,rebound,defensive,team,False
+6650474,1st Half,45,16:11,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",6-2,player_event,55,Ethan Sage defensive rebound,1,971.0,rebound,defensive,player,False
+6650474,1st Half,55,15:52,Centre,Belmont,Centre,Ryan Shene,"Ryan Shene, rebound defensive",6-2,player_event,64,Ryan Shene defensive rebound,1,952.0,rebound,defensive,player,False
+6650474,1st Half,57,15:32,Centre,Belmont,Centre,Kalib Thomas,"Kalib Thomas, rebound defensive",6-2,player_event,67,Kalib Thomas defensive rebound,1,932.0,rebound,defensive,player,False
+6650474,1st Half,61,14:55,Centre,Belmont,Belmont,Charles Gersmehl,"Charles Gersmehl, rebound defensive",9-2,player_event,72,Charles Gersmehl defensive rebound,1,895.0,rebound,defensive,player,False
+6650474,1st Half,78,13:56,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, rebound defensive",9-6,player_event,90,Vincent Neugebauer defensive rebound,1,836.0,rebound,defensive,player,False
+6650474,1st Half,89,13:12,Centre,Belmont,Belmont,Matthew Zobrist,"Matthew Zobrist, rebound defensive",9-8,player_event,101,Matthew Zobrist defensive rebound,1,792.0,rebound,defensive,player,False
+6650474,1st Half,100,11:52,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, rebound defensive",9-12,player_event,112,Aleksa Ristic defensive rebound,1,712.0,rebound,defensive,player,False
+6650474,1st Half,104,11:32,Centre,Belmont,Belmont,Team,"Team, rebound defensive",9-12,player_event,117,Team defensive rebound,1,692.0,rebound,defensive,team,False
+6650474,1st Half,114,10:59,Centre,Belmont,Belmont,Matthew Zobrist,"Matthew Zobrist, rebound defensive",9-14,player_event,128,Matthew Zobrist defensive rebound,1,659.0,rebound,defensive,player,False
+6650474,1st Half,118,10:40,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",9-14,player_event,133,Ethan Sage defensive rebound,1,640.0,rebound,defensive,player,False
+6650474,1st Half,120,10:27,Centre,Belmont,Centre,Breckman Oakley,"Breckman Oakley, rebound defensive",9-14,player_event,136,Breckman Oakley defensive rebound,1,627.0,rebound,defensive,player,False
+6650474,1st Half,126,10:07,Centre,Belmont,Belmont,Team,"Team, rebound defensive",9-14,player_event,141,Team defensive rebound,1,607.0,rebound,defensive,team,False
+6650474,1st Half,138,09:45,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, rebound defensive",9-15,player_event,154,Aleksa Ristic defensive rebound,1,585.0,rebound,defensive,player,False
+6650474,1st Half,142,09:37,Centre,Belmont,Belmont,Team,"Team, rebound defensive",9-15,player_event,157,Team defensive rebound,1,577.0,rebound,defensive,team,False
+6650474,1st Half,146,09:09,Centre,Belmont,Belmont,Charles Gersmehl,"Charles Gersmehl, rebound defensive",9-16,player_event,162,Charles Gersmehl defensive rebound,1,549.0,rebound,defensive,player,False
+6650474,1st Half,150,08:44,Centre,Belmont,Belmont,Charles Gersmehl,"Charles Gersmehl, rebound defensive",9-16,player_event,167,Charles Gersmehl defensive rebound,1,524.0,rebound,defensive,player,False
+6650474,1st Half,154,08:25,Centre,Belmont,Belmont,Team,"Team, rebound defensive",9-16,player_event,170,Team defensive rebound,1,505.0,rebound,defensive,team,False
+6650474,1st Half,167,07:37,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, rebound defensive",11-17,player_event,184,Vincent Neugebauer defensive rebound,1,457.0,rebound,defensive,player,False
+6650474,1st Half,170,07:17,Centre,Belmont,Belmont,Cooper Haynes,"Cooper Haynes, rebound defensive",11-19,player_event,188,Cooper Haynes defensive rebound,1,437.0,rebound,defensive,player,False
+6650474,1st Half,175,06:59,Centre,Belmont,Belmont,Team,"Team, rebound defensive",11-19,player_event,192,Team defensive rebound,1,419.0,rebound,defensive,team,False
+6650474,1st Half,179,06:40,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, rebound defensive",11-20,player_event,197,Jack Smiley defensive rebound,1,400.0,rebound,defensive,player,False
+6650474,1st Half,188,06:24,Centre,Belmont,Centre,Team,"Team, rebound defensive",11-20,player_event,205,Team defensive rebound,1,384.0,rebound,defensive,team,False
+6650474,1st Half,195,05:47,Centre,Belmont,Centre,Ryan Shene,"Ryan Shene, rebound defensive",12-20,player_event,213,Ryan Shene defensive rebound,1,347.0,rebound,defensive,player,False
+6650474,1st Half,197,05:42,Centre,Belmont,Belmont,Eoin Dillon,"Eoin Dillon, rebound defensive",12-20,player_event,216,Eoin Dillon defensive rebound,1,342.0,rebound,defensive,player,False
+6650474,1st Half,201,05:05,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, rebound defensive",12-22,player_event,221,Vincent Neugebauer defensive rebound,1,305.0,rebound,defensive,player,False
+6650474,1st Half,220,04:14,Centre,Belmont,Centre,Team,"Team, rebound defensive",15-25,player_event,238,Team defensive rebound,1,254.0,rebound,defensive,team,False
+6650474,1st Half,224,03:29,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, rebound defensive",16-28,player_event,243,Graham Krezmien defensive rebound,1,209.0,rebound,defensive,player,False
+6650474,1st Half,236,03:11,Centre,Belmont,Centre,Landen Hamilton,"Landen Hamilton, rebound defensive",16-28,player_event,255,Landen Hamilton defensive rebound,1,191.0,rebound,defensive,player,False
+6650474,1st Half,238,02:46,Centre,Belmont,Centre,Drake Ingram,"Drake Ingram, rebound defensive",16-28,player_event,258,Drake Ingram defensive rebound,1,166.0,rebound,defensive,player,False
+6650474,1st Half,241,02:21,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, rebound defensive",18-28,player_event,262,Graham Krezmien defensive rebound,1,141.0,rebound,defensive,player,False
+6650474,1st Half,252,01:32,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",20-31,player_event,274,Ethan Sage defensive rebound,1,92.0,rebound,defensive,player,False
+6650474,1st Half,270,00:03,Centre,Belmont,Centre,Nolan Wahl,"Nolan Wahl, rebound defensive",26-33,player_event,292,Nolan Wahl defensive rebound,1,3.0,rebound,defensive,player,False
+6650474,1st Half,272,00:00,Centre,Belmont,Centre,Team,"Team, rebound defensive",26-33,player_event,295,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6650474,2nd Half,10,19:12,Centre,Belmont,Centre,Team,"Team, rebound defensive",29-33,player_event,11,Team defensive rebound,2,1152.0,rebound,defensive,team,False
+6650474,2nd Half,12,19:00,Centre,Belmont,Belmont,Team,"Team, rebound defensive",29-33,player_event,14,Team defensive rebound,2,1140.0,rebound,defensive,team,False
+6650474,2nd Half,17,17:58,Centre,Belmont,Centre,Team,"Team, rebound defensive",31-36,player_event,20,Team defensive rebound,2,1078.0,rebound,defensive,team,False
+6650474,2nd Half,19,17:37,Centre,Belmont,Belmont,Isaiah West,"Isaiah West, rebound defensive",31-36,player_event,23,Isaiah West defensive rebound,2,1057.0,rebound,defensive,player,False
+6650474,2nd Half,23,17:31,Centre,Belmont,Belmont,Team,"Team, rebound defensive",31-36,player_event,26,Team defensive rebound,2,1051.0,rebound,defensive,team,False
+6650474,2nd Half,32,16:39,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, rebound defensive",33-37,player_event,35,Jack Smiley defensive rebound,2,999.0,rebound,defensive,player,False
+6650474,2nd Half,34,16:34,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, rebound defensive",33-37,player_event,38,Jack Smiley defensive rebound,2,994.0,rebound,defensive,player,False
+6650474,2nd Half,46,15:57,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",33-37,player_event,51,Ethan Sage defensive rebound,2,957.0,rebound,defensive,player,False
+6650474,2nd Half,48,15:44,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, rebound defensive",33-37,player_event,54,Aleksa Ristic defensive rebound,2,944.0,rebound,defensive,player,False
+6650474,2nd Half,62,14:45,Centre,Belmont,Belmont,Matthew Zobrist,"Matthew Zobrist, rebound defensive",33-42,player_event,69,Matthew Zobrist defensive rebound,2,885.0,rebound,defensive,player,False
+6650474,2nd Half,74,14:22,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",35-44,player_event,80,Ethan Sage defensive rebound,2,862.0,rebound,defensive,player,False
+6650474,2nd Half,80,13:55,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",36-44,player_event,85,Ethan Sage defensive rebound,2,835.0,rebound,defensive,player,False
+6650474,2nd Half,85,13:11,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",36-46,player_event,91,Ethan Sage defensive rebound,2,791.0,rebound,defensive,player,False
+6650474,2nd Half,87,13:00,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, rebound defensive",36-46,player_event,93,Vincent Neugebauer defensive rebound,2,780.0,rebound,defensive,player,False
+6650474,2nd Half,100,12:34,Centre,Belmont,Belmont,Team,"Team, rebound defensive",39-46,player_event,105,Team defensive rebound,2,754.0,rebound,defensive,team,False
+6650474,2nd Half,109,11:40,Centre,Belmont,Belmont,Team,"Team, rebound defensive",39-49,player_event,115,Team defensive rebound,2,700.0,rebound,defensive,team,False
+6650474,2nd Half,123,11:12,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, rebound defensive",39-49,player_event,130,Aleksa Ristic defensive rebound,2,672.0,rebound,defensive,player,False
+6650474,2nd Half,125,11:01,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, rebound defensive",39-49,player_event,133,Graham Krezmien defensive rebound,2,661.0,rebound,defensive,player,False
+6650474,2nd Half,127,10:43,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",39-49,player_event,136,Ethan Sage defensive rebound,2,643.0,rebound,defensive,player,False
+6650474,2nd Half,137,09:42,Centre,Belmont,Centre,Graham Krezmien,"Graham Krezmien, rebound defensive",39-51,player_event,146,Graham Krezmien defensive rebound,2,582.0,rebound,defensive,player,False
+6650474,2nd Half,172,07:02,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, rebound defensive",41-59,player_event,179,Jack Smiley defensive rebound,2,422.0,rebound,defensive,player,False
+6650474,2nd Half,176,06:55,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, rebound defensive",41-59,player_event,183,Vincent Neugebauer defensive rebound,2,415.0,rebound,defensive,player,False
+6650474,2nd Half,188,06:14,Centre,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, rebound defensive",41-61,player_event,194,Vincent Neugebauer defensive rebound,2,374.0,rebound,defensive,player,False
+6650474,2nd Half,195,05:02,Centre,Belmont,Belmont,Ethan Sage,"Ethan Sage, rebound defensive",41-66,player_event,202,Ethan Sage defensive rebound,2,302.0,rebound,defensive,player,False
+6650474,2nd Half,205,04:47,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, rebound defensive",41-66,player_event,213,Jack Smiley defensive rebound,2,287.0,rebound,defensive,player,False
+6650474,2nd Half,207,04:36,Centre,Belmont,Centre,Izayiah Villafuerte,"Izayiah Villafuerte, rebound defensive",41-66,player_event,216,Izayiah Villafuerte defensive rebound,2,276.0,rebound,defensive,player,False
+6650474,2nd Half,215,04:18,Centre,Belmont,Belmont,Cooper Knowles,"Cooper Knowles, rebound defensive",41-66,player_event,224,Cooper Knowles defensive rebound,2,258.0,rebound,defensive,player,False
+6650474,2nd Half,219,04:18,Centre,Belmont,Centre,Garrison Hildebrant,"Garrison Hildebrant, rebound defensive",41-68,player_event,229,Garrison Hildebrant defensive rebound,2,258.0,rebound,defensive,player,False
+6650474,2nd Half,221,04:02,Centre,Belmont,Belmont,Cooper Knowles,"Cooper Knowles, rebound defensive",41-68,player_event,232,Cooper Knowles defensive rebound,2,242.0,rebound,defensive,player,False
+6650474,2nd Half,223,03:09,Centre,Belmont,Belmont,Cooper Knowles,"Cooper Knowles, rebound defensive",41-68,player_event,235,Cooper Knowles defensive rebound,2,189.0,rebound,defensive,player,False
+6650474,2nd Half,234,02:33,Centre,Belmont,Belmont,Team,"Team, rebound defensive",41-70,player_event,247,Team defensive rebound,2,153.0,rebound,defensive,team,False
+6650474,2nd Half,240,01:56,Centre,Belmont,Belmont,Cooper Knowles,"Cooper Knowles, rebound defensive",41-73,player_event,254,Cooper Knowles defensive rebound,2,116.0,rebound,defensive,player,False
+6650474,2nd Half,242,01:43,Centre,Belmont,Belmont,Graydon Lemke,"Graydon Lemke, rebound defensive",41-73,player_event,257,Graydon Lemke defensive rebound,2,103.0,rebound,defensive,player,False
+6650474,2nd Half,244,01:39,Centre,Belmont,Centre,Garrison Hildebrant,"Garrison Hildebrant, rebound defensive",41-73,player_event,260,Garrison Hildebrant defensive rebound,2,99.0,rebound,defensive,player,False
+6650474,2nd Half,248,01:16,Centre,Belmont,Belmont,Eli Brown,"Eli Brown, rebound defensive",41-73,player_event,265,Eli Brown defensive rebound,2,76.0,rebound,defensive,player,False
+6650474,2nd Half,250,01:08,Centre,Belmont,Centre,Tyler Hunt,"Tyler Hunt, rebound defensive",41-73,player_event,268,Tyler Hunt defensive rebound,2,68.0,rebound,defensive,player,False
+6650474,2nd Half,259,00:28,Centre,Belmont,Belmont,Eli Brown,"Eli Brown, rebound defensive",43-73,player_event,278,Eli Brown defensive rebound,2,28.0,rebound,defensive,player,False

@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650811,1st Half,123,09:33,Washington St.,High Point,Washington St.,Dominik Robinson,"Dominik Robinson, block",13-12,player_event,131,Dominik Robinson blocks Isaac Garrett's two point layup,1,573.0,block
+6650811,1st Half,184,04:55,Washington St.,High Point,High Point,Filip Brankovic,"Filip Brankovic, block",21-22,player_event,194,Filip Brankovic blocks Mohamed Sankhe's two point layup,1,295.0,block
+6650811,2nd Half,107,11:49,Washington St.,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, block",50-51,player_event,108,Cam'Ron Fletcher blocks Sebastian Akins's three point jumpshot,2,709.0,block
+6650811,2nd Half,218,02:16,Washington St.,High Point,Washington St.,Casey Jones,"Casey Jones, block",65-79,player_event,215,Casey Jones blocks Frankquon Sherman's three point jumpshot,2,136.0,block

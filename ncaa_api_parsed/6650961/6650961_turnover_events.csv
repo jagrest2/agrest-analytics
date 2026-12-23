@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650961,1st Half,5,19:07,Binghamton,Saint Peter's,Saint Peter's,Ken Walker,"Ken Walker, turnover out of bounds",2-0,player_event,4,Ken Walker turnover (out of bounds),1,1147.0,turnover,player,other
+6650961,1st Half,38,16:11,Binghamton,Saint Peter's,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover badpass",4-2,player_event,42,Dylan Godfrey turnover (bad pass),1,971.0,turnover,player,bad_pass
+6650961,1st Half,44,14:41,Binghamton,Saint Peter's,Binghamton,Bearcats,"Bearcats, turnover shot clock violation",4-6,player_event,49,Bearcats turnover (shot clock violation),1,881.0,turnover,player,other
+6650961,1st Half,82,11:31,Binghamton,Saint Peter's,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, turnover badpass",8-8,player_event,90,Jeremiah Quigley turnover (bad pass),1,691.0,turnover,player,bad_pass
+6650961,1st Half,94,10:00,Binghamton,Saint Peter's,Saint Peter's,Peacocks,"Peacocks, turnover shot clock violation",10-8,player_event,104,Peacocks turnover (shot clock violation),1,600.0,turnover,player,other
+6650961,1st Half,132,07:38,Binghamton,Saint Peter's,Saint Peter's,Jonathan Noudjihidi,"Jonathan Noudjihidi, turnover out of bounds",11-10,player_event,144,Jonathan Noudjihidi turnover (out of bounds),1,458.0,turnover,player,other
+6650961,1st Half,135,07:07,Binghamton,Saint Peter's,Saint Peter's,Xavier Thomas,"Xavier Thomas, turnover badpass",13-10,player_event,147,Xavier Thomas turnover (bad pass),1,427.0,turnover,player,bad_pass
+6650961,1st Half,157,04:48,Binghamton,Saint Peter's,Binghamton,Demetrius Lilley,"Demetrius Lilley, turnover lostball",18-15,player_event,171,Demetrius Lilley turnover (lost ball),1,288.0,turnover,player,lost_ball
+6650961,1st Half,194,01:42,Binghamton,Saint Peter's,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover lostball",23-27,player_event,204,Dylan Godfrey turnover (lost ball),1,102.0,turnover,player,lost_ball
+6650961,2nd Half,7,19:50,Binghamton,Saint Peter's,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, turnover lostball",27-27,player_event,7,Jeremiah Quigley turnover (lost ball),2,1190.0,turnover,player,lost_ball
+6650961,2nd Half,35,17:10,Binghamton,Saint Peter's,Saint Peter's,Xavier Thomas,"Xavier Thomas, turnover out of bounds",27-30,player_event,39,Xavier Thomas turnover (out of bounds),2,1030.0,turnover,player,other
+6650961,2nd Half,36,16:58,Binghamton,Saint Peter's,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover out of bounds",27-30,player_event,40,Dylan Godfrey turnover (out of bounds),2,1018.0,turnover,player,other
+6650961,2nd Half,97,11:09,Binghamton,Saint Peter's,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover lostball",35-39,player_event,100,Dylan Godfrey turnover (lost ball),2,669.0,turnover,player,lost_ball
+6650961,2nd Half,99,11:00,Binghamton,Saint Peter's,Saint Peter's,Elijah Perkins,"Elijah Perkins, turnover badpass",35-39,player_event,102,Elijah Perkins turnover (bad pass),2,660.0,turnover,player,bad_pass
+6650961,2nd Half,134,07:17,Binghamton,Saint Peter's,Saint Peter's,Bryson Wilson,"Bryson Wilson, turnover traveling",40-44,player_event,138,Bryson Wilson turnover (traveling),2,437.0,turnover,player,travel
+6650961,2nd Half,140,06:45,Binghamton,Saint Peter's,Saint Peter's,Bryce Eaton,"Bryce Eaton, turnover badpass",43-44,player_event,143,Bryce Eaton turnover (bad pass),2,405.0,turnover,player,bad_pass
+6650961,2nd Half,142,06:24,Binghamton,Saint Peter's,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, turnover badpass",43-44,player_event,145,Jeremiah Quigley turnover (bad pass),2,384.0,turnover,player,bad_pass
+6650961,2nd Half,144,06:15,Binghamton,Saint Peter's,Saint Peter's,Ken Walker,"Ken Walker, turnover lostball",43-44,player_event,147,Ken Walker turnover (lost ball),2,375.0,turnover,player,lost_ball
+6650961,2nd Half,175,03:57,Binghamton,Saint Peter's,Binghamton,Bobby Montgomery Jr.,"Bobby Montgomery Jr., turnover badpass",48-49,player_event,175,Bobby Montgomery Jr. turnover (bad pass),2,237.0,turnover,player,bad_pass
+6650961,2nd Half,187,01:49,Binghamton,Saint Peter's,Saint Peter's,Bryce Eaton,"Bryce Eaton, turnover badpass",51-53,player_event,189,Bryce Eaton turnover (bad pass),2,109.0,turnover,player,bad_pass
+6650961,2nd Half,203,00:48,Binghamton,Saint Peter's,Saint Peter's,Xavier Thomas,"Xavier Thomas, turnover lostball",54-55,player_event,202,Xavier Thomas turnover (lost ball),2,48.0,turnover,player,lost_ball

@@ -1,0 +1,75 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649272,1st Half,3,19:36,FDU,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",0-0,player_event,4,Eduardo Klafke defensive rebound,1,1176.0,rebound,defensive,player,False
+6649272,1st Half,12,18:15,FDU,Butler,Butler,Team,"Team, rebound defensive",3-6,player_event,13,Team defensive rebound,1,1095.0,rebound,defensive,team,False
+6649272,1st Half,16,17:40,FDU,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",3-8,player_event,18,Treyson Anderson defensive rebound,1,1060.0,rebound,defensive,player,False
+6649272,1st Half,23,16:58,FDU,Butler,Butler,Team,"Team, rebound defensive",5-11,player_event,26,Team defensive rebound,1,1018.0,rebound,defensive,team,False
+6649272,1st Half,27,16:50,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, rebound defensive",5-11,player_event,31,JR Jacobs defensive rebound,1,1010.0,rebound,defensive,player,False
+6649272,1st Half,31,16:08,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, rebound defensive",8-11,player_event,36,JR Jacobs defensive rebound,1,968.0,rebound,defensive,player,False
+6649272,1st Half,33,16:00,FDU,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",8-11,player_event,39,Eduardo Klafke defensive rebound,1,960.0,rebound,defensive,player,False
+6649272,1st Half,35,15:50,FDU,Butler,FDU,Travis Torain,"Travis Torain, rebound defensive",8-11,player_event,42,Travis Torain defensive rebound,1,950.0,rebound,defensive,player,False
+6649272,1st Half,37,15:38,FDU,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",8-11,player_event,45,Treyson Anderson defensive rebound,1,938.0,rebound,defensive,player,False
+6649272,1st Half,57,14:13,FDU,Butler,FDU,Travis Torain,"Travis Torain, rebound defensive",10-17,player_event,66,Travis Torain defensive rebound,1,853.0,rebound,defensive,player,False
+6649272,1st Half,60,13:33,FDU,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",12-17,player_event,70,Drayton Jones defensive rebound,1,813.0,rebound,defensive,player,False
+6649272,1st Half,62,13:14,FDU,Butler,Butler,Team,"Team, rebound defensive",12-17,player_event,73,Team defensive rebound,1,794.0,rebound,defensive,team,False
+6649272,1st Half,70,12:46,FDU,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",12-20,player_event,82,Drayton Jones defensive rebound,1,766.0,rebound,defensive,player,False
+6649272,1st Half,74,12:13,FDU,Butler,FDU,Travis Torain,"Travis Torain, rebound defensive",12-23,player_event,87,Travis Torain defensive rebound,1,733.0,rebound,defensive,player,False
+6649272,1st Half,81,11:44,FDU,Butler,FDU,Vophcy Prophete,"Vophcy Prophete, rebound defensive",12-23,player_event,95,Vophcy Prophete defensive rebound,1,704.0,rebound,defensive,player,False
+6649272,1st Half,86,11:29,FDU,Butler,FDU,Travis Torain,"Travis Torain, rebound defensive",14-23,player_event,100,Travis Torain defensive rebound,1,689.0,rebound,defensive,player,False
+6649272,1st Half,90,11:01,FDU,Butler,FDU,Vophcy Prophete,"Vophcy Prophete, rebound defensive",14-23,player_event,105,Vophcy Prophete defensive rebound,1,661.0,rebound,defensive,player,False
+6649272,1st Half,92,10:31,FDU,Butler,Butler,Team,"Team, rebound defensive",14-23,player_event,108,Team defensive rebound,1,631.0,rebound,defensive,team,False
+6649272,1st Half,107,09:36,FDU,Butler,Butler,Asim Djulovic,"Asim Djulovic, rebound defensive",14-23,player_event,124,Asim Djulovic defensive rebound,1,576.0,rebound,defensive,player,False
+6649272,1st Half,109,09:20,FDU,Butler,FDU,David Jevtic,"David Jevtic, rebound defensive",14-23,player_event,127,David Jevtic defensive rebound,1,560.0,rebound,defensive,player,False
+6649272,1st Half,111,09:02,FDU,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",14-23,player_event,130,Drayton Jones defensive rebound,1,542.0,rebound,defensive,player,False
+6649272,1st Half,113,08:55,FDU,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",14-23,player_event,133,Drayton Jones defensive rebound,1,535.0,rebound,defensive,player,False
+6649272,1st Half,128,07:50,FDU,Butler,Butler,Team,"Team, rebound defensive",16-25,player_event,149,Team defensive rebound,1,470.0,rebound,defensive,team,False
+6649272,1st Half,133,07:43,FDU,Butler,Butler,Asim Djulovic,"Asim Djulovic, rebound defensive",16-25,player_event,155,Asim Djulovic defensive rebound,1,463.0,rebound,defensive,player,False
+6649272,1st Half,135,07:39,FDU,Butler,Butler,Team,"Team, rebound defensive",16-25,player_event,158,Team defensive rebound,1,459.0,rebound,defensive,team,False
+6649272,1st Half,145,06:37,FDU,Butler,Butler,Samu Adler,"Samu Adler, rebound defensive",19-28,player_event,169,Samu Adler defensive rebound,1,397.0,rebound,defensive,player,False
+6649272,1st Half,154,06:03,FDU,Butler,FDU,Team,"Team, rebound defensive",19-31,player_event,179,Team defensive rebound,1,363.0,rebound,defensive,team,False
+6649272,1st Half,168,05:36,FDU,Butler,Butler,Team,"Team, rebound defensive",21-32,player_event,190,Team defensive rebound,1,336.0,rebound,defensive,team,False
+6649272,1st Half,181,04:18,FDU,Butler,Butler,Asim Djulovic,"Asim Djulovic, rebound defensive",23-39,player_event,202,Asim Djulovic defensive rebound,1,258.0,rebound,defensive,player,False
+6649272,1st Half,200,02:44,FDU,Butler,FDU,Team,"Team, rebound defensive",25-44,player_event,221,Team defensive rebound,1,164.0,rebound,defensive,team,False
+6649272,1st Half,216,00:44,FDU,Butler,FDU,David Jevtic,"David Jevtic, rebound defensive",27-49,player_event,237,David Jevtic defensive rebound,1,44.0,rebound,defensive,player,False
+6649272,2nd Half,16,19:05,FDU,Butler,FDU,Team,"Team, rebound defensive",33-52,player_event,16,Team defensive rebound,2,1145.0,rebound,defensive,team,False
+6649272,2nd Half,18,18:48,FDU,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",33-52,player_event,19,Eduardo Klafke defensive rebound,2,1128.0,rebound,defensive,player,False
+6649272,2nd Half,50,16:07,FDU,Butler,Butler,Team,"Team, rebound defensive",40-62,player_event,50,Team defensive rebound,2,967.0,rebound,defensive,team,False
+6649272,2nd Half,54,15:54,FDU,Butler,FDU,Team,"Team, rebound defensive",40-64,player_event,55,Team defensive rebound,2,954.0,rebound,defensive,team,False
+6649272,2nd Half,61,15:27,FDU,Butler,FDU,Pavle Stosic,"Pavle Stosic, rebound defensive",43-64,player_event,63,Pavle Stosic defensive rebound,2,927.0,rebound,defensive,player,False
+6649272,2nd Half,63,15:05,FDU,Butler,Butler,Samis Calderon,"Samis Calderon, rebound defensive",43-64,player_event,66,Samis Calderon defensive rebound,2,905.0,rebound,defensive,player,False
+6649272,2nd Half,67,14:40,FDU,Butler,Butler,Samu Adler,"Samu Adler, rebound defensive",43-64,player_event,71,Samu Adler defensive rebound,2,880.0,rebound,defensive,player,False
+6649272,2nd Half,82,13:59,FDU,Butler,FDU,Diing Maiwen,"Diing Maiwen, rebound defensive",43-64,player_event,86,Diing Maiwen defensive rebound,2,839.0,rebound,defensive,player,False
+6649272,2nd Half,87,13:53,FDU,Butler,Butler,Team,"Team, rebound defensive",45-64,player_event,90,Team defensive rebound,2,833.0,rebound,defensive,team,False
+6649272,2nd Half,91,13:51,FDU,Butler,FDU,Team,"Team, rebound defensive",45-64,player_event,94,Team defensive rebound,2,831.0,rebound,defensive,team,False
+6649272,2nd Half,93,13:22,FDU,Butler,FDU,Travis Torain,"Travis Torain, rebound defensive",45-64,player_event,97,Travis Torain defensive rebound,2,802.0,rebound,defensive,player,False
+6649272,2nd Half,95,13:15,FDU,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",45-64,player_event,100,Treyson Anderson defensive rebound,2,795.0,rebound,defensive,player,False
+6649272,2nd Half,112,11:26,FDU,Butler,Butler,Samu Adler,"Samu Adler, rebound defensive",50-70,player_event,117,Samu Adler defensive rebound,2,686.0,rebound,defensive,player,False
+6649272,2nd Half,123,10:48,FDU,Butler,Butler,Drayton Jones,"Drayton Jones, rebound defensive",50-73,player_event,129,Drayton Jones defensive rebound,2,648.0,rebound,defensive,player,False
+6649272,2nd Half,125,10:45,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound defensive",50-73,player_event,132,Jordan Ellerbee defensive rebound,2,645.0,rebound,defensive,player,False
+6649272,2nd Half,127,10:35,FDU,Butler,Butler,Jalen Jackson,"Jalen Jackson, rebound defensive",50-73,player_event,135,Jalen Jackson defensive rebound,2,635.0,rebound,defensive,player,False
+6649272,2nd Half,129,10:26,FDU,Butler,Butler,Jalen Jackson,"Jalen Jackson, rebound defensive",50-73,player_event,138,Jalen Jackson defensive rebound,2,626.0,rebound,defensive,player,False
+6649272,2nd Half,135,09:58,FDU,Butler,FDU,Team,"Team, rebound defensive",50-76,player_event,143,Team defensive rebound,2,598.0,rebound,defensive,team,False
+6649272,2nd Half,145,09:56,FDU,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",50-76,player_event,153,Treyson Anderson defensive rebound,2,596.0,rebound,defensive,player,False
+6649272,2nd Half,147,09:49,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, rebound defensive",50-76,player_event,156,JR Jacobs defensive rebound,2,589.0,rebound,defensive,player,False
+6649272,2nd Half,154,08:49,FDU,Butler,Butler,Asim Djulovic,"Asim Djulovic, rebound defensive",52-79,player_event,163,Asim Djulovic defensive rebound,2,529.0,rebound,defensive,player,False
+6649272,2nd Half,167,07:28,FDU,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",54-83,player_event,177,Eduardo Klafke defensive rebound,2,448.0,rebound,defensive,player,False
+6649272,2nd Half,171,06:48,FDU,Butler,Butler,Treyson Anderson,"Treyson Anderson, rebound defensive",54-85,player_event,182,Treyson Anderson defensive rebound,2,408.0,rebound,defensive,player,False
+6649272,2nd Half,183,06:19,FDU,Butler,Butler,Samis Calderon,"Samis Calderon, rebound defensive",54-87,player_event,193,Samis Calderon defensive rebound,2,379.0,rebound,defensive,player,False
+6649272,2nd Half,198,05:15,FDU,Butler,Butler,Team,"Team, rebound defensive",58-91,player_event,207,Team defensive rebound,2,315.0,rebound,defensive,team,False
+6649272,2nd Half,204,05:13,FDU,Butler,Butler,Samu Adler,"Samu Adler, rebound defensive",58-91,player_event,212,Samu Adler defensive rebound,2,313.0,rebound,defensive,player,False
+6649272,2nd Half,206,05:04,FDU,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, rebound defensive",58-91,player_event,215,Eduardo Klafke defensive rebound,2,304.0,rebound,defensive,player,False
+6649272,2nd Half,208,05:00,FDU,Butler,FDU,Diing Maiwen,"Diing Maiwen, rebound defensive",58-91,player_event,218,Diing Maiwen defensive rebound,2,300.0,rebound,defensive,player,False
+6649272,2nd Half,216,04:21,FDU,Butler,FDU,Team,"Team, rebound defensive",60-91,player_event,225,Team defensive rebound,2,261.0,rebound,defensive,team,False
+6649272,2nd Half,222,04:03,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound defensive",61-91,player_event,232,Jordan Ellerbee defensive rebound,2,243.0,rebound,defensive,player,False
+6649272,2nd Half,225,03:29,FDU,Butler,FDU,Raysean Johnson,"Raysean Johnson, rebound defensive",61-93,player_event,236,Raysean Johnson defensive rebound,2,209.0,rebound,defensive,player,False
+6649272,2nd Half,227,03:27,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound defensive",61-93,player_event,239,Jordan Ellerbee defensive rebound,2,207.0,rebound,defensive,player,False
+6649272,2nd Half,242,03:24,FDU,Butler,FDU,Travis Torain,"Travis Torain, rebound defensive",61-94,player_event,253,Travis Torain defensive rebound,2,204.0,rebound,defensive,player,False
+6649272,2nd Half,244,02:53,FDU,Butler,Butler,Kevin Ndzie,"Kevin Ndzie, rebound defensive",61-94,player_event,256,Kevin Ndzie defensive rebound,2,173.0,rebound,defensive,player,False
+6649272,2nd Half,254,02:14,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound defensive",63-94,player_event,267,Jordan Ellerbee defensive rebound,2,134.0,rebound,defensive,player,False
+6649272,2nd Half,259,01:32,FDU,Butler,Butler,Kevin Ndzie,"Kevin Ndzie, rebound defensive",65-96,player_event,273,Kevin Ndzie defensive rebound,2,92.0,rebound,defensive,player,False
+6649272,2nd Half,267,01:10,FDU,Butler,Butler,Team,"Team, rebound defensive",65-99,player_event,282,Team defensive rebound,2,70.0,rebound,defensive,team,False
+6649272,2nd Half,269,00:54,FDU,Butler,Butler,Team,"Team, rebound defensive",65-99,player_event,285,Team defensive rebound,2,54.0,rebound,defensive,team,False
+6649272,2nd Half,273,00:53,FDU,Butler,FDU,Devin Wright,"Devin Wright, rebound defensive",65-99,player_event,288,Devin Wright defensive rebound,2,53.0,rebound,defensive,player,False
+6649272,2nd Half,277,00:52,FDU,Butler,FDU,Team,"Team, rebound defensive",65-99,player_event,291,Team defensive rebound,2,52.0,rebound,defensive,team,False
+6649272,2nd Half,279,00:51,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound defensive",65-99,player_event,293,Jordan Ellerbee defensive rebound,2,51.0,rebound,defensive,player,False
+6649272,2nd Half,283,00:24,FDU,Butler,Butler,Team,"Team, rebound defensive",65-99,player_event,296,Team defensive rebound,2,24.0,rebound,defensive,team,False
+6649272,2nd Half,285,00:22,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, rebound defensive",65-99,player_event,298,Jordan Ellerbee defensive rebound,2,22.0,rebound,defensive,player,False

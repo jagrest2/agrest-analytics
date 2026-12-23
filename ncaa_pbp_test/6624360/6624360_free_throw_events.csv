@@ -1,0 +1,38 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6624360,1st Half,9,19:32:00,Winthrop,Queens (NC),Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, freethrow 1of2 fastbreak;fromturnover;  missed",0-0,player_event,1,1172.0,free_throw,1,2,missed,True,False,True
+6624360,1st Half,11,19:32:00,Winthrop,Queens (NC),Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, freethrow 2of2 fastbreak;fromturnover;  missed",0-0,player_event,1,1172.0,free_throw,2,2,missed,True,False,True
+6624360,1st Half,77,13:02:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 1of1   missed",11-18,player_event,1,782.0,free_throw,1,1,missed,False,False,False
+6624360,1st Half,146,08:43:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, freethrow 2of2   missed",18-31,player_event,1,523.0,free_throw,2,2,missed,False,False,False
+6624360,1st Half,149,08:43:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, freethrow 1of2   made",18-31,player_event,1,523.0,free_throw,1,2,made,False,False,False
+6624360,1st Half,161,07:18:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 2of2   missed",23-33,player_event,1,438.0,free_throw,2,2,missed,False,False,False
+6624360,1st Half,168,07:18:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 1of2   missed",23-33,player_event,1,438.0,free_throw,1,2,missed,False,False,False
+6624360,1st Half,178,06:57:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 2of2 fastbreak;  made",23-35,player_event,1,417.0,free_throw,2,2,made,True,False,False
+6624360,1st Half,179,06:57:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 1of2 fastbreak;  made",23-34,player_event,1,417.0,free_throw,1,2,made,True,False,False
+6624360,1st Half,201,05:52:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, freethrow 1of1 fastbreak;  made",25-38,player_event,1,352.0,free_throw,1,1,made,True,False,False
+6624360,1st Half,247,02:44:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, freethrow 2of2 fastbreak;  made",33-46,player_event,1,164.0,free_throw,2,2,made,True,False,False
+6624360,1st Half,248,02:44:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, freethrow 1of2 fastbreak;  made",33-45,player_event,1,164.0,free_throw,1,2,made,True,False,False
+6624360,2nd Half,39,17:06:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, freethrow 1of1   missed",48-61,player_event,2,1026.0,free_throw,1,1,missed,False,False,False
+6624360,2nd Half,42,17:06:00,Winthrop,Queens (NC),Queens (NC),Rickey Ballard,"Rickey Ballard, freethrow 2of2 fastbreak;  made",48-61,player_event,2,1026.0,free_throw,2,2,made,True,False,False
+6624360,2nd Half,43,17:06:00,Winthrop,Queens (NC),Queens (NC),Rickey Ballard,"Rickey Ballard, freethrow 1of2 fastbreak;  made",48-60,player_event,2,1026.0,free_throw,1,2,made,True,False,False
+6624360,2nd Half,119,12:30:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 1of1   made",61-77,player_event,2,750.0,free_throw,1,1,made,False,False,False
+6624360,2nd Half,122,12:11:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, freethrow 1of2   made",62-77,player_event,2,731.0,free_throw,1,2,made,False,False,False
+6624360,2nd Half,125,12:11:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, freethrow 2of2   missed",62-77,player_event,2,731.0,free_throw,2,2,missed,False,False,False
+6624360,2nd Half,193,05:53:00,Winthrop,Queens (NC),Winthrop,George Natsvlishvili,"George Natsvlishvili, freethrow 1of1   missed",77-90,player_event,2,353.0,free_throw,1,1,missed,False,False,False
+6624360,2nd Half,203,04:39:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, freethrow 2of2 fastbreak;fromturnover;  missed",80-92,player_event,2,279.0,free_throw,2,2,missed,True,False,True
+6624360,2nd Half,212,04:39:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, freethrow 1of2 fastbreak;fromturnover;  missed",80-92,player_event,2,279.0,free_throw,1,2,missed,True,False,True
+6624360,2nd Half,235,03:00:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, freethrow 1of2   missed",86-92,player_event,2,180.0,free_throw,1,2,missed,False,False,False
+6624360,2nd Half,236,03:00:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, freethrow 2of2   made",86-93,player_event,2,180.0,free_throw,2,2,made,False,False,False
+6624360,2nd Half,242,02:56:00,Winthrop,Queens (NC),Winthrop,George Natsvlishvili,"George Natsvlishvili, freethrow 1of2 fastbreak;  made",87-93,player_event,2,176.0,free_throw,1,2,made,True,False,False
+6624360,2nd Half,245,02:56:00,Winthrop,Queens (NC),Winthrop,George Natsvlishvili,"George Natsvlishvili, freethrow 2of2 fastbreak;  made",88-93,player_event,2,176.0,free_throw,2,2,made,True,False,False
+6624360,2nd Half,264,00:37:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 2of2   made",88-98,player_event,2,37.0,free_throw,2,2,made,False,False,False
+6624360,2nd Half,267,00:37:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 1of2   made",88-97,player_event,2,37.0,free_throw,1,2,made,False,False,False
+6624360,2nd Half,273,00:26:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, freethrow 1of2 fastbreak;  made",91-99,player_event,2,26.0,free_throw,1,2,made,True,False,False
+6624360,2nd Half,274,00:26:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, freethrow 2of2 fastbreak;  made",91-100,player_event,2,26.0,free_throw,2,2,made,True,False,False
+6624360,2nd Half,280,00:15:00,Winthrop,Queens (NC),Queens (NC),Corbin Pack,"Corbin Pack, freethrow 1of1 fastbreak;  missed",93-100,player_event,2,15.0,free_throw,1,1,missed,True,False,False
+6624360,2nd Half,287,00:09:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, freethrow 1of3 fastbreak;  made",94-100,player_event,2,9.0,free_throw,1,3,made,True,False,False
+6624360,2nd Half,289,00:09:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, freethrow 2of3 fastbreak;  made",95-100,player_event,2,9.0,free_throw,2,3,made,True,False,False
+6624360,2nd Half,291,00:09:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, freethrow 3of3 fastbreak;  made",96-100,player_event,2,9.0,free_throw,3,3,made,True,False,False
+6624360,2nd Half,293,00:08:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 1of2 fastbreak;  missed",96-100,player_event,2,8.0,free_throw,1,2,missed,True,False,False
+6624360,2nd Half,296,00:08:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, freethrow 2of2 fastbreak;  made",96-101,player_event,2,8.0,free_throw,2,2,made,True,False,False
+6624360,2nd Half,302,00:01:90,Winthrop,Queens (NC),Queens (NC),Corbin Pack,"Corbin Pack, freethrow 2of2 fastbreak;  made",98-103,player_event,2,1.9,free_throw,2,2,made,True,False,False
+6624360,2nd Half,303,00:01:90,Winthrop,Queens (NC),Queens (NC),Corbin Pack,"Corbin Pack, freethrow 1of2 fastbreak;  made",98-102,player_event,2,1.9,free_throw,1,2,made,True,False,False

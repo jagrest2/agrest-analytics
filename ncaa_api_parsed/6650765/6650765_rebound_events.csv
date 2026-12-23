@@ -1,0 +1,66 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650765,1st Half,12,18:07,Campbell,Western Mich.,Campbell,Team,"Team, rebound defensive",5-0,player_event,12,Team defensive rebound,1,1087.0,rebound,defensive,team,False
+6650765,1st Half,20,16:56,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",7-2,player_event,21,Rob Lee Jr. defensive rebound,1,1016.0,rebound,defensive,player,False
+6650765,1st Half,30,16:06,Campbell,Western Mich.,Campbell,Nordin Kapic,"Nordin Kapic, rebound defensive",9-4,player_event,31,Nordin Kapic defensive rebound,1,966.0,rebound,defensive,player,False
+6650765,1st Half,32,16:00,Campbell,Western Mich.,Western Mich.,Jaylen Washington,"Jaylen Washington, rebound defensive",9-4,player_event,34,Jaylen Washington defensive rebound,1,960.0,rebound,defensive,player,False
+6650765,1st Half,43,15:34,Campbell,Western Mich.,Western Mich.,Team,"Team, rebound defensive",9-4,player_event,44,Team defensive rebound,1,934.0,rebound,defensive,team,False
+6650765,1st Half,45,15:11,Campbell,Western Mich.,Western Mich.,Mason Bendinger,"Mason Bendinger, rebound defensive",9-5,player_event,47,Mason Bendinger defensive rebound,1,911.0,rebound,defensive,player,False
+6650765,1st Half,47,15:00,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",9-5,player_event,50,Lance Waddles defensive rebound,1,900.0,rebound,defensive,player,False
+6650765,1st Half,54,13:41,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",14-8,player_event,58,Lance Waddles defensive rebound,1,821.0,rebound,defensive,player,False
+6650765,1st Half,56,13:25,Campbell,Western Mich.,Western Mich.,Augustinas Kiudulas,"Augustinas Kiudulas, rebound defensive",14-8,player_event,61,Augustinas Kiudulas defensive rebound,1,805.0,rebound,defensive,player,False
+6650765,1st Half,58,13:10,Campbell,Western Mich.,Campbell,Caleb McAbee,"Caleb McAbee, rebound defensive",14-8,player_event,64,Caleb McAbee defensive rebound,1,790.0,rebound,defensive,player,False
+6650765,1st Half,60,12:58,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",14-8,player_event,67,Lance Waddles defensive rebound,1,778.0,rebound,defensive,player,False
+6650765,1st Half,82,11:55,Campbell,Western Mich.,Western Mich.,Janis Jünemann,"Janis Jünemann, rebound defensive",16-10,player_event,87,Janis Jünemann defensive rebound,1,715.0,rebound,defensive,player,False
+6650765,1st Half,94,10:29,Campbell,Western Mich.,Campbell,Team,"Team, rebound defensive",19-15,player_event,98,Team defensive rebound,1,629.0,rebound,defensive,team,False
+6650765,1st Half,105,09:20,Campbell,Western Mich.,Western Mich.,Janis Jünemann,"Janis Jünemann, rebound defensive",23-17,player_event,110,Janis Jünemann defensive rebound,1,560.0,rebound,defensive,player,False
+6650765,1st Half,107,09:00,Campbell,Western Mich.,Western Mich.,Janis Jünemann,"Janis Jünemann, rebound defensive",23-17,player_event,113,Janis Jünemann defensive rebound,1,540.0,rebound,defensive,player,False
+6650765,1st Half,111,08:28,Campbell,Western Mich.,Western Mich.,Adam Harakow,"Adam Harakow, rebound defensive",23-20,player_event,118,Adam Harakow defensive rebound,1,508.0,rebound,defensive,player,False
+6650765,1st Half,126,07:06,Campbell,Western Mich.,Campbell,Team,"Team, rebound defensive",26-24,player_event,132,Team defensive rebound,1,426.0,rebound,defensive,team,False
+6650765,1st Half,128,06:46,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",27-24,player_event,135,Rob Lee Jr. defensive rebound,1,406.0,rebound,defensive,player,False
+6650765,1st Half,130,06:33,Campbell,Western Mich.,Western Mich.,Mason Bendinger,"Mason Bendinger, rebound defensive",27-24,player_event,138,Mason Bendinger defensive rebound,1,393.0,rebound,defensive,player,False
+6650765,1st Half,132,06:25,Campbell,Western Mich.,Campbell,Nordin Kapic,"Nordin Kapic, rebound defensive",27-24,player_event,141,Nordin Kapic defensive rebound,1,385.0,rebound,defensive,player,False
+6650765,1st Half,134,06:00,Campbell,Western Mich.,Western Mich.,Augustinas Kiudulas,"Augustinas Kiudulas, rebound defensive",27-24,player_event,144,Augustinas Kiudulas defensive rebound,1,360.0,rebound,defensive,player,False
+6650765,1st Half,141,05:10,Campbell,Western Mich.,Western Mich.,Team,"Team, rebound defensive",29-27,player_event,150,Team defensive rebound,1,310.0,rebound,defensive,team,False
+6650765,1st Half,155,03:20,Campbell,Western Mich.,Western Mich.,Julien Gomez,"Julien Gomez, rebound defensive",33-33,player_event,165,Julien Gomez defensive rebound,1,200.0,rebound,defensive,player,False
+6650765,1st Half,159,02:49,Campbell,Western Mich.,Western Mich.,Julien Gomez,"Julien Gomez, rebound defensive",33-35,player_event,170,Julien Gomez defensive rebound,1,169.0,rebound,defensive,player,False
+6650765,1st Half,161,02:39,Campbell,Western Mich.,Campbell,Nordin Kapic,"Nordin Kapic, rebound defensive",33-35,player_event,173,Nordin Kapic defensive rebound,1,159.0,rebound,defensive,player,False
+6650765,1st Half,166,02:05,Campbell,Western Mich.,Western Mich.,Adam Harakow,"Adam Harakow, rebound defensive",33-37,player_event,179,Adam Harakow defensive rebound,1,125.0,rebound,defensive,player,False
+6650765,1st Half,168,01:37,Campbell,Western Mich.,Western Mich.,Augustinas Kiudulas,"Augustinas Kiudulas, rebound defensive",33-37,player_event,182,Augustinas Kiudulas defensive rebound,1,97.0,rebound,defensive,player,False
+6650765,1st Half,182,01:01,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",33-39,player_event,196,Rob Lee Jr. defensive rebound,1,61.0,rebound,defensive,player,False
+6650765,1st Half,184,00:49,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",33-39,player_event,199,Lance Waddles defensive rebound,1,49.0,rebound,defensive,player,False
+6650765,1st Half,198,00:00,Campbell,Western Mich.,Campbell,Team,"Team, rebound defensive",35-41,player_event,212,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6650765,2nd Half,8,19:46,Campbell,Western Mich.,Western Mich.,Adam Harakow,"Adam Harakow, rebound defensive",35-41,player_event,9,Adam Harakow defensive rebound,2,1186.0,rebound,defensive,player,False
+6650765,2nd Half,17,18:52,Campbell,Western Mich.,Western Mich.,Adam Harakow,"Adam Harakow, rebound defensive",37-44,player_event,17,Adam Harakow defensive rebound,2,1132.0,rebound,defensive,player,False
+6650765,2nd Half,22,18:25,Campbell,Western Mich.,Campbell,Team,"Team, rebound defensive",37-44,player_event,21,Team defensive rebound,2,1105.0,rebound,defensive,team,False
+6650765,2nd Half,27,17:58,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",38-46,player_event,27,Rob Lee Jr. defensive rebound,2,1078.0,rebound,defensive,player,False
+6650765,2nd Half,41,16:19,Campbell,Western Mich.,Campbell,Andre Wright Jr.,"Andre Wright Jr., rebound defensive",38-54,player_event,42,Andre Wright Jr. defensive rebound,2,979.0,rebound,defensive,player,False
+6650765,2nd Half,47,16:07,Campbell,Western Mich.,Western Mich.,Adam Harakow,"Adam Harakow, rebound defensive",38-54,player_event,48,Adam Harakow defensive rebound,2,967.0,rebound,defensive,player,False
+6650765,2nd Half,65,14:16,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",44-60,player_event,67,Lance Waddles defensive rebound,2,856.0,rebound,defensive,player,False
+6650765,2nd Half,70,14:02,Campbell,Western Mich.,Campbell,Andre Wright Jr.,"Andre Wright Jr., rebound defensive",47-60,player_event,72,Andre Wright Jr. defensive rebound,2,842.0,rebound,defensive,player,False
+6650765,2nd Half,86,13:00,Campbell,Western Mich.,Campbell,Sentinel Moore,"Sentinel Moore, rebound defensive",50-62,player_event,86,Sentinel Moore defensive rebound,2,780.0,rebound,defensive,player,False
+6650765,2nd Half,88,12:53,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",50-62,player_event,89,Rob Lee Jr. defensive rebound,2,773.0,rebound,defensive,player,False
+6650765,2nd Half,100,12:31,Campbell,Western Mich.,Campbell,Ben Ritger,"Ben Ritger, rebound defensive",50-65,player_event,102,Ben Ritger defensive rebound,2,751.0,rebound,defensive,player,False
+6650765,2nd Half,104,11:55,Campbell,Western Mich.,Western Mich.,Augustinas Kiudulas,"Augustinas Kiudulas, rebound defensive",52-67,player_event,107,Augustinas Kiudulas defensive rebound,2,715.0,rebound,defensive,player,False
+6650765,2nd Half,110,10:42,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",54-70,player_event,114,Lance Waddles defensive rebound,2,642.0,rebound,defensive,player,False
+6650765,2nd Half,121,10:24,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",56-70,player_event,124,Lance Waddles defensive rebound,2,624.0,rebound,defensive,player,False
+6650765,2nd Half,123,10:15,Campbell,Western Mich.,Campbell,Nordin Kapic,"Nordin Kapic, rebound defensive",56-70,player_event,127,Nordin Kapic defensive rebound,2,615.0,rebound,defensive,player,False
+6650765,2nd Half,125,10:05,Campbell,Western Mich.,Campbell,Team,"Team, rebound defensive",56-70,player_event,130,Team defensive rebound,2,605.0,rebound,defensive,team,False
+6650765,2nd Half,129,09:43,Campbell,Western Mich.,Western Mich.,Adam Harakow,"Adam Harakow, rebound defensive",56-70,player_event,135,Adam Harakow defensive rebound,2,583.0,rebound,defensive,player,False
+6650765,2nd Half,133,09:31,Campbell,Western Mich.,Campbell,Rashawn Inglemon,"Rashawn Inglemon, rebound defensive",56-70,player_event,139,Rashawn Inglemon defensive rebound,2,571.0,rebound,defensive,player,False
+6650765,2nd Half,137,08:58,Campbell,Western Mich.,Campbell,Ben Ritger,"Ben Ritger, rebound defensive",59-70,player_event,144,Ben Ritger defensive rebound,2,538.0,rebound,defensive,player,False
+6650765,2nd Half,147,08:09,Campbell,Western Mich.,Western Mich.,Team,"Team, rebound defensive",61-72,player_event,154,Team defensive rebound,2,489.0,rebound,defensive,team,False
+6650765,2nd Half,162,07:03,Campbell,Western Mich.,Western Mich.,Mason Bendinger,"Mason Bendinger, rebound defensive",61-74,player_event,168,Mason Bendinger defensive rebound,2,423.0,rebound,defensive,player,False
+6650765,2nd Half,178,05:13,Campbell,Western Mich.,Campbell,Team,"Team, rebound defensive",65-79,player_event,184,Team defensive rebound,2,313.0,rebound,defensive,team,False
+6650765,2nd Half,180,04:45,Campbell,Western Mich.,Western Mich.,Tanner Hayhurst,"Tanner Hayhurst, rebound defensive",65-79,player_event,187,Tanner Hayhurst defensive rebound,2,285.0,rebound,defensive,player,False
+6650765,2nd Half,182,04:38,Campbell,Western Mich.,Campbell,Rashawn Inglemon,"Rashawn Inglemon, rebound defensive",65-79,player_event,190,Rashawn Inglemon defensive rebound,2,278.0,rebound,defensive,player,False
+6650765,2nd Half,186,04:38,Campbell,Western Mich.,Campbell,Team,"Team, rebound defensive",65-79,player_event,193,Team defensive rebound,2,278.0,rebound,defensive,team,False
+6650765,2nd Half,192,04:18,Campbell,Western Mich.,Campbell,Nordin Kapic,"Nordin Kapic, rebound defensive",66-80,player_event,198,Nordin Kapic defensive rebound,2,258.0,rebound,defensive,player,False
+6650765,2nd Half,194,04:08,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",66-80,player_event,201,Rob Lee Jr. defensive rebound,2,248.0,rebound,defensive,player,False
+6650765,2nd Half,196,03:38,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",66-80,player_event,204,Lance Waddles defensive rebound,2,218.0,rebound,defensive,player,False
+6650765,2nd Half,198,03:29,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",66-80,player_event,207,Rob Lee Jr. defensive rebound,2,209.0,rebound,defensive,player,False
+6650765,2nd Half,205,02:15,Campbell,Western Mich.,Western Mich.,Augustinas Kiudulas,"Augustinas Kiudulas, rebound defensive",68-82,player_event,215,Augustinas Kiudulas defensive rebound,2,135.0,rebound,defensive,player,False
+6650765,2nd Half,207,02:10,Campbell,Western Mich.,Western Mich.,Mason Bendinger,"Mason Bendinger, rebound defensive",68-82,player_event,218,Mason Bendinger defensive rebound,2,130.0,rebound,defensive,player,False
+6650765,2nd Half,210,01:58,Campbell,Western Mich.,Western Mich.,Jaylen Washington,"Jaylen Washington, rebound defensive",68-84,player_event,222,Jaylen Washington defensive rebound,2,118.0,rebound,defensive,player,False
+6650765,2nd Half,224,00:55,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",71-87,player_event,236,Rob Lee Jr. defensive rebound,2,55.0,rebound,defensive,player,False
+6650765,2nd Half,228,00:44,Campbell,Western Mich.,Campbell,Lance Waddles,"Lance Waddles, rebound defensive",71-87,player_event,239,Lance Waddles defensive rebound,2,44.0,rebound,defensive,player,False
+6650765,2nd Half,230,00:27,Campbell,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., rebound defensive",71-87,player_event,242,Rob Lee Jr. defensive rebound,2,27.0,rebound,defensive,player,False

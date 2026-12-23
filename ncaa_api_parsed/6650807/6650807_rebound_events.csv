@@ -1,0 +1,74 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650807,1st Half,5,19:18,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",0-3,player_event,6,Emmanuel Manyuon defensive rebound,1,1158.0,rebound,defensive,player,False
+6650807,1st Half,7,19:12,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, rebound defensive",0-3,player_event,9,JJ Starling defensive rebound,1,1152.0,rebound,defensive,player,False
+6650807,1st Half,12,18:30,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, rebound defensive",2-3,player_event,15,Khaman Maker defensive rebound,1,1110.0,rebound,defensive,player,False
+6650807,1st Half,14,18:14,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",2-3,player_event,18,Antoine Lorick III defensive rebound,1,1094.0,rebound,defensive,player,False
+6650807,1st Half,16,18:00,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, rebound defensive",2-3,player_event,21,Khaman Maker defensive rebound,1,1080.0,rebound,defensive,player,False
+6650807,1st Half,22,16:58,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",5-7,player_event,28,Emmanuel Manyuon defensive rebound,1,1018.0,rebound,defensive,player,False
+6650807,1st Half,24,16:40,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",5-7,player_event,31,Antoine Lorick III defensive rebound,1,1000.0,rebound,defensive,player,False
+6650807,1st Half,26,16:29,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, rebound defensive",5-7,player_event,34,Khaman Maker defensive rebound,1,989.0,rebound,defensive,player,False
+6650807,1st Half,36,15:30,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",8-10,player_event,45,Team defensive rebound,1,930.0,rebound,defensive,team,False
+6650807,1st Half,57,14:16,Buffalo,Marshall,Marshall,Bryce Slay,"Bryce Slay, rebound defensive",8-10,player_event,65,Bryce Slay defensive rebound,1,856.0,rebound,defensive,player,False
+6650807,1st Half,74,12:58,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",10-14,player_event,82,Team defensive rebound,1,778.0,rebound,defensive,team,False
+6650807,1st Half,82,12:43,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, rebound defensive",10-14,player_event,90,Khaman Maker defensive rebound,1,763.0,rebound,defensive,player,False
+6650807,1st Half,90,12:09,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",10-17,player_event,98,Emmanuel Manyuon defensive rebound,1,729.0,rebound,defensive,player,False
+6650807,1st Half,94,12:04,Buffalo,Marshall,Marshall,Team,"Team, rebound defensive",10-17,player_event,101,Team defensive rebound,1,724.0,rebound,defensive,team,False
+6650807,1st Half,98,12:02,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",10-17,player_event,105,Antoine Lorick III defensive rebound,1,722.0,rebound,defensive,player,False
+6650807,1st Half,110,11:22,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",10-20,player_event,116,Team defensive rebound,1,682.0,rebound,defensive,team,False
+6650807,1st Half,114,10:38,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, rebound defensive",11-20,player_event,121,Khaman Maker defensive rebound,1,638.0,rebound,defensive,player,False
+6650807,1st Half,131,09:26,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, rebound defensive",13-25,player_event,137,Noah Otshudi defensive rebound,1,566.0,rebound,defensive,player,False
+6650807,1st Half,140,08:47,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",13-27,player_event,146,Emmanuel Manyuon defensive rebound,1,527.0,rebound,defensive,player,False
+6650807,1st Half,142,08:40,Buffalo,Marshall,Buffalo,Drew Steffe,"Drew Steffe, rebound defensive",13-27,player_event,149,Drew Steffe defensive rebound,1,520.0,rebound,defensive,player,False
+6650807,1st Half,144,08:22,Buffalo,Marshall,Marshall,Team,"Team, rebound defensive",13-27,player_event,152,Team defensive rebound,1,502.0,rebound,defensive,team,False
+6650807,1st Half,150,07:43,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, rebound defensive",13-27,player_event,159,Noah Otshudi defensive rebound,1,463.0,rebound,defensive,player,False
+6650807,1st Half,159,07:16,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",13-30,player_event,169,Emmanuel Manyuon defensive rebound,1,436.0,rebound,defensive,player,False
+6650807,1st Half,184,06:05,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",15-34,player_event,192,Antoine Lorick III defensive rebound,1,365.0,rebound,defensive,player,False
+6650807,1st Half,186,05:54,Buffalo,Marshall,Marshall,Erich Harding,"Erich Harding, rebound defensive",15-34,player_event,195,Erich Harding defensive rebound,1,354.0,rebound,defensive,player,False
+6650807,1st Half,188,05:42,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",15-34,player_event,198,Antoine Lorick III defensive rebound,1,342.0,rebound,defensive,player,False
+6650807,1st Half,190,05:27,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",15-34,player_event,201,Emmanuel Manyuon defensive rebound,1,327.0,rebound,defensive,player,False
+6650807,1st Half,194,05:01,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, rebound defensive",15-34,player_event,206,Noah Otshudi defensive rebound,1,301.0,rebound,defensive,player,False
+6650807,1st Half,203,04:16,Buffalo,Marshall,Marshall,DeMarco Johnson,"DeMarco Johnson, rebound defensive",15-36,player_event,216,DeMarco Johnson defensive rebound,1,256.0,rebound,defensive,player,False
+6650807,1st Half,222,03:20,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",17-39,player_event,234,Emmanuel Manyuon defensive rebound,1,200.0,rebound,defensive,player,False
+6650807,1st Half,228,02:25,Buffalo,Marshall,Buffalo,Drew Steffe,"Drew Steffe, rebound defensive",19-41,player_event,241,Drew Steffe defensive rebound,1,145.0,rebound,defensive,player,False
+6650807,1st Half,244,01:37,Buffalo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, rebound defensive",21-43,player_event,256,Boubacar Djigo defensive rebound,1,97.0,rebound,defensive,player,False
+6650807,1st Half,246,01:24,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",21-43,player_event,259,Team defensive rebound,1,84.0,rebound,defensive,team,False
+6650807,1st Half,261,00:25,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",23-45,player_event,273,Team defensive rebound,1,25.0,rebound,defensive,team,False
+6650807,1st Half,278,00:00,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",24-45,player_event,291,Antoine Lorick III defensive rebound,1,0.0,rebound,defensive,player,False
+6650807,2nd Half,6,19:46,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",24-45,player_event,7,Emmanuel Manyuon defensive rebound,2,1186.0,rebound,defensive,player,False
+6650807,2nd Half,9,19:14,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, rebound defensive",24-47,player_event,11,Noah Otshudi defensive rebound,2,1154.0,rebound,defensive,player,False
+6650807,2nd Half,17,18:37,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",24-49,player_event,17,Team defensive rebound,2,1117.0,rebound,defensive,team,False
+6650807,2nd Half,29,16:35,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",29-55,player_event,30,Antoine Lorick III defensive rebound,2,995.0,rebound,defensive,player,False
+6650807,2nd Half,32,16:04,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",31-55,player_event,34,Team defensive rebound,2,964.0,rebound,defensive,team,False
+6650807,2nd Half,54,14:52,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",31-61,player_event,56,Antoine Lorick III defensive rebound,2,892.0,rebound,defensive,player,False
+6650807,2nd Half,59,14:08,Buffalo,Marshall,Marshall,Luke Rasmussen,"Luke Rasmussen, rebound defensive",33-63,player_event,62,Luke Rasmussen defensive rebound,2,848.0,rebound,defensive,player,False
+6650807,2nd Half,73,13:55,Buffalo,Marshall,Marshall,Team,"Team, rebound defensive",33-63,player_event,74,Team defensive rebound,2,835.0,rebound,defensive,team,False
+6650807,2nd Half,82,13:43,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, rebound defensive",35-64,player_event,82,Noah Otshudi defensive rebound,2,823.0,rebound,defensive,player,False
+6650807,2nd Half,92,12:11,Buffalo,Marshall,Buffalo,Mikkel Tyne,"Mikkel Tyne, rebound defensive",37-69,player_event,93,Mikkel Tyne defensive rebound,2,731.0,rebound,defensive,player,False
+6650807,2nd Half,107,11:46,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",39-69,player_event,109,Team defensive rebound,2,706.0,rebound,defensive,team,False
+6650807,2nd Half,112,11:29,Buffalo,Marshall,Marshall,DeMarco Johnson,"DeMarco Johnson, rebound defensive",39-69,player_event,115,DeMarco Johnson defensive rebound,2,689.0,rebound,defensive,player,False
+6650807,2nd Half,116,11:21,Buffalo,Marshall,Marshall,Team,"Team, rebound defensive",39-69,player_event,118,Team defensive rebound,2,681.0,rebound,defensive,team,False
+6650807,2nd Half,118,11:21,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",39-69,player_event,120,Antoine Lorick III defensive rebound,2,681.0,rebound,defensive,player,False
+6650807,2nd Half,124,11:07,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",39-69,player_event,125,Team defensive rebound,2,667.0,rebound,defensive,team,False
+6650807,2nd Half,126,10:29,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",40-69,player_event,128,Antoine Lorick III defensive rebound,2,629.0,rebound,defensive,player,False
+6650807,2nd Half,128,10:23,Buffalo,Marshall,Marshall,Team,"Team, rebound defensive",40-69,player_event,131,Team defensive rebound,2,623.0,rebound,defensive,team,False
+6650807,2nd Half,140,10:04,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",40-69,player_event,144,Team defensive rebound,2,604.0,rebound,defensive,team,False
+6650807,2nd Half,144,09:48,Buffalo,Marshall,Marshall,Colt Langdon,"Colt Langdon, rebound defensive",40-69,player_event,148,Colt Langdon defensive rebound,2,588.0,rebound,defensive,player,False
+6650807,2nd Half,159,08:26,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, rebound defensive",45-73,player_event,163,JJ Starling defensive rebound,2,506.0,rebound,defensive,player,False
+6650807,2nd Half,161,08:10,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, rebound defensive",45-73,player_event,166,JJ Starling defensive rebound,2,490.0,rebound,defensive,player,False
+6650807,2nd Half,182,07:09,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",50-77,player_event,184,Team defensive rebound,2,429.0,rebound,defensive,team,False
+6650807,2nd Half,186,06:48,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",51-77,player_event,189,Antoine Lorick III defensive rebound,2,408.0,rebound,defensive,player,False
+6650807,2nd Half,188,06:20,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",51-77,player_event,192,Antoine Lorick III defensive rebound,2,380.0,rebound,defensive,player,False
+6650807,2nd Half,193,05:50,Buffalo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, rebound defensive",51-77,player_event,198,Boubacar Djigo defensive rebound,2,350.0,rebound,defensive,player,False
+6650807,2nd Half,197,05:22,Buffalo,Marshall,Marshall,Team,"Team, rebound defensive",51-79,player_event,203,Team defensive rebound,2,322.0,rebound,defensive,team,False
+6650807,2nd Half,207,05:10,Buffalo,Marshall,Buffalo,Team,"Team, rebound defensive",51-81,player_event,211,Team defensive rebound,2,310.0,rebound,defensive,team,False
+6650807,2nd Half,212,04:33,Buffalo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, rebound defensive",54-84,player_event,217,Fazl Oshodi defensive rebound,2,273.0,rebound,defensive,player,False
+6650807,2nd Half,221,04:06,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, rebound defensive",57-84,player_event,226,Dylan Ducommun defensive rebound,2,246.0,rebound,defensive,player,False
+6650807,2nd Half,231,03:13,Buffalo,Marshall,Marshall,Bryce Slay,"Bryce Slay, rebound defensive",60-84,player_event,237,Bryce Slay defensive rebound,2,193.0,rebound,defensive,player,False
+6650807,2nd Half,235,03:05,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",60-84,player_event,242,Emmanuel Manyuon defensive rebound,2,185.0,rebound,defensive,player,False
+6650807,2nd Half,237,02:41,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, rebound defensive",60-84,player_event,245,Dylan Ducommun defensive rebound,2,161.0,rebound,defensive,player,False
+6650807,2nd Half,244,01:37,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, rebound defensive",65-87,player_event,253,Antoine Lorick III defensive rebound,2,97.0,rebound,defensive,player,False
+6650807,2nd Half,246,01:30,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",65-87,player_event,256,Emmanuel Manyuon defensive rebound,2,90.0,rebound,defensive,player,False
+6650807,2nd Half,250,01:00,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, rebound defensive",65-90,player_event,261,Khaman Maker defensive rebound,2,60.0,rebound,defensive,player,False
+6650807,2nd Half,252,00:51,Buffalo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, rebound defensive",65-90,player_event,263,Emmanuel Manyuon defensive rebound,2,51.0,rebound,defensive,player,False
+6650807,2nd Half,255,00:34,Buffalo,Marshall,Marshall,Bryce Slay,"Bryce Slay, rebound defensive",65-92,player_event,267,Bryce Slay defensive rebound,2,34.0,rebound,defensive,player,False
+6650807,2nd Half,258,00:00,Buffalo,Marshall,Marshall,Khaman Maker,"Khaman Maker, rebound defensive",65-92,player_event,271,Khaman Maker defensive rebound,2,0.0,rebound,defensive,player,False

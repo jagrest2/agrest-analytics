@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team Schedule | Agrest Analytics</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, sans-serif;
+      color: #172638;
+      background: #f3f6fa;
+    }
+    body { margin: 0; }
+    main { max-width: 1400px; margin: auto; padding: 2rem 1rem; }
+    nav a { color: #154e83; text-underline-offset: .15em; }
+    header { margin-top: 1.5rem; }
+    h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); letter-spacing: -.035em; margin: 0; }
+    #team-season { margin: .35rem 0 0; color: #39536c; }
+    #core-team-schedule {
+      padding: clamp(.75rem, 2vw, 1.5rem);
+      border: 1px solid #d9e2eb;
+      border-radius: .75rem;
+      background: #fff;
+    }
+    #core-team-schedule h2 { margin: 0 0 .75rem; }
+    #core-team-schedule .schedule-scroll { border-radius: .4rem; }
+    #core-team-schedule tbody tr:nth-child(even) { background: #f7f9fc; }
+    #core-team-schedule .schedule-projected { font-style: italic; }
+    #core-team-schedule .schedule-win-probability { font-style: normal; }
+    .team-views:not([hidden]) { display: flex; gap: .5rem; margin: 1.25rem 0; }
+    .team-views button {
+      border: 1px solid #d9e2eb; border-radius: .4rem; background: white;
+      color: #15314b; padding: .55rem .85rem; font: inherit; cursor: pointer;
+    }
+    .team-views button[aria-pressed="true"] { background: #15314b; color: white; }
+    #player-view {
+      padding: clamp(.75rem, 2vw, 1.5rem); background: white;
+      border: 1px solid #d9e2eb; border-radius: .75rem;
+    }
+    #player-view h2 { margin: 0 0 .75rem; }
+    .player-table-scroll { overflow-x: auto; }
+    #player-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    #player-table :is(th, td) {
+      padding: .55rem .5rem; white-space: nowrap; text-align: right;
+      border-bottom: 1px solid #dce4ea;
+    }
+    #player-table th:first-child { text-align: left; position: sticky; left: 0; background: inherit; }
+    #player-table thead, #player-table thead tr { background: #15314b; color: white; }
+    #player-table tbody tr { background: white; }
+    #player-table tbody tr:nth-child(even) { background: #f7f9fc; }
+    #player-table tbody th { font-weight: 500; }
+    .tier-note { color: #39536c; font-size: .85rem; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="Core Ratings"><a href="/core.html">← Core Ratings</a></nav>
+    <header>
+      <h1 id="team-name">Team Schedule</h1>
+      <p id="team-season"></p>
+    </header>
+
+    <nav class="team-views" aria-label="Team views" hidden>
+      <button type="button" aria-pressed="true" aria-controls="schedule-view">Schedule</button>
+      <button type="button" aria-pressed="false" aria-controls="player-view">Player Stats</button>
+    </nav>
+    <div id="schedule-view">
+      <section id="core-team-schedule"></section>
+      <footer class="tier-note">
+        Tier wins follow the NCAA's quadrant guidelines. Agrest Analytics rankings replace
+        the official NCAA NET rankings when assigning tiers. Agrest Analytics operates
+        independently of the NCAA and its NET rankings program.
+      </footer>
+    </div>
+    <section id="player-view" aria-labelledby="player-heading" hidden>
+      <h2 id="player-heading">Player Stats</h2>
+      <p id="player-status" role="status"></p>
+      <div class="player-table-scroll" role="region" aria-label="Player stats table" tabindex="0" hidden>
+        <table id="player-table" aria-labelledby="player-heading">
+          <thead><tr></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+    <script src="/core-team-schedule.js?v=wab-1" defer></script>
+  </main>
+  <script>
+    const match = /^\/team\/([^/]+)\/?$/.exec(window.location.pathname);
+    if (match) {
+      const team = decodeURIComponent(match[1]);
+      const season = new URLSearchParams(window.location.search).get("season") ?? "2027";
+      document.getElementById("team-name").textContent = team;
+      if (/^\d{4}$/.test(season)) {
+        document.getElementById("team-season").textContent = `${Number(season) - 1}–${season.slice(-2)} season`;
+      }
+      document.title = `${team} | Agrest Analytics`;
+
+      const columns = [
+        ["Player", "player"], ["CLIP", "clip", "Net player impact per 100 possessions, adjusted for teammates and opponents"], ["MPG", "mpg", "Minutes per game"],
+        ["PPG", "ppg", "Points per game"], ["APG", "apg", "Assists per game"],
+        ["RPG", "rpg", "Rebounds per game"], ["SPG", "spg", "Steals per game"],
+        ["BPG", "bpg", "Blocks per game"], ["3PT%", "fg3_pct"], ["FT%", "ft_pct"],
+        ["TS%", "ts_pct", "True shooting percentage"],
+        ["eFG%", "efg_pct", "Effective field goal percentage"],
+        ["TO%", "to_pct", "Turnover percentage"],
+        ["ORB%", "orb_pct", "Estimated offensive rebound percentage"],
+        ["FTr", "ftr", "Free throw attempts divided by field goal attempts"],
+      ];
+      const views = document.querySelector(".team-views");
+      const [scheduleButton, playerButton] = views.querySelectorAll("button");
+      const scheduleView = document.getElementById("schedule-view");
+      const playerView = document.getElementById("player-view");
+      const status = document.getElementById("player-status");
+      const table = document.getElementById("player-table");
+      for (const [label, , title] of columns) {
+        const heading = document.createElement("th");
+        heading.scope = "col";
+        heading.textContent = label;
+        if (title) heading.title = title;
+        table.tHead.rows[0].append(heading);
+      }
+
+      let requested = false;
+      async function loadPlayers() {
+        if (requested) return;
+        requested = true;
+        status.textContent = "Loading player stats…";
+        try {
+          const params = new URLSearchParams({ team, season });
+          const response = await fetch(`/api/core/team-player-stats?${params}`);
+          if (response.status === 404) {
+            status.textContent = "Player stats are unavailable for this season.";
+            requested = false;
+            return;
+          }
+          if (!response.ok) throw new Error("Player stats request failed");
+          const { players } = await response.json();
+          if (!players.length) {
+            status.textContent = "No player appearances found for this team.";
+            return;
+          }
+          players.sort((a, b) => {
+            const first = Number.isFinite(a.clip) ? a.clip : -Infinity;
+            const second = Number.isFinite(b.clip) ? b.clip : -Infinity;
+            return first === second ? 0 : second - first;
+          });
+          for (const player of players) {
+            const row = table.tBodies[0].insertRow();
+            for (const [, key] of columns) {
+              if (key === "player") {
+                const name = document.createElement("th");
+                name.scope = "row";
+                name.textContent = player.player;
+                row.append(name);
+              } else {
+                const value = player[key];
+                row.insertCell().textContent = Number.isFinite(value)
+                  ? value.toFixed(key === "clip" || key === "ftr" ? 2 : 1)
+                  : "—";
+              }
+            }
+          }
+          table.parentElement.hidden = false;
+          status.textContent = "";
+          status.hidden = true;
+        } catch {
+          status.textContent = "Player stats couldn’t load. Select Player Stats to retry.";
+          requested = false;
+        }
+      }
+
+      function showPlayers(active) {
+        scheduleView.hidden = active;
+        playerView.hidden = !active;
+        scheduleButton.setAttribute("aria-pressed", String(!active));
+        playerButton.setAttribute("aria-pressed", String(active));
+        if (active) loadPlayers();
+      }
+      scheduleButton.addEventListener("click", () => showPlayers(false));
+      playerButton.addEventListener("click", () => showPlayers(true));
+      views.hidden = false;
+    }
+  </script>
+</body>
+</html>

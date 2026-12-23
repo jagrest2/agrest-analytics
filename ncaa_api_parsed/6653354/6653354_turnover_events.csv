@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653354,1st Half,18,17:31,Georgia St.,Charlotte,Charlotte,Michael Walz,"Michael Walz, turnover lostball",5-2,player_event,22,Michael Walz turnover (lost ball),1,1051.0,turnover,player,lost_ball
+6653354,1st Half,29,16:01,Georgia St.,Charlotte,Charlotte,Keyshuan Tillery,"Keyshuan Tillery, turnover badpass",8-7,player_event,35,Keyshuan Tillery turnover (bad pass),1,961.0,turnover,player,bad_pass
+6653354,1st Half,39,15:42,Georgia St.,Charlotte,Georgia St.,Jaden Jackson,"Jaden Jackson, turnover badpass",8-7,player_event,45,Jaden Jackson turnover (bad pass),1,942.0,turnover,player,bad_pass
+6653354,1st Half,54,13:54,Georgia St.,Charlotte,Charlotte,49ers,"49ers, turnover shot clock violation",10-9,player_event,61,49ers turnover (shot clock violation),1,834.0,turnover,player,other
+6653354,1st Half,60,12:51,Georgia St.,Charlotte,Charlotte,Miguel Allen,"Miguel Allen, turnover lostball",13-11,player_event,67,Miguel Allen turnover (lost ball),1,771.0,turnover,player,lost_ball
+6653354,1st Half,64,12:22,Georgia St.,Charlotte,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, turnover lostball",13-11,player_event,72,Jacolb Fredson-Cole turnover (lost ball),1,742.0,turnover,player,lost_ball
+6653354,1st Half,80,10:31,Georgia St.,Charlotte,Charlotte,Peyton Marshall,"Peyton Marshall, turnover lostball",17-15,player_event,89,Peyton Marshall turnover (lost ball),1,631.0,turnover,player,lost_ball
+6653354,1st Half,94,09:13,Georgia St.,Charlotte,Charlotte,Peyton Marshall,"Peyton Marshall, turnover traveling",20-15,player_event,105,Peyton Marshall turnover (traveling),1,553.0,turnover,player,travel
+6653354,1st Half,148,05:23,Georgia St.,Charlotte,Charlotte,Dylan Grant,"Dylan Grant, turnover lostball",27-22,player_event,161,Dylan Grant turnover (lost ball),1,323.0,turnover,player,lost_ball
+6653354,1st Half,151,05:10,Georgia St.,Charlotte,Georgia St.,Team,"Team, turnover offensive",27-22,player_event,164,Team turnover (offensive foul),1,310.0,turnover,team,offensive
+6653354,1st Half,156,04:35,Georgia St.,Charlotte,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, turnover lostball",27-22,player_event,171,Jacolb Fredson-Cole turnover (lost ball),1,275.0,turnover,player,lost_ball
+6653354,1st Half,169,04:05,Georgia St.,Charlotte,Georgia St.,Jaden Jackson,"Jaden Jackson, turnover badpass",27-22,player_event,183,Jaden Jackson turnover (bad pass),1,245.0,turnover,player,bad_pass
+6653354,1st Half,213,00:50,Georgia St.,Charlotte,Georgia St.,Jacob Meyer,"Jacob Meyer, turnover lostball",33-30,player_event,228,Jacob Meyer turnover (lost ball),1,50.0,turnover,player,lost_ball
+6653354,2nd Half,21,18:38,Georgia St.,Charlotte,Georgia St.,Christopher Jones,"Christopher Jones, turnover lostball",36-37,player_event,22,Christopher Jones turnover (lost ball),2,1118.0,turnover,player,lost_ball
+6653354,2nd Half,25,18:07,Georgia St.,Charlotte,Charlotte,49ers,"49ers, turnover shot clock violation",36-37,player_event,27,49ers turnover (shot clock violation),2,1087.0,turnover,player,other
+6653354,2nd Half,28,17:41,Georgia St.,Charlotte,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, turnover lostball",36-37,player_event,31,Jacolb Fredson-Cole turnover (lost ball),2,1061.0,turnover,player,lost_ball
+6653354,2nd Half,48,15:47,Georgia St.,Charlotte,Georgia St.,Mason Nicholson,"Mason Nicholson, turnover traveling",41-39,player_event,51,Mason Nicholson turnover (traveling),2,947.0,turnover,player,travel
+6653354,2nd Half,62,14:43,Georgia St.,Charlotte,Georgia St.,Jaden Jackson,"Jaden Jackson, turnover out of bounds",41-39,player_event,66,Jaden Jackson turnover (out of bounds),2,883.0,turnover,player,other
+6653354,2nd Half,86,12:49,Georgia St.,Charlotte,Charlotte,49ers,"49ers, turnover shot clock violation",47-41,player_event,88,49ers turnover (shot clock violation),2,769.0,turnover,player,other
+6653354,2nd Half,186,05:13,Georgia St.,Charlotte,Charlotte,Miguel Allen,"Miguel Allen, turnover badpass",62-63,player_event,185,Miguel Allen turnover (bad pass),2,313.0,turnover,player,bad_pass
+6653354,2nd Half,211,02:03,Georgia St.,Charlotte,Georgia St.,Mason Nicholson,"Mason Nicholson, turnover lostball",67-69,player_event,211,Mason Nicholson turnover (lost ball),2,123.0,turnover,player,lost_ball
+6653354,2nd Half,221,00:52,Georgia St.,Charlotte,Georgia St.,David Thomas,"David Thomas, turnover lostball",67-73,player_event,221,David Thomas turnover (lost ball),2,52.0,turnover,player,lost_ball
+6653354,2nd Half,225,00:18,Georgia St.,Charlotte,Georgia St.,Jacob Meyer,"Jacob Meyer, turnover lostball",67-75,player_event,225,Jacob Meyer turnover (lost ball),2,18.0,turnover,player,lost_ball

@@ -1,0 +1,77 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650489,1st Half,27,16:44,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, foul shooting",2-5,player_event,33,Nate Fouts shooting foul (Josh Reed draws the foul),1,1004.0,foul_committed,shooting
+6650489,1st Half,28,16:44,Canisius,Penn St.,Penn St.,Josh Reed,"Josh Reed, foulon",2-5,player_event,33,Nate Fouts shooting foul (Josh Reed draws the foul),1,1004.0,foul_drawn,
+6650489,1st Half,39,16:04,Canisius,Penn St.,Canisius,Michael Wilson Jr.,"Michael Wilson Jr., foul personal",2-9,player_event,45,Michael Wilson Jr. personal foul (Dasonte Bowen draws the foul),1,964.0,foul_committed,personal
+6650489,1st Half,40,16:04,Canisius,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foulon",2-9,player_event,45,Michael Wilson Jr. personal foul (Dasonte Bowen draws the foul),1,964.0,foul_drawn,
+6650489,1st Half,47,15:35,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foul personal",2-11,player_event,52,Roko Prkačin personal foul (Clinton Efinda draws the foul),1,935.0,foul_committed,personal
+6650489,1st Half,48,15:35,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foulon",2-11,player_event,52,Roko Prkačin personal foul (Clinton Efinda draws the foul),1,935.0,foul_drawn,
+6650489,1st Half,55,15:13,Canisius,Penn St.,Canisius,Alex Mack,"Alex Mack, foul shooting",4-11,player_event,60,Alex Mack shooting foul (Ivan Juric draws the foul),1,913.0,foul_committed,shooting
+6650489,1st Half,56,15:13,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",4-11,player_event,60,Alex Mack shooting foul (Ivan Juric draws the foul),1,913.0,foul_drawn,
+6650489,1st Half,63,14:23,Canisius,Penn St.,Penn St.,François Wibaut,"François Wibaut, foul personal",6-15,player_event,67,François Wibaut personal foul (Will Fowler draws the foul),1,863.0,foul_committed,personal
+6650489,1st Half,64,14:23,Canisius,Penn St.,Canisius,Will Fowler,"Will Fowler, foulon",6-15,player_event,67,François Wibaut personal foul (Will Fowler draws the foul),1,863.0,foul_drawn,
+6650489,1st Half,77,12:27,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foul personal",8-19,player_event,83,Roko Prkačin personal foul (Clinton Efinda draws the foul),1,747.0,foul_committed,personal
+6650489,1st Half,78,12:27,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foulon",8-19,player_event,83,Roko Prkačin personal foul (Clinton Efinda draws the foul),1,747.0,foul_drawn,
+6650489,1st Half,91,12:13,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foul personal",8-19,player_event,96,Clinton Efinda personal foul (Ivan Juric draws the foul),1,733.0,foul_committed,personal
+6650489,1st Half,92,12:13,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",8-19,player_event,96,Clinton Efinda personal foul (Ivan Juric draws the foul),1,733.0,foul_drawn,
+6650489,1st Half,112,10:49,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, foul shooting",8-21,player_event,120,Nate Fouts shooting foul (Ivan Juric draws the foul),1,649.0,foul_committed,shooting
+6650489,1st Half,113,10:49,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",8-21,player_event,120,Nate Fouts shooting foul (Ivan Juric draws the foul),1,649.0,foul_drawn,
+6650489,1st Half,133,09:28,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, foul personal",10-21,player_event,143,Preist Ryan personal foul (Josh Reed draws the foul),1,568.0,foul_committed,personal
+6650489,1st Half,134,09:28,Canisius,Penn St.,Penn St.,Josh Reed,"Josh Reed, foulon",10-21,player_event,143,Preist Ryan personal foul (Josh Reed draws the foul),1,568.0,foul_drawn,
+6650489,1st Half,141,08:39,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, foul shooting",12-25,player_event,150,Preist Ryan shooting foul (Dasonte Bowen draws the foul),1,519.0,foul_committed,shooting
+6650489,1st Half,142,08:39,Canisius,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foulon",12-25,player_event,150,Preist Ryan shooting foul (Dasonte Bowen draws the foul),1,519.0,foul_drawn,
+6650489,1st Half,147,08:33,Canisius,Penn St.,Penn St.,Josh Reed,"Josh Reed, foul personal",12-25,player_event,155,Josh Reed personal foul (Clinton Efinda draws the foul),1,513.0,foul_committed,personal
+6650489,1st Half,148,08:33,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foulon",12-25,player_event,155,Josh Reed personal foul (Clinton Efinda draws the foul),1,513.0,foul_drawn,
+6650489,1st Half,161,07:39,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foul shooting",14-27,player_event,171,Clinton Efinda shooting foul (Roko Prkačin draws the foul),1,459.0,foul_committed,shooting
+6650489,1st Half,162,07:39,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foulon",14-27,player_event,171,Clinton Efinda shooting foul (Roko Prkačin draws the foul),1,459.0,foul_drawn,
+6650489,1st Half,176,06:28,Canisius,Penn St.,Canisius,Will Fowler,"Will Fowler, foul personal",14-28,player_event,189,Will Fowler personal foul (Roko Prkačin draws the foul),1,388.0,foul_committed,personal
+6650489,1st Half,177,06:28,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foulon",14-28,player_event,189,Will Fowler personal foul (Roko Prkačin draws the foul),1,388.0,foul_drawn,
+6650489,1st Half,186,05:45,Canisius,Penn St.,Canisius,Vinny Sigona,"Vinny Sigona, foul shooting",16-32,player_event,198,Vinny Sigona shooting foul (Roberts Blums draws the foul),1,345.0,foul_committed,shooting
+6650489,1st Half,187,05:45,Canisius,Penn St.,Penn St.,Roberts Blums,"Roberts Blums, foulon",16-32,player_event,198,Vinny Sigona shooting foul (Roberts Blums draws the foul),1,345.0,foul_drawn,
+6650489,1st Half,189,05:30,Canisius,Penn St.,Penn St.,Jay Rodgers,"Jay Rodgers, foul shooting",18-33,player_event,200,Jay Rodgers shooting foul (Vinny Sigona draws the foul),1,330.0,foul_committed,shooting
+6650489,1st Half,190,05:30,Canisius,Penn St.,Canisius,Vinny Sigona,"Vinny Sigona, foulon",18-33,player_event,200,Jay Rodgers shooting foul (Vinny Sigona draws the foul),1,330.0,foul_drawn,
+6650489,1st Half,232,02:05,Canisius,Penn St.,Canisius,Alex Mack,"Alex Mack, foul shooting",22-40,player_event,252,Alex Mack shooting foul (Roko Prkačin draws the foul),1,125.0,foul_committed,shooting
+6650489,1st Half,233,02:05,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foulon",22-40,player_event,252,Alex Mack shooting foul (Roko Prkačin draws the foul),1,125.0,foul_drawn,
+6650489,1st Half,240,01:54,Canisius,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foul personal",22-41,player_event,259,Dasonte Bowen personal foul (Will Fowler draws the foul),1,114.0,foul_committed,personal
+6650489,1st Half,241,01:54,Canisius,Penn St.,Canisius,Will Fowler,"Will Fowler, foulon",22-41,player_event,259,Dasonte Bowen personal foul (Will Fowler draws the foul),1,114.0,foul_drawn,
+6650489,1st Half,252,01:03,Canisius,Penn St.,Canisius,Will Fowler,"Will Fowler, foul personal",23-44,player_event,272,Will Fowler personal foul (Dasonte Bowen draws the foul),1,63.0,foul_committed,personal
+6650489,1st Half,253,01:03,Canisius,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, foulon",23-44,player_event,272,Will Fowler personal foul (Dasonte Bowen draws the foul),1,63.0,foul_drawn,
+6650489,1st Half,258,00:47,Canisius,Penn St.,Penn St.,Brant Byers,"Brant Byers, foul shooting",25-45,player_event,277,Brant Byers shooting foul (Clinton Efinda draws the foul),1,47.0,foul_committed,shooting
+6650489,1st Half,259,00:47,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foulon",25-45,player_event,277,Brant Byers shooting foul (Clinton Efinda draws the foul),1,47.0,foul_drawn,
+6650489,2nd Half,29,16:28,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, foul personal",30-54,player_event,33,Thomas Allard personal foul (Michael Wilson Jr. draws the foul),2,988.0,foul_committed,personal
+6650489,2nd Half,30,16:28,Canisius,Penn St.,Canisius,Michael Wilson Jr.,"Michael Wilson Jr., foulon",30-54,player_event,33,Thomas Allard personal foul (Michael Wilson Jr. draws the foul),2,988.0,foul_drawn,
+6650489,2nd Half,42,15:22,Canisius,Penn St.,Penn St.,Brant Byers,"Brant Byers, foul personal",33-58,player_event,47,Brant Byers personal foul (Clinton Efinda draws the foul),2,922.0,foul_committed,personal
+6650489,2nd Half,43,15:22,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foulon",33-58,player_event,47,Brant Byers personal foul (Clinton Efinda draws the foul),2,922.0,foul_drawn,
+6650489,2nd Half,83,11:24,Canisius,Penn St.,Penn St.,François Wibaut,"François Wibaut, foul shooting",35-70,player_event,91,François Wibaut shooting foul (Preist Ryan draws the foul),2,684.0,foul_committed,shooting
+6650489,2nd Half,84,11:24,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, foulon",35-70,player_event,91,François Wibaut shooting foul (Preist Ryan draws the foul),2,684.0,foul_drawn,
+6650489,2nd Half,88,11:10,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foul personal",36-70,player_event,95,Clinton Efinda personal foul (Roko Prkačin draws the foul),2,670.0,foul_committed,personal
+6650489,2nd Half,89,11:10,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, foulon",36-70,player_event,95,Clinton Efinda personal foul (Roko Prkačin draws the foul),2,670.0,foul_drawn,
+6650489,2nd Half,100,10:58,Canisius,Penn St.,Canisius,Vinny Sigona,"Vinny Sigona, foul personal",36-70,player_event,108,Vinny Sigona personal foul (Ivan Juric draws the foul),2,658.0,foul_committed,personal
+6650489,2nd Half,101,10:58,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",36-70,player_event,108,Vinny Sigona personal foul (Ivan Juric draws the foul),2,658.0,foul_drawn,
+6650489,2nd Half,113,09:49,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foul shooting",40-72,player_event,121,Clinton Efinda shooting foul (François Wibaut draws the foul),2,589.0,foul_committed,shooting
+6650489,2nd Half,114,09:49,Canisius,Penn St.,Penn St.,François Wibaut,"François Wibaut, foulon",40-72,player_event,121,Clinton Efinda shooting foul (François Wibaut draws the foul),2,589.0,foul_drawn,
+6650489,2nd Half,125,09:42,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, foul personal",40-73,player_event,132,Thomas Allard personal foul (Vinny Sigona draws the foul),2,582.0,foul_committed,personal
+6650489,2nd Half,126,09:42,Canisius,Penn St.,Canisius,Vinny Sigona,"Vinny Sigona, foulon",40-73,player_event,132,Thomas Allard personal foul (Vinny Sigona draws the foul),2,582.0,foul_drawn,
+6650489,2nd Half,129,09:22,Canisius,Penn St.,Canisius,Alex Mack,"Alex Mack, foul shooting",42-73,player_event,135,Alex Mack shooting foul (Ivan Juric draws the foul),2,562.0,foul_committed,shooting
+6650489,2nd Half,130,09:22,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",42-73,player_event,135,Alex Mack shooting foul (Ivan Juric draws the foul),2,562.0,foul_drawn,
+6650489,2nd Half,139,08:16,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, foul personal",44-75,player_event,145,Nate Fouts personal foul (Ivan Juric draws the foul),2,496.0,foul_committed,personal
+6650489,2nd Half,140,08:16,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, foulon",44-75,player_event,145,Nate Fouts personal foul (Ivan Juric draws the foul),2,496.0,foul_drawn,
+6650489,2nd Half,160,06:20,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, foul shooting",44-81,player_event,168,Nate Fouts shooting foul (Josh Reed draws the foul),2,380.0,foul_committed,shooting
+6650489,2nd Half,161,06:20,Canisius,Penn St.,Penn St.,Josh Reed,"Josh Reed, foulon",44-81,player_event,168,Nate Fouts shooting foul (Josh Reed draws the foul),2,380.0,foul_drawn,
+6650489,2nd Half,164,06:08,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, foul personal",44-83,player_event,171,Thomas Allard personal foul (Clinton Efinda draws the foul),2,368.0,foul_committed,personal
+6650489,2nd Half,165,06:08,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, foulon",44-83,player_event,171,Thomas Allard personal foul (Clinton Efinda draws the foul),2,368.0,foul_drawn,
+6650489,2nd Half,188,03:53,Canisius,Penn St.,Penn St.,Brant Byers,"Brant Byers, foul personal",49-87,player_event,198,Brant Byers personal foul (Will Fowler draws the foul),2,233.0,foul_committed,personal
+6650489,2nd Half,189,03:53,Canisius,Penn St.,Canisius,Will Fowler,"Will Fowler, foulon",49-87,player_event,198,Brant Byers personal foul (Will Fowler draws the foul),2,233.0,foul_drawn,
+6650489,2nd Half,204,03:06,Canisius,Penn St.,Penn St.,Andy Gemao,"Andy Gemao, foul personal",49-89,player_event,213,Andy Gemao personal foul (Preist Ryan draws the foul),2,186.0,foul_committed,personal
+6650489,2nd Half,205,03:06,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, foulon",49-89,player_event,213,Andy Gemao personal foul (Preist Ryan draws the foul),2,186.0,foul_drawn,
+6650489,2nd Half,210,02:51,Canisius,Penn St.,Canisius,Alex Mack,"Alex Mack, foul shooting",50-89,player_event,218,Alex Mack shooting foul (Tim Oboh draws the foul),2,171.0,foul_committed,shooting
+6650489,2nd Half,211,02:51,Canisius,Penn St.,Penn St.,Tim Oboh,"Tim Oboh, foulon",50-89,player_event,218,Alex Mack shooting foul (Tim Oboh draws the foul),2,171.0,foul_drawn,
+6650489,2nd Half,215,02:30,Canisius,Penn St.,Canisius,Jerry Guerrero,"Jerry Guerrero, foul shooting",50-90,player_event,222,Jerry Guerrero shooting foul (Tim Oboh draws the foul),2,150.0,foul_committed,shooting
+6650489,2nd Half,216,02:30,Canisius,Penn St.,Penn St.,Tim Oboh,"Tim Oboh, foulon",50-90,player_event,222,Jerry Guerrero shooting foul (Tim Oboh draws the foul),2,150.0,foul_drawn,
+6650489,2nd Half,225,01:48,Canisius,Penn St.,Penn St.,François Wibaut,"François Wibaut, foul personal",54-91,player_event,232,François Wibaut personal foul (Dorsett Mulcahy draws the foul),2,108.0,foul_committed,personal
+6650489,2nd Half,226,01:48,Canisius,Penn St.,Canisius,Dorsett Mulcahy,"Dorsett Mulcahy, foulon",54-91,player_event,232,François Wibaut personal foul (Dorsett Mulcahy draws the foul),2,108.0,foul_drawn,
+6650489,2nd Half,229,01:46,Canisius,Penn St.,Canisius,Dorsett Mulcahy,"Dorsett Mulcahy, foul personal",54-91,player_event,235,Dorsett Mulcahy personal foul (Reggie Grodin draws the foul),2,106.0,foul_committed,personal
+6650489,2nd Half,230,01:46,Canisius,Penn St.,Penn St.,Reggie Grodin,"Reggie Grodin, foulon",54-91,player_event,235,Dorsett Mulcahy personal foul (Reggie Grodin draws the foul),2,106.0,foul_drawn,
+6650489,2nd Half,237,00:49,Canisius,Penn St.,Canisius,Alex Mack,"Alex Mack, foul shooting",54-95,player_event,242,Alex Mack shooting foul (Tim Oboh draws the foul),2,49.0,foul_committed,shooting
+6650489,2nd Half,238,00:49,Canisius,Penn St.,Penn St.,Tim Oboh,"Tim Oboh, foulon",54-95,player_event,242,Alex Mack shooting foul (Tim Oboh draws the foul),2,49.0,foul_drawn,
+6650489,2nd Half,253,00:00,Canisius,Penn St.,Canisius,Jerry Guerrero,"Jerry Guerrero, foul shooting",57-96,player_event,257,Jerry Guerrero shooting foul (Aleksander Zečević draws the foul),2,0.0,foul_committed,shooting
+6650489,2nd Half,254,00:00,Canisius,Penn St.,Penn St.,Aleksander Zečević,"Aleksander Zečević, foulon",57-96,player_event,257,Jerry Guerrero shooting foul (Aleksander Zečević draws the foul),2,0.0,foul_drawn,

@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651197,1st Half,6,19:13,Robert Morris,Nevada,Robert Morris,KC Ugwuakazi,"KC Ugwuakazi, turnover out of bounds",3-2,player_event,6,KC Ugwuakazi turnover (out of bounds),1,1153.0,turnover,player,other
+6651197,1st Half,11,18:41,Robert Morris,Nevada,Robert Morris,Darius Livingston,"Darius Livingston, turnover badpass",3-2,player_event,12,Darius Livingston turnover (bad pass),1,1121.0,turnover,player,bad_pass
+6651197,1st Half,35,16:18,Robert Morris,Nevada,Robert Morris,Samuel Obenjo,"Samuel Obenjo, turnover lostball",5-9,player_event,37,Samuel Obenjo turnover (lost ball),1,978.0,turnover,player,lost_ball
+6651197,1st Half,90,12:59,Robert Morris,Nevada,Robert Morris,Will Occomy,"Will Occomy, turnover badpass",12-13,player_event,90,Will Occomy turnover (bad pass),1,779.0,turnover,player,bad_pass
+6651197,1st Half,94,12:31,Robert Morris,Nevada,Robert Morris,Samuel Obenjo,"Samuel Obenjo, turnover traveling",12-15,player_event,94,Samuel Obenjo turnover (traveling),1,751.0,turnover,player,travel
+6651197,1st Half,115,10:33,Robert Morris,Nevada,Nevada,Cedric Lath,"Cedric Lath, turnover traveling",14-17,player_event,116,Cedric Lath turnover (traveling),1,633.0,turnover,player,travel
+6651197,1st Half,128,09:30,Robert Morris,Nevada,Nevada,Simon Majok,"Simon Majok, turnover offensive",17-17,player_event,131,Simon Majok turnover (offensive foul),1,570.0,turnover,player,offensive
+6651197,1st Half,143,08:13,Robert Morris,Nevada,Robert Morris,Eddie Cooke III,"Eddie Cooke III, turnover offensive",17-19,player_event,151,Eddie Cooke III turnover (offensive foul),1,493.0,turnover,player,offensive
+6651197,1st Half,207,04:07,Robert Morris,Nevada,Robert Morris,Ta'Zir Smith,"Ta'Zir Smith, turnover lostball",22-29,player_event,215,Ta'Zir Smith turnover (lost ball),1,247.0,turnover,player,lost_ball
+6651197,1st Half,220,03:14,Robert Morris,Nevada,Robert Morris,Ace Valentine,"Ace Valentine, turnover offensive",24-31,player_event,229,Ace Valentine turnover (offensive foul),1,194.0,turnover,player,offensive
+6651197,1st Half,223,03:04,Robert Morris,Nevada,Nevada,Cedric Lath,"Cedric Lath, turnover offensive",24-31,player_event,232,Cedric Lath turnover (offensive foul),1,184.0,turnover,player,offensive
+6651197,1st Half,238,01:25,Robert Morris,Nevada,Nevada,Simon Majok,"Simon Majok, turnover lostball",24-35,player_event,251,Simon Majok turnover (lost ball),1,85.0,turnover,player,lost_ball
+6651197,1st Half,244,00:18,Robert Morris,Nevada,Robert Morris,Ta'Zir Smith,"Ta'Zir Smith, turnover traveling",24-38,player_event,258,Ta'Zir Smith turnover (traveling),1,18.0,turnover,player,travel
+6651197,2nd Half,11,19:31,Robert Morris,Nevada,Robert Morris,KJ Garris Jr,"KJ Garris Jr, turnover badpass",24-41,player_event,11,KJ Garris Jr turnover (bad pass),2,1171.0,turnover,player,bad_pass
+6651197,2nd Half,14,18:59,Robert Morris,Nevada,Robert Morris,KC Ugwuakazi,"KC Ugwuakazi, turnover offensive",24-43,player_event,14,KC Ugwuakazi turnover (offensive foul),2,1139.0,turnover,player,offensive
+6651197,2nd Half,21,18:17,Robert Morris,Nevada,Nevada,Vaughn Weems,"Vaughn Weems, turnover lostball",24-45,player_event,22,Vaughn Weems turnover (lost ball),2,1097.0,turnover,player,lost_ball
+6651197,2nd Half,27,17:33,Robert Morris,Nevada,Robert Morris,Jalik Dunkley,"Jalik Dunkley, turnover offensive",24-47,player_event,29,Jalik Dunkley turnover (offensive foul),2,1053.0,turnover,player,offensive
+6651197,2nd Half,33,16:14,Robert Morris,Nevada,Robert Morris,Samuel Obenjo,"Samuel Obenjo, turnover traveling",24-49,player_event,36,Samuel Obenjo turnover (traveling),2,974.0,turnover,player,travel
+6651197,2nd Half,41,15:33,Robert Morris,Nevada,Robert Morris,Ace Valentine,"Ace Valentine, turnover badpass",24-51,player_event,45,Ace Valentine turnover (bad pass),2,933.0,turnover,player,bad_pass
+6651197,2nd Half,138,08:33,Robert Morris,Nevada,Nevada,SJ Madison,"SJ Madison, turnover offensive",39-73,player_event,146,SJ Madison turnover (offensive foul),2,513.0,turnover,player,offensive
+6651197,2nd Half,179,05:45,Robert Morris,Nevada,Robert Morris,Ace Valentine,"Ace Valentine, turnover badpass",43-76,player_event,191,Ace Valentine turnover (bad pass),2,345.0,turnover,player,bad_pass
+6651197,2nd Half,190,04:50,Robert Morris,Nevada,Robert Morris,Samuel Obenjo,"Samuel Obenjo, turnover badpass",43-78,player_event,203,Samuel Obenjo turnover (bad pass),2,290.0,turnover,player,bad_pass
+6651197,2nd Half,192,04:45,Robert Morris,Nevada,Nevada,Peyton White,"Peyton White, turnover offensive",43-78,player_event,205,Peyton White turnover (offensive foul),2,285.0,turnover,player,offensive
+6651197,2nd Half,220,03:10,Robert Morris,Nevada,Robert Morris,Will Occomy,"Will Occomy, turnover offensive",45-81,player_event,233,Will Occomy turnover (offensive foul),2,190.0,turnover,player,offensive
+6651197,2nd Half,223,02:40,Robert Morris,Nevada,Robert Morris,Michael Parlow,"Michael Parlow, turnover out of bounds",45-83,player_event,236,Michael Parlow turnover (out of bounds),2,160.0,turnover,player,other
+6651197,2nd Half,224,02:18,Robert Morris,Nevada,Nevada,Hudson Lucas,"Hudson Lucas, turnover offensive",45-83,player_event,237,Hudson Lucas turnover (offensive foul),2,138.0,turnover,player,offensive
+6651197,2nd Half,225,01:55,Robert Morris,Nevada,Robert Morris,Michael Parlow,"Michael Parlow, turnover lostball",45-83,player_event,238,Michael Parlow turnover (lost ball),2,115.0,turnover,player,lost_ball

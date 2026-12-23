@@ -1,0 +1,3 @@
+team,total_seconds,players,expected_seconds,seconds_delta,total_minutes,validation
+Mississippi St.,12000.0,10,12000,0.0,200.0,PASS
+UCF,12008.2,12,12000,8.200000000000728,200.13666666666668,FAIL

@@ -1,0 +1,12 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653970,1st Half,23,17:00,New Hampshire,Rider,New Hampshire,Tyler Bike,"Tyler Bike, steal",4-3,player_event,25,Ty Bevins turnover (lost ball) (Tyler Bike steals),1,1020.0,steal
+6653970,1st Half,57,14:01,New Hampshire,Rider,Rider,Mark Butler,"Mark Butler, steal",10-6,player_event,60,Ryan Zan turnover (lost ball) (Mark Butler steals),1,841.0,steal
+6653970,1st Half,101,11:02,New Hampshire,Rider,Rider,Stephen Avegah Semey,"Stephen Avegah Semey, steal",10-11,player_event,107,Drew McKenna turnover (bad pass) (Stephen Avegah Semey steals),1,662.0,steal
+6653970,1st Half,125,09:38,New Hampshire,Rider,Rider,Richie Rosa,"Richie Rosa, steal",10-13,player_event,132,Drew McKenna turnover (bad pass) (Richie Rosa steals),1,578.0,steal
+6653970,2nd Half,53,15:32,New Hampshire,Rider,New Hampshire,Tyler Bike,"Tyler Bike, steal",37-33,player_event,58,Rich Brisco turnover (lost ball) (Tyler Bike steals),2,932.0,steal
+6653970,2nd Half,58,15:05,New Hampshire,Rider,Rider,Bryce Baker,"Bryce Baker, steal",39-33,player_event,64,Tyler Bike turnover (bad pass) (Bryce Baker steals),2,905.0,steal
+6653970,2nd Half,84,13:23,New Hampshire,Rider,New Hampshire,Josiah Coleman,"Josiah Coleman, steal",41-34,player_event,86,Mark Butler turnover (lost ball) (Josiah Coleman steals),2,803.0,steal
+6653970,2nd Half,99,12:23,New Hampshire,Rider,New Hampshire,Drew McKenna,"Drew McKenna, steal",41-34,player_event,100,Richie Rosa turnover (lost ball) (Drew McKenna steals),2,743.0,steal
+6653970,2nd Half,192,05:54,New Hampshire,Rider,Rider,Richie Rosa,"Richie Rosa, steal",47-43,player_event,195,Josiah Coleman turnover (bad pass) (Richie Rosa steals),2,354.0,steal
+6653970,2nd Half,235,03:08,New Hampshire,Rider,New Hampshire,Myles Blackley,"Myles Blackley, steal",55-48,player_event,236,Bryce Baker turnover (bad pass) (Myles Blackley steals),2,188.0,steal
+6653970,2nd Half,253,01:31,New Hampshire,Rider,Rider,Khalil Farmer,"Khalil Farmer, steal",59-49,player_event,256,Tyler Bike turnover (bad pass) (Khalil Farmer steals),2,91.0,steal

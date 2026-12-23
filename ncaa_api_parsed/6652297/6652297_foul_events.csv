@@ -1,0 +1,93 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652297,1st Half,12,18:32,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foul shooting",4-5,player_event,14,Isaiah Johnson-Arigu shooting foul (Abijah Franklin draws the foul),1,1112.0,foul_committed,shooting
+6652297,1st Half,13,18:32,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foulon",4-5,player_event,14,Isaiah Johnson-Arigu shooting foul (Abijah Franklin draws the foul),1,1112.0,foul_drawn,
+6652297,1st Half,19,17:53,UNI,Furman,Furman,Luka Toews,"Luka Toews, foul personal",7-6,player_event,22,Luka Toews personal foul (Ian Smikle draws the foul),1,1073.0,foul_committed,personal
+6652297,1st Half,20,17:53,UNI,Furman,UNI,Ian Smikle,"Ian Smikle, foulon",7-6,player_event,22,Luka Toews personal foul (Ian Smikle draws the foul),1,1073.0,foul_drawn,
+6652297,1st Half,27,16:53,UNI,Furman,UNI,Geon Hutchins,"Geon Hutchins, foul shooting",9-6,player_event,31,Geon Hutchins shooting foul (Marcus Kell draws the foul),1,1013.0,foul_committed,shooting
+6652297,1st Half,28,16:53,UNI,Furman,Furman,Marcus Kell,"Marcus Kell, foulon",9-6,player_event,31,Geon Hutchins shooting foul (Marcus Kell draws the foul),1,1013.0,foul_drawn,
+6652297,1st Half,52,15:22,UNI,Furman,UNI,Carson Vis,"Carson Vis, foul personal",9-11,player_event,58,Carson Vis personal foul (Tom House draws the foul),1,922.0,foul_committed,personal
+6652297,1st Half,53,15:22,UNI,Furman,Furman,Tom House,"Tom House, foulon",9-11,player_event,58,Carson Vis personal foul (Tom House draws the foul),1,922.0,foul_drawn,
+6652297,1st Half,58,14:45,UNI,Furman,Furman,Luka Toews,"Luka Toews, foul shooting",9-14,player_event,63,Luka Toews shooting foul (Greyson Uelmen draws the foul),1,885.0,foul_committed,shooting
+6652297,1st Half,59,14:45,UNI,Furman,UNI,Greyson Uelmen,"Greyson Uelmen, foulon",9-14,player_event,63,Luka Toews shooting foul (Greyson Uelmen draws the foul),1,885.0,foul_drawn,
+6652297,1st Half,75,13:49,UNI,Furman,UNI,Will Gerdes,"Will Gerdes, foul shooting",10-14,player_event,80,Will Gerdes shooting foul (Collin O'Neal draws the foul),1,829.0,foul_committed,shooting
+6652297,1st Half,76,13:49,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, foulon",10-14,player_event,80,Will Gerdes shooting foul (Collin O'Neal draws the foul),1,829.0,foul_drawn,
+6652297,1st Half,83,13:22,UNI,Furman,UNI,Ian Smikle,"Ian Smikle, foul shooting",10-16,player_event,88,Ian Smikle shooting foul (Abijah Franklin draws the foul),1,802.0,foul_committed,shooting
+6652297,1st Half,84,13:22,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foulon",10-16,player_event,88,Ian Smikle shooting foul (Abijah Franklin draws the foul),1,802.0,foul_drawn,
+6652297,1st Half,101,11:49,UNI,Furman,Furman,Cameron Elwer,"Cameron Elwer, foul personal",10-19,player_event,109,Cameron Elwer personal foul (Jules Isebaert draws the foul),1,709.0,foul_committed,personal
+6652297,1st Half,102,11:49,UNI,Furman,UNI,Jules Isebaert,"Jules Isebaert, foulon",10-19,player_event,109,Cameron Elwer personal foul (Jules Isebaert draws the foul),1,709.0,foul_drawn,
+6652297,1st Half,116,11:42,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, foul personal",10-19,player_event,123,Collin O'Neal personal foul (Ian Smikle draws the foul),1,702.0,foul_committed,personal
+6652297,1st Half,117,11:42,UNI,Furman,UNI,Ian Smikle,"Ian Smikle, foulon",10-19,player_event,123,Collin O'Neal personal foul (Ian Smikle draws the foul),1,702.0,foul_drawn,
+6652297,1st Half,151,08:18,UNI,Furman,UNI,Kyle Pock,"Kyle Pock, foul shooting",18-25,player_event,160,Kyle Pock shooting foul (Tom House draws the foul),1,498.0,foul_committed,shooting
+6652297,1st Half,152,08:18,UNI,Furman,Furman,Tom House,"Tom House, foulon",18-25,player_event,160,Kyle Pock shooting foul (Tom House draws the foul),1,498.0,foul_drawn,
+6652297,1st Half,159,07:40,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foul shooting",18-28,player_event,167,Isaiah Johnson-Arigu shooting foul (Marcus Kell draws the foul),1,460.0,foul_committed,shooting
+6652297,1st Half,160,07:40,UNI,Furman,Furman,Marcus Kell,"Marcus Kell, foulon",18-28,player_event,167,Isaiah Johnson-Arigu shooting foul (Marcus Kell draws the foul),1,460.0,foul_drawn,
+6652297,1st Half,179,06:13,UNI,Furman,Furman,Marcus Kell,"Marcus Kell, foul personal",20-32,player_event,190,Marcus Kell personal foul (Tate McCubbin draws the foul),1,373.0,foul_committed,personal
+6652297,1st Half,180,06:13,UNI,Furman,UNI,Tate McCubbin,"Tate McCubbin, foulon",20-32,player_event,190,Marcus Kell personal foul (Tate McCubbin draws the foul),1,373.0,foul_drawn,
+6652297,1st Half,185,06:03,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, foul personal",20-32,player_event,195,Collin O'Neal personal foul (Carson Vis draws the foul),1,363.0,foul_committed,personal
+6652297,1st Half,186,06:03,UNI,Furman,UNI,Carson Vis,"Carson Vis, foulon",20-32,player_event,195,Collin O'Neal personal foul (Carson Vis draws the foul),1,363.0,foul_drawn,
+6652297,1st Half,201,04:48,UNI,Furman,UNI,Levi Valdo,"Levi Valdo, foul shooting",20-32,player_event,212,Levi Valdo shooting foul (Luka Toews draws the foul),1,288.0,foul_committed,shooting
+6652297,1st Half,202,04:48,UNI,Furman,Furman,Luka Toews,"Luka Toews, foulon",20-32,player_event,212,Levi Valdo shooting foul (Luka Toews draws the foul),1,288.0,foul_drawn,
+6652297,1st Half,208,04:08,UNI,Furman,UNI,Levi Valdo,"Levi Valdo, foul shooting",22-34,player_event,219,Levi Valdo shooting foul (Charles Johnston draws the foul),1,248.0,foul_committed,shooting
+6652297,1st Half,209,04:08,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foulon",22-34,player_event,219,Levi Valdo shooting foul (Charles Johnston draws the foul),1,248.0,foul_drawn,
+6652297,1st Half,220,03:31,UNI,Furman,UNI,Will Gerdes,"Will Gerdes, foul personal",22-35,player_event,231,Will Gerdes personal foul (Charles Johnston draws the foul),1,211.0,foul_committed,personal
+6652297,1st Half,221,03:31,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foulon",22-35,player_event,231,Will Gerdes personal foul (Charles Johnston draws the foul),1,211.0,foul_drawn,
+6652297,1st Half,227,03:18,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foul shooting",24-36,player_event,237,Charles Johnston shooting foul (Carson Vis draws the foul),1,198.0,foul_committed,shooting
+6652297,1st Half,228,03:18,UNI,Furman,UNI,Carson Vis,"Carson Vis, foulon",24-36,player_event,237,Charles Johnston shooting foul (Carson Vis draws the foul),1,198.0,foul_drawn,
+6652297,1st Half,247,01:56,UNI,Furman,UNI,Tate McCubbin,"Tate McCubbin, foul personal",25-38,player_event,261,Tate McCubbin personal foul (Abijah Franklin draws the foul),1,116.0,foul_committed,personal
+6652297,1st Half,248,01:56,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foulon",25-38,player_event,261,Tate McCubbin personal foul (Abijah Franklin draws the foul),1,116.0,foul_drawn,
+6652297,2nd Half,3,19:50,UNI,Furman,Furman,Marcus Kell,"Marcus Kell, foul shooting",31-44,player_event,3,Marcus Kell shooting foul (Isaiah Johnson-Arigu draws the foul),2,1190.0,foul_committed,shooting
+6652297,2nd Half,4,19:50,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foulon",31-44,player_event,3,Marcus Kell shooting foul (Isaiah Johnson-Arigu draws the foul),2,1190.0,foul_drawn,
+6652297,2nd Half,9,19:15,UNI,Furman,Furman,Marcus Kell,"Marcus Kell, foul personal",33-47,player_event,9,Marcus Kell personal foul (Ian Smikle draws the foul),2,1155.0,foul_committed,personal
+6652297,2nd Half,10,19:15,UNI,Furman,UNI,Ian Smikle,"Ian Smikle, foulon",33-47,player_event,9,Marcus Kell personal foul (Ian Smikle draws the foul),2,1155.0,foul_drawn,
+6652297,2nd Half,16,18:44,UNI,Furman,UNI,Tate McCubbin,"Tate McCubbin, foul shooting",35-49,player_event,15,Tate McCubbin shooting foul (Abijah Franklin draws the foul),2,1124.0,foul_committed,shooting
+6652297,2nd Half,17,18:44,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foulon",35-49,player_event,15,Tate McCubbin shooting foul (Abijah Franklin draws the foul),2,1124.0,foul_drawn,
+6652297,2nd Half,33,16:20,UNI,Furman,UNI,Ian Smikle,"Ian Smikle, foul personal",42-55,player_event,33,Ian Smikle personal foul (Charles Johnston draws the foul),2,980.0,foul_committed,personal
+6652297,2nd Half,34,16:20,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foulon",42-55,player_event,33,Ian Smikle personal foul (Charles Johnston draws the foul),2,980.0,foul_drawn,
+6652297,2nd Half,54,14:59,UNI,Furman,Furman,Davis Molnar,"Davis Molnar, foul shooting",42-58,player_event,56,Davis Molnar shooting foul (Will Gerdes draws the foul),2,899.0,foul_committed,shooting
+6652297,2nd Half,55,14:59,UNI,Furman,UNI,Will Gerdes,"Will Gerdes, foulon",42-58,player_event,56,Davis Molnar shooting foul (Will Gerdes draws the foul),2,899.0,foul_drawn,
+6652297,2nd Half,59,14:39,UNI,Furman,UNI,Greyson Uelmen,"Greyson Uelmen, foul shooting",44-58,player_event,60,Greyson Uelmen shooting foul (Luka Toews draws the foul),2,879.0,foul_committed,shooting
+6652297,2nd Half,60,14:39,UNI,Furman,Furman,Luka Toews,"Luka Toews, foulon",44-58,player_event,60,Greyson Uelmen shooting foul (Luka Toews draws the foul),2,879.0,foul_drawn,
+6652297,2nd Half,67,14:23,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, foul shooting",44-60,player_event,68,Collin O'Neal shooting foul (Will Gerdes draws the foul),2,863.0,foul_committed,shooting
+6652297,2nd Half,68,14:23,UNI,Furman,UNI,Will Gerdes,"Will Gerdes, foulon",44-60,player_event,68,Collin O'Neal shooting foul (Will Gerdes draws the foul),2,863.0,foul_drawn,
+6652297,2nd Half,83,13:19,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foul personal",47-60,player_event,86,Charles Johnston personal foul (Redek Born draws the foul),2,799.0,foul_committed,personal
+6652297,2nd Half,84,13:19,UNI,Furman,UNI,Redek Born,"Redek Born, foulon",47-60,player_event,86,Charles Johnston personal foul (Redek Born draws the foul),2,799.0,foul_drawn,
+6652297,2nd Half,95,12:44,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, foul personal",47-63,player_event,99,Collin O'Neal personal foul (Ian Smikle draws the foul),2,764.0,foul_committed,personal
+6652297,2nd Half,96,12:44,UNI,Furman,UNI,Ian Smikle,"Ian Smikle, foulon",47-63,player_event,99,Collin O'Neal personal foul (Ian Smikle draws the foul),2,764.0,foul_drawn,
+6652297,2nd Half,126,10:29,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foul shooting",55-71,player_event,132,Charles Johnston shooting foul (Isaiah Johnson-Arigu draws the foul),2,629.0,foul_committed,shooting
+6652297,2nd Half,127,10:29,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foulon",55-71,player_event,132,Charles Johnston shooting foul (Isaiah Johnson-Arigu draws the foul),2,629.0,foul_drawn,
+6652297,2nd Half,148,08:51,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foul shooting",60-75,player_event,154,Abijah Franklin shooting foul (Redek Born draws the foul),2,531.0,foul_committed,shooting
+6652297,2nd Half,149,08:51,UNI,Furman,UNI,Redek Born,"Redek Born, foulon",60-75,player_event,154,Abijah Franklin shooting foul (Redek Born draws the foul),2,531.0,foul_drawn,
+6652297,2nd Half,156,08:21,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foul shooting",61-75,player_event,162,Charles Johnston shooting foul (Isaiah Johnson-Arigu draws the foul),2,501.0,foul_committed,shooting
+6652297,2nd Half,157,08:21,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foulon",61-75,player_event,162,Charles Johnston shooting foul (Isaiah Johnson-Arigu draws the foul),2,501.0,foul_drawn,
+6652297,2nd Half,164,07:39,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foul shooting",63-78,player_event,170,Isaiah Johnson-Arigu shooting foul (Abijah Franklin draws the foul),2,459.0,foul_committed,shooting
+6652297,2nd Half,165,07:39,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foulon",63-78,player_event,170,Isaiah Johnson-Arigu shooting foul (Abijah Franklin draws the foul),2,459.0,foul_drawn,
+6652297,2nd Half,183,06:48,UNI,Furman,UNI,Levi Valdo,"Levi Valdo, foul personal",63-79,player_event,193,Levi Valdo personal foul (Abijah Franklin draws the foul),2,408.0,foul_committed,personal
+6652297,2nd Half,184,06:48,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foulon",63-79,player_event,193,Levi Valdo personal foul (Abijah Franklin draws the foul),2,408.0,foul_drawn,
+6652297,2nd Half,187,06:34,UNI,Furman,UNI,Levi Valdo,"Levi Valdo, foul shooting",63-79,player_event,196,Levi Valdo shooting foul (Luka Toews draws the foul),2,394.0,foul_committed,shooting
+6652297,2nd Half,188,06:34,UNI,Furman,Furman,Luka Toews,"Luka Toews, foulon",63-79,player_event,196,Levi Valdo shooting foul (Luka Toews draws the foul),2,394.0,foul_drawn,
+6652297,2nd Half,190,06:21,UNI,Furman,Furman,Luka Toews,"Luka Toews, foul shooting",65-81,player_event,198,Luka Toews shooting foul (Greyson Uelmen draws the foul),2,381.0,foul_committed,shooting
+6652297,2nd Half,191,06:21,UNI,Furman,UNI,Greyson Uelmen,"Greyson Uelmen, foulon",65-81,player_event,198,Luka Toews shooting foul (Greyson Uelmen draws the foul),2,381.0,foul_drawn,
+6652297,2nd Half,194,06:09,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foul personal",65-81,player_event,201,Isaiah Johnson-Arigu personal foul (Davis Molnar draws the foul),2,369.0,foul_committed,personal
+6652297,2nd Half,195,06:09,UNI,Furman,Furman,Davis Molnar,"Davis Molnar, foulon",65-81,player_event,201,Isaiah Johnson-Arigu personal foul (Davis Molnar draws the foul),2,369.0,foul_drawn,
+6652297,2nd Half,199,05:48,UNI,Furman,UNI,Greyson Uelmen,"Greyson Uelmen, foul shooting",67-82,player_event,205,Greyson Uelmen shooting foul (Abijah Franklin draws the foul),2,348.0,foul_committed,shooting
+6652297,2nd Half,200,05:48,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foulon",67-82,player_event,205,Greyson Uelmen shooting foul (Abijah Franklin draws the foul),2,348.0,foul_drawn,
+6652297,2nd Half,211,05:14,UNI,Furman,UNI,Carson Vis,"Carson Vis, foul personal",70-84,player_event,216,Carson Vis personal foul (Charles Johnston draws the foul),2,314.0,foul_committed,personal
+6652297,2nd Half,212,05:14,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foulon",70-84,player_event,216,Carson Vis personal foul (Charles Johnston draws the foul),2,314.0,foul_drawn,
+6652297,2nd Half,223,04:08,UNI,Furman,UNI,Tate McCubbin,"Tate McCubbin, foul shooting",72-89,player_event,228,Tate McCubbin shooting foul (Tom House draws the foul),2,248.0,foul_committed,shooting
+6652297,2nd Half,224,04:08,UNI,Furman,Furman,Tom House,"Tom House, foulon",72-89,player_event,228,Tate McCubbin shooting foul (Tom House draws the foul),2,248.0,foul_drawn,
+6652297,2nd Half,228,03:51,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, foul shooting",74-90,player_event,232,Charles Johnston shooting foul (Carson Vis draws the foul),2,231.0,foul_committed,shooting
+6652297,2nd Half,229,03:51,UNI,Furman,UNI,Carson Vis,"Carson Vis, foulon",74-90,player_event,232,Charles Johnston shooting foul (Carson Vis draws the foul),2,231.0,foul_drawn,
+6652297,2nd Half,236,03:10,UNI,Furman,Furman,Davis Molnar,"Davis Molnar, foul shooting",75-90,player_event,239,Davis Molnar shooting foul (Isaiah Johnson-Arigu draws the foul),2,190.0,foul_committed,shooting
+6652297,2nd Half,237,03:10,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foulon",75-90,player_event,239,Davis Molnar shooting foul (Isaiah Johnson-Arigu draws the foul),2,190.0,foul_drawn,
+6652297,2nd Half,244,02:15,UNI,Furman,UNI,Carson Vis,"Carson Vis, foul shooting",79-90,player_event,246,Carson Vis shooting foul (Abijah Franklin draws the foul),2,135.0,foul_committed,shooting
+6652297,2nd Half,245,02:15,UNI,Furman,Furman,Abijah Franklin,"Abijah Franklin, foulon",79-90,player_event,246,Carson Vis shooting foul (Abijah Franklin draws the foul),2,135.0,foul_drawn,
+6652297,2nd Half,255,01:36,UNI,Furman,UNI,Tate McCubbin,"Tate McCubbin, foul shooting",79-93,player_event,257,Tate McCubbin shooting foul (Tom House draws the foul),2,96.0,foul_committed,shooting
+6652297,2nd Half,256,01:36,UNI,Furman,Furman,Tom House,"Tom House, foulon",79-93,player_event,257,Tate McCubbin shooting foul (Tom House draws the foul),2,96.0,foul_drawn,
+6652297,2nd Half,257,01:29,UNI,Furman,Furman,Jordan Butler,"Jordan Butler, foul personal",79-94,player_event,258,Jordan Butler personal foul (Greyson Uelmen draws the foul),2,89.0,foul_committed,personal
+6652297,2nd Half,258,01:29,UNI,Furman,UNI,Greyson Uelmen,"Greyson Uelmen, foulon",79-94,player_event,258,Jordan Butler personal foul (Greyson Uelmen draws the foul),2,89.0,foul_drawn,
+6652297,2nd Half,264,01:22,UNI,Furman,UNI,Greyson Uelmen,"Greyson Uelmen, foul personal",81-94,player_event,264,Greyson Uelmen personal foul (Collin O'Neal draws the foul),2,82.0,foul_committed,personal
+6652297,2nd Half,265,01:22,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, foulon",81-94,player_event,264,Greyson Uelmen personal foul (Collin O'Neal draws the foul),2,82.0,foul_drawn,
+6652297,2nd Half,273,01:07,UNI,Furman,UNI,Carson Vis,"Carson Vis, foul personal",83-96,player_event,272,Carson Vis personal foul (Luka Toews draws the foul),2,67.0,foul_committed,personal
+6652297,2nd Half,274,01:07,UNI,Furman,Furman,Luka Toews,"Luka Toews, foulon",83-96,player_event,272,Carson Vis personal foul (Luka Toews draws the foul),2,67.0,foul_drawn,
+6652297,2nd Half,281,00:49,UNI,Furman,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, foul shooting",83-97,player_event,280,Isaiah Johnson-Arigu shooting foul (Collin O'Neal draws the foul),2,49.0,foul_committed,shooting
+6652297,2nd Half,282,00:49,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, foulon",83-97,player_event,280,Isaiah Johnson-Arigu shooting foul (Collin O'Neal draws the foul),2,49.0,foul_drawn,

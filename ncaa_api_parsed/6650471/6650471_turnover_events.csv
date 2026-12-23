@@ -1,0 +1,39 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650471,1st Half,8,18:47,Southern Ind.,Belmont,Southern Ind.,Kaden Brown,"Kaden Brown, turnover lostball",0-3,player_event,10,Kaden Brown turnover (lost ball),1,1127.0,turnover,player,lost_ball
+6650471,1st Half,26,16:54,Southern Ind.,Belmont,Belmont,Jabez Jenkins,"Jabez Jenkins, turnover lostball",1-7,player_event,31,Jabez Jenkins turnover (lost ball),1,1014.0,turnover,player,lost_ball
+6650471,1st Half,51,14:50,Southern Ind.,Belmont,Belmont,Jabez Jenkins,"Jabez Jenkins, turnover offensive",1-7,player_event,62,Jabez Jenkins turnover (offensive foul),1,890.0,turnover,player,offensive
+6650471,1st Half,70,13:51,Southern Ind.,Belmont,Southern Ind.,Donovan Hunter,"Donovan Hunter, turnover badpass",1-7,player_event,83,Donovan Hunter turnover (bad pass),1,831.0,turnover,player,bad_pass
+6650471,1st Half,93,12:25,Southern Ind.,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, turnover badpass",1-9,player_event,111,Aleksa Ristic turnover (bad pass),1,745.0,turnover,player,bad_pass
+6650471,1st Half,100,11:12,Southern Ind.,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, turnover traveling",5-9,player_event,119,Vincent Neugebauer turnover (traveling),1,672.0,turnover,player,travel
+6650471,1st Half,107,11:00,Southern Ind.,Belmont,Southern Ind.,LA Hayes,"LA Hayes, turnover badpass",5-9,player_event,126,LA Hayes turnover (bad pass),1,660.0,turnover,player,bad_pass
+6650471,1st Half,144,07:50,Southern Ind.,Belmont,Belmont,Kayden Fish,"Kayden Fish, turnover badpass",7-13,player_event,166,Kayden Fish turnover (bad pass),1,470.0,turnover,player,bad_pass
+6650471,1st Half,165,06:58,Southern Ind.,Belmont,Belmont,Isaiah West,"Isaiah West, turnover badpass",7-15,player_event,188,Isaiah West turnover (bad pass),1,418.0,turnover,player,bad_pass
+6650471,1st Half,178,06:30,Southern Ind.,Belmont,Belmont,Isaiah West,"Isaiah West, turnover traveling",9-15,player_event,198,Isaiah West turnover (traveling),1,390.0,turnover,player,travel
+6650471,1st Half,179,06:11,Southern Ind.,Belmont,Southern Ind.,Afan Trnka,"Afan Trnka, turnover badpass",9-15,player_event,199,Afan Trnka turnover (bad pass),1,371.0,turnover,player,bad_pass
+6650471,1st Half,188,06:00,Southern Ind.,Belmont,Southern Ind.,Maksym Hryshchuk,"Maksym Hryshchuk, turnover out of bounds",9-16,player_event,207,Maksym Hryshchuk turnover (out of bounds),1,360.0,turnover,player,other
+6650471,1st Half,191,05:38,Southern Ind.,Belmont,Southern Ind.,Kaden Brown,"Kaden Brown, turnover lostball",9-19,player_event,210,Kaden Brown turnover (lost ball),1,338.0,turnover,player,lost_ball
+6650471,1st Half,194,05:05,Southern Ind.,Belmont,Southern Ind.,Kaden Brown,"Kaden Brown, turnover badpass",9-21,player_event,213,Kaden Brown turnover (bad pass),1,305.0,turnover,player,bad_pass
+6650471,1st Half,198,04:51,Southern Ind.,Belmont,Southern Ind.,Kaden Brown,"Kaden Brown, turnover out of bounds",9-21,player_event,217,Kaden Brown turnover (out of bounds),1,291.0,turnover,player,other
+6650471,1st Half,205,04:30,Southern Ind.,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, turnover offensive",9-21,player_event,225,Vincent Neugebauer turnover (offensive foul),1,270.0,turnover,player,offensive
+6650471,1st Half,208,03:56,Southern Ind.,Belmont,Southern Ind.,Kaden Brown,"Kaden Brown, turnover lostball",9-21,player_event,229,Kaden Brown turnover (lost ball),1,236.0,turnover,player,lost_ball
+6650471,1st Half,234,01:05,Southern Ind.,Belmont,Belmont,Eoin Dillon,"Eoin Dillon, turnover lostball",14-27,player_event,257,Eoin Dillon turnover (lost ball),1,65.0,turnover,player,lost_ball
+6650471,1st Half,244,00:31,Southern Ind.,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, turnover lostball",14-27,player_event,268,Vincent Neugebauer turnover (lost ball),1,31.0,turnover,player,lost_ball
+6650471,1st Half,246,00:05,Southern Ind.,Belmont,Southern Ind.,Kaden Brown,"Kaden Brown, turnover traveling",14-27,player_event,270,Kaden Brown turnover (traveling),1,5.0,turnover,player,travel
+6650471,2nd Half,21,18:32,Southern Ind.,Belmont,Belmont,Eoin Dillon,"Eoin Dillon, turnover lostball",14-32,player_event,20,Eoin Dillon turnover (lost ball),2,1112.0,turnover,player,lost_ball
+6650471,2nd Half,31,17:02,Southern Ind.,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, turnover lostball",19-34,player_event,32,Vincent Neugebauer turnover (lost ball),2,1022.0,turnover,player,lost_ball
+6650471,2nd Half,40,16:41,Southern Ind.,Belmont,Belmont,Kayden Fish,"Kayden Fish, turnover lostball",22-34,player_event,41,Kayden Fish turnover (lost ball),2,1001.0,turnover,player,lost_ball
+6650471,2nd Half,65,15:02,Southern Ind.,Belmont,Southern Ind.,Johann Pautsch,"Johann Pautsch, turnover lostball",26-38,player_event,65,Johann Pautsch turnover (lost ball),2,902.0,turnover,player,lost_ball
+6650471,2nd Half,73,14:10,Southern Ind.,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, turnover badpass",29-41,player_event,74,Aleksa Ristic turnover (bad pass),2,850.0,turnover,player,bad_pass
+6650471,2nd Half,93,13:23,Southern Ind.,Belmont,Belmont,Isaiah West,"Isaiah West, turnover out of bounds",31-42,player_event,92,Isaiah West turnover (out of bounds),2,803.0,turnover,player,other
+6650471,2nd Half,94,13:08,Southern Ind.,Belmont,Southern Ind.,Yesan Warren,"Yesan Warren, turnover lostball",31-42,player_event,93,Yesan Warren turnover (lost ball),2,788.0,turnover,player,lost_ball
+6650471,2nd Half,103,12:41,Southern Ind.,Belmont,Southern Ind.,Kaden Brown,"Kaden Brown, turnover badpass",31-44,player_event,101,Kaden Brown turnover (bad pass),2,761.0,turnover,player,bad_pass
+6650471,2nd Half,114,11:48,Southern Ind.,Belmont,Belmont,Jack Smiley,"Jack Smiley, turnover badpass",31-46,player_event,114,Jack Smiley turnover (bad pass),2,708.0,turnover,player,bad_pass
+6650471,2nd Half,147,09:43,Southern Ind.,Belmont,Southern Ind.,Didier Maleng,"Didier Maleng, turnover lostball",39-52,player_event,145,Didier Maleng turnover (lost ball),2,583.0,turnover,player,lost_ball
+6650471,2nd Half,166,08:31,Southern Ind.,Belmont,Southern Ind.,Screaming Eagles,"Screaming Eagles, turnover shot clock violation",41-55,player_event,161,Screaming Eagles turnover (shot clock violation),2,511.0,turnover,player,other
+6650471,2nd Half,174,07:31,Southern Ind.,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, turnover lostball",43-57,player_event,170,Aleksa Ristic turnover (lost ball),2,451.0,turnover,player,lost_ball
+6650471,2nd Half,176,07:24,Southern Ind.,Belmont,Southern Ind.,Ari Gooch,"Ari Gooch, turnover badpass",43-57,player_event,172,Ari Gooch turnover (bad pass),2,444.0,turnover,player,bad_pass
+6650471,2nd Half,192,06:59,Southern Ind.,Belmont,Belmont,Kayden Fish,"Kayden Fish, turnover lostball",43-59,player_event,187,Kayden Fish turnover (lost ball),2,419.0,turnover,player,lost_ball
+6650471,2nd Half,194,06:53,Southern Ind.,Belmont,Southern Ind.,Josiah Dunham,"Josiah Dunham, turnover lostball",43-59,player_event,189,Josiah Dunham turnover (lost ball),2,413.0,turnover,player,lost_ball
+6650471,2nd Half,213,05:14,Southern Ind.,Belmont,Southern Ind.,Josiah Dunham,"Josiah Dunham, turnover badpass",46-59,player_event,211,Josiah Dunham turnover (bad pass),2,314.0,turnover,player,bad_pass
+6650471,2nd Half,229,04:02,Southern Ind.,Belmont,Belmont,Vincent Neugebauer,"Vincent Neugebauer, turnover offensive",48-64,player_event,229,Vincent Neugebauer turnover (offensive foul),2,242.0,turnover,player,offensive
+6650471,2nd Half,250,01:20,Southern Ind.,Belmont,Southern Ind.,Afan Trnka,"Afan Trnka, turnover badpass",53-72,player_event,248,Afan Trnka turnover (bad pass),2,80.0,turnover,player,bad_pass

@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654917,1st Half,7,19:00,UIW,UTEP,UIW,Brandon McCreesh,"Brandon McCreesh, turnover lostball",0-2,player_event,6,Brandon McCreesh turnover (lost ball),1,1140.0,turnover,player,lost_ball
+6654917,1st Half,8,18:55,UIW,UTEP,UTEP,Reese Miller,"Reese Miller, turnover badpass",0-2,player_event,7,Reese Miller turnover (bad pass),1,1135.0,turnover,player,bad_pass
+6654917,1st Half,30,16:40,UIW,UTEP,UIW,Godswill Erheriene,"Godswill Erheriene, turnover badpass",2-7,player_event,30,Godswill Erheriene turnover (bad pass),1,1000.0,turnover,player,bad_pass
+6654917,1st Half,76,13:26,UIW,UTEP,UTEP,Donovan Criss,"Donovan Criss, turnover traveling",3-13,player_event,78,Donovan Criss turnover (traveling),1,806.0,turnover,player,travel
+6654917,1st Half,93,11:56,UIW,UTEP,UTEP,Reese Miller,"Reese Miller, turnover badpass",8-16,player_event,94,Reese Miller turnover (bad pass),1,716.0,turnover,player,bad_pass
+6654917,1st Half,100,11:12,UIW,UTEP,UIW,DJ Cason,"DJ Cason, turnover lostball",8-19,player_event,101,DJ Cason turnover (lost ball),1,672.0,turnover,player,lost_ball
+6654917,1st Half,125,09:39,UIW,UTEP,UIW,Brandon McCreesh,"Brandon McCreesh, turnover badpass",8-23,player_event,126,Brandon McCreesh turnover (bad pass),1,579.0,turnover,player,bad_pass
+6654917,1st Half,143,08:28,UIW,UTEP,UIW,Max Garcia-Plata,"Max Garcia-Plata, turnover lostball",11-26,player_event,144,Max Garcia-Plata turnover (lost ball),1,508.0,turnover,player,lost_ball
+6654917,1st Half,242,00:47,UIW,UTEP,UTEP,Leif Moeller,"Leif Moeller, turnover badpass",27-43,player_event,243,Leif Moeller turnover (bad pass),1,47.0,turnover,player,bad_pass
+6654917,2nd Half,18,18:29,UIW,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, turnover offensive",30-49,player_event,15,Augusto Cassia turnover (offensive foul),2,1109.0,turnover,player,offensive
+6654917,2nd Half,19,18:17,UIW,UTEP,UIW,Godswill Erheriene,"Godswill Erheriene, turnover badpass",30-49,player_event,16,Godswill Erheriene turnover (bad pass),2,1097.0,turnover,player,bad_pass
+6654917,2nd Half,37,16:09,UIW,UTEP,UIW,Jayden Thomas,"Jayden Thomas, turnover badpass",35-53,player_event,36,Jayden Thomas turnover (bad pass),2,969.0,turnover,player,bad_pass
+6654917,2nd Half,44,15:44,UIW,UTEP,UTEP,Reese Miller,"Reese Miller, turnover lostball",37-55,player_event,43,Reese Miller turnover (lost ball),2,944.0,turnover,player,lost_ball
+6654917,2nd Half,66,14:39,UIW,UTEP,UTEP,Donovan Criss,"Donovan Criss, turnover badpass",43-58,player_event,63,Donovan Criss turnover (bad pass),2,879.0,turnover,player,bad_pass
+6654917,2nd Half,102,12:25,UIW,UTEP,UIW,Brandon McCreesh,"Brandon McCreesh, turnover out of bounds",48-60,player_event,100,Brandon McCreesh turnover (out of bounds),2,745.0,turnover,player,other
+6654917,2nd Half,105,12:21,UIW,UTEP,UTEP,Kaleb Jackson,"Kaleb Jackson, turnover lostball",48-60,player_event,103,Kaleb Jackson turnover (lost ball),2,741.0,turnover,player,lost_ball
+6654917,2nd Half,106,12:12,UIW,UTEP,UIW,Max Garcia-Plata,"Max Garcia-Plata, turnover traveling",48-60,player_event,104,Max Garcia-Plata turnover (traveling),2,732.0,turnover,player,travel
+6654917,2nd Half,107,11:44,UIW,UTEP,UTEP,Kaleb Jackson,"Kaleb Jackson, turnover badpass",48-60,player_event,105,Kaleb Jackson turnover (bad pass),2,704.0,turnover,player,bad_pass
+6654917,2nd Half,121,11:31,UIW,UTEP,UIW,Godswill Erheriene,"Godswill Erheriene, turnover lostball",48-60,player_event,119,Godswill Erheriene turnover (lost ball),2,691.0,turnover,player,lost_ball
+6654917,2nd Half,140,08:47,UIW,UTEP,UIW,Darrae Goodwin,"Darrae Goodwin, turnover lostball",53-67,player_event,138,Darrae Goodwin turnover (lost ball),2,527.0,turnover,player,lost_ball
+6654917,2nd Half,155,07:02,UIW,UTEP,UIW,Jayden Thomas,"Jayden Thomas, turnover badpass",55-71,player_event,154,Jayden Thomas turnover (bad pass),2,422.0,turnover,player,bad_pass
+6654917,2nd Half,200,03:52,UIW,UTEP,UIW,Krisnan-Cole Ioane,"Krisnan-Cole Ioane, turnover lostball",59-76,player_event,198,Krisnan-Cole Ioane turnover (lost ball),2,232.0,turnover,player,lost_ball
+6654917,2nd Half,210,02:23,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, turnover lostball",59-76,player_event,212,Ismail Habib turnover (lost ball),2,143.0,turnover,player,lost_ball
+6654917,2nd Half,219,01:30,UIW,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, turnover lostball",59-76,player_event,222,Youssouf Traore turnover (lost ball),2,90.0,turnover,player,lost_ball
+6654917,2nd Half,227,00:36,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, turnover lostball",59-77,player_event,230,Ismail Habib turnover (lost ball),2,36.0,turnover,player,lost_ball

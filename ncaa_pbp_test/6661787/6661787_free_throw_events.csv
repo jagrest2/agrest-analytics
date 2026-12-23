@@ -1,0 +1,36 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6661787,1st Half,19,18:25:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, freethrow 1of1   missed",3-2,player_event,1,1105.0,free_throw,1,1,missed,False,False,False
+6661787,1st Half,69,13:20:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, freethrow 2of2   made",11-9,player_event,1,800.0,free_throw,2,2,made,False,False,False
+6661787,1st Half,71,13:20:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, freethrow 1of2   made",10-9,player_event,1,800.0,free_throw,1,2,made,False,False,False
+6661787,1st Half,109,10:17:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, freethrow 2of2 2ndchance;  made",13-14,player_event,1,617.0,free_throw,2,2,made,False,True,False
+6661787,1st Half,110,10:17:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, freethrow 1of2 2ndchance;  made",12-14,player_event,1,617.0,free_throw,1,2,made,False,True,False
+6661787,1st Half,122,09:50:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, freethrow 1of2 2ndchance;  made",13-15,player_event,1,590.0,free_throw,1,2,made,False,True,False
+6661787,1st Half,124,09:50:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, freethrow 2of2 2ndchance;  made",13-16,player_event,1,590.0,free_throw,2,2,made,False,True,False
+6661787,1st Half,140,08:48:00,Reinhardt,Mercer,Reinhardt,Joseph Raines,"Joseph Raines, freethrow 1of2   made",14-16,player_event,1,528.0,free_throw,1,2,made,False,False,False
+6661787,1st Half,145,08:48:00,Reinhardt,Mercer,Reinhardt,Joseph Raines,"Joseph Raines, freethrow 2of2   made",15-16,player_event,1,528.0,free_throw,2,2,made,False,False,False
+6661787,1st Half,150,08:28:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 1of2 fastbreak;fromturnover;  made",15-17,player_event,1,508.0,free_throw,1,2,made,True,False,True
+6661787,1st Half,152,08:28:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 2of2 fastbreak;fromturnover;  made",15-18,player_event,1,508.0,free_throw,2,2,made,True,False,True
+6661787,1st Half,156,08:19:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 1of2   made",15-19,player_event,1,499.0,free_throw,1,2,made,False,False,False
+6661787,1st Half,159,08:19:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 2of2   made",15-20,player_event,1,499.0,free_throw,2,2,made,False,False,False
+6661787,1st Half,167,07:33:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 1of2   missed",17-20,player_event,1,453.0,free_throw,1,2,missed,False,False,False
+6661787,1st Half,168,07:33:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 2of2   made",17-21,player_event,1,453.0,free_throw,2,2,made,False,False,False
+6661787,1st Half,173,07:07:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 2of2   made",17-23,player_event,1,427.0,free_throw,2,2,made,False,False,False
+6661787,1st Half,175,07:07:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 1of2   made",17-22,player_event,1,427.0,free_throw,1,2,made,False,False,False
+6661787,1st Half,200,05:10:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, freethrow 1of2 2ndchance;  made",17-26,player_event,1,310.0,free_throw,1,2,made,False,True,False
+6661787,1st Half,202,05:10:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, freethrow 2of2 2ndchance;  made",17-27,player_event,1,310.0,free_throw,2,2,made,False,True,False
+6661787,1st Half,213,04:30:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, freethrow 1of1   made",17-30,player_event,1,270.0,free_throw,1,1,made,False,False,False
+6661787,1st Half,263,00:33:60,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, freethrow 2of2 fastbreak;  made",21-37,player_event,1,33.6,free_throw,2,2,made,True,False,False
+6661787,1st Half,265,00:33:60,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, freethrow 1of2 fastbreak;  missed",21-36,player_event,1,33.6,free_throw,1,2,missed,True,False,False
+6661787,2nd Half,60,14:57:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 1of2 fastbreak;  missed",29-48,player_event,2,897.0,free_throw,1,2,missed,True,False,False
+6661787,2nd Half,61,14:57:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, freethrow 2of2 fastbreak;  made",29-49,player_event,2,897.0,free_throw,2,2,made,True,False,False
+6661787,2nd Half,108,11:38:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, freethrow 2of2   made",35-59,player_event,2,698.0,free_throw,2,2,made,False,False,False
+6661787,2nd Half,109,11:38:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, freethrow 1of2   made",34-59,player_event,2,698.0,free_throw,1,2,made,False,False,False
+6661787,2nd Half,192,04:24:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, freethrow 2of2 2ndchance;  made",46-80,player_event,2,264.0,free_throw,2,2,made,False,True,False
+6661787,2nd Half,193,04:24:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, freethrow 1of2 2ndchance;  missed",46-79,player_event,2,264.0,free_throw,1,2,missed,False,True,False
+6661787,2nd Half,225,02:33:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, freethrow 1of1 fastbreak;  made",51-83,player_event,2,153.0,free_throw,1,1,made,True,False,False
+6661787,2nd Half,236,01:42:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, freethrow 1of1 fromturnover;  made",51-88,player_event,2,102.0,free_throw,1,1,made,False,False,True
+6661787,2nd Half,245,01:19:00,Reinhardt,Mercer,Reinhardt,Blake Seitz,"Blake Seitz, freethrow 1of2   missed",51-88,player_event,2,79.0,free_throw,1,2,missed,False,False,False
+6661787,2nd Half,252,01:19:00,Reinhardt,Mercer,Reinhardt,Blake Seitz,"Blake Seitz, freethrow 2of2   missed",51-88,player_event,2,79.0,free_throw,2,2,missed,False,False,False
+6661787,2nd Half,259,00:38:00,Reinhardt,Mercer,Mercer,Harrison Lyttle,"Harrison Lyttle, freethrow 1of1   missed",51-88,player_event,2,38.0,free_throw,1,1,missed,False,False,False
+6661787,2nd Half,268,00:08:50,Reinhardt,Mercer,Reinhardt,Nikos Koveos,"Nikos Koveos, freethrow 1of2   made",52-90,player_event,2,8.5,free_throw,1,2,made,False,False,False
+6661787,2nd Half,269,00:08:50,Reinhardt,Mercer,Reinhardt,Nikos Koveos,"Nikos Koveos, freethrow 2of2   made",53-90,player_event,2,8.5,free_throw,2,2,made,False,False,False

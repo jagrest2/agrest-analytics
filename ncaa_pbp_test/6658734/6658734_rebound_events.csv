@@ -1,0 +1,62 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6658734,1st Half,10,18:50:00,Bellarmine,Vanderbilt,Bellarmine,Jacob Wassler,"Jacob Wassler, rebound defensive",0-3,player_event,1,1130.0,rebound,defensive,player,False
+6658734,1st Half,12,18:25:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound defensive",0-3,player_event,1,1105.0,rebound,defensive,player,False
+6658734,1st Half,14,18:12:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, rebound defensive",0-3,player_event,1,1092.0,rebound,defensive,player,False
+6658734,1st Half,18,17:47:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, rebound defensive",0-3,player_event,1,1067.0,rebound,defensive,player,False
+6658734,1st Half,26,17:09:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, rebound offensive",0-5,player_event,1,1029.0,rebound,offensive,player,False
+6658734,1st Half,40,16:20:00,Bellarmine,Vanderbilt,Vanderbilt,Eric Sheffield,"Eric Sheffield, rebound offensive",5-6,player_event,1,980.0,rebound,offensive,player,False
+6658734,1st Half,44,15:41:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, rebound offensive",5-8,player_event,1,941.0,rebound,offensive,player,False
+6658734,1st Half,46,15:35:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, rebound offensive",5-8,player_event,1,935.0,rebound,offensive,player,False
+6658734,1st Half,48,15:26:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, rebound defensive",5-8,player_event,1,926.0,rebound,defensive,player,False
+6658734,1st Half,50,15:18:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, rebound defensive",5-8,player_event,1,918.0,rebound,defensive,player,False
+6658734,1st Half,74,14:19:00,Bellarmine,Vanderbilt,Bellarmine,DeMarcus Surratt,"DeMarcus Surratt, rebound defensive",7-12,player_event,1,859.0,rebound,defensive,player,False
+6658734,1st Half,76,13:52:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, rebound defensive",7-12,player_event,1,832.0,rebound,defensive,player,False
+6658734,1st Half,78,13:41:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, rebound defensive",7-12,player_event,1,821.0,rebound,defensive,player,False
+6658734,1st Half,82,13:00:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, rebound defensive",9-12,player_event,1,780.0,rebound,defensive,player,False
+6658734,1st Half,124,09:47:00,Bellarmine,Vanderbilt,Vanderbilt,Team,"Team, rebound offensivedeadball",14-17,player_event,1,587.0,rebound,offensive,team,True
+6658734,1st Half,126,09:24:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound defensive",14-18,player_event,1,564.0,rebound,defensive,player,False
+6658734,1st Half,129,09:15:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound offensive",14-18,player_event,1,555.0,rebound,offensive,player,False
+6658734,1st Half,139,08:55:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound defensive",14-21,player_event,1,535.0,rebound,defensive,player,False
+6658734,1st Half,145,08:45:00,Bellarmine,Vanderbilt,Bellarmine,Kenyon Goodin,"Kenyon Goodin, rebound defensive",14-21,player_event,1,525.0,rebound,defensive,player,False
+6658734,1st Half,147,08:18:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, rebound defensive",14-21,player_event,1,498.0,rebound,defensive,player,False
+6658734,1st Half,177,06:19:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, rebound defensive",16-29,player_event,1,379.0,rebound,defensive,player,False
+6658734,1st Half,179,06:09:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, rebound offensive",16-29,player_event,1,369.0,rebound,offensive,player,False
+6658734,1st Half,182,06:01:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, rebound offensive",16-29,player_event,1,361.0,rebound,offensive,player,False
+6658734,1st Half,184,05:29:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, rebound defensive",16-31,player_event,1,329.0,rebound,defensive,player,False
+6658734,1st Half,188,05:03:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, rebound defensive",16-31,player_event,1,303.0,rebound,defensive,player,False
+6658734,1st Half,196,04:27:00,Bellarmine,Vanderbilt,Bellarmine,Team,"Team, rebound offensive team;",16-33,player_event,1,267.0,rebound,offensive,team,False
+6658734,1st Half,203,04:15:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, rebound defensive",16-33,player_event,1,255.0,rebound,defensive,player,False
+6658734,1st Half,213,03:28:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, rebound defensive",17-35,player_event,1,208.0,rebound,defensive,player,False
+6658734,1st Half,220,02:18:00,Bellarmine,Vanderbilt,Vanderbilt,Berke Buyuktuncel,"Berke Buyuktuncel, rebound offensive",17-38,player_event,1,138.0,rebound,offensive,player,False
+6658734,1st Half,225,01:41:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, rebound defensive",17-40,player_event,1,101.0,rebound,defensive,player,False
+6658734,1st Half,230,01:23:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, rebound defensive",17-40,player_event,1,83.0,rebound,defensive,player,False
+6658734,1st Half,233,01:22:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, rebound defensive",17-40,player_event,1,82.0,rebound,defensive,player,False
+6658734,1st Half,241,01:19:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, rebound defensive",17-40,player_event,1,79.0,rebound,defensive,player,False
+6658734,1st Half,250,00:39:10,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, rebound offensive",17-42,player_event,1,39.1,rebound,offensive,player,False
+6658734,1st Half,255,00:34:80,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound defensive",17-42,player_event,1,34.8,rebound,defensive,player,False
+6658734,1st Half,263,00:01:60,Bellarmine,Vanderbilt,Vanderbilt,Team,"Team, rebound defensivedeadball",17-44,player_event,1,1.6,rebound,defensive,team,True
+6658734,2nd Half,11,19:48:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound offensive",17-44,player_event,2,1188.0,rebound,offensive,player,False
+6658734,2nd Half,13,19:47:00,Bellarmine,Vanderbilt,Vanderbilt,Berke Buyuktuncel,"Berke Buyuktuncel, rebound offensive",17-44,player_event,2,1187.0,rebound,offensive,player,False
+6658734,2nd Half,15,19:22:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, rebound defensive",17-46,player_event,2,1162.0,rebound,defensive,player,False
+6658734,2nd Half,17,19:11:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound offensive",17-46,player_event,2,1151.0,rebound,offensive,player,False
+6658734,2nd Half,19,19:08:00,Bellarmine,Vanderbilt,Bellarmine,Jacob Wassler,"Jacob Wassler, rebound defensive",17-46,player_event,2,1148.0,rebound,defensive,player,False
+6658734,2nd Half,23,18:19:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, rebound defensive",17-48,player_event,2,1099.0,rebound,defensive,player,False
+6658734,2nd Half,60,15:32:00,Bellarmine,Vanderbilt,Vanderbilt,Team,"Team, rebound offensivedeadball",19-59,player_event,2,932.0,rebound,offensive,team,True
+6658734,2nd Half,86,14:19:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, rebound defensive",21-64,player_event,2,859.0,rebound,defensive,player,False
+6658734,2nd Half,99,12:46:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, rebound offensive",23-66,player_event,2,766.0,rebound,offensive,player,False
+6658734,2nd Half,111,12:02:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, rebound defensive",23-68,player_event,2,722.0,rebound,defensive,player,False
+6658734,2nd Half,123,11:26:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, rebound defensive",23-68,player_event,2,686.0,rebound,defensive,player,False
+6658734,2nd Half,125,11:15:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound offensive",23-68,player_event,2,675.0,rebound,offensive,player,False
+6658734,2nd Half,143,10:02:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, rebound defensive",28-72,player_event,2,602.0,rebound,defensive,player,False
+6658734,2nd Half,145,09:51:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, rebound offensive",28-72,player_event,2,591.0,rebound,offensive,player,False
+6658734,2nd Half,167,08:09:00,Bellarmine,Vanderbilt,Bellarmine,Tommy Clark,"Tommy Clark, rebound defensive",32-76,player_event,2,489.0,rebound,defensive,player,False
+6658734,2nd Half,193,06:48:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, rebound defensive",34-80,player_event,2,408.0,rebound,defensive,player,False
+6658734,2nd Half,196,05:53:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, rebound defensive",34-82,player_event,2,353.0,rebound,defensive,player,False
+6658734,2nd Half,200,05:37:00,Bellarmine,Vanderbilt,Vanderbilt,Ethan Mgbako,"Ethan Mgbako, rebound defensive",34-82,player_event,2,337.0,rebound,defensive,player,False
+6658734,2nd Half,212,05:01:00,Bellarmine,Vanderbilt,Bellarmine,Team,"Team, rebound offensive team;",34-84,player_event,2,301.0,rebound,offensive,team,False
+6658734,2nd Half,236,03:48:00,Bellarmine,Vanderbilt,Bellarmine,Team,"Team, rebound defensive team;",42-86,player_event,2,228.0,rebound,defensive,team,False
+6658734,2nd Half,239,03:33:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, rebound defensive",42-86,player_event,2,213.0,rebound,defensive,player,False
+6658734,2nd Half,263,02:00:00,Bellarmine,Vanderbilt,Bellarmine,Max Meagher,"Max Meagher, rebound defensive",47-91,player_event,2,120.0,rebound,defensive,player,False
+6658734,2nd Half,269,01:18:00,Bellarmine,Vanderbilt,Vanderbilt,Team,"Team, rebound defensive team;",47-91,player_event,2,78.0,rebound,defensive,team,False
+6658734,2nd Half,271,01:06:00,Bellarmine,Vanderbilt,Bellarmine,Brady Klopfenstein,"Brady Klopfenstein, rebound defensive",47-91,player_event,2,66.0,rebound,defensive,player,False
+6658734,2nd Half,276,00:29:50,Bellarmine,Vanderbilt,Vanderbilt,Mavrick Hawkins,"Mavrick Hawkins, rebound defensive",47-93,player_event,2,29.5,rebound,defensive,player,False

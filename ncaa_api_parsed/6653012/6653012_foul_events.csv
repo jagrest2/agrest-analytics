@@ -1,0 +1,59 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653012,1st Half,56,14:07,American,Clemson,American,DJ Sandi,"DJ Sandi, foul personal",13-6,player_event,64,DJ Sandi personal foul (Dallas Thomas draws the foul),1,847.0,foul_committed,personal
+6653012,1st Half,57,14:07,American,Clemson,Clemson,Dallas Thomas,"Dallas Thomas, foulon",13-6,player_event,64,DJ Sandi personal foul (Dallas Thomas draws the foul),1,847.0,foul_drawn,
+6653012,1st Half,77,12:30,American,Clemson,American,Wyatt Nausadis,"Wyatt Nausadis, foul personal",13-8,player_event,88,Wyatt Nausadis personal foul (Dylan Faulkner draws the foul),1,750.0,foul_committed,personal
+6653012,1st Half,78,12:30,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foulon",13-8,player_event,88,Wyatt Nausadis personal foul (Dylan Faulkner draws the foul),1,750.0,foul_drawn,
+6653012,1st Half,94,10:53,American,Clemson,American,Matt Mayock,"Matt Mayock, foul shooting",13-12,player_event,106,Matt Mayock shooting foul (Cole Certa draws the foul),1,653.0,foul_committed,shooting
+6653012,1st Half,95,10:53,American,Clemson,Clemson,Cole Certa,"Cole Certa, foulon",13-12,player_event,106,Matt Mayock shooting foul (Cole Certa draws the foul),1,653.0,foul_drawn,
+6653012,1st Half,113,09:12,American,Clemson,American,Greg Jones,"Greg Jones, foul personal",15-16,player_event,126,Greg Jones personal foul (Dallas Thomas draws the foul),1,552.0,foul_committed,personal
+6653012,1st Half,114,09:12,American,Clemson,Clemson,Dallas Thomas,"Dallas Thomas, foulon",15-16,player_event,126,Greg Jones personal foul (Dallas Thomas draws the foul),1,552.0,foul_drawn,
+6653012,1st Half,135,07:15,American,Clemson,American,Kade Sebastian,"Kade Sebastian, foul shooting",20-21,player_event,149,Kade Sebastian shooting foul (Cole Certa draws the foul),1,435.0,foul_committed,shooting
+6653012,1st Half,136,07:15,American,Clemson,Clemson,Cole Certa,"Cole Certa, foulon",20-21,player_event,149,Kade Sebastian shooting foul (Cole Certa draws the foul),1,435.0,foul_drawn,
+6653012,1st Half,151,05:39,American,Clemson,American,Eric Michaels,"Eric Michaels, foul shooting",22-25,player_event,165,Eric Michaels shooting foul (Dylan Faulkner draws the foul),1,339.0,foul_committed,shooting
+6653012,1st Half,152,05:39,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foulon",22-25,player_event,165,Eric Michaels shooting foul (Dylan Faulkner draws the foul),1,339.0,foul_drawn,
+6653012,1st Half,179,03:48,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, foul personal",24-28,player_event,195,Ace Buckner personal foul (Madden Collins draws the foul),1,228.0,foul_committed,personal
+6653012,1st Half,180,03:48,American,Clemson,American,Madden Collins,"Madden Collins, foulon",24-28,player_event,195,Ace Buckner personal foul (Madden Collins draws the foul),1,228.0,foul_drawn,
+6653012,1st Half,186,03:39,American,Clemson,American,Kade Sebastian,"Kade Sebastian, foul shooting",24-28,player_event,201,Kade Sebastian shooting foul (Ace Buckner draws the foul),1,219.0,foul_committed,shooting
+6653012,1st Half,187,03:39,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, foulon",24-28,player_event,201,Kade Sebastian shooting foul (Ace Buckner draws the foul),1,219.0,foul_drawn,
+6653012,1st Half,216,00:26,American,Clemson,American,Greg Jones,"Greg Jones, foul shooting",35-37,player_event,232,Greg Jones shooting foul (Dylan Faulkner draws the foul),1,26.0,foul_committed,shooting
+6653012,1st Half,217,00:26,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foulon",35-37,player_event,232,Greg Jones shooting foul (Dylan Faulkner draws the foul),1,26.0,foul_drawn,
+6653012,2nd Half,15,18:45,American,Clemson,American,Julen Iturbe,"Julen Iturbe, foul personal",41-42,player_event,16,Julen Iturbe personal foul (Dylan Faulkner draws the foul),2,1125.0,foul_committed,personal
+6653012,2nd Half,16,18:45,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foulon",41-42,player_event,16,Julen Iturbe personal foul (Dylan Faulkner draws the foul),2,1125.0,foul_drawn,
+6653012,2nd Half,34,17:56,American,Clemson,American,Merrick Smith,"Merrick Smith, foul personal",41-42,player_event,38,Merrick Smith personal foul (Ace Buckner draws the foul),2,1076.0,foul_committed,personal
+6653012,2nd Half,35,17:56,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, foulon",41-42,player_event,38,Merrick Smith personal foul (Ace Buckner draws the foul),2,1076.0,foul_drawn,
+6653012,2nd Half,44,17:15,American,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, foul shooting",41-45,player_event,47,Liutauras Lelevicius shooting foul (Merrick Smith draws the foul),2,1035.0,foul_committed,shooting
+6653012,2nd Half,45,17:15,American,Clemson,American,Merrick Smith,"Merrick Smith, foulon",41-45,player_event,47,Liutauras Lelevicius shooting foul (Merrick Smith draws the foul),2,1035.0,foul_drawn,
+6653012,2nd Half,58,16:26,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, foul shooting",41-45,player_event,61,Ace Buckner shooting foul (Wyatt Nausadis draws the foul),2,986.0,foul_committed,shooting
+6653012,2nd Half,59,16:26,American,Clemson,American,Wyatt Nausadis,"Wyatt Nausadis, foulon",41-45,player_event,61,Ace Buckner shooting foul (Wyatt Nausadis draws the foul),2,986.0,foul_drawn,
+6653012,2nd Half,74,15:54,American,Clemson,American,Eric Michaels,"Eric Michaels, foul shooting",43-48,player_event,78,Eric Michaels shooting foul (Chase Thompson draws the foul),2,954.0,foul_committed,shooting
+6653012,2nd Half,75,15:54,American,Clemson,Clemson,Chase Thompson,"Chase Thompson, foulon",43-48,player_event,78,Eric Michaels shooting foul (Chase Thompson draws the foul),2,954.0,foul_drawn,
+6653012,2nd Half,96,14:44,American,Clemson,American,DJ Sandi,"DJ Sandi, foul shooting",46-50,player_event,100,DJ Sandi shooting foul (Ace Buckner draws the foul),2,884.0,foul_committed,shooting
+6653012,2nd Half,97,14:44,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, foulon",46-50,player_event,100,DJ Sandi shooting foul (Ace Buckner draws the foul),2,884.0,foul_drawn,
+6653012,2nd Half,100,14:34,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foul personal",46-51,player_event,103,Dylan Faulkner personal foul (Chris Eagan draws the foul),2,874.0,foul_committed,personal
+6653012,2nd Half,101,14:34,American,Clemson,American,Chris Eagan,"Chris Eagan, foulon",46-51,player_event,103,Dylan Faulkner personal foul (Chris Eagan draws the foul),2,874.0,foul_drawn,
+6653012,2nd Half,110,13:25,American,Clemson,American,Kade Sebastian,"Kade Sebastian, foul shooting",46-56,player_event,114,Kade Sebastian shooting foul (Ace Buckner draws the foul),2,805.0,foul_committed,shooting
+6653012,2nd Half,111,13:25,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, foulon",46-56,player_event,114,Kade Sebastian shooting foul (Ace Buckner draws the foul),2,805.0,foul_drawn,
+6653012,2nd Half,124,12:03,American,Clemson,American,Eric Michaels,"Eric Michaels, foul personal",51-57,player_event,128,Eric Michaels personal foul (David Fuchs draws the foul),2,723.0,foul_committed,personal
+6653012,2nd Half,125,12:03,American,Clemson,Clemson,David Fuchs,"David Fuchs, foulon",51-57,player_event,128,Eric Michaels personal foul (David Fuchs draws the foul),2,723.0,foul_drawn,
+6653012,2nd Half,132,11:33,American,Clemson,Clemson,David Fuchs,"David Fuchs, foul shooting",51-60,player_event,135,David Fuchs shooting foul (Madden Collins draws the foul),2,693.0,foul_committed,shooting
+6653012,2nd Half,133,11:33,American,Clemson,American,Madden Collins,"Madden Collins, foulon",51-60,player_event,135,David Fuchs shooting foul (Madden Collins draws the foul),2,693.0,foul_drawn,
+6653012,2nd Half,147,10:32,American,Clemson,American,Eric Michaels,"Eric Michaels, foul personal",52-63,player_event,151,Eric Michaels personal foul (Cole Certa draws the foul),2,632.0,foul_committed,personal
+6653012,2nd Half,148,10:32,American,Clemson,Clemson,Cole Certa,"Cole Certa, foulon",52-63,player_event,151,Eric Michaels personal foul (Cole Certa draws the foul),2,632.0,foul_drawn,
+6653012,2nd Half,167,08:20,American,Clemson,American,Dean Hogans,"Dean Hogans, foul personal",57-65,player_event,172,Dean Hogans personal foul (Cole Certa draws the foul),2,500.0,foul_committed,personal
+6653012,2nd Half,168,08:20,American,Clemson,Clemson,Cole Certa,"Cole Certa, foulon",57-65,player_event,172,Dean Hogans personal foul (Cole Certa draws the foul),2,500.0,foul_drawn,
+6653012,2nd Half,175,08:07,American,Clemson,Clemson,Dallas Thomas,"Dallas Thomas, foul personal",57-67,player_event,179,Dallas Thomas personal foul (Madden Collins draws the foul),2,487.0,foul_committed,personal
+6653012,2nd Half,176,08:07,American,Clemson,American,Madden Collins,"Madden Collins, foulon",57-67,player_event,179,Dallas Thomas personal foul (Madden Collins draws the foul),2,487.0,foul_drawn,
+6653012,2nd Half,187,07:10,American,Clemson,American,Merrick Smith,"Merrick Smith, foul shooting",57-69,player_event,194,Merrick Smith shooting foul (Dallas Thomas draws the foul),2,430.0,foul_committed,shooting
+6653012,2nd Half,188,07:10,American,Clemson,Clemson,Dallas Thomas,"Dallas Thomas, foulon",57-69,player_event,194,Merrick Smith shooting foul (Dallas Thomas draws the foul),2,430.0,foul_drawn,
+6653012,2nd Half,200,06:45,American,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, foul personal",57-69,player_event,206,Liutauras Lelevicius personal foul (Greg Jones draws the foul),2,405.0,foul_committed,personal
+6653012,2nd Half,201,06:45,American,Clemson,American,Greg Jones,"Greg Jones, foulon",57-69,player_event,206,Liutauras Lelevicius personal foul (Greg Jones draws the foul),2,405.0,foul_drawn,
+6653012,2nd Half,212,05:07,American,Clemson,American,Eric Michaels,"Eric Michaels, foul shooting",62-72,player_event,218,Eric Michaels shooting foul (Dylan Faulkner draws the foul),2,307.0,foul_committed,shooting
+6653012,2nd Half,213,05:07,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foulon",62-72,player_event,218,Eric Michaels shooting foul (Dylan Faulkner draws the foul),2,307.0,foul_drawn,
+6653012,2nd Half,223,03:44,American,Clemson,American,Julen Iturbe,"Julen Iturbe, foul personal",66-76,player_event,229,Julen Iturbe personal foul (Dylan Faulkner draws the foul),2,224.0,foul_committed,personal
+6653012,2nd Half,224,03:44,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foulon",66-76,player_event,229,Julen Iturbe personal foul (Dylan Faulkner draws the foul),2,224.0,foul_drawn,
+6653012,2nd Half,237,01:28,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foul personal",66-80,player_event,247,Dylan Faulkner personal foul (Julen Iturbe draws the foul),2,88.0,foul_committed,personal
+6653012,2nd Half,238,01:28,American,Clemson,American,Julen Iturbe,"Julen Iturbe, foulon",66-80,player_event,247,Dylan Faulkner personal foul (Julen Iturbe draws the foul),2,88.0,foul_drawn,
+6653012,2nd Half,246,00:43,American,Clemson,American,Wyatt Nausadis,"Wyatt Nausadis, foul personal",70-80,player_event,256,Wyatt Nausadis personal foul (Liutauras Lelevicius draws the foul),2,43.0,foul_committed,personal
+6653012,2nd Half,247,00:43,American,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, foulon",70-80,player_event,256,Wyatt Nausadis personal foul (Liutauras Lelevicius draws the foul),2,43.0,foul_drawn,
+6653012,2nd Half,250,00:33,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, foul shooting",72-82,player_event,259,Dylan Faulkner shooting foul (Madden Collins draws the foul),2,33.0,foul_committed,shooting
+6653012,2nd Half,251,00:33,American,Clemson,American,Madden Collins,"Madden Collins, foulon",72-82,player_event,259,Dylan Faulkner shooting foul (Madden Collins draws the foul),2,33.0,foul_drawn,

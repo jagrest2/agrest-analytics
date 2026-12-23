@@ -1,0 +1,70 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654152,1st Half,5,19:18,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",0-3,player_event,6,Tyler Ringgold defensive rebound,1,1158.0,rebound,defensive,player,False
+6654152,1st Half,7,19:08,Jackson St.,Tulane,Jackson St.,Kobe Butler,"Kobe Butler, rebound defensive",0-3,player_event,9,Kobe Butler defensive rebound,1,1148.0,rebound,defensive,player,False
+6654152,1st Half,16,18:00,Jackson St.,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound defensive",2-8,player_event,18,Carson Schwieger defensive rebound,1,1080.0,rebound,defensive,player,False
+6654152,1st Half,20,17:37,Jackson St.,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",2-8,player_event,23,KJ Greene defensive rebound,1,1057.0,rebound,defensive,player,False
+6654152,1st Half,32,16:45,Jackson St.,Tulane,Jackson St.,Mike Williams,"Mike Williams, rebound defensive",5-10,player_event,36,Mike Williams defensive rebound,1,1005.0,rebound,defensive,player,False
+6654152,1st Half,34,16:30,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",5-10,player_event,39,Tyler Ringgold defensive rebound,1,990.0,rebound,defensive,player,False
+6654152,1st Half,42,16:14,Jackson St.,Tulane,Jackson St.,Ebo Wilson,"Ebo Wilson, rebound defensive",5-11,player_event,46,Ebo Wilson defensive rebound,1,974.0,rebound,defensive,player,False
+6654152,1st Half,50,15:53,Jackson St.,Tulane,Tulane,Team,"Team, rebound defensive",8-11,player_event,52,Team defensive rebound,1,953.0,rebound,defensive,team,False
+6654152,1st Half,54,15:32,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",8-12,player_event,57,Krystian Lewis defensive rebound,1,932.0,rebound,defensive,player,False
+6654152,1st Half,70,14:15,Jackson St.,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound defensive",10-17,player_event,72,Joah Chappelle defensive rebound,1,855.0,rebound,defensive,player,False
+6654152,1st Half,72,14:02,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",10-17,player_event,75,Krystian Lewis defensive rebound,1,842.0,rebound,defensive,player,False
+6654152,1st Half,75,13:45,Jackson St.,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",10-19,player_event,79,TJ Nadeau defensive rebound,1,825.0,rebound,defensive,player,False
+6654152,1st Half,91,12:35,Jackson St.,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",12-22,player_event,96,KJ Greene defensive rebound,1,755.0,rebound,defensive,player,False
+6654152,1st Half,97,11:37,Jackson St.,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",15-26,player_event,103,TJ Nadeau defensive rebound,1,697.0,rebound,defensive,player,False
+6654152,1st Half,99,11:18,Jackson St.,Tulane,Jackson St.,Kobe Butler,"Kobe Butler, rebound defensive",15-26,player_event,106,Kobe Butler defensive rebound,1,678.0,rebound,defensive,player,False
+6654152,1st Half,101,11:03,Jackson St.,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",15-26,player_event,109,Josiah Moore defensive rebound,1,663.0,rebound,defensive,player,False
+6654152,1st Half,119,10:05,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",17-30,player_event,127,Tyler Ringgold defensive rebound,1,605.0,rebound,defensive,player,False
+6654152,1st Half,121,10:04,Jackson St.,Tulane,Jackson St.,DJ Davis,"DJ Davis, rebound defensive",17-30,player_event,130,DJ Davis defensive rebound,1,604.0,rebound,defensive,player,False
+6654152,1st Half,135,09:11,Jackson St.,Tulane,Jackson St.,Mike Williams,"Mike Williams, rebound defensive",22-30,player_event,144,Mike Williams defensive rebound,1,551.0,rebound,defensive,player,False
+6654152,1st Half,137,08:43,Jackson St.,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",22-30,player_event,147,KJ Greene defensive rebound,1,523.0,rebound,defensive,player,False
+6654152,1st Half,139,08:31,Jackson St.,Tulane,Jackson St.,AT Manyuon,"AT Manyuon, rebound defensive",22-30,player_event,150,AT Manyuon defensive rebound,1,511.0,rebound,defensive,player,False
+6654152,1st Half,141,08:21,Jackson St.,Tulane,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",22-30,player_event,153,Dorian McMillian defensive rebound,1,501.0,rebound,defensive,player,False
+6654152,1st Half,143,08:13,Jackson St.,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",22-30,player_event,156,TJ Nadeau defensive rebound,1,493.0,rebound,defensive,player,False
+6654152,1st Half,158,06:42,Jackson St.,Tulane,Jackson St.,Mike Williams,"Mike Williams, rebound defensive",24-33,player_event,172,Mike Williams defensive rebound,1,402.0,rebound,defensive,player,False
+6654152,1st Half,160,06:31,Jackson St.,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound defensive",24-33,player_event,175,Carson Schwieger defensive rebound,1,391.0,rebound,defensive,player,False
+6654152,1st Half,183,04:20,Jackson St.,Tulane,Jackson St.,Blake Nettles,"Blake Nettles, rebound defensive",31-39,player_event,198,Blake Nettles defensive rebound,1,260.0,rebound,defensive,player,False
+6654152,1st Half,189,04:20,Jackson St.,Tulane,Jackson St.,Team,"Team, rebound defensive",31-39,player_event,203,Team defensive rebound,1,260.0,rebound,defensive,team,False
+6654152,1st Half,193,03:47,Jackson St.,Tulane,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, rebound defensive",32-39,player_event,208,Daeshun Ruffin defensive rebound,1,227.0,rebound,defensive,player,False
+6654152,1st Half,195,03:33,Jackson St.,Tulane,Jackson St.,Blake Nettles,"Blake Nettles, rebound defensive",32-39,player_event,211,Blake Nettles defensive rebound,1,213.0,rebound,defensive,player,False
+6654152,1st Half,197,03:28,Jackson St.,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",32-39,player_event,214,TJ Nadeau defensive rebound,1,208.0,rebound,defensive,player,False
+6654152,1st Half,210,02:38,Jackson St.,Tulane,Tulane,Team,"Team, rebound defensive",32-42,player_event,226,Team defensive rebound,1,158.0,rebound,defensive,team,False
+6654152,1st Half,212,02:36,Jackson St.,Tulane,Jackson St.,AT Manyuon,"AT Manyuon, rebound defensive",32-42,player_event,228,AT Manyuon defensive rebound,1,156.0,rebound,defensive,player,False
+6654152,1st Half,232,01:11,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",35-42,player_event,247,Tyler Ringgold defensive rebound,1,71.0,rebound,defensive,player,False
+6654152,1st Half,234,00:45,Jackson St.,Tulane,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",35-42,player_event,250,Nikk Williams defensive rebound,1,45.0,rebound,defensive,player,False
+6654152,1st Half,236,00:31,Jackson St.,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound defensive",35-42,player_event,253,Carson Schwieger defensive rebound,1,31.0,rebound,defensive,player,False
+6654152,1st Half,238,00:24,Jackson St.,Tulane,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",35-42,player_event,256,Dorian McMillian defensive rebound,1,24.0,rebound,defensive,player,False
+6654152,1st Half,248,00:00,Jackson St.,Tulane,Jackson St.,Team,"Team, rebound defensive",38-42,player_event,266,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6654152,2nd Half,17,19:11,Jackson St.,Tulane,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",40-42,player_event,18,Nikk Williams defensive rebound,2,1151.0,rebound,defensive,player,False
+6654152,2nd Half,21,18:47,Jackson St.,Tulane,Tulane,Team,"Team, rebound defensive",42-42,player_event,23,Team defensive rebound,2,1127.0,rebound,defensive,team,False
+6654152,2nd Half,23,18:40,Jackson St.,Tulane,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",42-42,player_event,26,Dorian McMillian defensive rebound,2,1120.0,rebound,defensive,player,False
+6654152,2nd Half,25,18:31,Jackson St.,Tulane,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",42-42,player_event,29,Nikk Williams defensive rebound,2,1111.0,rebound,defensive,player,False
+6654152,2nd Half,35,17:04,Jackson St.,Tulane,Jackson St.,Team,"Team, rebound defensive",44-46,player_event,38,Team defensive rebound,2,1024.0,rebound,defensive,team,False
+6654152,2nd Half,39,16:53,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",45-46,player_event,43,Krystian Lewis defensive rebound,2,1013.0,rebound,defensive,player,False
+6654152,2nd Half,52,15:52,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",45-49,player_event,56,Tyler Ringgold defensive rebound,2,952.0,rebound,defensive,player,False
+6654152,2nd Half,54,15:49,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",45-49,player_event,59,Tyler Ringgold defensive rebound,2,949.0,rebound,defensive,player,False
+6654152,2nd Half,58,15:49,Jackson St.,Tulane,Tulane,Team,"Team, rebound defensive",45-49,player_event,62,Team defensive rebound,2,949.0,rebound,defensive,team,False
+6654152,2nd Half,62,15:36,Jackson St.,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound defensive",45-50,player_event,67,Carson Schwieger defensive rebound,2,936.0,rebound,defensive,player,False
+6654152,2nd Half,66,15:05,Jackson St.,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",45-52,player_event,72,KJ Greene defensive rebound,2,905.0,rebound,defensive,player,False
+6654152,2nd Half,93,12:40,Jackson St.,Tulane,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",51-57,player_event,97,Dorian McMillian defensive rebound,2,760.0,rebound,defensive,player,False
+6654152,2nd Half,95,12:34,Jackson St.,Tulane,Jackson St.,Delyle Williams,"Delyle Williams, rebound defensive",51-57,player_event,100,Delyle Williams defensive rebound,2,754.0,rebound,defensive,player,False
+6654152,2nd Half,97,12:19,Jackson St.,Tulane,Tulane,Team,"Team, rebound defensive",51-57,player_event,103,Team defensive rebound,2,739.0,rebound,defensive,team,False
+6654152,2nd Half,101,11:59,Jackson St.,Tulane,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, rebound defensive",51-57,player_event,108,Daeshun Ruffin defensive rebound,2,719.0,rebound,defensive,player,False
+6654152,2nd Half,112,11:35,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",53-59,player_event,119,Tyler Ringgold defensive rebound,2,695.0,rebound,defensive,player,False
+6654152,2nd Half,117,11:04,Jackson St.,Tulane,Jackson St.,Ebo Wilson,"Ebo Wilson, rebound defensive",53-59,player_event,124,Ebo Wilson defensive rebound,2,664.0,rebound,defensive,player,False
+6654152,2nd Half,121,10:22,Jackson St.,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",55-61,player_event,129,TJ Nadeau defensive rebound,2,622.0,rebound,defensive,player,False
+6654152,2nd Half,130,09:41,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",57-61,player_event,138,Tyler Ringgold defensive rebound,2,581.0,rebound,defensive,player,False
+6654152,2nd Half,141,09:05,Jackson St.,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound defensive",59-63,player_event,150,Joah Chappelle defensive rebound,2,545.0,rebound,defensive,player,False
+6654152,2nd Half,153,08:30,Jackson St.,Tulane,Jackson St.,Team,"Team, rebound defensive",62-65,player_event,161,Team defensive rebound,2,510.0,rebound,defensive,team,False
+6654152,2nd Half,166,07:40,Jackson St.,Tulane,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",63-67,player_event,174,Nikk Williams defensive rebound,2,460.0,rebound,defensive,player,False
+6654152,2nd Half,173,07:20,Jackson St.,Tulane,Tulane,Team,"Team, rebound defensive",65-67,player_event,179,Team defensive rebound,2,440.0,rebound,defensive,team,False
+6654152,2nd Half,179,07:05,Jackson St.,Tulane,Tulane,Team,"Team, rebound defensive",65-68,player_event,186,Team defensive rebound,2,425.0,rebound,defensive,team,False
+6654152,2nd Half,197,06:04,Jackson St.,Tulane,Jackson St.,Nikk Williams,"Nikk Williams, rebound defensive",68-72,player_event,203,Nikk Williams defensive rebound,2,364.0,rebound,defensive,player,False
+6654152,2nd Half,211,04:34,Jackson St.,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",73-76,player_event,218,Josiah Moore defensive rebound,2,274.0,rebound,defensive,player,False
+6654152,2nd Half,225,03:17,Jackson St.,Tulane,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",78-81,player_event,232,Dorian McMillian defensive rebound,2,197.0,rebound,defensive,player,False
+6654152,2nd Half,231,02:45,Jackson St.,Tulane,Tulane,Team,"Team, rebound defensive",81-81,player_event,237,Team defensive rebound,2,165.0,rebound,defensive,team,False
+6654152,2nd Half,239,02:43,Jackson St.,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound defensive",81-81,player_event,245,Joah Chappelle defensive rebound,2,163.0,rebound,defensive,player,False
+6654152,2nd Half,260,01:15,Jackson St.,Tulane,Jackson St.,Dorian McMillian,"Dorian McMillian, rebound defensive",85-85,player_event,265,Dorian McMillian defensive rebound,2,75.0,rebound,defensive,player,False
+6654152,2nd Half,274,00:34,Jackson St.,Tulane,Jackson St.,Team,"Team, rebound defensive",85-85,player_event,280,Team defensive rebound,2,34.0,rebound,defensive,team,False
+6654152,2nd Half,280,00:10,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",85-85,player_event,287,Krystian Lewis defensive rebound,2,10.0,rebound,defensive,player,False

@@ -1,0 +1,81 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6631943,1st Half,30,17:16:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, rebound defensive",4-9,player_event,1,1036.0,rebound,defensive,player,False
+6631943,1st Half,32,17:04:00,Monmouth,St. John's (NY),Monmouth,Ashton Walker,"Ashton Walker, rebound defensive",4-9,player_event,1,1024.0,rebound,defensive,player,False
+6631943,1st Half,35,16:57:00,Monmouth,St. John's (NY),Monmouth,Lureon Walker,"Lureon Walker, rebound offensive",4-9,player_event,1,1017.0,rebound,offensive,player,False
+6631943,1st Half,37,16:50:00,Monmouth,St. John's (NY),St. John's (NY),Zsombor Maronka,"Zsombor Maronka, rebound defensive",4-9,player_event,1,1010.0,rebound,defensive,player,False
+6631943,1st Half,47,16:36:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound defensive",4-11,player_event,1,996.0,rebound,defensive,player,False
+6631943,1st Half,66,15:49:00,Monmouth,St. John's (NY),St. John's (NY),Babacar Sane,"Babacar Sane, rebound defensive",4-16,player_event,1,949.0,rebound,defensive,player,False
+6631943,1st Half,76,15:41:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, rebound offensive",4-16,player_event,1,941.0,rebound,offensive,player,False
+6631943,1st Half,78,15:10:00,Monmouth,St. John's (NY),St. John's (NY),Ian Jackson,"Ian Jackson, rebound defensive",4-18,player_event,1,910.0,rebound,defensive,player,False
+6631943,1st Half,81,14:58:00,Monmouth,St. John's (NY),Monmouth,O'Marion Harvey,"O'Marion Harvey, rebound defensive",4-18,player_event,1,898.0,rebound,defensive,player,False
+6631943,1st Half,84,14:17:00,Monmouth,St. John's (NY),Monmouth,Ashton Walker,"Ashton Walker, rebound defensive",6-18,player_event,1,857.0,rebound,defensive,player,False
+6631943,1st Half,86,14:06:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, rebound defensive",6-18,player_event,1,846.0,rebound,defensive,player,False
+6631943,1st Half,88,13:58:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, rebound defensive",6-18,player_event,1,838.0,rebound,defensive,player,False
+6631943,1st Half,90,13:44:00,Monmouth,St. John's (NY),St. John's (NY),Ian Jackson,"Ian Jackson, rebound defensive",6-18,player_event,1,824.0,rebound,defensive,player,False
+6631943,1st Half,101,13:38:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, rebound offensive",6-18,player_event,1,818.0,rebound,offensive,player,False
+6631943,1st Half,103,13:37:00,Monmouth,St. John's (NY),Monmouth,Jack Collins,"Jack Collins, rebound defensive",6-19,player_event,1,817.0,rebound,defensive,player,False
+6631943,1st Half,108,13:01:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, rebound defensive",6-19,player_event,1,781.0,rebound,defensive,player,False
+6631943,1st Half,111,12:55:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, rebound defensive",6-19,player_event,1,775.0,rebound,defensive,player,False
+6631943,1st Half,113,12:50:00,Monmouth,St. John's (NY),St. John's (NY),Babacar Sane,"Babacar Sane, rebound offensive",6-19,player_event,1,770.0,rebound,offensive,player,False
+6631943,1st Half,118,12:49:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound offensivedeadball",6-19,player_event,1,769.0,rebound,offensive,team,True
+6631943,1st Half,126,12:10:00,Monmouth,St. John's (NY),Monmouth,Team,"Team, rebound offensivedeadball",6-22,player_event,1,730.0,rebound,offensive,team,True
+6631943,1st Half,151,11:10:00,Monmouth,St. John's (NY),Monmouth,Stephen Osei,"Stephen Osei, rebound offensive",9-26,player_event,1,670.0,rebound,offensive,player,False
+6631943,1st Half,154,10:32:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, rebound defensive",11-26,player_event,1,632.0,rebound,defensive,player,False
+6631943,1st Half,170,09:13:00,Monmouth,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, rebound defensive",16-28,player_event,1,553.0,rebound,defensive,player,False
+6631943,1st Half,173,08:28:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound defensive team;",16-31,player_event,1,508.0,rebound,defensive,team,False
+6631943,1st Half,199,07:09:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound offensive team;",22-35,player_event,1,429.0,rebound,offensive,team,False
+6631943,1st Half,205,06:58:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound offensivedeadball",22-35,player_event,1,418.0,rebound,offensive,team,True
+6631943,1st Half,217,06:09:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, rebound defensive",24-35,player_event,1,369.0,rebound,defensive,player,False
+6631943,1st Half,219,06:03:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, rebound defensive",24-35,player_event,1,363.0,rebound,defensive,player,False
+6631943,1st Half,222,05:53:00,Monmouth,St. John's (NY),Monmouth,Jinup Dobuol,"Jinup Dobuol, rebound defensive",24-35,player_event,1,353.0,rebound,defensive,player,False
+6631943,1st Half,228,04:59:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, rebound offensive",26-37,player_event,1,299.0,rebound,offensive,player,False
+6631943,1st Half,230,04:54:00,Monmouth,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, rebound offensive",26-37,player_event,1,294.0,rebound,offensive,player,False
+6631943,1st Half,239,04:15:00,Monmouth,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, rebound offensive",26-39,player_event,1,255.0,rebound,offensive,player,False
+6631943,1st Half,240,04:13:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound offensive",26-39,player_event,1,253.0,rebound,offensive,player,False
+6631943,1st Half,252,03:41:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, rebound defensive",26-41,player_event,1,221.0,rebound,defensive,player,False
+6631943,1st Half,256,03:30:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound defensive",26-43,player_event,1,210.0,rebound,defensive,player,False
+6631943,1st Half,258,03:21:00,Monmouth,St. John's (NY),Monmouth,Stephen Osei,"Stephen Osei, rebound defensive",26-43,player_event,1,201.0,rebound,defensive,player,False
+6631943,1st Half,262,02:56:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound defensive",26-43,player_event,1,176.0,rebound,defensive,player,False
+6631943,1st Half,264,02:40:00,Monmouth,St. John's (NY),Monmouth,Jack Collins,"Jack Collins, rebound defensive",26-43,player_event,1,160.0,rebound,defensive,player,False
+6631943,1st Half,270,02:24:00,Monmouth,St. John's (NY),Monmouth,Team,"Team, rebound offensivedeadball",26-43,player_event,1,144.0,rebound,offensive,team,True
+6631943,1st Half,272,02:23:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, rebound defensive",26-43,player_event,1,143.0,rebound,defensive,player,False
+6631943,1st Half,277,01:15:00,Monmouth,St. John's (NY),Monmouth,Stephen Osei,"Stephen Osei, rebound defensive",28-43,player_event,1,75.0,rebound,defensive,player,False
+6631943,1st Half,285,00:33:30,Monmouth,St. John's (NY),Monmouth,Team,"Team, rebound offensivedeadball",28-45,player_event,1,33.3,rebound,offensive,team,True
+6631943,1st Half,289,00:00:60,Monmouth,St. John's (NY),Monmouth,Team,"Team, rebound defensive team;",29-45,player_event,1,0.6,rebound,defensive,team,False
+6631943,2nd Half,18,19:47:00,Monmouth,St. John's (NY),Monmouth,Lureon Walker,"Lureon Walker, rebound defensive",29-46,player_event,2,1187.0,rebound,defensive,player,False
+6631943,2nd Half,21,18:57:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound offensive",31-46,player_event,2,1137.0,rebound,offensive,player,False
+6631943,2nd Half,34,17:16:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, rebound defensive",37-52,player_event,2,1036.0,rebound,defensive,player,False
+6631943,2nd Half,36,16:45:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, rebound defensive",37-52,player_event,2,1005.0,rebound,defensive,player,False
+6631943,2nd Half,38,16:37:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound offensive",37-52,player_event,2,997.0,rebound,offensive,player,False
+6631943,2nd Half,46,16:07:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound defensive",37-55,player_event,2,967.0,rebound,defensive,player,False
+6631943,2nd Half,48,15:57:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, rebound defensive",37-55,player_event,2,957.0,rebound,defensive,player,False
+6631943,2nd Half,54,15:41:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, rebound defensive",37-55,player_event,2,941.0,rebound,defensive,player,False
+6631943,2nd Half,59,15:02:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound defensive team;",37-55,player_event,2,902.0,rebound,defensive,team,False
+6631943,2nd Half,72,13:38:00,Monmouth,St. John's (NY),Monmouth,Jack Collins,"Jack Collins, rebound defensive",40-55,player_event,2,818.0,rebound,defensive,player,False
+6631943,2nd Half,76,13:27:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound defensivedeadball",40-55,player_event,2,807.0,rebound,defensive,team,True
+6631943,2nd Half,90,12:35:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, rebound defensive",43-58,player_event,2,755.0,rebound,defensive,player,False
+6631943,2nd Half,92,12:04:00,Monmouth,St. John's (NY),St. John's (NY),Lefteris Liotopoulos,"Lefteris Liotopoulos, rebound defensive",43-58,player_event,2,724.0,rebound,defensive,player,False
+6631943,2nd Half,94,11:49:00,Monmouth,St. John's (NY),Monmouth,Jinup Dobuol,"Jinup Dobuol, rebound defensive",43-58,player_event,2,709.0,rebound,defensive,player,False
+6631943,2nd Half,96,11:43:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, rebound defensive",43-58,player_event,2,703.0,rebound,defensive,player,False
+6631943,2nd Half,98,11:39:00,Monmouth,St. John's (NY),Monmouth,Team,"Team, rebound defensive team;",43-58,player_event,2,699.0,rebound,defensive,team,False
+6631943,2nd Half,108,10:11:00,Monmouth,St. John's (NY),Monmouth,Jinup Dobuol,"Jinup Dobuol, rebound defensive",45-58,player_event,2,611.0,rebound,defensive,player,False
+6631943,2nd Half,110,09:38:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound defensive",45-58,player_event,2,578.0,rebound,defensive,player,False
+6631943,2nd Half,115,09:33:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound offensivedeadball",45-58,player_event,2,573.0,rebound,offensive,team,True
+6631943,2nd Half,124,08:34:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound defensive team;",47-59,player_event,2,514.0,rebound,defensive,team,False
+6631943,2nd Half,144,07:50:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, rebound defensive",48-61,player_event,2,470.0,rebound,defensive,player,False
+6631943,2nd Half,149,06:40:00,Monmouth,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, rebound offensive",48-64,player_event,2,400.0,rebound,offensive,player,False
+6631943,2nd Half,158,06:08:00,Monmouth,St. John's (NY),Monmouth,Jack Collins,"Jack Collins, rebound offensive",48-67,player_event,2,368.0,rebound,offensive,player,False
+6631943,2nd Half,163,05:51:00,Monmouth,St. John's (NY),Monmouth,Stephen Osei,"Stephen Osei, rebound defensive",50-67,player_event,2,351.0,rebound,defensive,player,False
+6631943,2nd Half,165,05:25:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, rebound defensive",50-67,player_event,2,325.0,rebound,defensive,player,False
+6631943,2nd Half,174,05:08:00,Monmouth,St. John's (NY),Monmouth,Team,"Team, rebound offensivedeadball",50-67,player_event,2,308.0,rebound,offensive,team,True
+6631943,2nd Half,184,04:30:00,Monmouth,St. John's (NY),Monmouth,Team,"Team, rebound offensivedeadball",51-67,player_event,2,270.0,rebound,offensive,team,True
+6631943,2nd Half,191,03:46:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, rebound offensive",52-69,player_event,2,226.0,rebound,offensive,player,False
+6631943,2nd Half,193,03:43:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, rebound defensive",52-69,player_event,2,223.0,rebound,defensive,player,False
+6631943,2nd Half,195,03:38:00,Monmouth,St. John's (NY),Monmouth,Team,"Team, rebound defensive team;",52-69,player_event,2,218.0,rebound,defensive,team,False
+6631943,2nd Half,205,03:25:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, rebound defensive",53-69,player_event,2,205.0,rebound,defensive,player,False
+6631943,2nd Half,211,02:44:00,Monmouth,St. John's (NY),Monmouth,Ashton Walker,"Ashton Walker, rebound defensive",53-72,player_event,2,164.0,rebound,defensive,player,False
+6631943,2nd Half,213,02:25:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, rebound defensive",53-72,player_event,2,145.0,rebound,defensive,player,False
+6631943,2nd Half,228,01:22:00,Monmouth,St. John's (NY),St. John's (NY),Zsombor Maronka,"Zsombor Maronka, rebound defensive",56-74,player_event,2,82.0,rebound,defensive,player,False
+6631943,2nd Half,232,01:20:00,Monmouth,St. John's (NY),St. John's (NY),Team,"Team, rebound offensive team;",56-74,player_event,2,80.0,rebound,offensive,team,False
+6631943,2nd Half,234,01:12:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, rebound defensive",56-74,player_event,2,72.0,rebound,defensive,player,False
+6631943,2nd Half,241,00:34:80,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, rebound offensive",59-76,player_event,2,34.8,rebound,offensive,player,False

@@ -1,0 +1,78 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649078,1st Half,19:26,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",0-0,player_event,5,1,1166.0,rebound,defensive,player,False
+6649078,1st Half,17:23,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",5-2,player_event,18,1,1043.0,rebound,defensive,player,False
+6649078,1st Half,16:57,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, rebound defensive",8-2,player_event,23,1,1017.0,rebound,defensive,player,False
+6649078,1st Half,16:41,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",8-2,player_event,25,1,1001.0,rebound,defensive,player,False
+6649078,1st Half,15:51,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, rebound defensive",10-4,player_event,43,1,951.0,rebound,defensive,player,False
+6649078,1st Half,15:15,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",13-4,player_event,52,1,915.0,rebound,defensive,player,False
+6649078,1st Half,13:17,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",23-8,player_event,77,1,797.0,rebound,defensive,player,False
+6649078,1st Half,12:25,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",25-10,player_event,93,1,745.0,rebound,defensive,player,False
+6649078,1st Half,10:47,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound offensive",30-17,player_event,117,1,647.0,rebound,offensive,player,False
+6649078,1st Half,10:22,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, rebound defensive",33-17,player_event,132,1,622.0,rebound,defensive,player,False
+6649078,1st Half,10:11,Louisville,Memphis,Memphis,Team,"Team, rebound defensive team;",33-17,player_event,137,1,611.0,rebound,defensive,team,False
+6649078,1st Half,09:51,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, rebound defensive",33-18,player_event,144,1,591.0,rebound,defensive,player,False
+6649078,1st Half,09:32,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, rebound defensive",35-18,player_event,150,1,572.0,rebound,defensive,player,False
+6649078,1st Half,09:14,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, rebound offensive",35-18,player_event,159,1,554.0,rebound,offensive,player,False
+6649078,1st Half,09:03,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, rebound defensive",35-18,player_event,163,1,543.0,rebound,defensive,player,False
+6649078,1st Half,08:57,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, rebound offensive",35-18,player_event,165,1,537.0,rebound,offensive,player,False
+6649078,1st Half,08:52,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, rebound defensive",35-18,player_event,167,1,532.0,rebound,defensive,player,False
+6649078,1st Half,08:19,Louisville,Memphis,Memphis,Team,"Team, rebound defensive team;",35-21,player_event,177,1,499.0,rebound,defensive,team,False
+6649078,1st Half,08:03,Louisville,Memphis,Memphis,William Whorton,"William Whorton, rebound offensive",35-21,player_event,183,1,483.0,rebound,offensive,player,False
+6649078,1st Half,07:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",38-25,player_event,195,1,420.0,rebound,defensive,player,False
+6649078,1st Half,06:52,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., rebound defensive",38-25,player_event,197,1,412.0,rebound,defensive,player,False
+6649078,1st Half,06:39,Louisville,Memphis,Memphis,William Whorton,"William Whorton, rebound defensive",38-25,player_event,201,1,399.0,rebound,defensive,player,False
+6649078,1st Half,05:38,Louisville,Memphis,Memphis,Team,"Team, rebound offensive team;",40-28,player_event,210,1,338.0,rebound,offensive,team,False
+6649078,1st Half,05:14,Louisville,Memphis,Memphis,William Whorton,"William Whorton, rebound defensive",40-30,player_event,217,1,314.0,rebound,defensive,player,False
+6649078,1st Half,05:11,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., rebound defensive",40-30,player_event,223,1,311.0,rebound,defensive,player,False
+6649078,1st Half,04:46,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound offensive",40-30,player_event,225,1,286.0,rebound,offensive,player,False
+6649078,1st Half,04:39,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, rebound offensive",40-30,player_event,230,1,279.0,rebound,offensive,player,False
+6649078,1st Half,04:11,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, rebound defensive",43-30,player_event,234,1,251.0,rebound,defensive,player,False
+6649078,1st Half,03:52,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound defensive",45-30,player_event,245,1,232.0,rebound,defensive,player,False
+6649078,1st Half,03:48,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, rebound defensive",46-30,player_event,254,1,228.0,rebound,defensive,player,False
+6649078,1st Half,02:49,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, rebound defensive",46-32,player_event,258,1,169.0,rebound,defensive,player,False
+6649078,1st Half,02:09,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound offensive",46-34,player_event,262,1,129.0,rebound,offensive,player,False
+6649078,1st Half,01:47,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound offensive",48-34,player_event,265,1,107.0,rebound,offensive,player,False
+6649078,1st Half,01:40,Louisville,Memphis,Louisville,Team,"Team, rebound defensivedeadball",48-34,player_event,269,1,100.0,rebound,defensive,team,True
+6649078,1st Half,01:40,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",48-34,player_event,271,1,100.0,rebound,offensive,team,True
+6649078,1st Half,01:12,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",49-36,player_event,280,1,72.0,rebound,offensive,team,True
+6649078,1st Half,00:47,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound offensive",50-36,player_event,287,1,47.0,rebound,offensive,player,False
+6649078,1st Half,00:25,Louisville,Memphis,Memphis,Team,"Team, rebound offensivedeadball",52-40,player_event,302,1,25.0,rebound,offensive,team,True
+6649078,1st Half,00:25,Louisville,Memphis,Memphis,Team,"Team, rebound offensivedeadball",52-40,player_event,304,1,25.0,rebound,offensive,team,True
+6649078,1st Half,00:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",52-41,player_event,307,1,0.0,rebound,defensive,player,False
+6649078,2nd Half,19:32,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",52-41,player_event,8,2,1172.0,rebound,defensive,player,False
+6649078,2nd Half,18:48,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, rebound offensive",52-43,player_event,13,2,1128.0,rebound,offensive,player,False
+6649078,2nd Half,18:04,Louisville,Memphis,Memphis,Team,"Team, rebound offensivedeadball",52-43,player_event,18,2,1084.0,rebound,offensive,team,True
+6649078,2nd Half,17:40,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",52-45,player_event,25,2,1060.0,rebound,defensive,player,False
+6649078,2nd Half,17:13,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",52-48,player_event,32,2,1033.0,rebound,offensive,team,True
+6649078,2nd Half,17:10,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound offensive",52-48,player_event,38,2,1030.0,rebound,offensive,player,False
+6649078,2nd Half,16:24,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",54-51,player_event,45,2,984.0,rebound,offensive,team,True
+6649078,2nd Half,15:35,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",55-53,player_event,51,2,935.0,rebound,defensive,player,False
+6649078,2nd Half,15:26,Louisville,Memphis,Memphis,Team,"Team, rebound offensivedeadball",55-53,player_event,54,2,926.0,rebound,offensive,team,True
+6649078,2nd Half,13:48,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",59-62,player_event,68,2,828.0,rebound,defensive,player,False
+6649078,2nd Half,12:13,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",65-67,player_event,97,2,733.0,rebound,defensive,player,False
+6649078,2nd Half,11:41,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound defensive",65-70,player_event,108,2,701.0,rebound,defensive,player,False
+6649078,2nd Half,11:34,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, rebound defensive",65-70,player_event,110,2,694.0,rebound,defensive,player,False
+6649078,2nd Half,11:05,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",65-73,player_event,115,2,665.0,rebound,offensive,team,True
+6649078,2nd Half,10:58,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound offensive",65-73,player_event,119,2,658.0,rebound,offensive,player,False
+6649078,2nd Half,09:48,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",65-75,player_event,132,2,588.0,rebound,defensive,player,False
+6649078,2nd Half,09:24,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound defensive",65-75,player_event,134,2,564.0,rebound,defensive,player,False
+6649078,2nd Half,08:11,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound offensive",69-77,player_event,146,2,491.0,rebound,offensive,player,False
+6649078,2nd Half,08:07,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",69-77,player_event,148,2,487.0,rebound,defensive,player,False
+6649078,2nd Half,07:18,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",70-80,player_event,156,2,438.0,rebound,defensive,player,False
+6649078,2nd Half,06:47,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound offensive",70-82,player_event,160,2,407.0,rebound,offensive,player,False
+6649078,2nd Half,06:37,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",70-82,player_event,162,2,397.0,rebound,defensive,player,False
+6649078,2nd Half,06:01,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound offensive",70-85,player_event,177,2,361.0,rebound,offensive,player,False
+6649078,2nd Half,05:53,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound offensive",70-85,player_event,179,2,353.0,rebound,offensive,player,False
+6649078,2nd Half,05:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, rebound defensive",72-87,player_event,189,2,300.0,rebound,defensive,player,False
+6649078,2nd Half,04:31,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound offensive",72-87,player_event,191,2,271.0,rebound,offensive,player,False
+6649078,2nd Half,03:16,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",72-89,player_event,205,2,196.0,rebound,defensive,player,False
+6649078,2nd Half,02:45,Louisville,Memphis,Memphis,Team,"Team, rebound offensive team;",72-89,player_event,207,2,165.0,rebound,offensive,team,False
+6649078,2nd Half,02:13,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound offensive",72-91,player_event,212,2,133.0,rebound,offensive,player,False
+6649078,2nd Half,02:09,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",74-91,player_event,217,2,129.0,rebound,defensive,player,False
+6649078,2nd Half,01:38,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound offensive",74-91,player_event,222,2,98.0,rebound,offensive,player,False
+6649078,2nd Half,01:20,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",76-93,player_event,229,2,80.0,rebound,defensive,player,False
+6649078,2nd Half,01:19,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound defensive",76-94,player_event,234,2,79.0,rebound,defensive,player,False
+6649078,2nd Half,01:11,Louisville,Memphis,Louisville,Team,"Team, rebound offensive team;",76-94,player_event,236,2,71.0,rebound,offensive,team,False
+6649078,2nd Half,01:03,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound offensive",76-94,player_event,238,2,63.0,rebound,offensive,player,False
+6649078,2nd Half,00:53,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",76-94,player_event,240,2,53.0,rebound,defensive,player,False
+6649078,2nd Half,00:01,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",78-98,player_event,247,2,1.0,rebound,defensive,player,False

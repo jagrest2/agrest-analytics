@@ -1,0 +1,88 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649382,1st Half,6,19:09,UNCW,East Carolina,East Carolina,Cian Medley,"Cian Medley, rebound defensive",0-2,player_event,7,Cian Medley defensive rebound,1,1149.0,rebound,defensive,player,False
+6649382,1st Half,8,18:55,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",0-2,player_event,10,Patrick Wessler defensive rebound,1,1135.0,rebound,defensive,player,False
+6649382,1st Half,12,18:19,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",3-2,player_event,15,Patrick Wessler defensive rebound,1,1099.0,rebound,defensive,player,False
+6649382,1st Half,16,17:50,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",3-2,player_event,20,Patrick Wessler defensive rebound,1,1070.0,rebound,defensive,player,False
+6649382,1st Half,20,17:20,UNCW,East Carolina,East Carolina,Maxim Klitschko,"Maxim Klitschko, rebound defensive",6-2,player_event,24,Maxim Klitschko defensive rebound,1,1040.0,rebound,defensive,player,False
+6649382,1st Half,22,17:16,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",6-2,player_event,27,Patrick Wessler defensive rebound,1,1036.0,rebound,defensive,player,False
+6649382,1st Half,36,16:10,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",8-2,player_event,40,Patrick Wessler defensive rebound,1,970.0,rebound,defensive,player,False
+6649382,1st Half,39,15:39,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",10-2,player_event,44,Patrick Wessler defensive rebound,1,939.0,rebound,defensive,player,False
+6649382,1st Half,74,12:59,UNCW,East Carolina,UNCW,Spencer Elliott,"Spencer Elliott, rebound defensive",16-10,player_event,77,Spencer Elliott defensive rebound,1,779.0,rebound,defensive,player,False
+6649382,1st Half,78,12:23,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",19-10,player_event,82,Patrick Wessler defensive rebound,1,743.0,rebound,defensive,player,False
+6649382,1st Half,80,12:12,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",19-10,player_event,85,Patrick Wessler defensive rebound,1,732.0,rebound,defensive,player,False
+6649382,1st Half,82,12:07,UNCW,East Carolina,UNCW,Spencer Elliott,"Spencer Elliott, rebound defensive",19-10,player_event,88,Spencer Elliott defensive rebound,1,727.0,rebound,defensive,player,False
+6649382,1st Half,86,12:07,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",19-10,player_event,91,Team defensive rebound,1,727.0,rebound,defensive,team,False
+6649382,1st Half,96,12:05,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",19-10,player_event,101,Brycen Blaine defensive rebound,1,725.0,rebound,defensive,player,False
+6649382,1st Half,110,10:55,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",21-14,player_event,114,Team defensive rebound,1,655.0,rebound,defensive,team,False
+6649382,1st Half,117,10:26,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",22-16,player_event,120,Team defensive rebound,1,626.0,rebound,defensive,team,False
+6649382,1st Half,129,09:34,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",23-19,player_event,133,Patrick Wessler defensive rebound,1,574.0,rebound,defensive,player,False
+6649382,1st Half,133,09:30,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",23-19,player_event,138,Brycen Blaine defensive rebound,1,570.0,rebound,defensive,player,False
+6649382,1st Half,156,08:04,UNCW,East Carolina,East Carolina,Kaseem Watson,"Kaseem Watson, rebound defensive",25-24,player_event,159,Kaseem Watson defensive rebound,1,484.0,rebound,defensive,player,False
+6649382,1st Half,158,07:53,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",25-24,player_event,162,Jahnathan Lamothe defensive rebound,1,473.0,rebound,defensive,player,False
+6649382,1st Half,160,07:45,UNCW,East Carolina,East Carolina,Matthew Hinton,"Matthew Hinton, rebound defensive",25-24,player_event,165,Matthew Hinton defensive rebound,1,465.0,rebound,defensive,player,False
+6649382,1st Half,162,07:30,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",25-24,player_event,168,Patrick Wessler defensive rebound,1,450.0,rebound,defensive,player,False
+6649382,1st Half,169,07:15,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",26-24,player_event,174,Brycen Blaine defensive rebound,1,435.0,rebound,defensive,player,False
+6649382,1st Half,171,06:54,UNCW,East Carolina,East Carolina,Team,"Team, rebound defensive",26-24,player_event,177,Team defensive rebound,1,414.0,rebound,defensive,team,False
+6649382,1st Half,175,06:28,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",28-24,player_event,181,Jahnathan Lamothe defensive rebound,1,388.0,rebound,defensive,player,False
+6649382,1st Half,179,06:19,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",28-24,player_event,186,Patrick Wessler defensive rebound,1,379.0,rebound,defensive,player,False
+6649382,1st Half,181,06:02,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",28-24,player_event,189,Brycen Blaine defensive rebound,1,362.0,rebound,defensive,player,False
+6649382,1st Half,194,05:35,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",28-24,player_event,202,Jahnathan Lamothe defensive rebound,1,335.0,rebound,defensive,player,False
+6649382,1st Half,198,05:12,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",30-24,player_event,207,Team defensive rebound,1,312.0,rebound,defensive,team,False
+6649382,1st Half,207,04:37,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",30-26,player_event,215,Jahnathan Lamothe defensive rebound,1,277.0,rebound,defensive,player,False
+6649382,1st Half,209,04:25,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",30-26,player_event,218,Jahnathan Lamothe defensive rebound,1,265.0,rebound,defensive,player,False
+6649382,1st Half,211,04:15,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",30-26,player_event,220,Jahnathan Lamothe defensive rebound,1,255.0,rebound,defensive,player,False
+6649382,1st Half,213,03:56,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",30-26,player_event,223,Team defensive rebound,1,236.0,rebound,defensive,team,False
+6649382,1st Half,225,03:17,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",30-29,player_event,235,Patrick Wessler defensive rebound,1,197.0,rebound,defensive,player,False
+6649382,1st Half,229,03:17,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",30-29,player_event,238,Team defensive rebound,1,197.0,rebound,defensive,team,False
+6649382,1st Half,239,02:17,UNCW,East Carolina,East Carolina,Team,"Team, rebound defensive",31-29,player_event,249,Team defensive rebound,1,137.0,rebound,defensive,team,False
+6649382,1st Half,252,00:58,UNCW,East Carolina,UNCW,Xavier Brown,"Xavier Brown, rebound defensive",31-31,player_event,262,Xavier Brown defensive rebound,1,58.0,rebound,defensive,player,False
+6649382,1st Half,254,00:55,UNCW,East Carolina,UNCW,Gavin Walsh,"Gavin Walsh, rebound defensive",31-31,player_event,265,Gavin Walsh defensive rebound,1,55.0,rebound,defensive,player,False
+6649382,1st Half,259,00:48,UNCW,East Carolina,East Carolina,Kaseem Watson,"Kaseem Watson, rebound defensive",31-31,player_event,271,Kaseem Watson defensive rebound,1,48.0,rebound,defensive,player,False
+6649382,1st Half,271,00:00,UNCW,East Carolina,East Carolina,Team,"Team, rebound defensive",31-33,player_event,283,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6649382,2nd Half,10,19:35,UNCW,East Carolina,East Carolina,Kaseem Watson,"Kaseem Watson, rebound defensive",31-33,player_event,11,Kaseem Watson defensive rebound,2,1175.0,rebound,defensive,player,False
+6649382,2nd Half,12,19:19,UNCW,East Carolina,UNCW,CJ Luster,"CJ Luster, rebound defensive",31-33,player_event,14,CJ Luster defensive rebound,2,1159.0,rebound,defensive,player,False
+6649382,2nd Half,17,18:46,UNCW,East Carolina,UNCW,Tyler Nelson,"Tyler Nelson, rebound defensive",33-33,player_event,19,Tyler Nelson defensive rebound,2,1126.0,rebound,defensive,player,False
+6649382,2nd Half,37,17:27,UNCW,East Carolina,UNCW,CJ Luster,"CJ Luster, rebound defensive",38-38,player_event,38,CJ Luster defensive rebound,2,1047.0,rebound,defensive,player,False
+6649382,2nd Half,41,17:11,UNCW,East Carolina,UNCW,Tahlan Pettway,"Tahlan Pettway, rebound defensive",38-38,player_event,43,Tahlan Pettway defensive rebound,2,1031.0,rebound,defensive,player,False
+6649382,2nd Half,45,16:54,UNCW,East Carolina,UNCW,Gavin Walsh,"Gavin Walsh, rebound defensive",38-38,player_event,48,Gavin Walsh defensive rebound,2,1014.0,rebound,defensive,player,False
+6649382,2nd Half,49,16:24,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",41-38,player_event,53,Patrick Wessler defensive rebound,2,984.0,rebound,defensive,player,False
+6649382,2nd Half,64,15:58,UNCW,East Carolina,UNCW,Spencer Elliott,"Spencer Elliott, rebound defensive",41-38,player_event,68,Spencer Elliott defensive rebound,2,958.0,rebound,defensive,player,False
+6649382,2nd Half,66,15:45,UNCW,East Carolina,East Carolina,Maxim Klitschko,"Maxim Klitschko, rebound defensive",41-38,player_event,71,Maxim Klitschko defensive rebound,2,945.0,rebound,defensive,player,False
+6649382,2nd Half,71,15:26,UNCW,East Carolina,East Carolina,Trevor Best,"Trevor Best, rebound defensive",41-38,player_event,76,Trevor Best defensive rebound,2,926.0,rebound,defensive,player,False
+6649382,2nd Half,75,15:07,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",41-40,player_event,80,Brycen Blaine defensive rebound,2,907.0,rebound,defensive,player,False
+6649382,2nd Half,77,14:59,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",41-40,player_event,83,Team defensive rebound,2,899.0,rebound,defensive,team,False
+6649382,2nd Half,90,14:40,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",41-40,player_event,96,Brycen Blaine defensive rebound,2,880.0,rebound,defensive,player,False
+6649382,2nd Half,94,14:36,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",41-41,player_event,99,Jahnathan Lamothe defensive rebound,2,876.0,rebound,defensive,player,False
+6649382,2nd Half,96,14:11,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",41-41,player_event,102,Patrick Wessler defensive rebound,2,851.0,rebound,defensive,player,False
+6649382,2nd Half,101,13:28,UNCW,East Carolina,East Carolina,Cian Medley,"Cian Medley, rebound defensive",43-44,player_event,108,Cian Medley defensive rebound,2,808.0,rebound,defensive,player,False
+6649382,2nd Half,107,12:38,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",45-47,player_event,115,Jahnathan Lamothe defensive rebound,2,758.0,rebound,defensive,player,False
+6649382,2nd Half,109,12:31,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",45-47,player_event,118,Brycen Blaine defensive rebound,2,751.0,rebound,defensive,player,False
+6649382,2nd Half,111,12:22,UNCW,East Carolina,UNCW,Tyler Nelson,"Tyler Nelson, rebound defensive",45-47,player_event,121,Tyler Nelson defensive rebound,2,742.0,rebound,defensive,player,False
+6649382,2nd Half,123,11:50,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",45-47,player_event,133,Patrick Wessler defensive rebound,2,710.0,rebound,defensive,player,False
+6649382,2nd Half,125,11:36,UNCW,East Carolina,UNCW,Gavin Walsh,"Gavin Walsh, rebound defensive",45-47,player_event,136,Gavin Walsh defensive rebound,2,696.0,rebound,defensive,player,False
+6649382,2nd Half,139,10:13,UNCW,East Carolina,East Carolina,Kaseem Watson,"Kaseem Watson, rebound defensive",50-52,player_event,150,Kaseem Watson defensive rebound,2,613.0,rebound,defensive,player,False
+6649382,2nd Half,143,09:48,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",50-55,player_event,155,Brycen Blaine defensive rebound,2,588.0,rebound,defensive,player,False
+6649382,2nd Half,147,09:21,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",50-57,player_event,160,Brycen Blaine defensive rebound,2,561.0,rebound,defensive,player,False
+6649382,2nd Half,149,09:00,UNCW,East Carolina,UNCW,Tyler Nelson,"Tyler Nelson, rebound defensive",50-57,player_event,163,Tyler Nelson defensive rebound,2,540.0,rebound,defensive,player,False
+6649382,2nd Half,153,08:28,UNCW,East Carolina,UNCW,CJ Luster,"CJ Luster, rebound defensive",52-57,player_event,168,CJ Luster defensive rebound,2,508.0,rebound,defensive,player,False
+6649382,2nd Half,158,08:24,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",52-57,player_event,172,Team defensive rebound,2,504.0,rebound,defensive,team,False
+6649382,2nd Half,170,07:17,UNCW,East Carolina,UNCW,Gavin Walsh,"Gavin Walsh, rebound defensive",55-59,player_event,185,Gavin Walsh defensive rebound,2,437.0,rebound,defensive,player,False
+6649382,2nd Half,183,06:17,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, rebound defensive",61-62,player_event,198,Jahnathan Lamothe defensive rebound,2,377.0,rebound,defensive,player,False
+6649382,2nd Half,190,06:14,UNCW,East Carolina,East Carolina,Team,"Team, rebound defensive",62-62,player_event,204,Team defensive rebound,2,374.0,rebound,defensive,team,False
+6649382,2nd Half,192,05:50,UNCW,East Carolina,East Carolina,Maxim Klitschko,"Maxim Klitschko, rebound defensive",62-62,player_event,207,Maxim Klitschko defensive rebound,2,350.0,rebound,defensive,player,False
+6649382,2nd Half,197,05:10,UNCW,East Carolina,East Carolina,Maxim Klitschko,"Maxim Klitschko, rebound defensive",64-64,player_event,212,Maxim Klitschko defensive rebound,2,310.0,rebound,defensive,player,False
+6649382,2nd Half,207,04:50,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",64-67,player_event,221,Team defensive rebound,2,290.0,rebound,defensive,team,False
+6649382,2nd Half,209,04:49,UNCW,East Carolina,East Carolina,Trevor Best,"Trevor Best, rebound defensive",64-67,player_event,223,Trevor Best defensive rebound,2,289.0,rebound,defensive,player,False
+6649382,2nd Half,211,04:31,UNCW,East Carolina,East Carolina,Eli DeLaurier,"Eli DeLaurier, rebound defensive",64-67,player_event,226,Eli DeLaurier defensive rebound,2,271.0,rebound,defensive,player,False
+6649382,2nd Half,213,04:28,UNCW,East Carolina,UNCW,CJ Luster,"CJ Luster, rebound defensive",64-67,player_event,229,CJ Luster defensive rebound,2,268.0,rebound,defensive,player,False
+6649382,2nd Half,217,04:28,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",64-67,player_event,232,Team defensive rebound,2,268.0,rebound,defensive,team,False
+6649382,2nd Half,230,03:36,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, rebound defensive",67-70,player_event,244,Patrick Wessler defensive rebound,2,216.0,rebound,defensive,player,False
+6649382,2nd Half,238,02:06,UNCW,East Carolina,UNCW,CJ Luster,"CJ Luster, rebound defensive",70-71,player_event,251,CJ Luster defensive rebound,2,126.0,rebound,defensive,player,False
+6649382,2nd Half,242,01:52,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",70-71,player_event,254,Team defensive rebound,2,112.0,rebound,defensive,team,False
+6649382,2nd Half,244,01:51,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, rebound defensive",70-71,player_event,256,Brycen Blaine defensive rebound,2,111.0,rebound,defensive,player,False
+6649382,2nd Half,276,00:11,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",78-75,player_event,285,Team defensive rebound,2,11.0,rebound,defensive,team,False
+6649382,2nd Half,281,00:10,UNCW,East Carolina,UNCW,Tyler Nelson,"Tyler Nelson, rebound defensive",78-75,player_event,290,Tyler Nelson defensive rebound,2,10.0,rebound,defensive,player,False
+6649382,2nd Half,283,00:03,UNCW,East Carolina,UNCW,Xavier Brown,"Xavier Brown, rebound defensive",78-75,player_event,293,Xavier Brown defensive rebound,2,3.0,rebound,defensive,player,False
+6649382,2nd Half,289,00:03,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",78-75,player_event,298,Team defensive rebound,2,3.0,rebound,defensive,team,False
+6649382,2nd Half,292,00:03,UNCW,East Carolina,East Carolina,Trevor Best,"Trevor Best, rebound defensive",78-75,player_event,301,Trevor Best defensive rebound,2,3.0,rebound,defensive,player,False
+6649382,2nd Half,294,00:00,UNCW,East Carolina,UNCW,Team,"Team, rebound defensive",78-75,player_event,304,Team defensive rebound,2,0.0,rebound,defensive,team,False

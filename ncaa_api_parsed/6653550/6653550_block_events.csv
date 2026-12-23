@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653550,1st Half,41,15:37,UNC Greensboro,Elon,Elon,Randall Pettus II,"Randall Pettus II, block",6-8,player_event,44,Randall Pettus II blocks Jon Mani's two point layup,1,937.0,block
+6653550,1st Half,52,14:41,UNC Greensboro,Elon,UNC Greensboro,Zavier Fitch,"Zavier Fitch, block",8-10,player_event,54,Zavier Fitch blocks Caleb Zhu's two point layup,1,881.0,block
+6653550,1st Half,135,07:40,UNC Greensboro,Elon,Elon,Caleb Zhu,"Caleb Zhu, block",16-27,player_event,145,Caleb Zhu blocks Dionte Neal's two point layup,1,460.0,block
+6653550,1st Half,170,05:03,UNC Greensboro,Elon,UNC Greensboro,Zavier Fitch,"Zavier Fitch, block",22-29,player_event,182,Zavier Fitch blocks Korbin Dixon's two point layup,1,303.0,block

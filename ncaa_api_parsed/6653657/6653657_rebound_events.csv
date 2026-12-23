@@ -1,0 +1,78 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653657,1st Half,7,19:08,Rider,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",0-2,player_event,8,Baye Ndongo defensive rebound,1,1148.0,rebound,defensive,player,False
+6653657,1st Half,9,18:54,Rider,Pittsburgh,Rider,Bryce Baker,"Bryce Baker, rebound defensive",0-2,player_event,11,Bryce Baker defensive rebound,1,1134.0,rebound,defensive,player,False
+6653657,1st Half,13,18:31,Rider,Pittsburgh,Rider,Bryce Baker,"Bryce Baker, rebound defensive",3-2,player_event,16,Bryce Baker defensive rebound,1,1111.0,rebound,defensive,player,False
+6653657,1st Half,23,17:17,Rider,Pittsburgh,Rider,Team,"Team, rebound defensive",6-7,player_event,27,Team defensive rebound,1,1037.0,rebound,defensive,team,False
+6653657,1st Half,27,16:52,Rider,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",6-7,player_event,31,Baye Ndongo defensive rebound,1,1012.0,rebound,defensive,player,False
+6653657,1st Half,29,16:44,Rider,Pittsburgh,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",6-7,player_event,34,Akir Souare defensive rebound,1,1004.0,rebound,defensive,player,False
+6653657,1st Half,43,15:53,Rider,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",9-13,player_event,47,Baye Ndongo defensive rebound,1,953.0,rebound,defensive,player,False
+6653657,1st Half,56,14:21,Rider,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, rebound defensive",11-18,player_event,59,Jonathan Powell defensive rebound,1,861.0,rebound,defensive,player,False
+6653657,1st Half,58,14:16,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",11-18,player_event,62,Team defensive rebound,1,856.0,rebound,defensive,team,False
+6653657,1st Half,68,13:21,Rider,Pittsburgh,Rider,Segun Ezekiel Obe,"Segun Ezekiel Obe, rebound defensive",14-21,player_event,73,Segun Ezekiel Obe defensive rebound,1,801.0,rebound,defensive,player,False
+6653657,1st Half,78,12:31,Rider,Pittsburgh,Pittsburgh,Jalil Bethea,"Jalil Bethea, rebound defensive",14-24,player_event,83,Jalil Bethea defensive rebound,1,751.0,rebound,defensive,player,False
+6653657,1st Half,80,12:23,Rider,Pittsburgh,Rider,Khalil Farmer,"Khalil Farmer, rebound defensive",14-24,player_event,86,Khalil Farmer defensive rebound,1,743.0,rebound,defensive,player,False
+6653657,1st Half,95,11:20,Rider,Pittsburgh,Rider,Kam Wylie,"Kam Wylie, rebound defensive",16-26,player_event,101,Kam Wylie defensive rebound,1,680.0,rebound,defensive,player,False
+6653657,1st Half,108,10:54,Rider,Pittsburgh,Rider,Richie Rosa,"Richie Rosa, rebound defensive",16-26,player_event,114,Richie Rosa defensive rebound,1,654.0,rebound,defensive,player,False
+6653657,1st Half,116,10:25,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",19-26,player_event,121,Team defensive rebound,1,625.0,rebound,defensive,team,False
+6653657,1st Half,122,10:07,Rider,Pittsburgh,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",19-27,player_event,128,Akir Souare defensive rebound,1,607.0,rebound,defensive,player,False
+6653657,1st Half,124,09:55,Rider,Pittsburgh,Rider,Horace Simmons Jr.,"Horace Simmons Jr., rebound defensive",19-27,player_event,131,Horace Simmons Jr. defensive rebound,1,595.0,rebound,defensive,player,False
+6653657,1st Half,134,08:57,Rider,Pittsburgh,Rider,Richie Rosa,"Richie Rosa, rebound defensive",19-29,player_event,142,Richie Rosa defensive rebound,1,537.0,rebound,defensive,player,False
+6653657,1st Half,138,08:33,Rider,Pittsburgh,Rider,Rich Brisco,"Rich Brisco, rebound defensive",19-29,player_event,147,Rich Brisco defensive rebound,1,513.0,rebound,defensive,player,False
+6653657,1st Half,152,07:53,Rider,Pittsburgh,Pittsburgh,Armani Mighty,"Armani Mighty, rebound defensive",19-31,player_event,161,Armani Mighty defensive rebound,1,473.0,rebound,defensive,player,False
+6653657,1st Half,154,07:37,Rider,Pittsburgh,Pittsburgh,Armani Mighty,"Armani Mighty, rebound defensive",19-31,player_event,164,Armani Mighty defensive rebound,1,457.0,rebound,defensive,player,False
+6653657,1st Half,166,06:30,Rider,Pittsburgh,Rider,Stephen Avegah Semey,"Stephen Avegah Semey, rebound defensive",19-33,player_event,177,Stephen Avegah Semey defensive rebound,1,390.0,rebound,defensive,player,False
+6653657,1st Half,192,05:17,Rider,Pittsburgh,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",23-36,player_event,200,Akir Souare defensive rebound,1,317.0,rebound,defensive,player,False
+6653657,1st Half,196,05:15,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",23-36,player_event,203,Team defensive rebound,1,315.0,rebound,defensive,team,False
+6653657,1st Half,198,05:13,Rider,Pittsburgh,Rider,Ty Bevins,"Ty Bevins, rebound defensive",23-36,player_event,205,Ty Bevins defensive rebound,1,313.0,rebound,defensive,player,False
+6653657,1st Half,203,04:40,Rider,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, rebound defensive",23-36,player_event,211,Jonathan Powell defensive rebound,1,280.0,rebound,defensive,player,False
+6653657,1st Half,205,04:11,Rider,Pittsburgh,Rider,Ty Bevins,"Ty Bevins, rebound defensive",23-36,player_event,214,Ty Bevins defensive rebound,1,251.0,rebound,defensive,player,False
+6653657,1st Half,207,03:46,Rider,Pittsburgh,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",23-36,player_event,217,Akir Souare defensive rebound,1,226.0,rebound,defensive,player,False
+6653657,1st Half,209,03:34,Rider,Pittsburgh,Rider,Stephen Avegah Semey,"Stephen Avegah Semey, rebound defensive",23-36,player_event,220,Stephen Avegah Semey defensive rebound,1,214.0,rebound,defensive,player,False
+6653657,1st Half,211,03:23,Rider,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, rebound defensive",23-36,player_event,223,Jonathan Powell defensive rebound,1,203.0,rebound,defensive,player,False
+6653657,1st Half,241,01:52,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",25-45,player_event,251,Team defensive rebound,1,112.0,rebound,defensive,team,False
+6653657,1st Half,244,01:36,Rider,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, rebound defensive",25-45,player_event,255,Jonathan Powell defensive rebound,1,96.0,rebound,defensive,player,False
+6653657,1st Half,257,01:02,Rider,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",26-45,player_event,267,Chase Foster defensive rebound,1,62.0,rebound,defensive,player,False
+6653657,1st Half,261,00:22,Rider,Pittsburgh,Pittsburgh,Kraig Gilbert,"Kraig Gilbert, rebound defensive",26-48,player_event,272,Kraig Gilbert defensive rebound,1,22.0,rebound,defensive,player,False
+6653657,2nd Half,12,19:51,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",26-50,player_event,13,Team defensive rebound,2,1191.0,rebound,defensive,team,False
+6653657,2nd Half,14,19:25,Rider,Pittsburgh,Rider,Bryce Baker,"Bryce Baker, rebound defensive",26-50,player_event,16,Bryce Baker defensive rebound,2,1165.0,rebound,defensive,player,False
+6653657,2nd Half,22,18:49,Rider,Pittsburgh,Rider,Team,"Team, rebound defensive",29-52,player_event,23,Team defensive rebound,2,1129.0,rebound,defensive,team,False
+6653657,2nd Half,29,17:46,Rider,Pittsburgh,Rider,Khalil Farmer,"Khalil Farmer, rebound defensive",32-57,player_event,31,Khalil Farmer defensive rebound,2,1066.0,rebound,defensive,player,False
+6653657,2nd Half,35,17:23,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",32-57,player_event,37,Team defensive rebound,2,1043.0,rebound,defensive,team,False
+6653657,2nd Half,39,17:07,Rider,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",32-57,player_event,41,Chase Foster defensive rebound,2,1027.0,rebound,defensive,player,False
+6653657,2nd Half,48,16:10,Rider,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",34-59,player_event,51,Chase Foster defensive rebound,2,970.0,rebound,defensive,player,False
+6653657,2nd Half,52,15:45,Rider,Pittsburgh,Rider,Bryce Baker,"Bryce Baker, rebound defensive",34-59,player_event,56,Bryce Baker defensive rebound,2,945.0,rebound,defensive,player,False
+6653657,2nd Half,54,15:40,Rider,Pittsburgh,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, rebound defensive",34-59,player_event,59,A'lahn Sumler defensive rebound,2,940.0,rebound,defensive,player,False
+6653657,2nd Half,58,15:20,Rider,Pittsburgh,Rider,Khalil Farmer,"Khalil Farmer, rebound defensive",34-62,player_event,64,Khalil Farmer defensive rebound,2,920.0,rebound,defensive,player,False
+6653657,2nd Half,65,14:59,Rider,Pittsburgh,Rider,Team,"Team, rebound defensive",34-62,player_event,71,Team defensive rebound,2,899.0,rebound,defensive,team,False
+6653657,2nd Half,76,14:20,Rider,Pittsburgh,Rider,JJ Washington,"JJ Washington, rebound defensive",36-64,player_event,81,JJ Washington defensive rebound,2,860.0,rebound,defensive,player,False
+6653657,2nd Half,78,14:05,Rider,Pittsburgh,Rider,Stephen Avegah Semey,"Stephen Avegah Semey, rebound defensive",36-64,player_event,84,Stephen Avegah Semey defensive rebound,2,845.0,rebound,defensive,player,False
+6653657,2nd Half,88,13:14,Rider,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",38-66,player_event,94,Baye Ndongo defensive rebound,2,794.0,rebound,defensive,player,False
+6653657,2nd Half,92,13:11,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",38-67,player_event,97,Team defensive rebound,2,791.0,rebound,defensive,team,False
+6653657,2nd Half,94,13:07,Rider,Pittsburgh,Rider,Khalil Farmer,"Khalil Farmer, rebound defensive",38-67,player_event,100,Khalil Farmer defensive rebound,2,787.0,rebound,defensive,player,False
+6653657,2nd Half,113,12:04,Rider,Pittsburgh,Rider,Segun Ezekiel Obe,"Segun Ezekiel Obe, rebound defensive",41-69,player_event,117,Segun Ezekiel Obe defensive rebound,2,724.0,rebound,defensive,player,False
+6653657,2nd Half,115,11:58,Rider,Pittsburgh,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, rebound defensive",41-69,player_event,120,A'lahn Sumler defensive rebound,2,718.0,rebound,defensive,player,False
+6653657,2nd Half,126,10:58,Rider,Pittsburgh,Rider,JJ Washington,"JJ Washington, rebound defensive",44-71,player_event,131,JJ Washington defensive rebound,2,658.0,rebound,defensive,player,False
+6653657,2nd Half,129,10:43,Rider,Pittsburgh,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",46-71,player_event,135,Akir Souare defensive rebound,2,643.0,rebound,defensive,player,False
+6653657,2nd Half,131,10:38,Rider,Pittsburgh,Rider,Segun Ezekiel Obe,"Segun Ezekiel Obe, rebound defensive",46-71,player_event,138,Segun Ezekiel Obe defensive rebound,2,638.0,rebound,defensive,player,False
+6653657,2nd Half,138,10:15,Rider,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",46-71,player_event,146,Chase Foster defensive rebound,2,615.0,rebound,defensive,player,False
+6653657,2nd Half,142,09:41,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",46-71,player_event,151,Team defensive rebound,2,581.0,rebound,defensive,team,False
+6653657,2nd Half,148,08:53,Rider,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",46-74,player_event,158,Chase Foster defensive rebound,2,533.0,rebound,defensive,player,False
+6653657,2nd Half,169,07:35,Rider,Pittsburgh,Rider,Mark Butler,"Mark Butler, rebound defensive",48-80,player_event,180,Mark Butler defensive rebound,2,455.0,rebound,defensive,player,False
+6653657,2nd Half,172,07:02,Rider,Pittsburgh,Rider,Nasir Washington,"Nasir Washington, rebound defensive",50-80,player_event,184,Nasir Washington defensive rebound,2,422.0,rebound,defensive,player,False
+6653657,2nd Half,177,06:29,Rider,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, rebound defensive",50-80,player_event,190,Jonathan Powell defensive rebound,2,389.0,rebound,defensive,player,False
+6653657,2nd Half,179,06:13,Rider,Pittsburgh,Rider,Ty Bevins,"Ty Bevins, rebound defensive",50-80,player_event,193,Ty Bevins defensive rebound,2,373.0,rebound,defensive,player,False
+6653657,2nd Half,181,06:06,Rider,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, rebound defensive",50-80,player_event,196,Jonathan Powell defensive rebound,2,366.0,rebound,defensive,player,False
+6653657,2nd Half,198,05:38,Rider,Pittsburgh,Pittsburgh,Dominique Diomande,"Dominique Diomande, rebound defensive",50-83,player_event,211,Dominique Diomande defensive rebound,2,338.0,rebound,defensive,player,False
+6653657,2nd Half,211,04:45,Rider,Pittsburgh,Pittsburgh,Macari Moore,"Macari Moore, rebound defensive",50-85,player_event,224,Macari Moore defensive rebound,2,285.0,rebound,defensive,player,False
+6653657,2nd Half,213,04:44,Rider,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",50-85,player_event,227,Baye Ndongo defensive rebound,2,284.0,rebound,defensive,player,False
+6653657,2nd Half,219,04:44,Rider,Pittsburgh,Pittsburgh,Team,"Team, rebound defensive",50-85,player_event,232,Team defensive rebound,2,284.0,rebound,defensive,team,False
+6653657,2nd Half,221,04:42,Rider,Pittsburgh,Rider,Stephen Avegah Semey,"Stephen Avegah Semey, rebound defensive",50-85,player_event,234,Stephen Avegah Semey defensive rebound,2,282.0,rebound,defensive,player,False
+6653657,2nd Half,228,04:10,Rider,Pittsburgh,Rider,Team,"Team, rebound defensive",53-85,player_event,241,Team defensive rebound,2,250.0,rebound,defensive,team,False
+6653657,2nd Half,230,03:48,Rider,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",53-85,player_event,244,Chase Foster defensive rebound,2,228.0,rebound,defensive,player,False
+6653657,2nd Half,244,03:05,Rider,Pittsburgh,Pittsburgh,Kraig Gilbert,"Kraig Gilbert, rebound defensive",53-88,player_event,258,Kraig Gilbert defensive rebound,2,185.0,rebound,defensive,player,False
+6653657,2nd Half,246,02:51,Rider,Pittsburgh,Rider,Team,"Team, rebound defensive",53-88,player_event,261,Team defensive rebound,2,171.0,rebound,defensive,team,False
+6653657,2nd Half,255,01:50,Rider,Pittsburgh,Pittsburgh,Dominique Diomande,"Dominique Diomande, rebound defensive",53-90,player_event,271,Dominique Diomande defensive rebound,2,110.0,rebound,defensive,player,False
+6653657,2nd Half,261,01:21,Rider,Pittsburgh,Rider,Team,"Team, rebound defensive",53-90,player_event,276,Team defensive rebound,2,81.0,rebound,defensive,team,False
+6653657,2nd Half,271,00:07,Rider,Pittsburgh,Rider,JJ Washington,"JJ Washington, rebound defensive",56-95,player_event,286,JJ Washington defensive rebound,2,7.0,rebound,defensive,player,False
+6653657,2nd Half,273,00:03,Rider,Pittsburgh,Rider,Segun Ezekiel Obe,"Segun Ezekiel Obe, rebound defensive",56-95,player_event,289,Segun Ezekiel Obe defensive rebound,2,3.0,rebound,defensive,player,False
+6653657,2nd Half,277,00:00,Rider,Pittsburgh,Pittsburgh,Jalil Bethea,"Jalil Bethea, rebound defensive",57-95,player_event,292,Jalil Bethea defensive rebound,2,0.0,rebound,defensive,player,False

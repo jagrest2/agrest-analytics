@@ -1,0 +1,95 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651893,1st Half,17,17:26,FGCU,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul personal",2-4,player_event,20,Isaiah Malone personal foul (Bryson Lucas draws the foul),1,1046.0,foul_committed,personal
+6651893,1st Half,18,17:26,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, foulon",2-4,player_event,20,Isaiah Malone personal foul (Bryson Lucas draws the foul),1,1046.0,foul_drawn,
+6651893,1st Half,21,17:21,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foul shooting",2-4,player_event,23,Justin Houser shooting foul (John Bol draws the foul),1,1041.0,foul_committed,shooting
+6651893,1st Half,22,17:21,FGCU,UCF,UCF,John Bol,"John Bol, foulon",2-4,player_event,23,Justin Houser shooting foul (John Bol draws the foul),1,1041.0,foul_drawn,
+6651893,1st Half,35,16:14,FGCU,UCF,FGCU,Darren Williams,"Darren Williams, foul personal",5-8,player_event,36,Darren Williams personal foul (Dior Johnson draws the foul),1,974.0,foul_committed,personal
+6651893,1st Half,36,16:14,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",5-8,player_event,36,Darren Williams personal foul (Dior Johnson draws the foul),1,974.0,foul_drawn,
+6651893,1st Half,48,15:18,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, foul personal",5-10,player_event,50,Lewis Walker personal foul (Charles Outlaw draws the foul),1,918.0,foul_committed,personal
+6651893,1st Half,49,15:18,FGCU,UCF,FGCU,Charles Outlaw,"Charles Outlaw, foulon",5-10,player_event,50,Lewis Walker personal foul (Charles Outlaw draws the foul),1,918.0,foul_drawn,
+6651893,1st Half,52,15:13,FGCU,UCF,UCF,Churchill Abass,"Churchill Abass, foul shooting",5-10,player_event,53,Churchill Abass shooting foul (Chase Konieczny draws the foul),1,913.0,foul_committed,shooting
+6651893,1st Half,53,15:13,FGCU,UCF,FGCU,Chase Konieczny,"Chase Konieczny, foulon",5-10,player_event,53,Churchill Abass shooting foul (Chase Konieczny draws the foul),1,913.0,foul_drawn,
+6651893,1st Half,76,12:49,FGCU,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foul personal",9-15,player_event,81,Elijah Hulsewe personal foul (Justin Houser draws the foul),1,769.0,foul_committed,personal
+6651893,1st Half,77,12:49,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foulon",9-15,player_event,81,Elijah Hulsewe personal foul (Justin Houser draws the foul),1,769.0,foul_drawn,
+6651893,1st Half,86,12:41,FGCU,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foul shooting",9-15,player_event,90,Elijah Hulsewe shooting foul (Justin Houser draws the foul),1,761.0,foul_committed,shooting
+6651893,1st Half,87,12:41,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foulon",9-15,player_event,90,Elijah Hulsewe shooting foul (Justin Houser draws the foul),1,761.0,foul_drawn,
+6651893,1st Half,94,12:41,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, foul personal",11-15,player_event,97,Bryson Lucas personal foul (Lewis Walker draws the foul),1,761.0,foul_committed,personal
+6651893,1st Half,95,12:41,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",11-15,player_event,97,Bryson Lucas personal foul (Lewis Walker draws the foul),1,761.0,foul_drawn,
+6651893,1st Half,106,11:04,FGCU,UCF,FGCU,Charles Outlaw,"Charles Outlaw, foul shooting",13-18,player_event,110,Charles Outlaw shooting foul (Lewis Walker draws the foul),1,664.0,foul_committed,shooting
+6651893,1st Half,107,11:04,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",13-18,player_event,110,Charles Outlaw shooting foul (Lewis Walker draws the foul),1,664.0,foul_drawn,
+6651893,1st Half,115,10:34,FGCU,UCF,UCF,John Bol,"John Bol, foul personal",13-20,player_event,120,John Bol personal foul (Charles Outlaw draws the foul),1,634.0,foul_committed,personal
+6651893,1st Half,116,10:34,FGCU,UCF,FGCU,Charles Outlaw,"Charles Outlaw, foulon",13-20,player_event,120,John Bol personal foul (Charles Outlaw draws the foul),1,634.0,foul_drawn,
+6651893,1st Half,128,09:30,FGCU,UCF,FGCU,Chase Konieczny,"Chase Konieczny, foul personal",17-20,player_event,136,Chase Konieczny personal foul (Lewis Walker draws the foul),1,570.0,foul_committed,personal
+6651893,1st Half,129,09:30,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",17-20,player_event,136,Chase Konieczny personal foul (Lewis Walker draws the foul),1,570.0,foul_drawn,
+6651893,1st Half,172,04:34,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, foul personal",27-30,player_event,188,Turk Brown personal foul (Arturo Dean draws the foul),1,274.0,foul_committed,personal
+6651893,1st Half,173,04:34,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",27-30,player_event,188,Turk Brown personal foul (Arturo Dean draws the foul),1,274.0,foul_drawn,
+6651893,1st Half,194,04:11,FGCU,UCF,FGCU,Matt McCarthy,"Matt McCarthy, foul shooting",27-32,player_event,211,Matt McCarthy shooting foul (Mister Dean draws the foul),1,251.0,foul_committed,shooting
+6651893,1st Half,195,04:11,FGCU,UCF,UCF,Mister Dean,"Mister Dean, foulon",27-32,player_event,211,Matt McCarthy shooting foul (Mister Dean draws the foul),1,251.0,foul_drawn,
+6651893,1st Half,198,03:53,FGCU,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul shooting",27-32,player_event,214,Isaiah Malone shooting foul (Justin Houser draws the foul),1,233.0,foul_committed,shooting
+6651893,1st Half,199,03:53,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foulon",27-32,player_event,214,Isaiah Malone shooting foul (Justin Houser draws the foul),1,233.0,foul_drawn,
+6651893,1st Half,214,02:41,FGCU,UCF,UCF,Cayden Vasko,"Cayden Vasko, foul personal",32-32,player_event,231,Cayden Vasko personal foul (Turk Brown draws the foul),1,161.0,foul_committed,personal
+6651893,1st Half,215,02:41,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, foulon",32-32,player_event,231,Cayden Vasko personal foul (Turk Brown draws the foul),1,161.0,foul_drawn,
+6651893,1st Half,236,00:06,FGCU,UCF,FGCU,Darren Williams,"Darren Williams, foul personal",38-34,player_event,253,Darren Williams personal foul (Dior Johnson draws the foul),1,6.0,foul_committed,personal
+6651893,1st Half,237,00:06,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",38-34,player_event,253,Darren Williams personal foul (Dior Johnson draws the foul),1,6.0,foul_drawn,
+6651893,2nd Half,13,18:24,FGCU,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul shooting",41-39,player_event,15,Isaiah Malone shooting foul (Justin Houser draws the foul),2,1104.0,foul_committed,shooting
+6651893,2nd Half,14,18:24,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foulon",41-39,player_event,15,Isaiah Malone shooting foul (Justin Houser draws the foul),2,1104.0,foul_drawn,
+6651893,2nd Half,21,18:10,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foul shooting",42-41,player_event,22,Justin Houser shooting foul (Isaiah Malone draws the foul),2,1090.0,foul_committed,shooting
+6651893,2nd Half,22,18:10,FGCU,UCF,UCF,Isaiah Malone,"Isaiah Malone, foulon",42-41,player_event,22,Justin Houser shooting foul (Isaiah Malone draws the foul),2,1090.0,foul_drawn,
+6651893,2nd Half,31,17:39,FGCU,UCF,FGCU,Darren Williams,"Darren Williams, foul shooting",42-42,player_event,32,Darren Williams shooting foul (Dior Johnson draws the foul),2,1059.0,foul_committed,shooting
+6651893,2nd Half,32,17:39,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",42-42,player_event,32,Darren Williams shooting foul (Dior Johnson draws the foul),2,1059.0,foul_drawn,
+6651893,2nd Half,35,17:24,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, foul personal",42-44,player_event,35,Lewis Walker personal foul (Bryson Lucas draws the foul),2,1044.0,foul_committed,personal
+6651893,2nd Half,36,17:24,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, foulon",42-44,player_event,35,Lewis Walker personal foul (Bryson Lucas draws the foul),2,1044.0,foul_drawn,
+6651893,2nd Half,38,17:05,FGCU,UCF,FGCU,Matt McCarthy,"Matt McCarthy, foul personal",44-44,player_event,37,Matt McCarthy personal foul (Dior Johnson draws the foul),2,1025.0,foul_committed,personal
+6651893,2nd Half,39,17:05,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",44-44,player_event,37,Matt McCarthy personal foul (Dior Johnson draws the foul),2,1025.0,foul_drawn,
+6651893,2nd Half,40,16:59,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, foul shooting",44-44,player_event,38,Turk Brown shooting foul (Dior Johnson draws the foul),2,1019.0,foul_committed,shooting
+6651893,2nd Half,41,16:59,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",44-44,player_event,38,Turk Brown shooting foul (Dior Johnson draws the foul),2,1019.0,foul_drawn,
+6651893,2nd Half,63,14:44,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foul personal",47-49,player_event,63,Justin Houser personal foul (Elijah Hulsewe draws the foul),2,884.0,foul_committed,personal
+6651893,2nd Half,64,14:44,FGCU,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foulon",47-49,player_event,63,Justin Houser personal foul (Elijah Hulsewe draws the foul),2,884.0,foul_drawn,
+6651893,2nd Half,80,13:05,FGCU,UCF,FGCU,Matt McCarthy,"Matt McCarthy, foul shooting",49-56,player_event,79,Matt McCarthy shooting foul (Arturo Dean draws the foul),2,785.0,foul_committed,shooting
+6651893,2nd Half,81,13:05,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",49-56,player_event,79,Matt McCarthy shooting foul (Arturo Dean draws the foul),2,785.0,foul_drawn,
+6651893,2nd Half,96,12:31,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, foul shooting",49-60,player_event,95,Bryson Lucas shooting foul (Dior Johnson draws the foul),2,751.0,foul_committed,shooting
+6651893,2nd Half,97,12:31,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",49-60,player_event,95,Bryson Lucas shooting foul (Dior Johnson draws the foul),2,751.0,foul_drawn,
+6651893,2nd Half,116,10:38,FGCU,UCF,UCF,John Bol,"John Bol, foul personal",57-63,player_event,116,John Bol personal foul (Justin Houser draws the foul),2,638.0,foul_committed,personal
+6651893,2nd Half,117,10:38,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foulon",57-63,player_event,116,John Bol personal foul (Justin Houser draws the foul),2,638.0,foul_drawn,
+6651893,2nd Half,118,10:24,FGCU,UCF,UCF,Jason Asemota,"Jason Asemota, foul shooting",57-63,player_event,117,Jason Asemota shooting foul (Bryson Lucas draws the foul),2,624.0,foul_committed,shooting
+6651893,2nd Half,119,10:24,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, foulon",57-63,player_event,117,Jason Asemota shooting foul (Bryson Lucas draws the foul),2,624.0,foul_drawn,
+6651893,2nd Half,120,10:11,FGCU,UCF,FGCU,Darren Williams,"Darren Williams, foul shooting",59-63,player_event,118,Darren Williams shooting foul (John Bol draws the foul),2,611.0,foul_committed,shooting
+6651893,2nd Half,121,10:11,FGCU,UCF,UCF,John Bol,"John Bol, foulon",59-63,player_event,118,Darren Williams shooting foul (John Bol draws the foul),2,611.0,foul_drawn,
+6651893,2nd Half,128,09:45,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, foul personal",62-64,player_event,125,Bryson Lucas personal foul (Lewis Walker draws the foul),2,585.0,foul_committed,personal
+6651893,2nd Half,129,09:45,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",62-64,player_event,125,Bryson Lucas personal foul (Lewis Walker draws the foul),2,585.0,foul_drawn,
+6651893,2nd Half,134,09:37,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, foul personal",62-64,player_event,131,Bryson Lucas personal foul (John Bol draws the foul),2,577.0,foul_committed,personal
+6651893,2nd Half,135,09:37,FGCU,UCF,UCF,John Bol,"John Bol, foulon",62-64,player_event,131,Bryson Lucas personal foul (John Bol draws the foul),2,577.0,foul_drawn,
+6651893,2nd Half,144,09:13,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, foul personal",62-65,player_event,140,Arturo Dean personal foul (Turk Brown draws the foul),2,553.0,foul_committed,personal
+6651893,2nd Half,145,09:13,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, foulon",62-65,player_event,140,Arturo Dean personal foul (Turk Brown draws the foul),2,553.0,foul_drawn,
+6651893,2nd Half,150,08:29,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, foul shooting",62-68,player_event,146,Arturo Dean shooting foul (Turk Brown draws the foul),2,509.0,foul_committed,shooting
+6651893,2nd Half,151,08:29,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, foulon",62-68,player_event,146,Arturo Dean shooting foul (Turk Brown draws the foul),2,509.0,foul_drawn,
+6651893,2nd Half,158,08:13,FGCU,UCF,FGCU,"Jackson ""BB"" Washington","Jackson ""BB"" Washington, foul personal",64-68,player_event,153,"Jackson ""BB"" Washington personal foul (Arturo Dean draws the foul)",2,493.0,foul_committed,personal
+6651893,2nd Half,159,08:13,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",64-68,player_event,153,"Jackson ""BB"" Washington personal foul (Arturo Dean draws the foul)",2,493.0,foul_drawn,
+6651893,2nd Half,166,07:43,FGCU,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul shooting",64-69,player_event,161,Isaiah Malone shooting foul (George Washington III draws the foul),2,463.0,foul_committed,shooting
+6651893,2nd Half,167,07:43,FGCU,UCF,FGCU,George Washington III,"George Washington III, foulon",64-69,player_event,161,Isaiah Malone shooting foul (George Washington III draws the foul),2,463.0,foul_drawn,
+6651893,2nd Half,177,07:40,FGCU,UCF,UCF,Mister Dean,"Mister Dean, foul shooting",66-69,player_event,172,"Mister Dean shooting foul (Jackson ""BB"" Washington draws the foul)",2,460.0,foul_committed,shooting
+6651893,2nd Half,178,07:40,FGCU,UCF,FGCU,"Jackson ""BB"" Washington","Jackson ""BB"" Washington, foulon",66-69,player_event,172,"Mister Dean shooting foul (Jackson ""BB"" Washington draws the foul)",2,460.0,foul_drawn,
+6651893,2nd Half,184,06:04,FGCU,UCF,UCF,Mister Dean,"Mister Dean, foul personal",70-71,player_event,178,Mister Dean personal foul (Turk Brown draws the foul),2,364.0,foul_committed,personal
+6651893,2nd Half,185,06:04,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, foulon",70-71,player_event,178,Mister Dean personal foul (Turk Brown draws the foul),2,364.0,foul_drawn,
+6651893,2nd Half,194,05:49,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, foul shooting",71-71,player_event,187,Turk Brown shooting foul (Lewis Walker draws the foul),2,349.0,foul_committed,shooting
+6651893,2nd Half,195,05:49,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",71-71,player_event,187,Turk Brown shooting foul (Lewis Walker draws the foul),2,349.0,foul_drawn,
+6651893,2nd Half,201,04:51,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, foul shooting",73-73,player_event,195,Turk Brown shooting foul (Arturo Dean draws the foul),2,291.0,foul_committed,shooting
+6651893,2nd Half,202,04:51,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",73-73,player_event,195,Turk Brown shooting foul (Arturo Dean draws the foul),2,291.0,foul_drawn,
+6651893,2nd Half,209,04:35,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, foul shooting",73-74,player_event,202,"Lewis Walker shooting foul (Jackson ""BB"" Washington draws the foul)",2,275.0,foul_committed,shooting
+6651893,2nd Half,210,04:35,FGCU,UCF,FGCU,"Jackson ""BB"" Washington","Jackson ""BB"" Washington, foulon",73-74,player_event,202,"Lewis Walker shooting foul (Jackson ""BB"" Washington draws the foul)",2,275.0,foul_drawn,
+6651893,2nd Half,220,03:05,FGCU,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul shooting",76-79,player_event,214,Isaiah Malone shooting foul (George Washington III draws the foul),2,185.0,foul_committed,shooting
+6651893,2nd Half,221,03:05,FGCU,UCF,FGCU,George Washington III,"George Washington III, foulon",76-79,player_event,214,Isaiah Malone shooting foul (George Washington III draws the foul),2,185.0,foul_drawn,
+6651893,2nd Half,240,01:06,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, foul shooting",80-81,player_event,235,Justin Houser shooting foul (John Bol draws the foul),2,66.0,foul_committed,shooting
+6651893,2nd Half,241,01:06,FGCU,UCF,UCF,John Bol,"John Bol, foulon",80-81,player_event,235,Justin Houser shooting foul (John Bol draws the foul),2,66.0,foul_drawn,
+6651893,2nd Half,253,00:38,FGCU,UCF,FGCU,Matt McCarthy,"Matt McCarthy, foul personal",80-81,player_event,247,Matt McCarthy personal foul (Arturo Dean draws the foul),2,38.0,foul_committed,personal
+6651893,2nd Half,254,00:38,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",80-81,player_event,247,Matt McCarthy personal foul (Arturo Dean draws the foul),2,38.0,foul_drawn,
+6651893,1 OT,18,02:15,FGCU,UCF,FGCU,Darren Williams,"Darren Williams, foul personal",87-89,player_event,20,Darren Williams personal foul (Dior Johnson draws the foul),3,135.0,foul_committed,personal
+6651893,1 OT,19,02:15,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",87-89,player_event,20,Darren Williams personal foul (Dior Johnson draws the foul),3,135.0,foul_drawn,
+6651893,1 OT,30,01:06,FGCU,UCF,FGCU,Matt McCarthy,"Matt McCarthy, foul personal",90-90,player_event,32,Matt McCarthy personal foul (Dior Johnson draws the foul),3,66.0,foul_committed,personal
+6651893,1 OT,31,01:06,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",90-90,player_event,32,Matt McCarthy personal foul (Dior Johnson draws the foul),3,66.0,foul_drawn,
+6651893,1 OT,34,00:51,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, foul personal",90-92,player_event,35,"Arturo Dean personal foul (Jackson ""BB"" Washington draws the foul)",3,51.0,foul_committed,personal
+6651893,1 OT,35,00:51,FGCU,UCF,FGCU,"Jackson ""BB"" Washington","Jackson ""BB"" Washington, foulon",90-92,player_event,35,"Arturo Dean personal foul (Jackson ""BB"" Washington draws the foul)",3,51.0,foul_drawn,
+6651893,1 OT,39,00:17,FGCU,UCF,FGCU,Chase Konieczny,"Chase Konieczny, foul personal",92-94,player_event,40,Chase Konieczny personal foul (Dior Johnson draws the foul),3,17.0,foul_committed,personal
+6651893,1 OT,40,00:17,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",92-94,player_event,40,Chase Konieczny personal foul (Dior Johnson draws the foul),3,17.0,foul_drawn,
+6651893,1 OT,43,00:01,FGCU,UCF,FGCU,"Jackson ""BB"" Washington","Jackson ""BB"" Washington, foul personal",95-96,player_event,43,"Jackson ""BB"" Washington personal foul (Dior Johnson draws the foul)",3,1.0,foul_committed,personal
+6651893,1 OT,44,00:01,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",95-96,player_event,43,"Jackson ""BB"" Washington personal foul (Dior Johnson draws the foul)",3,1.0,foul_drawn,

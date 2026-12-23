@@ -1,0 +1,35 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6624363\6624363_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+   team  points  est_possessions  off_eff  def_eff
+McNeese      99             70.1    141.2    109.5
+    UAB      78             71.2    109.5    141.2
+
+TEAM MINUTES VALIDATION
+   team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+McNeese        12000.0       14             12000            0.0          200.0       PASS
+    UAB        12000.0       12             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 06:43:00 (62-82)
+Sustained analytically final: 2nd Half 06:43:00 (62-82)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 06:43:00 (62-82) — Christian Nitu, 3pt jumpshot   missed
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+   team  points est_possessions  off_eff  def_eff
+McNeese      82          61.125    134.2    101.0
+    UAB      62          61.400    101.0    134.2
+Game ID: 6624363
+Total records: 570
+Periods found: 2

@@ -1,0 +1,49 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651243,1st Half,25,16:51,ETSU,NC State,ETSU,Maki Johnson,"Maki Johnson, foul personal",3-3,player_event,31,Maki Johnson personal foul (Darius Adams draws the foul),1,1011.0,foul_committed,personal
+6651243,1st Half,26,16:51,ETSU,NC State,NC State,Darius Adams,"Darius Adams, foulon",3-3,player_event,31,Maki Johnson personal foul (Darius Adams draws the foul),1,1011.0,foul_drawn,
+6651243,1st Half,44,14:52,ETSU,NC State,ETSU,Maki Johnson,"Maki Johnson, foul shooting",7-3,player_event,52,Maki Johnson shooting foul (Preston Edmead draws the foul),1,892.0,foul_committed,shooting
+6651243,1st Half,45,14:52,ETSU,NC State,NC State,Preston Edmead,"Preston Edmead, foulon",7-3,player_event,52,Maki Johnson shooting foul (Preston Edmead draws the foul),1,892.0,foul_drawn,
+6651243,1st Half,55,13:18,ETSU,NC State,ETSU,Elton Smith,"Elton Smith, foul personal",12-8,player_event,62,Elton Smith personal foul (Preston Edmead draws the foul),1,798.0,foul_committed,personal
+6651243,1st Half,56,13:18,ETSU,NC State,NC State,Preston Edmead,"Preston Edmead, foulon",12-8,player_event,62,Elton Smith personal foul (Preston Edmead draws the foul),1,798.0,foul_drawn,
+6651243,1st Half,84,11:14,ETSU,NC State,ETSU,Tyran Mason,"Tyran Mason, foul personal",16-10,player_event,92,Tyran Mason personal foul (Ven-Allen Lubin draws the foul),1,674.0,foul_committed,personal
+6651243,1st Half,85,11:14,ETSU,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, foulon",16-10,player_event,92,Tyran Mason personal foul (Ven-Allen Lubin draws the foul),1,674.0,foul_drawn,
+6651243,1st Half,117,08:36,ETSU,NC State,ETSU,Kendall Campbell,"Kendall Campbell, foul personal",18-12,player_event,128,Kendall Campbell personal foul (Zymicah Wilkins draws the foul),1,516.0,foul_committed,personal
+6651243,1st Half,118,08:36,ETSU,NC State,NC State,Zymicah Wilkins,"Zymicah Wilkins, foulon",18-12,player_event,128,Kendall Campbell personal foul (Zymicah Wilkins draws the foul),1,516.0,foul_drawn,
+6651243,1st Half,123,07:50,ETSU,NC State,ETSU,BJ Ward,"BJ Ward, foul personal",20-14,player_event,133,BJ Ward personal foul (Preston Edmead draws the foul),1,470.0,foul_committed,personal
+6651243,1st Half,124,07:50,ETSU,NC State,NC State,Preston Edmead,"Preston Edmead, foulon",20-14,player_event,133,BJ Ward personal foul (Preston Edmead draws the foul),1,470.0,foul_drawn,
+6651243,1st Half,130,07:12,ETSU,NC State,NC State,Zymicah Wilkins,"Zymicah Wilkins, foul personal",20-16,player_event,139,Zymicah Wilkins personal foul (BJ Ward draws the foul),1,432.0,foul_committed,personal
+6651243,1st Half,131,07:12,ETSU,NC State,ETSU,BJ Ward,"BJ Ward, foulon",20-16,player_event,139,Zymicah Wilkins personal foul (BJ Ward draws the foul),1,432.0,foul_drawn,
+6651243,1st Half,134,06:51,ETSU,NC State,ETSU,BJ Ward,"BJ Ward, foul personal",23-16,player_event,142,BJ Ward personal foul (Preston Edmead draws the foul),1,411.0,foul_committed,personal
+6651243,1st Half,135,06:51,ETSU,NC State,NC State,Preston Edmead,"Preston Edmead, foulon",23-16,player_event,142,BJ Ward personal foul (Preston Edmead draws the foul),1,411.0,foul_drawn,
+6651243,1st Half,143,06:18,ETSU,NC State,NC State,Christian Hammond,"Christian Hammond, foul personal",23-21,player_event,150,Christian Hammond personal foul (Trevor Hennig draws the foul),1,378.0,foul_committed,personal
+6651243,1st Half,144,06:18,ETSU,NC State,ETSU,Trevor Hennig,"Trevor Hennig, foulon",23-21,player_event,150,Christian Hammond personal foul (Trevor Hennig draws the foul),1,378.0,foul_drawn,
+6651243,1st Half,187,02:18,ETSU,NC State,ETSU,Marqus Marion,"Marqus Marion, foul shooting",31-34,player_event,198,Marqus Marion shooting foul (Preston Edmead draws the foul),1,138.0,foul_committed,shooting
+6651243,1st Half,188,02:18,ETSU,NC State,NC State,Preston Edmead,"Preston Edmead, foulon",31-34,player_event,198,Marqus Marion shooting foul (Preston Edmead draws the foul),1,138.0,foul_drawn,
+6651243,2nd Half,9,19:00,ETSU,NC State,NC State,Kyle Evans,"Kyle Evans, foul shooting",39-38,player_event,9,Kyle Evans shooting foul (Marqus Marion draws the foul),2,1140.0,foul_committed,shooting
+6651243,2nd Half,10,19:00,ETSU,NC State,ETSU,Marqus Marion,"Marqus Marion, foulon",39-38,player_event,9,Kyle Evans shooting foul (Marqus Marion draws the foul),2,1140.0,foul_drawn,
+6651243,2nd Half,13,18:47,ETSU,NC State,ETSU,Kendall Campbell,"Kendall Campbell, foul personal",41-38,player_event,13,Kendall Campbell personal foul (Kyle Evans draws the foul),2,1127.0,foul_committed,personal
+6651243,2nd Half,14,18:47,ETSU,NC State,NC State,Kyle Evans,"Kyle Evans, foulon",41-38,player_event,13,Kendall Campbell personal foul (Kyle Evans draws the foul),2,1127.0,foul_drawn,
+6651243,2nd Half,71,13:06,ETSU,NC State,ETSU,Tyran Mason,"Tyran Mason, foul shooting",52-47,player_event,80,Tyran Mason shooting foul (Kyle Evans draws the foul),2,786.0,foul_committed,shooting
+6651243,2nd Half,72,13:06,ETSU,NC State,NC State,Kyle Evans,"Kyle Evans, foulon",52-47,player_event,80,Tyran Mason shooting foul (Kyle Evans draws the foul),2,786.0,foul_drawn,
+6651243,2nd Half,99,10:24,ETSU,NC State,NC State,Christian Hammond,"Christian Hammond, foul personal",52-55,player_event,111,Christian Hammond personal foul (Trevor Hennig draws the foul),2,624.0,foul_committed,personal
+6651243,2nd Half,100,10:24,ETSU,NC State,ETSU,Trevor Hennig,"Trevor Hennig, foulon",52-55,player_event,111,Christian Hammond personal foul (Trevor Hennig draws the foul),2,624.0,foul_drawn,
+6651243,2nd Half,106,09:57,ETSU,NC State,NC State,Eemeli Yalaho,"Eemeli Yalaho, foul personal",52-57,player_event,117,Eemeli Yalaho personal foul (Elton Smith draws the foul),2,597.0,foul_committed,personal
+6651243,2nd Half,107,09:57,ETSU,NC State,ETSU,Elton Smith,"Elton Smith, foulon",52-57,player_event,117,Eemeli Yalaho personal foul (Elton Smith draws the foul),2,597.0,foul_drawn,
+6651243,2nd Half,108,09:55,ETSU,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, foul shooting",52-57,player_event,118,Ven-Allen Lubin shooting foul (Jayden Cooper draws the foul),2,595.0,foul_committed,shooting
+6651243,2nd Half,109,09:55,ETSU,NC State,ETSU,Jayden Cooper,"Jayden Cooper, foulon",52-57,player_event,118,Ven-Allen Lubin shooting foul (Jayden Cooper draws the foul),2,595.0,foul_drawn,
+6651243,2nd Half,133,07:49,ETSU,NC State,ETSU,Tyran Mason,"Tyran Mason, foul personal",56-59,player_event,144,Tyran Mason personal foul (Kyle Evans draws the foul),2,469.0,foul_committed,personal
+6651243,2nd Half,134,07:49,ETSU,NC State,NC State,Kyle Evans,"Kyle Evans, foulon",56-59,player_event,144,Tyran Mason personal foul (Kyle Evans draws the foul),2,469.0,foul_drawn,
+6651243,2nd Half,144,07:15,ETSU,NC State,ETSU,Kendall Campbell,"Kendall Campbell, foul personal",56-59,player_event,155,Kendall Campbell personal foul (Kyle Evans draws the foul),2,435.0,foul_committed,personal
+6651243,2nd Half,145,07:15,ETSU,NC State,NC State,Kyle Evans,"Kyle Evans, foulon",56-59,player_event,155,Kendall Campbell personal foul (Kyle Evans draws the foul),2,435.0,foul_drawn,
+6651243,2nd Half,163,03:58,ETSU,NC State,NC State,Kyle Evans,"Kyle Evans, foul shooting",58-66,player_event,176,Kyle Evans shooting foul (Trevor Hennig draws the foul),2,238.0,foul_committed,shooting
+6651243,2nd Half,164,03:58,ETSU,NC State,ETSU,Trevor Hennig,"Trevor Hennig, foulon",58-66,player_event,176,Kyle Evans shooting foul (Trevor Hennig draws the foul),2,238.0,foul_drawn,
+6651243,2nd Half,169,03:44,ETSU,NC State,ETSU,Trevor Hennig,"Trevor Hennig, foul shooting",59-69,player_event,181,"Trevor Hennig shooting foul (Paul McNeil, Jr. draws the foul)",2,224.0,foul_committed,shooting
+6651243,2nd Half,170,03:44,ETSU,NC State,NC State,"Paul McNeil, Jr.","Paul McNeil, Jr., foulon",59-69,player_event,181,"Trevor Hennig shooting foul (Paul McNeil, Jr. draws the foul)",2,224.0,foul_drawn,
+6651243,2nd Half,175,03:19,ETSU,NC State,ETSU,Marqus Marion,"Marqus Marion, foul shooting",59-70,player_event,187,Marqus Marion shooting foul (Kyle Evans draws the foul),2,199.0,foul_committed,shooting
+6651243,2nd Half,176,03:19,ETSU,NC State,NC State,Kyle Evans,"Kyle Evans, foulon",59-70,player_event,187,Marqus Marion shooting foul (Kyle Evans draws the foul),2,199.0,foul_drawn,
+6651243,2nd Half,183,02:14,ETSU,NC State,NC State,Kyle Evans,"Kyle Evans, foul shooting",59-72,player_event,197,Kyle Evans shooting foul (Tyran Mason draws the foul),2,134.0,foul_committed,shooting
+6651243,2nd Half,184,02:14,ETSU,NC State,ETSU,Tyran Mason,"Tyran Mason, foulon",59-72,player_event,197,Kyle Evans shooting foul (Tyran Mason draws the foul),2,134.0,foul_drawn,
+6651243,2nd Half,195,01:17,ETSU,NC State,ETSU,BJ Ward,"BJ Ward, foul personal",61-75,player_event,208,BJ Ward personal foul (Preston Edmead draws the foul),2,77.0,foul_committed,personal
+6651243,2nd Half,196,01:17,ETSU,NC State,NC State,Preston Edmead,"Preston Edmead, foulon",61-75,player_event,208,BJ Ward personal foul (Preston Edmead draws the foul),2,77.0,foul_drawn,
+6651243,2nd Half,201,00:30,ETSU,NC State,NC State,Preston Edmead,"Preston Edmead, foul personal",61-77,player_event,215,Preston Edmead personal foul (Tyran Mason draws the foul),2,30.0,foul_committed,personal
+6651243,2nd Half,202,00:30,ETSU,NC State,ETSU,Tyran Mason,"Tyran Mason, foulon",61-77,player_event,215,Preston Edmead personal foul (Tyran Mason draws the foul),2,30.0,foul_drawn,

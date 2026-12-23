@@ -1,0 +1,58 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652536,1st Half,4,19:39,Concordia Chicago,SIUE,SIUE,David Wilson,"David Wilson, rebound defensive",1-0,player_event,3,David Wilson defensive rebound,1,1179.0,rebound,defensive,player,False
+6652536,1st Half,7,19:18,Concordia Chicago,SIUE,SIUE,David Wilson,"David Wilson, rebound defensive",1-0,player_event,7,David Wilson defensive rebound,1,1158.0,rebound,defensive,player,False
+6652536,1st Half,12,18:43,Concordia Chicago,SIUE,SIUE,Gianni Cobb,"Gianni Cobb, rebound defensive",1-2,player_event,13,Gianni Cobb defensive rebound,1,1123.0,rebound,defensive,player,False
+6652536,1st Half,14,18:41,Concordia Chicago,SIUE,Concordia Chicago,Carson Brownfield,"Carson Brownfield, rebound defensive",1-2,player_event,16,Carson Brownfield defensive rebound,1,1121.0,rebound,defensive,player,False
+6652536,1st Half,16,18:34,Concordia Chicago,SIUE,SIUE,Jordan Pickett,"Jordan Pickett, rebound defensive",1-2,player_event,18,Jordan Pickett defensive rebound,1,1114.0,rebound,defensive,player,False
+6652536,1st Half,21,18:04,Concordia Chicago,SIUE,SIUE,David Wilson,"David Wilson, rebound defensive",1-4,player_event,24,David Wilson defensive rebound,1,1084.0,rebound,defensive,player,False
+6652536,1st Half,23,17:57,Concordia Chicago,SIUE,Concordia Chicago,Knyle Lundy,"Knyle Lundy, rebound defensive",1-4,player_event,27,Knyle Lundy defensive rebound,1,1077.0,rebound,defensive,player,False
+6652536,1st Half,28,17:09,Concordia Chicago,SIUE,SIUE,Dehrio McCaskill,"Dehrio McCaskill, rebound defensive",3-7,player_event,33,Dehrio McCaskill defensive rebound,1,1029.0,rebound,defensive,player,False
+6652536,1st Half,33,16:40,Concordia Chicago,SIUE,SIUE,Dehrio McCaskill,"Dehrio McCaskill, rebound defensive",5-7,player_event,39,Dehrio McCaskill defensive rebound,1,1000.0,rebound,defensive,player,False
+6652536,1st Half,38,16:09,Concordia Chicago,SIUE,Concordia Chicago,Team,"Team, rebound defensive",5-9,player_event,45,Team defensive rebound,1,969.0,rebound,defensive,team,False
+6652536,1st Half,60,13:58,Concordia Chicago,SIUE,SIUE,Brennan Miller,"Brennan Miller, rebound defensive",7-13,player_event,68,Brennan Miller defensive rebound,1,838.0,rebound,defensive,player,False
+6652536,1st Half,62,13:43,Concordia Chicago,SIUE,SIUE,Brennan Miller,"Brennan Miller, rebound defensive",7-13,player_event,71,Brennan Miller defensive rebound,1,823.0,rebound,defensive,player,False
+6652536,1st Half,71,12:39,Concordia Chicago,SIUE,Concordia Chicago,Matthew Guthrie,"Matthew Guthrie, rebound defensive",11-15,player_event,81,Matthew Guthrie defensive rebound,1,759.0,rebound,defensive,player,False
+6652536,1st Half,75,12:07,Concordia Chicago,SIUE,Concordia Chicago,Matthew Guthrie,"Matthew Guthrie, rebound defensive",14-15,player_event,86,Matthew Guthrie defensive rebound,1,727.0,rebound,defensive,player,False
+6652536,1st Half,77,11:57,Concordia Chicago,SIUE,SIUE,Dehrio McCaskill,"Dehrio McCaskill, rebound defensive",14-15,player_event,88,Dehrio McCaskill defensive rebound,1,717.0,rebound,defensive,player,False
+6652536,1st Half,89,11:26,Concordia Chicago,SIUE,SIUE,Team,"Team, rebound defensive",14-15,player_event,101,Team defensive rebound,1,686.0,rebound,defensive,team,False
+6652536,1st Half,123,07:57,Concordia Chicago,SIUE,SIUE,Darrion Baker,"Darrion Baker, rebound defensive",23-20,player_event,133,Darrion Baker defensive rebound,1,477.0,rebound,defensive,player,False
+6652536,1st Half,126,07:26,Concordia Chicago,SIUE,SIUE,Corentin Efono,"Corentin Efono, rebound defensive",23-22,player_event,137,Corentin Efono defensive rebound,1,446.0,rebound,defensive,player,False
+6652536,1st Half,152,04:56,Concordia Chicago,SIUE,SIUE,Gestin Liberis,"Gestin Liberis, rebound defensive",25-26,player_event,162,Gestin Liberis defensive rebound,1,296.0,rebound,defensive,player,False
+6652536,1st Half,162,04:17,Concordia Chicago,SIUE,SIUE,Team,"Team, rebound defensive",25-28,player_event,171,Team defensive rebound,1,257.0,rebound,defensive,team,False
+6652536,1st Half,170,03:52,Concordia Chicago,SIUE,SIUE,Dehrio McCaskill,"Dehrio McCaskill, rebound defensive",25-29,player_event,180,Dehrio McCaskill defensive rebound,1,232.0,rebound,defensive,player,False
+6652536,1st Half,172,03:39,Concordia Chicago,SIUE,SIUE,Jordan Pickett,"Jordan Pickett, rebound defensive",25-29,player_event,182,Jordan Pickett defensive rebound,1,219.0,rebound,defensive,player,False
+6652536,1st Half,176,03:34,Concordia Chicago,SIUE,Concordia Chicago,Carson Brownfield,"Carson Brownfield, rebound defensive",25-29,player_event,186,Carson Brownfield defensive rebound,1,214.0,rebound,defensive,player,False
+6652536,1st Half,180,03:09,Concordia Chicago,SIUE,Concordia Chicago,Aaron Brown,"Aaron Brown, rebound defensive",25-29,player_event,189,Aaron Brown defensive rebound,1,189.0,rebound,defensive,player,False
+6652536,1st Half,192,02:22,Concordia Chicago,SIUE,SIUE,Team,"Team, rebound defensive",27-32,player_event,199,Team defensive rebound,1,142.0,rebound,defensive,team,False
+6652536,1st Half,195,01:23,Concordia Chicago,SIUE,Concordia Chicago,Aaron Brown,"Aaron Brown, rebound defensive",29-33,player_event,203,Aaron Brown defensive rebound,1,83.0,rebound,defensive,player,False
+6652536,1st Half,203,00:30,Concordia Chicago,SIUE,Concordia Chicago,Carson Brownfield,"Carson Brownfield, rebound defensive",32-33,player_event,211,Carson Brownfield defensive rebound,1,30.0,rebound,defensive,player,False
+6652536,2nd Half,12,19:30,Concordia Chicago,SIUE,SIUE,Team,"Team, rebound defensive",34-35,player_event,13,Team defensive rebound,2,1170.0,rebound,defensive,team,False
+6652536,2nd Half,14,19:05,Concordia Chicago,SIUE,Concordia Chicago,AJ Willard,"AJ Willard, rebound defensive",34-35,player_event,16,AJ Willard defensive rebound,2,1145.0,rebound,defensive,player,False
+6652536,2nd Half,20,18:24,Concordia Chicago,SIUE,SIUE,Jordan Pickett,"Jordan Pickett, rebound defensive",37-35,player_event,22,Jordan Pickett defensive rebound,2,1104.0,rebound,defensive,player,False
+6652536,2nd Half,26,17:56,Concordia Chicago,SIUE,SIUE,Dehrio McCaskill,"Dehrio McCaskill, rebound defensive",38-37,player_event,27,Dehrio McCaskill defensive rebound,2,1076.0,rebound,defensive,player,False
+6652536,2nd Half,33,17:13,Concordia Chicago,SIUE,Concordia Chicago,AJ Willard,"AJ Willard, rebound defensive",38-39,player_event,34,AJ Willard defensive rebound,2,1033.0,rebound,defensive,player,False
+6652536,2nd Half,42,16:31,Concordia Chicago,SIUE,Concordia Chicago,Aaron Brown,"Aaron Brown, rebound defensive",40-39,player_event,42,Aaron Brown defensive rebound,2,991.0,rebound,defensive,player,False
+6652536,2nd Half,45,16:23,Concordia Chicago,SIUE,Concordia Chicago,Matthew Guthrie,"Matthew Guthrie, rebound defensive",40-39,player_event,46,Matthew Guthrie defensive rebound,2,983.0,rebound,defensive,player,False
+6652536,2nd Half,49,15:54,Concordia Chicago,SIUE,SIUE,David Wilson,"David Wilson, rebound defensive",42-41,player_event,51,David Wilson defensive rebound,2,954.0,rebound,defensive,player,False
+6652536,2nd Half,63,14:34,Concordia Chicago,SIUE,SIUE,Brennan Miller,"Brennan Miller, rebound defensive",42-47,player_event,66,Brennan Miller defensive rebound,2,874.0,rebound,defensive,player,False
+6652536,2nd Half,78,12:53,Concordia Chicago,SIUE,SIUE,Jordan Pickett,"Jordan Pickett, rebound defensive",42-53,player_event,82,Jordan Pickett defensive rebound,2,773.0,rebound,defensive,player,False
+6652536,2nd Half,82,12:32,Concordia Chicago,SIUE,SIUE,Brennan Miller,"Brennan Miller, rebound defensive",42-53,player_event,87,Brennan Miller defensive rebound,2,752.0,rebound,defensive,player,False
+6652536,2nd Half,92,12:14,Concordia Chicago,SIUE,Concordia Chicago,Ryker Johnson,"Ryker Johnson, rebound defensive",42-53,player_event,97,Ryker Johnson defensive rebound,2,734.0,rebound,defensive,player,False
+6652536,2nd Half,116,11:01,Concordia Chicago,SIUE,Concordia Chicago,Cameron Chandler,"Cameron Chandler, rebound defensive",44-57,player_event,118,Cameron Chandler defensive rebound,2,661.0,rebound,defensive,player,False
+6652536,2nd Half,118,10:54,Concordia Chicago,SIUE,SIUE,Brennan Miller,"Brennan Miller, rebound defensive",44-57,player_event,121,Brennan Miller defensive rebound,2,654.0,rebound,defensive,player,False
+6652536,2nd Half,120,10:45,Concordia Chicago,SIUE,SIUE,Gestin Liberis,"Gestin Liberis, rebound defensive",44-57,player_event,124,Gestin Liberis defensive rebound,2,645.0,rebound,defensive,player,False
+6652536,2nd Half,128,10:41,Concordia Chicago,SIUE,Concordia Chicago,Matthew Guthrie,"Matthew Guthrie, rebound defensive",44-57,player_event,131,Matthew Guthrie defensive rebound,2,641.0,rebound,defensive,player,False
+6652536,2nd Half,133,10:19,Concordia Chicago,SIUE,Concordia Chicago,Ryker Johnson,"Ryker Johnson, rebound defensive",44-57,player_event,137,Ryker Johnson defensive rebound,2,619.0,rebound,defensive,player,False
+6652536,2nd Half,140,09:31,Concordia Chicago,SIUE,Concordia Chicago,Jacob Robinson,"Jacob Robinson, rebound defensive",46-59,player_event,145,Jacob Robinson defensive rebound,2,571.0,rebound,defensive,player,False
+6652536,2nd Half,142,09:17,Concordia Chicago,SIUE,SIUE,Team,"Team, rebound defensive",46-59,player_event,148,Team defensive rebound,2,557.0,rebound,defensive,team,False
+6652536,2nd Half,146,08:44,Concordia Chicago,SIUE,SIUE,Brennan Miller,"Brennan Miller, rebound defensive",46-61,player_event,152,Brennan Miller defensive rebound,2,524.0,rebound,defensive,player,False
+6652536,2nd Half,150,08:39,Concordia Chicago,SIUE,SIUE,Team,"Team, rebound defensive",46-61,player_event,155,Team defensive rebound,2,519.0,rebound,defensive,team,False
+6652536,2nd Half,166,06:22,Concordia Chicago,SIUE,SIUE,Team,"Team, rebound defensive",52-67,player_event,172,Team defensive rebound,2,382.0,rebound,defensive,team,False
+6652536,2nd Half,175,06:01,Concordia Chicago,SIUE,SIUE,David Wilson,"David Wilson, rebound defensive",52-67,player_event,182,David Wilson defensive rebound,2,361.0,rebound,defensive,player,False
+6652536,2nd Half,183,05:43,Concordia Chicago,SIUE,Concordia Chicago,AJ Willard,"AJ Willard, rebound defensive",52-67,player_event,190,AJ Willard defensive rebound,2,343.0,rebound,defensive,player,False
+6652536,2nd Half,196,04:29,Concordia Chicago,SIUE,Concordia Chicago,Jacob Robinson,"Jacob Robinson, rebound defensive",52-72,player_event,204,Jacob Robinson defensive rebound,2,269.0,rebound,defensive,player,False
+6652536,2nd Half,218,02:34,Concordia Chicago,SIUE,SIUE,Belal Sohaib,"Belal Sohaib, rebound defensive",56-77,player_event,225,Belal Sohaib defensive rebound,2,154.0,rebound,defensive,player,False
+6652536,2nd Half,237,01:29,Concordia Chicago,SIUE,SIUE,Belal Sohaib,"Belal Sohaib, rebound defensive",56-80,player_event,245,Belal Sohaib defensive rebound,2,89.0,rebound,defensive,player,False
+6652536,2nd Half,239,01:13,Concordia Chicago,SIUE,SIUE,Harrison Alexander,"Harrison Alexander, rebound defensive",56-80,player_event,248,Harrison Alexander defensive rebound,2,73.0,rebound,defensive,player,False
+6652536,2nd Half,246,00:56,Concordia Chicago,SIUE,Concordia Chicago,Team,"Team, rebound defensive",56-80,player_event,255,Team defensive rebound,2,56.0,rebound,defensive,team,False
+6652536,2nd Half,248,00:36,Concordia Chicago,SIUE,SIUE,Belal Sohaib,"Belal Sohaib, rebound defensive",56-80,player_event,258,Belal Sohaib defensive rebound,2,36.0,rebound,defensive,player,False

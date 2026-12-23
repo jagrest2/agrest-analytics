@@ -1,0 +1,79 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652752,1st Half,9,18:42,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",0-3,player_event,10,Xander Alarie defensive rebound,1,1122.0,rebound,defensive,player,False
+6652752,1st Half,11,18:24,Pacific,Bradley,Bradley,Max Gaspa,"Max Gaspa, rebound defensive",0-3,player_event,13,Max Gaspa defensive rebound,1,1104.0,rebound,defensive,player,False
+6652752,1st Half,13,18:20,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",0-3,player_event,16,Gavin Ripp defensive rebound,1,1100.0,rebound,defensive,player,False
+6652752,1st Half,15,18:11,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",0-3,player_event,19,Josh Ibukunoluwa defensive rebound,1,1091.0,rebound,defensive,player,False
+6652752,1st Half,17,17:57,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, rebound defensive",0-3,player_event,22,Adriel Nyorha defensive rebound,1,1077.0,rebound,defensive,player,False
+6652752,1st Half,20,17:23,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",2-3,player_event,26,Gavin Ripp defensive rebound,1,1043.0,rebound,defensive,player,False
+6652752,1st Half,23,16:45,Pacific,Bradley,Pacific,Team,"Team, rebound defensive",4-3,player_event,30,Team defensive rebound,1,1005.0,rebound,defensive,team,False
+6652752,1st Half,28,15:55,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, rebound defensive",6-3,player_event,36,Noah Williams defensive rebound,1,955.0,rebound,defensive,player,False
+6652752,1st Half,45,14:45,Pacific,Bradley,Bradley,Max Gaspa,"Max Gaspa, rebound defensive",11-6,player_event,53,Max Gaspa defensive rebound,1,885.0,rebound,defensive,player,False
+6652752,1st Half,51,14:17,Pacific,Bradley,Pacific,Jacob McFarland,"Jacob McFarland, rebound defensive",11-6,player_event,59,Jacob McFarland defensive rebound,1,857.0,rebound,defensive,player,False
+6652752,1st Half,53,14:05,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",11-6,player_event,62,Xander Alarie defensive rebound,1,845.0,rebound,defensive,player,False
+6652752,1st Half,68,13:32,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",13-6,player_event,78,Gavin Ripp defensive rebound,1,812.0,rebound,defensive,player,False
+6652752,1st Half,72,13:11,Pacific,Bradley,Pacific,CJ Jones,"CJ Jones, rebound defensive",13-6,player_event,83,CJ Jones defensive rebound,1,791.0,rebound,defensive,player,False
+6652752,1st Half,74,12:55,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",13-6,player_event,86,Gavin Ripp defensive rebound,1,775.0,rebound,defensive,player,False
+6652752,1st Half,78,12:39,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, rebound defensive",13-6,player_event,90,Adriel Nyorha defensive rebound,1,759.0,rebound,defensive,player,False
+6652752,1st Half,80,12:33,Pacific,Bradley,Pacific,Jaylen Thompson,"Jaylen Thompson, rebound defensive",13-6,player_event,93,Jaylen Thompson defensive rebound,1,753.0,rebound,defensive,player,False
+6652752,1st Half,89,11:56,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",15-6,player_event,102,Gavin Ripp defensive rebound,1,716.0,rebound,defensive,player,False
+6652752,1st Half,100,11:39,Pacific,Bradley,Pacific,Jaylen Thompson,"Jaylen Thompson, rebound defensive",15-6,player_event,113,Jaylen Thompson defensive rebound,1,699.0,rebound,defensive,player,False
+6652752,1st Half,115,10:12,Pacific,Bradley,Pacific,Jacob McFarland,"Jacob McFarland, rebound defensive",15-6,player_event,129,Jacob McFarland defensive rebound,1,612.0,rebound,defensive,player,False
+6652752,1st Half,127,09:06,Pacific,Bradley,Bradley,Kyle Grill,"Kyle Grill, rebound defensive",19-6,player_event,140,Kyle Grill defensive rebound,1,546.0,rebound,defensive,player,False
+6652752,1st Half,130,08:28,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, rebound defensive",19-8,player_event,144,Jaion Pitt defensive rebound,1,508.0,rebound,defensive,player,False
+6652752,1st Half,134,08:28,Pacific,Bradley,Pacific,Team,"Team, rebound defensive",19-8,player_event,147,Team defensive rebound,1,508.0,rebound,defensive,team,False
+6652752,1st Half,142,08:12,Pacific,Bradley,Bradley,Jackson Seastrunk,"Jackson Seastrunk, rebound defensive",20-8,player_event,156,Jackson Seastrunk defensive rebound,1,492.0,rebound,defensive,player,False
+6652752,1st Half,145,07:32,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",20-10,player_event,160,Josh Ibukunoluwa defensive rebound,1,452.0,rebound,defensive,player,False
+6652752,1st Half,151,06:18,Pacific,Bradley,Pacific,Team,"Team, rebound defensive",22-13,player_event,167,Team defensive rebound,1,378.0,rebound,defensive,team,False
+6652752,1st Half,163,05:12,Pacific,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, rebound defensive",24-13,player_event,179,Benjamin Thornbrue defensive rebound,1,312.0,rebound,defensive,player,False
+6652752,1st Half,168,04:44,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, rebound defensive",24-13,player_event,185,Adriel Nyorha defensive rebound,1,284.0,rebound,defensive,player,False
+6652752,1st Half,175,04:27,Pacific,Bradley,Bradley,Team,"Team, rebound defensive",24-13,player_event,191,Team defensive rebound,1,267.0,rebound,defensive,team,False
+6652752,1st Half,181,04:02,Pacific,Bradley,Pacific,Jacob McFarland,"Jacob McFarland, rebound defensive",24-14,player_event,198,Jacob McFarland defensive rebound,1,242.0,rebound,defensive,player,False
+6652752,1st Half,184,03:21,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",26-14,player_event,202,Josh Ibukunoluwa defensive rebound,1,201.0,rebound,defensive,player,False
+6652752,1st Half,196,02:48,Pacific,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, rebound defensive",26-14,player_event,214,Benjamin Thornbrue defensive rebound,1,168.0,rebound,defensive,player,False
+6652752,1st Half,200,02:08,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",26-16,player_event,218,Josh Ibukunoluwa defensive rebound,1,128.0,rebound,defensive,player,False
+6652752,1st Half,202,01:47,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, rebound defensive",26-16,player_event,221,Trevon Payton defensive rebound,1,107.0,rebound,defensive,player,False
+6652752,1st Half,204,01:40,Pacific,Bradley,Pacific,Jacob McFarland,"Jacob McFarland, rebound defensive",26-16,player_event,224,Jacob McFarland defensive rebound,1,100.0,rebound,defensive,player,False
+6652752,1st Half,208,01:26,Pacific,Bradley,Pacific,Team,"Team, rebound defensive",26-16,player_event,227,Team defensive rebound,1,86.0,rebound,defensive,team,False
+6652752,1st Half,210,01:14,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, rebound defensive",27-16,player_event,230,Jaion Pitt defensive rebound,1,74.0,rebound,defensive,player,False
+6652752,1st Half,212,01:00,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",27-16,player_event,233,Josh Ibukunoluwa defensive rebound,1,60.0,rebound,defensive,player,False
+6652752,1st Half,220,00:02,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, rebound defensive",27-19,player_event,242,Jaion Pitt defensive rebound,1,2.0,rebound,defensive,player,False
+6652752,2nd Half,8,19:38,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",29-19,player_event,9,Gavin Ripp defensive rebound,2,1178.0,rebound,defensive,player,False
+6652752,2nd Half,19,18:46,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",31-25,player_event,19,Xander Alarie defensive rebound,2,1126.0,rebound,defensive,player,False
+6652752,2nd Half,21,18:41,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, rebound defensive",31-25,player_event,22,Adriel Nyorha defensive rebound,2,1121.0,rebound,defensive,player,False
+6652752,2nd Half,32,17:16,Pacific,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, rebound defensive",35-28,player_event,34,Benjamin Thornbrue defensive rebound,2,1036.0,rebound,defensive,player,False
+6652752,2nd Half,34,17:09,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",35-28,player_event,37,Gavin Ripp defensive rebound,2,1029.0,rebound,defensive,player,False
+6652752,2nd Half,38,16:54,Pacific,Bradley,Pacific,CJ Jones,"CJ Jones, rebound defensive",35-28,player_event,42,CJ Jones defensive rebound,2,1014.0,rebound,defensive,player,False
+6652752,2nd Half,42,16:09,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, rebound defensive",38-28,player_event,47,Trevon Payton defensive rebound,2,969.0,rebound,defensive,player,False
+6652752,2nd Half,51,15:36,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",38-28,player_event,57,Gavin Ripp defensive rebound,2,936.0,rebound,defensive,player,False
+6652752,2nd Half,54,15:24,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, rebound defensive",40-28,player_event,61,Trevon Payton defensive rebound,2,924.0,rebound,defensive,player,False
+6652752,2nd Half,61,15:00,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",40-30,player_event,68,Josh Ibukunoluwa defensive rebound,2,900.0,rebound,defensive,player,False
+6652752,2nd Half,64,14:22,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",40-32,player_event,72,Josh Ibukunoluwa defensive rebound,2,862.0,rebound,defensive,player,False
+6652752,2nd Half,77,13:16,Pacific,Bradley,Bradley,Jackson Seastrunk,"Jackson Seastrunk, rebound defensive",43-32,player_event,86,Jackson Seastrunk defensive rebound,2,796.0,rebound,defensive,player,False
+6652752,2nd Half,83,13:11,Pacific,Bradley,Pacific,Jaylen Thompson,"Jaylen Thompson, rebound defensive",43-32,player_event,92,Jaylen Thompson defensive rebound,2,791.0,rebound,defensive,player,False
+6652752,2nd Half,85,12:54,Pacific,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, rebound defensive",43-32,player_event,95,Benjamin Thornbrue defensive rebound,2,774.0,rebound,defensive,player,False
+6652752,2nd Half,92,12:44,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, rebound defensive",43-34,player_event,101,Jaion Pitt defensive rebound,2,764.0,rebound,defensive,player,False
+6652752,2nd Half,101,11:27,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, rebound defensive",48-34,player_event,111,Noah Williams defensive rebound,2,687.0,rebound,defensive,player,False
+6652752,2nd Half,110,10:45,Pacific,Bradley,Pacific,Jaden Winston,"Jaden Winston, rebound defensive",48-37,player_event,120,Jaden Winston defensive rebound,2,645.0,rebound,defensive,player,False
+6652752,2nd Half,116,10:29,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",51-37,player_event,126,Gavin Ripp defensive rebound,2,629.0,rebound,defensive,player,False
+6652752,2nd Half,151,07:41,Pacific,Bradley,Bradley,Team,"Team, rebound defensive",54-39,player_event,159,Team defensive rebound,2,461.0,rebound,defensive,team,False
+6652752,2nd Half,155,07:01,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",54-42,player_event,164,Gavin Ripp defensive rebound,2,421.0,rebound,defensive,player,False
+6652752,2nd Half,162,06:45,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",54-42,player_event,171,Gavin Ripp defensive rebound,2,405.0,rebound,defensive,player,False
+6652752,2nd Half,164,06:18,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, rebound defensive",54-42,player_event,174,Gavin Ripp defensive rebound,2,378.0,rebound,defensive,player,False
+6652752,2nd Half,170,06:18,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, rebound defensive",54-42,player_event,179,Noah Williams defensive rebound,2,378.0,rebound,defensive,player,False
+6652752,2nd Half,174,05:30,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",54-44,player_event,184,Xander Alarie defensive rebound,2,330.0,rebound,defensive,player,False
+6652752,2nd Half,180,05:29,Pacific,Bradley,Pacific,Jaylen Thompson,"Jaylen Thompson, rebound defensive",54-44,player_event,189,Jaylen Thompson defensive rebound,2,329.0,rebound,defensive,player,False
+6652752,2nd Half,182,05:10,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, rebound defensive",54-44,player_event,192,Noah Williams defensive rebound,2,310.0,rebound,defensive,player,False
+6652752,2nd Half,201,03:42,Pacific,Bradley,Pacific,CJ Jones,"CJ Jones, rebound defensive",56-46,player_event,210,CJ Jones defensive rebound,2,222.0,rebound,defensive,player,False
+6652752,2nd Half,203,03:13,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, rebound defensive",56-46,player_event,213,Jaion Pitt defensive rebound,2,193.0,rebound,defensive,player,False
+6652752,2nd Half,209,02:48,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, rebound defensive",56-46,player_event,220,Jaion Pitt defensive rebound,2,168.0,rebound,defensive,player,False
+6652752,2nd Half,211,02:34,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",56-46,player_event,223,Xander Alarie defensive rebound,2,154.0,rebound,defensive,player,False
+6652752,2nd Half,217,02:27,Pacific,Bradley,Pacific,CJ Jones,"CJ Jones, rebound defensive",56-46,player_event,228,CJ Jones defensive rebound,2,147.0,rebound,defensive,player,False
+6652752,2nd Half,221,02:12,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",56-46,player_event,231,Xander Alarie defensive rebound,2,132.0,rebound,defensive,player,False
+6652752,2nd Half,226,01:21,Pacific,Bradley,Bradley,Jackson Seastrunk,"Jackson Seastrunk, rebound defensive",58-48,player_event,237,Jackson Seastrunk defensive rebound,2,81.0,rebound,defensive,player,False
+6652752,2nd Half,228,01:07,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, rebound defensive",58-48,player_event,240,Jaion Pitt defensive rebound,2,67.0,rebound,defensive,player,False
+6652752,2nd Half,245,00:24,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, rebound defensive",62-50,player_event,256,Trevon Payton defensive rebound,2,24.0,rebound,defensive,player,False
+6652752,2nd Half,247,00:19,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, rebound defensive",62-50,player_event,259,Josh Ibukunoluwa defensive rebound,2,19.0,rebound,defensive,player,False
+6652752,2nd Half,252,00:11,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, rebound defensive",62-52,player_event,265,Adriel Nyorha defensive rebound,2,11.0,rebound,defensive,player,False
+6652752,2nd Half,258,00:11,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",63-52,player_event,270,Xander Alarie defensive rebound,2,11.0,rebound,defensive,player,False
+6652752,2nd Half,260,00:02,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, rebound defensive",63-52,player_event,273,Xander Alarie defensive rebound,2,2.0,rebound,defensive,player,False
+6652752,2nd Half,262,00:00,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, rebound defensive",63-52,player_event,276,Adriel Nyorha defensive rebound,2,0.0,rebound,defensive,player,False

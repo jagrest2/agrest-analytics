@@ -1,0 +1,42 @@
+Reading ncaa_html_backfill\6653555\6653555_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+        team  points  est_possessions  off_eff  def_eff
+George Mason      82             71.5    114.8     74.7
+        UMBC      54             72.3     74.7    114.8
+
+TEAM MINUTES VALIDATION
+        team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+George Mason        12000.0     13.0             12000            0.0          200.0       PASS
+        UMBC            NaN      NaN             12000            NaN            NaN       FAIL
+
+LINEUP VALIDATION
+FAIL
+
+LINEUP ERRORS
+team                                    error
+UMBC Could not identify five starting players
+
+First analytically final: 2nd Half 12:01:00 (34-56)
+Sustained analytically final: 2nd Half 06:41:00 (48-63)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 12:01:00 (34-56) — Makhai Valentine, freethrow 2of2   made
+Left analytically final: 2nd Half 11:31:00 (36-56) — Flash Burton, 2pt turnaroundjumpshot   made
+Entered analytically final: 2nd Half 11:13:00 (36-59) — Makhai Valentine, 3pt jumpshot   made
+Left analytically final: 2nd Half 09:25:00 (42-61) — Jovan Ristic, 3pt jumpshot fromturnover;  made
+Entered analytically final: 2nd Half 08:56:00 (42-61) — Shane Pendergrass, foul personal
+Left analytically final: 2nd Half 08:41:00 (45-61) — Flash Burton, 3pt jumpshot fromturnover;  made
+Entered analytically final: 2nd Half 08:01:00 (45-62) — Makhai Valentine, freethrow 1of2 fastbreak;fromturnover;  made
+Left analytically final: 2nd Half 07:31:00 (47-63) — Riley Jacobs, 2pt layup 2ndchance;pointsinthepaint;  made
+Entered analytically final: 2nd Half 06:41:00 (48-63) — Aidan Able, 3pt jumpshot   missed
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+        team  points est_possessions  off_eff  def_eff
+George Mason      60          53.225    112.7     68.0
+        UMBC      35          51.475     68.0    112.7
+Game ID: 6653555
+Total records: 550
+Periods found: 2

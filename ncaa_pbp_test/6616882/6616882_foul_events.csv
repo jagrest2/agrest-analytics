@@ -1,0 +1,57 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6616882,1st Half,19,18:26:00,Lafayette,Butler,Lafayette,Shelton Henton,"Shelton Henton, foulon",2-5,player_event,1,1106.0,foul_drawn,
+6616882,1st Half,20,18:26:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, foul offensive",2-5,player_event,1,1106.0,foul_committed,offensive
+6616882,1st Half,25,17:53:00,Lafayette,Butler,Lafayette,Beckett Currie,"Beckett Currie, foul personal shooting;2freethrow;",4-5,player_event,1,1073.0,foul_committed,shooting
+6616882,1st Half,28,17:53:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, foulon",4-5,player_event,1,1073.0,foul_drawn,
+6616882,1st Half,39,16:43:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, foulon",8-9,player_event,1,1003.0,foul_drawn,
+6616882,1st Half,40,16:43:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, foul personal shooting;2freethrow;",8-9,player_event,1,1003.0,foul_committed,shooting
+6616882,1st Half,71,15:00:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, foul personal shooting;1freethrow;",10-19,player_event,1,900.0,foul_committed,shooting
+6616882,1st Half,73,15:00:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, foulon",10-19,player_event,1,900.0,foul_drawn,
+6616882,1st Half,78,14:11:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, foul personal",10-20,player_event,1,851.0,foul_committed,personal
+6616882,1st Half,80,14:11:00,Lafayette,Butler,Lafayette,Misha Bednostin,"Misha Bednostin, foulon",10-20,player_event,1,851.0,foul_drawn,
+6616882,1st Half,92,13:04:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, foulon",12-20,player_event,1,784.0,foul_drawn,
+6616882,1st Half,94,13:04:00,Lafayette,Butler,Butler,Samis Calderon,"Samis Calderon, foul personal",12-20,player_event,1,784.0,foul_committed,personal
+6616882,1st Half,96,12:54:00,Lafayette,Butler,Butler,Baron Walker,"Baron Walker, foulon",12-20,player_event,1,774.0,foul_drawn,
+6616882,1st Half,97,12:54:00,Lafayette,Butler,Lafayette,Misha Bednostin,"Misha Bednostin, foul offensive",12-20,player_event,1,774.0,foul_committed,offensive
+6616882,1st Half,117,11:59:00,Lafayette,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, foul personal",12-20,player_event,1,719.0,foul_committed,personal
+6616882,1st Half,118,11:59:00,Lafayette,Butler,Lafayette,Shelton Henton,"Shelton Henton, foulon",12-20,player_event,1,719.0,foul_drawn,
+6616882,1st Half,123,11:04:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, foul personal",12-23,player_event,1,664.0,foul_committed,personal
+6616882,1st Half,124,11:04:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, foulon",12-23,player_event,1,664.0,foul_drawn,
+6616882,1st Half,128,10:54:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, foul personal shooting;2freethrow;",12-23,player_event,1,654.0,foul_committed,shooting
+6616882,1st Half,129,10:54:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, foulon",12-23,player_event,1,654.0,foul_drawn,
+6616882,1st Half,176,07:21:00,Lafayette,Butler,Butler,Samu Adler,"Samu Adler, foulon",22-28,player_event,1,441.0,foul_drawn,
+6616882,1st Half,177,07:21:00,Lafayette,Butler,Lafayette,Patrick D'Arcy,"Patrick D'Arcy, foul personal",22-28,player_event,1,441.0,foul_committed,personal
+6616882,1st Half,180,06:55:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, foulon",22-31,player_event,1,415.0,foul_drawn,
+6616882,1st Half,183,06:55:00,Lafayette,Butler,Butler,Samu Adler,"Samu Adler, foul personal shooting;2freethrow;",22-31,player_event,1,415.0,foul_committed,shooting
+6616882,1st Half,194,05:56:00,Lafayette,Butler,Butler,Samis Calderon,"Samis Calderon, foulon",25-34,player_event,1,356.0,foul_drawn,
+6616882,1st Half,195,05:56:00,Lafayette,Butler,Lafayette,Patrick D'Arcy,"Patrick D'Arcy, foul personal",25-34,player_event,1,356.0,foul_committed,personal
+6616882,1st Half,204,05:44:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, foul personal shooting;2freethrow;",25-34,player_event,1,344.0,foul_committed,shooting
+6616882,1st Half,206,05:44:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, foulon",25-34,player_event,1,344.0,foul_drawn,
+6616882,1st Half,212,05:06:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, foul personal oneandone;",27-36,player_event,1,306.0,foul_committed,personal
+6616882,1st Half,213,05:06:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, foulon",27-36,player_event,1,306.0,foul_drawn,
+6616882,1st Half,255,01:45:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, foulon",32-49,player_event,1,105.0,foul_drawn,
+6616882,1st Half,260,01:45:00,Lafayette,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, foul personal shooting;1freethrow;",32-49,player_event,1,105.0,foul_committed,shooting
+6616882,1st Half,278,00:27:70,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, foul personal shooting;2freethrow;",32-51,player_event,1,27.7,foul_committed,shooting
+6616882,1st Half,279,00:27:70,Lafayette,Butler,Lafayette,Cooper Kesler,"Cooper Kesler, foulon",32-51,player_event,1,27.7,foul_drawn,
+6616882,2nd Half,20,18:23:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, foul personal shooting;2freethrow;",38-59,player_event,2,1103.0,foul_committed,shooting
+6616882,2nd Half,22,18:23:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, foulon",38-59,player_event,2,1103.0,foul_drawn,
+6616882,2nd Half,28,17:36:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, foulon",40-63,player_event,2,1056.0,foul_drawn,
+6616882,2nd Half,29,17:36:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, foul personal shooting;1freethrow;",40-63,player_event,2,1056.0,foul_committed,shooting
+6616882,2nd Half,57,16:20:00,Lafayette,Butler,Lafayette,KaiMani Murdock,"KaiMani Murdock, foulon",41-67,player_event,2,980.0,foul_drawn,
+6616882,2nd Half,58,16:20:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, foul personal shooting;2freethrow;",41-67,player_event,2,980.0,foul_committed,shooting
+6616882,2nd Half,74,15:34:00,Lafayette,Butler,Lafayette,KaiMani Murdock,"KaiMani Murdock, foul personal shooting;2freethrow;",43-67,player_event,2,934.0,foul_committed,shooting
+6616882,2nd Half,79,15:34:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, foulon",43-67,player_event,2,934.0,foul_drawn,
+6616882,2nd Half,96,14:07:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, foul personal shooting;2freethrow;",43-71,player_event,2,847.0,foul_committed,shooting
+6616882,2nd Half,98,14:07:00,Lafayette,Butler,Butler,Samu Adler,"Samu Adler, foulon",43-71,player_event,2,847.0,foul_drawn,
+6616882,2nd Half,113,13:01:00,Lafayette,Butler,Lafayette,Patrick D'Arcy,"Patrick D'Arcy, foul personal",45-73,player_event,2,781.0,foul_committed,personal
+6616882,2nd Half,115,13:01:00,Lafayette,Butler,Butler,Baron Walker,"Baron Walker, foulon",45-73,player_event,2,781.0,foul_drawn,
+6616882,2nd Half,151,10:11:00,Lafayette,Butler,Butler,Jalen Jackson,"Jalen Jackson, foul personal",47-79,player_event,2,611.0,foul_committed,personal
+6616882,2nd Half,152,10:11:00,Lafayette,Butler,Lafayette,Cooper Kesler,"Cooper Kesler, foulon",47-79,player_event,2,611.0,foul_drawn,
+6616882,2nd Half,153,10:00:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, foul personal",47-79,player_event,2,600.0,foul_committed,personal
+6616882,2nd Half,154,10:00:00,Lafayette,Butler,Lafayette,Jasraj Gill,"Jasraj Gill, foulon",47-79,player_event,2,600.0,foul_drawn,
+6616882,2nd Half,223,04:24:00,Lafayette,Butler,Butler,Jalen Jackson,"Jalen Jackson, foul personal shooting;2freethrow;",52-92,player_event,2,264.0,foul_committed,shooting
+6616882,2nd Half,233,04:24:00,Lafayette,Butler,Lafayette,Beckett Currie,"Beckett Currie, foulon",52-92,player_event,2,264.0,foul_drawn,
+6616882,2nd Half,237,04:12:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, foulon",53-92,player_event,2,252.0,foul_drawn,
+6616882,2nd Half,242,04:12:00,Lafayette,Butler,Lafayette,Luke Bevilacqua,"Luke Bevilacqua, foul personal shooting;2freethrow;",53-92,player_event,2,252.0,foul_committed,shooting
+6616882,2nd Half,273,01:52:00,Lafayette,Butler,Lafayette,Folabomi Fayemi,"Folabomi Fayemi, foul personal",55-96,player_event,2,112.0,foul_committed,personal
+6616882,2nd Half,274,01:52:00,Lafayette,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, foulon",55-96,player_event,2,112.0,foul_drawn,

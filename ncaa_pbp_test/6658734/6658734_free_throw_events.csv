@@ -1,0 +1,39 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6658734,1st Half,21,17:38:00,Bellarmine,Vanderbilt,Vanderbilt,Berke Buyuktuncel,"Berke Buyuktuncel, freethrow 2of2   made",0-5,player_event,1,1058.0,free_throw,2,2,made,False,False,False
+6658734,1st Half,24,17:38:00,Bellarmine,Vanderbilt,Vanderbilt,Berke Buyuktuncel,"Berke Buyuktuncel, freethrow 1of2   made",0-4,player_event,1,1058.0,free_throw,1,2,made,False,False,False
+6658734,1st Half,35,16:21:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, freethrow 1of2   made",5-6,player_event,1,981.0,free_throw,1,2,made,False,False,False
+6658734,1st Half,36,16:21:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, freethrow 2of2   missed",5-6,player_event,1,981.0,free_throw,2,2,missed,False,False,False
+6658734,1st Half,70,14:21:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, freethrow 1of1   missed",7-12,player_event,1,861.0,free_throw,1,1,missed,False,False,False
+6658734,1st Half,120,09:47:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, freethrow 2of2 fromturnover;  made",14-18,player_event,1,587.0,free_throw,2,2,made,False,False,True
+6658734,1st Half,121,09:47:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, freethrow 1of2 fromturnover;  missed",14-17,player_event,1,587.0,free_throw,1,2,missed,False,False,True
+6658734,1st Half,162,07:40:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, freethrow 1of2 fromturnover;  made",14-22,player_event,1,460.0,free_throw,1,2,made,False,False,True
+6658734,1st Half,163,07:40:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, freethrow 2of2 fromturnover;  made",14-23,player_event,1,460.0,free_throw,2,2,made,False,False,True
+6658734,1st Half,170,07:28:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, freethrow 1of1 fastbreak;fromturnover;  made",14-26,player_event,1,448.0,free_throw,1,1,made,True,False,True
+6658734,1st Half,210,03:29:00,Bellarmine,Vanderbilt,Bellarmine,Julius Gizzi,"Julius Gizzi, freethrow 2of2   missed",17-35,player_event,1,209.0,free_throw,2,2,missed,False,False,False
+6658734,1st Half,212,03:29:00,Bellarmine,Vanderbilt,Bellarmine,Julius Gizzi,"Julius Gizzi, freethrow 1of2   made",17-35,player_event,1,209.0,free_throw,1,2,made,False,False,False
+6658734,1st Half,222,01:43:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, freethrow 1of1   missed",17-40,player_event,1,103.0,free_throw,1,1,missed,False,False,False
+6658734,1st Half,231,01:23:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, freethrow 1of1   missed",17-40,player_event,1,83.0,free_throw,1,1,missed,False,False,False
+6658734,1st Half,238,01:21:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, freethrow 1of1 fastbreak;  missed",17-40,player_event,1,81.0,free_throw,1,1,missed,True,False,False
+6658734,1st Half,252,00:39:10,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, freethrow 1of1 2ndchance;  missed",17-42,player_event,1,39.1,free_throw,1,1,missed,False,True,False
+6658734,1st Half,258,00:11:70,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, freethrow 1of2   made",17-43,player_event,1,11.7,free_throw,1,2,made,False,False,False
+6658734,1st Half,260,00:11:70,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, freethrow 2of2   made",17-44,player_event,1,11.7,free_throw,2,2,made,False,False,False
+6658734,2nd Half,49,16:03:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, freethrow 1of2 fromturnover;  made",19-58,player_event,2,963.0,free_throw,1,2,made,False,False,True
+6658734,2nd Half,51,16:03:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, freethrow 2of2 fromturnover;  made",19-59,player_event,2,963.0,free_throw,2,2,made,False,False,True
+6658734,2nd Half,62,15:32:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, freethrow 2of2 fromturnover;  made",19-60,player_event,2,932.0,free_throw,2,2,made,False,False,True
+6658734,2nd Half,65,15:32:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, freethrow 1of2 fromturnover;  missed",19-59,player_event,2,932.0,free_throw,1,2,missed,False,False,True
+6658734,2nd Half,98,12:46:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, freethrow 1of2 2ndchance;fromturnover;  made",23-67,player_event,2,766.0,free_throw,1,2,made,False,True,True
+6658734,2nd Half,101,12:46:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, freethrow 2of2 2ndchance;fromturnover;  made",23-68,player_event,2,766.0,free_throw,2,2,made,False,True,True
+6658734,2nd Half,130,10:34:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, freethrow 1of2   made",25-71,player_event,2,634.0,free_throw,1,2,made,False,False,False
+6658734,2nd Half,134,10:34:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, freethrow 2of2   made",25-72,player_event,2,634.0,free_throw,2,2,made,False,False,False
+6658734,2nd Half,136,10:24:00,Bellarmine,Vanderbilt,Bellarmine,DeMarcus Surratt,"DeMarcus Surratt, freethrow 1of1   made",28-72,player_event,2,624.0,free_throw,1,1,made,False,False,False
+6658734,2nd Half,146,09:47:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, freethrow 2of2 2ndchance;  made",28-74,player_event,2,587.0,free_throw,2,2,made,False,True,False
+6658734,2nd Half,148,09:47:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, freethrow 1of2 2ndchance;  made",28-73,player_event,2,587.0,free_throw,1,2,made,False,True,False
+6658734,2nd Half,157,09:35:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, freethrow 1of2   made",29-74,player_event,2,575.0,free_throw,1,2,made,False,False,False
+6658734,2nd Half,158,09:35:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, freethrow 2of2   made",30-74,player_event,2,575.0,free_throw,2,2,made,False,False,False
+6658734,2nd Half,192,06:49:00,Bellarmine,Vanderbilt,Bellarmine,DeMarcus Surratt,"DeMarcus Surratt, freethrow 1of1   missed",34-80,player_event,2,409.0,free_throw,1,1,missed,False,False,False
+6658734,2nd Half,220,04:45:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, freethrow 1of2   made",37-85,player_event,2,285.0,free_throw,1,2,made,False,False,False
+6658734,2nd Half,221,04:45:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, freethrow 2of2   made",37-86,player_event,2,285.0,free_throw,2,2,made,False,False,False
+6658734,2nd Half,224,04:32:00,Bellarmine,Vanderbilt,Bellarmine,Julius Gizzi,"Julius Gizzi, freethrow 1of2   made",38-86,player_event,2,272.0,free_throw,1,2,made,False,False,False
+6658734,2nd Half,225,04:32:00,Bellarmine,Vanderbilt,Bellarmine,Julius Gizzi,"Julius Gizzi, freethrow 2of2   made",39-86,player_event,2,272.0,free_throw,2,2,made,False,False,False
+6658734,2nd Half,246,03:19:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, freethrow 2of2   made",44-88,player_event,2,199.0,free_throw,2,2,made,False,False,False
+6658734,2nd Half,249,03:19:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, freethrow 1of2   made",43-88,player_event,2,199.0,free_throw,1,2,made,False,False,False

@@ -1,0 +1,87 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652732,1st Half,6,19:20,Old Westbury,Columbia,Columbia,Mason Ritter,"Mason Ritter, rebound defensive",2-0,player_event,7,Mason Ritter defensive rebound,1,1160.0,rebound,defensive,player,False
+6652732,1st Half,9,19:00,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, rebound defensive",2-2,player_event,11,Mircea-Nicolae Simu defensive rebound,1,1140.0,rebound,defensive,player,False
+6652732,1st Half,17,17:59,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",2-7,player_event,20,Team defensive rebound,1,1079.0,rebound,defensive,team,False
+6652732,1st Half,19,17:47,Old Westbury,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",2-7,player_event,23,Connor Igoe defensive rebound,1,1067.0,rebound,defensive,player,False
+6652732,1st Half,25,17:17,Old Westbury,Columbia,Old Westbury,Metin Balta,"Metin Balta, rebound defensive",2-9,player_event,29,Metin Balta defensive rebound,1,1037.0,rebound,defensive,player,False
+6652732,1st Half,30,15:49,Old Westbury,Columbia,Columbia,Michael Madueme,"Michael Madueme, rebound defensive",2-13,player_event,35,Michael Madueme defensive rebound,1,949.0,rebound,defensive,player,False
+6652732,1st Half,41,14:58,Old Westbury,Columbia,Columbia,Josh Pratt,"Josh Pratt, rebound defensive",4-15,player_event,47,Josh Pratt defensive rebound,1,898.0,rebound,defensive,player,False
+6652732,1st Half,44,14:45,Old Westbury,Columbia,Old Westbury,Christian Thomas,"Christian Thomas, rebound defensive",4-17,player_event,51,Christian Thomas defensive rebound,1,885.0,rebound,defensive,player,False
+6652732,1st Half,49,13:45,Old Westbury,Columbia,Old Westbury,Imole Akinwale,"Imole Akinwale, rebound defensive",6-17,player_event,57,Imole Akinwale defensive rebound,1,825.0,rebound,defensive,player,False
+6652732,1st Half,53,13:45,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",6-17,player_event,60,Team defensive rebound,1,825.0,rebound,defensive,team,False
+6652732,1st Half,55,13:18,Old Westbury,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",7-17,player_event,63,Connor Igoe defensive rebound,1,798.0,rebound,defensive,player,False
+6652732,1st Half,65,12:51,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, rebound defensive",7-19,player_event,73,Mircea-Nicolae Simu defensive rebound,1,771.0,rebound,defensive,player,False
+6652732,1st Half,74,12:24,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",9-19,player_event,82,Douglas Langford defensive rebound,1,744.0,rebound,defensive,player,False
+6652732,1st Half,79,12:05,Old Westbury,Columbia,Columbia,Gerard O'Keefe,"Gerard O'Keefe, rebound defensive",9-21,player_event,88,Gerard O'Keefe defensive rebound,1,725.0,rebound,defensive,player,False
+6652732,1st Half,96,10:29,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",11-25,player_event,106,Douglas Langford defensive rebound,1,629.0,rebound,defensive,player,False
+6652732,1st Half,101,10:02,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",13-25,player_event,112,Douglas Langford defensive rebound,1,602.0,rebound,defensive,player,False
+6652732,1st Half,116,09:02,Old Westbury,Columbia,Columbia,Mason Ritter,"Mason Ritter, rebound defensive",15-29,player_event,127,Mason Ritter defensive rebound,1,542.0,rebound,defensive,player,False
+6652732,1st Half,132,07:54,Old Westbury,Columbia,Columbia,Michael Madueme,"Michael Madueme, rebound defensive",18-31,player_event,143,Michael Madueme defensive rebound,1,474.0,rebound,defensive,player,False
+6652732,1st Half,146,07:14,Old Westbury,Columbia,Columbia,Josiah Cunningham,"Josiah Cunningham, rebound defensive",18-33,player_event,158,Josiah Cunningham defensive rebound,1,434.0,rebound,defensive,player,False
+6652732,1st Half,148,07:06,Old Westbury,Columbia,Old Westbury,Erk Teker,"Erk Teker, rebound defensive",18-33,player_event,161,Erk Teker defensive rebound,1,426.0,rebound,defensive,player,False
+6652732,1st Half,150,06:48,Old Westbury,Columbia,Old Westbury,Jacob Henderson,"Jacob Henderson, rebound defensive",18-33,player_event,164,Jacob Henderson defensive rebound,1,408.0,rebound,defensive,player,False
+6652732,1st Half,152,06:44,Old Westbury,Columbia,Old Westbury,Jacob Henderson,"Jacob Henderson, rebound defensive",18-33,player_event,167,Jacob Henderson defensive rebound,1,404.0,rebound,defensive,player,False
+6652732,1st Half,162,06:23,Old Westbury,Columbia,Columbia,Michael Madueme,"Michael Madueme, rebound defensive",18-35,player_event,177,Michael Madueme defensive rebound,1,383.0,rebound,defensive,player,False
+6652732,1st Half,172,05:50,Old Westbury,Columbia,Columbia,Team,"Team, rebound defensive",20-35,player_event,188,Team defensive rebound,1,350.0,rebound,defensive,team,False
+6652732,1st Half,176,05:46,Old Westbury,Columbia,Columbia,Gerard O'Keefe,"Gerard O'Keefe, rebound defensive",20-35,player_event,193,Gerard O'Keefe defensive rebound,1,346.0,rebound,defensive,player,False
+6652732,1st Half,181,05:28,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",20-37,player_event,197,Team defensive rebound,1,328.0,rebound,defensive,team,False
+6652732,1st Half,189,04:37,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",21-42,player_event,206,Douglas Langford defensive rebound,1,277.0,rebound,defensive,player,False
+6652732,1st Half,191,04:25,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",21-42,player_event,209,Douglas Langford defensive rebound,1,265.0,rebound,defensive,player,False
+6652732,1st Half,195,04:25,Old Westbury,Columbia,Columbia,Team,"Team, rebound defensive",21-42,player_event,212,Team defensive rebound,1,265.0,rebound,defensive,team,False
+6652732,1st Half,199,04:04,Old Westbury,Columbia,Columbia,Trae Nunn,"Trae Nunn, rebound defensive",21-43,player_event,217,Trae Nunn defensive rebound,1,244.0,rebound,defensive,player,False
+6652732,1st Half,210,03:01,Old Westbury,Columbia,Columbia,Trae Nunn,"Trae Nunn, rebound defensive",23-46,player_event,228,Trae Nunn defensive rebound,1,181.0,rebound,defensive,player,False
+6652732,1st Half,214,02:30,Old Westbury,Columbia,Old Westbury,Erk Teker,"Erk Teker, rebound defensive",23-49,player_event,233,Erk Teker defensive rebound,1,150.0,rebound,defensive,player,False
+6652732,1st Half,220,02:24,Old Westbury,Columbia,Columbia,Team,"Team, rebound defensive",23-49,player_event,238,Team defensive rebound,1,144.0,rebound,defensive,team,False
+6652732,1st Half,224,02:23,Old Westbury,Columbia,Old Westbury,Erk Teker,"Erk Teker, rebound defensive",23-49,player_event,242,Erk Teker defensive rebound,1,143.0,rebound,defensive,player,False
+6652732,1st Half,228,02:17,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",23-49,player_event,245,Team defensive rebound,1,137.0,rebound,defensive,team,False
+6652732,1st Half,232,02:03,Old Westbury,Columbia,Old Westbury,Erk Teker,"Erk Teker, rebound defensive",24-49,player_event,250,Erk Teker defensive rebound,1,123.0,rebound,defensive,player,False
+6652732,1st Half,242,01:27,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",24-52,player_event,260,Douglas Langford defensive rebound,1,87.0,rebound,defensive,player,False
+6652732,1st Half,251,00:23,Old Westbury,Columbia,Old Westbury,Christian Thomas,"Christian Thomas, rebound defensive",26-56,player_event,270,Christian Thomas defensive rebound,1,23.0,rebound,defensive,player,False
+6652732,1st Half,253,00:05,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, rebound defensive",26-56,player_event,273,Mircea-Nicolae Simu defensive rebound,1,5.0,rebound,defensive,player,False
+6652732,1st Half,255,00:01,Old Westbury,Columbia,Columbia,Gabe Hornberger,"Gabe Hornberger, rebound defensive",26-56,player_event,276,Gabe Hornberger defensive rebound,1,1.0,rebound,defensive,player,False
+6652732,1st Half,257,00:00,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",26-56,player_event,279,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6652732,2nd Half,15,19:21,Old Westbury,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",26-58,player_event,16,Connor Igoe defensive rebound,2,1161.0,rebound,defensive,player,False
+6652732,2nd Half,19,18:56,Old Westbury,Columbia,Old Westbury,Christian Thomas,"Christian Thomas, rebound defensive",26-61,player_event,21,Christian Thomas defensive rebound,2,1136.0,rebound,defensive,player,False
+6652732,2nd Half,21,18:53,Old Westbury,Columbia,Columbia,Michael Madueme,"Michael Madueme, rebound defensive",26-61,player_event,24,Michael Madueme defensive rebound,2,1133.0,rebound,defensive,player,False
+6652732,2nd Half,25,18:32,Old Westbury,Columbia,Columbia,Michael Madueme,"Michael Madueme, rebound defensive",26-61,player_event,29,Michael Madueme defensive rebound,2,1112.0,rebound,defensive,player,False
+6652732,2nd Half,29,18:07,Old Westbury,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",26-63,player_event,33,Connor Igoe defensive rebound,2,1087.0,rebound,defensive,player,False
+6652732,2nd Half,37,17:09,Old Westbury,Columbia,Columbia,Mason Ritter,"Mason Ritter, rebound defensive",28-65,player_event,41,Mason Ritter defensive rebound,2,1029.0,rebound,defensive,player,False
+6652732,2nd Half,42,16:37,Old Westbury,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, rebound defensive",28-67,player_event,47,Hampton Sanders defensive rebound,2,997.0,rebound,defensive,player,False
+6652732,2nd Half,54,16:05,Old Westbury,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",28-69,player_event,59,Connor Igoe defensive rebound,2,965.0,rebound,defensive,player,False
+6652732,2nd Half,62,15:45,Old Westbury,Columbia,Columbia,Michael Madueme,"Michael Madueme, rebound defensive",29-71,player_event,66,Michael Madueme defensive rebound,2,945.0,rebound,defensive,player,False
+6652732,2nd Half,70,15:07,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",29-73,player_event,71,Team defensive rebound,2,907.0,rebound,defensive,team,False
+6652732,2nd Half,74,14:46,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",30-73,player_event,76,Douglas Langford defensive rebound,2,886.0,rebound,defensive,player,False
+6652732,2nd Half,76,14:45,Old Westbury,Columbia,Old Westbury,Christian Thomas,"Christian Thomas, rebound defensive",30-73,player_event,79,Christian Thomas defensive rebound,2,885.0,rebound,defensive,player,False
+6652732,2nd Half,79,14:05,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",32-73,player_event,83,Douglas Langford defensive rebound,2,845.0,rebound,defensive,player,False
+6652732,2nd Half,96,13:23,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",32-76,player_event,99,Douglas Langford defensive rebound,2,803.0,rebound,defensive,player,False
+6652732,2nd Half,98,13:21,Old Westbury,Columbia,Columbia,Nigel Clarkson,"Nigel Clarkson, rebound defensive",32-76,player_event,102,Nigel Clarkson defensive rebound,2,801.0,rebound,defensive,player,False
+6652732,2nd Half,106,13:20,Old Westbury,Columbia,Old Westbury,Metin Balta,"Metin Balta, rebound defensive",32-77,player_event,109,Metin Balta defensive rebound,2,800.0,rebound,defensive,player,False
+6652732,2nd Half,114,12:13,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, rebound defensive",34-82,player_event,118,Mircea-Nicolae Simu defensive rebound,2,733.0,rebound,defensive,player,False
+6652732,2nd Half,134,10:44,Old Westbury,Columbia,Columbia,Josiah Cunningham,"Josiah Cunningham, rebound defensive",37-86,player_event,137,Josiah Cunningham defensive rebound,2,644.0,rebound,defensive,player,False
+6652732,2nd Half,136,10:43,Old Westbury,Columbia,Old Westbury,Arona Mane,"Arona Mane, rebound defensive",37-86,player_event,140,Arona Mane defensive rebound,2,643.0,rebound,defensive,player,False
+6652732,2nd Half,142,10:20,Old Westbury,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, rebound defensive",37-88,player_event,147,Hampton Sanders defensive rebound,2,620.0,rebound,defensive,player,False
+6652732,2nd Half,144,10:12,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",37-88,player_event,150,Team defensive rebound,2,612.0,rebound,defensive,team,False
+6652732,2nd Half,149,09:39,Old Westbury,Columbia,Columbia,Gabe Hornberger,"Gabe Hornberger, rebound defensive",39-88,player_event,156,Gabe Hornberger defensive rebound,2,579.0,rebound,defensive,player,False
+6652732,2nd Half,153,09:18,Old Westbury,Columbia,Columbia,Trae Nunn,"Trae Nunn, rebound defensive",39-91,player_event,161,Trae Nunn defensive rebound,2,558.0,rebound,defensive,player,False
+6652732,2nd Half,155,09:12,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",39-91,player_event,164,Team defensive rebound,2,552.0,rebound,defensive,team,False
+6652732,2nd Half,167,08:57,Old Westbury,Columbia,Columbia,Richard Nweke,"Richard Nweke, rebound defensive",39-91,player_event,174,Richard Nweke defensive rebound,2,537.0,rebound,defensive,player,False
+6652732,2nd Half,169,08:41,Old Westbury,Columbia,Old Westbury,Erk Teker,"Erk Teker, rebound defensive",39-91,player_event,177,Erk Teker defensive rebound,2,521.0,rebound,defensive,player,False
+6652732,2nd Half,175,08:27,Old Westbury,Columbia,Columbia,Richard Nweke,"Richard Nweke, rebound defensive",39-91,player_event,182,Richard Nweke defensive rebound,2,507.0,rebound,defensive,player,False
+6652732,2nd Half,177,08:13,Old Westbury,Columbia,Columbia,Richard Nweke,"Richard Nweke, rebound defensive",39-91,player_event,185,Richard Nweke defensive rebound,2,493.0,rebound,defensive,player,False
+6652732,2nd Half,183,07:11,Old Westbury,Columbia,Columbia,Gabe Hornberger,"Gabe Hornberger, rebound defensive",41-95,player_event,192,Gabe Hornberger defensive rebound,2,431.0,rebound,defensive,player,False
+6652732,2nd Half,185,06:55,Old Westbury,Columbia,Columbia,Richard Nweke,"Richard Nweke, rebound defensive",41-95,player_event,195,Richard Nweke defensive rebound,2,415.0,rebound,defensive,player,False
+6652732,2nd Half,194,06:18,Old Westbury,Columbia,Columbia,Nigel Clarkson,"Nigel Clarkson, rebound defensive",41-97,player_event,205,Nigel Clarkson defensive rebound,2,378.0,rebound,defensive,player,False
+6652732,2nd Half,215,04:23,Old Westbury,Columbia,Columbia,Team,"Team, rebound defensive",45-104,player_event,225,Team defensive rebound,2,263.0,rebound,defensive,team,False
+6652732,2nd Half,229,03:14,Old Westbury,Columbia,Columbia,Nigel Clarkson,"Nigel Clarkson, rebound defensive",49-108,player_event,239,Nigel Clarkson defensive rebound,2,194.0,rebound,defensive,player,False
+6652732,2nd Half,231,03:04,Old Westbury,Columbia,Old Westbury,Adam Jefferies,"Adam Jefferies, rebound defensive",49-108,player_event,242,Adam Jefferies defensive rebound,2,184.0,rebound,defensive,player,False
+6652732,2nd Half,233,02:53,Old Westbury,Columbia,Columbia,Luke Cruz,"Luke Cruz, rebound defensive",49-108,player_event,245,Luke Cruz defensive rebound,2,173.0,rebound,defensive,player,False
+6652732,2nd Half,243,02:33,Old Westbury,Columbia,Columbia,Luke Cruz,"Luke Cruz, rebound defensive",49-110,player_event,255,Luke Cruz defensive rebound,2,153.0,rebound,defensive,player,False
+6652732,2nd Half,245,02:17,Old Westbury,Columbia,Old Westbury,Tyseer Rahman,"Tyseer Rahman, rebound defensive",49-110,player_event,258,Tyseer Rahman defensive rebound,2,137.0,rebound,defensive,player,False
+6652732,2nd Half,256,01:50,Old Westbury,Columbia,Old Westbury,Team,"Team, rebound defensive",52-110,player_event,267,Team defensive rebound,2,110.0,rebound,defensive,team,False
+6652732,2nd Half,258,01:41,Old Westbury,Columbia,Columbia,Team,"Team, rebound defensive",53-111,player_event,269,Team defensive rebound,2,101.0,rebound,defensive,team,False
+6652732,2nd Half,266,01:40,Old Westbury,Columbia,Columbia,Luke Cruz,"Luke Cruz, rebound defensive",54-111,player_event,275,Luke Cruz defensive rebound,2,100.0,rebound,defensive,player,False
+6652732,2nd Half,268,01:40,Old Westbury,Columbia,Columbia,Team,"Team, rebound defensive",54-111,player_event,277,Team defensive rebound,2,100.0,rebound,defensive,team,False
+6652732,2nd Half,270,01:39,Old Westbury,Columbia,Columbia,Team,"Team, rebound defensive",54-111,player_event,279,Team defensive rebound,2,99.0,rebound,defensive,team,False
+6652732,2nd Half,272,01:20,Old Westbury,Columbia,Columbia,Leland Coleman,"Leland Coleman, rebound defensive",54-111,player_event,282,Leland Coleman defensive rebound,2,80.0,rebound,defensive,player,False
+6652732,2nd Half,275,01:06,Old Westbury,Columbia,Columbia,Nicolo Romanelli,"Nicolo Romanelli, rebound defensive",55-113,player_event,286,Nicolo Romanelli defensive rebound,2,66.0,rebound,defensive,player,False
+6652732,2nd Half,286,00:08,Old Westbury,Columbia,Columbia,Nicolo Romanelli,"Nicolo Romanelli, rebound defensive",58-120,player_event,298,Nicolo Romanelli defensive rebound,2,8.0,rebound,defensive,player,False

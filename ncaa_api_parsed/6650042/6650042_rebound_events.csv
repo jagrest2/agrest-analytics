@@ -1,0 +1,76 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650042,1st Half,3,19:46,Providence,Nebraska,Providence,Ryan Mela,"Ryan Mela, rebound defensive",0-0,player_event,4,Ryan Mela defensive rebound,1,1186.0,rebound,defensive,player,False
+6650042,1st Half,11,18:22,Providence,Nebraska,Nebraska,Boden Kapke,"Boden Kapke, rebound defensive",2-0,player_event,13,Boden Kapke defensive rebound,1,1102.0,rebound,defensive,player,False
+6650042,1st Half,17,17:43,Providence,Nebraska,Providence,Malik Mack,"Malik Mack, rebound defensive",2-3,player_event,19,Malik Mack defensive rebound,1,1063.0,rebound,defensive,player,False
+6650042,1st Half,21,16:55,Providence,Nebraska,Providence,Ryan Mela,"Ryan Mela, rebound defensive",2-5,player_event,24,Ryan Mela defensive rebound,1,1015.0,rebound,defensive,player,False
+6650042,1st Half,27,16:39,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",5-6,player_event,29,Team defensive rebound,1,999.0,rebound,defensive,team,False
+6650042,1st Half,32,15:59,Providence,Nebraska,Providence,Leonardo Marangon,"Leonardo Marangon, rebound defensive",7-7,player_event,35,Leonardo Marangon defensive rebound,1,959.0,rebound,defensive,player,False
+6650042,1st Half,37,15:20,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",9-9,player_event,41,Team defensive rebound,1,920.0,rebound,defensive,team,False
+6650042,1st Half,51,14:08,Providence,Nebraska,Providence,Elijah Saunders,"Elijah Saunders, rebound defensive",9-9,player_event,56,Elijah Saunders defensive rebound,1,848.0,rebound,defensive,player,False
+6650042,1st Half,60,13:34,Providence,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, rebound defensive",11-12,player_event,65,Damon Wilkinson defensive rebound,1,814.0,rebound,defensive,player,False
+6650042,1st Half,62,13:19,Providence,Nebraska,Providence,Javon Bardwell,"Javon Bardwell, rebound defensive",11-12,player_event,68,Javon Bardwell defensive rebound,1,799.0,rebound,defensive,player,False
+6650042,1st Half,64,13:03,Providence,Nebraska,Providence,Devin Vanterpool,"Devin Vanterpool, rebound defensive",11-12,player_event,71,Devin Vanterpool defensive rebound,1,783.0,rebound,defensive,player,False
+6650042,1st Half,70,12:41,Providence,Nebraska,Providence,Devin Vanterpool,"Devin Vanterpool, rebound defensive",13-12,player_event,78,Devin Vanterpool defensive rebound,1,761.0,rebound,defensive,player,False
+6650042,1st Half,72,12:32,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",13-12,player_event,81,Team defensive rebound,1,752.0,rebound,defensive,team,False
+6650042,1st Half,86,11:26,Providence,Nebraska,Providence,Gavin Hightower,"Gavin Hightower, rebound defensive",13-12,player_event,95,Gavin Hightower defensive rebound,1,686.0,rebound,defensive,player,False
+6650042,1st Half,92,10:45,Providence,Nebraska,Providence,Gavin Hightower,"Gavin Hightower, rebound defensive",16-12,player_event,101,Gavin Hightower defensive rebound,1,645.0,rebound,defensive,player,False
+6650042,1st Half,94,10:34,Providence,Nebraska,Providence,Ryan Mela,"Ryan Mela, rebound defensive",16-12,player_event,104,Ryan Mela defensive rebound,1,634.0,rebound,defensive,player,False
+6650042,1st Half,96,10:29,Providence,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, rebound defensive",16-12,player_event,107,Damon Wilkinson defensive rebound,1,629.0,rebound,defensive,player,False
+6650042,1st Half,105,09:56,Providence,Nebraska,Nebraska,Jacob Lanier,"Jacob Lanier, rebound defensive",16-12,player_event,117,Jacob Lanier defensive rebound,1,596.0,rebound,defensive,player,False
+6650042,1st Half,107,09:40,Providence,Nebraska,Nebraska,Taj DeGourville,"Taj DeGourville, rebound defensive",16-12,player_event,120,Taj DeGourville defensive rebound,1,580.0,rebound,defensive,player,False
+6650042,1st Half,109,09:37,Providence,Nebraska,Nebraska,Taj DeGourville,"Taj DeGourville, rebound defensive",16-12,player_event,123,Taj DeGourville defensive rebound,1,577.0,rebound,defensive,player,False
+6650042,1st Half,111,09:33,Providence,Nebraska,Providence,Devin Vanterpool,"Devin Vanterpool, rebound defensive",16-12,player_event,126,Devin Vanterpool defensive rebound,1,573.0,rebound,defensive,player,False
+6650042,1st Half,117,09:16,Providence,Nebraska,Providence,Team,"Team, rebound defensive",16-12,player_event,132,Team defensive rebound,1,556.0,rebound,defensive,team,False
+6650042,1st Half,121,08:57,Providence,Nebraska,Nebraska,Boden Kapke,"Boden Kapke, rebound defensive",16-12,player_event,136,Boden Kapke defensive rebound,1,537.0,rebound,defensive,player,False
+6650042,1st Half,125,08:21,Providence,Nebraska,Providence,Team,"Team, rebound defensive",16-15,player_event,141,Team defensive rebound,1,501.0,rebound,defensive,team,False
+6650042,1st Half,147,06:49,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",16-19,player_event,163,Team defensive rebound,1,409.0,rebound,defensive,team,False
+6650042,1st Half,150,06:28,Providence,Nebraska,Nebraska,Boden Kapke,"Boden Kapke, rebound defensive",16-19,player_event,167,Boden Kapke defensive rebound,1,388.0,rebound,defensive,player,False
+6650042,1st Half,160,05:23,Providence,Nebraska,Providence,Malik Mack,"Malik Mack, rebound defensive",19-19,player_event,177,Malik Mack defensive rebound,1,323.0,rebound,defensive,player,False
+6650042,1st Half,168,04:51,Providence,Nebraska,Nebraska,Braden Frager,"Braden Frager, rebound defensive",19-21,player_event,185,Braden Frager defensive rebound,1,291.0,rebound,defensive,player,False
+6650042,1st Half,173,04:10,Providence,Nebraska,Providence,Gavin Hightower,"Gavin Hightower, rebound defensive",19-24,player_event,191,Gavin Hightower defensive rebound,1,250.0,rebound,defensive,player,False
+6650042,1st Half,175,04:02,Providence,Nebraska,Providence,Team,"Team, rebound defensive",19-24,player_event,194,Team defensive rebound,1,242.0,rebound,defensive,team,False
+6650042,1st Half,183,03:53,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",19-24,player_event,203,Team defensive rebound,1,233.0,rebound,defensive,team,False
+6650042,1st Half,196,02:23,Providence,Nebraska,Providence,Team,"Team, rebound defensive",19-28,player_event,217,Team defensive rebound,1,143.0,rebound,defensive,team,False
+6650042,1st Half,209,01:14,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",23-30,player_event,230,Team defensive rebound,1,74.0,rebound,defensive,team,False
+6650042,1st Half,214,00:54,Providence,Nebraska,Nebraska,Boden Kapke,"Boden Kapke, rebound defensive",23-30,player_event,236,Boden Kapke defensive rebound,1,54.0,rebound,defensive,player,False
+6650042,1st Half,216,00:31,Providence,Nebraska,Providence,Miles Byrd,"Miles Byrd, rebound defensive",23-30,player_event,239,Miles Byrd defensive rebound,1,31.0,rebound,defensive,player,False
+6650042,1st Half,224,00:00,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",25-30,player_event,247,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6650042,2nd Half,10,19:24,Providence,Nebraska,Providence,Leonardo Marangon,"Leonardo Marangon, rebound defensive",25-32,player_event,10,Leonardo Marangon defensive rebound,2,1164.0,rebound,defensive,player,False
+6650042,2nd Half,12,19:15,Providence,Nebraska,Nebraska,Cale Jacobsen,"Cale Jacobsen, rebound defensive",25-32,player_event,13,Cale Jacobsen defensive rebound,2,1155.0,rebound,defensive,player,False
+6650042,2nd Half,21,18:18,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",27-36,player_event,20,Team defensive rebound,2,1098.0,rebound,defensive,team,False
+6650042,2nd Half,32,17:08,Providence,Nebraska,Providence,Leonardo Marangon,"Leonardo Marangon, rebound defensive",30-40,player_event,31,Leonardo Marangon defensive rebound,2,1028.0,rebound,defensive,player,False
+6650042,2nd Half,35,16:47,Providence,Nebraska,Providence,Devin Vanterpool,"Devin Vanterpool, rebound defensive",32-40,player_event,35,Devin Vanterpool defensive rebound,2,1007.0,rebound,defensive,player,False
+6650042,2nd Half,37,16:32,Providence,Nebraska,Nebraska,Pryce Sandfort,"Pryce Sandfort, rebound defensive",32-40,player_event,38,Pryce Sandfort defensive rebound,2,992.0,rebound,defensive,player,False
+6650042,2nd Half,39,16:23,Providence,Nebraska,Providence,Team,"Team, rebound defensive",32-40,player_event,41,Team defensive rebound,2,983.0,rebound,defensive,team,False
+6650042,2nd Half,55,15:35,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",32-40,player_event,54,Team defensive rebound,2,935.0,rebound,defensive,team,False
+6650042,2nd Half,57,15:03,Providence,Nebraska,Providence,Ryan Mela,"Ryan Mela, rebound defensive",32-41,player_event,57,Ryan Mela defensive rebound,2,903.0,rebound,defensive,player,False
+6650042,2nd Half,62,14:25,Providence,Nebraska,Providence,Ryan Mela,"Ryan Mela, rebound defensive",34-41,player_event,62,Ryan Mela defensive rebound,2,865.0,rebound,defensive,player,False
+6650042,2nd Half,65,13:58,Providence,Nebraska,Providence,Devin Vanterpool,"Devin Vanterpool, rebound defensive",36-41,player_event,66,Devin Vanterpool defensive rebound,2,838.0,rebound,defensive,player,False
+6650042,2nd Half,67,13:50,Providence,Nebraska,Nebraska,Boden Kapke,"Boden Kapke, rebound defensive",36-41,player_event,69,Boden Kapke defensive rebound,2,830.0,rebound,defensive,player,False
+6650042,2nd Half,71,13:33,Providence,Nebraska,Providence,Devin Vanterpool,"Devin Vanterpool, rebound defensive",36-41,player_event,74,Devin Vanterpool defensive rebound,2,813.0,rebound,defensive,player,False
+6650042,2nd Half,81,13:08,Providence,Nebraska,Nebraska,Sam Orme,"Sam Orme, rebound defensive",38-41,player_event,84,Sam Orme defensive rebound,2,788.0,rebound,defensive,player,False
+6650042,2nd Half,87,13:05,Providence,Nebraska,Providence,Team,"Team, rebound defensive",38-41,player_event,89,Team defensive rebound,2,785.0,rebound,defensive,team,False
+6650042,2nd Half,92,12:41,Providence,Nebraska,Nebraska,Sam Orme,"Sam Orme, rebound defensive",38-41,player_event,93,Sam Orme defensive rebound,2,761.0,rebound,defensive,player,False
+6650042,2nd Half,97,12:01,Providence,Nebraska,Providence,Ryan Mela,"Ryan Mela, rebound defensive",38-44,player_event,99,Ryan Mela defensive rebound,2,721.0,rebound,defensive,player,False
+6650042,2nd Half,99,11:48,Providence,Nebraska,Nebraska,Braden Frager,"Braden Frager, rebound defensive",38-44,player_event,102,Braden Frager defensive rebound,2,708.0,rebound,defensive,player,False
+6650042,2nd Half,107,11:25,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",38-44,player_event,111,Team defensive rebound,2,685.0,rebound,defensive,team,False
+6650042,2nd Half,110,10:35,Providence,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, rebound defensive",38-44,player_event,115,Damon Wilkinson defensive rebound,2,635.0,rebound,defensive,player,False
+6650042,2nd Half,112,10:06,Providence,Nebraska,Nebraska,Taj DeGourville,"Taj DeGourville, rebound defensive",38-44,player_event,118,Taj DeGourville defensive rebound,2,606.0,rebound,defensive,player,False
+6650042,2nd Half,118,09:25,Providence,Nebraska,Providence,Team,"Team, rebound defensive",41-47,player_event,125,Team defensive rebound,2,565.0,rebound,defensive,team,False
+6650042,2nd Half,122,09:11,Providence,Nebraska,Nebraska,Sam Orme,"Sam Orme, rebound defensive",41-47,player_event,130,Sam Orme defensive rebound,2,551.0,rebound,defensive,player,False
+6650042,2nd Half,129,08:22,Providence,Nebraska,Nebraska,Cale Jacobsen,"Cale Jacobsen, rebound defensive",41-51,player_event,138,Cale Jacobsen defensive rebound,2,502.0,rebound,defensive,player,False
+6650042,2nd Half,141,07:44,Providence,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, rebound defensive",41-53,player_event,151,Damon Wilkinson defensive rebound,2,464.0,rebound,defensive,player,False
+6650042,2nd Half,147,06:57,Providence,Nebraska,Nebraska,Braden Frager,"Braden Frager, rebound defensive",41-53,player_event,158,Braden Frager defensive rebound,2,417.0,rebound,defensive,player,False
+6650042,2nd Half,154,06:10,Providence,Nebraska,Providence,Gavin Hightower,"Gavin Hightower, rebound defensive",43-55,player_event,166,Gavin Hightower defensive rebound,2,370.0,rebound,defensive,player,False
+6650042,2nd Half,163,05:33,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",45-55,player_event,173,Team defensive rebound,2,333.0,rebound,defensive,team,False
+6650042,2nd Half,165,05:14,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",45-56,player_event,176,Team defensive rebound,2,314.0,rebound,defensive,team,False
+6650042,2nd Half,169,05:12,Providence,Nebraska,Providence,Ryan Mela,"Ryan Mela, rebound defensive",45-56,player_event,179,Ryan Mela defensive rebound,2,312.0,rebound,defensive,player,False
+6650042,2nd Half,175,04:46,Providence,Nebraska,Providence,Leonardo Marangon,"Leonardo Marangon, rebound defensive",45-56,player_event,186,Leonardo Marangon defensive rebound,2,286.0,rebound,defensive,player,False
+6650042,2nd Half,181,04:01,Providence,Nebraska,Providence,Miles Byrd,"Miles Byrd, rebound defensive",45-58,player_event,193,Miles Byrd defensive rebound,2,241.0,rebound,defensive,player,False
+6650042,2nd Half,195,02:31,Providence,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, rebound defensive",47-62,player_event,207,Damon Wilkinson defensive rebound,2,151.0,rebound,defensive,player,False
+6650042,2nd Half,199,02:25,Providence,Nebraska,Nebraska,Team,"Team, rebound defensive",47-62,player_event,210,Team defensive rebound,2,145.0,rebound,defensive,team,False
+6650042,2nd Half,210,00:44,Providence,Nebraska,Providence,Gavin Hightower,"Gavin Hightower, rebound defensive",53-65,player_event,220,Gavin Hightower defensive rebound,2,44.0,rebound,defensive,player,False
+6650042,2nd Half,212,00:37,Providence,Nebraska,Providence,Jacob Bannarbie,"Jacob Bannarbie, rebound defensive",53-65,player_event,223,Jacob Bannarbie defensive rebound,2,37.0,rebound,defensive,player,False
+6650042,2nd Half,215,00:26,Providence,Nebraska,Providence,Ryan Mela,"Ryan Mela, rebound defensive",55-65,player_event,227,Ryan Mela defensive rebound,2,26.0,rebound,defensive,player,False
+6650042,2nd Half,219,00:15,Providence,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, rebound defensive",58-65,player_event,231,Damon Wilkinson defensive rebound,2,15.0,rebound,defensive,player,False
+6650042,2nd Half,223,00:04,Providence,Nebraska,Nebraska,Damon Wilkinson,"Damon Wilkinson, rebound defensive",58-67,player_event,235,Damon Wilkinson defensive rebound,2,4.0,rebound,defensive,player,False

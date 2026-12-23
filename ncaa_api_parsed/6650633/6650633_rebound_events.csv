@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650633,1st Half,14,18:31,Cleveland St.,Missouri,Missouri,Bryson Tiller,"Bryson Tiller, rebound defensive",0-7,player_event,14,Bryson Tiller defensive rebound,1,1111.0,rebound,defensive,player,False
+6650633,1st Half,16,18:18,Cleveland St.,Missouri,Cleveland St.,Alex Bruskotter,"Alex Bruskotter, rebound defensive",0-7,player_event,17,Alex Bruskotter defensive rebound,1,1098.0,rebound,defensive,player,False
+6650633,1st Half,22,17:32,Cleveland St.,Missouri,Missouri,Trent Pierce,"Trent Pierce, rebound defensive",0-10,player_event,24,Trent Pierce defensive rebound,1,1052.0,rebound,defensive,player,False
+6650633,1st Half,26,16:54,Cleveland St.,Missouri,Missouri,Mark Mitchell,"Mark Mitchell, rebound defensive",0-12,player_event,29,Mark Mitchell defensive rebound,1,1014.0,rebound,defensive,player,False
+6650633,1st Half,28,16:44,Cleveland St.,Missouri,Cleveland St.,Deandre Jones,"Deandre Jones, rebound defensive",0-12,player_event,32,Deandre Jones defensive rebound,1,1004.0,rebound,defensive,player,False
+6650633,1st Half,32,16:34,Cleveland St.,Missouri,Cleveland St.,Team,"Team, rebound defensive",0-12,player_event,35,Team defensive rebound,1,994.0,rebound,defensive,team,False
+6650633,1st Half,42,16:31,Cleveland St.,Missouri,Missouri,Toni Bryant,"Toni Bryant, rebound defensive",0-12,player_event,45,Toni Bryant defensive rebound,1,991.0,rebound,defensive,player,False
+6650633,1st Half,46,15:42,Cleveland St.,Missouri,Cleveland St.,Brandon White,"Brandon White, rebound defensive",0-15,player_event,50,Brandon White defensive rebound,1,942.0,rebound,defensive,player,False
+6650633,1st Half,58,14:22,Cleveland St.,Missouri,Missouri,Mark Mitchell,"Mark Mitchell, rebound defensive",4-18,player_event,62,Mark Mitchell defensive rebound,1,862.0,rebound,defensive,player,False
+6650633,1st Half,78,12:36,Cleveland St.,Missouri,Cleveland St.,Brandon White,"Brandon White, rebound defensive",9-26,player_event,81,Brandon White defensive rebound,1,756.0,rebound,defensive,player,False
+6650633,1st Half,80,12:16,Cleveland St.,Missouri,Missouri,Jamier Jones,"Jamier Jones, rebound defensive",9-26,player_event,84,Jamier Jones defensive rebound,1,736.0,rebound,defensive,player,False
+6650633,1st Half,82,12:05,Cleveland St.,Missouri,Cleveland St.,Rayvon Griffith,"Rayvon Griffith, rebound defensive",9-26,player_event,87,Rayvon Griffith defensive rebound,1,725.0,rebound,defensive,player,False
+6650633,1st Half,84,11:46,Cleveland St.,Missouri,Missouri,Jamier Jones,"Jamier Jones, rebound defensive",9-26,player_event,90,Jamier Jones defensive rebound,1,706.0,rebound,defensive,player,False
+6650633,1st Half,104,11:41,Cleveland St.,Missouri,Cleveland St.,Ogbe Uagboe,"Ogbe Uagboe, rebound defensive",9-28,player_event,109,Ogbe Uagboe defensive rebound,1,701.0,rebound,defensive,player,False
+6650633,1st Half,106,11:20,Cleveland St.,Missouri,Cleveland St.,Deandre Jones,"Deandre Jones, rebound defensive",9-28,player_event,112,Deandre Jones defensive rebound,1,680.0,rebound,defensive,player,False
+6650633,1st Half,110,11:06,Cleveland St.,Missouri,Cleveland St.,Deandre Jones,"Deandre Jones, rebound defensive",9-28,player_event,117,Deandre Jones defensive rebound,1,666.0,rebound,defensive,player,False
+6650633,1st Half,112,10:51,Cleveland St.,Missouri,Cleveland St.,Deandre Jones,"Deandre Jones, rebound defensive",9-28,player_event,120,Deandre Jones defensive rebound,1,651.0,rebound,defensive,player,False
+6650633,1st Half,114,10:34,Cleveland St.,Missouri,Missouri,Bryson Tiller,"Bryson Tiller, rebound defensive",9-28,player_event,123,Bryson Tiller defensive rebound,1,634.0,rebound,defensive,player,False
+6650633,1st Half,117,09:54,Cleveland St.,Missouri,Missouri,Jamier Jones,"Jamier Jones, rebound defensive",9-30,player_event,127,Jamier Jones defensive rebound,1,594.0,rebound,defensive,player,False
+6650633,1st Half,127,09:25,Cleveland St.,Missouri,Missouri,Trent Pierce,"Trent Pierce, rebound defensive",9-32,player_event,138,Trent Pierce defensive rebound,1,565.0,rebound,defensive,player,False
+6650633,1st Half,131,09:00,Cleveland St.,Missouri,Cleveland St.,"Owen Bronston, Jr.","Owen Bronston, Jr., rebound defensive",9-32,player_event,143,"Owen Bronston, Jr. defensive rebound",1,540.0,rebound,defensive,player,False
+6650633,1st Half,142,07:43,Cleveland St.,Missouri,Cleveland St.,Curtis Stinson Jr.,"Curtis Stinson Jr., rebound defensive",11-36,player_event,155,Curtis Stinson Jr. defensive rebound,1,463.0,rebound,defensive,player,False
+6650633,1st Half,166,06:22,Cleveland St.,Missouri,Missouri,Jason Crowe Jr,"Jason Crowe Jr, rebound defensive",13-41,player_event,180,Jason Crowe Jr defensive rebound,1,382.0,rebound,defensive,player,False
+6650633,1st Half,168,06:14,Cleveland St.,Missouri,Missouri,Toni Bryant,"Toni Bryant, rebound defensive",13-41,player_event,183,Toni Bryant defensive rebound,1,374.0,rebound,defensive,player,False
+6650633,1st Half,174,05:21,Cleveland St.,Missouri,Cleveland St.,Alex Bruskotter,"Alex Bruskotter, rebound defensive",13-43,player_event,190,Alex Bruskotter defensive rebound,1,321.0,rebound,defensive,player,False
+6650633,1st Half,188,04:18,Cleveland St.,Missouri,Missouri,Kennard Davis Jr.,"Kennard Davis Jr., rebound defensive",13-46,player_event,204,Kennard Davis Jr. defensive rebound,1,258.0,rebound,defensive,player,False
+6650633,1st Half,194,03:39,Cleveland St.,Missouri,Missouri,Kennard Davis Jr.,"Kennard Davis Jr., rebound defensive",15-46,player_event,211,Kennard Davis Jr. defensive rebound,1,219.0,rebound,defensive,player,False
+6650633,1st Half,196,03:35,Cleveland St.,Missouri,Cleveland St.,Gavin Headings,"Gavin Headings, rebound defensive",15-46,player_event,214,Gavin Headings defensive rebound,1,215.0,rebound,defensive,player,False
+6650633,1st Half,211,03:11,Cleveland St.,Missouri,Missouri,Team,"Team, rebound defensive",15-46,player_event,228,Team defensive rebound,1,191.0,rebound,defensive,team,False
+6650633,1st Half,216,02:17,Cleveland St.,Missouri,Missouri,Team,"Team, rebound defensive",17-49,player_event,234,Team defensive rebound,1,137.0,rebound,defensive,team,False
+6650633,1st Half,220,01:48,Cleveland St.,Missouri,Cleveland St.,Brandon White,"Brandon White, rebound defensive",17-49,player_event,238,Brandon White defensive rebound,1,108.0,rebound,defensive,player,False
+6650633,1st Half,231,01:12,Cleveland St.,Missouri,Missouri,Bryson Tiller,"Bryson Tiller, rebound defensive",18-51,player_event,248,Bryson Tiller defensive rebound,1,72.0,rebound,defensive,player,False
+6650633,1st Half,233,01:01,Cleveland St.,Missouri,Missouri,Bryson Tiller,"Bryson Tiller, rebound defensive",18-51,player_event,251,Bryson Tiller defensive rebound,1,61.0,rebound,defensive,player,False
+6650633,1st Half,246,00:01,Cleveland St.,Missouri,Missouri,Mark Mitchell,"Mark Mitchell, rebound defensive",18-56,player_event,264,Mark Mitchell defensive rebound,1,1.0,rebound,defensive,player,False
+6650633,2nd Half,34,16:28,Cleveland St.,Missouri,Missouri,Bryson Tiller,"Bryson Tiller, rebound defensive",23-65,player_event,33,Bryson Tiller defensive rebound,2,988.0,rebound,defensive,player,False
+6650633,2nd Half,38,16:02,Cleveland St.,Missouri,Cleveland St.,Deandre Jones,"Deandre Jones, rebound defensive",23-68,player_event,38,Deandre Jones defensive rebound,2,962.0,rebound,defensive,player,False
+6650633,2nd Half,57,15:06,Cleveland St.,Missouri,Missouri,Team,"Team, rebound defensive",25-71,player_event,56,Team defensive rebound,2,906.0,rebound,defensive,team,False
+6650633,2nd Half,59,14:41,Cleveland St.,Missouri,Missouri,Kennard Davis Jr.,"Kennard Davis Jr., rebound defensive",25-72,player_event,59,Kennard Davis Jr. defensive rebound,2,881.0,rebound,defensive,player,False
+6650633,2nd Half,66,13:21,Cleveland St.,Missouri,Cleveland St.,Micah Bays,"Micah Bays, rebound defensive",27-74,player_event,67,Micah Bays defensive rebound,2,801.0,rebound,defensive,player,False
+6650633,2nd Half,68,13:21,Cleveland St.,Missouri,Missouri,Jason Crowe Jr,"Jason Crowe Jr, rebound defensive",27-74,player_event,70,Jason Crowe Jr defensive rebound,2,801.0,rebound,defensive,player,False
+6650633,2nd Half,79,12:43,Cleveland St.,Missouri,Cleveland St.,Jordan Lowery,"Jordan Lowery, rebound defensive",29-77,player_event,80,Jordan Lowery defensive rebound,2,763.0,rebound,defensive,player,False
+6650633,2nd Half,91,11:55,Cleveland St.,Missouri,Cleveland St.,Team,"Team, rebound defensive",32-77,player_event,92,Team defensive rebound,2,715.0,rebound,defensive,team,False
+6650633,2nd Half,111,10:51,Cleveland St.,Missouri,Missouri,Mark Mitchell,"Mark Mitchell, rebound defensive",32-79,player_event,112,Mark Mitchell defensive rebound,2,651.0,rebound,defensive,player,False
+6650633,2nd Half,118,10:07,Cleveland St.,Missouri,Cleveland St.,Rayvon Griffith,"Rayvon Griffith, rebound defensive",32-81,player_event,119,Rayvon Griffith defensive rebound,2,607.0,rebound,defensive,player,False
+6650633,2nd Half,127,09:14,Cleveland St.,Missouri,Cleveland St.,Team,"Team, rebound defensive",34-84,player_event,127,Team defensive rebound,2,554.0,rebound,defensive,team,False
+6650633,2nd Half,131,08:55,Cleveland St.,Missouri,Cleveland St.,Brandon White,"Brandon White, rebound defensive",35-84,player_event,132,Brandon White defensive rebound,2,535.0,rebound,defensive,player,False
+6650633,2nd Half,133,08:21,Cleveland St.,Missouri,Cleveland St.,Rayvon Griffith,"Rayvon Griffith, rebound defensive",35-84,player_event,135,Rayvon Griffith defensive rebound,2,501.0,rebound,defensive,player,False
+6650633,2nd Half,135,08:20,Cleveland St.,Missouri,Missouri,Toni Bryant,"Toni Bryant, rebound defensive",35-84,player_event,138,Toni Bryant defensive rebound,2,500.0,rebound,defensive,player,False
+6650633,2nd Half,139,08:18,Cleveland St.,Missouri,Missouri,Team,"Team, rebound defensive",35-84,player_event,141,Team defensive rebound,2,498.0,rebound,defensive,team,False
+6650633,2nd Half,143,08:16,Cleveland St.,Missouri,Missouri,Bryson Tiller,"Bryson Tiller, rebound defensive",35-84,player_event,145,Bryson Tiller defensive rebound,2,496.0,rebound,defensive,player,False
+6650633,2nd Half,154,07:20,Cleveland St.,Missouri,Cleveland St.,Team,"Team, rebound defensive",37-88,player_event,155,Team defensive rebound,2,440.0,rebound,defensive,team,False
+6650633,2nd Half,158,07:13,Cleveland St.,Missouri,Missouri,Bryson Tiller,"Bryson Tiller, rebound defensive",37-88,player_event,160,Bryson Tiller defensive rebound,2,433.0,rebound,defensive,player,False
+6650633,2nd Half,160,07:01,Cleveland St.,Missouri,Missouri,Trent Pierce,"Trent Pierce, rebound defensive",37-88,player_event,163,Trent Pierce defensive rebound,2,421.0,rebound,defensive,player,False
+6650633,2nd Half,173,06:02,Cleveland St.,Missouri,Missouri,Trent Burns,"Trent Burns, rebound defensive",39-93,player_event,177,Trent Burns defensive rebound,2,362.0,rebound,defensive,player,False
+6650633,2nd Half,178,05:37,Cleveland St.,Missouri,Missouri,Jamier Jones,"Jamier Jones, rebound defensive",39-95,player_event,183,Jamier Jones defensive rebound,2,337.0,rebound,defensive,player,False
+6650633,2nd Half,181,05:11,Cleveland St.,Missouri,Cleveland St.,Rayvon Griffith,"Rayvon Griffith, rebound defensive",39-97,player_event,187,Rayvon Griffith defensive rebound,2,311.0,rebound,defensive,player,False
+6650633,2nd Half,185,05:02,Cleveland St.,Missouri,Cleveland St.,Team,"Team, rebound defensive",39-97,player_event,192,Team defensive rebound,2,302.0,rebound,defensive,team,False
+6650633,2nd Half,191,04:45,Cleveland St.,Missouri,Cleveland St.,Deandre Jones,"Deandre Jones, rebound defensive",39-97,player_event,199,Deandre Jones defensive rebound,2,285.0,rebound,defensive,player,False
+6650633,2nd Half,199,04:43,Cleveland St.,Missouri,Missouri,Jamier Jones,"Jamier Jones, rebound defensive",40-97,player_event,206,Jamier Jones defensive rebound,2,283.0,rebound,defensive,player,False
+6650633,2nd Half,215,03:23,Cleveland St.,Missouri,Missouri,Trent Burns,"Trent Burns, rebound defensive",44-99,player_event,221,Trent Burns defensive rebound,2,203.0,rebound,defensive,player,False
+6650633,2nd Half,219,02:52,Cleveland St.,Missouri,Missouri,Trent Burns,"Trent Burns, rebound defensive",44-101,player_event,226,Trent Burns defensive rebound,2,172.0,rebound,defensive,player,False
+6650633,2nd Half,231,02:15,Cleveland St.,Missouri,Cleveland St.,Gavin Headings,"Gavin Headings, rebound defensive",44-104,player_event,239,Gavin Headings defensive rebound,2,135.0,rebound,defensive,player,False
+6650633,2nd Half,239,01:21,Cleveland St.,Missouri,Missouri,Team,"Team, rebound defensive",46-106,player_event,244,Team defensive rebound,2,81.0,rebound,defensive,team,False
+6650633,2nd Half,253,00:20,Cleveland St.,Missouri,Missouri,Jordan Crawford,"Jordan Crawford, rebound defensive",48-109,player_event,257,Jordan Crawford defensive rebound,2,20.0,rebound,defensive,player,False

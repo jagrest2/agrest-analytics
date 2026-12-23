@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654152,1st Half,12,18:43,Jackson St.,Tulane,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover lostball",2-6,player_event,13,Daeshun Ruffin turnover (lost ball),1,1123.0,turnover,player,lost_ball
+6654152,1st Half,17,17:48,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover lostball",2-8,player_event,19,Krystian Lewis turnover (lost ball),1,1068.0,turnover,player,lost_ball
+6654152,1st Half,85,13:00,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover traveling",12-22,player_event,89,Krystian Lewis turnover (traveling),1,780.0,turnover,player,travel
+6654152,1st Half,153,07:32,Jackson St.,Tulane,Jackson St.,AT Manyuon,"AT Manyuon, turnover lostball",22-33,player_event,166,AT Manyuon turnover (lost ball),1,452.0,turnover,player,lost_ball
+6654152,1st Half,155,07:26,Jackson St.,Tulane,Tulane,KJ Greene,"KJ Greene, turnover badpass",22-33,player_event,168,KJ Greene turnover (bad pass),1,446.0,turnover,player,bad_pass
+6654152,1st Half,169,05:06,Jackson St.,Tulane,Tulane,Josiah Moore,"Josiah Moore, turnover badpass",29-37,player_event,184,Josiah Moore turnover (bad pass),1,306.0,turnover,player,bad_pass
+6654152,1st Half,200,02:45,Jackson St.,Tulane,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover badpass",32-42,player_event,217,Daeshun Ruffin turnover (bad pass),1,165.0,turnover,player,bad_pass
+6654152,1st Half,213,02:29,Jackson St.,Tulane,Jackson St.,Blake Nettles,"Blake Nettles, turnover lostball",32-42,player_event,229,Blake Nettles turnover (lost ball),1,149.0,turnover,player,lost_ball
+6654152,1st Half,215,02:01,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover badpass",32-42,player_event,231,Krystian Lewis turnover (bad pass),1,121.0,turnover,player,bad_pass
+6654152,1st Half,224,01:26,Jackson St.,Tulane,Tulane,Noah Mister,"Noah Mister, turnover out of bounds",34-42,player_event,240,Noah Mister turnover (out of bounds),1,86.0,turnover,player,other
+6654152,2nd Half,11,19:41,Jackson St.,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, turnover badpass",38-42,player_event,11,TJ Nadeau turnover (bad pass),2,1181.0,turnover,player,bad_pass
+6654152,2nd Half,14,19:21,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover lostball",40-42,player_event,14,Tyler Ringgold turnover (lost ball),2,1161.0,turnover,player,lost_ball
+6654152,2nd Half,26,18:19,Jackson St.,Tulane,Jackson St.,DJ Davis,"DJ Davis, turnover out of bounds",42-42,player_event,30,DJ Davis turnover (out of bounds),2,1099.0,turnover,player,other
+6654152,2nd Half,40,16:52,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover lostball",45-46,player_event,44,Krystian Lewis turnover (lost ball),2,1012.0,turnover,player,lost_ball
+6654152,2nd Half,48,16:14,Jackson St.,Tulane,Jackson St.,Tigers,"Tigers, turnover shot clock violation",45-49,player_event,51,Tigers turnover (shot clock violation),2,974.0,turnover,player,other
+6654152,2nd Half,67,14:48,Jackson St.,Tulane,Jackson St.,Delyle Williams,"Delyle Williams, turnover lostball",45-52,player_event,73,Delyle Williams turnover (lost ball),2,888.0,turnover,player,lost_ball
+6654152,2nd Half,71,14:48,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover lostball",45-52,player_event,77,Tyler Ringgold turnover (lost ball),2,888.0,turnover,player,lost_ball
+6654152,2nd Half,73,14:45,Jackson St.,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, turnover lostball",45-52,player_event,79,Joah Chappelle turnover (lost ball),2,885.0,turnover,player,lost_ball
+6654152,2nd Half,83,13:14,Jackson St.,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, turnover offensive",51-57,player_event,87,Joah Chappelle turnover (offensive foul),2,794.0,turnover,player,offensive
+6654152,2nd Half,90,12:47,Jackson St.,Tulane,Jackson St.,Mike Williams,"Mike Williams, turnover badpass",51-57,player_event,93,Mike Williams turnover (bad pass),2,767.0,turnover,player,bad_pass
+6654152,2nd Half,115,11:24,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover badpass",53-59,player_event,121,Tyler Ringgold turnover (bad pass),2,684.0,turnover,player,bad_pass
+6654152,2nd Half,126,10:15,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover offensive",55-61,player_event,133,Tyler Ringgold turnover (offensive foul),2,615.0,turnover,player,offensive
+6654152,2nd Half,149,08:38,Jackson St.,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover badpass",62-65,player_event,158,Tyler Ringgold turnover (bad pass),2,518.0,turnover,player,bad_pass
+6654152,2nd Half,160,08:03,Jackson St.,Tulane,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover lostball",63-67,player_event,167,Daeshun Ruffin turnover (lost ball),2,483.0,turnover,player,lost_ball
+6654152,2nd Half,252,01:34,Jackson St.,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover lostball",85-85,player_event,256,Krystian Lewis turnover (lost ball),2,94.0,turnover,player,lost_ball
+6654152,2nd Half,257,01:22,Jackson St.,Tulane,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover badpass",85-85,player_event,261,Daeshun Ruffin turnover (bad pass),2,82.0,turnover,player,bad_pass
+6654152,2nd Half,281,00:01,Jackson St.,Tulane,Tulane,Team,"Team, turnover offensive",85-85,player_event,288,Team turnover (offensive foul),2,1.0,turnover,team,offensive

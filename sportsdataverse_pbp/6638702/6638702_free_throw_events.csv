@@ -1,0 +1,34 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6638702,1st Half,17:41,Chicago St.,Bradley,Chicago St.,Mike Price,"Mike Price, freethrow 1of1 fastbreak;  made",3-0,player_event,18,1,1061.0,free_throw,1,1,made,True,False,False
+6638702,1st Half,15:50,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, freethrow 1of2 2ndchance;fromturnover;  missed",3-2,player_event,35,1,950.0,free_throw,1,2,missed,False,True,True
+6638702,1st Half,15:50,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, freethrow 2of2 2ndchance;fromturnover;  made",4-2,player_event,39,1,950.0,free_throw,2,2,made,False,True,True
+6638702,1st Half,11:33,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, freethrow 1of1 2ndchance;  made",12-4,player_event,106,1,693.0,free_throw,1,1,made,False,True,False
+6638702,1st Half,07:22,Chicago St.,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, freethrow 1of2   made",19-7,player_event,162,1,442.0,free_throw,1,2,made,False,False,False
+6638702,1st Half,07:22,Chicago St.,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, freethrow 2of2   made",19-8,player_event,163,1,442.0,free_throw,2,2,made,False,False,False
+6638702,1st Half,05:11,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 1of2   missed",19-11,player_event,190,1,311.0,free_throw,1,2,missed,False,False,False
+6638702,1st Half,05:11,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 2of2   made",20-11,player_event,200,1,311.0,free_throw,2,2,made,False,False,False
+6638702,1st Half,04:50,Chicago St.,Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, freethrow 1of1   missed",20-11,player_event,203,1,290.0,free_throw,1,1,missed,False,False,False
+6638702,1st Half,01:57,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, freethrow 1of1 2ndchance;fromturnover;  missed",22-19,player_event,246,1,117.0,free_throw,1,1,missed,False,True,True
+6638702,1st Half,01:56,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, freethrow 1of1   missed",22-19,player_event,256,1,116.0,free_throw,1,1,missed,False,False,False
+6638702,2nd Half,12:45,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, freethrow 1of1   made",31-30,player_event,92,2,765.0,free_throw,1,1,made,False,False,False
+6638702,2nd Half,08:58,Chicago St.,Bradley,Chicago St.,Jaylen Pazon,"Jaylen Pazon, freethrow 1of2   made",32-36,player_event,137,2,538.0,free_throw,1,2,made,False,False,False
+6638702,2nd Half,08:57,Chicago St.,Bradley,Chicago St.,Jaylen Pazon,"Jaylen Pazon, freethrow 2of2   made",33-36,player_event,138,2,537.0,free_throw,2,2,made,False,False,False
+6638702,2nd Half,03:30,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, freethrow 1of2   made",41-42,player_event,200,2,210.0,free_throw,1,2,made,False,False,False
+6638702,2nd Half,03:30,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, freethrow 2of2   made",42-42,player_event,201,2,210.0,free_throw,2,2,made,False,False,False
+6638702,2nd Half,02:56,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 1of2 fromturnover;  made",43-42,player_event,213,2,176.0,free_throw,1,2,made,False,False,True
+6638702,2nd Half,02:56,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 2of2 fromturnover;  made",44-42,player_event,216,2,176.0,free_throw,2,2,made,False,False,True
+6638702,2nd Half,02:24,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 1of2 fastbreak;fromturnover;  made",45-42,player_event,223,2,144.0,free_throw,1,2,made,True,False,True
+6638702,2nd Half,02:24,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 2of2 fastbreak;fromturnover;  made",46-42,player_event,224,2,144.0,free_throw,2,2,made,True,False,True
+6638702,2nd Half,02:21,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 1of2   made",47-42,player_event,229,2,141.0,free_throw,1,2,made,False,False,False
+6638702,2nd Half,02:21,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 2of2   made",48-42,player_event,232,2,141.0,free_throw,2,2,made,False,False,False
+6638702,2nd Half,01:48,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, freethrow 1of2 2ndchance;  missed",48-42,player_event,240,2,108.0,free_throw,1,2,missed,False,True,False
+6638702,2nd Half,01:48,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, freethrow 2of2 2ndchance;  made",48-43,player_event,245,2,108.0,free_throw,2,2,made,False,True,False
+6638702,2nd Half,01:38,Chicago St.,Bradley,Chicago St.,Foday Sheriff,"Foday Sheriff, freethrow 1of1   missed",48-43,player_event,249,2,98.0,free_throw,1,1,missed,False,False,False
+6638702,2nd Half,01:01,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 2of2 fromturnover;  missed",49-43,player_event,259,2,61.0,free_throw,2,2,missed,False,False,True
+6638702,2nd Half,01:01,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 1of2 fromturnover;  made",49-43,player_event,260,2,61.0,free_throw,1,2,made,False,False,True
+6638702,2nd Half,00:58,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, freethrow 1of2 2ndchance;  made",50-43,player_event,274,2,58.0,free_throw,1,2,made,False,True,False
+6638702,2nd Half,00:58,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, freethrow 2of2 2ndchance;  made",51-43,player_event,275,2,58.0,free_throw,2,2,made,False,True,False
+6638702,2nd Half,00:38,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 1of2 fastbreak;  made",52-43,player_event,280,2,38.0,free_throw,1,2,made,True,False,False
+6638702,2nd Half,00:38,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 2of2 fastbreak;  made",53-43,player_event,281,2,38.0,free_throw,2,2,made,True,False,False
+6638702,2nd Half,00:30,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 1of2   made",54-46,player_event,297,2,30.0,free_throw,1,2,made,False,False,False
+6638702,2nd Half,00:30,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, freethrow 2of2   made",55-46,player_event,298,2,30.0,free_throw,2,2,made,False,False,False

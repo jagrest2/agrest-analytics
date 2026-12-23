@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6654707,1st Half,29,17:43:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, freethrow 1of2 2ndchance;  made",0-8,player_event,1,1063.0,free_throw,1,2,made,False,True,False
+6654707,1st Half,32,17:43:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, freethrow 2of2 2ndchance;  made",0-9,player_event,1,1063.0,free_throw,2,2,made,False,True,False
+6654707,1st Half,94,13:09:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, freethrow 1of1   missed",6-24,player_event,1,789.0,free_throw,1,1,missed,False,False,False
+6654707,1st Half,184,07:38:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, freethrow 1of1   missed",15-38,player_event,1,458.0,free_throw,1,1,missed,False,False,False
+6654707,1st Half,206,06:11:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of1 fromturnover;  made",17-44,player_event,1,371.0,free_throw,1,1,made,False,False,True
+6654707,1st Half,234,04:35:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, freethrow 1of1   missed",17-50,player_event,1,275.0,free_throw,1,1,missed,False,False,False
+6654707,1st Half,291,00:26:60,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, freethrow 1of2   made",20-64,player_event,1,26.6,free_throw,1,2,made,False,False,False
+6654707,1st Half,292,00:26:20,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, freethrow 2of2   missed",20-64,player_event,1,26.2,free_throw,2,2,missed,False,False,False
+6654707,2nd Half,70,16:19:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of2   made",23-80,player_event,2,979.0,free_throw,1,2,made,False,False,False
+6654707,2nd Half,72,16:19:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 2of2   missed",23-80,player_event,2,979.0,free_throw,2,2,missed,False,False,False
+6654707,2nd Half,84,15:40:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of1 fastbreak;fromturnover;  missed",26-84,player_event,2,940.0,free_throw,1,1,missed,True,False,True
+6654707,2nd Half,114,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, freethrow 1of2 2ndchance;  made",29-87,player_event,2,822.0,free_throw,1,2,made,False,True,False
+6654707,2nd Half,115,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, freethrow 2of2 2ndchance;  made",30-87,player_event,2,822.0,free_throw,2,2,made,False,True,False
+6654707,2nd Half,167,10:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, freethrow 2of2   made",31-96,player_event,2,616.0,free_throw,2,2,made,False,False,False
+6654707,2nd Half,169,10:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, freethrow 1of2   missed",30-96,player_event,2,616.0,free_throw,1,2,missed,False,False,False
+6654707,2nd Half,185,08:06:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   missed",33-104,player_event,2,486.0,free_throw,1,2,missed,False,False,False
+6654707,2nd Half,191,08:06:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   missed",33-104,player_event,2,486.0,free_throw,2,2,missed,False,False,False
+6654707,2nd Half,197,07:25:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, freethrow 2of2 2ndchance;  missed",36-105,player_event,2,445.0,free_throw,2,2,missed,False,True,False
+6654707,2nd Half,209,07:25:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, freethrow 1of2 2ndchance;  made",36-105,player_event,2,445.0,free_throw,1,2,made,False,True,False
+6654707,2nd Half,217,06:42:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, freethrow 1of2 2ndchance;  made",36-106,player_event,2,402.0,free_throw,1,2,made,False,True,False
+6654707,2nd Half,218,06:42:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, freethrow 2of2 2ndchance;  made",36-107,player_event,2,402.0,free_throw,2,2,made,False,True,False
+6654707,2nd Half,222,06:17:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, freethrow 2of2   made",39-109,player_event,2,377.0,free_throw,2,2,made,False,False,False
+6654707,2nd Half,223,06:17:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, freethrow 1of2   made",39-108,player_event,2,377.0,free_throw,1,2,made,False,False,False
+6654707,2nd Half,243,05:00:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, freethrow 1of2   made",42-111,player_event,2,300.0,free_throw,1,2,made,False,False,False
+6654707,2nd Half,245,05:00:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, freethrow 2of2   made",43-111,player_event,2,300.0,free_throw,2,2,made,False,False,False
+6654707,2nd Half,287,01:08:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, freethrow 1of2 fastbreak;fromturnover;  missed",45-118,player_event,2,68.0,free_throw,1,2,missed,True,False,True
+6654707,2nd Half,288,01:08:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, freethrow 2of2 fastbreak;fromturnover;  missed",45-118,player_event,2,68.0,free_throw,2,2,missed,True,False,True

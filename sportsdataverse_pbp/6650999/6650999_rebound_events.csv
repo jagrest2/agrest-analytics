@@ -1,0 +1,78 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650999,1st Half,18:11,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound defensive",3-5,player_event,13,1,1091.0,rebound,defensive,player,False
+6650999,1st Half,17:15,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., rebound defensive",8-10,player_event,22,1,1035.0,rebound,defensive,player,False
+6650999,1st Half,16:53,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound defensive",8-10,player_event,24,1,1013.0,rebound,defensive,player,False
+6650999,1st Half,15:02,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, rebound offensive",10-15,player_event,37,1,902.0,rebound,offensive,player,False
+6650999,1st Half,14:55,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, rebound defensive",10-15,player_event,39,1,895.0,rebound,defensive,player,False
+6650999,1st Half,14:29,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound offensive",10-17,player_event,42,1,869.0,rebound,offensive,player,False
+6650999,1st Half,14:22,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound offensive",10-17,player_event,54,1,862.0,rebound,offensive,player,False
+6650999,1st Half,13:54,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound defensive",10-17,player_event,58,1,834.0,rebound,defensive,player,False
+6650999,1st Half,13:25,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, rebound defensive",10-17,player_event,63,1,805.0,rebound,defensive,player,False
+6650999,1st Half,12:42,Siena,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, rebound defensive",10-20,player_event,70,1,762.0,rebound,defensive,player,False
+6650999,1st Half,11:12,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, rebound defensive",15-22,player_event,93,1,672.0,rebound,defensive,player,False
+6650999,1st Half,10:27,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, rebound offensive",17-24,player_event,105,1,627.0,rebound,offensive,player,False
+6650999,1st Half,08:58,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, rebound offensive",21-27,player_event,121,1,538.0,rebound,offensive,player,False
+6650999,1st Half,08:52,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",21-27,player_event,123,1,532.0,rebound,defensive,player,False
+6650999,1st Half,08:21,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound offensive",23-27,player_event,133,1,501.0,rebound,offensive,player,False
+6650999,1st Half,08:13,Siena,Seton Hall,Seton Hall,Team,"Team, rebound offensivedeadball",23-27,player_event,136,1,493.0,rebound,offensive,team,True
+6650999,1st Half,08:01,Siena,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, rebound defensive",23-27,player_event,138,1,481.0,rebound,defensive,player,False
+6650999,1st Half,07:44,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, rebound defensive",23-27,player_event,140,1,464.0,rebound,defensive,player,False
+6650999,1st Half,07:27,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",23-27,player_event,142,1,447.0,rebound,defensive,player,False
+6650999,1st Half,06:03,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",25-35,player_event,158,1,363.0,rebound,defensive,player,False
+6650999,1st Half,05:40,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, rebound defensive",25-35,player_event,160,1,340.0,rebound,defensive,player,False
+6650999,1st Half,05:13,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound defensive",28-35,player_event,164,1,313.0,rebound,defensive,player,False
+6650999,1st Half,03:50,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound offensive",32-40,player_event,177,1,230.0,rebound,offensive,player,False
+6650999,1st Half,03:49,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",32-40,player_event,179,1,229.0,rebound,defensive,player,False
+6650999,1st Half,02:49,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, rebound defensive",35-43,player_event,190,1,169.0,rebound,defensive,player,False
+6650999,1st Half,02:04,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, rebound defensive",38-43,player_event,198,1,124.0,rebound,defensive,player,False
+6650999,1st Half,01:48,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, rebound defensive",38-43,player_event,204,1,108.0,rebound,defensive,player,False
+6650999,1st Half,01:20,Siena,Seton Hall,Seton Hall,Team,"Team, rebound offensivedeadball",38-43,player_event,206,1,80.0,rebound,offensive,team,True
+6650999,1st Half,00:01,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, rebound defensive",43-47,player_event,223,1,1.0,rebound,defensive,player,False
+6650999,1st Half,00:00,Siena,Seton Hall,Seton Hall,Team,"Team, rebound defensivedeadball",43-47,player_event,225,1,0.0,rebound,defensive,team,True
+6650999,2nd Half,19:44,Siena,Seton Hall,Siena,Team,"Team, rebound offensivedeadball",43-47,player_event,14,2,1184.0,rebound,offensive,team,True
+6650999,2nd Half,19:42,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",43-47,player_event,19,2,1182.0,rebound,defensive,player,False
+6650999,2nd Half,18:14,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, rebound offensive",45-51,player_event,27,2,1094.0,rebound,offensive,player,False
+6650999,2nd Half,18:14,Siena,Seton Hall,Siena,Team,"Team, rebound offensivedeadball",45-51,player_event,30,2,1094.0,rebound,offensive,team,True
+6650999,2nd Half,17:32,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",48-51,player_event,38,2,1052.0,rebound,defensive,player,False
+6650999,2nd Half,17:10,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",50-51,player_event,42,2,1030.0,rebound,defensive,player,False
+6650999,2nd Half,15:10,Siena,Seton Hall,Seton Hall,Rodney Brown Jr.,"Rodney Brown Jr., rebound defensive",59-57,player_event,81,2,910.0,rebound,defensive,player,False
+6650999,2nd Half,13:48,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",64-59,player_event,98,2,828.0,rebound,defensive,player,False
+6650999,2nd Half,13:20,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., rebound defensive",64-59,player_event,100,2,800.0,rebound,defensive,player,False
+6650999,2nd Half,12:39,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound offensive",64-61,player_event,104,2,759.0,rebound,offensive,player,False
+6650999,2nd Half,12:31,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, rebound defensive",64-61,player_event,106,2,751.0,rebound,defensive,player,False
+6650999,2nd Half,10:46,Siena,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, rebound offensive",69-66,player_event,129,2,646.0,rebound,offensive,player,False
+6650999,2nd Half,10:31,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound offensive",69-68,player_event,132,2,631.0,rebound,offensive,player,False
+6650999,2nd Half,10:30,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, rebound defensive",69-68,player_event,134,2,630.0,rebound,defensive,player,False
+6650999,2nd Half,10:04,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",69-68,player_event,142,2,604.0,rebound,defensive,player,False
+6650999,2nd Half,08:56,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, rebound defensive",73-70,player_event,150,2,536.0,rebound,defensive,player,False
+6650999,2nd Half,08:51,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound defensive",73-71,player_event,155,2,531.0,rebound,defensive,player,False
+6650999,2nd Half,08:22,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, rebound defensive",74-74,player_event,167,2,502.0,rebound,defensive,player,False
+6650999,2nd Half,08:21,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., rebound defensive",74-74,player_event,172,2,501.0,rebound,defensive,player,False
+6650999,2nd Half,08:08,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, rebound defensive",74-74,player_event,174,2,488.0,rebound,defensive,player,False
+6650999,2nd Half,07:48,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",74-74,player_event,177,2,468.0,rebound,defensive,player,False
+6650999,2nd Half,07:48,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, rebound defensive",74-74,player_event,178,2,468.0,rebound,defensive,player,False
+6650999,2nd Half,07:45,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, rebound defensive",74-75,player_event,181,2,465.0,rebound,defensive,player,False
+6650999,2nd Half,07:04,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, rebound defensive",76-75,player_event,186,2,424.0,rebound,defensive,player,False
+6650999,2nd Half,06:20,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, rebound offensive",78-75,player_event,190,2,380.0,rebound,offensive,player,False
+6650999,2nd Half,06:15,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",78-75,player_event,192,2,375.0,rebound,defensive,player,False
+6650999,2nd Half,05:55,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., rebound defensive",78-75,player_event,204,2,355.0,rebound,defensive,player,False
+6650999,2nd Half,05:52,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",78-76,player_event,211,2,352.0,rebound,defensive,player,False
+6650999,2nd Half,05:38,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound offensive",78-76,player_event,213,2,338.0,rebound,offensive,player,False
+6650999,2nd Half,05:14,Siena,Seton Hall,Seton Hall,Team,"Team, rebound offensive team;",80-76,player_event,217,2,314.0,rebound,offensive,team,False
+6650999,2nd Half,05:06,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, rebound defensive",80-76,player_event,219,2,306.0,rebound,defensive,player,False
+6650999,2nd Half,05:04,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, rebound defensive",80-76,player_event,225,2,304.0,rebound,defensive,player,False
+6650999,2nd Half,04:45,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, rebound offensive",80-76,player_event,227,2,285.0,rebound,offensive,player,False
+6650999,2nd Half,04:42,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound defensive",80-78,player_event,232,2,282.0,rebound,defensive,player,False
+6650999,2nd Half,04:09,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, rebound defensive",82-78,player_event,236,2,249.0,rebound,defensive,player,False
+6650999,2nd Half,03:08,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, rebound defensive",82-81,player_event,250,2,188.0,rebound,defensive,player,False
+6650999,2nd Half,02:06,Siena,Seton Hall,Siena,Team,"Team, rebound offensive team;",82-83,player_event,256,2,126.0,rebound,offensive,team,False
+6650999,2nd Half,01:37,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, rebound offensive",82-85,player_event,264,2,97.0,rebound,offensive,player,False
+6650999,2nd Half,01:32,Siena,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, rebound defensive",83-85,player_event,269,2,92.0,rebound,defensive,player,False
+6650999,2nd Half,01:00,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, rebound offensive",83-85,player_event,272,2,60.0,rebound,offensive,player,False
+6650999,2nd Half,00:38,Siena,Seton Hall,Seton Hall,Team,"Team, rebound offensivedeadball",83-87,player_event,277,2,38.0,rebound,offensive,team,True
+6650999,2nd Half,00:28,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, rebound offensive",83-88,player_event,283,2,28.0,rebound,offensive,player,False
+6650999,2nd Half,00:24,Siena,Seton Hall,Seton Hall,Team,"Team, rebound offensivedeadball",85-88,player_event,292,2,24.0,rebound,offensive,team,True
+6650999,2nd Half,00:17,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",85-89,player_event,304,2,17.0,rebound,defensive,player,False
+6650999,2nd Half,00:05,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, rebound offensive",85-91,player_event,308,2,5.0,rebound,offensive,player,False
+6650999,2nd Half,00:04,Siena,Seton Hall,Seton Hall,Team,"Team, rebound offensivedeadball",86-91,player_event,313,2,4.0,rebound,offensive,team,True
+6650999,2nd Half,00:04,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, rebound defensive",86-91,player_event,314,2,4.0,rebound,defensive,player,False

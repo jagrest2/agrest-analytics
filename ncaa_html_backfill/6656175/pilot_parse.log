@@ -1,0 +1,35 @@
+Reading ncaa_html_backfill\6656175\6656175_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+            team  points  est_possessions  off_eff  def_eff
+St. Francis (IL)      47             67.1     70.1    141.5
+             UIC      96             67.8    141.5     70.1
+
+TEAM MINUTES VALIDATION
+            team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+St. Francis (IL)        12000.0       15             12000            0.0          200.0       PASS
+             UIC        12000.0       11             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 13:58:00 (36-68)
+Sustained analytically final: 2nd Half 13:58:00 (36-68)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 13:58:00 (36-68) — Rashund Washington Jr, assist
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+            team  points est_possessions  off_eff  def_eff
+St. Francis (IL)      36          46.275     77.8    141.1
+             UIC      65          46.075    141.1     77.8
+Game ID: 6656175
+Total records: 554
+Periods found: 2

@@ -1,0 +1,1115 @@
+game_id,period,anchor_seconds,seconds_covered,expected_seconds,snapshot_checks,snapshot_matches,snapshot_mismatches,status,error
+401808890,1,31.0,1200.0,1200,102,102,0,PASS - time and snapshot checks,
+401808890,2,,,1200,0,0,0,FAILED,Substitution conflict for TCU: players already on court: ['Micah Robinson']
+401808892,1,32.0,1200.0,1200,22,22,0,PASS - time and snapshot checks,
+401808892,2,509.0,1200.0,1200,304,304,0,PASS - time and snapshot checks,
+401808893,1,150.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401808893,2,490.0,1200.0,1200,210,210,0,PASS - time and snapshot checks,
+401808948,1,460.0,1200.0,1200,164,164,0,PASS - time and snapshot checks,
+401808948,2,583.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401808949,1,295.0,1200.0,1200,70,70,0,PASS - time and snapshot checks,
+401808949,2,,,1200,0,0,0,FAILED,"Duplicate outgoing player for SE Louisiana: ['Makhi Myles', 'Makhi Myles']"
+401808950,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401808950,2,266.0,1200.0,1200,74,74,0,PASS - time and snapshot checks,
+401808951,1,661.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401808951,2,317.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401809073,1,77.0,1200.0,1200,80,80,0,PASS - time and snapshot checks,
+401809073,2,629.0,1200.0,1200,220,173,47,REVIEW - snapshot mismatches,
+401809074,1,40.0,1200.0,1200,160,109,51,REVIEW - snapshot mismatches,
+401809074,2,866.0,1200.0,1200,226,140,86,REVIEW - snapshot mismatches,
+401809075,1,149.0,1200.0,1200,244,186,58,REVIEW - snapshot mismatches,
+401809075,2,6.0,1200.0,1200,192,115,77,REVIEW - snapshot mismatches,
+401809076,1,564.0,1200.0,1200,264,219,45,PASS - time and snapshot checks,
+401809076,2,470.0,1200.0,1200,296,270,26,PASS - time and snapshot checks,
+401809413,1,125.0,1200.0,1200,152,152,0,PASS - time and snapshot checks,
+401809413,2,,,1200,0,0,0,FAILED,"Substitution conflict for Jacksonville: players expected on court but missing: ['Simon Wheeler', 'Jaylen Jordon']"
+401809414,1,129.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401809414,2,863.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401809415,1,156.0,1200.0,1200,114,114,0,PASS - time and snapshot checks,
+401809415,2,,,1200,0,0,0,FAILED,Miami does not have exactly 5 unique players after substitution.
+401811097,1,664.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401811097,2,890.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401811101,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401811101,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401811101,3,,,300,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401811102,1,326.0,1200.0,1200,112,112,0,PASS - time and snapshot checks,
+401811102,2,631.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401811104,1,1059.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401811104,2,1095.0,1200.0,1200,290,290,0,PASS - time and snapshot checks,
+401811965,1,522.0,1200.0,1200,136,136,0,PASS - time and snapshot checks,
+401811965,2,795.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401811966,1,403.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401811966,2,564.0,1200.0,1200,302,302,0,PASS - time and snapshot checks,
+401812250,1,625.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401812250,2,345.0,1200.0,1200,268,268,0,PASS - time and snapshot checks,
+401812251,1,771.0,1200.0,1200,162,162,0,PASS - time and snapshot checks,
+401812251,2,392.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401812252,1,226.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401812252,2,957.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401812260,1,,,1200,0,0,0,FAILED,Substitution conflict for North Dakota: players expected on court but missing: ['George Natsvishvili']
+401812260,2,,,1200,0,0,0,FAILED,Substitution conflict for North Dakota: players expected on court but missing: ['George Natsvishvili']
+401812261,1,302.0,1200.0,1200,156,156,0,PASS - time and snapshot checks,
+401812261,2,697.0,1200.0,1200,298,298,0,PASS - time and snapshot checks,
+401812262,1,1001.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401812262,2,587.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401812282,1,84.0,1200.0,1200,50,50,0,PASS - time and snapshot checks,
+401812282,2,714.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401812283,1,187.0,1200.0,1200,140,140,0,PASS - time and snapshot checks,
+401812283,2,307.0,1200.0,1200,260,257,3,PASS - time and snapshot checks,
+401812284,1,635.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401812284,2,28.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401812285,1,447.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401812285,2,,,1200,0,0,0,FAILED,Fairleigh Dickinson does not have exactly 5 unique players after substitution.
+401812333,1,175.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401812333,2,,,1200,0,0,0,FAILED,Xavier does not have exactly 5 unique players after substitution.
+401812350,1,,,1200,0,0,0,FAILED,"Duplicate incoming player for Notre Dame: ['Ryder Frost', 'Brady Koehler', 'Ryder Frost']"
+401812350,2,520.0,1200.0,1200,202,202,0,PASS - time and snapshot checks,
+401812351,1,429.0,1200.0,1200,332,332,0,PASS - time and snapshot checks,
+401812351,2,459.0,1200.0,1200,304,304,0,PASS - time and snapshot checks,
+401812353,1,196.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401812353,2,43.0,1200.0,1200,332,332,0,PASS - time and snapshot checks,
+401812379,1,173.0,1200.0,1200,150,150,0,PASS - time and snapshot checks,
+401812379,2,1062.0,1200.0,1200,278,278,0,PASS - time and snapshot checks,
+401812380,1,350.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401812380,2,677.0,1200.0,1200,294,294,0,PASS - time and snapshot checks,
+401812574,1,299.0,1200.0,1200,114,114,0,PASS - time and snapshot checks,
+401812574,2,837.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401812575,1,769.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401812575,2,653.0,1200.0,1200,334,334,0,PASS - time and snapshot checks,
+401812600,1,,,1200,0,0,0,FAILED,Substitution conflict for Harvard: players expected on court but missing: ['Thomas Batties III']
+401812600,2,,,1200,0,0,0,FAILED,"Unequal substitutions for New Hampshire: 1 in, 2 out."
+401812601,1,,,1200,0,0,0,FAILED,Substitution conflict for Harvard: players expected on court but missing: ['Thomas Batties III']
+401812601,2,,,1200,0,0,0,FAILED,Substitution conflict for Harvard: players expected on court but missing: ['Thomas Batties III']
+401812602,1,,,1200,0,0,0,FAILED,Substitution conflict for Harvard: players expected on court but missing: ['Thomas Batties III']
+401812602,2,,,1200,0,0,0,FAILED,Substitution conflict for Harvard: players expected on court but missing: ['Thomas Batties III']
+401812625,1,517.0,1200.0,1200,136,136,0,PASS - time and snapshot checks,
+401812625,2,870.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401812626,1,649.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401812626,2,,,1200,0,0,0,FAILED,Substitution conflict for Rutgers: players expected on court but missing: ['Bryce Dortch']
+401812643,1,135.0,1200.0,1200,284,263,21,PASS - time and snapshot checks,
+401812643,2,608.0,1200.0,1200,240,207,33,PASS - time and snapshot checks,
+401812644,1,217.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401812644,2,972.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401812659,1,485.0,1200.0,1200,100,100,0,PASS - time and snapshot checks,
+401812659,2,731.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401812660,1,265.0,1200.0,1200,106,106,0,PASS - time and snapshot checks,
+401812660,2,1189.0,1200.0,1200,226,203,23,PASS - time and snapshot checks,
+401812661,1,504.0,1200.0,1200,126,126,0,PASS - time and snapshot checks,
+401812661,2,770.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401812786,1,532.0,1200.0,1200,126,126,0,PASS - time and snapshot checks,
+401812786,2,962.0,1200.0,1200,284,284,0,PASS - time and snapshot checks,
+401812787,1,605.0,1200.0,1200,116,116,0,PASS - time and snapshot checks,
+401812787,2,283.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401812916,1,614.0,1200.0,1200,170,170,0,PASS - time and snapshot checks,
+401812916,2,815.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401812917,1,416.0,1200.0,1200,126,126,0,PASS - time and snapshot checks,
+401812917,2,547.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401812918,1,851.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401812918,2,533.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401812919,1,367.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401812919,2,443.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401813253,1,416.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401813253,2,618.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401813254,1,666.0,1200.0,1200,142,142,0,PASS - time and snapshot checks,
+401813254,2,542.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401813255,1,551.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401813255,2,201.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401813272,1,257.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401813272,2,942.0,1200.0,1200,324,324,0,PASS - time and snapshot checks,
+401813274,1,860.0,1200.0,1200,234,194,40,PASS - time and snapshot checks,
+401813274,2,,,1200,0,0,0,FAILED,"Opening lineup conflict for UMBC: expected incoming players [""Jah'likai King"", 'Riley Jacobs']."
+401813275,1,743.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401813275,2,50.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401813286,1,670.0,1200.0,1200,162,162,0,PASS - time and snapshot checks,
+401813286,2,567.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401813287,1,500.0,1200.0,1200,176,176,0,PASS - time and snapshot checks,
+401813287,2,,,1200,0,0,0,FAILED,Texas A&M does not have exactly 5 unique players after substitution.
+401813288,1,459.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401813288,2,375.0,1200.0,1200,310,310,0,PASS - time and snapshot checks,
+401813319,1,299.0,1200.0,1200,116,116,0,PASS - time and snapshot checks,
+401813319,2,,,1200,0,0,0,FAILED,Marist does not have exactly 5 unique players after substitution.
+401813320,1,,,1200,0,0,0,FAILED,"Unequal substitutions for Marist: 3 in, 4 out."
+401813320,2,50.0,1200.0,1200,4,4,0,PASS - time and snapshot checks,
+401813345,1,226.0,1200.0,1200,118,84,34,REVIEW - snapshot mismatches,
+401813345,2,32.0,1200.0,1200,250,185,65,REVIEW - snapshot mismatches,
+401813347,1,425.0,1200.0,1200,84,84,0,PASS - time and snapshot checks,
+401813347,2,517.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401813348,1,196.0,1200.0,1200,188,188,0,PASS - time and snapshot checks,
+401813348,2,1100.0,1200.0,1200,192,192,0,PASS - time and snapshot checks,
+401813373,1,723.0,1200.0,1200,154,154,0,PASS - time and snapshot checks,
+401813373,2,55.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401813374,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401813374,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401813375,1,6.0,1200.0,1200,40,40,0,PASS - time and snapshot checks,
+401813375,2,681.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401813397,1,99.0,1200.0,1200,150,150,0,PASS - time and snapshot checks,
+401813397,2,1116.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401813435,1,83.0,1200.0,1200,116,84,32,REVIEW - snapshot mismatches,
+401813435,2,113.0,1200.0,1200,242,143,99,REVIEW - snapshot mismatches,
+401813436,1,130.0,1200.0,1200,250,194,56,REVIEW - snapshot mismatches,
+401813436,2,745.0,1200.0,1200,270,176,94,REVIEW - snapshot mismatches,
+401813445,1,654.0,1200.0,1200,150,150,0,PASS - time and snapshot checks,
+401813445,2,432.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401813446,1,520.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401813446,2,825.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401813446,3,150.0,300.0,300,72,72,0,PASS - time and snapshot checks,
+401813756,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401813756,2,741.0,1200.0,1200,198,198,0,PASS - time and snapshot checks,
+401813757,1,622.0,1200.0,1200,146,109,37,REVIEW - snapshot mismatches,
+401813757,2,628.0,1200.0,1200,232,143,89,REVIEW - snapshot mismatches,
+401813758,1,443.0,1200.0,1200,110,110,0,PASS - time and snapshot checks,
+401813758,2,178.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401813759,1,57.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401813759,2,1147.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401817132,1,,,1200,0,0,0,FAILED,Notre Dame does not have exactly 5 unique players after substitution.
+401817132,2,767.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401817141,1,545.0,1200.0,1200,154,154,0,PASS - time and snapshot checks,
+401817141,2,561.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401817142,1,248.0,1200.0,1200,102,102,0,PASS - time and snapshot checks,
+401817142,2,1129.0,1200.0,1200,290,290,0,PASS - time and snapshot checks,
+401817143,1,543.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401817143,2,400.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401817144,1,1164.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401817144,2,19.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401817153,1,,,1200,0,0,0,FAILED,Substitution conflict for Cleveland State: players expected on court but missing: ['Ice Emery']
+401817153,2,518.0,1200.0,1200,238,208,30,PASS - time and snapshot checks,
+401817154,1,902.0,1200.0,1200,202,202,0,PASS - time and snapshot checks,
+401817154,2,978.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401817155,1,441.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401817155,2,327.0,1200.0,1200,234,234,0,PASS - time and snapshot checks,
+401817163,1,554.0,1200.0,1200,156,156,0,PASS - time and snapshot checks,
+401817163,2,420.0,1200.0,1200,288,288,0,PASS - time and snapshot checks,
+401817164,1,149.0,1200.0,1200,92,92,0,PASS - time and snapshot checks,
+401817164,2,595.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401817165,1,464.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401817165,2,456.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401817166,1,265.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401817166,2,,,1200,0,0,0,FAILED,"Unequal substitutions for Rhode Island: 1 in, 2 out."
+401817173,1,,,1200,0,0,0,FAILED,East Carolina does not have exactly 5 unique players after substitution.
+401817173,2,491.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401817174,1,308.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401817174,2,139.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401817182,1,536.0,1200.0,1200,142,142,0,PASS - time and snapshot checks,
+401817182,2,572.0,1200.0,1200,302,302,0,PASS - time and snapshot checks,
+401817183,1,641.0,1200.0,1200,268,268,0,PASS - time and snapshot checks,
+401817183,2,630.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401817194,1,48.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401817194,2,527.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401817195,1,1005.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401817195,2,880.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401817196,1,585.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401817196,2,,,1200,0,0,0,FAILED,St. Bonaventure does not have exactly 5 unique players after substitution.
+401817211,1,158.0,1200.0,1200,122,122,0,PASS - time and snapshot checks,
+401817211,2,1027.0,1200.0,1200,268,268,0,PASS - time and snapshot checks,
+401817211,3,24.0,300.0,300,106,106,0,PASS - time and snapshot checks,
+401817212,1,1042.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401817212,2,585.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401817213,1,63.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401817213,2,9.0,1200.0,1200,306,306,0,PASS - time and snapshot checks,
+401817218,1,378.0,1200.0,1200,110,110,0,PASS - time and snapshot checks,
+401817218,2,250.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401817219,1,433.0,1200.0,1200,214,214,0,PASS - time and snapshot checks,
+401817219,2,861.0,1200.0,1200,268,268,0,PASS - time and snapshot checks,
+401817220,1,297.0,1200.0,1200,144,144,0,PASS - time and snapshot checks,
+401817220,2,481.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401817221,1,,,1200,0,0,0,FAILED,Substitution conflict for Kansas State: players expected on court but missing: ['P.J. Haggerty']
+401817221,2,,,1200,0,0,0,FAILED,Substitution conflict for Kansas State: players expected on court but missing: ['P.J. Haggerty']
+401817228,1,,,1200,0,0,0,FAILED,Substitution conflict for Duke: players expected on court but missing: ['Nikolas Khamenia']
+401817228,2,,,1200,0,0,0,FAILED,Substitution conflict for Duke: players expected on court but missing: ['Nikolas Khamenia']
+401817229,1,556.0,1200.0,1200,182,137,45,REVIEW - snapshot mismatches,
+401817229,2,187.0,1200.0,1200,314,237,77,REVIEW - snapshot mismatches,
+401817230,1,1136.0,1200.0,1200,282,215,67,REVIEW - snapshot mismatches,
+401817230,2,,,1200,0,0,0,FAILED,Army does not have exactly 5 unique players after substitution.
+401817231,1,245.0,1200.0,1200,272,212,60,REVIEW - snapshot mismatches,
+401817231,2,,,1200,0,0,0,FAILED,Substitution conflict for Duke: players expected on court but missing: ['Nikolas Khamenia']
+401817239,1,788.0,1200.0,1200,238,206,32,PASS - time and snapshot checks,
+401817239,2,242.0,1200.0,1200,252,192,60,REVIEW - snapshot mismatches,
+401817240,1,706.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401817240,2,556.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401817241,1,1172.0,1200.0,1200,260,215,45,PASS - time and snapshot checks,
+401817241,2,44.0,1200.0,1200,270,246,24,PASS - time and snapshot checks,
+401817242,1,1051.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401817242,2,617.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401817252,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401817252,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401817254,1,719.0,1200.0,1200,242,235,7,PASS - time and snapshot checks,
+401817254,2,78.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401817262,1,567.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401817262,2,691.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401817263,1,348.0,1200.0,1200,158,158,0,PASS - time and snapshot checks,
+401817263,2,526.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401817264,1,576.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401817264,2,260.0,1200.0,1200,334,334,0,PASS - time and snapshot checks,
+401817265,1,27.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401817265,2,121.0,1200.0,1200,332,332,0,PASS - time and snapshot checks,
+401817433,1,45.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401817433,2,691.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401817441,1,321.0,1200.0,1200,154,154,0,PASS - time and snapshot checks,
+401817441,2,1150.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401817442,1,391.0,1200.0,1200,186,186,0,PASS - time and snapshot checks,
+401817442,2,781.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401817443,1,513.0,1200.0,1200,118,118,0,PASS - time and snapshot checks,
+401817443,2,173.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401817444,1,189.0,1200.0,1200,192,192,0,PASS - time and snapshot checks,
+401817444,2,329.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401817452,1,448.0,1200.0,1200,134,134,0,PASS - time and snapshot checks,
+401817452,2,340.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401817453,1,1107.0,1200.0,1200,160,160,0,PASS - time and snapshot checks,
+401817453,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401817454,1,587.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401817454,2,650.0,1200.0,1200,288,288,0,PASS - time and snapshot checks,
+401817455,1,295.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401817455,2,357.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401817464,1,549.0,1200.0,1200,104,104,0,PASS - time and snapshot checks,
+401817464,2,,,1200,0,0,0,FAILED,Portland State does not have exactly 5 unique players after substitution.
+401817465,1,661.0,1200.0,1200,142,142,0,PASS - time and snapshot checks,
+401817465,2,452.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401817466,1,462.0,1200.0,1200,234,234,0,PASS - time and snapshot checks,
+401817466,2,469.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401817476,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401817476,2,169.0,1200.0,1200,182,182,0,PASS - time and snapshot checks,
+401817477,1,671.0,1200.0,1200,184,184,0,PASS - time and snapshot checks,
+401817477,2,719.0,1200.0,1200,278,278,0,PASS - time and snapshot checks,
+401817478,1,148.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401817478,2,701.0,1200.0,1200,284,284,0,PASS - time and snapshot checks,
+401817487,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401817487,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401817488,1,644.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401817488,2,,,1200,0,0,0,FAILED,"Opening lineup conflict for Hampton: expected incoming players ['Christian Watson', 'Etienne Strothers', 'Jalyke Gaines-Wyatt', 'Michael Eley', 'Peter Oduro', 'Xzavier Long']."
+401817489,1,491.0,1200.0,1200,236,225,11,PASS - time and snapshot checks,
+401817489,2,1040.0,1200.0,1200,294,262,32,PASS - time and snapshot checks,
+401817517,1,,,1200,0,0,0,FAILED,Substitution conflict for Virginia Tech: players expected on court but missing: ['Neoklis Avdalas']
+401817517,2,103.0,1200.0,1200,296,190,106,REVIEW - snapshot mismatches,
+401817518,1,720.0,1200.0,1200,144,118,26,PASS - time and snapshot checks,
+401817518,2,,,1200,0,0,0,FAILED,Substitution conflict for Virginia Tech: players expected on court but missing: ['Neoklis Avdalas']
+401817518,3,27.0,300.0,300,84,49,35,REVIEW - snapshot mismatches,
+401817519,1,,,1200,0,0,0,FAILED,Substitution conflict for Virginia Tech: players expected on court but missing: ['Neoklis Avdalas']
+401817519,2,36.0,1200.0,1200,258,198,60,REVIEW - snapshot mismatches,
+401817527,1,141.0,1200.0,1200,188,188,0,PASS - time and snapshot checks,
+401817527,2,649.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401817528,1,464.0,1200.0,1200,212,212,0,PASS - time and snapshot checks,
+401817528,2,293.0,1200.0,1200,316,316,0,PASS - time and snapshot checks,
+401817529,1,,,1200,0,0,0,FAILED,Substitution conflict for Wake Forest: players expected on court but missing: ['Cooper Schwieger']
+401817529,2,820.0,1200.0,1200,308,308,0,PASS - time and snapshot checks,
+401817529,3,,,300,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401818298,1,47.0,1200.0,1200,108,108,0,PASS - time and snapshot checks,
+401818298,2,556.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401818299,1,340.0,1200.0,1200,220,173,47,REVIEW - snapshot mismatches,
+401818299,2,847.0,1200.0,1200,292,258,34,PASS - time and snapshot checks,
+401818300,1,321.0,1200.0,1200,214,214,0,PASS - time and snapshot checks,
+401818300,2,640.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401818368,1,74.0,1200.0,1200,296,296,0,PASS - time and snapshot checks,
+401818368,2,531.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401818547,1,1.0,1200.0,1200,108,108,0,PASS - time and snapshot checks,
+401818547,2,810.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401818548,1,198.0,1200.0,1200,140,140,0,PASS - time and snapshot checks,
+401818548,2,366.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401818548,3,148.0,300.0,300,40,40,0,PASS - time and snapshot checks,
+401818548,4,1.0,300.0,300,8,8,0,PASS - time and snapshot checks,
+401818549,1,,,1200,0,0,0,FAILED,Substitution conflict for Boston University: players expected on court but missing: ['Michael McNair']
+401818549,2,,,1200,0,0,0,FAILED,Opening lineup conflict for Boston University: expected incoming players ['Michael McNair'].
+401818550,1,1051.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401818550,2,,,1200,0,0,0,FAILED,Brown does not have exactly 5 unique players after substitution.
+401819813,1,359.0,1200.0,1200,108,81,27,REVIEW - snapshot mismatches,
+401819813,2,,,1200,0,0,0,FAILED,Substitution conflict for Arizona State: players expected on court but missing: ['Mor Massamba Diop']
+401819814,1,28.0,1200.0,1200,4,4,0,PASS - time and snapshot checks,
+401819814,2,272.0,1200.0,1200,258,166,92,REVIEW - snapshot mismatches,
+401819815,1,,,1200,0,0,0,FAILED,Substitution conflict for Arizona State: players expected on court but missing: ['Mor Massamba Diop']
+401819815,2,,,1200,0,0,0,FAILED,Substitution conflict for Arizona State: players expected on court but missing: ['Mor Massamba Diop']
+401819823,1,841.0,1200.0,1200,188,188,0,PASS - time and snapshot checks,
+401819823,2,204.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401819824,1,5.0,1200.0,1200,116,116,0,PASS - time and snapshot checks,
+401819824,2,34.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401819825,1,711.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401819825,2,669.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401819834,1,49.0,1200.0,1200,154,154,0,PASS - time and snapshot checks,
+401819834,2,,,1200,0,0,0,FAILED,BYU does not have exactly 5 unique players after substitution.
+401819835,1,1133.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401819835,2,930.0,1200.0,1200,226,212,14,PASS - time and snapshot checks,
+401819842,1,260.0,1200.0,1200,190,190,0,PASS - time and snapshot checks,
+401819842,2,318.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401819843,1,594.0,1200.0,1200,190,190,0,PASS - time and snapshot checks,
+401819843,2,986.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401819860,1,560.0,1200.0,1200,80,80,0,PASS - time and snapshot checks,
+401819860,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401819861,1,573.0,1200.0,1200,128,128,0,PASS - time and snapshot checks,
+401819861,2,415.0,1200.0,1200,202,202,0,PASS - time and snapshot checks,
+401819861,3,,,300,0,0,0,FAILED,Colorado does not have exactly 5 unique players after substitution.
+401819862,1,264.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401819862,2,1041.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401819871,1,926.0,1200.0,1200,234,234,0,PASS - time and snapshot checks,
+401819871,2,592.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401819872,1,484.0,1200.0,1200,174,174,0,PASS - time and snapshot checks,
+401819872,2,1069.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401819882,1,723.0,1200.0,1200,134,134,0,PASS - time and snapshot checks,
+401819882,2,362.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401819883,1,502.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401819883,2,211.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401819884,1,696.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401819884,2,1046.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401819888,1,,,1200,0,0,0,FAILED,Substitution conflict for Kansas State: players expected on court but missing: ['P.J. Haggerty']
+401819888,2,122.0,1200.0,1200,290,204,86,REVIEW - snapshot mismatches,
+401819889,1,,,1200,0,0,0,FAILED,Substitution conflict for Kansas State: players expected on court but missing: ['P.J. Haggerty']
+401819889,2,,,1200,0,0,0,FAILED,Substitution conflict for Kansas State: players expected on court but missing: ['P.J. Haggerty']
+401819899,1,358.0,1200.0,1200,80,80,0,PASS - time and snapshot checks,
+401819899,2,874.0,1200.0,1200,316,294,22,PASS - time and snapshot checks,
+401819900,1,440.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401819900,2,1150.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401819905,1,619.0,1200.0,1200,132,132,0,PASS - time and snapshot checks,
+401819905,2,662.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401819906,1,644.0,1200.0,1200,190,176,14,PASS - time and snapshot checks,
+401819906,2,,,1200,0,0,0,FAILED,"Opening lineup conflict for Weber State: expected incoming players ['Nigel Burris', 'Tijan Saine']."
+401819906,3,,,300,0,0,0,FAILED,Weber State does not have exactly 5 unique players after substitution.
+401819915,1,1130.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401819915,2,270.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401819916,1,532.0,1200.0,1200,102,102,0,PASS - time and snapshot checks,
+401819916,2,351.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401820149,1,322.0,1200.0,1200,116,116,0,PASS - time and snapshot checks,
+401820149,2,453.0,1200.0,1200,234,234,0,PASS - time and snapshot checks,
+401820150,1,1145.0,1200.0,1200,238,210,28,PASS - time and snapshot checks,
+401820150,2,,,1200,0,0,0,FAILED,Navy does not have exactly 5 unique players after substitution.
+401820182,1,117.0,1200.0,1200,102,102,0,PASS - time and snapshot checks,
+401820182,2,184.0,1200.0,1200,202,202,0,PASS - time and snapshot checks,
+401820184,1,102.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401820184,2,788.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401820185,1,366.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401820185,2,622.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401820209,1,156.0,1200.0,1200,92,92,0,PASS - time and snapshot checks,
+401820209,2,620.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401820296,1,688.0,1200.0,1200,170,170,0,PASS - time and snapshot checks,
+401820296,2,56.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401820296,3,152.0,300.0,300,48,48,0,PASS - time and snapshot checks,
+401820395,1,,,1200,0,0,0,FAILED,Substitution conflict for UNLV: players expected on court but missing: ['Dravyn Gibbs-Lawhorn']
+401820395,2,,,1200,0,0,0,FAILED,"Opening lineup conflict for UNLV: expected incoming players ['Dravyn Gibbs-Lawhorn', 'Kimani Hamilton']."
+401820396,1,195.0,1200.0,1200,18,18,0,PASS - time and snapshot checks,
+401820396,2,,,1200,0,0,0,FAILED,Substitution conflict for Chattanooga: players expected on court but missing: ['Parker Robison']
+401820397,1,,,1200,0,0,0,FAILED,Substitution conflict for UNLV: players expected on court but missing: ['Dravyn Gibbs-Lawhorn']
+401820397,2,,,1200,0,0,0,FAILED,Substitution conflict for UNLV: players expected on court but missing: ['Dravyn Gibbs-Lawhorn']
+401820485,1,95.0,1200.0,1200,66,66,0,PASS - time and snapshot checks,
+401820485,2,375.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401820541,1,,,1200,0,0,0,FAILED,Cal State Northridge does not have exactly 5 unique players after substitution.
+401820541,2,1145.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401820542,1,722.0,1200.0,1200,132,132,0,PASS - time and snapshot checks,
+401820542,2,431.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401820543,1,,,1200,0,0,0,FAILED,Furman does not have exactly 5 unique players after substitution.
+401820543,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401820550,1,148.0,1200.0,1200,28,28,0,PASS - time and snapshot checks,
+401820550,2,284.0,1200.0,1200,304,304,0,PASS - time and snapshot checks,
+401820551,1,803.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401820551,2,1087.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401820577,1,491.0,1200.0,1200,170,157,13,PASS - time and snapshot checks,
+401820577,2,448.0,1200.0,1200,310,267,43,PASS - time and snapshot checks,
+401820595,1,,,1200,0,0,0,FAILED,Substitution conflict for James Madison: players expected on court but missing: ['Eli Wilborn']
+401820595,2,926.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401820596,1,95.0,1200.0,1200,92,92,0,PASS - time and snapshot checks,
+401820596,2,,,1200,0,0,0,FAILED,Substitution conflict for Akron: players expected on court but missing: ['Halil Barre']
+401820605,1,551.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401820605,2,404.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401820606,1,372.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401820606,2,201.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401820613,1,127.0,1200.0,1200,138,138,0,PASS - time and snapshot checks,
+401820613,2,517.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401820614,1,248.0,1200.0,1200,152,152,0,PASS - time and snapshot checks,
+401820614,2,53.0,1200.0,1200,302,302,0,PASS - time and snapshot checks,
+401820615,1,440.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401820615,2,605.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401820622,1,39.0,1200.0,1200,144,144,0,PASS - time and snapshot checks,
+401820622,2,787.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401820623,1,365.0,1200.0,1200,86,78,8,PASS - time and snapshot checks,
+401820623,2,,,1200,0,0,0,FAILED,Substitution conflict for Rutgers: players expected on court but missing: ['Bryce Dortch']
+401820796,1,621.0,1200.0,1200,128,128,0,PASS - time and snapshot checks,
+401820796,2,382.0,1200.0,1200,250,241,9,PASS - time and snapshot checks,
+401820797,1,613.0,1200.0,1200,138,138,0,PASS - time and snapshot checks,
+401820797,2,480.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401820798,1,511.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401820798,2,,,1200,0,0,0,FAILED,"Unequal substitutions for Charlotte: 1 in, 2 out."
+401820806,1,138.0,1200.0,1200,166,166,0,PASS - time and snapshot checks,
+401820806,2,467.0,1200.0,1200,338,338,0,PASS - time and snapshot checks,
+401820822,1,182.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401820822,2,484.0,1200.0,1200,294,294,0,PASS - time and snapshot checks,
+401820823,1,761.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401820823,2,1163.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401820824,1,440.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401820824,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401820831,1,206.0,1200.0,1200,250,203,47,PASS - time and snapshot checks,
+401820831,2,1030.0,1200.0,1200,280,199,81,REVIEW - snapshot mismatches,
+401820832,1,789.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401820832,2,899.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401820838,1,367.0,1200.0,1200,102,102,0,PASS - time and snapshot checks,
+401820838,2,547.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401820839,1,652.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401820839,2,,,1200,0,0,0,FAILED,Opening lineup conflict for Charleston Southern: outgoing players still present ['Jaquias Franklin'].
+401822165,1,,,1200,0,0,0,FAILED,"Unequal substitutions for NJIT: 1 in, 0 out."
+401822165,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401822167,1,,,1200,0,0,0,FAILED,Substitution conflict for Wagner: players expected on court but missing: ['Bineal Basil']
+401822167,2,,,1200,0,0,0,FAILED,"Opening lineup conflict for Wagner: expected incoming players ['Bineal Basil', 'Huscar Cuevas', 'Michael Cooper']."
+401822168,1,1034.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401822168,2,808.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401822176,1,565.0,1200.0,1200,132,132,0,PASS - time and snapshot checks,
+401822176,2,587.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401822177,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401822177,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401822178,1,649.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401822178,2,688.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401822179,1,112.0,1200.0,1200,214,180,34,PASS - time and snapshot checks,
+401822179,2,394.0,1200.0,1200,180,151,29,PASS - time and snapshot checks,
+401822308,1,113.0,1200.0,1200,164,164,0,PASS - time and snapshot checks,
+401822308,2,529.0,1200.0,1200,306,306,0,PASS - time and snapshot checks,
+401822309,1,378.0,1200.0,1200,162,162,0,PASS - time and snapshot checks,
+401822309,2,,,1200,0,0,0,FAILED,Milwaukee does not have exactly 5 unique players after substitution.
+401822310,1,140.0,1200.0,1200,102,102,0,PASS - time and snapshot checks,
+401822310,2,164.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401822311,1,719.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401822311,2,292.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401822317,1,277.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401822317,2,,,1200,0,0,0,FAILED,"Unequal substitutions for Ball State: 2 in, 3 out."
+401822319,1,740.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401822319,2,797.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401822329,1,451.0,1200.0,1200,152,152,0,PASS - time and snapshot checks,
+401822329,2,493.0,1200.0,1200,290,290,0,PASS - time and snapshot checks,
+401822330,1,199.0,1200.0,1200,176,138,38,REVIEW - snapshot mismatches,
+401822330,2,487.0,1200.0,1200,284,214,70,REVIEW - snapshot mismatches,
+401822331,1,485.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401822331,2,338.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401822339,1,319.0,1200.0,1200,152,126,26,PASS - time and snapshot checks,
+401822339,2,1171.0,1200.0,1200,272,121,151,REVIEW - snapshot mismatches,
+401822340,1,1097.0,1200.0,1200,192,192,0,PASS - time and snapshot checks,
+401822340,2,,,1200,0,0,0,FAILED,"Duplicate outgoing player for UIC: ['Josiah Hammons', 'Josiah Hammons', 'AJ Morgan', 'Chris Walker']"
+401822350,1,533.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401822350,2,39.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401822350,3,273.0,300.0,300,66,66,0,PASS - time and snapshot checks,
+401822356,1,161.0,1200.0,1200,254,208,46,PASS - time and snapshot checks,
+401822356,2,310.0,1200.0,1200,254,214,40,PASS - time and snapshot checks,
+401822366,1,238.0,1200.0,1200,54,54,0,PASS - time and snapshot checks,
+401822366,2,956.0,1200.0,1200,336,336,0,PASS - time and snapshot checks,
+401822666,1,275.0,1200.0,1200,124,82,42,REVIEW - snapshot mismatches,
+401822666,2,,,1200,0,0,0,FAILED,Substitution conflict for Lafayette: players expected on court but missing: ['Christian Humphrey']
+401822667,1,510.0,1200.0,1200,118,118,0,PASS - time and snapshot checks,
+401822667,2,308.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401822724,1,375.0,1200.0,1200,124,124,0,PASS - time and snapshot checks,
+401822724,2,553.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401822729,1,,,1200,0,0,0,FAILED,"Duplicate incoming player for Cal State Fullerton: ['Landon Seaman', 'Bryce Cofield', 'Bryce Cofield', 'Jaden Henderson']"
+401822729,2,100.0,1200.0,1200,294,294,0,PASS - time and snapshot checks,
+401822730,1,312.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401822730,2,225.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401822734,1,,,1200,0,0,0,FAILED,Substitution conflict for Wagner: players expected on court but missing: ['Huscar Cuevas']
+401822734,2,,,1200,0,0,0,FAILED,Substitution conflict for Wagner: players expected on court but missing: ['Bineal Basil']
+401822735,1,610.0,1200.0,1200,158,158,0,PASS - time and snapshot checks,
+401822735,2,791.0,1200.0,1200,316,316,0,PASS - time and snapshot checks,
+401822736,1,538.0,1200.0,1200,214,214,0,PASS - time and snapshot checks,
+401822736,2,811.0,1200.0,1200,314,314,0,PASS - time and snapshot checks,
+401822757,1,651.0,1200.0,1200,120,120,0,PASS - time and snapshot checks,
+401822757,2,383.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401822758,1,124.0,1200.0,1200,134,117,17,PASS - time and snapshot checks,
+401822758,2,,,1200,0,0,0,FAILED,Substitution conflict for James Madison: players expected on court but missing: ['Eli Wilborn']
+401822759,1,1143.0,1200.0,1200,288,288,0,PASS - time and snapshot checks,
+401822759,2,859.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401822760,1,97.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401822760,2,403.0,1200.0,1200,302,302,0,PASS - time and snapshot checks,
+401822761,1,1031.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401822761,2,612.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401822995,1,422.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401822995,2,,,1200,0,0,0,FAILED,"Duplicate incoming player for Evansville: ['Keishon Porter', 'Keishon Porter']"
+401823002,1,104.0,1200.0,1200,150,150,0,PASS - time and snapshot checks,
+401823002,2,36.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401823008,1,66.0,1200.0,1200,114,114,0,PASS - time and snapshot checks,
+401823008,2,65.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401823008,3,240.0,300.0,300,86,86,0,PASS - time and snapshot checks,
+401823009,1,95.0,1200.0,1200,160,160,0,PASS - time and snapshot checks,
+401823009,2,302.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401823010,1,584.0,1200.0,1200,184,184,0,PASS - time and snapshot checks,
+401823010,2,210.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401823011,1,576.0,1200.0,1200,292,292,0,PASS - time and snapshot checks,
+401823011,2,,,1200,0,0,0,FAILED,"Duplicate incoming player for Cleveland State: ['Chevalier Emery', 'Kamari Jones', 'Chevalier Emery', 'Foster Wonders', 'Josiah Harris']"
+401823020,1,257.0,1200.0,1200,106,106,0,PASS - time and snapshot checks,
+401823020,2,969.0,1200.0,1200,290,290,0,PASS - time and snapshot checks,
+401823021,1,,,1200,0,0,0,FAILED,Substitution conflict for Southern: players already on court: ['Michael Jacobs']
+401823021,2,,,1200,0,0,0,FAILED,Substitution conflict for Marquette: players already on court: ['Adrien Stevens']
+401823022,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401823022,2,47.0,1200.0,1200,152,152,0,PASS - time and snapshot checks,
+401823023,1,,,1200,0,0,0,FAILED,Marquette does not have exactly 5 unique players after substitution.
+401823023,2,300.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401823024,1,801.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401823024,2,1045.0,1200.0,1200,284,284,0,PASS - time and snapshot checks,
+401823036,1,584.0,1200.0,1200,224,177,47,REVIEW - snapshot mismatches,
+401823036,2,84.0,1200.0,1200,300,229,71,REVIEW - snapshot mismatches,
+401823038,1,564.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401823038,2,712.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401823187,1,377.0,1200.0,1200,100,99,1,PASS - time and snapshot checks,
+401823187,2,13.0,1200.0,1200,262,220,42,PASS - time and snapshot checks,
+401823188,1,525.0,1200.0,1200,134,134,0,PASS - time and snapshot checks,
+401823188,2,363.0,1200.0,1200,292,292,0,PASS - time and snapshot checks,
+401823189,1,,,1200,0,0,0,FAILED,Substitution conflict for Seton Hall: players expected on court but missing: ['Najai Hines']
+401823189,2,,,1200,0,0,0,FAILED,Substitution conflict for Seton Hall: players expected on court but missing: ['Najai Hines']
+401823213,1,547.0,1200.0,1200,142,115,27,PASS - time and snapshot checks,
+401823213,2,,,1200,0,0,0,FAILED,Substitution conflict for Georgia: players expected on court but missing: ['Somtochukwu Cyril']
+401823215,1,311.0,1200.0,1200,184,184,0,PASS - time and snapshot checks,
+401823215,2,,,1200,0,0,0,FAILED,Wofford does not have exactly 5 unique players after substitution.
+401823225,1,367.0,1200.0,1200,124,124,0,PASS - time and snapshot checks,
+401823225,2,304.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401823226,1,1102.0,1200.0,1200,268,268,0,PASS - time and snapshot checks,
+401823226,2,666.0,1200.0,1200,258,256,2,PASS - time and snapshot checks,
+401823227,1,597.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401823227,2,331.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401823256,1,,,1200,0,0,0,FAILED,Substitution conflict for North Dakota: players expected on court but missing: ['George Natsvishvili']
+401823256,2,,,1200,0,0,0,FAILED,"Duplicate outgoing player for Cal State Northridge: ['Larry Hughes II', 'Larry Hughes II']"
+401823257,1,966.0,1200.0,1200,326,326,0,PASS - time and snapshot checks,
+401823257,2,,,1200,0,0,0,FAILED,"Unequal substitutions for Cal State Northridge: 2 in, 3 out."
+401823304,1,,,1200,0,0,0,FAILED,"Duplicate incoming player for Long Beach State: ['Isaiah Lewis', 'Isaiah Lewis']"
+401823304,2,436.0,1200.0,1200,234,228,6,PASS - time and snapshot checks,
+401823305,1,42.0,1200.0,1200,138,138,0,PASS - time and snapshot checks,
+401823305,2,962.0,1200.0,1200,244,222,22,PASS - time and snapshot checks,
+401823306,1,,,1200,0,0,0,FAILED,Long Beach State does not have exactly 5 unique players after substitution.
+401823306,2,55.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401823323,1,43.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401823323,2,2.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401823324,1,775.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401823324,2,789.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401823341,1,643.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401823341,2,885.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401823342,1,,,1200,0,0,0,FAILED,Jacksonville does not have exactly 5 unique players after substitution.
+401823342,2,912.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401823351,1,353.0,1200.0,1200,172,172,0,PASS - time and snapshot checks,
+401823351,2,196.0,1200.0,1200,290,290,0,PASS - time and snapshot checks,
+401823358,1,320.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401823358,2,739.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401823359,1,647.0,1200.0,1200,158,158,0,PASS - time and snapshot checks,
+401823359,2,956.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401823367,1,508.0,1200.0,1200,210,176,34,PASS - time and snapshot checks,
+401823367,2,303.0,1200.0,1200,296,242,54,PASS - time and snapshot checks,
+401823369,1,,,1200,0,0,0,FAILED,Toledo does not have exactly 5 unique players after substitution.
+401823369,2,1138.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401823374,1,374.0,1200.0,1200,188,188,0,PASS - time and snapshot checks,
+401823374,2,505.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401823376,1,1116.0,1200.0,1200,310,310,0,PASS - time and snapshot checks,
+401823376,2,1166.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401823382,1,244.0,1200.0,1200,110,110,0,PASS - time and snapshot checks,
+401823382,2,957.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401823391,1,377.0,1200.0,1200,70,70,0,PASS - time and snapshot checks,
+401823391,2,1181.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401823392,1,462.0,1200.0,1200,106,106,0,PASS - time and snapshot checks,
+401823392,2,,,1200,0,0,0,FAILED,"Unequal substitutions for Purdue Fort Wayne: 3 in, 4 out."
+401823394,1,693.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401823394,2,,,1200,0,0,0,FAILED,Purdue Fort Wayne does not have exactly 5 unique players after substitution.
+401823398,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401823398,2,37.0,1200.0,1200,54,54,0,PASS - time and snapshot checks,
+401823399,1,24.0,1200.0,1200,270,208,62,REVIEW - snapshot mismatches,
+401823399,2,,,1200,0,0,0,FAILED,Substitution conflict for Robert Morris: players expected on court but missing: ['Nikolaos Chitikoudis']
+401823399,3,34.0,300.0,300,38,38,0,PASS - time and snapshot checks,
+401823408,1,389.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401823408,2,108.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401823409,1,372.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401823409,2,1052.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401823415,1,486.0,1200.0,1200,106,106,0,PASS - time and snapshot checks,
+401823415,2,1080.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401823417,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401823417,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401823418,1,296.0,1200.0,1200,196,196,0,PASS - time and snapshot checks,
+401823418,2,,,1200,0,0,0,FAILED,Davidson does not have exactly 5 unique players after substitution.
+401823425,1,180.0,1200.0,1200,132,121,11,PASS - time and snapshot checks,
+401823425,2,294.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401823426,1,414.0,1200.0,1200,98,68,30,REVIEW - snapshot mismatches,
+401823426,2,,,1200,0,0,0,FAILED,Substitution conflict for Buffalo: players expected on court but missing: ['Mikhail Pocknett']
+401823427,1,,,1200,0,0,0,FAILED,Substitution conflict for Buffalo: players expected on court but missing: ['Mikhail Pocknett']
+401823427,2,128.0,1200.0,1200,246,175,71,REVIEW - snapshot mismatches,
+401823433,1,727.0,1200.0,1200,214,214,0,PASS - time and snapshot checks,
+401823433,2,751.0,1200.0,1200,158,158,0,PASS - time and snapshot checks,
+401823433,3,1.0,300.0,300,86,86,0,PASS - time and snapshot checks,
+401823441,1,909.0,1200.0,1200,298,298,0,PASS - time and snapshot checks,
+401823441,2,30.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401823442,1,1168.0,1200.0,1200,294,294,0,PASS - time and snapshot checks,
+401823442,2,711.0,1200.0,1200,288,288,0,PASS - time and snapshot checks,
+401823449,1,583.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401823449,2,568.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401823451,1,51.0,1200.0,1200,136,136,0,PASS - time and snapshot checks,
+401823451,2,1096.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401823452,1,759.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401823452,2,264.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401823454,1,138.0,1200.0,1200,148,148,0,PASS - time and snapshot checks,
+401823454,2,,,1200,0,0,0,FAILED,Central Michigan does not have exactly 5 unique players after substitution.
+401823455,1,283.0,1200.0,1200,168,168,0,PASS - time and snapshot checks,
+401823455,2,930.0,1200.0,1200,240,237,3,PASS - time and snapshot checks,
+401823460,1,10.0,1200.0,1200,176,176,0,PASS - time and snapshot checks,
+401823460,2,446.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401823461,1,137.0,1200.0,1200,52,52,0,PASS - time and snapshot checks,
+401823461,2,434.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401823462,1,515.0,1200.0,1200,162,162,0,PASS - time and snapshot checks,
+401823462,2,763.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401823468,1,657.0,1200.0,1200,114,114,0,PASS - time and snapshot checks,
+401823468,2,783.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401823469,1,439.0,1200.0,1200,150,136,14,PASS - time and snapshot checks,
+401823469,2,55.0,1200.0,1200,272,255,17,PASS - time and snapshot checks,
+401823474,1,,,1200,0,0,0,FAILED,Substitution conflict for Auburn: players expected on court but missing: ['Keyshawn Hall']
+401823474,2,730.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401823474,3,,,300,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401823475,1,271.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401823475,2,555.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401823476,1,748.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401823476,2,468.0,1200.0,1200,306,306,0,PASS - time and snapshot checks,
+401823483,1,397.0,1200.0,1200,106,106,0,PASS - time and snapshot checks,
+401823483,2,443.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401823485,1,69.0,1200.0,1200,82,82,0,PASS - time and snapshot checks,
+401823485,2,241.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401823486,1,,,1200,0,0,0,FAILED,Mercer does not have exactly 5 unique players after substitution.
+401823486,2,218.0,1200.0,1200,56,56,0,PASS - time and snapshot checks,
+401823499,1,422.0,1200.0,1200,158,158,0,PASS - time and snapshot checks,
+401823499,2,461.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401823500,1,869.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401823500,2,669.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401823508,1,124.0,1200.0,1200,88,88,0,PASS - time and snapshot checks,
+401823508,2,,,1200,0,0,0,FAILED,Idaho does not have exactly 5 unique players after substitution.
+401823510,1,477.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401823510,2,195.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401823511,1,485.0,1200.0,1200,212,212,0,PASS - time and snapshot checks,
+401823511,2,630.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401823514,1,265.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401823514,2,1105.0,1200.0,1200,320,320,0,PASS - time and snapshot checks,
+401823515,1,200.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401823515,2,802.0,1200.0,1200,288,288,0,PASS - time and snapshot checks,
+401823522,1,336.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401823522,2,1100.0,1200.0,1200,192,192,0,PASS - time and snapshot checks,
+401823524,1,583.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401823524,2,157.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401823530,1,539.0,1200.0,1200,116,116,0,PASS - time and snapshot checks,
+401823530,2,740.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401823531,1,277.0,1200.0,1200,82,82,0,PASS - time and snapshot checks,
+401823531,2,7.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401823532,1,780.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401823532,2,372.0,1200.0,1200,288,288,0,PASS - time and snapshot checks,
+401823539,1,524.0,1200.0,1200,164,164,0,PASS - time and snapshot checks,
+401823539,2,411.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401823551,1,873.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401823551,2,982.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401823552,1,720.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401823552,2,32.0,1200.0,1200,124,124,0,PASS - time and snapshot checks,
+401823554,1,589.0,1200.0,1200,132,132,0,PASS - time and snapshot checks,
+401823554,2,1124.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401823555,1,57.0,1200.0,1200,100,100,0,PASS - time and snapshot checks,
+401823555,2,1184.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401823559,1,682.0,1200.0,1200,148,148,0,PASS - time and snapshot checks,
+401823559,2,,,1200,0,0,0,FAILED,"Duplicate incoming player for Santa Clara: ['Bukky Oboye', 'Elijah Mahi', 'Bukky Oboye', 'Elijah Mahi']"
+401823560,1,48.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401823560,2,1077.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401823563,1,773.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401823563,2,848.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401823647,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401823647,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401823757,1,675.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401823757,2,433.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401823807,1,196.0,1200.0,1200,86,86,0,PASS - time and snapshot checks,
+401823807,2,395.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401823808,1,780.0,1200.0,1200,128,128,0,PASS - time and snapshot checks,
+401823808,2,575.0,1200.0,1200,234,234,0,PASS - time and snapshot checks,
+401823809,1,658.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401823809,2,23.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401823814,1,451.0,1200.0,1200,132,132,0,PASS - time and snapshot checks,
+401823814,2,652.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401823815,1,1114.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401823815,2,,,1200,0,0,0,FAILED,UT Rio Grande Valley does not have exactly 5 unique players after substitution.
+401823816,1,1024.0,1200.0,1200,214,214,0,PASS - time and snapshot checks,
+401823816,2,1076.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401823858,1,158.0,1200.0,1200,74,74,0,PASS - time and snapshot checks,
+401823858,2,655.0,1200.0,1200,326,326,0,PASS - time and snapshot checks,
+401823865,1,555.0,1200.0,1200,178,178,0,PASS - time and snapshot checks,
+401823865,2,744.0,1200.0,1200,208,198,10,PASS - time and snapshot checks,
+401824023,1,253.0,1200.0,1200,112,112,0,PASS - time and snapshot checks,
+401824023,2,434.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401824031,1,,,1200,0,0,0,FAILED,Substitution conflict for Gonzaga: players expected on court but missing: ['Mario Saint-Supry']
+401824031,2,20.0,1200.0,1200,274,210,64,REVIEW - snapshot mismatches,
+401824032,1,,,1200,0,0,0,FAILED,Substitution conflict for Gonzaga: players expected on court but missing: ['Mario Saint-Supry']
+401824032,2,,,1200,0,0,0,FAILED,Substitution conflict for Gonzaga: players expected on court but missing: ['Mario Saint-Supry']
+401824038,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401824038,2,53.0,1200.0,1200,196,196,0,PASS - time and snapshot checks,
+401824039,1,124.0,1200.0,1200,204,204,0,PASS - time and snapshot checks,
+401824039,2,666.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401824040,1,659.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401824040,2,189.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401824054,1,390.0,1200.0,1200,158,146,12,PASS - time and snapshot checks,
+401824054,2,630.0,1200.0,1200,224,210,14,PASS - time and snapshot checks,
+401824055,1,32.0,1200.0,1200,150,150,0,PASS - time and snapshot checks,
+401824055,2,31.0,1200.0,1200,210,210,0,PASS - time and snapshot checks,
+401824056,1,820.0,1200.0,1200,234,234,0,PASS - time and snapshot checks,
+401824056,2,1.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401824062,1,401.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401824062,2,550.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401824088,1,360.0,1200.0,1200,280,204,76,REVIEW - snapshot mismatches,
+401824088,2,,,1200,0,0,0,FAILED,"Opening lineup conflict for Portland: expected incoming players ['Cameron Williams', ""James O'Donnell"", 'Matúš Hronský']."
+401824089,1,289.0,1200.0,1200,114,105,9,PASS - time and snapshot checks,
+401824089,2,683.0,1200.0,1200,260,240,20,PASS - time and snapshot checks,
+401824119,1,103.0,1200.0,1200,158,158,0,PASS - time and snapshot checks,
+401824119,2,729.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401824125,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401824125,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401824126,1,459.0,1200.0,1200,128,128,0,PASS - time and snapshot checks,
+401824126,2,551.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401824134,1,595.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401824134,2,276.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401824135,1,616.0,1200.0,1200,146,146,0,PASS - time and snapshot checks,
+401824135,2,246.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401824136,1,171.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401824136,2,532.0,1200.0,1200,224,224,0,PASS - time and snapshot checks,
+401824302,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401824302,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401824303,1,481.0,1200.0,1200,170,170,0,PASS - time and snapshot checks,
+401824303,2,236.0,1200.0,1200,330,330,0,PASS - time and snapshot checks,
+401824356,1,,,1200,0,0,0,FAILED,Substitution conflict for Northeastern: players expected on court but missing: ['Luca Soroa']
+401824356,2,,,1200,0,0,0,FAILED,Substitution conflict for Boston University: players expected on court but missing: ['Michael McNair']
+401824356,3,,,300,0,0,0,FAILED,Substitution conflict for Northeastern: players expected on court but missing: ['Luca Soroa']
+401824357,1,,,1200,0,0,0,FAILED,Substitution conflict for Boston University: players expected on court but missing: ['Michael McNair']
+401824357,2,,,1200,0,0,0,FAILED,Substitution conflict for Boston University: players expected on court but missing: ['Michael McNair']
+401824358,1,,,1200,0,0,0,FAILED,Substitution conflict for Boston University: players expected on court but missing: ['Michael McNair']
+401824358,2,,,1200,0,0,0,FAILED,Substitution conflict for Boston University: players expected on court but missing: ['Michael McNair']
+401824809,1,473.0,1200.0,1200,102,102,0,PASS - time and snapshot checks,
+401824809,2,,,1200,0,0,0,FAILED,"Duplicate incoming player for Lehigh: ['Jalen Vazquez', 'Peter Kramer', 'Alfredo Addesa', 'Tommy Conniff', 'Tommy Conniff']"
+401824810,1,10.0,1200.0,1200,66,66,0,PASS - time and snapshot checks,
+401824810,2,1011.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401824811,1,166.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401824811,2,251.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401824823,1,551.0,1200.0,1200,108,108,0,PASS - time and snapshot checks,
+401824823,2,647.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401824824,1,249.0,1200.0,1200,128,128,0,PASS - time and snapshot checks,
+401824824,2,685.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401824825,1,730.0,1200.0,1200,270,176,94,REVIEW - snapshot mismatches,
+401824825,2,626.0,1200.0,1200,270,182,88,REVIEW - snapshot mismatches,
+401824826,1,625.0,1200.0,1200,238,168,70,REVIEW - snapshot mismatches,
+401824826,2,,,1200,0,0,0,FAILED,Opening lineup conflict for Texas A&M: outgoing players still present ['Rubén Dominguez'].
+401824848,1,323.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401824848,2,121.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401824861,1,1147.0,1200.0,1200,272,209,63,REVIEW - snapshot mismatches,
+401824861,2,,,1200,0,0,0,FAILED,Substitution conflict for Seton Hall: players expected on court but missing: ['Najai Hines']
+401824867,1,,,1200,0,0,0,FAILED,"Duplicate incoming player for High Point: ['Vincent Brady II', 'Conrad Martinez', 'Terry Anderson', 'Vincent Brady II', 'Terry Anderson', 'Conrad Martinez']"
+401824867,2,325.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401824868,1,2.0,1200.0,1200,134,134,0,PASS - time and snapshot checks,
+401824868,2,1038.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401824885,1,266.0,1200.0,1200,136,136,0,PASS - time and snapshot checks,
+401824885,2,452.0,1200.0,1200,186,186,0,PASS - time and snapshot checks,
+401824886,1,76.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401824886,2,18.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401824887,1,417.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401824887,2,2.0,1200.0,1200,290,290,0,PASS - time and snapshot checks,
+401824895,1,239.0,1200.0,1200,122,122,0,PASS - time and snapshot checks,
+401824895,2,742.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401824896,1,523.0,1200.0,1200,142,142,0,PASS - time and snapshot checks,
+401824896,2,413.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401824897,1,542.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401824897,2,694.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401824935,1,,,1200,0,0,0,FAILED,Substitution conflict for Arkansas: players expected on court but missing: ['D.J. Wagner']
+401824935,2,,,1200,0,0,0,FAILED,Substitution conflict for Arkansas: players expected on court but missing: ['D.J. Wagner']
+401824945,1,763.0,1200.0,1200,158,124,34,REVIEW - snapshot mismatches,
+401824945,2,447.0,1200.0,1200,288,248,40,PASS - time and snapshot checks,
+401824946,1,655.0,1200.0,1200,152,152,0,PASS - time and snapshot checks,
+401824946,2,,,1200,0,0,0,FAILED,Substitution conflict for Lipscomb: players expected on court but missing: ['Charlie Williams']
+401824947,1,,,1200,0,0,0,FAILED,Substitution conflict for UNC Asheville: players expected on court but missing: ['Kameron Taylor']
+401824947,2,1067.0,1200.0,1200,178,178,0,PASS - time and snapshot checks,
+401825381,1,461.0,1200.0,1200,116,116,0,PASS - time and snapshot checks,
+401825381,2,267.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401825383,1,607.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401825383,2,698.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401825571,1,606.0,1200.0,1200,210,154,56,REVIEW - snapshot mismatches,
+401825571,2,366.0,1200.0,1200,234,159,75,REVIEW - snapshot mismatches,
+401825577,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401825577,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401825586,1,239.0,1200.0,1200,118,118,0,PASS - time and snapshot checks,
+401825586,2,285.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401825588,1,960.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401825588,2,19.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401826042,1,379.0,1200.0,1200,100,95,5,PASS - time and snapshot checks,
+401826042,2,,,1200,0,0,0,FAILED,Substitution conflict for North Dakota: players expected on court but missing: ['George Natsvishvili']
+401826043,1,496.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401826043,2,165.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401826044,1,501.0,1200.0,1200,252,202,50,PASS - time and snapshot checks,
+401826044,2,,,1200,0,0,0,FAILED,Substitution conflict for North Dakota: players expected on court but missing: ['George Natsvishvili']
+401826068,1,440.0,1200.0,1200,122,122,0,PASS - time and snapshot checks,
+401826068,2,689.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401826083,1,742.0,1200.0,1200,168,168,0,PASS - time and snapshot checks,
+401826083,2,755.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401826086,1,258.0,1200.0,1200,100,100,0,PASS - time and snapshot checks,
+401826086,2,983.0,1200.0,1200,242,210,32,PASS - time and snapshot checks,
+401826087,1,334.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401826087,2,419.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401826697,1,292.0,1200.0,1200,150,150,0,PASS - time and snapshot checks,
+401826697,2,221.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401826698,1,266.0,1200.0,1200,114,114,0,PASS - time and snapshot checks,
+401826698,2,,,1200,0,0,0,FAILED,George Mason does not have exactly 5 unique players after substitution.
+401826700,1,349.0,1200.0,1200,244,244,0,PASS - time and snapshot checks,
+401826700,2,287.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401826705,1,286.0,1200.0,1200,148,148,0,PASS - time and snapshot checks,
+401826705,2,800.0,1200.0,1200,290,290,0,PASS - time and snapshot checks,
+401826706,1,299.0,1200.0,1200,156,156,0,PASS - time and snapshot checks,
+401826706,2,1.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401826707,1,,,1200,0,0,0,FAILED,"Unequal substitutions for Florida State: 3 in, 2 out."
+401826707,2,,,1200,0,0,0,FAILED,Florida does not have exactly 5 unique players after substitution.
+401826713,1,374.0,1200.0,1200,340,277,63,PASS - time and snapshot checks,
+401826713,2,,,1200,0,0,0,FAILED,Substitution conflict for Georgia: players expected on court but missing: ['Somtochukwu Cyril']
+401826725,1,595.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401826725,2,1006.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401826726,1,792.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401826726,2,,,1200,0,0,0,FAILED,Substitution conflict for Portland State: players expected on court but missing: ['Colt Ness']
+401826732,1,143.0,1200.0,1200,124,124,0,PASS - time and snapshot checks,
+401826732,2,803.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401826733,1,385.0,1200.0,1200,234,234,0,PASS - time and snapshot checks,
+401826733,2,23.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401826738,1,98.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401826738,2,714.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401826739,1,651.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401826739,2,13.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401826746,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401826746,2,232.0,1200.0,1200,112,112,0,PASS - time and snapshot checks,
+401826747,1,36.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401826747,2,25.0,1200.0,1200,2,2,0,PASS - time and snapshot checks,
+401826768,1,649.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401826768,2,206.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401826771,1,456.0,1200.0,1200,100,100,0,PASS - time and snapshot checks,
+401826771,2,512.0,1200.0,1200,296,296,0,PASS - time and snapshot checks,
+401826772,1,43.0,1200.0,1200,52,52,0,PASS - time and snapshot checks,
+401826772,2,379.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401826777,1,825.0,1200.0,1200,284,284,0,PASS - time and snapshot checks,
+401826777,2,1044.0,1200.0,1200,284,284,0,PASS - time and snapshot checks,
+401826784,1,,,1200,0,0,0,FAILED,Substitution conflict for Arkansas: players expected on court but missing: ['D.J. Wagner']
+401826784,2,,,1200,0,0,0,FAILED,Substitution conflict for Arkansas: players expected on court but missing: ['D.J. Wagner']
+401826785,1,,,1200,0,0,0,FAILED,Substitution conflict for Arkansas: players expected on court but missing: ['D.J. Wagner']
+401826785,2,,,1200,0,0,0,FAILED,Substitution conflict for Arkansas: players expected on court but missing: ['D.J. Wagner']
+401826786,1,,,1200,0,0,0,FAILED,Samford does not have exactly 5 unique players after substitution.
+401826786,2,,,1200,0,0,0,FAILED,Substitution conflict for Arkansas: players expected on court but missing: ['D.J. Wagner']
+401826793,1,259.0,1200.0,1200,156,156,0,PASS - time and snapshot checks,
+401826793,2,876.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401826797,1,539.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401826797,2,354.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401826804,1,631.0,1200.0,1200,144,144,0,PASS - time and snapshot checks,
+401826804,2,14.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401826805,1,334.0,1200.0,1200,212,212,0,PASS - time and snapshot checks,
+401826805,2,1192.0,1200.0,1200,284,284,0,PASS - time and snapshot checks,
+401826806,1,582.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401826806,2,53.0,1200.0,1200,174,174,0,PASS - time and snapshot checks,
+401826812,1,492.0,1200.0,1200,144,139,5,PASS - time and snapshot checks,
+401826812,2,738.0,1200.0,1200,304,215,89,REVIEW - snapshot mismatches,
+401826837,1,601.0,1200.0,1200,148,148,0,PASS - time and snapshot checks,
+401826837,2,681.0,1200.0,1200,190,190,0,PASS - time and snapshot checks,
+401826842,1,184.0,1200.0,1200,106,106,0,PASS - time and snapshot checks,
+401826842,2,1174.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401826843,1,,,1200,0,0,0,FAILED,Texas State does not have exactly 5 unique players after substitution.
+401826843,2,540.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401826844,1,539.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401826844,2,242.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401826850,1,499.0,1200.0,1200,164,164,0,PASS - time and snapshot checks,
+401826850,2,647.0,1200.0,1200,306,306,0,PASS - time and snapshot checks,
+401826851,1,864.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401826851,2,383.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401826852,1,62.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401826852,2,392.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401826856,1,404.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401826856,2,387.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401826859,1,433.0,1200.0,1200,152,152,0,PASS - time and snapshot checks,
+401826859,2,,,1200,0,0,0,FAILED,Murray State does not have exactly 5 unique players after substitution.
+401826860,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401826860,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401826869,1,147.0,1200.0,1200,56,56,0,PASS - time and snapshot checks,
+401826869,2,1003.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401826879,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401826879,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401826880,1,47.0,1200.0,1200,92,92,0,PASS - time and snapshot checks,
+401826880,2,131.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401826885,1,504.0,1200.0,1200,158,158,0,PASS - time and snapshot checks,
+401826885,2,887.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401826891,1,,,1200,0,0,0,FAILED,Substitution conflict for Seton Hall: players expected on court but missing: ['Najai Hines']
+401826891,2,,,1200,0,0,0,FAILED,Substitution conflict for Seton Hall: players expected on court but missing: ['Najai Hines']
+401826895,1,126.0,1200.0,1200,154,154,0,PASS - time and snapshot checks,
+401826895,2,887.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401826907,1,181.0,1200.0,1200,82,82,0,PASS - time and snapshot checks,
+401826907,2,761.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401826908,1,531.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401826908,2,950.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401826911,1,76.0,1200.0,1200,128,128,0,PASS - time and snapshot checks,
+401826911,2,697.0,1200.0,1200,238,238,0,PASS - time and snapshot checks,
+401826913,1,472.0,1200.0,1200,126,126,0,PASS - time and snapshot checks,
+401826913,2,208.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401826915,1,266.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401826915,2,,,1200,0,0,0,FAILED,Substitution conflict for William & Mary: players expected on court but missing: ['Jhei-R Jones']
+401826928,1,916.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401826928,2,778.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401826931,1,687.0,1200.0,1200,240,131,109,REVIEW - snapshot mismatches,
+401826931,2,,,1200,0,0,0,FAILED,Substitution conflict for Weber State: players expected on court but missing: ['Tijan Saine']
+401826938,1,632.0,1200.0,1200,118,118,0,PASS - time and snapshot checks,
+401826938,2,1142.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401826939,1,170.0,1200.0,1200,268,268,0,PASS - time and snapshot checks,
+401826939,2,393.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401826967,1,830.0,1200.0,1200,176,176,0,PASS - time and snapshot checks,
+401826967,2,216.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401826992,1,,,1200,0,0,0,FAILED,Substitution conflict for James Madison: players expected on court but missing: ['Eli Wilborn']
+401826992,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401826995,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401826995,2,542.0,1200.0,1200,196,196,0,PASS - time and snapshot checks,
+401826996,1,1069.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401826996,2,204.0,1200.0,1200,292,292,0,PASS - time and snapshot checks,
+401827003,1,,,1200,0,0,0,FAILED,"Unequal substitutions for Texas Southern: 5 in, 4 out."
+401827003,2,,,1200,0,0,0,FAILED,"Unequal substitutions for Texas Southern: 2 in, 1 out."
+401827004,1,,,1200,0,0,0,FAILED,Substitution conflict for Texas Southern: players expected on court but missing: ['Anthony Andrews']
+401827004,2,260.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401827004,3,155.0,300.0,300,84,84,0,PASS - time and snapshot checks,
+401827005,1,376.0,1200.0,1200,246,246,0,PASS - time and snapshot checks,
+401827005,2,656.0,1200.0,1200,316,316,0,PASS - time and snapshot checks,
+401827058,1,36.0,1200.0,1200,80,80,0,PASS - time and snapshot checks,
+401827058,2,,,1200,0,0,0,FAILED,Fresno State does not have exactly 5 unique players after substitution.
+401827066,1,539.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401827066,2,,,1200,0,0,0,FAILED,Winthrop does not have exactly 5 unique players after substitution.
+401827088,1,,,1200,0,0,0,FAILED,"Unequal substitutions for Grambling: 2 in, 1 out."
+401827088,2,,,1200,0,0,0,FAILED,Howard does not have exactly 5 unique players after substitution.
+401827089,1,68.0,1200.0,1200,272,272,0,PASS - time and snapshot checks,
+401827089,2,459.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401827127,1,,,1200,0,0,0,FAILED,Arkansas-Pine Bluff does not have exactly 5 unique players after substitution.
+401827127,2,734.0,1200.0,1200,316,316,0,PASS - time and snapshot checks,
+401827129,1,517.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401827129,2,997.0,1200.0,1200,310,310,0,PASS - time and snapshot checks,
+401827170,1,318.0,1200.0,1200,168,168,0,PASS - time and snapshot checks,
+401827170,2,898.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401827172,1,579.0,1200.0,1200,130,130,0,PASS - time and snapshot checks,
+401827172,2,693.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401827180,1,40.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401827180,2,746.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401827213,1,1103.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401827213,2,968.0,1200.0,1200,290,290,0,PASS - time and snapshot checks,
+401827216,1,,,1200,0,0,0,FAILED,Maryland does not have exactly 5 unique players after substitution.
+401827216,2,1017.0,1200.0,1200,210,210,0,PASS - time and snapshot checks,
+401827219,1,256.0,1200.0,1200,118,118,0,PASS - time and snapshot checks,
+401827219,2,228.0,1200.0,1200,268,268,0,PASS - time and snapshot checks,
+401827220,1,932.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401827220,2,563.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401827233,1,565.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401827233,2,147.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401827234,1,482.0,1200.0,1200,234,234,0,PASS - time and snapshot checks,
+401827234,2,,,1200,0,0,0,FAILED,Opening lineup conflict for Missouri: outgoing players still present ['Mark Mitchell'].
+401827237,1,,,1200,0,0,0,FAILED,Substitution conflict for Florida International: players expected on court but missing: ['Larry Olayinka']
+401827237,2,,,1200,0,0,0,FAILED,Substitution conflict for Florida International: players expected on court but missing: ['Larry Olayinka']
+401827257,1,220.0,1200.0,1200,104,104,0,PASS - time and snapshot checks,
+401827257,2,589.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401827257,3,,,300,0,0,0,FAILED,Southern Miss does not have exactly 5 unique players after substitution.
+401827261,1,355.0,1200.0,1200,70,70,0,PASS - time and snapshot checks,
+401827261,2,,,1200,0,0,0,FAILED,Substitution conflict for Marshall: players expected on court but missing: ['Andrew Fuquay']
+401827262,1,1120.0,1200.0,1200,266,187,79,REVIEW - snapshot mismatches,
+401827262,2,684.0,1200.0,1200,252,235,17,PASS - time and snapshot checks,
+401827265,1,14.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401827265,2,184.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401827273,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401827273,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401827433,1,1054.0,1200.0,1200,234,204,30,PASS - time and snapshot checks,
+401827433,2,352.0,1200.0,1200,200,169,31,PASS - time and snapshot checks,
+401827439,1,77.0,1200.0,1200,156,156,0,PASS - time and snapshot checks,
+401827439,2,678.0,1200.0,1200,322,322,0,PASS - time and snapshot checks,
+401827449,1,61.0,1200.0,1200,96,96,0,PASS - time and snapshot checks,
+401827449,2,354.0,1200.0,1200,200,200,0,PASS - time and snapshot checks,
+401827450,1,1139.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401827450,2,483.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401827498,1,,,1200,0,0,0,FAILED,Substitution conflict for Norfolk State: players expected on court but missing: ['Mykel Jenkins']
+401827498,2,,,1200,0,0,0,FAILED,"Duplicate incoming player for Towson: ['Caleb Embeya', 'Caleb Embeya']"
+401827504,1,,,1200,0,0,0,FAILED,Substitution conflict for Norfolk State: players expected on court but missing: ['Mykel Jenkins']
+401827504,2,,,1200,0,0,0,FAILED,Substitution conflict for Norfolk State: players expected on court but missing: ['Mykel Jenkins']
+401827512,1,79.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401827512,2,577.0,1200.0,1200,204,204,0,PASS - time and snapshot checks,
+401827518,1,330.0,1200.0,1200,136,136,0,PASS - time and snapshot checks,
+401827518,2,699.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401827518,3,189.0,300.0,300,60,60,0,PASS - time and snapshot checks,
+401827525,1,498.0,1200.0,1200,140,140,0,PASS - time and snapshot checks,
+401827525,2,591.0,1200.0,1200,288,288,0,PASS - time and snapshot checks,
+401827526,1,283.0,1200.0,1200,148,148,0,PASS - time and snapshot checks,
+401827526,2,372.0,1200.0,1200,332,332,0,PASS - time and snapshot checks,
+401827734,1,127.0,1200.0,1200,152,152,0,PASS - time and snapshot checks,
+401827734,2,698.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401827757,1,495.0,1200.0,1200,124,124,0,PASS - time and snapshot checks,
+401827757,2,56.0,1200.0,1200,258,258,0,PASS - time and snapshot checks,
+401827911,1,2.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401827911,2,717.0,1200.0,1200,286,286,0,PASS - time and snapshot checks,
+401828275,1,938.0,1200.0,1200,206,206,0,PASS - time and snapshot checks,
+401828275,2,266.0,1200.0,1200,206,206,0,PASS - time and snapshot checks,
+401828276,1,720.0,1200.0,1200,150,150,0,PASS - time and snapshot checks,
+401828276,2,59.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401828277,1,193.0,1200.0,1200,270,270,0,PASS - time and snapshot checks,
+401828277,2,925.0,1200.0,1200,280,280,0,PASS - time and snapshot checks,
+401828282,1,182.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401828282,2,1.0,1200.0,1200,196,196,0,PASS - time and snapshot checks,
+401828289,1,573.0,1200.0,1200,250,250,0,PASS - time and snapshot checks,
+401828289,2,,,1200,0,0,0,FAILED,Montana does not have exactly 5 unique players after substitution.
+401828296,1,542.0,1200.0,1200,124,124,0,PASS - time and snapshot checks,
+401828296,2,844.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401828308,1,454.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401828308,2,660.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401828331,1,551.0,1200.0,1200,228,228,0,PASS - time and snapshot checks,
+401828331,2,,,1200,0,0,0,FAILED,Substitution conflict for UL Monroe: players expected on court but missing: ['Alex Molofeev']
+401828336,1,,,1200,0,0,0,FAILED,"Unequal substitutions for Florida A&M: 2 in, 1 out."
+401828336,2,,,1200,0,0,0,FAILED,Substitution conflict for Florida A&M: players expected on court but missing: ['Kaleb Washington']
+401828477,1,354.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401828477,2,933.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401828492,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401828492,2,352.0,1200.0,1200,108,108,0,PASS - time and snapshot checks,
+401828544,1,702.0,1200.0,1200,240,240,0,PASS - time and snapshot checks,
+401828544,2,640.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401828553,1,341.0,1200.0,1200,64,64,0,PASS - time and snapshot checks,
+401828553,2,885.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401828576,1,,,1200,0,0,0,FAILED,Substitution conflict for Georgia: players expected on court but missing: ['Somtochukwu Cyril']
+401828576,2,828.0,1200.0,1200,280,229,51,PASS - time and snapshot checks,
+401828720,1,1133.0,1200.0,1200,234,185,49,REVIEW - snapshot mismatches,
+401828720,2,,,1200,0,0,0,FAILED,Substitution conflict for Norfolk State: players expected on court but missing: ['Mykel Jenkins']
+401828753,1,671.0,1200.0,1200,270,227,43,PASS - time and snapshot checks,
+401828753,2,686.0,1200.0,1200,216,126,90,REVIEW - snapshot mismatches,
+401828906,1,791.0,1200.0,1200,254,254,0,PASS - time and snapshot checks,
+401828906,2,344.0,1200.0,1200,252,252,0,PASS - time and snapshot checks,
+401828914,1,263.0,1200.0,1200,104,104,0,PASS - time and snapshot checks,
+401828914,2,,,1200,0,0,0,FAILED,Indiana State does not have exactly 5 unique players after substitution.
+401828917,1,558.0,1200.0,1200,134,134,0,PASS - time and snapshot checks,
+401828917,2,1004.0,1200.0,1200,300,300,0,PASS - time and snapshot checks,
+401828918,1,709.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401828918,2,554.0,1200.0,1200,274,274,0,PASS - time and snapshot checks,
+401828918,3,30.0,300.0,300,108,108,0,PASS - time and snapshot checks,
+401829043,1,,,1200,0,0,0,FAILED,Substitution conflict for Florida International: players expected on court but missing: ['Larry Olayinka']
+401829043,2,,,1200,0,0,0,FAILED,Substitution conflict for Florida International: players expected on court but missing: ['Olajuwon Ibrahim']
+401829048,1,417.0,1200.0,1200,142,142,0,PASS - time and snapshot checks,
+401829048,2,,,1200,0,0,0,FAILED,Arkansas State does not have exactly 5 unique players after substitution.
+401829049,1,1044.0,1200.0,1200,248,248,0,PASS - time and snapshot checks,
+401829049,2,187.0,1200.0,1200,260,260,0,PASS - time and snapshot checks,
+401829052,1,174.0,1200.0,1200,178,178,0,PASS - time and snapshot checks,
+401829052,2,882.0,1200.0,1200,262,262,0,PASS - time and snapshot checks,
+401829277,1,671.0,1200.0,1200,172,172,0,PASS - time and snapshot checks,
+401829277,2,547.0,1200.0,1200,230,230,0,PASS - time and snapshot checks,
+401829324,1,649.0,1200.0,1200,116,116,0,PASS - time and snapshot checks,
+401829324,2,372.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401829342,1,101.0,1200.0,1200,162,162,0,PASS - time and snapshot checks,
+401829342,2,663.0,1200.0,1200,268,268,0,PASS - time and snapshot checks,
+401829345,1,310.0,1200.0,1200,92,92,0,PASS - time and snapshot checks,
+401829345,2,607.0,1200.0,1200,276,276,0,PASS - time and snapshot checks,
+401829347,1,682.0,1200.0,1200,218,218,0,PASS - time and snapshot checks,
+401829347,2,380.0,1200.0,1200,242,242,0,PASS - time and snapshot checks,
+401829412,1,183.0,1200.0,1200,154,132,22,PASS - time and snapshot checks,
+401829412,2,,,1200,0,0,0,FAILED,Substitution conflict for Lafayette: players expected on court but missing: ['Kai Murdock']
+401829413,1,619.0,1200.0,1200,242,214,28,PASS - time and snapshot checks,
+401829413,2,93.0,1200.0,1200,260,258,2,PASS - time and snapshot checks,
+401829423,1,94.0,1200.0,1200,152,152,0,PASS - time and snapshot checks,
+401829423,2,,,1200,0,0,0,FAILED,Missouri does not have exactly 5 unique players after substitution.
+401829425,1,264.0,1200.0,1200,226,226,0,PASS - time and snapshot checks,
+401829425,2,741.0,1200.0,1200,222,222,0,PASS - time and snapshot checks,
+401829430,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401829430,2,654.0,1200.0,1200,192,192,0,PASS - time and snapshot checks,
+401829444,1,976.0,1200.0,1200,216,216,0,PASS - time and snapshot checks,
+401829444,2,443.0,1200.0,1200,236,236,0,PASS - time and snapshot checks,
+401829448,1,457.0,1200.0,1200,208,208,0,PASS - time and snapshot checks,
+401829448,2,,,1200,0,0,0,FAILED,Arkansas State does not have exactly 5 unique players after substitution.
+401829471,1,48.0,1200.0,1200,110,110,0,PASS - time and snapshot checks,
+401829471,2,94.0,1200.0,1200,316,316,0,PASS - time and snapshot checks,
+401829477,1,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401829477,2,269.0,1200.0,1200,50,50,0,PASS - time and snapshot checks,
+401829488,1,,,1200,0,0,0,FAILED,Substitution conflict for UNC Asheville: players expected on court but missing: ['Kameron Taylor']
+401829488,2,,,1200,0,0,0,FAILED,Substitution conflict for UNC Asheville: players expected on court but missing: ['Kameron Taylor']
+401829496,1,303.0,1200.0,1200,156,156,0,PASS - time and snapshot checks,
+401829496,2,243.0,1200.0,1200,232,232,0,PASS - time and snapshot checks,
+401829685,1,1056.0,1200.0,1200,282,282,0,PASS - time and snapshot checks,
+401829685,2,54.0,1200.0,1200,256,256,0,PASS - time and snapshot checks,
+401829686,1,,,1200,0,0,0,FAILED,Substitution conflict for Howard: players expected on court but missing: ['BJ Powell']
+401829686,2,,,1200,0,0,0,FAILED,No complete 10-player snapshot away from substitutions.
+401830115,1,40.0,1200.0,1200,264,264,0,PASS - time and snapshot checks,
+401830115,2,,,1200,0,0,0,FAILED,Austin Peay does not have exactly 5 unique players after substitution.
+401830318,1,465.0,1200.0,1200,154,154,0,PASS - time and snapshot checks,
+401830318,2,253.0,1200.0,1200,284,276,8,PASS - time and snapshot checks,
+401830342,1,39.0,1200.0,1200,212,212,0,PASS - time and snapshot checks,
+401830342,2,684.0,1200.0,1200,266,266,0,PASS - time and snapshot checks,
+401830342,3,16.0,300.0,300,62,62,0,PASS - time and snapshot checks,
+401830342,4,126.0,300.0,300,60,60,0,PASS - time and snapshot checks,
+401830348,1,95.0,1200.0,1200,220,220,0,PASS - time and snapshot checks,
+401830348,2,,,1200,0,0,0,FAILED,Utah Tech does not have exactly 5 unique players after substitution.

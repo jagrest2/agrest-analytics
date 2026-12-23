@@ -1,0 +1,33 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652732,1st Half,2,19:52,Old Westbury,Columbia,Columbia,Mason Ritter,"Mason Ritter, turnover out of bounds",0-0,player_event,2,Mason Ritter turnover (out of bounds),1,1192.0,turnover,player,other
+6652732,1st Half,10,18:56,Old Westbury,Columbia,Old Westbury,Metin Balta,"Metin Balta, turnover badpass",2-2,player_event,12,Metin Balta turnover (bad pass),1,1136.0,turnover,player,bad_pass
+6652732,1st Half,13,18:23,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, turnover lostball",2-5,player_event,15,Mircea-Nicolae Simu turnover (lost ball),1,1103.0,turnover,player,lost_ball
+6652732,1st Half,22,17:28,Old Westbury,Columbia,Old Westbury,Metin Balta,"Metin Balta, turnover badpass",2-9,player_event,25,Metin Balta turnover (bad pass),1,1048.0,turnover,player,bad_pass
+6652732,1st Half,27,16:32,Old Westbury,Columbia,Old Westbury,Panthers,"Panthers, turnover shot clock violation",2-11,player_event,31,Panthers turnover (shot clock violation),1,992.0,turnover,player,other
+6652732,1st Half,34,15:05,Old Westbury,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, turnover badpass",4-15,player_event,39,Hampton Sanders turnover (bad pass),1,905.0,turnover,player,bad_pass
+6652732,1st Half,46,14:29,Old Westbury,Columbia,Columbia,Josh Pratt,"Josh Pratt, turnover badpass",6-17,player_event,53,Josh Pratt turnover (bad pass),1,869.0,turnover,player,bad_pass
+6652732,1st Half,89,11:43,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, turnover badpass",9-23,player_event,98,Mircea-Nicolae Simu turnover (bad pass),1,703.0,turnover,player,bad_pass
+6652732,1st Half,93,10:46,Old Westbury,Columbia,Columbia,Richard Nweke,"Richard Nweke, turnover badpass",11-25,player_event,102,Richard Nweke turnover (bad pass),1,646.0,turnover,player,bad_pass
+6652732,1st Half,97,10:19,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, turnover lostball",11-25,player_event,107,Douglas Langford turnover (lost ball),1,619.0,turnover,player,lost_ball
+6652732,1st Half,108,09:38,Old Westbury,Columbia,Columbia,Richard Nweke,"Richard Nweke, turnover out of bounds",15-27,player_event,118,Richard Nweke turnover (out of bounds),1,578.0,turnover,player,other
+6652732,1st Half,111,09:33,Old Westbury,Columbia,Old Westbury,Stephon Rosch Kouassi,"Stephon Rosch Kouassi, turnover badpass",15-27,player_event,121,Stephon Rosch Kouassi turnover (bad pass),1,573.0,turnover,player,bad_pass
+6652732,1st Half,117,08:56,Old Westbury,Columbia,Columbia,Connor Igoe,"Connor Igoe, turnover badpass",15-29,player_event,128,Connor Igoe turnover (bad pass),1,536.0,turnover,player,bad_pass
+6652732,1st Half,126,08:40,Old Westbury,Columbia,Columbia,Connor Igoe,"Connor Igoe, turnover badpass",18-29,player_event,136,Connor Igoe turnover (bad pass),1,520.0,turnover,player,bad_pass
+6652732,1st Half,128,08:40,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, turnover badpass",18-29,player_event,138,Mircea-Nicolae Simu turnover (bad pass),1,520.0,turnover,player,bad_pass
+6652732,1st Half,153,06:44,Old Westbury,Columbia,Old Westbury,Jacob Henderson,"Jacob Henderson, turnover lostball",18-33,player_event,168,Jacob Henderson turnover (lost ball),1,404.0,turnover,player,lost_ball
+6652732,1st Half,163,06:16,Old Westbury,Columbia,Columbia,Josh Pratt,"Josh Pratt, turnover traveling",18-35,player_event,178,Josh Pratt turnover (traveling),1,376.0,turnover,player,travel
+6652732,1st Half,185,05:06,Old Westbury,Columbia,Old Westbury,Shateek Harris,"Shateek Harris, turnover badpass",21-39,player_event,201,Shateek Harris turnover (bad pass),1,306.0,turnover,player,bad_pass
+6652732,1st Half,200,03:51,Old Westbury,Columbia,Columbia,Douglas Langford,"Douglas Langford, turnover out of bounds",21-43,player_event,218,Douglas Langford turnover (out of bounds),1,231.0,turnover,player,other
+6652732,1st Half,215,02:29,Old Westbury,Columbia,Old Westbury,Erk Teker,"Erk Teker, turnover lostball",23-49,player_event,234,Erk Teker turnover (lost ball),1,149.0,turnover,player,lost_ball
+6652732,1st Half,235,01:48,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, turnover badpass",24-49,player_event,253,Mircea-Nicolae Simu turnover (bad pass),1,108.0,turnover,player,bad_pass
+6652732,1st Half,245,01:06,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, turnover lostball",24-54,player_event,263,Mircea-Nicolae Simu turnover (lost ball),1,66.0,turnover,player,lost_ball
+6652732,2nd Half,22,18:47,Old Westbury,Columbia,Columbia,Connor Igoe,"Connor Igoe, turnover lostball",26-61,player_event,25,Connor Igoe turnover (lost ball),2,1127.0,turnover,player,lost_ball
+6652732,2nd Half,51,16:14,Old Westbury,Columbia,Old Westbury,Jacob Henderson,"Jacob Henderson, turnover badpass",28-69,player_event,55,Jacob Henderson turnover (bad pass),2,974.0,turnover,player,bad_pass
+6652732,2nd Half,89,13:50,Old Westbury,Columbia,Old Westbury,Stephon Rosch Kouassi,"Stephon Rosch Kouassi, turnover lostball",32-76,player_event,92,Stephon Rosch Kouassi turnover (lost ball),2,830.0,turnover,player,lost_ball
+6652732,2nd Half,107,13:01,Old Westbury,Columbia,Old Westbury,Mircea-Nicolae Simu,"Mircea-Nicolae Simu, turnover badpass",32-77,player_event,110,Mircea-Nicolae Simu turnover (bad pass),2,781.0,turnover,player,bad_pass
+6652732,2nd Half,119,12:01,Old Westbury,Columbia,Old Westbury,Erk Teker,"Erk Teker, turnover badpass",34-82,player_event,122,Erk Teker turnover (bad pass),2,721.0,turnover,player,bad_pass
+6652732,2nd Half,137,10:39,Old Westbury,Columbia,Old Westbury,Arona Mane,"Arona Mane, turnover lostball",37-86,player_event,141,Arona Mane turnover (lost ball),2,639.0,turnover,player,lost_ball
+6652732,2nd Half,206,04:53,Old Westbury,Columbia,Columbia,Nino Žarković,"Nino Žarković, turnover lostball",45-104,player_event,215,Nino Žarković turnover (lost ball),2,293.0,turnover,player,lost_ball
+6652732,2nd Half,208,04:44,Old Westbury,Columbia,Old Westbury,Josh Miton,"Josh Miton, turnover lostball",45-104,player_event,217,Josh Miton turnover (lost ball),2,284.0,turnover,player,lost_ball
+6652732,2nd Half,209,04:37,Old Westbury,Columbia,Columbia,Gabe Hornberger,"Gabe Hornberger, turnover lostball",45-104,player_event,218,Gabe Hornberger turnover (lost ball),2,277.0,turnover,player,lost_ball
+6652732,2nd Half,253,01:50,Old Westbury,Columbia,Columbia,Dan Vessey,"Dan Vessey, turnover badpass",52-110,player_event,264,Dan Vessey turnover (bad pass),2,110.0,turnover,player,bad_pass

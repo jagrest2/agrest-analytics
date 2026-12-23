@@ -1,0 +1,57 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6648876,1st Half,14,19:06:00,Carnegie Mellon,Princeton,Carnegie Mellon,Isaac Higgs,"Isaac Higgs, foul personal shooting;1freethrow;",0-3,player_event,1,1146.0,foul_committed,shooting
+6648876,1st Half,15,19:06:00,Carnegie Mellon,Princeton,Princeton,Dalen Davis,"Dalen Davis, foulon",0-3,player_event,1,1146.0,foul_drawn,
+6648876,1st Half,23,18:04:00,Carnegie Mellon,Princeton,Princeton,Jack Stanton,"Jack Stanton, foul personal",0-4,player_event,1,1084.0,foul_committed,personal
+6648876,1st Half,24,18:04:00,Carnegie Mellon,Princeton,Carnegie Mellon,Alex Lee,"Alex Lee, foulon",0-4,player_event,1,1084.0,foul_drawn,
+6648876,1st Half,25,17:59:00,Carnegie Mellon,Princeton,Princeton,Jacob Huggins,"Jacob Huggins, foul personal shooting;2freethrow;",0-4,player_event,1,1079.0,foul_committed,shooting
+6648876,1st Half,29,17:59:00,Carnegie Mellon,Princeton,Carnegie Mellon,Alex Lee,"Alex Lee, foulon",0-4,player_event,1,1079.0,foul_drawn,
+6648876,1st Half,41,16:32:00,Carnegie Mellon,Princeton,Princeton,Landon Clark,"Landon Clark, foulon",1-6,player_event,1,992.0,foul_drawn,
+6648876,1st Half,42,16:32:00,Carnegie Mellon,Princeton,Carnegie Mellon,Aidan Mess,"Aidan Mess, foul personal shooting;2freethrow;",1-6,player_event,1,992.0,foul_committed,shooting
+6648876,1st Half,48,16:06:00,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foulon",1-7,player_event,1,966.0,foul_drawn,
+6648876,1st Half,49,16:06:00,Carnegie Mellon,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foul personal",1-7,player_event,1,966.0,foul_committed,personal
+6648876,1st Half,69,13:32:00,Carnegie Mellon,Princeton,Princeton,Dalen Davis,"Dalen Davis, foul personal",6-14,player_event,1,812.0,foul_committed,personal
+6648876,1st Half,73,13:32:00,Carnegie Mellon,Princeton,Carnegie Mellon,Brandon Coury,"Brandon Coury, foulon",6-14,player_event,1,812.0,foul_drawn,
+6648876,1st Half,122,09:18:00,Carnegie Mellon,Princeton,Princeton,Dalen Davis,"Dalen Davis, foulon",11-21,player_event,1,558.0,foul_drawn,
+6648876,1st Half,123,09:18:00,Carnegie Mellon,Princeton,Carnegie Mellon,Kayden Goss,"Kayden Goss, foul personal",11-21,player_event,1,558.0,foul_committed,personal
+6648876,1st Half,161,06:27:00,Carnegie Mellon,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, foul personal",11-25,player_event,1,387.0,foul_committed,personal
+6648876,1st Half,162,06:27:00,Carnegie Mellon,Princeton,Carnegie Mellon,Caleb Polanco,"Caleb Polanco, foulon",11-25,player_event,1,387.0,foul_drawn,
+6648876,1st Half,188,03:55:00,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foul personal",16-30,player_event,1,235.0,foul_committed,personal
+6648876,1st Half,189,03:55:00,Carnegie Mellon,Princeton,Princeton,Landon Clark,"Landon Clark, foulon",16-30,player_event,1,235.0,foul_drawn,
+6648876,1st Half,207,03:11:00,Carnegie Mellon,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, foul personal looseball;",16-33,player_event,1,191.0,foul_committed,personal
+6648876,1st Half,208,03:11:00,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foulon",16-33,player_event,1,191.0,foul_drawn,
+6648876,1st Half,212,02:32:00,Carnegie Mellon,Princeton,Carnegie Mellon,Caleb Jameson,"Caleb Jameson, foul personal shooting;1freethrow;",19-35,player_event,1,152.0,foul_committed,shooting
+6648876,1st Half,213,02:32:00,Carnegie Mellon,Princeton,Princeton,CJ Happy,"CJ Happy, foulon",19-35,player_event,1,152.0,foul_drawn,
+6648876,1st Half,234,00:25:70,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foul personal",19-38,player_event,1,25.7,foul_committed,personal
+6648876,1st Half,235,00:25:70,Carnegie Mellon,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, foulon",19-38,player_event,1,25.7,foul_drawn,
+6648876,2nd Half,11,19:31:00,Carnegie Mellon,Princeton,Princeton,Malik Abdullahi,"Malik Abdullahi, foul personal shooting;2freethrow;",19-38,player_event,2,1171.0,foul_committed,shooting
+6648876,2nd Half,13,19:31:00,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foulon",19-38,player_event,2,1171.0,foul_drawn,
+6648876,2nd Half,22,18:02:00,Carnegie Mellon,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foul personal shooting;2freethrow;",21-43,player_event,2,1082.0,foul_committed,shooting
+6648876,2nd Half,23,18:02:00,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foulon",21-43,player_event,2,1082.0,foul_drawn,
+6648876,2nd Half,63,14:42:00,Carnegie Mellon,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, foulon",23-50,player_event,2,882.0,foul_drawn,
+6648876,2nd Half,64,14:42:00,Carnegie Mellon,Princeton,Carnegie Mellon,Caleb Polanco,"Caleb Polanco, foul personal",23-50,player_event,2,882.0,foul_committed,personal
+6648876,2nd Half,71,13:43:00,Carnegie Mellon,Princeton,Princeton,Peyton Seals,"Peyton Seals, foul personal",23-52,player_event,2,823.0,foul_committed,personal
+6648876,2nd Half,72,13:43:00,Carnegie Mellon,Princeton,Carnegie Mellon,Alex Lee,"Alex Lee, foulon",23-52,player_event,2,823.0,foul_drawn,
+6648876,2nd Half,143,07:41:00,Carnegie Mellon,Princeton,Carnegie Mellon,Ian Brown,"Ian Brown, foulon",30-67,player_event,2,461.0,foul_drawn,
+6648876,2nd Half,144,07:41:00,Carnegie Mellon,Princeton,Princeton,Jack Stanton,"Jack Stanton, foul personal",30-67,player_event,2,461.0,foul_committed,personal
+6648876,2nd Half,165,06:14:00,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foulon",34-67,player_event,2,374.0,foul_drawn,
+6648876,2nd Half,166,06:14:00,Carnegie Mellon,Princeton,Princeton,Jacob Hammond,"Jacob Hammond, foul personal shooting;2freethrow;",34-67,player_event,2,374.0,foul_committed,shooting
+6648876,2nd Half,176,05:20:00,Carnegie Mellon,Princeton,Princeton,Sebastian Whitfield,"Sebastian Whitfield, foul personal shooting;3freethrow;",38-67,player_event,2,320.0,foul_committed,shooting
+6648876,2nd Half,177,05:20:00,Carnegie Mellon,Princeton,Carnegie Mellon,Alex Lee,"Alex Lee, foulon",38-67,player_event,2,320.0,foul_drawn,
+6648876,2nd Half,187,04:53:00,Carnegie Mellon,Princeton,Carnegie Mellon,Aidan Mess,"Aidan Mess, foul personal shooting;2freethrow;",39-67,player_event,2,293.0,foul_committed,shooting
+6648876,2nd Half,188,04:53:00,Carnegie Mellon,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, foulon",39-67,player_event,2,293.0,foul_drawn,
+6648876,2nd Half,192,04:36:00,Carnegie Mellon,Princeton,Princeton,Landon Clark,"Landon Clark, foul personal oneandone;",39-68,player_event,2,276.0,foul_committed,personal
+6648876,2nd Half,194,04:36:00,Carnegie Mellon,Princeton,Carnegie Mellon,Tosin Oyegade,"Tosin Oyegade, foulon",39-68,player_event,2,276.0,foul_drawn,
+6648876,2nd Half,217,03:09:00,Carnegie Mellon,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, foulon",39-71,player_event,2,189.0,foul_drawn,
+6648876,2nd Half,218,03:09:00,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foul personal",39-71,player_event,2,189.0,foul_committed,personal
+6648876,2nd Half,220,03:05:00,Carnegie Mellon,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, foulon",39-71,player_event,2,185.0,foul_drawn,
+6648876,2nd Half,225,03:05:00,Carnegie Mellon,Princeton,Carnegie Mellon,Robert Uhl,"Robert Uhl, foul personal shooting;2freethrow;",39-71,player_event,2,185.0,foul_committed,shooting
+6648876,2nd Half,226,02:42:00,Carnegie Mellon,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, foul personal shooting;2freethrow;",39-73,player_event,2,162.0,foul_committed,shooting
+6648876,2nd Half,227,02:42:00,Carnegie Mellon,Princeton,Carnegie Mellon,Robert Uhl,"Robert Uhl, foulon",39-73,player_event,2,162.0,foul_drawn,
+6648876,2nd Half,239,02:20:00,Carnegie Mellon,Princeton,Carnegie Mellon,Caleb Polanco,"Caleb Polanco, foul personal shooting;2freethrow;",40-73,player_event,2,140.0,foul_committed,shooting
+6648876,2nd Half,242,02:20:00,Carnegie Mellon,Princeton,Princeton,Cash McSweeney,"Cash McSweeney, foulon",40-73,player_event,2,140.0,foul_drawn,
+6648876,2nd Half,245,01:44:00,Carnegie Mellon,Princeton,Princeton,Jacob Hammond,"Jacob Hammond, foulon",40-74,player_event,2,104.0,foul_drawn,
+6648876,2nd Half,249,01:44:00,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foul personal shooting;2freethrow;",40-74,player_event,2,104.0,foul_committed,shooting
+6648876,2nd Half,253,00:49:30,Carnegie Mellon,Princeton,Princeton,William Kutzler,"William Kutzler, foul personal oneandone;",43-78,player_event,2,49.3,foul_committed,personal
+6648876,2nd Half,254,00:49:30,Carnegie Mellon,Princeton,Carnegie Mellon,Robert Uhl,"Robert Uhl, foulon",43-78,player_event,2,49.3,foul_drawn,
+6648876,2nd Half,267,00:17:20,Carnegie Mellon,Princeton,Princeton,William Kutzler,"William Kutzler, foul personal shooting;2freethrow;",45-78,player_event,2,17.2,foul_committed,shooting
+6648876,2nd Half,270,00:17:20,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, foulon",45-78,player_event,2,17.2,foul_drawn,

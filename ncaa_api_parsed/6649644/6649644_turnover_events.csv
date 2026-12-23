@@ -1,0 +1,38 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649644,1st Half,6,19:11,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, turnover offensive",0-2,player_event,7,Kevin McCarthy turnover (offensive foul),1,1151.0,turnover,player,offensive
+6649644,1st Half,15,17:40,Army West Point,Duke,Army West Point,Ryan Curry,"Ryan Curry, turnover lostball",0-8,player_event,18,Ryan Curry turnover (lost ball),1,1060.0,turnover,player,lost_ball
+6649644,1st Half,22,17:01,Army West Point,Duke,Army West Point,Black Knights,"Black Knights, turnover shot clock violation",0-10,player_event,25,Black Knights turnover (shot clock violation),1,1021.0,turnover,player,other
+6649644,1st Half,27,16:53,Army West Point,Duke,Duke,John Blackwell,"John Blackwell, turnover lostball",0-10,player_event,30,John Blackwell turnover (lost ball),1,1013.0,turnover,player,lost_ball
+6649644,1st Half,49,14:52,Army West Point,Duke,Army West Point,Dylan Benner,"Dylan Benner, turnover lostball",2-14,player_event,52,Dylan Benner turnover (lost ball),1,892.0,turnover,player,lost_ball
+6649644,1st Half,57,13:38,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, turnover badpass",4-16,player_event,62,Dillon Watt turnover (bad pass),1,818.0,turnover,player,bad_pass
+6649644,1st Half,63,13:01,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, turnover offensive",4-16,player_event,70,Patrick Ngongba turnover (offensive foul),1,781.0,turnover,player,offensive
+6649644,1st Half,87,11:30,Army West Point,Duke,Duke,Deron Rippey Jr.,"Deron Rippey Jr., turnover badpass",6-18,player_event,96,Deron Rippey Jr. turnover (bad pass),1,690.0,turnover,player,bad_pass
+6649644,1st Half,107,10:15,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, turnover badpass",9-18,player_event,119,Kevin McCarthy turnover (bad pass),1,615.0,turnover,player,bad_pass
+6649644,1st Half,131,08:41,Army West Point,Duke,Army West Point,Ryan Curry,"Ryan Curry, turnover badpass",11-22,player_event,143,Ryan Curry turnover (bad pass),1,521.0,turnover,player,bad_pass
+6649644,1st Half,133,08:35,Army West Point,Duke,Duke,John Blackwell,"John Blackwell, turnover offensive",11-22,player_event,145,John Blackwell turnover (offensive foul),1,515.0,turnover,player,offensive
+6649644,1st Half,141,07:33,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, turnover lostball",11-24,player_event,153,Jacen Holloway turnover (lost ball),1,453.0,turnover,player,lost_ball
+6649644,1st Half,153,06:54,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, turnover badpass",11-26,player_event,165,Dame Sarr turnover (bad pass),1,414.0,turnover,player,bad_pass
+6649644,1st Half,174,05:07,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, turnover lostball",16-26,player_event,189,Dillon Watt turnover (lost ball),1,307.0,turnover,player,lost_ball
+6649644,1st Half,180,04:37,Army West Point,Duke,Army West Point,Dylan Benner,"Dylan Benner, turnover badpass",16-29,player_event,194,Dylan Benner turnover (bad pass),1,277.0,turnover,player,bad_pass
+6649644,1st Half,182,04:32,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, turnover badpass",16-29,player_event,196,Dame Sarr turnover (bad pass),1,272.0,turnover,player,bad_pass
+6649644,1st Half,191,04:11,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, turnover lostball",16-29,player_event,204,Jacen Holloway turnover (lost ball),1,251.0,turnover,player,lost_ball
+6649644,1st Half,195,03:37,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, turnover lostball",16-29,player_event,208,Jacen Holloway turnover (lost ball),1,217.0,turnover,player,lost_ball
+6649644,1st Half,197,03:28,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, turnover lostball",16-29,player_event,210,Dame Sarr turnover (lost ball),1,208.0,turnover,player,lost_ball
+6649644,1st Half,200,02:44,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, turnover badpass",16-29,player_event,214,Tate Laczkowski turnover (bad pass),1,164.0,turnover,player,bad_pass
+6649644,1st Half,206,01:52,Army West Point,Duke,Army West Point,Ryan Curry,"Ryan Curry, turnover badpass",16-31,player_event,221,Ryan Curry turnover (bad pass),1,112.0,turnover,player,bad_pass
+6649644,2nd Half,12,18:47,Army West Point,Duke,Duke,John Blackwell,"John Blackwell, turnover lostball",18-37,player_event,14,John Blackwell turnover (lost ball),2,1127.0,turnover,player,lost_ball
+6649644,2nd Half,42,15:58,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, turnover lostball",21-44,player_event,45,Jacen Holloway turnover (lost ball),2,958.0,turnover,player,lost_ball
+6649644,2nd Half,54,15:05,Army West Point,Duke,Duke,John Blackwell,"John Blackwell, turnover lostball",24-44,player_event,58,John Blackwell turnover (lost ball),2,905.0,turnover,player,lost_ball
+6649644,2nd Half,62,14:34,Army West Point,Duke,Army West Point,Black Knights,"Black Knights, turnover shot clock violation",24-44,player_event,67,Black Knights turnover (shot clock violation),2,874.0,turnover,player,other
+6649644,2nd Half,63,14:25,Army West Point,Duke,Duke,Drew Scharnowski,"Drew Scharnowski, turnover offensive",24-44,player_event,68,Drew Scharnowski turnover (offensive foul),2,865.0,turnover,player,offensive
+6649644,2nd Half,70,13:30,Army West Point,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, turnover lostball",27-44,player_event,76,Sebastian Wilkins turnover (lost ball),2,810.0,turnover,player,lost_ball
+6649644,2nd Half,128,10:26,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, turnover lostball",37-54,player_event,129,Patrick Ngongba turnover (lost ball),2,626.0,turnover,player,lost_ball
+6649644,2nd Half,158,08:19,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, turnover badpass",38-61,player_event,159,Dillon Watt turnover (bad pass),2,499.0,turnover,player,bad_pass
+6649644,2nd Half,167,07:29,Army West Point,Duke,Army West Point,Black Knights,"Black Knights, turnover shot clock violation",40-66,player_event,168,Black Knights turnover (shot clock violation),2,449.0,turnover,player,other
+6649644,2nd Half,173,06:58,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, turnover lostball",40-68,player_event,174,Tate Laczkowski turnover (lost ball),2,418.0,turnover,player,lost_ball
+6649644,2nd Half,176,06:46,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, turnover badpass",40-70,player_event,177,Dillon Watt turnover (bad pass),2,406.0,turnover,player,bad_pass
+6649644,2nd Half,189,05:38,Army West Point,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, turnover lostball",42-70,player_event,191,Sebastian Wilkins turnover (lost ball),2,338.0,turnover,player,lost_ball
+6649644,2nd Half,190,05:07,Army West Point,Duke,Army West Point,Black Knights,"Black Knights, turnover shot clock violation",42-70,player_event,192,Black Knights turnover (shot clock violation),2,307.0,turnover,player,other
+6649644,2nd Half,192,04:29,Army West Point,Duke,Army West Point,Ryan Curry,"Ryan Curry, turnover badpass",42-72,player_event,194,Ryan Curry turnover (bad pass),2,269.0,turnover,player,bad_pass
+6649644,2nd Half,210,03:36,Army West Point,Duke,Army West Point,Jahaan Green,"Jahaan Green, turnover lostball",42-74,player_event,212,Jahaan Green turnover (lost ball),2,216.0,turnover,player,lost_ball
+6649644,2nd Half,218,03:05,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, turnover lostball",44-74,player_event,220,Tate Laczkowski turnover (lost ball),2,185.0,turnover,player,lost_ball

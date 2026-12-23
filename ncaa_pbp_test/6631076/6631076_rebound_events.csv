@@ -1,0 +1,84 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6631076,1st Half,11,18:52:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound offensive team;",2-2,player_event,1,1132.0,rebound,offensive,team,False
+6631076,1st Half,15,18:35:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, rebound defensive",2-5,player_event,1,1115.0,rebound,defensive,player,False
+6631076,1st Half,17,18:17:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, rebound defensive",2-5,player_event,1,1097.0,rebound,defensive,player,False
+6631076,1st Half,21,17:36:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, rebound defensive",5-5,player_event,1,1056.0,rebound,defensive,player,False
+6631076,1st Half,27,16:27:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, rebound defensive",9-8,player_event,1,987.0,rebound,defensive,player,False
+6631076,1st Half,31,16:07:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound defensive",9-8,player_event,1,967.0,rebound,defensive,player,False
+6631076,1st Half,58,14:04:00,Bowling Green,Georgia St.,Bowling Green,KJ Torbert,"KJ Torbert, rebound defensive",15-13,player_event,1,844.0,rebound,defensive,player,False
+6631076,1st Half,60,13:55:00,Bowling Green,Georgia St.,Georgia St.,Jonas Sirtautas,"Jonas Sirtautas, rebound defensive",15-13,player_event,1,835.0,rebound,defensive,player,False
+6631076,1st Half,66,13:13:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensive team;",15-16,player_event,1,793.0,rebound,offensive,team,False
+6631076,1st Half,77,13:05:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound offensivedeadball",15-16,player_event,1,785.0,rebound,offensive,team,True
+6631076,1st Half,79,12:55:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, rebound offensive",15-16,player_event,1,775.0,rebound,offensive,player,False
+6631076,1st Half,83,12:05:00,Bowling Green,Georgia St.,Georgia St.,Jonas Sirtautas,"Jonas Sirtautas, rebound defensive",15-19,player_event,1,725.0,rebound,defensive,player,False
+6631076,1st Half,95,11:52:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound defensive team;",15-19,player_event,1,712.0,rebound,defensive,team,False
+6631076,1st Half,107,11:32:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, rebound defensive",16-19,player_event,1,692.0,rebound,defensive,player,False
+6631076,1st Half,112,10:52:00,Bowling Green,Georgia St.,Georgia St.,Jonas Sirtautas,"Jonas Sirtautas, rebound defensive",16-19,player_event,1,652.0,rebound,defensive,player,False
+6631076,1st Half,114,10:24:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, rebound offensive",16-19,player_event,1,624.0,rebound,offensive,player,False
+6631076,1st Half,121,09:58:00,Bowling Green,Georgia St.,Georgia St.,Mason Nicholson,"Mason Nicholson, rebound defensive",16-19,player_event,1,598.0,rebound,defensive,player,False
+6631076,1st Half,126,09:16:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound defensive",18-19,player_event,1,556.0,rebound,defensive,player,False
+6631076,1st Half,129,08:55:00,Bowling Green,Georgia St.,Bowling Green,Preston Squire,"Preston Squire, rebound offensive",18-19,player_event,1,535.0,rebound,offensive,player,False
+6631076,1st Half,132,08:42:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, rebound defensive",20-19,player_event,1,522.0,rebound,defensive,player,False
+6631076,1st Half,135,08:36:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensivedeadball",20-19,player_event,1,516.0,rebound,offensive,team,True
+6631076,1st Half,141,08:15:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, rebound defensive",21-19,player_event,1,495.0,rebound,defensive,player,False
+6631076,1st Half,143,08:07:00,Bowling Green,Georgia St.,Bowling Green,Preston Squire,"Preston Squire, rebound offensive",21-19,player_event,1,487.0,rebound,offensive,player,False
+6631076,1st Half,154,07:28:00,Bowling Green,Georgia St.,Bowling Green,Preston Squire,"Preston Squire, rebound defensive",23-19,player_event,1,448.0,rebound,defensive,player,False
+6631076,1st Half,159,06:53:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound defensive",23-19,player_event,1,413.0,rebound,defensive,player,False
+6631076,1st Half,161,06:44:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound defensive team;",23-19,player_event,1,404.0,rebound,defensive,team,False
+6631076,1st Half,163,06:38:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, rebound defensive",23-19,player_event,1,398.0,rebound,defensive,player,False
+6631076,1st Half,173,05:45:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound offensivedeadball",25-21,player_event,1,345.0,rebound,offensive,team,True
+6631076,1st Half,177,05:34:00,Bowling Green,Georgia St.,Bowling Green,Camden Karel,"Camden Karel, rebound defensive",25-21,player_event,1,334.0,rebound,defensive,player,False
+6631076,1st Half,182,05:29:00,Bowling Green,Georgia St.,Georgia St.,Mason Nicholson,"Mason Nicholson, rebound defensive",26-21,player_event,1,329.0,rebound,defensive,player,False
+6631076,1st Half,186,05:09:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, rebound offensive",26-21,player_event,1,309.0,rebound,offensive,player,False
+6631076,1st Half,194,03:58:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, rebound defensive",28-26,player_event,1,238.0,rebound,defensive,player,False
+6631076,1st Half,195,03:37:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, rebound defensive",28-28,player_event,1,217.0,rebound,defensive,player,False
+6631076,1st Half,202,03:22:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, rebound defensive",28-28,player_event,1,202.0,rebound,defensive,player,False
+6631076,1st Half,204,03:14:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound defensive",28-28,player_event,1,194.0,rebound,defensive,player,False
+6631076,1st Half,206,03:04:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensive team;",28-28,player_event,1,184.0,rebound,offensive,team,False
+6631076,1st Half,209,02:53:00,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, rebound defensive",28-28,player_event,1,173.0,rebound,defensive,player,False
+6631076,1st Half,212,02:49:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, rebound defensive",28-28,player_event,1,169.0,rebound,defensive,player,False
+6631076,1st Half,226,01:45:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound defensive team;",30-31,player_event,1,105.0,rebound,defensive,team,False
+6631076,1st Half,228,01:10:00,Bowling Green,Georgia St.,Bowling Green,"Juan Cranford, Jr.","Juan Cranford, Jr., rebound defensive",30-31,player_event,1,70.0,rebound,defensive,player,False
+6631076,1st Half,230,00:59:20,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound offensive",30-31,player_event,1,59.2,rebound,offensive,player,False
+6631076,1st Half,237,00:00:10,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound offensive",34-34,player_event,1,0.1,rebound,offensive,player,False
+6631076,2nd Half,9,19:39:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, rebound defensive",34-34,player_event,2,1179.0,rebound,defensive,player,False
+6631076,2nd Half,15,19:10:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensivedeadball",34-34,player_event,2,1150.0,rebound,offensive,team,True
+6631076,2nd Half,16,19:10:00,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, rebound defensive",34-34,player_event,2,1150.0,rebound,defensive,player,False
+6631076,2nd Half,19,18:51:00,Bowling Green,Georgia St.,Bowling Green,Preston Squire,"Preston Squire, rebound defensive",34-34,player_event,2,1131.0,rebound,defensive,player,False
+6631076,2nd Half,23,18:08:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, rebound defensive",37-34,player_event,2,1088.0,rebound,defensive,player,False
+6631076,2nd Half,24,17:41:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound defensivedeadball",37-34,player_event,2,1061.0,rebound,defensive,team,True
+6631076,2nd Half,32,17:07:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound offensive team;",39-34,player_event,2,1027.0,rebound,offensive,team,False
+6631076,2nd Half,34,16:56:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, rebound defensive",39-34,player_event,2,1016.0,rebound,defensive,player,False
+6631076,2nd Half,52,15:58:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensivedeadball",42-34,player_event,2,958.0,rebound,offensive,team,True
+6631076,2nd Half,60,14:36:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound offensive team;",48-38,player_event,2,876.0,rebound,offensive,team,False
+6631076,2nd Half,62,14:22:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, rebound defensive",48-38,player_event,2,862.0,rebound,defensive,player,False
+6631076,2nd Half,65,14:18:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, rebound offensive",50-38,player_event,2,858.0,rebound,offensive,player,False
+6631076,2nd Half,73,13:55:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound defensive",53-38,player_event,2,835.0,rebound,defensive,player,False
+6631076,2nd Half,80,13:13:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensive team;",53-41,player_event,2,793.0,rebound,offensive,team,False
+6631076,2nd Half,85,12:52:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound defensive",53-41,player_event,2,772.0,rebound,defensive,player,False
+6631076,2nd Half,89,12:08:00,Bowling Green,Georgia St.,Bowling Green,Trey Simmons,"Trey Simmons, rebound defensive",56-41,player_event,2,728.0,rebound,defensive,player,False
+6631076,2nd Half,92,12:01:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, rebound defensive",56-41,player_event,2,721.0,rebound,defensive,player,False
+6631076,2nd Half,105,11:07:00,Bowling Green,Georgia St.,Georgia St.,Orion Wilson,"Orion Wilson, rebound defensive",56-44,player_event,2,667.0,rebound,defensive,player,False
+6631076,2nd Half,107,10:58:00,Bowling Green,Georgia St.,Bowling Green,"Juan Cranford, Jr.","Juan Cranford, Jr., rebound defensive",56-44,player_event,2,658.0,rebound,defensive,player,False
+6631076,2nd Half,109,10:52:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound offensivedeadball",56-44,player_event,2,652.0,rebound,offensive,team,True
+6631076,2nd Half,117,10:36:00,Bowling Green,Georgia St.,Bowling Green,"Juan Cranford, Jr.","Juan Cranford, Jr., rebound defensive",56-44,player_event,2,636.0,rebound,defensive,player,False
+6631076,2nd Half,125,10:16:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound defensivedeadball",59-44,player_event,2,616.0,rebound,defensive,team,True
+6631076,2nd Half,134,08:58:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, rebound offensive",63-46,player_event,2,538.0,rebound,offensive,player,False
+6631076,2nd Half,147,08:23:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound defensivedeadball",65-46,player_event,2,503.0,rebound,defensive,team,True
+6631076,2nd Half,151,07:35:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, rebound defensive",65-49,player_event,2,455.0,rebound,defensive,player,False
+6631076,2nd Half,162,06:38:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, rebound defensive",65-52,player_event,2,398.0,rebound,defensive,player,False
+6631076,2nd Half,164,06:11:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, rebound defensive",65-52,player_event,2,371.0,rebound,defensive,player,False
+6631076,2nd Half,166,06:06:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, rebound offensive",65-52,player_event,2,366.0,rebound,offensive,player,False
+6631076,2nd Half,170,05:32:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, rebound defensive",66-55,player_event,2,332.0,rebound,defensive,player,False
+6631076,2nd Half,183,04:37:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound offensivedeadball",66-57,player_event,2,277.0,rebound,offensive,team,True
+6631076,2nd Half,200,03:04:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound offensivedeadball",70-64,player_event,2,184.0,rebound,offensive,team,True
+6631076,2nd Half,208,02:51:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, rebound offensive",70-65,player_event,2,171.0,rebound,offensive,player,False
+6631076,2nd Half,210,02:31:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, rebound offensive",70-65,player_event,2,151.0,rebound,offensive,player,False
+6631076,2nd Half,212,02:12:00,Bowling Green,Georgia St.,Georgia St.,Team,"Team, rebound defensive team;",70-65,player_event,2,132.0,rebound,defensive,team,False
+6631076,2nd Half,214,01:43:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, rebound defensive",70-65,player_event,2,103.0,rebound,defensive,player,False
+6631076,2nd Half,220,01:21:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensivedeadball",70-65,player_event,2,81.0,rebound,offensive,team,True
+6631076,2nd Half,222,01:02:00,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensivedeadball",71-66,player_event,2,62.0,rebound,offensive,team,True
+6631076,2nd Half,225,01:02:00,Bowling Green,Georgia St.,Georgia St.,Mason Nicholson,"Mason Nicholson, rebound defensive",71-66,player_event,2,62.0,rebound,defensive,player,False
+6631076,2nd Half,231,01:02:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, rebound defensive",71-66,player_event,2,62.0,rebound,defensive,player,False
+6631076,2nd Half,236,00:31:10,Bowling Green,Georgia St.,Bowling Green,Team,"Team, rebound offensivedeadball",71-68,player_event,2,31.1,rebound,offensive,team,True
+6631076,2nd Half,272,00:00:20,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, rebound defensive",76-73,player_event,2,0.2,rebound,defensive,player,False

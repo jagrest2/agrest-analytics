@@ -1,0 +1,82 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654090,1st Half,3,19:43,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",0-0,player_event,4,Alexander Daushvili defensive rebound,1,1183.0,rebound,defensive,player,False
+6654090,1st Half,5,19:19,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, rebound defensive",0-0,player_event,7,Rickey Bradley defensive rebound,1,1159.0,rebound,defensive,player,False
+6654090,1st Half,17,17:37,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, rebound defensive",5-5,player_event,18,Rickey Bradley defensive rebound,1,1057.0,rebound,defensive,player,False
+6654090,1st Half,21,17:32,VMI,UTSA,VMI,Team,"Team, rebound defensive",5-5,player_event,21,Team defensive rebound,1,1052.0,rebound,defensive,team,False
+6654090,1st Half,25,17:13,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",6-5,player_event,26,Alexander Daushvili defensive rebound,1,1033.0,rebound,defensive,player,False
+6654090,1st Half,31,17:05,VMI,UTSA,VMI,Team,"Team, rebound defensive",7-5,player_event,30,Team defensive rebound,1,1025.0,rebound,defensive,team,False
+6654090,1st Half,37,17:01,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",7-5,player_event,36,Alexander Daushvili defensive rebound,1,1021.0,rebound,defensive,player,False
+6654090,1st Half,40,16:38,VMI,UTSA,UTSA,JJ Kelly,"JJ Kelly, rebound defensive",7-5,player_event,40,JJ Kelly defensive rebound,1,998.0,rebound,defensive,player,False
+6654090,1st Half,48,15:57,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, rebound defensive",7-5,player_event,48,Trap Johnson defensive rebound,1,957.0,rebound,defensive,player,False
+6654090,1st Half,64,15:02,VMI,UTSA,UTSA,Shey Eberwein,"Shey Eberwein, rebound defensive",9-7,player_event,63,Shey Eberwein defensive rebound,1,902.0,rebound,defensive,player,False
+6654090,1st Half,70,14:38,VMI,UTSA,VMI,Team,"Team, rebound defensive",9-7,player_event,70,Team defensive rebound,1,878.0,rebound,defensive,team,False
+6654090,1st Half,80,14:13,VMI,UTSA,UTSA,Shey Eberwein,"Shey Eberwein, rebound defensive",9-7,player_event,80,Shey Eberwein defensive rebound,1,853.0,rebound,defensive,player,False
+6654090,1st Half,85,13:34,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",11-9,player_event,85,Alexander Daushvili defensive rebound,1,814.0,rebound,defensive,player,False
+6654090,1st Half,90,12:54,VMI,UTSA,UTSA,Isaiah Coleman,"Isaiah Coleman, rebound defensive",13-11,player_event,91,Isaiah Coleman defensive rebound,1,774.0,rebound,defensive,player,False
+6654090,1st Half,91,12:46,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, rebound defensive",13-11,player_event,92,TJ Johnson defensive rebound,1,766.0,rebound,defensive,player,False
+6654090,1st Half,93,12:33,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, rebound defensive",13-11,player_event,95,KJ Tenner defensive rebound,1,753.0,rebound,defensive,player,False
+6654090,1st Half,95,12:22,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, rebound defensive",13-11,player_event,98,Joao Panzo defensive rebound,1,742.0,rebound,defensive,player,False
+6654090,1st Half,115,11:01,VMI,UTSA,UTSA,Isaiah Coleman,"Isaiah Coleman, rebound defensive",17-14,player_event,118,Isaiah Coleman defensive rebound,1,661.0,rebound,defensive,player,False
+6654090,1st Half,118,10:12,VMI,UTSA,UTSA,KJ Tenner,"KJ Tenner, rebound defensive",17-16,player_event,122,KJ Tenner defensive rebound,1,612.0,rebound,defensive,player,False
+6654090,1st Half,129,08:42,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, rebound defensive",21-19,player_event,134,Rokas Zilys defensive rebound,1,522.0,rebound,defensive,player,False
+6654090,1st Half,137,07:56,VMI,UTSA,UTSA,Chinedum Okpukpara,"Chinedum Okpukpara, rebound defensive",23-21,player_event,142,Chinedum Okpukpara defensive rebound,1,476.0,rebound,defensive,player,False
+6654090,1st Half,145,07:10,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, rebound defensive",23-23,player_event,151,Rickey Bradley defensive rebound,1,430.0,rebound,defensive,player,False
+6654090,1st Half,154,06:40,VMI,UTSA,UTSA,Team,"Team, rebound defensive",25-23,player_event,159,Team defensive rebound,1,400.0,rebound,defensive,team,False
+6654090,1st Half,162,06:12,VMI,UTSA,VMI,Cal Liston,"Cal Liston, rebound defensive",25-24,player_event,168,Cal Liston defensive rebound,1,372.0,rebound,defensive,player,False
+6654090,1st Half,164,06:09,VMI,UTSA,VMI,Cal Liston,"Cal Liston, rebound defensive",25-24,player_event,171,Cal Liston defensive rebound,1,369.0,rebound,defensive,player,False
+6654090,1st Half,170,05:22,VMI,UTSA,UTSA,Isaiah Watts,"Isaiah Watts, rebound defensive",28-26,player_event,178,Isaiah Watts defensive rebound,1,322.0,rebound,defensive,player,False
+6654090,1st Half,176,05:05,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, rebound defensive",28-27,player_event,183,Trap Johnson defensive rebound,1,305.0,rebound,defensive,player,False
+6654090,1st Half,180,04:36,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, rebound defensive",28-27,player_event,188,TJ Johnson defensive rebound,1,276.0,rebound,defensive,player,False
+6654090,1st Half,183,04:11,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, rebound defensive",30-27,player_event,192,Joao Panzo defensive rebound,1,251.0,rebound,defensive,player,False
+6654090,1st Half,187,04:11,VMI,UTSA,VMI,Team,"Team, rebound defensive",30-27,player_event,195,Team defensive rebound,1,251.0,rebound,defensive,team,False
+6654090,1st Half,195,03:46,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",31-27,player_event,204,Alexander Daushvili defensive rebound,1,226.0,rebound,defensive,player,False
+6654090,1st Half,199,03:13,VMI,UTSA,UTSA,Shey Eberwein,"Shey Eberwein, rebound defensive",34-27,player_event,209,Shey Eberwein defensive rebound,1,193.0,rebound,defensive,player,False
+6654090,1st Half,202,02:28,VMI,UTSA,UTSA,Team,"Team, rebound defensive",34-29,player_event,213,Team defensive rebound,1,148.0,rebound,defensive,team,False
+6654090,1st Half,211,02:01,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",34-29,player_event,223,Alexander Daushvili defensive rebound,1,121.0,rebound,defensive,player,False
+6654090,1st Half,213,01:29,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",34-29,player_event,226,Alexander Daushvili defensive rebound,1,89.0,rebound,defensive,player,False
+6654090,1st Half,215,01:28,VMI,UTSA,UTSA,Jayson Peterson,"Jayson Peterson, rebound defensive",34-29,player_event,229,Jayson Peterson defensive rebound,1,88.0,rebound,defensive,player,False
+6654090,1st Half,217,01:21,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, rebound defensive",34-29,player_event,232,Joao Panzo defensive rebound,1,81.0,rebound,defensive,player,False
+6654090,1st Half,219,01:03,VMI,UTSA,VMI,Team,"Team, rebound defensive",34-29,player_event,235,Team defensive rebound,1,63.0,rebound,defensive,team,False
+6654090,1st Half,224,00:38,VMI,UTSA,UTSA,Jayson Peterson,"Jayson Peterson, rebound defensive",34-29,player_event,241,Jayson Peterson defensive rebound,1,38.0,rebound,defensive,player,False
+6654090,1st Half,229,00:25,VMI,UTSA,VMI,Team,"Team, rebound defensive",34-31,player_event,245,Team defensive rebound,1,25.0,rebound,defensive,team,False
+6654090,1st Half,236,00:00,VMI,UTSA,UTSA,Team,"Team, rebound defensive",35-31,player_event,253,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6654090,2nd Half,20,19:28,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",35-31,player_event,21,Alexander Daushvili defensive rebound,2,1168.0,rebound,defensive,player,False
+6654090,2nd Half,23,19:07,VMI,UTSA,VMI,Trap Johnson,"Trap Johnson, rebound defensive",37-31,player_event,25,Trap Johnson defensive rebound,2,1147.0,rebound,defensive,player,False
+6654090,2nd Half,29,18:35,VMI,UTSA,VMI,Paulius Narvilas,"Paulius Narvilas, rebound defensive",37-31,player_event,30,Paulius Narvilas defensive rebound,2,1115.0,rebound,defensive,player,False
+6654090,2nd Half,35,18:28,VMI,UTSA,UTSA,Team,"Team, rebound defensive",37-31,player_event,36,Team defensive rebound,2,1108.0,rebound,defensive,team,False
+6654090,2nd Half,39,18:07,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",37-32,player_event,39,Alexander Daushvili defensive rebound,2,1087.0,rebound,defensive,player,False
+6654090,2nd Half,45,17:31,VMI,UTSA,UTSA,Team,"Team, rebound defensive",37-32,player_event,46,Team defensive rebound,2,1051.0,rebound,defensive,team,False
+6654090,2nd Half,59,16:11,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, rebound defensive",37-32,player_event,61,TJ Johnson defensive rebound,2,971.0,rebound,defensive,player,False
+6654090,2nd Half,73,15:20,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",39-34,player_event,75,Alexander Daushvili defensive rebound,2,920.0,rebound,defensive,player,False
+6654090,2nd Half,77,14:35,VMI,UTSA,UTSA,Josiah LeGree,"Josiah LeGree, rebound defensive",39-34,player_event,79,Josiah LeGree defensive rebound,2,875.0,rebound,defensive,player,False
+6654090,2nd Half,79,14:32,VMI,UTSA,VMI,Joao Panzo,"Joao Panzo, rebound defensive",39-34,player_event,82,Joao Panzo defensive rebound,2,872.0,rebound,defensive,player,False
+6654090,2nd Half,94,12:47,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",41-41,player_event,97,Alexander Daushvili defensive rebound,2,767.0,rebound,defensive,player,False
+6654090,2nd Half,99,12:08,VMI,UTSA,UTSA,Shey Eberwein,"Shey Eberwein, rebound defensive",41-43,player_event,103,Shey Eberwein defensive rebound,2,728.0,rebound,defensive,player,False
+6654090,2nd Half,101,11:59,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, rebound defensive",41-43,player_event,106,Rickey Bradley defensive rebound,2,719.0,rebound,defensive,player,False
+6654090,2nd Half,122,10:33,VMI,UTSA,VMI,Rokas Zilys,"Rokas Zilys, rebound defensive",46-48,player_event,126,Rokas Zilys defensive rebound,2,633.0,rebound,defensive,player,False
+6654090,2nd Half,124,10:29,VMI,UTSA,UTSA,Jayson Peterson,"Jayson Peterson, rebound defensive",46-48,player_event,129,Jayson Peterson defensive rebound,2,629.0,rebound,defensive,player,False
+6654090,2nd Half,126,10:17,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, rebound defensive",46-48,player_event,132,Rickey Bradley defensive rebound,2,617.0,rebound,defensive,player,False
+6654090,2nd Half,129,09:45,VMI,UTSA,UTSA,Team,"Team, rebound defensive",46-48,player_event,136,Team defensive rebound,2,585.0,rebound,defensive,team,False
+6654090,2nd Half,136,09:36,VMI,UTSA,VMI,Cal Liston,"Cal Liston, rebound defensive",46-50,player_event,142,Cal Liston defensive rebound,2,576.0,rebound,defensive,player,False
+6654090,2nd Half,140,09:27,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, rebound defensive",46-50,player_event,147,Rickey Bradley defensive rebound,2,567.0,rebound,defensive,player,False
+6654090,2nd Half,153,08:21,VMI,UTSA,UTSA,Preston Turner,"Preston Turner, rebound defensive",50-52,player_event,159,Preston Turner defensive rebound,2,501.0,rebound,defensive,player,False
+6654090,2nd Half,155,08:16,VMI,UTSA,VMI,Team,"Team, rebound defensive",50-52,player_event,162,Team defensive rebound,2,496.0,rebound,defensive,team,False
+6654090,2nd Half,160,07:06,VMI,UTSA,UTSA,Preston Turner,"Preston Turner, rebound defensive",53-55,player_event,168,Preston Turner defensive rebound,2,426.0,rebound,defensive,player,False
+6654090,2nd Half,162,06:49,VMI,UTSA,UTSA,Josiah LeGree,"Josiah LeGree, rebound defensive",53-55,player_event,171,Josiah LeGree defensive rebound,2,409.0,rebound,defensive,player,False
+6654090,2nd Half,172,06:39,VMI,UTSA,VMI,Team,"Team, rebound defensive",53-57,player_event,180,Team defensive rebound,2,399.0,rebound,defensive,team,False
+6654090,2nd Half,174,06:39,VMI,UTSA,VMI,Team,"Team, rebound defensive",53-57,player_event,182,Team defensive rebound,2,399.0,rebound,defensive,team,False
+6654090,2nd Half,176,06:18,VMI,UTSA,UTSA,Josiah LeGree,"Josiah LeGree, rebound defensive",54-57,player_event,185,Josiah LeGree defensive rebound,2,378.0,rebound,defensive,player,False
+6654090,2nd Half,181,05:55,VMI,UTSA,VMI,Paulius Narvilas,"Paulius Narvilas, rebound defensive",54-57,player_event,191,Paulius Narvilas defensive rebound,2,355.0,rebound,defensive,player,False
+6654090,2nd Half,184,05:20,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, rebound defensive",56-57,player_event,195,Rickey Bradley defensive rebound,2,320.0,rebound,defensive,player,False
+6654090,2nd Half,186,05:10,VMI,UTSA,VMI,TJ Johnson,"TJ Johnson, rebound defensive",56-57,player_event,198,TJ Johnson defensive rebound,2,310.0,rebound,defensive,player,False
+6654090,2nd Half,199,04:22,VMI,UTSA,VMI,Team,"Team, rebound defensive",58-60,player_event,209,Team defensive rebound,2,262.0,rebound,defensive,team,False
+6654090,2nd Half,204,03:43,VMI,UTSA,UTSA,Mike Broxton jr,"Mike Broxton jr, rebound defensive",61-62,player_event,214,Mike Broxton jr defensive rebound,2,223.0,rebound,defensive,player,False
+6654090,2nd Half,206,03:25,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",61-62,player_event,217,Alexander Daushvili defensive rebound,2,205.0,rebound,defensive,player,False
+6654090,2nd Half,208,03:19,VMI,UTSA,UTSA,Team,"Team, rebound defensive",61-62,player_event,220,Team defensive rebound,2,199.0,rebound,defensive,team,False
+6654090,2nd Half,211,03:01,VMI,UTSA,VMI,Rickey Bradley,"Rickey Bradley, rebound defensive",61-62,player_event,224,Rickey Bradley defensive rebound,2,181.0,rebound,defensive,player,False
+6654090,2nd Half,215,02:16,VMI,UTSA,VMI,Paulius Narvilas,"Paulius Narvilas, rebound defensive",64-62,player_event,229,Paulius Narvilas defensive rebound,2,136.0,rebound,defensive,player,False
+6654090,2nd Half,217,02:03,VMI,UTSA,VMI,Team,"Team, rebound defensive",64-62,player_event,232,Team defensive rebound,2,123.0,rebound,defensive,team,False
+6654090,2nd Half,226,01:09,VMI,UTSA,UTSA,Josiah LeGree,"Josiah LeGree, rebound defensive",66-64,player_event,242,Josiah LeGree defensive rebound,2,69.0,rebound,defensive,player,False
+6654090,2nd Half,233,00:35,VMI,UTSA,UTSA,Shey Eberwein,"Shey Eberwein, rebound defensive",66-67,player_event,250,Shey Eberwein defensive rebound,2,35.0,rebound,defensive,player,False
+6654090,2nd Half,237,00:02,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",66-70,player_event,255,Alexander Daushvili defensive rebound,2,2.0,rebound,defensive,player,False
+6654090,2nd Half,245,00:00,VMI,UTSA,VMI,Alexander Daushvili,"Alexander Daushvili, rebound defensive",68-70,player_event,262,Alexander Daushvili defensive rebound,2,0.0,rebound,defensive,player,False

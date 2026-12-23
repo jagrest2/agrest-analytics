@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6624398,1st Half,37,16:36:00,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, freethrow 2of2   made",8-8,player_event,1,996.0,free_throw,2,2,made,False,False,False
+6624398,1st Half,40,16:36:00,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, freethrow 1of2   made",7-8,player_event,1,996.0,free_throw,1,2,made,False,False,False
+6624398,1st Half,74,14:10:00,Tennessee St.,Murray St.,Murray St.,Kaden Magwood,"Kaden Magwood, freethrow 2of2   made",10-12,player_event,1,850.0,free_throw,2,2,made,False,False,False
+6624398,1st Half,75,14:10:00,Tennessee St.,Murray St.,Murray St.,Kaden Magwood,"Kaden Magwood, freethrow 1of2   made",10-11,player_event,1,850.0,free_throw,1,2,made,False,False,False
+6624398,1st Half,150,09:06:00,Tennessee St.,Murray St.,Tennessee St.,Deondrea Lindsey,"Deondrea Lindsey, freethrow 1of2 fastbreak;fromturnover;  made",20-26,player_event,1,546.0,free_throw,1,2,made,True,False,True
+6624398,1st Half,155,09:06:00,Tennessee St.,Murray St.,Tennessee St.,Deondrea Lindsey,"Deondrea Lindsey, freethrow 2of2 fastbreak;fromturnover;  made",21-26,player_event,1,546.0,free_throw,2,2,made,True,False,True
+6624398,1st Half,170,07:42:00,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, freethrow 2of2 fromturnover;  missed",21-31,player_event,1,462.0,free_throw,2,2,missed,False,False,True
+6624398,1st Half,171,07:42:00,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, freethrow 1of2 fromturnover;  made",21-31,player_event,1,462.0,free_throw,1,2,made,False,False,True
+6624398,1st Half,182,06:44:00,Tennessee St.,Murray St.,Murray St.,Ben Shtolzberg,"Ben Shtolzberg, freethrow 1of2 fastbreak;fromturnover;  made",21-32,player_event,1,404.0,free_throw,1,2,made,True,False,True
+6624398,1st Half,183,06:44:00,Tennessee St.,Murray St.,Murray St.,Ben Shtolzberg,"Ben Shtolzberg, freethrow 2of2 fastbreak;fromturnover;  made",21-33,player_event,1,404.0,free_throw,2,2,made,True,False,True
+6624398,1st Half,196,06:18:00,Tennessee St.,Murray St.,Tennessee St.,Jayden Jones,"Jayden Jones, freethrow 1of2 fastbreak;  missed",21-33,player_event,1,378.0,free_throw,1,2,missed,True,False,False
+6624398,1st Half,197,06:18:00,Tennessee St.,Murray St.,Tennessee St.,Jayden Jones,"Jayden Jones, freethrow 2of2 fastbreak;  made",22-33,player_event,1,378.0,free_throw,2,2,made,True,False,False
+6624398,1st Half,209,05:33:00,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, freethrow 1of1 fastbreak;  made",24-36,player_event,1,333.0,free_throw,1,1,made,True,False,False
+6624398,1st Half,259,03:13:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 2of2   made",28-38,player_event,1,193.0,free_throw,2,2,made,False,False,False
+6624398,1st Half,261,03:13:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 1of2   missed",27-38,player_event,1,193.0,free_throw,1,2,missed,False,False,False
+6624398,1st Half,269,02:52:00,Tennessee St.,Murray St.,Tennessee St.,Jayden Jones,"Jayden Jones, freethrow 1of2 fastbreak;  made",29-38,player_event,1,172.0,free_throw,1,2,made,True,False,False
+6624398,1st Half,270,02:51:00,Tennessee St.,Murray St.,Tennessee St.,Jayden Jones,"Jayden Jones, freethrow 2of2 fastbreak;  missed",29-38,player_event,1,171.0,free_throw,2,2,missed,True,False,False
+6624398,1st Half,282,01:55:00,Tennessee St.,Murray St.,Tennessee St.,Deondrea Lindsey,"Deondrea Lindsey, freethrow 2of2 2ndchance;  made",33-40,player_event,1,115.0,free_throw,2,2,made,False,True,False
+6624398,1st Half,288,01:55:00,Tennessee St.,Murray St.,Tennessee St.,Deondrea Lindsey,"Deondrea Lindsey, freethrow 1of2 2ndchance;  made",32-40,player_event,1,115.0,free_throw,1,2,made,False,True,False
+6624398,1st Half,293,01:45:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 2of2   made",33-42,player_event,1,105.0,free_throw,2,2,made,False,False,False
+6624398,1st Half,294,01:45:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 1of2   made",33-41,player_event,1,105.0,free_throw,1,2,made,False,False,False
+6624398,1st Half,304,00:41:30,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, freethrow 1of2 fromturnover;  made",35-45,player_event,1,41.3,free_throw,1,2,made,False,False,True
+6624398,1st Half,306,00:41:30,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, freethrow 2of2 fromturnover;  made",35-46,player_event,1,41.3,free_throw,2,2,made,False,False,True
+6624398,2nd Half,30,18:43:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 1of2 fastbreak;  made",36-48,player_event,2,1123.0,free_throw,1,2,made,True,False,False
+6624398,2nd Half,32,18:43:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 2of2 fastbreak;  made",37-48,player_event,2,1123.0,free_throw,2,2,made,True,False,False
+6624398,2nd Half,42,17:45:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 2of2   made",37-51,player_event,2,1065.0,free_throw,2,2,made,False,False,False
+6624398,2nd Half,43,17:45:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 1of2   missed",37-50,player_event,2,1065.0,free_throw,1,2,missed,False,False,False
+6624398,2nd Half,47,17:36:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 1of2   made",38-51,player_event,2,1056.0,free_throw,1,2,made,False,False,False
+6624398,2nd Half,49,17:36:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 2of2   made",39-51,player_event,2,1056.0,free_throw,2,2,made,False,False,False
+6624398,2nd Half,62,16:35:00,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, freethrow 1of2 fromturnover;  missed",39-54,player_event,2,995.0,free_throw,1,2,missed,False,False,True
+6624398,2nd Half,63,16:35:00,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, freethrow 2of2 fromturnover;  made",39-55,player_event,2,995.0,free_throw,2,2,made,False,False,True
+6624398,2nd Half,79,15:06:00,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, freethrow 2of2   missed",41-60,player_event,2,906.0,free_throw,2,2,missed,False,False,False
+6624398,2nd Half,81,15:06:00,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, freethrow 1of2   missed",41-60,player_event,2,906.0,free_throw,1,2,missed,False,False,False
+6624398,2nd Half,84,14:42:00,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, freethrow 2of2 fastbreak;  made",43-62,player_event,2,882.0,free_throw,2,2,made,True,False,False
+6624398,2nd Half,86,14:42:00,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, freethrow 1of2 fastbreak;  made",42-62,player_event,2,882.0,free_throw,1,2,made,True,False,False
+6624398,2nd Half,106,13:22:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 1of2 2ndchance;fastbreak;fromturnover;  made",44-62,player_event,2,802.0,free_throw,1,2,made,True,True,True
+6624398,2nd Half,107,13:22:00,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, freethrow 2of2 2ndchance;fromturnover;  made",46-62,player_event,2,802.0,free_throw,2,2,made,False,True,True
+6624398,2nd Half,108,13:22:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 2of2 2ndchance;fastbreak;fromturnover;  missed",44-62,player_event,2,802.0,free_throw,2,2,missed,True,True,True
+6624398,2nd Half,113,13:22:00,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, freethrow 1of2 2ndchance;fromturnover;  made",45-62,player_event,2,802.0,free_throw,1,2,made,False,True,True
+6624398,2nd Half,123,12:30:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 2of2   made",48-64,player_event,2,750.0,free_throw,2,2,made,False,False,False
+6624398,2nd Half,126,12:30:00,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, freethrow 1of2   made",47-64,player_event,2,750.0,free_throw,1,2,made,False,False,False
+6624398,2nd Half,157,10:11:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 1of2 fastbreak;  made",50-69,player_event,2,611.0,free_throw,1,2,made,True,False,False
+6624398,2nd Half,158,10:11:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 2of2 fastbreak;  made",50-70,player_event,2,611.0,free_throw,2,2,made,True,False,False
+6624398,2nd Half,171,09:46:00,Tennessee St.,Murray St.,Murray St.,Pavle Nikolic,"Pavle Nikolic, freethrow 2of2 2ndchance;fromturnover;  made",50-72,player_event,2,586.0,free_throw,2,2,made,False,True,True
+6624398,2nd Half,174,09:46:00,Tennessee St.,Murray St.,Murray St.,Pavle Nikolic,"Pavle Nikolic, freethrow 1of2 2ndchance;fromturnover;  made",50-71,player_event,2,586.0,free_throw,1,2,made,False,True,True
+6624398,2nd Half,198,07:32:00,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, freethrow 1of1   missed",52-80,player_event,2,452.0,free_throw,1,1,missed,False,False,False
+6624398,2nd Half,200,07:26:00,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, freethrow 2of2 fastbreak;  made",52-82,player_event,2,446.0,free_throw,2,2,made,True,False,False
+6624398,2nd Half,203,07:26:00,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, freethrow 1of2 fastbreak;  made",52-81,player_event,2,446.0,free_throw,1,2,made,True,False,False
+6624398,2nd Half,223,05:55:00,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, freethrow 2of2 2ndchance;  made",55-84,player_event,2,355.0,free_throw,2,2,made,False,True,False
+6624398,2nd Half,228,05:55:00,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, freethrow 1of2 2ndchance;  missed",54-84,player_event,2,355.0,free_throw,1,2,missed,False,True,False
+6624398,2nd Half,237,05:25:00,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, freethrow 2of2 fastbreak;fromturnover;  made",60-84,player_event,2,325.0,free_throw,2,2,made,True,False,True
+6624398,2nd Half,240,05:25:00,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, freethrow 1of2 fastbreak;fromturnover;  made",59-84,player_event,2,325.0,free_throw,1,2,made,True,False,True
+6624398,2nd Half,246,05:13:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 1of2   made",60-85,player_event,2,313.0,free_throw,1,2,made,False,False,False
+6624398,2nd Half,247,05:13:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 2of2   made",60-86,player_event,2,313.0,free_throw,2,2,made,False,False,False
+6624398,2nd Half,269,03:20:00,Tennessee St.,Murray St.,Tennessee St.,Maddux Bodenhamer,"Maddux Bodenhamer, freethrow 2of2   made",64-88,player_event,2,200.0,free_throw,2,2,made,False,False,False
+6624398,2nd Half,270,03:20:00,Tennessee St.,Murray St.,Tennessee St.,Maddux Bodenhamer,"Maddux Bodenhamer, freethrow 1of2   made",63-88,player_event,2,200.0,free_throw,1,2,made,False,False,False
+6624398,2nd Half,274,02:58:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 1of2 fastbreak;fromturnover;  made",64-89,player_event,2,178.0,free_throw,1,2,made,True,False,True
+6624398,2nd Half,275,02:58:00,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, freethrow 2of2 fastbreak;fromturnover;  made",64-90,player_event,2,178.0,free_throw,2,2,made,True,False,True
+6624398,2nd Half,283,02:20:00,Tennessee St.,Murray St.,Murray St.,Jonas Boulefaa,"Jonas Boulefaa, freethrow 1of2   missed",64-90,player_event,2,140.0,free_throw,1,2,missed,False,False,False
+6624398,2nd Half,290,02:20:00,Tennessee St.,Murray St.,Murray St.,Jonas Boulefaa,"Jonas Boulefaa, freethrow 2of2   missed",64-90,player_event,2,140.0,free_throw,2,2,missed,False,False,False
+6624398,2nd Half,296,01:48:00,Tennessee St.,Murray St.,Murray St.,Kaden Magwood,"Kaden Magwood, freethrow 2of2 fastbreak;  made",64-92,player_event,2,108.0,free_throw,2,2,made,True,False,False
+6624398,2nd Half,299,01:48:00,Tennessee St.,Murray St.,Murray St.,Kaden Magwood,"Kaden Magwood, freethrow 1of2 fastbreak;  made",64-91,player_event,2,108.0,free_throw,1,2,made,True,False,False
+6624398,2nd Half,312,00:43:40,Tennessee St.,Murray St.,Tennessee St.,Ajayi Simmons,"Ajayi Simmons, freethrow 2of2 2ndchance;  missed",64-94,player_event,2,43.4,free_throw,2,2,missed,False,True,False
+6624398,2nd Half,316,00:43:40,Tennessee St.,Murray St.,Tennessee St.,Ajayi Simmons,"Ajayi Simmons, freethrow 1of2 2ndchance;  missed",64-94,player_event,2,43.4,free_throw,1,2,missed,False,True,False

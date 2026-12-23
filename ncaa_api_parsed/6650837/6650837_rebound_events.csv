@@ -1,0 +1,75 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650837,1st Half,4,19:27,UMES,High Point,High Point,CJ Brown,"CJ Brown, rebound defensive",0-0,player_event,5,CJ Brown defensive rebound,1,1167.0,rebound,defensive,player,False
+6650837,1st Half,6,19:19,UMES,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",0-0,player_event,8,Isaac Garrett defensive rebound,1,1159.0,rebound,defensive,player,False
+6650837,1st Half,12,18:44,UMES,High Point,UMES,Saadiq Moore,"Saadiq Moore, rebound defensive",0-0,player_event,15,Saadiq Moore defensive rebound,1,1124.0,rebound,defensive,player,False
+6650837,1st Half,14,18:21,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",0-0,player_event,18,Cam'Ron Fletcher defensive rebound,1,1101.0,rebound,defensive,player,False
+6650837,1st Half,18,17:32,UMES,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",0-3,player_event,23,Isaac Garrett defensive rebound,1,1052.0,rebound,defensive,player,False
+6650837,1st Half,22,17:29,UMES,High Point,High Point,Team,"Team, rebound defensive",0-3,player_event,26,Team defensive rebound,1,1049.0,rebound,defensive,team,False
+6650837,1st Half,24,17:27,UMES,High Point,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",0-3,player_event,28,Lucius Gibson-Savadel defensive rebound,1,1047.0,rebound,defensive,player,False
+6650837,1st Half,28,16:48,UMES,High Point,UMES,Levi Beckwith,"Levi Beckwith, rebound defensive",3-3,player_event,33,Levi Beckwith defensive rebound,1,1008.0,rebound,defensive,player,False
+6650837,1st Half,33,16:15,UMES,High Point,High Point,Braden Hausen,"Braden Hausen, rebound defensive",3-3,player_event,39,Braden Hausen defensive rebound,1,975.0,rebound,defensive,player,False
+6650837,1st Half,35,16:09,UMES,High Point,UMES,Levi Beckwith,"Levi Beckwith, rebound defensive",3-3,player_event,42,Levi Beckwith defensive rebound,1,969.0,rebound,defensive,player,False
+6650837,1st Half,39,15:51,UMES,High Point,UMES,Levi Beckwith,"Levi Beckwith, rebound defensive",5-3,player_event,47,Levi Beckwith defensive rebound,1,951.0,rebound,defensive,player,False
+6650837,1st Half,41,15:35,UMES,High Point,High Point,Braden Hausen,"Braden Hausen, rebound defensive",5-3,player_event,50,Braden Hausen defensive rebound,1,935.0,rebound,defensive,player,False
+6650837,1st Half,45,15:00,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",5-6,player_event,55,Cam'Ron Fletcher defensive rebound,1,900.0,rebound,defensive,player,False
+6650837,1st Half,49,14:23,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",5-9,player_event,60,Cam'Ron Fletcher defensive rebound,1,863.0,rebound,defensive,player,False
+6650837,1st Half,72,13:06,UMES,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",5-11,player_event,82,Frankquon Sherman defensive rebound,1,786.0,rebound,defensive,player,False
+6650837,1st Half,80,12:04,UMES,High Point,High Point,Trey Pearson,"Trey Pearson, rebound defensive",5-13,player_event,91,Trey Pearson defensive rebound,1,724.0,rebound,defensive,player,False
+6650837,1st Half,90,11:22,UMES,High Point,UMES,Victor Ezeh,"Victor Ezeh, rebound defensive",5-16,player_event,101,Victor Ezeh defensive rebound,1,682.0,rebound,defensive,player,False
+6650837,1st Half,99,10:11,UMES,High Point,High Point,Jason Rivera-Torres,"Jason Rivera-Torres, rebound defensive",10-16,player_event,110,Jason Rivera-Torres defensive rebound,1,611.0,rebound,defensive,player,False
+6650837,1st Half,105,09:55,UMES,High Point,UMES,Team,"Team, rebound defensive",10-16,player_event,115,Team defensive rebound,1,595.0,rebound,defensive,team,False
+6650837,1st Half,119,09:49,UMES,High Point,UMES,Victor Ezeh,"Victor Ezeh, rebound defensive",10-16,player_event,129,Victor Ezeh defensive rebound,1,589.0,rebound,defensive,player,False
+6650837,1st Half,121,09:28,UMES,High Point,High Point,CJ Brown,"CJ Brown, rebound defensive",10-16,player_event,132,CJ Brown defensive rebound,1,568.0,rebound,defensive,player,False
+6650837,1st Half,133,07:57,UMES,High Point,UMES,Team,"Team, rebound defensive",12-20,player_event,143,Team defensive rebound,1,477.0,rebound,defensive,team,False
+6650837,1st Half,140,07:07,UMES,High Point,UMES,Levi Beckwith,"Levi Beckwith, rebound defensive",12-21,player_event,149,Levi Beckwith defensive rebound,1,427.0,rebound,defensive,player,False
+6650837,1st Half,142,06:37,UMES,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",12-21,player_event,152,Isaac Garrett defensive rebound,1,397.0,rebound,defensive,player,False
+6650837,1st Half,147,06:06,UMES,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",12-21,player_event,158,Isaac Garrett defensive rebound,1,366.0,rebound,defensive,player,False
+6650837,1st Half,149,05:55,UMES,High Point,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",12-21,player_event,161,Lucius Gibson-Savadel defensive rebound,1,355.0,rebound,defensive,player,False
+6650837,1st Half,164,05:05,UMES,High Point,UMES,Saadiq Moore,"Saadiq Moore, rebound defensive",14-21,player_event,177,Saadiq Moore defensive rebound,1,305.0,rebound,defensive,player,False
+6650837,1st Half,166,04:56,UMES,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",14-21,player_event,180,Frankquon Sherman defensive rebound,1,296.0,rebound,defensive,player,False
+6650837,1st Half,168,04:44,UMES,High Point,UMES,Souleymane Sylla,"Souleymane Sylla, rebound defensive",14-21,player_event,183,Souleymane Sylla defensive rebound,1,284.0,rebound,defensive,player,False
+6650837,1st Half,179,03:18,UMES,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",14-23,player_event,195,Frankquon Sherman defensive rebound,1,198.0,rebound,defensive,player,False
+6650837,1st Half,183,03:15,UMES,High Point,High Point,Team,"Team, rebound defensive",14-23,player_event,198,Team defensive rebound,1,195.0,rebound,defensive,team,False
+6650837,1st Half,185,02:53,UMES,High Point,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",14-24,player_event,201,Lucius Gibson-Savadel defensive rebound,1,173.0,rebound,defensive,player,False
+6650837,1st Half,209,02:20,UMES,High Point,UMES,Gerlouis Tokody,"Gerlouis Tokody, rebound defensive",14-26,player_event,222,Gerlouis Tokody defensive rebound,1,140.0,rebound,defensive,player,False
+6650837,1st Half,219,01:41,UMES,High Point,UMES,Gerlouis Tokody,"Gerlouis Tokody, rebound defensive",16-26,player_event,231,Gerlouis Tokody defensive rebound,1,101.0,rebound,defensive,player,False
+6650837,1st Half,223,01:08,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",16-26,player_event,236,Cam'Ron Fletcher defensive rebound,1,68.0,rebound,defensive,player,False
+6650837,1st Half,225,00:46,UMES,High Point,High Point,Jason Rivera-Torres,"Jason Rivera-Torres, rebound defensive",16-26,player_event,239,Jason Rivera-Torres defensive rebound,1,46.0,rebound,defensive,player,False
+6650837,2nd Half,14,19:09,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",19-33,player_event,15,Cam'Ron Fletcher defensive rebound,2,1149.0,rebound,defensive,player,False
+6650837,2nd Half,25,18:03,UMES,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",22-35,player_event,27,Frankquon Sherman defensive rebound,2,1083.0,rebound,defensive,player,False
+6650837,2nd Half,27,17:55,UMES,High Point,UMES,Team,"Team, rebound defensive",22-35,player_event,30,Team defensive rebound,2,1075.0,rebound,defensive,team,False
+6650837,2nd Half,35,17:16,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",22-35,player_event,38,Cam'Ron Fletcher defensive rebound,2,1036.0,rebound,defensive,player,False
+6650837,2nd Half,37,17:09,UMES,High Point,UMES,Team,"Team, rebound defensive",22-35,player_event,41,Team defensive rebound,2,1029.0,rebound,defensive,team,False
+6650837,2nd Half,42,16:33,UMES,High Point,High Point,Team,"Team, rebound defensive",24-35,player_event,45,Team defensive rebound,2,993.0,rebound,defensive,team,False
+6650837,2nd Half,46,16:31,UMES,High Point,UMES,Saadiq Moore,"Saadiq Moore, rebound defensive",24-35,player_event,49,Saadiq Moore defensive rebound,2,991.0,rebound,defensive,player,False
+6650837,2nd Half,60,15:21,UMES,High Point,High Point,Jason Rivera-Torres,"Jason Rivera-Torres, rebound defensive",24-35,player_event,63,Jason Rivera-Torres defensive rebound,2,921.0,rebound,defensive,player,False
+6650837,2nd Half,62,15:11,UMES,High Point,High Point,Team,"Team, rebound defensive",24-35,player_event,66,Team defensive rebound,2,911.0,rebound,defensive,team,False
+6650837,2nd Half,68,14:29,UMES,High Point,High Point,Filip Brankovic,"Filip Brankovic, rebound defensive",24-35,player_event,73,Filip Brankovic defensive rebound,2,869.0,rebound,defensive,player,False
+6650837,2nd Half,74,14:20,UMES,High Point,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",24-36,player_event,78,Lucius Gibson-Savadel defensive rebound,2,860.0,rebound,defensive,player,False
+6650837,2nd Half,78,14:17,UMES,High Point,UMES,Team,"Team, rebound defensive",24-36,player_event,81,Team defensive rebound,2,857.0,rebound,defensive,team,False
+6650837,2nd Half,82,14:16,UMES,High Point,High Point,Jason Rivera-Torres,"Jason Rivera-Torres, rebound defensive",24-36,player_event,85,Jason Rivera-Torres defensive rebound,2,856.0,rebound,defensive,player,False
+6650837,2nd Half,84,13:45,UMES,High Point,UMES,Bobby Gardner,"Bobby Gardner, rebound defensive",24-36,player_event,88,Bobby Gardner defensive rebound,2,825.0,rebound,defensive,player,False
+6650837,2nd Half,93,13:40,UMES,High Point,UMES,Team,"Team, rebound defensive",24-36,player_event,97,Team defensive rebound,2,820.0,rebound,defensive,team,False
+6650837,2nd Half,101,12:54,UMES,High Point,UMES,Roman Cummings,"Roman Cummings, rebound defensive",25-38,player_event,105,Roman Cummings defensive rebound,2,774.0,rebound,defensive,player,False
+6650837,2nd Half,103,12:51,UMES,High Point,UMES,Souleymane Sylla,"Souleymane Sylla, rebound defensive",25-38,player_event,108,Souleymane Sylla defensive rebound,2,771.0,rebound,defensive,player,False
+6650837,2nd Half,107,12:38,UMES,High Point,High Point,Team,"Team, rebound defensive",25-38,player_event,112,Team defensive rebound,2,758.0,rebound,defensive,team,False
+6650837,2nd Half,126,11:28,UMES,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",28-40,player_event,130,Isaac Garrett defensive rebound,2,688.0,rebound,defensive,player,False
+6650837,2nd Half,134,10:19,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",28-45,player_event,139,Cam'Ron Fletcher defensive rebound,2,619.0,rebound,defensive,player,False
+6650837,2nd Half,138,09:42,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",28-45,player_event,144,Cam'Ron Fletcher defensive rebound,2,582.0,rebound,defensive,player,False
+6650837,2nd Half,149,09:36,UMES,High Point,High Point,Team,"Team, rebound defensive",28-45,player_event,154,Team defensive rebound,2,576.0,rebound,defensive,team,False
+6650837,2nd Half,153,09:05,UMES,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",28-46,player_event,159,Isaac Garrett defensive rebound,2,545.0,rebound,defensive,player,False
+6650837,2nd Half,155,08:56,UMES,High Point,UMES,Isaiah Griffin,"Isaiah Griffin, rebound defensive",28-46,player_event,162,Isaiah Griffin defensive rebound,2,536.0,rebound,defensive,player,False
+6650837,2nd Half,174,07:17,UMES,High Point,High Point,CJ Brown,"CJ Brown, rebound defensive",34-48,player_event,180,CJ Brown defensive rebound,2,437.0,rebound,defensive,player,False
+6650837,2nd Half,182,07:09,UMES,High Point,UMES,Levi Beckwith,"Levi Beckwith, rebound defensive",34-49,player_event,187,Levi Beckwith defensive rebound,2,429.0,rebound,defensive,player,False
+6650837,2nd Half,193,05:55,UMES,High Point,High Point,Braden Hausen,"Braden Hausen, rebound defensive",36-51,player_event,197,Braden Hausen defensive rebound,2,355.0,rebound,defensive,player,False
+6650837,2nd Half,195,05:44,UMES,High Point,High Point,Trey Pearson,"Trey Pearson, rebound defensive",36-51,player_event,200,Trey Pearson defensive rebound,2,344.0,rebound,defensive,player,False
+6650837,2nd Half,210,04:46,UMES,High Point,UMES,Bobby Gardner,"Bobby Gardner, rebound defensive",36-56,player_event,215,Bobby Gardner defensive rebound,2,286.0,rebound,defensive,player,False
+6650837,2nd Half,216,04:28,UMES,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",38-57,player_event,219,Cam'Ron Fletcher defensive rebound,2,268.0,rebound,defensive,player,False
+6650837,2nd Half,246,02:07,UMES,High Point,UMES,Victor Ezeh,"Victor Ezeh, rebound defensive",44-61,player_event,248,Victor Ezeh defensive rebound,2,127.0,rebound,defensive,player,False
+6650837,2nd Half,248,01:51,UMES,High Point,High Point,Jared Grey,"Jared Grey, rebound defensive",44-61,player_event,251,Jared Grey defensive rebound,2,111.0,rebound,defensive,player,False
+6650837,2nd Half,251,01:31,UMES,High Point,High Point,Team,"Team, rebound defensive",44-61,player_event,255,Team defensive rebound,2,91.0,rebound,defensive,team,False
+6650837,2nd Half,255,01:20,UMES,High Point,UMES,Bobby Gardner,"Bobby Gardner, rebound defensive",44-61,player_event,260,Bobby Gardner defensive rebound,2,80.0,rebound,defensive,player,False
+6650837,2nd Half,267,00:48,UMES,High Point,High Point,Jared Grey,"Jared Grey, rebound defensive",47-63,player_event,271,Jared Grey defensive rebound,2,48.0,rebound,defensive,player,False
+6650837,2nd Half,269,00:39,UMES,High Point,UMES,Levi Beckwith,"Levi Beckwith, rebound defensive",47-63,player_event,274,Levi Beckwith defensive rebound,2,39.0,rebound,defensive,player,False
+6650837,2nd Half,281,00:18,UMES,High Point,UMES,Israel Hall,"Israel Hall, rebound defensive",49-63,player_event,286,Israel Hall defensive rebound,2,18.0,rebound,defensive,player,False
+6650837,2nd Half,283,00:00,UMES,High Point,High Point,Caden Miller,"Caden Miller, rebound defensive",49-63,player_event,289,Caden Miller defensive rebound,2,0.0,rebound,defensive,player,False

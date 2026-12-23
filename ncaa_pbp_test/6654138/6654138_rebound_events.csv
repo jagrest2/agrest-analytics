@@ -1,0 +1,84 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654138,1st Half,13,19:09:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, rebound defensive",2-0,player_event,1,1149.0,rebound,defensive,player,False
+6654138,1st Half,24,18:06:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, rebound offensive",4-2,player_event,1,1086.0,rebound,offensive,player,False
+6654138,1st Half,28,17:41:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound offensive",6-2,player_event,1,1061.0,rebound,offensive,player,False
+6654138,1st Half,30,17:29:00,Memphis,Iowa St.,Memphis,Team,"Team, rebound offensivedeadball",6-4,player_event,1,1049.0,rebound,offensive,team,True
+6654138,1st Half,42,17:03:00,Memphis,Iowa St.,Memphis,Maxim Logue,"Maxim Logue, rebound defensive",7-4,player_event,1,1023.0,rebound,defensive,player,False
+6654138,1st Half,47,16:33:00,Memphis,Iowa St.,Memphis,Maxim Logue,"Maxim Logue, rebound defensive",7-4,player_event,1,993.0,rebound,defensive,player,False
+6654138,1st Half,50,16:20:00,Memphis,Iowa St.,Memphis,Team,"Team, rebound offensivedeadball",7-4,player_event,1,980.0,rebound,offensive,team,True
+6654138,1st Half,77,15:02:00,Memphis,Iowa St.,Iowa St.,Team,"Team, rebound offensivedeadball",11-9,player_event,1,902.0,rebound,offensive,team,True
+6654138,1st Half,78,15:01:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",11-9,player_event,1,901.0,rebound,defensive,player,False
+6654138,1st Half,80,14:43:00,Memphis,Iowa St.,Iowa St.,Leon Bond III,"Leon Bond III, rebound defensive",11-9,player_event,1,883.0,rebound,defensive,player,False
+6654138,1st Half,83,14:31:00,Memphis,Iowa St.,Iowa St.,Team,"Team, rebound offensivedeadball",11-9,player_event,1,871.0,rebound,offensive,team,True
+6654138,1st Half,91,14:13:00,Memphis,Iowa St.,Iowa St.,Leon Bond III,"Leon Bond III, rebound defensive",11-10,player_event,1,853.0,rebound,defensive,player,False
+6654138,1st Half,108,13:13:00,Memphis,Iowa St.,Memphis,Josh Holloway,"Josh Holloway, rebound defensive",13-10,player_event,1,793.0,rebound,defensive,player,False
+6654138,1st Half,110,13:01:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound defensive",13-10,player_event,1,781.0,rebound,defensive,player,False
+6654138,1st Half,116,12:47:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",13-10,player_event,1,767.0,rebound,defensive,player,False
+6654138,1st Half,119,12:35:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound defensive",13-10,player_event,1,755.0,rebound,defensive,player,False
+6654138,1st Half,129,11:15:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",18-14,player_event,1,675.0,rebound,defensive,player,False
+6654138,1st Half,140,11:13:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound defensive",19-14,player_event,1,673.0,rebound,defensive,player,False
+6654138,1st Half,143,10:54:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, rebound offensive",19-14,player_event,1,654.0,rebound,offensive,player,False
+6654138,1st Half,145,10:50:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",19-14,player_event,1,650.0,rebound,defensive,player,False
+6654138,1st Half,147,10:35:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound defensive",19-14,player_event,1,635.0,rebound,defensive,player,False
+6654138,1st Half,158,09:50:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",19-16,player_event,1,590.0,rebound,defensive,player,False
+6654138,1st Half,160,09:43:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, rebound offensive",19-16,player_event,1,583.0,rebound,offensive,player,False
+6654138,1st Half,166,09:35:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, rebound defensive",19-16,player_event,1,575.0,rebound,defensive,player,False
+6654138,1st Half,180,08:47:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, rebound offensive",21-22,player_event,1,527.0,rebound,offensive,player,False
+6654138,1st Half,189,07:02:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",28-27,player_event,1,422.0,rebound,defensive,player,False
+6654138,1st Half,191,06:52:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, rebound offensive",28-27,player_event,1,412.0,rebound,offensive,player,False
+6654138,1st Half,194,06:48:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, rebound offensive",28-27,player_event,1,408.0,rebound,offensive,player,False
+6654138,1st Half,225,05:47:00,Memphis,Iowa St.,Iowa St.,Team,"Team, rebound offensivedeadball",32-30,player_event,1,347.0,rebound,offensive,team,True
+6654138,1st Half,229,05:23:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, rebound offensive",32-31,player_event,1,323.0,rebound,offensive,player,False
+6654138,1st Half,234,05:19:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, rebound offensive",32-31,player_event,1,319.0,rebound,offensive,player,False
+6654138,1st Half,241,04:53:00,Memphis,Iowa St.,Memphis,Jerry Deng,"Jerry Deng, rebound offensive",32-31,player_event,1,293.0,rebound,offensive,player,False
+6654138,1st Half,244,04:52:00,Memphis,Iowa St.,Memphis,Team,"Team, rebound offensive team;",32-31,player_event,1,292.0,rebound,offensive,team,False
+6654138,1st Half,254,04:30:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, rebound defensive",32-32,player_event,1,270.0,rebound,defensive,player,False
+6654138,1st Half,270,04:01:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, rebound offensive",32-33,player_event,1,241.0,rebound,offensive,player,False
+6654138,1st Half,281,03:23:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, rebound defensive",32-35,player_event,1,203.0,rebound,defensive,player,False
+6654138,1st Half,284,02:36:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, rebound offensive",32-37,player_event,1,156.0,rebound,offensive,player,False
+6654138,1st Half,287,02:22:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, rebound offensive",34-37,player_event,1,142.0,rebound,offensive,player,False
+6654138,1st Half,291,02:18:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",34-37,player_event,1,138.0,rebound,defensive,player,False
+6654138,1st Half,307,01:04:00,Memphis,Iowa St.,Memphis,Team,"Team, rebound defensive team;",36-37,player_event,1,64.0,rebound,defensive,team,False
+6654138,1st Half,317,00:38:30,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, rebound defensive",38-37,player_event,1,38.3,rebound,defensive,player,False
+6654138,1st Half,321,00:10:60,Memphis,Iowa St.,Iowa St.,Team,"Team, rebound offensive team;",38-37,player_event,1,10.6,rebound,offensive,team,False
+6654138,2nd Half,13,19:37:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",40-39,player_event,2,1177.0,rebound,defensive,player,False
+6654138,2nd Half,16,19:17:00,Memphis,Iowa St.,Memphis,Team,"Team, rebound offensivedeadball",40-39,player_event,2,1157.0,rebound,offensive,team,True
+6654138,2nd Half,19,19:00:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, rebound defensive",40-39,player_event,2,1140.0,rebound,defensive,player,False
+6654138,2nd Half,21,18:47:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",40-39,player_event,2,1127.0,rebound,defensive,player,False
+6654138,2nd Half,22,18:42:00,Memphis,Iowa St.,Iowa St.,Team,"Team, rebound defensive team;",40-39,player_event,2,1122.0,rebound,defensive,team,False
+6654138,2nd Half,25,18:22:00,Memphis,Iowa St.,Memphis,Maxim Logue,"Maxim Logue, rebound defensive",40-39,player_event,2,1102.0,rebound,defensive,player,False
+6654138,2nd Half,27,18:07:00,Memphis,Iowa St.,Memphis,Maxim Logue,"Maxim Logue, rebound offensive",40-39,player_event,2,1087.0,rebound,offensive,player,False
+6654138,2nd Half,30,17:57:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, rebound defensive",40-39,player_event,2,1077.0,rebound,defensive,player,False
+6654138,2nd Half,37,17:40:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound offensive",40-39,player_event,2,1060.0,rebound,offensive,player,False
+6654138,2nd Half,39,17:35:00,Memphis,Iowa St.,Memphis,Maxim Logue,"Maxim Logue, rebound defensive",40-39,player_event,2,1055.0,rebound,defensive,player,False
+6654138,2nd Half,43,17:05:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",43-39,player_event,2,1025.0,rebound,defensive,player,False
+6654138,2nd Half,58,16:01:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, rebound defensive",45-39,player_event,2,961.0,rebound,defensive,player,False
+6654138,2nd Half,64,15:15:00,Memphis,Iowa St.,Iowa St.,Leon Bond III,"Leon Bond III, rebound defensive",45-42,player_event,2,915.0,rebound,defensive,player,False
+6654138,2nd Half,73,14:52:00,Memphis,Iowa St.,Iowa St.,Leon Bond III,"Leon Bond III, rebound defensive",45-44,player_event,2,892.0,rebound,defensive,player,False
+6654138,2nd Half,75,14:41:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",45-44,player_event,2,881.0,rebound,defensive,player,False
+6654138,2nd Half,84,14:06:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, rebound offensive",45-44,player_event,2,846.0,rebound,offensive,player,False
+6654138,2nd Half,93,13:09:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",48-48,player_event,2,789.0,rebound,defensive,player,False
+6654138,2nd Half,126,11:16:00,Memphis,Iowa St.,Memphis,Team,"Team, rebound offensivedeadball",55-52,player_event,2,676.0,rebound,offensive,team,True
+6654138,2nd Half,131,10:47:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound offensive",56-52,player_event,2,647.0,rebound,offensive,player,False
+6654138,2nd Half,133,10:39:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound offensive",56-52,player_event,2,639.0,rebound,offensive,player,False
+6654138,2nd Half,136,10:34:00,Memphis,Iowa St.,Memphis,Cello Jackson Jr,"Cello Jackson Jr, rebound defensive",56-52,player_event,2,634.0,rebound,defensive,player,False
+6654138,2nd Half,148,09:28:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, rebound offensive",58-54,player_event,2,568.0,rebound,offensive,player,False
+6654138,2nd Half,149,09:26:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, rebound offensive",58-54,player_event,2,566.0,rebound,offensive,player,False
+6654138,2nd Half,172,07:52:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, rebound defensive",63-60,player_event,2,472.0,rebound,defensive,player,False
+6654138,2nd Half,177,07:43:00,Memphis,Iowa St.,Memphis,Team,"Team, rebound defensive team;",63-60,player_event,2,463.0,rebound,defensive,team,False
+6654138,2nd Half,187,06:25:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",66-62,player_event,2,385.0,rebound,defensive,player,False
+6654138,2nd Half,189,06:00:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, rebound defensive",66-62,player_event,2,360.0,rebound,defensive,player,False
+6654138,2nd Half,199,05:56:00,Memphis,Iowa St.,Memphis,Josh Holloway,"Josh Holloway, rebound defensive",66-62,player_event,2,356.0,rebound,defensive,player,False
+6654138,2nd Half,209,04:45:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, rebound defensive",69-64,player_event,2,285.0,rebound,defensive,player,False
+6654138,2nd Half,211,04:24:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",69-64,player_event,2,264.0,rebound,defensive,player,False
+6654138,2nd Half,219,04:17:00,Memphis,Iowa St.,Memphis,Team,"Team, rebound offensivedeadball",69-64,player_event,2,257.0,rebound,offensive,team,True
+6654138,2nd Half,222,04:17:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, rebound offensive",69-64,player_event,2,257.0,rebound,offensive,player,False
+6654138,2nd Half,223,04:14:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, rebound defensive",69-64,player_event,2,254.0,rebound,defensive,player,False
+6654138,2nd Half,241,03:21:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound offensive",69-67,player_event,2,201.0,rebound,offensive,player,False
+6654138,2nd Half,243,03:17:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., rebound offensive",69-67,player_event,2,197.0,rebound,offensive,player,False
+6654138,2nd Half,254,02:51:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",71-69,player_event,2,171.0,rebound,defensive,player,False
+6654138,2nd Half,266,02:00:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, rebound defensive",73-71,player_event,2,120.0,rebound,defensive,player,False
+6654138,2nd Half,289,00:32:80,Memphis,Iowa St.,Memphis,Brandin Cummings,"Brandin Cummings, rebound defensive",78-74,player_event,2,32.8,rebound,defensive,player,False
+6654138,2nd Half,308,00:09:60,Memphis,Iowa St.,Memphis,Team,"Team, rebound offensivedeadball",80-76,player_event,2,9.6,rebound,offensive,team,True
+6654138,2nd Half,312,00:07:80,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound defensive",80-76,player_event,2,7.8,rebound,defensive,player,False
+6654138,2nd Half,316,00:00:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, rebound offensive",80-76,player_event,2,0.0,rebound,offensive,player,False

@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651712,1st Half,28,18:16,Adams St.,California,California,Jake Wilkins,"Jake Wilkins, turnover badpass",2-3,player_event,31,Jake Wilkins turnover (bad pass),1,1096.0,turnover,player,bad_pass
+6651712,1st Half,30,18:06,Adams St.,California,Adams St.,Ivan Dorn Jr,"Ivan Dorn Jr, turnover badpass",2-3,player_event,33,Ivan Dorn Jr turnover (bad pass),1,1086.0,turnover,player,bad_pass
+6651712,1st Half,70,14:15,Adams St.,California,Adams St.,Luke Schmeeckle,"Luke Schmeeckle, turnover badpass",12-20,player_event,70,Luke Schmeeckle turnover (bad pass),1,855.0,turnover,player,bad_pass
+6651712,1st Half,126,11:35,Adams St.,California,California,Semetri (TT) Carr,"Semetri (TT) Carr, turnover out of bounds",16-31,player_event,126,Semetri (TT) Carr turnover (out of bounds),1,695.0,turnover,player,other
+6651712,1st Half,184,07:24,Adams St.,California,Adams St.,Emilek Jallow,"Emilek Jallow, turnover out of bounds",23-43,player_event,189,Emilek Jallow turnover (out of bounds),1,444.0,turnover,player,other
+6651712,1st Half,213,05:28,Adams St.,California,Adams St.,Emilek Jallow,"Emilek Jallow, turnover offensive",26-49,player_event,219,Emilek Jallow turnover (offensive foul),1,328.0,turnover,player,offensive
+6651712,1st Half,226,05:07,Adams St.,California,Adams St.,Christian Cox,"Christian Cox, turnover traveling",26-50,player_event,230,Christian Cox turnover (traveling),1,307.0,turnover,player,travel
+6651712,1st Half,240,04:03,Adams St.,California,Adams St.,Ivan Dorn Jr,"Ivan Dorn Jr, turnover lostball",28-54,player_event,245,Ivan Dorn Jr turnover (lost ball),1,243.0,turnover,player,lost_ball
+6651712,1st Half,270,02:01,Adams St.,California,California,Sammie Yeanay,"Sammie Yeanay, turnover lostball",34-62,player_event,275,Sammie Yeanay turnover (lost ball),1,121.0,turnover,player,lost_ball
+6651712,1st Half,287,01:16,Adams St.,California,Adams St.,Mathew Starks,"Mathew Starks, turnover traveling",34-65,player_event,294,Mathew Starks turnover (traveling),1,76.0,turnover,player,travel
+6651712,1st Half,302,00:10,Adams St.,California,Adams St.,Grizzlies,"Grizzlies, turnover shot clock violation",37-66,player_event,309,Grizzlies turnover (shot clock violation),1,10.0,turnover,player,other
+6651712,2nd Half,25,19:13,Adams St.,California,Adams St.,Emilek Jallow,"Emilek Jallow, turnover badpass",37-68,player_event,24,Emilek Jallow turnover (bad pass),2,1153.0,turnover,player,bad_pass
+6651712,2nd Half,41,18:25,Adams St.,California,Adams St.,Emilek Jallow,"Emilek Jallow, turnover traveling",39-71,player_event,41,Emilek Jallow turnover (traveling),2,1105.0,turnover,player,travel
+6651712,2nd Half,77,14:26,Adams St.,California,Adams St.,Emilek Jallow,"Emilek Jallow, turnover badpass",47-77,player_event,83,Emilek Jallow turnover (bad pass),2,866.0,turnover,player,bad_pass
+6651712,2nd Half,79,14:07,Adams St.,California,California,Jake Wilkins,"Jake Wilkins, turnover out of bounds",47-77,player_event,85,Jake Wilkins turnover (out of bounds),2,847.0,turnover,player,other
+6651712,2nd Half,106,12:11,Adams St.,California,Adams St.,Jeremiah Williams,"Jeremiah Williams, turnover out of bounds",53-79,player_event,114,Jeremiah Williams turnover (out of bounds),2,731.0,turnover,player,other
+6651712,2nd Half,117,11:19,Adams St.,California,California,Sammie Yeanay,"Sammie Yeanay, turnover offensive",53-79,player_event,126,Sammie Yeanay turnover (offensive foul),2,679.0,turnover,player,offensive
+6651712,2nd Half,131,08:45,Adams St.,California,Adams St.,Ta'Veus Randle,"Ta'Veus Randle, turnover badpass",60-86,player_event,140,Ta'Veus Randle turnover (bad pass),2,525.0,turnover,player,bad_pass
+6651712,2nd Half,144,08:22,Adams St.,California,Adams St.,Ta'Veus Randle,"Ta'Veus Randle, turnover badpass",60-86,player_event,152,Ta'Veus Randle turnover (bad pass),2,502.0,turnover,player,bad_pass
+6651712,2nd Half,157,07:32,Adams St.,California,Adams St.,Rondell Lewis lll,"Rondell Lewis lll, turnover lostball",62-91,player_event,165,Rondell Lewis lll turnover (lost ball),2,452.0,turnover,player,lost_ball
+6651712,2nd Half,162,07:02,Adams St.,California,California,Jake Wilkins,"Jake Wilkins, turnover lostball",64-93,player_event,170,Jake Wilkins turnover (lost ball),2,422.0,turnover,player,lost_ball
+6651712,2nd Half,174,06:45,Adams St.,California,Adams St.,Ta'Veus Randle,"Ta'Veus Randle, turnover badpass",64-96,player_event,182,Ta'Veus Randle turnover (bad pass),2,405.0,turnover,player,bad_pass
+6651712,2nd Half,244,02:35,Adams St.,California,California,Amier Ali,"Amier Ali, turnover traveling",79-111,player_event,252,Amier Ali turnover (traveling),2,155.0,turnover,player,travel
+6651712,2nd Half,252,01:23,Adams St.,California,California,Amier Ali,"Amier Ali, turnover badpass",81-113,player_event,261,Amier Ali turnover (bad pass),2,83.0,turnover,player,bad_pass

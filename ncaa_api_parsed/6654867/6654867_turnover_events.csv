@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654867,1st Half,26,16:43,Coast Guard,Sacred Heart,Sacred Heart,Jaylen Robinson,"Jaylen Robinson, turnover offensive",2-9,player_event,30,Jaylen Robinson turnover (offensive foul),1,1003.0,turnover,player,offensive
+6654867,1st Half,48,15:31,Coast Guard,Sacred Heart,Coast Guard,Aiden Dabbondanza,"Aiden Dabbondanza, turnover traveling",2-11,player_event,52,Aiden Dabbondanza turnover (traveling),1,931.0,turnover,player,travel
+6654867,1st Half,81,13:30,Coast Guard,Sacred Heart,Coast Guard,Carter Bears,"Carter Bears, turnover badpass",5-17,player_event,87,Carter Bears turnover (bad pass),1,810.0,turnover,player,bad_pass
+6654867,1st Half,89,12:31,Coast Guard,Sacred Heart,Coast Guard,Tyler Henderson,"Tyler Henderson, turnover lostball",5-22,player_event,96,Tyler Henderson turnover (lost ball),1,751.0,turnover,player,lost_ball
+6654867,1st Half,92,12:14,Coast Guard,Sacred Heart,Coast Guard,Cormac Love,"Cormac Love, turnover offensive",5-24,player_event,99,Cormac Love turnover (offensive foul),1,734.0,turnover,player,offensive
+6654867,1st Half,110,10:32,Coast Guard,Sacred Heart,Coast Guard,Jordan Frazer,"Jordan Frazer, turnover traveling",7-28,player_event,119,Jordan Frazer turnover (traveling),1,632.0,turnover,player,travel
+6654867,1st Half,150,07:56,Coast Guard,Sacred Heart,Sacred Heart,Jo Van Buggenhout,"Jo Van Buggenhout, turnover badpass",7-37,player_event,165,Jo Van Buggenhout turnover (bad pass),1,476.0,turnover,player,bad_pass
+6654867,1st Half,166,07:07,Coast Guard,Sacred Heart,Sacred Heart,Jaylen Robinson,"Jaylen Robinson, turnover lostball",9-39,player_event,182,Jaylen Robinson turnover (lost ball),1,427.0,turnover,player,lost_ball
+6654867,1st Half,172,06:29,Coast Guard,Sacred Heart,Coast Guard,Jordan Frazer,"Jordan Frazer, turnover traveling",9-42,player_event,188,Jordan Frazer turnover (traveling),1,389.0,turnover,player,travel
+6654867,1st Half,207,03:53,Coast Guard,Sacred Heart,Sacred Heart,Jaden Slaughter,"Jaden Slaughter, turnover offensive",11-49,player_event,228,Jaden Slaughter turnover (offensive foul),1,233.0,turnover,player,offensive
+6654867,1st Half,219,02:46,Coast Guard,Sacred Heart,Coast Guard,Tyler Henderson,"Tyler Henderson, turnover badpass",14-51,player_event,242,Tyler Henderson turnover (bad pass),1,166.0,turnover,player,bad_pass
+6654867,1st Half,220,02:46,Coast Guard,Sacred Heart,Sacred Heart,DJ Brown,"DJ Brown, turnover offensive",14-51,player_event,243,DJ Brown turnover (offensive foul),1,166.0,turnover,player,offensive
+6654867,1st Half,221,02:36,Coast Guard,Sacred Heart,Coast Guard,Aydin Wynn,"Aydin Wynn, turnover lostball",14-51,player_event,244,Aydin Wynn turnover (lost ball),1,156.0,turnover,player,lost_ball
+6654867,1st Half,226,02:23,Coast Guard,Sacred Heart,Coast Guard,Aiden Dabbondanza,"Aiden Dabbondanza, turnover badpass",14-54,player_event,249,Aiden Dabbondanza turnover (bad pass),1,143.0,turnover,player,bad_pass
+6654867,1st Half,249,01:28,Coast Guard,Sacred Heart,Sacred Heart,Samson Reilly,"Samson Reilly, turnover traveling",15-56,player_event,272,Samson Reilly turnover (traveling),1,88.0,turnover,player,travel
+6654867,1st Half,260,00:18,Coast Guard,Sacred Heart,Sacred Heart,Jaden Slaughter,"Jaden Slaughter, turnover lostball",15-58,player_event,282,Jaden Slaughter turnover (lost ball),1,18.0,turnover,player,lost_ball
+6654867,2nd Half,11,19:50,Coast Guard,Sacred Heart,Coast Guard,Team,"Team, turnover offensive",15-58,player_event,11,Team turnover (offensive foul),2,1190.0,turnover,team,offensive
+6654867,2nd Half,83,13:37,Coast Guard,Sacred Heart,Sacred Heart,Abdou Yadd,"Abdou Yadd, turnover offensive",21-80,player_event,95,Abdou Yadd turnover (offensive foul),2,817.0,turnover,player,offensive
+6654867,2nd Half,91,12:51,Coast Guard,Sacred Heart,Sacred Heart,DJ Brown,"DJ Brown, turnover lostball",23-80,player_event,102,DJ Brown turnover (lost ball),2,771.0,turnover,player,lost_ball
+6654867,2nd Half,117,09:58,Coast Guard,Sacred Heart,Coast Guard,Carter Bears,"Carter Bears, turnover lostball",25-92,player_event,132,Carter Bears turnover (lost ball),2,598.0,turnover,player,lost_ball
+6654867,2nd Half,137,09:14,Coast Guard,Sacred Heart,Sacred Heart,DJ Brown,"DJ Brown, turnover lostball",28-92,player_event,154,DJ Brown turnover (lost ball),2,554.0,turnover,player,lost_ball
+6654867,2nd Half,182,06:03,Coast Guard,Sacred Heart,Sacred Heart,Pioneers,"Pioneers, turnover shot clock violation",38-97,player_event,200,Pioneers turnover (shot clock violation),2,363.0,turnover,player,other
+6654867,2nd Half,203,04:58,Coast Guard,Sacred Heart,Sacred Heart,Malik Sheppard,"Malik Sheppard, turnover out of bounds",38-97,player_event,223,Malik Sheppard turnover (out of bounds),2,298.0,turnover,player,other
+6654867,2nd Half,204,04:52,Coast Guard,Sacred Heart,Coast Guard,Jordan Frazer,"Jordan Frazer, turnover lostball",38-97,player_event,224,Jordan Frazer turnover (lost ball),2,292.0,turnover,player,lost_ball
+6654867,2nd Half,226,03:31,Coast Guard,Sacred Heart,Coast Guard,Cormac Love,"Cormac Love, turnover badpass",38-101,player_event,246,Cormac Love turnover (bad pass),2,211.0,turnover,player,bad_pass
+6654867,2nd Half,229,03:02,Coast Guard,Sacred Heart,Coast Guard,Tyler Henderson,"Tyler Henderson, turnover badpass",38-103,player_event,249,Tyler Henderson turnover (bad pass),2,182.0,turnover,player,bad_pass
+6654867,2nd Half,240,02:06,Coast Guard,Sacred Heart,Coast Guard,Carter Bears,"Carter Bears, turnover lostball",38-105,player_event,264,Carter Bears turnover (lost ball),2,126.0,turnover,player,lost_ball
+6654867,2nd Half,253,00:27,Coast Guard,Sacred Heart,Coast Guard,Aydin Wynn,"Aydin Wynn, turnover badpass",41-109,player_event,280,Aydin Wynn turnover (bad pass),2,27.0,turnover,player,bad_pass

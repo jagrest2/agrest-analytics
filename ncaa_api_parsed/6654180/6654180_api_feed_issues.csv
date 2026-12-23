@@ -1,0 +1,84 @@
+period,source_row,clock,team,issue,detail,api_text
+1st Half,10,18:00,Central Penn,duplicate_missed_field_goal,,Nicholas Glatfeltermisses three point jump shot
+1st Half,14,17:23,Central Penn,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Gabriel Kearney misses two point jump shot
+1st Half,16,17:23,Central Penn,invalid_or_out_of_order_clock,,Gabriel Kearneymisses two point jump shot
+1st Half,18,17:14,Navy,duplicate_missed_field_goal,,Jordan Pennickmisses three point jump shot
+1st Half,26,16:35,Central Penn,invalid_or_out_of_order_clock,,Rashad Holland-Allimisses three point jump shot
+1st Half,28,16:26,Navy,duplicate_missed_field_goal,,Jinwoo Kimmisses three point jump shot
+1st Half,32,16:06,Central Penn,invalid_or_out_of_order_clock,,Gabriel Kearneymisses two point jump shot
+1st Half,47,14:50,Central Penn,invalid_or_out_of_order_clock,,Michael Baturinmisses three point jump shot
+1st Half,52,14:32,Central Penn,invalid_or_out_of_order_clock,,Gabriel Kearneymisses three point jump shot
+1st Half,54,14:23,Navy,duplicate_missed_field_goal,,Luke Mayberrymisses three point jump shot
+1st Half,57,14:18,Navy,duplicate_missed_field_goal,,Sean Griffinmisses two point jump shot
+1st Half,61,14:12,Navy,duplicate_missed_field_goal,,Jordan Pennickmisses three point jump shot
+1st Half,69,13:22,Navy,duplicate_missed_field_goal,,Sean Griffinmisses two point jump shot
+1st Half,72,13:08,Navy,duplicate_missed_field_goal,,Cam Colemisses three point jump shot
+1st Half,82,12:19,Navy,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Navy-Jordan Pennick
+1st Half,101,11:02,Navy,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",DiGreg Stevenson turnover (bad pass) (Cam Cole steals)
+1st Half,105,10:36,Central Penn,duplicate_missed_field_goal,,Michael Baturin misses two point layup
+1st Half,108,10:29,Central Penn,duplicate_missed_field_goal,,Rashad Holland-Allimisses two point jump shot
+1st Half,115,10:00,Navy,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Navy-David Burnett
+1st Half,117,10:00,Central Penn,score_change_differs_from_play,"score change (0, -1); play points (0, 0)",Subbing out for Central Penn-Nicholas Glatfelter
+1st Half,119,09:32,Central Penn,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Gabriel Kearney turnover (traveling)
+1st Half,121,08:53,Central Penn,score_change_differs_from_play,"score change (2, 2); play points (2, 0)",Michael Baturin makes two point layup
+1st Half,131,07:55,Navy,duplicate_missed_field_goal,,Akim Iscandarimisses three point jump shot
+1st Half,137,07:51,Navy,invalid_or_out_of_order_clock,,Drew Timmonsmisses two point jump shot
+1st Half,138,07:49,Navy,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Cooper Jackson defensive rebound
+1st Half,141,07:31,Central Penn,invalid_or_out_of_order_clock,,Kellen Jonesmisses three point jump shot
+1st Half,143,07:25,Navy,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Navy-Akim Iscandari
+1st Half,147,06:55,Central Penn,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Kellen Jones misses two point jump shot
+1st Half,149,06:55,Central Penn,invalid_or_out_of_order_clock,,Kellen Jonesmisses two point jump shot
+1st Half,151,06:46,Navy,duplicate_missed_field_goal,,Jordan Pennickmisses three point jump shot
+1st Half,154,06:41,Navy,duplicate_missed_field_goal,,Drew Timmons misses two point layup
+1st Half,162,06:01,Navy,score_change_differs_from_play,"score change (1, 3); play points (0, 3)",Cam Cole makes three point jump shot
+1st Half,166,05:44,Central Penn,invalid_or_out_of_order_clock,,Kellen Jonesmisses three point jump shot
+1st Half,171,05:15,Central Penn,invalid_or_out_of_order_clock,,Nicholas Williamsmisses three point jump shot
+1st Half,173,05:02,Navy,duplicate_missed_field_goal,,Cam Colemisses three point jump shot
+1st Half,189,04:15,Navy,duplicate_missed_field_goal,,Jordan Pennick misses two point layup
+1st Half,192,04:12,Navy,duplicate_missed_field_goal,,Justin Nordinmisses three point jump shot
+1st Half,195,04:06,Navy,duplicate_missed_field_goal,,Luke Mayberrymisses three point jump shot
+1st Half,199,03:19,Central Penn,unmapped_event,,turnover (shot clock violation)
+1st Half,213,02:17,Navy,score_change_differs_from_play,"score change (1, 2); play points (0, 2)",Jerry Ashley Jr. makes two point jump shot
+1st Half,216,02:08,Central Penn,invalid_or_out_of_order_clock,,Darwin Cruzmisses two point jump shot
+1st Half,218,01:48,Navy,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Michael Baturin turnover (lost ball) (Jordan Pennick steals)
+1st Half,225,01:24,Central Penn,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Luke Mayberry personal foul (Brandon Estep draws the foul)
+1st Half,228,01:11,Central Penn,invalid_or_out_of_order_clock,,Benjamin Spanglermisses three point jump shot
+1st Half,238,00:01,Central Penn,duplicate_missed_field_goal,,Gabriel Kearney misses three point jump shot
+2nd Half,20,19:45,Navy,duplicate_missed_field_goal,,David Burnett misses two point layup
+2nd Half,27,19:00,Navy,duplicate_missed_field_goal,,Cooper Jacksonmisses two point hook shot
+2nd Half,29,18:27,Central Penn,unmapped_event,,turnover (shot clock violation)
+2nd Half,31,18:11,Navy,duplicate_missed_field_goal,,Luke Mayberrymisses three point jump shot
+2nd Half,34,18:03,Navy,duplicate_missed_field_goal,,David Burnettmisses three point jump shot
+2nd Half,39,17:22,Navy,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Jinwoo Kim misses three point jump shot
+2nd Half,40,17:22,Navy,duplicate_missed_field_goal,,Jinwoo Kimmisses three point jump shot
+2nd Half,47,16:55,Navy,duplicate_missed_field_goal,,Jordan Pennickmisses three point jump shot
+2nd Half,59,15:36,Central Penn,invalid_or_out_of_order_clock,,Rashad Holland-Allimisses three point jump shot
+2nd Half,77,15:01,Navy,duplicate_missed_field_goal,,Jinwoo Kimmisses three point jump shot
+2nd Half,87,14:09,Central Penn,invalid_or_out_of_order_clock,,Gabriel Kearneymisses two point jump shot
+2nd Half,97,12:45,Central Penn,invalid_or_out_of_order_clock,,Gabriel Kearneymisses two point jump shot
+2nd Half,99,12:38,Central Penn,duplicate_missed_field_goal,,Rashad Holland-Allimisses three point jump shot
+2nd Half,103,12:33,Central Penn,invalid_or_out_of_order_clock,,Michael Baturinmisses two point jump shot
+2nd Half,112,11:45,Central Penn,invalid_or_out_of_order_clock,,Rashad Holland-Allimisses two point jump shot
+2nd Half,123,11:02,Central Penn,score_change_differs_from_play,"score change (3, 2); play points (3, 0)",Nicholas Williams makes three point jump shot
+2nd Half,129,10:05,Navy,duplicate_missed_field_goal,,Justin Nordinmisses three point jump shot
+2nd Half,133,09:43,Central Penn,invalid_or_out_of_order_clock,,Michael Baturinmisses two point jump shot
+2nd Half,135,09:36,Navy,duplicate_missed_field_goal,,Drew Timmonsmisses three point jump shot
+2nd Half,141,09:10,Central Penn,invalid_or_out_of_order_clock,,Brandon Estepmisses two point jump shot
+2nd Half,143,08:53,Navy,duplicate_missed_field_goal,,Sean Griffinmisses three point jump shot
+2nd Half,152,08:48,Navy,duplicate_missed_field_goal,,Charles Cranemisses two point jump shot
+2nd Half,158,08:11,Navy,duplicate_missed_field_goal,,Drew Timmonsmisses three point jump shot
+2nd Half,164,07:51,Navy,duplicate_missed_field_goal,,Wayne Fletcher IImisses three point jump shot
+2nd Half,168,07:29,Central Penn,invalid_or_out_of_order_clock,,Nicholas Glatfeltermisses three point jump shot
+2nd Half,173,07:04,Central Penn,invalid_or_out_of_order_clock,,Kellen Jonesmisses three point jump shot
+2nd Half,175,06:55,Navy,duplicate_missed_field_goal,,Julian Gabbidonmisses three point jump shot
+2nd Half,189,06:36,Central Penn,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Subbing out for Central Penn-Nicholas Williams
+2nd Half,195,05:36,Central Penn,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Kellen Jones misses two point jump shot
+2nd Half,197,05:36,Central Penn,invalid_or_out_of_order_clock,,Kellen Jonesmisses two point jump shot
+2nd Half,201,05:18,Navy,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Navy-Julian Gabbidon
+2nd Half,203,05:03,Navy,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Kellen Jones turnover (bad pass) (Justin Nordin steals)
+2nd Half,215,04:13,Navy,duplicate_missed_field_goal,,Sam Pitrofmisses two point jump shot
+2nd Half,218,04:06,Navy,duplicate_missed_field_goal,,Sean Griffinmisses three point jump shot
+2nd Half,244,02:39,Central Penn,duplicate_missed_field_goal,,Darwin Cruzmisses two point jump shot
+2nd Half,251,01:42,Navy,duplicate_missed_field_goal,,Wayne Fletcher IImisses three point jump shot
+2nd Half,255,01:27,Central Penn,invalid_or_out_of_order_clock,,Nicholas Williamsmisses three point jump shot
+2nd Half,262,01:03,Central Penn,invalid_or_out_of_order_clock,,Nicholas Glatfeltermisses three point jump shot

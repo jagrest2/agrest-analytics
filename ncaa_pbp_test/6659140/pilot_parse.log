@@ -1,0 +1,37 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6659140\6659140_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+        team  points  est_possessions  off_eff  def_eff
+San Jose St.      95             74.5    127.6     99.8
+        UTSA      74             74.2     99.8    127.6
+
+TEAM MINUTES VALIDATION
+        team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+San Jose St.        12000.0        9             12000            0.0          200.0       PASS
+        UTSA        12000.0       12             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 12:13:00 (40-67)
+Sustained analytically final: 2nd Half 05:23:00 (62-77)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 12:13:00 (40-67) — Oliver Kullamäe, 3pt jumpshot fromturnover;fastbreak;  made
+Left analytically final: 2nd Half 12:01:00 (43-67) — Isaiah Coleman, 3pt jumpshot   made
+Entered analytically final: 2nd Half 05:23:00 (62-77) — Joey Chammaa, freethrow 1of2   made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+        team  points est_possessions  off_eff  def_eff
+San Jose St.      77          64.125    120.1     93.2
+        UTSA      59          63.275     93.2    120.1
+Game ID: 6659140
+Total records: 545
+Periods found: 2

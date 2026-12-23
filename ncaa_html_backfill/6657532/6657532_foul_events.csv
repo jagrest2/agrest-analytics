@@ -1,0 +1,75 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6657532,1st Half,40,16:15:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, foul personal shooting;1freethrow;",6-10,player_event,1,975.0,foul_committed,shooting
+6657532,1st Half,41,16:15:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, foulon",6-10,player_event,1,975.0,foul_drawn,
+6657532,1st Half,48,15:35:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, foul personal",7-12,player_event,1,935.0,foul_committed,personal
+6657532,1st Half,49,15:35:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, foulon",7-12,player_event,1,935.0,foul_drawn,
+6657532,1st Half,53,15:16:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foul personal looseball;",7-12,player_event,1,916.0,foul_committed,personal
+6657532,1st Half,54,15:16:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, foulon",7-12,player_event,1,916.0,foul_drawn,
+6657532,1st Half,68,14:06:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, foul personal",7-15,player_event,1,846.0,foul_committed,personal
+6657532,1st Half,70,14:06:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, foulon",7-15,player_event,1,846.0,foul_drawn,
+6657532,1st Half,86,12:55:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Devon Carter,"Devon Carter, foul personal shooting;1freethrow;",9-19,player_event,1,775.0,foul_committed,shooting
+6657532,1st Half,89,12:55:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, foulon",9-19,player_event,1,775.0,foul_drawn,
+6657532,1st Half,104,12:19:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Amir Reushell-Sanders,"Amir Reushell-Sanders, foulon",9-19,player_event,1,739.0,foul_drawn,
+6657532,1st Half,105,12:19:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, foul personal shooting;2freethrow;",9-19,player_event,1,739.0,foul_committed,shooting
+6657532,1st Half,120,10:44:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, foul personal",12-23,player_event,1,644.0,foul_committed,personal
+6657532,1st Half,121,10:44:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, foulon",12-23,player_event,1,644.0,foul_drawn,
+6657532,1st Half,149,09:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, foulon",12-23,player_event,1,580.0,foul_drawn,
+6657532,1st Half,152,09:40:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Isaiah Gilliam,"Isaiah Gilliam, foul personal shooting;2freethrow;",12-23,player_event,1,580.0,foul_committed,shooting
+6657532,1st Half,158,09:20:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Isaiah Gilliam,"Isaiah Gilliam, foul personal shooting;2freethrow;",12-24,player_event,1,560.0,foul_committed,shooting
+6657532,1st Half,161,09:20:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, foulon",12-24,player_event,1,560.0,foul_drawn,
+6657532,1st Half,170,08:56:00,St. Joseph's (L.I.),Hofstra,Hofstra,Xavier Blake,"Xavier Blake, foul personal",12-24,player_event,1,536.0,foul_committed,personal
+6657532,1st Half,171,08:56:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Dylan Craig,"Dylan Craig, foulon",12-24,player_event,1,536.0,foul_drawn,
+6657532,1st Half,179,08:21:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, foulon",12-24,player_event,1,501.0,foul_drawn,
+6657532,1st Half,181,08:21:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, foul offensive",12-24,player_event,1,501.0,foul_committed,offensive
+6657532,1st Half,185,08:07:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, foulon",12-24,player_event,1,487.0,foul_drawn,
+6657532,1st Half,186,08:07:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, foul personal shooting;2freethrow;",12-24,player_event,1,487.0,foul_committed,shooting
+6657532,1st Half,191,07:56:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, foulon",12-24,player_event,1,476.0,foul_drawn,
+6657532,1st Half,193,07:56:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, foul offensive",12-24,player_event,1,476.0,foul_committed,offensive
+6657532,1st Half,206,07:06:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),TayShaun Hawkins,"TayShaun Hawkins, foul personal shooting;2freethrow;",12-24,player_event,1,426.0,foul_committed,shooting
+6657532,1st Half,207,07:06:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, foulon",12-24,player_event,1,426.0,foul_drawn,
+6657532,1st Half,226,05:27:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, foulon",12-27,player_event,1,327.0,foul_drawn,
+6657532,1st Half,227,05:27:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, foul personal shooting;2freethrow;",12-27,player_event,1,327.0,foul_committed,shooting
+6657532,1st Half,232,05:12:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, foul offensive",14-27,player_event,1,312.0,foul_committed,offensive
+6657532,1st Half,234,05:12:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Amir Reushell-Sanders,"Amir Reushell-Sanders, foulon",14-27,player_event,1,312.0,foul_drawn,
+6657532,1st Half,242,04:14:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, foul personal oneandone;",14-29,player_event,1,254.0,foul_committed,personal
+6657532,1st Half,243,04:14:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, foulon",14-29,player_event,1,254.0,foul_drawn,
+6657532,1st Half,255,02:50:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, foul personal looseball;2freethrow;",17-31,player_event,1,170.0,foul_committed,personal
+6657532,1st Half,257,02:50:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, foulon",17-31,player_event,1,170.0,foul_drawn,
+6657532,1st Half,267,02:04:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, foulon",18-33,player_event,1,124.0,foul_drawn,
+6657532,1st Half,268,02:04:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, foul personal oneandone;",18-33,player_event,1,124.0,foul_committed,personal
+6657532,1st Half,273,01:37:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, foul personal shooting;2freethrow;",18-35,player_event,1,97.0,foul_committed,shooting
+6657532,1st Half,275,01:37:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, foulon",18-35,player_event,1,97.0,foul_drawn,
+6657532,2nd Half,19,19:09:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, foul personal shooting;1freethrow;",25-42,player_event,2,1149.0,foul_committed,shooting
+6657532,2nd Half,20,19:09:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, foulon",25-42,player_event,2,1149.0,foul_drawn,
+6657532,2nd Half,35,17:49:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, foul personal shooting;2freethrow;",26-46,player_event,2,1069.0,foul_committed,shooting
+6657532,2nd Half,36,17:49:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, foulon",26-46,player_event,2,1069.0,foul_drawn,
+6657532,2nd Half,38,17:43:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, foul personal",26-48,player_event,2,1063.0,foul_committed,personal
+6657532,2nd Half,39,17:43:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, foulon",26-48,player_event,2,1063.0,foul_drawn,
+6657532,2nd Half,40,17:33:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, foul personal shooting;2freethrow;",26-48,player_event,2,1053.0,foul_committed,shooting
+6657532,2nd Half,43,17:33:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, foulon",26-48,player_event,2,1053.0,foul_drawn,
+6657532,2nd Half,64,14:19:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, foul personal shooting;2freethrow;",35-57,player_event,2,859.0,foul_committed,shooting
+6657532,2nd Half,65,14:19:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, foulon",35-57,player_event,2,859.0,foul_drawn,
+6657532,2nd Half,84,13:41:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, foul personal shooting;1freethrow;",35-61,player_event,2,821.0,foul_committed,shooting
+6657532,2nd Half,85,13:41:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, foulon",35-61,player_event,2,821.0,foul_drawn,
+6657532,2nd Half,90,13:17:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, foulon",35-63,player_event,2,797.0,foul_drawn,
+6657532,2nd Half,91,13:17:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, foul personal",35-63,player_event,2,797.0,foul_committed,personal
+6657532,2nd Half,102,12:25:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, foul personal shooting;2freethrow;",38-65,player_event,2,745.0,foul_committed,shooting
+6657532,2nd Half,107,12:25:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foulon",38-65,player_event,2,745.0,foul_drawn,
+6657532,2nd Half,122,11:15:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, foul personal",38-70,player_event,2,675.0,foul_committed,personal
+6657532,2nd Half,124,11:15:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, foulon",38-70,player_event,2,675.0,foul_drawn,
+6657532,2nd Half,133,10:55:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, foul personal shooting;2freethrow;",38-70,player_event,2,655.0,foul_committed,shooting
+6657532,2nd Half,134,10:55:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foulon",38-70,player_event,2,655.0,foul_drawn,
+6657532,2nd Half,137,10:38:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foul personal shooting;2freethrow;",38-72,player_event,2,638.0,foul_committed,shooting
+6657532,2nd Half,139,10:38:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, foulon",38-72,player_event,2,638.0,foul_drawn,
+6657532,2nd Half,144,10:25:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foulon",39-72,player_event,2,625.0,foul_drawn,
+6657532,2nd Half,145,10:25:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Devon Carter,"Devon Carter, foul personal looseball;oneandone;",39-72,player_event,2,625.0,foul_committed,personal
+6657532,2nd Half,152,10:12:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Devon Carter,"Devon Carter, foulon",39-74,player_event,2,612.0,foul_drawn,
+6657532,2nd Half,154,10:12:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foul personal shooting;2freethrow;",39-74,player_event,2,612.0,foul_committed,shooting
+6657532,2nd Half,158,09:20:00,St. Joseph's (L.I.),Hofstra,Hofstra,Elijah Gelin,"Elijah Gelin, foulon",41-76,player_event,2,560.0,foul_drawn,
+6657532,2nd Half,161,09:20:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, foul personal shooting;2freethrow;",41-76,player_event,2,560.0,foul_committed,shooting
+6657532,2nd Half,176,08:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foul personal oneandone;",41-78,player_event,2,520.0,foul_committed,personal
+6657532,2nd Half,178,08:40:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, foulon",41-78,player_event,2,520.0,foul_drawn,
+6657532,2nd Half,186,08:28:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, foul personal oneandone;",43-78,player_event,2,508.0,foul_committed,personal
+6657532,2nd Half,187,08:28:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, foulon",43-78,player_event,2,508.0,foul_drawn,
+6657532,2nd Half,197,07:55:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, foul personal shooting;1freethrow;",43-80,player_event,2,475.0,foul_committed,shooting
+6657532,2nd Half,198,07:55:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, foulon",43-80,player_event,2,475.0,foul_drawn,

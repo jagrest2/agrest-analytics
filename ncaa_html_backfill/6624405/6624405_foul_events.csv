@@ -1,0 +1,93 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6624405,1st Half,10,18:51:00,Northern Ky.,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foul personal shooting;2freethrow;",2-3,player_event,1,1131.0,foul_committed,shooting
+6624405,1st Half,11,18:51:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",2-3,player_event,1,1131.0,foul_drawn,
+6624405,1st Half,43,16:18:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, foulon",9-5,player_event,1,978.0,foul_drawn,
+6624405,1st Half,44,16:18:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, foul personal shooting;2freethrow;",9-5,player_event,1,978.0,foul_committed,shooting
+6624405,1st Half,56,15:21:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, foulon",9-5,player_event,1,921.0,foul_drawn,
+6624405,1st Half,57,15:21:00,Northern Ky.,UTEP,Northern Ky.,Donovan Rakotonanahary,"Donovan Rakotonanahary, foul personal",9-5,player_event,1,921.0,foul_committed,personal
+6624405,1st Half,69,15:03:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, foulon",9-7,player_event,1,903.0,foul_drawn,
+6624405,1st Half,70,15:03:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, foul personal shooting;2freethrow;",9-7,player_event,1,903.0,foul_committed,shooting
+6624405,1st Half,86,13:19:00,Northern Ky.,UTEP,UTEP,Reese Miller,"Reese Miller, foulon",13-9,player_event,1,799.0,foul_drawn,
+6624405,1st Half,87,13:19:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, foul personal shooting;2freethrow;",13-9,player_event,1,799.0,foul_committed,shooting
+6624405,1st Half,90,12:54:00,Northern Ky.,UTEP,Northern Ky.,Gabrielius Jokubauskas,"Gabrielius Jokubauskas, foul personal",15-11,player_event,1,774.0,foul_committed,personal
+6624405,1st Half,91,12:54:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foulon",15-11,player_event,1,774.0,foul_drawn,
+6624405,1st Half,119,11:13:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, foulon",17-16,player_event,1,673.0,foul_drawn,
+6624405,1st Half,120,11:13:00,Northern Ky.,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul personal shooting;2freethrow;",17-16,player_event,1,673.0,foul_committed,shooting
+6624405,1st Half,152,07:31:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",25-24,player_event,1,451.0,foul_drawn,
+6624405,1st Half,153,07:31:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, foul personal",25-24,player_event,1,451.0,foul_committed,personal
+6624405,1st Half,177,06:09:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, foulon",30-29,player_event,1,369.0,foul_drawn,
+6624405,1st Half,178,06:09:00,Northern Ky.,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foul personal",30-29,player_event,1,369.0,foul_committed,personal
+6624405,1st Half,183,05:34:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, foulon",30-31,player_event,1,334.0,foul_drawn,
+6624405,1st Half,184,05:34:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foul personal",30-31,player_event,1,334.0,foul_committed,personal
+6624405,1st Half,201,04:20:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foul personal",32-33,player_event,1,260.0,foul_committed,personal
+6624405,1st Half,202,04:20:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",32-33,player_event,1,260.0,foul_drawn,
+6624405,1st Half,220,02:38:00,Northern Ky.,UTEP,Northern Ky.,Donovan Rakotonanahary,"Donovan Rakotonanahary, foul personal",34-35,player_event,1,158.0,foul_committed,personal
+6624405,1st Half,224,02:38:00,Northern Ky.,UTEP,UTEP,Leif Moeller,"Leif Moeller, foulon",34-35,player_event,1,158.0,foul_drawn,
+6624405,1st Half,232,02:27:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",34-35,player_event,1,147.0,foul_drawn,
+6624405,1st Half,236,02:27:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, foul offensive",34-35,player_event,1,147.0,foul_committed,offensive
+6624405,1st Half,246,01:02:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, foul personal shooting;1freethrow;",36-37,player_event,1,62.0,foul_committed,shooting
+6624405,1st Half,248,01:02:00,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, foulon",36-37,player_event,1,62.0,foul_drawn,
+6624405,1st Half,252,01:01:00,Northern Ky.,UTEP,UTEP,Isaiah Ward,"Isaiah Ward, foul personal oneandone;",36-37,player_event,1,61.0,foul_committed,personal
+6624405,1st Half,258,01:01:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, foulon",36-37,player_event,1,61.0,foul_drawn,
+6624405,1st Half,259,00:59:60,Northern Ky.,UTEP,Northern Ky.,Donovan Rakotonanahary,"Donovan Rakotonanahary, foul personal oneandone;",38-37,player_event,1,59.6,foul_committed,personal
+6624405,1st Half,260,00:59:60,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, foulon",38-37,player_event,1,59.6,foul_drawn,
+6624405,1st Half,269,00:42:70,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foul personal oneandone;",38-37,player_event,1,42.7,foul_committed,personal
+6624405,1st Half,270,00:42:70,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, foulon",38-37,player_event,1,42.7,foul_drawn,
+6624405,1st Half,272,00:26:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, foul personal oneandone;",40-37,player_event,1,26.0,foul_committed,personal
+6624405,1st Half,273,00:26:00,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, foulon",40-37,player_event,1,26.0,foul_drawn,
+6624405,2nd Half,16,19:25:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, foul personal shooting;1freethrow;",42-40,player_event,2,1165.0,foul_committed,shooting
+6624405,2nd Half,17,19:25:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",42-40,player_event,2,1165.0,foul_drawn,
+6624405,2nd Half,19,19:00:00,Northern Ky.,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foul personal shooting;2freethrow;",42-41,player_event,2,1140.0,foul_committed,shooting
+6624405,2nd Half,20,19:00:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",42-41,player_event,2,1140.0,foul_drawn,
+6624405,2nd Half,30,17:24:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, foul personal shooting;1freethrow;",46-43,player_event,2,1044.0,foul_committed,shooting
+6624405,2nd Half,32,17:24:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foulon",46-43,player_event,2,1044.0,foul_drawn,
+6624405,2nd Half,40,16:28:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, foul personal",48-45,player_event,2,988.0,foul_committed,personal
+6624405,2nd Half,41,16:28:00,Northern Ky.,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foulon",48-45,player_event,2,988.0,foul_drawn,
+6624405,2nd Half,43,16:20:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",48-45,player_event,2,980.0,foul_drawn,
+6624405,2nd Half,46,16:20:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, foul personal",48-45,player_event,2,980.0,foul_committed,personal
+6624405,2nd Half,51,16:10:00,Northern Ky.,UTEP,Northern Ky.,Gabrielius Jokubauskas,"Gabrielius Jokubauskas, foul personal",48-45,player_event,2,970.0,foul_committed,personal
+6624405,2nd Half,52,16:10:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",48-45,player_event,2,970.0,foul_drawn,
+6624405,2nd Half,56,16:05:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foul personal",48-45,player_event,2,965.0,foul_committed,personal
+6624405,2nd Half,57,16:05:00,Northern Ky.,UTEP,Northern Ky.,Donovan Rakotonanahary,"Donovan Rakotonanahary, foulon",48-45,player_event,2,965.0,foul_drawn,
+6624405,2nd Half,70,14:40:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foulon",53-47,player_event,2,880.0,foul_drawn,
+6624405,2nd Half,73,14:40:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foul personal shooting;2freethrow;",53-47,player_event,2,880.0,foul_committed,shooting
+6624405,2nd Half,77,14:32:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, foulon",53-48,player_event,2,872.0,foul_drawn,
+6624405,2nd Half,79,14:32:00,Northern Ky.,UTEP,UTEP,Leif Moeller,"Leif Moeller, foul personal shooting;2freethrow;",53-48,player_event,2,872.0,foul_committed,shooting
+6624405,2nd Half,84,14:07:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, foul personal",55-48,player_event,2,847.0,foul_committed,personal
+6624405,2nd Half,85,14:07:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",55-48,player_event,2,847.0,foul_drawn,
+6624405,2nd Half,96,13:16:00,Northern Ky.,UTEP,Northern Ky.,Gabrielius Jokubauskas,"Gabrielius Jokubauskas, foul personal oneandone;",57-48,player_event,2,796.0,foul_committed,personal
+6624405,2nd Half,97,13:16:00,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, foulon",57-48,player_event,2,796.0,foul_drawn,
+6624405,2nd Half,105,12:56:00,Northern Ky.,UTEP,UTEP,Isaiah Ward,"Isaiah Ward, foul personal shooting;2freethrow;",57-49,player_event,2,776.0,foul_committed,shooting
+6624405,2nd Half,106,12:56:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, foulon",57-49,player_event,2,776.0,foul_drawn,
+6624405,2nd Half,113,12:25:00,Northern Ky.,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul personal",59-52,player_event,2,745.0,foul_committed,personal
+6624405,2nd Half,114,12:25:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, foulon",59-52,player_event,2,745.0,foul_drawn,
+6624405,2nd Half,128,11:33:00,Northern Ky.,UTEP,Northern Ky.,Donovan Rakotonanahary,"Donovan Rakotonanahary, foul offensive",59-52,player_event,2,693.0,foul_committed,offensive
+6624405,2nd Half,129,11:33:00,Northern Ky.,UTEP,UTEP,Jace Whiting,"Jace Whiting, foulon",59-52,player_event,2,693.0,foul_drawn,
+6624405,2nd Half,150,10:08:00,Northern Ky.,UTEP,UTEP,Leif Moeller,"Leif Moeller, foulon",59-54,player_event,2,608.0,foul_drawn,
+6624405,2nd Half,152,10:08:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, foul personal oneandone;",59-54,player_event,2,608.0,foul_committed,personal
+6624405,2nd Half,157,09:43:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",59-56,player_event,2,583.0,foul_drawn,
+6624405,2nd Half,161,09:43:00,Northern Ky.,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foul personal oneandone;",59-56,player_event,2,583.0,foul_committed,personal
+6624405,2nd Half,165,09:17:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, foulon",61-56,player_event,2,557.0,foul_drawn,
+6624405,2nd Half,167,09:17:00,Northern Ky.,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul personal shooting;2freethrow;",61-56,player_event,2,557.0,foul_committed,shooting
+6624405,2nd Half,178,08:04:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foul personal 2freethrow;",65-59,player_event,2,484.0,foul_committed,personal
+6624405,2nd Half,181,08:04:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",65-59,player_event,2,484.0,foul_drawn,
+6624405,2nd Half,193,07:23:00,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, foul personal oneandone;",65-60,player_event,2,443.0,foul_committed,personal
+6624405,2nd Half,194,07:23:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",65-60,player_event,2,443.0,foul_drawn,
+6624405,2nd Half,219,05:04:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, foul personal shooting;2freethrow;",67-62,player_event,2,304.0,foul_committed,shooting
+6624405,2nd Half,220,05:04:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",67-62,player_event,2,304.0,foul_drawn,
+6624405,2nd Half,225,04:52:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, foulon",67-64,player_event,2,292.0,foul_drawn,
+6624405,2nd Half,228,04:52:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foul personal shooting;2freethrow;",67-64,player_event,2,292.0,foul_committed,shooting
+6624405,2nd Half,248,02:18:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foul personal shooting;2freethrow;",74-66,player_event,2,138.0,foul_committed,shooting
+6624405,2nd Half,249,02:18:00,Northern Ky.,UTEP,UTEP,Jace Whiting,"Jace Whiting, foulon",74-66,player_event,2,138.0,foul_drawn,
+6624405,2nd Half,252,01:51:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foul personal shooting;2freethrow;",74-68,player_event,2,111.0,foul_committed,shooting
+6624405,2nd Half,254,01:51:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",74-68,player_event,2,111.0,foul_drawn,
+6624405,2nd Half,262,01:26:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foul personal 2freethrow;",75-68,player_event,2,86.0,foul_committed,personal
+6624405,2nd Half,264,01:26:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, foulon",75-68,player_event,2,86.0,foul_drawn,
+6624405,2nd Half,279,00:41:90,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, foulon",79-71,player_event,2,41.9,foul_drawn,
+6624405,2nd Half,282,00:41:90,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, foul personal 2freethrow;",79-71,player_event,2,41.9,foul_committed,personal
+6624405,2nd Half,289,00:31:40,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, foulon",81-73,player_event,2,31.4,foul_drawn,
+6624405,2nd Half,290,00:31:40,Northern Ky.,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul personal 2freethrow;",81-73,player_event,2,31.4,foul_committed,personal
+6624405,2nd Half,294,00:20:30,Northern Ky.,UTEP,UTEP,Leif Moeller,"Leif Moeller, foul personal 2freethrow;",82-75,player_event,2,20.3,foul_committed,personal
+6624405,2nd Half,295,00:20:30,Northern Ky.,UTEP,Northern Ky.,Gabrielius Jokubauskas,"Gabrielius Jokubauskas, foulon",82-75,player_event,2,20.3,foul_drawn,
+6624405,2nd Half,299,00:16:30,Northern Ky.,UTEP,Northern Ky.,Ryan Tolliver,"Ryan Tolliver, foul personal 2freethrow;",84-75,player_event,2,16.3,foul_committed,personal
+6624405,2nd Half,302,00:16:30,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, foulon",84-75,player_event,2,16.3,foul_drawn,

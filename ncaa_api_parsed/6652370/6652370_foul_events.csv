@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652370,1st Half,6,19:26,Curry,Stonehill,Curry,Ebube Agbaji,"Ebube Agbaji, foul personal",0-3,player_event,7,Ebube Agbaji personal foul (Eli Greenberg draws the foul),1,1166.0,foul_committed,personal
+6652370,1st Half,7,19:26,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, foulon",0-3,player_event,7,Ebube Agbaji personal foul (Eli Greenberg draws the foul),1,1166.0,foul_drawn,
+6652370,1st Half,8,19:05,Curry,Stonehill,Curry,Manny Hidalgo,"Manny Hidalgo, foul shooting",0-3,player_event,8,Manny Hidalgo shooting foul (Pearse McGuinn draws the foul),1,1145.0,foul_committed,shooting
+6652370,1st Half,9,19:05,Curry,Stonehill,Stonehill,Pearse McGuinn,"Pearse McGuinn, foulon",0-3,player_event,8,Manny Hidalgo shooting foul (Pearse McGuinn draws the foul),1,1145.0,foul_drawn,
+6652370,1st Half,14,18:36,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, foul shooting",0-5,player_event,15,Jeremiah Predin shooting foul (Pearse McGuinn draws the foul),1,1116.0,foul_committed,shooting
+6652370,1st Half,15,18:36,Curry,Stonehill,Stonehill,Pearse McGuinn,"Pearse McGuinn, foulon",0-5,player_event,15,Jeremiah Predin shooting foul (Pearse McGuinn draws the foul),1,1116.0,foul_drawn,
+6652370,1st Half,23,17:17,Curry,Stonehill,Curry,Isaiah Andino,"Isaiah Andino, foul personal",2-8,player_event,24,Isaiah Andino personal foul (Ewan Steele draws the foul),1,1037.0,foul_committed,personal
+6652370,1st Half,24,17:17,Curry,Stonehill,Stonehill,Ewan Steele,"Ewan Steele, foulon",2-8,player_event,24,Isaiah Andino personal foul (Ewan Steele draws the foul),1,1037.0,foul_drawn,
+6652370,1st Half,37,16:10,Curry,Stonehill,Curry,Xavier Daniel,"Xavier Daniel, foul personal",4-8,player_event,40,Xavier Daniel personal foul (Trenton Ruth draws the foul),1,970.0,foul_committed,personal
+6652370,1st Half,38,16:10,Curry,Stonehill,Stonehill,Trenton Ruth,"Trenton Ruth, foulon",4-8,player_event,40,Xavier Daniel personal foul (Trenton Ruth draws the foul),1,970.0,foul_drawn,
+6652370,1st Half,49,15:10,Curry,Stonehill,Stonehill,Amare Allen,"Amare Allen, foul personal",4-10,player_event,52,Amare Allen personal foul (Jeremiah Predin draws the foul),1,910.0,foul_committed,personal
+6652370,1st Half,50,15:10,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, foulon",4-10,player_event,52,Amare Allen personal foul (Jeremiah Predin draws the foul),1,910.0,foul_drawn,
+6652370,1st Half,63,14:28,Curry,Stonehill,Curry,Ebube Agbaji,"Ebube Agbaji, foul shooting",4-10,player_event,68,Ebube Agbaji shooting foul (Jack Medalie draws the foul),1,868.0,foul_committed,shooting
+6652370,1st Half,64,14:28,Curry,Stonehill,Stonehill,Jack Medalie,"Jack Medalie, foulon",4-10,player_event,68,Ebube Agbaji shooting foul (Jack Medalie draws the foul),1,868.0,foul_drawn,
+6652370,1st Half,71,14:03,Curry,Stonehill,Curry,Manny Hidalgo,"Manny Hidalgo, foul personal",4-12,player_event,76,Manny Hidalgo personal foul (Eli Greenberg draws the foul),1,843.0,foul_committed,personal
+6652370,1st Half,72,14:03,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, foulon",4-12,player_event,76,Manny Hidalgo personal foul (Eli Greenberg draws the foul),1,843.0,foul_drawn,
+6652370,1st Half,89,12:48,Curry,Stonehill,Curry,Shaqkobi Kerr,"Shaqkobi Kerr, foul personal",4-17,player_event,94,Shaqkobi Kerr personal foul (Eli Greenberg draws the foul),1,768.0,foul_committed,personal
+6652370,1st Half,90,12:48,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, foulon",4-17,player_event,94,Shaqkobi Kerr personal foul (Eli Greenberg draws the foul),1,768.0,foul_drawn,
+6652370,1st Half,111,10:54,Curry,Stonehill,Curry,TJ LeCadre,"TJ LeCadre, foul shooting",12-21,player_event,120,TJ LeCadre shooting foul (Ewan Steele draws the foul),1,654.0,foul_committed,shooting
+6652370,1st Half,112,10:54,Curry,Stonehill,Stonehill,Ewan Steele,"Ewan Steele, foulon",12-21,player_event,120,TJ LeCadre shooting foul (Ewan Steele draws the foul),1,654.0,foul_drawn,
+6652370,1st Half,128,10:19,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, foul personal",12-22,player_event,137,Eli Greenberg personal foul (Shaqkobi Kerr draws the foul),1,619.0,foul_committed,personal
+6652370,1st Half,129,10:19,Curry,Stonehill,Curry,Shaqkobi Kerr,"Shaqkobi Kerr, foulon",12-22,player_event,137,Eli Greenberg personal foul (Shaqkobi Kerr draws the foul),1,619.0,foul_drawn,
+6652370,1st Half,154,08:04,Curry,Stonehill,Stonehill,Pearse McGuinn,"Pearse McGuinn, foul shooting",12-27,player_event,166,Pearse McGuinn shooting foul (Xavier Daniel draws the foul),1,484.0,foul_committed,shooting
+6652370,1st Half,155,08:04,Curry,Stonehill,Curry,Xavier Daniel,"Xavier Daniel, foulon",12-27,player_event,166,Pearse McGuinn shooting foul (Xavier Daniel draws the foul),1,484.0,foul_drawn,
+6652370,1st Half,169,06:58,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, foul personal",16-27,player_event,183,Jeremiah Predin personal foul (Anquan Boldin Jr. draws the foul),1,418.0,foul_committed,personal
+6652370,1st Half,170,06:58,Curry,Stonehill,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., foulon",16-27,player_event,183,Jeremiah Predin personal foul (Anquan Boldin Jr. draws the foul),1,418.0,foul_drawn,
+6652370,1st Half,201,04:26,Curry,Stonehill,Curry,Isaiah Andino,"Isaiah Andino, foul personal",21-32,player_event,214,Isaiah Andino personal foul (Eli Greenberg draws the foul),1,266.0,foul_committed,personal
+6652370,1st Half,202,04:26,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, foulon",21-32,player_event,214,Isaiah Andino personal foul (Eli Greenberg draws the foul),1,266.0,foul_drawn,
+6652370,1st Half,209,04:00,Curry,Stonehill,Curry,Duke Chery,"Duke Chery, foul personal",21-34,player_event,222,Duke Chery personal foul (Anquan Boldin Jr. draws the foul),1,240.0,foul_committed,personal
+6652370,1st Half,210,04:00,Curry,Stonehill,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., foulon",21-34,player_event,222,Duke Chery personal foul (Anquan Boldin Jr. draws the foul),1,240.0,foul_drawn,
+6652370,1st Half,216,03:32,Curry,Stonehill,Stonehill,Ewan Steele,"Ewan Steele, foul shooting",21-35,player_event,229,Ewan Steele shooting foul (Shaqkobi Kerr draws the foul),1,212.0,foul_committed,shooting
+6652370,1st Half,217,03:32,Curry,Stonehill,Curry,Shaqkobi Kerr,"Shaqkobi Kerr, foulon",21-35,player_event,229,Ewan Steele shooting foul (Shaqkobi Kerr draws the foul),1,212.0,foul_drawn,
+6652370,1st Half,218,03:23,Curry,Stonehill,Curry,Shaqkobi Kerr,"Shaqkobi Kerr, foul shooting",23-35,player_event,230,Shaqkobi Kerr shooting foul (Ewan Steele draws the foul),1,203.0,foul_committed,shooting
+6652370,1st Half,219,03:23,Curry,Stonehill,Stonehill,Ewan Steele,"Ewan Steele, foulon",23-35,player_event,230,Shaqkobi Kerr shooting foul (Ewan Steele draws the foul),1,203.0,foul_drawn,
+6652370,1st Half,225,02:43,Curry,Stonehill,Curry,Shaqkobi Kerr,"Shaqkobi Kerr, foul shooting",23-37,player_event,236,Shaqkobi Kerr shooting foul (Trenton Ruth draws the foul),1,163.0,foul_committed,shooting
+6652370,1st Half,226,02:43,Curry,Stonehill,Stonehill,Trenton Ruth,"Trenton Ruth, foulon",23-37,player_event,236,Shaqkobi Kerr shooting foul (Trenton Ruth draws the foul),1,163.0,foul_drawn,
+6652370,2nd Half,23,18:06,Curry,Stonehill,Stonehill,Pearse McGuinn,"Pearse McGuinn, foul shooting",25-47,player_event,25,Pearse McGuinn shooting foul (Jeremiah Predin draws the foul),2,1086.0,foul_committed,shooting
+6652370,2nd Half,24,18:06,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, foulon",25-47,player_event,25,Pearse McGuinn shooting foul (Jeremiah Predin draws the foul),2,1086.0,foul_drawn,
+6652370,2nd Half,42,16:52,Curry,Stonehill,Stonehill,Will Batchelder,"Will Batchelder, foul personal",26-50,player_event,44,Will Batchelder personal foul (Manny Hidalgo draws the foul),2,1012.0,foul_committed,personal
+6652370,2nd Half,43,16:52,Curry,Stonehill,Curry,Manny Hidalgo,"Manny Hidalgo, foulon",26-50,player_event,44,Will Batchelder personal foul (Manny Hidalgo draws the foul),2,1012.0,foul_drawn,
+6652370,2nd Half,45,16:48,Curry,Stonehill,Stonehill,Felipe Patino,"Felipe Patino, foul shooting",28-50,player_event,46,Felipe Patino shooting foul (Isaiah Andino draws the foul),2,1008.0,foul_committed,shooting
+6652370,2nd Half,46,16:48,Curry,Stonehill,Curry,Isaiah Andino,"Isaiah Andino, foulon",28-50,player_event,46,Felipe Patino shooting foul (Isaiah Andino draws the foul),2,1008.0,foul_drawn,
+6652370,2nd Half,52,15:48,Curry,Stonehill,Curry,Shaqkobi Kerr,"Shaqkobi Kerr, foul shooting",30-50,player_event,53,Shaqkobi Kerr shooting foul (Ewan Steele draws the foul),2,948.0,foul_committed,shooting
+6652370,2nd Half,53,15:48,Curry,Stonehill,Stonehill,Ewan Steele,"Ewan Steele, foulon",30-50,player_event,53,Shaqkobi Kerr shooting foul (Ewan Steele draws the foul),2,948.0,foul_drawn,
+6652370,2nd Half,67,14:11,Curry,Stonehill,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., foul shooting",32-56,player_event,68,Anquan Boldin Jr. shooting foul (Xavier Daniel draws the foul),2,851.0,foul_committed,shooting
+6652370,2nd Half,68,14:11,Curry,Stonehill,Curry,Xavier Daniel,"Xavier Daniel, foulon",32-56,player_event,68,Anquan Boldin Jr. shooting foul (Xavier Daniel draws the foul),2,851.0,foul_drawn,
+6652370,2nd Half,73,13:41,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, foul personal",34-56,player_event,74,Jeremiah Predin personal foul (Anquan Boldin Jr. draws the foul),2,821.0,foul_committed,personal
+6652370,2nd Half,74,13:41,Curry,Stonehill,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., foulon",34-56,player_event,74,Jeremiah Predin personal foul (Anquan Boldin Jr. draws the foul),2,821.0,foul_drawn,
+6652370,2nd Half,91,12:47,Curry,Stonehill,Stonehill,Jack Medalie,"Jack Medalie, foul shooting",34-56,player_event,96,Jack Medalie shooting foul (Jeremiah Predin draws the foul),2,767.0,foul_committed,shooting
+6652370,2nd Half,92,12:47,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, foulon",34-56,player_event,96,Jack Medalie shooting foul (Jeremiah Predin draws the foul),2,767.0,foul_drawn,
+6652370,2nd Half,121,10:56,Curry,Stonehill,Curry,Manny Hidalgo,"Manny Hidalgo, foul personal",36-60,player_event,129,Manny Hidalgo personal foul (Eli Greenberg draws the foul),2,656.0,foul_committed,personal
+6652370,2nd Half,122,10:56,Curry,Stonehill,Stonehill,Eli Greenberg,"Eli Greenberg, foulon",36-60,player_event,129,Manny Hidalgo personal foul (Eli Greenberg draws the foul),2,656.0,foul_drawn,
+6652370,2nd Half,147,09:12,Curry,Stonehill,Stonehill,Trenton Ruth,"Trenton Ruth, foul personal",39-62,player_event,158,Trenton Ruth personal foul (Manny Hidalgo draws the foul),2,552.0,foul_committed,personal
+6652370,2nd Half,148,09:12,Curry,Stonehill,Curry,Manny Hidalgo,"Manny Hidalgo, foulon",39-62,player_event,158,Trenton Ruth personal foul (Manny Hidalgo draws the foul),2,552.0,foul_drawn,
+6652370,2nd Half,157,08:32,Curry,Stonehill,Curry,Shaqkobi Kerr,"Shaqkobi Kerr, foul shooting",41-62,player_event,167,Shaqkobi Kerr shooting foul (Amare Allen draws the foul),2,512.0,foul_committed,shooting
+6652370,2nd Half,158,08:32,Curry,Stonehill,Stonehill,Amare Allen,"Amare Allen, foulon",41-62,player_event,167,Shaqkobi Kerr shooting foul (Amare Allen draws the foul),2,512.0,foul_drawn,
+6652370,2nd Half,179,07:08,Curry,Stonehill,Curry,Jeremiah Predin,"Jeremiah Predin, foul personal",43-67,player_event,191,Jeremiah Predin personal foul (Anquan Boldin Jr. draws the foul),2,428.0,foul_committed,personal
+6652370,2nd Half,180,07:08,Curry,Stonehill,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., foulon",43-67,player_event,191,Jeremiah Predin personal foul (Anquan Boldin Jr. draws the foul),2,428.0,foul_drawn,
+6652370,2nd Half,196,06:19,Curry,Stonehill,Stonehill,Amare Allen,"Amare Allen, foul shooting",43-69,player_event,209,Amare Allen shooting foul (Isaiah Andino draws the foul),2,379.0,foul_committed,shooting
+6652370,2nd Half,197,06:19,Curry,Stonehill,Curry,Isaiah Andino,"Isaiah Andino, foulon",43-69,player_event,209,Amare Allen shooting foul (Isaiah Andino draws the foul),2,379.0,foul_drawn,
+6652370,2nd Half,200,06:09,Curry,Stonehill,Curry,TJ LeCadre,"TJ LeCadre, foul shooting",44-69,player_event,212,TJ LeCadre shooting foul (Amare Allen draws the foul),2,369.0,foul_committed,shooting
+6652370,2nd Half,201,06:09,Curry,Stonehill,Stonehill,Amare Allen,"Amare Allen, foulon",44-69,player_event,212,TJ LeCadre shooting foul (Amare Allen draws the foul),2,369.0,foul_drawn,
+6652370,2nd Half,205,06:01,Curry,Stonehill,Stonehill,Felipe Patino,"Felipe Patino, foul shooting",46-70,player_event,216,Felipe Patino shooting foul (Isaiah Andino draws the foul),2,361.0,foul_committed,shooting
+6652370,2nd Half,206,06:01,Curry,Stonehill,Curry,Isaiah Andino,"Isaiah Andino, foulon",46-70,player_event,216,Felipe Patino shooting foul (Isaiah Andino draws the foul),2,361.0,foul_drawn,
+6652370,2nd Half,219,05:01,Curry,Stonehill,Curry,Manny Hidalgo,"Manny Hidalgo, foul shooting",49-70,player_event,232,Manny Hidalgo shooting foul (Kemar Grant draws the foul),2,301.0,foul_committed,shooting
+6652370,2nd Half,220,05:01,Curry,Stonehill,Stonehill,Kemar Grant,"Kemar Grant, foulon",49-70,player_event,232,Manny Hidalgo shooting foul (Kemar Grant draws the foul),2,301.0,foul_drawn,
+6652370,2nd Half,227,04:07,Curry,Stonehill,Curry,TJ LeCadre,"TJ LeCadre, foul shooting",49-74,player_event,241,TJ LeCadre shooting foul (Anquan Boldin Jr. draws the foul),2,247.0,foul_committed,shooting
+6652370,2nd Half,228,04:07,Curry,Stonehill,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., foulon",49-74,player_event,241,TJ LeCadre shooting foul (Anquan Boldin Jr. draws the foul),2,247.0,foul_drawn,
+6652370,2nd Half,237,02:52,Curry,Stonehill,Stonehill,Jack Medalie,"Jack Medalie, foul shooting",53-80,player_event,250,Jack Medalie shooting foul (Xavier Daniel draws the foul),2,172.0,foul_committed,shooting
+6652370,2nd Half,238,02:52,Curry,Stonehill,Curry,Xavier Daniel,"Xavier Daniel, foulon",53-80,player_event,250,Jack Medalie shooting foul (Xavier Daniel draws the foul),2,172.0,foul_drawn,
+6652370,2nd Half,274,00:32,Curry,Stonehill,Curry,Mikiyas Abiy,"Mikiyas Abiy, foul shooting",56-80,player_event,291,Mikiyas Abiy shooting foul (Ewan Steele draws the foul),2,32.0,foul_committed,shooting
+6652370,2nd Half,275,00:32,Curry,Stonehill,Stonehill,Ewan Steele,"Ewan Steele, foulon",56-80,player_event,291,Mikiyas Abiy shooting foul (Ewan Steele draws the foul),2,32.0,foul_drawn,

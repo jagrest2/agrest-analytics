@@ -1,0 +1,68 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654180,1st Half,10,17:57,Central Penn,Navy,Central Penn,Gabriel Kearney,"Gabriel Kearney, rebound defensive",2-8,player_event,11,Gabriel Kearney defensive rebound,1,1077.0,rebound,defensive,player,False
+6654180,1st Half,15,17:19,Central Penn,Navy,Navy,David Burnett,"David Burnett, rebound defensive",4-10,player_event,15,David Burnett defensive rebound,1,1039.0,rebound,defensive,player,False
+6654180,1st Half,18,17:10,Central Penn,Navy,Central Penn,Rashad Holland-Alli,"Rashad Holland-Alli, rebound defensive",4-10,player_event,19,Rashad Holland-Alli defensive rebound,1,1030.0,rebound,defensive,player,False
+6654180,1st Half,24,16:31,Central Penn,Navy,Navy,David Burnett,"David Burnett, rebound defensive",4-12,player_event,25,David Burnett defensive rebound,1,991.0,rebound,defensive,player,False
+6654180,1st Half,27,16:23,Central Penn,Navy,Central Penn,Gabriel Kearney,"Gabriel Kearney, rebound defensive",4-12,player_event,29,Gabriel Kearney defensive rebound,1,983.0,rebound,defensive,player,False
+6654180,1st Half,29,16:02,Central Penn,Navy,Navy,David Burnett,"David Burnett, rebound defensive",4-12,player_event,31,David Burnett defensive rebound,1,962.0,rebound,defensive,player,False
+6654180,1st Half,44,14:47,Central Penn,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",6-14,player_event,46,Jerry Ashley Jr. defensive rebound,1,887.0,rebound,defensive,player,False
+6654180,1st Half,49,14:29,Central Penn,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",6-14,player_event,51,Jerry Ashley Jr. defensive rebound,1,869.0,rebound,defensive,player,False
+6654180,1st Half,52,14:19,Central Penn,Navy,Navy,Sean Griffin,"Sean Griffin, rebound defensive",6-14,player_event,55,Sean Griffin defensive rebound,1,859.0,rebound,defensive,player,False
+6654180,1st Half,54,14:18,Central Penn,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",6-14,player_event,58,Jerry Ashley Jr. defensive rebound,1,858.0,rebound,defensive,player,False
+6654180,1st Half,58,14:08,Central Penn,Navy,Central Penn,Rashad Holland-Alli,"Rashad Holland-Alli, rebound defensive",6-14,player_event,62,Rashad Holland-Alli defensive rebound,1,848.0,rebound,defensive,player,False
+6654180,1st Half,65,13:18,Central Penn,Navy,Navy,David Burnett,"David Burnett, rebound defensive",8-14,player_event,70,David Burnett defensive rebound,1,798.0,rebound,defensive,player,False
+6654180,1st Half,67,13:05,Central Penn,Navy,Central Penn,Rashad Holland-Alli,"Rashad Holland-Alli, rebound defensive",8-14,player_event,73,Rashad Holland-Alli defensive rebound,1,785.0,rebound,defensive,player,False
+6654180,1st Half,101,10:33,Central Penn,Navy,Central Penn,DiGreg Stevenson,"DiGreg Stevenson, rebound defensive",10-21,player_event,106,DiGreg Stevenson defensive rebound,1,633.0,rebound,defensive,player,False
+6654180,1st Half,103,10:25,Central Penn,Navy,Central Penn,DiGreg Stevenson,"DiGreg Stevenson, rebound defensive",10-21,player_event,109,DiGreg Stevenson defensive rebound,1,625.0,rebound,defensive,player,False
+6654180,1st Half,127,07:51,Central Penn,Navy,Navy,Drew Timmons,"Drew Timmons, rebound defensive",12-29,player_event,132,Drew Timmons defensive rebound,1,471.0,rebound,defensive,player,False
+6654180,1st Half,134,07:49,Central Penn,Navy,Navy,Cooper Jackson,"Cooper Jackson, rebound defensive",12-31,player_event,138,Cooper Jackson defensive rebound,1,469.0,rebound,defensive,player,False
+6654180,1st Half,136,07:28,Central Penn,Navy,Navy,Akim Iscandari,"Akim Iscandari, rebound defensive",12-31,player_event,140,Akim Iscandari defensive rebound,1,448.0,rebound,defensive,player,False
+6654180,1st Half,145,06:51,Central Penn,Navy,Navy,Cooper Jackson,"Cooper Jackson, rebound defensive",12-33,player_event,148,Cooper Jackson defensive rebound,1,411.0,rebound,defensive,player,False
+6654180,1st Half,148,06:41,Central Penn,Navy,Navy,Drew Timmons,"Drew Timmons, rebound defensive",12-33,player_event,152,Drew Timmons defensive rebound,1,401.0,rebound,defensive,player,False
+6654180,1st Half,150,06:38,Central Penn,Navy,Navy,Justin Nordin,"Justin Nordin, rebound defensive",12-33,player_event,155,Justin Nordin defensive rebound,1,398.0,rebound,defensive,player,False
+6654180,1st Half,152,06:13,Central Penn,Navy,Central Penn,Team,"Team, rebound defensive",12-35,player_event,157,Team defensive rebound,1,373.0,rebound,defensive,team,False
+6654180,1st Half,161,05:40,Central Penn,Navy,Navy,Cooper Jackson,"Cooper Jackson, rebound defensive",13-38,player_event,165,Cooper Jackson defensive rebound,1,340.0,rebound,defensive,player,False
+6654180,1st Half,166,05:12,Central Penn,Navy,Navy,David Burnett,"David Burnett, rebound defensive",13-40,player_event,170,David Burnett defensive rebound,1,312.0,rebound,defensive,player,False
+6654180,1st Half,169,04:59,Central Penn,Navy,Navy,David Burnett,"David Burnett, rebound defensive",13-40,player_event,174,David Burnett defensive rebound,1,299.0,rebound,defensive,player,False
+6654180,1st Half,185,04:13,Central Penn,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",13-40,player_event,190,Jerry Ashley Jr. defensive rebound,1,253.0,rebound,defensive,player,False
+6654180,1st Half,187,04:08,Central Penn,Navy,Navy,Jordan Pennick,"Jordan Pennick, rebound defensive",13-40,player_event,193,Jordan Pennick defensive rebound,1,248.0,rebound,defensive,player,False
+6654180,1st Half,189,04:04,Central Penn,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",13-40,player_event,196,Jerry Ashley Jr. defensive rebound,1,244.0,rebound,defensive,player,False
+6654180,1st Half,199,02:35,Central Penn,Navy,Central Penn,Team,"Team, rebound defensive",13-42,player_event,206,Team defensive rebound,1,155.0,rebound,defensive,team,False
+6654180,1st Half,209,02:03,Central Penn,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",14-44,player_event,215,Jerry Ashley Jr. defensive rebound,1,123.0,rebound,defensive,player,False
+6654180,1st Half,220,01:35,Central Penn,Navy,Navy,Team,"Team, rebound defensive",14-46,player_event,224,Team defensive rebound,1,95.0,rebound,defensive,team,False
+6654180,1st Half,224,01:08,Central Penn,Navy,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",14-47,player_event,227,Jinwoo Kim defensive rebound,1,68.0,rebound,defensive,player,False
+6654180,1st Half,233,00:01,Central Penn,Navy,Navy,Justin Nordin,"Justin Nordin, rebound defensive",14-52,player_event,236,Justin Nordin defensive rebound,1,1.0,rebound,defensive,player,False
+6654180,2nd Half,20,19:38,Central Penn,Navy,Central Penn,Nicholas Glatfelter,"Nicholas Glatfelter, rebound defensive",14-52,player_event,21,Nicholas Glatfelter defensive rebound,2,1178.0,rebound,defensive,player,False
+6654180,2nd Half,27,18:55,Central Penn,Navy,Central Penn,DiGreg Stevenson,"DiGreg Stevenson, rebound defensive",16-52,player_event,28,DiGreg Stevenson defensive rebound,2,1135.0,rebound,defensive,player,False
+6654180,2nd Half,30,18:08,Central Penn,Navy,Navy,David Burnett,"David Burnett, rebound defensive",16-52,player_event,32,David Burnett defensive rebound,2,1088.0,rebound,defensive,player,False
+6654180,2nd Half,32,17:59,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, rebound defensive",16-52,player_event,35,Michael Baturin defensive rebound,2,1079.0,rebound,defensive,player,False
+6654180,2nd Half,38,17:19,Central Penn,Navy,Navy,David Burnett,"David Burnett, rebound defensive",18-52,player_event,41,David Burnett defensive rebound,2,1039.0,rebound,defensive,player,False
+6654180,2nd Half,44,16:52,Central Penn,Navy,Navy,Cooper Jackson,"Cooper Jackson, rebound defensive",18-55,player_event,48,Cooper Jackson defensive rebound,2,1012.0,rebound,defensive,player,False
+6654180,2nd Half,54,15:31,Central Penn,Navy,Navy,Luke Mayberry,"Luke Mayberry, rebound defensive",18-61,player_event,58,Luke Mayberry defensive rebound,2,931.0,rebound,defensive,player,False
+6654180,2nd Half,70,15:27,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, rebound defensive",18-63,player_event,73,Michael Baturin defensive rebound,2,927.0,rebound,defensive,player,False
+6654180,2nd Half,74,14:57,Central Penn,Navy,Central Penn,Nicholas Glatfelter,"Nicholas Glatfelter, rebound defensive",21-63,player_event,78,Nicholas Glatfelter defensive rebound,2,897.0,rebound,defensive,player,False
+6654180,2nd Half,82,14:05,Central Penn,Navy,Navy,Sean Griffin,"Sean Griffin, rebound defensive",21-65,player_event,86,Sean Griffin defensive rebound,2,845.0,rebound,defensive,player,False
+6654180,2nd Half,92,12:44,Central Penn,Navy,Central Penn,Team,"Team, rebound defensive",23-71,player_event,96,Team defensive rebound,2,764.0,rebound,defensive,team,False
+6654180,2nd Half,95,12:35,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, rebound defensive",23-71,player_event,100,Michael Baturin defensive rebound,2,755.0,rebound,defensive,player,False
+6654180,2nd Half,97,12:32,Central Penn,Navy,Central Penn,Team,"Team, rebound defensive",23-71,player_event,102,Team defensive rebound,2,752.0,rebound,defensive,team,False
+6654180,2nd Half,106,11:42,Central Penn,Navy,Navy,Akim Iscandari,"Akim Iscandari, rebound defensive",25-74,player_event,111,Akim Iscandari defensive rebound,2,702.0,rebound,defensive,player,False
+6654180,2nd Half,125,10:02,Central Penn,Navy,Central Penn,Rashad Holland-Alli,"Rashad Holland-Alli, rebound defensive",30-79,player_event,130,Rashad Holland-Alli defensive rebound,2,602.0,rebound,defensive,player,False
+6654180,2nd Half,127,09:41,Central Penn,Navy,Navy,Luke Mayberry,"Luke Mayberry, rebound defensive",30-79,player_event,132,Luke Mayberry defensive rebound,2,581.0,rebound,defensive,player,False
+6654180,2nd Half,130,09:33,Central Penn,Navy,Navy,Wayne Fletcher II,"Wayne Fletcher II, rebound defensive",30-79,player_event,136,Wayne Fletcher II defensive rebound,2,573.0,rebound,defensive,player,False
+6654180,2nd Half,134,09:03,Central Penn,Navy,Navy,Wayne Fletcher II,"Wayne Fletcher II, rebound defensive",30-81,player_event,140,Wayne Fletcher II defensive rebound,2,543.0,rebound,defensive,player,False
+6654180,2nd Half,137,08:50,Central Penn,Navy,Navy,Drew Timmons,"Drew Timmons, rebound defensive",30-81,player_event,144,Drew Timmons defensive rebound,2,530.0,rebound,defensive,player,False
+6654180,2nd Half,145,08:45,Central Penn,Navy,Navy,Charles Crane,"Charles Crane, rebound defensive",30-81,player_event,153,Charles Crane defensive rebound,2,525.0,rebound,defensive,player,False
+6654180,2nd Half,150,08:05,Central Penn,Navy,Navy,Charles Crane,"Charles Crane, rebound defensive",30-83,player_event,159,Charles Crane defensive rebound,2,485.0,rebound,defensive,player,False
+6654180,2nd Half,155,07:46,Central Penn,Navy,Central Penn,Nicholas Glatfelter,"Nicholas Glatfelter, rebound defensive",32-83,player_event,165,Nicholas Glatfelter defensive rebound,2,466.0,rebound,defensive,player,False
+6654180,2nd Half,157,07:23,Central Penn,Navy,Navy,Luke Mayberry,"Luke Mayberry, rebound defensive",32-83,player_event,167,Luke Mayberry defensive rebound,2,443.0,rebound,defensive,player,False
+6654180,2nd Half,162,07:01,Central Penn,Navy,Navy,Charles Crane,"Charles Crane, rebound defensive",32-85,player_event,172,Charles Crane defensive rebound,2,421.0,rebound,defensive,player,False
+6654180,2nd Half,165,06:51,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, rebound defensive",32-85,player_event,176,Michael Baturin defensive rebound,2,411.0,rebound,defensive,player,False
+6654180,2nd Half,171,06:36,Central Penn,Navy,Central Penn,Team,"Team, rebound defensive",32-85,player_event,182,Team defensive rebound,2,396.0,rebound,defensive,team,False
+6654180,2nd Half,187,05:33,Central Penn,Navy,Navy,Team,"Team, rebound defensive",36-87,player_event,196,Team defensive rebound,2,333.0,rebound,defensive,team,False
+6654180,2nd Half,192,05:18,Central Penn,Navy,Navy,Team,"Team, rebound defensive",36-87,player_event,200,Team defensive rebound,2,318.0,rebound,defensive,team,False
+6654180,2nd Half,208,04:08,Central Penn,Navy,Navy,Akim Iscandari,"Akim Iscandari, rebound defensive",36-91,player_event,216,Akim Iscandari defensive rebound,2,248.0,rebound,defensive,player,False
+6654180,2nd Half,210,04:03,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, rebound defensive",36-91,player_event,219,Michael Baturin defensive rebound,2,243.0,rebound,defensive,player,False
+6654180,2nd Half,237,02:34,Central Penn,Navy,Central Penn,Nicholas Glatfelter,"Nicholas Glatfelter, rebound defensive",36-94,player_event,245,Nicholas Glatfelter defensive rebound,2,154.0,rebound,defensive,player,False
+6654180,2nd Half,243,01:39,Central Penn,Navy,Central Penn,Nicholas Glatfelter,"Nicholas Glatfelter, rebound defensive",41-97,player_event,252,Nicholas Glatfelter defensive rebound,2,99.0,rebound,defensive,player,False
+6654180,2nd Half,245,01:24,Central Penn,Navy,Navy,Tobi Raji,"Tobi Raji, rebound defensive",41-97,player_event,254,Tobi Raji defensive rebound,2,84.0,rebound,defensive,player,False
+6654180,2nd Half,252,00:58,Central Penn,Navy,Navy,Tobi Raji,"Tobi Raji, rebound defensive",41-100,player_event,261,Tobi Raji defensive rebound,2,58.0,rebound,defensive,player,False

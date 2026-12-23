@@ -1,0 +1,79 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649634,1st Half,4,19:24,NIU,Grambling,NIU,Trevor Polite,"Trevor Polite, foul shooting",0-0,player_event,5,Trevor Polite shooting foul (Isaiah Miranda draws the foul),1,1164.0,foul_committed,shooting
+6649634,1st Half,5,19:24,NIU,Grambling,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",0-0,player_event,5,Trevor Polite shooting foul (Isaiah Miranda draws the foul),1,1164.0,foul_drawn,
+6649634,1st Half,12,18:21,NIU,Grambling,Grambling,Brandon Hardy,"Brandon Hardy, foul personal",0-3,player_event,13,Brandon Hardy personal foul (Max Weisbrod draws the foul),1,1101.0,foul_committed,personal
+6649634,1st Half,13,18:21,NIU,Grambling,NIU,Max Weisbrod,"Max Weisbrod, foulon",0-3,player_event,13,Brandon Hardy personal foul (Max Weisbrod draws the foul),1,1101.0,foul_drawn,
+6649634,1st Half,19,17:40,NIU,Grambling,Grambling,Hassan Washington,"Hassan Washington, foul shooting",3-5,player_event,20,Hassan Washington shooting foul (Brayden Gross draws the foul),1,1060.0,foul_committed,shooting
+6649634,1st Half,20,17:40,NIU,Grambling,NIU,Brayden Gross,"Brayden Gross, foulon",3-5,player_event,20,Hassan Washington shooting foul (Brayden Gross draws the foul),1,1060.0,foul_drawn,
+6649634,1st Half,37,15:24,NIU,Grambling,Grambling,Antonio Shannon,"Antonio Shannon, foul personal",9-12,player_event,40,Antonio Shannon personal foul (Brayden Gross draws the foul),1,924.0,foul_committed,personal
+6649634,1st Half,38,15:24,NIU,Grambling,NIU,Brayden Gross,"Brayden Gross, foulon",9-12,player_event,40,Antonio Shannon personal foul (Brayden Gross draws the foul),1,924.0,foul_drawn,
+6649634,1st Half,52,15:15,NIU,Grambling,Grambling,Chancellor Perkins,"Chancellor Perkins, foul personal",9-12,player_event,54,Chancellor Perkins personal foul (Max Weisbrod draws the foul),1,915.0,foul_committed,personal
+6649634,1st Half,53,15:15,NIU,Grambling,NIU,Max Weisbrod,"Max Weisbrod, foulon",9-12,player_event,54,Chancellor Perkins personal foul (Max Weisbrod draws the foul),1,915.0,foul_drawn,
+6649634,1st Half,59,14:14,NIU,Grambling,NIU,Bennett Basich,"Bennett Basich, foul shooting",9-14,player_event,62,Bennett Basich shooting foul (Isaiah Howard draws the foul),1,854.0,foul_committed,shooting
+6649634,1st Half,60,14:14,NIU,Grambling,Grambling,Isaiah Howard,"Isaiah Howard, foulon",9-14,player_event,62,Bennett Basich shooting foul (Isaiah Howard draws the foul),1,854.0,foul_drawn,
+6649634,1st Half,65,13:34,NIU,Grambling,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal",12-16,player_event,67,Nino Carter-Smith personal foul (Mekhi Fitts draws the foul),1,814.0,foul_committed,personal
+6649634,1st Half,66,13:34,NIU,Grambling,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",12-16,player_event,67,Nino Carter-Smith personal foul (Mekhi Fitts draws the foul),1,814.0,foul_drawn,
+6649634,1st Half,76,12:02,NIU,Grambling,NIU,Max Weisbrod,"Max Weisbrod, foul shooting",18-18,player_event,78,Max Weisbrod shooting foul (Mekhi Fitts draws the foul),1,722.0,foul_committed,shooting
+6649634,1st Half,77,12:02,NIU,Grambling,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",18-18,player_event,78,Max Weisbrod shooting foul (Mekhi Fitts draws the foul),1,722.0,foul_drawn,
+6649634,1st Half,82,11:38,NIU,Grambling,Grambling,Brandon Hardy,"Brandon Hardy, foul shooting",18-20,player_event,83,Brandon Hardy shooting foul (Tolu Samuels draws the foul),1,698.0,foul_committed,shooting
+6649634,1st Half,83,11:38,NIU,Grambling,NIU,Tolu Samuels,"Tolu Samuels, foulon",18-20,player_event,83,Brandon Hardy shooting foul (Tolu Samuels draws the foul),1,698.0,foul_drawn,
+6649634,1st Half,112,10:07,NIU,Grambling,NIU,Colin Hardrick,"Colin Hardrick, foul shooting",18-24,player_event,115,Colin Hardrick shooting foul (Isaiah Miranda draws the foul),1,607.0,foul_committed,shooting
+6649634,1st Half,113,10:07,NIU,Grambling,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",18-24,player_event,115,Colin Hardrick shooting foul (Isaiah Miranda draws the foul),1,607.0,foul_drawn,
+6649634,1st Half,130,08:17,NIU,Grambling,NIU,Brayden Gross,"Brayden Gross, foul personal",24-26,player_event,134,Brayden Gross personal foul (Isaiah Miranda draws the foul),1,497.0,foul_committed,personal
+6649634,1st Half,131,08:17,NIU,Grambling,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",24-26,player_event,134,Brayden Gross personal foul (Isaiah Miranda draws the foul),1,497.0,foul_drawn,
+6649634,1st Half,167,05:20,NIU,Grambling,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul shooting",27-35,player_event,173,Nino Carter-Smith shooting foul (Isaiah Miranda draws the foul),1,320.0,foul_committed,shooting
+6649634,1st Half,168,05:20,NIU,Grambling,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",27-35,player_event,173,Nino Carter-Smith shooting foul (Isaiah Miranda draws the foul),1,320.0,foul_drawn,
+6649634,1st Half,184,04:37,NIU,Grambling,NIU,Brayden Gross,"Brayden Gross, foul personal",27-35,player_event,189,Brayden Gross personal foul (Dwayne Pierce draws the foul),1,277.0,foul_committed,personal
+6649634,1st Half,185,04:37,NIU,Grambling,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",27-35,player_event,189,Brayden Gross personal foul (Dwayne Pierce draws the foul),1,277.0,foul_drawn,
+6649634,1st Half,188,04:15,NIU,Grambling,Grambling,Antoine Shannon,"Antoine Shannon, foul personal",27-35,player_event,192,Antoine Shannon personal foul (David Douglas Jr. draws the foul),1,255.0,foul_committed,personal
+6649634,1st Half,189,04:15,NIU,Grambling,NIU,David Douglas Jr.,"David Douglas Jr., foulon",27-35,player_event,192,Antoine Shannon personal foul (David Douglas Jr. draws the foul),1,255.0,foul_drawn,
+6649634,1st Half,215,02:11,NIU,Grambling,NIU,Keller Hanson,"Keller Hanson, foul personal",33-37,player_event,221,Keller Hanson personal foul (Isaiah Miranda draws the foul),1,131.0,foul_committed,personal
+6649634,1st Half,216,02:11,NIU,Grambling,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",33-37,player_event,221,Keller Hanson personal foul (Isaiah Miranda draws the foul),1,131.0,foul_drawn,
+6649634,1st Half,235,00:36,NIU,Grambling,Grambling,Isaiah Miranda,"Isaiah Miranda, foul shooting",35-43,player_event,243,Isaiah Miranda shooting foul (Max Weisbrod draws the foul),1,36.0,foul_committed,shooting
+6649634,1st Half,236,00:36,NIU,Grambling,NIU,Max Weisbrod,"Max Weisbrod, foulon",35-43,player_event,243,Isaiah Miranda shooting foul (Max Weisbrod draws the foul),1,36.0,foul_drawn,
+6649634,2nd Half,9,19:11,NIU,Grambling,NIU,Colin Hardrick,"Colin Hardrick, foul shooting",39-43,player_event,9,Colin Hardrick shooting foul (Antoine Shannon draws the foul),2,1151.0,foul_committed,shooting
+6649634,2nd Half,10,19:11,NIU,Grambling,Grambling,Antoine Shannon,"Antoine Shannon, foulon",39-43,player_event,9,Colin Hardrick shooting foul (Antoine Shannon draws the foul),2,1151.0,foul_drawn,
+6649634,2nd Half,18,17:34,NIU,Grambling,Grambling,Antonio Shannon,"Antonio Shannon, foul personal",42-48,player_event,18,Antonio Shannon personal foul (Brayden Gross draws the foul),2,1054.0,foul_committed,personal
+6649634,2nd Half,19,17:34,NIU,Grambling,NIU,Brayden Gross,"Brayden Gross, foulon",42-48,player_event,18,Antonio Shannon personal foul (Brayden Gross draws the foul),2,1054.0,foul_drawn,
+6649634,2nd Half,22,17:24,NIU,Grambling,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal",42-48,player_event,21,Dwayne Pierce personal foul (Colin Hardrick draws the foul),2,1044.0,foul_committed,personal
+6649634,2nd Half,23,17:24,NIU,Grambling,NIU,Colin Hardrick,"Colin Hardrick, foulon",42-48,player_event,21,Dwayne Pierce personal foul (Colin Hardrick draws the foul),2,1044.0,foul_drawn,
+6649634,2nd Half,25,17:18,NIU,Grambling,Grambling,Brandon Hardy,"Brandon Hardy, foul shooting",44-48,player_event,23,Brandon Hardy shooting foul (Brayden Gross draws the foul),2,1038.0,foul_committed,shooting
+6649634,2nd Half,26,17:18,NIU,Grambling,NIU,Brayden Gross,"Brayden Gross, foulon",44-48,player_event,23,Brandon Hardy shooting foul (Brayden Gross draws the foul),2,1038.0,foul_drawn,
+6649634,2nd Half,29,16:52,NIU,Grambling,Grambling,Antoine Shannon,"Antoine Shannon, foul personal",45-48,player_event,27,Antoine Shannon personal foul (David Douglas Jr. draws the foul),2,1012.0,foul_committed,personal
+6649634,2nd Half,30,16:52,NIU,Grambling,NIU,David Douglas Jr.,"David Douglas Jr., foulon",45-48,player_event,27,Antoine Shannon personal foul (David Douglas Jr. draws the foul),2,1012.0,foul_drawn,
+6649634,2nd Half,33,16:30,NIU,Grambling,NIU,Colin Hardrick,"Colin Hardrick, foul shooting",45-48,player_event,31,Colin Hardrick shooting foul (Isaiah Howard draws the foul),2,990.0,foul_committed,shooting
+6649634,2nd Half,34,16:30,NIU,Grambling,Grambling,Isaiah Howard,"Isaiah Howard, foulon",45-48,player_event,31,Colin Hardrick shooting foul (Isaiah Howard draws the foul),2,990.0,foul_drawn,
+6649634,2nd Half,35,16:05,NIU,Grambling,Grambling,Dwayne Pierce,"Dwayne Pierce, foul shooting",45-51,player_event,32,Dwayne Pierce shooting foul (Trevor Polite draws the foul),2,965.0,foul_committed,shooting
+6649634,2nd Half,36,16:05,NIU,Grambling,NIU,Trevor Polite,"Trevor Polite, foulon",45-51,player_event,32,Dwayne Pierce shooting foul (Trevor Polite draws the foul),2,965.0,foul_drawn,
+6649634,2nd Half,44,14:59,NIU,Grambling,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal",50-54,player_event,42,Dwayne Pierce personal foul (Brayden Gross draws the foul),2,899.0,foul_committed,personal
+6649634,2nd Half,45,14:59,NIU,Grambling,NIU,Brayden Gross,"Brayden Gross, foulon",50-54,player_event,42,Dwayne Pierce personal foul (Brayden Gross draws the foul),2,899.0,foul_drawn,
+6649634,2nd Half,63,14:13,NIU,Grambling,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal",50-56,player_event,60,Dwayne Pierce personal foul (Max Weisbrod draws the foul),2,853.0,foul_committed,personal
+6649634,2nd Half,64,14:13,NIU,Grambling,NIU,Max Weisbrod,"Max Weisbrod, foulon",50-56,player_event,60,Dwayne Pierce personal foul (Max Weisbrod draws the foul),2,853.0,foul_drawn,
+6649634,2nd Half,94,11:47,NIU,Grambling,Grambling,Hassan Washington,"Hassan Washington, foul personal",50-62,player_event,92,Hassan Washington personal foul (Brayden Gross draws the foul),2,707.0,foul_committed,personal
+6649634,2nd Half,95,11:47,NIU,Grambling,NIU,Brayden Gross,"Brayden Gross, foulon",50-62,player_event,92,Hassan Washington personal foul (Brayden Gross draws the foul),2,707.0,foul_drawn,
+6649634,2nd Half,102,11:23,NIU,Grambling,NIU,Trevor Polite,"Trevor Polite, foul shooting",52-62,player_event,99,Trevor Polite shooting foul (Isaiah Miranda draws the foul),2,683.0,foul_committed,shooting
+6649634,2nd Half,103,11:23,NIU,Grambling,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",52-62,player_event,99,Trevor Polite shooting foul (Isaiah Miranda draws the foul),2,683.0,foul_drawn,
+6649634,2nd Half,108,11:04,NIU,Grambling,Grambling,Isaiah Miranda,"Isaiah Miranda, foul shooting",52-63,player_event,105,Isaiah Miranda shooting foul (Colin Hardrick draws the foul),2,664.0,foul_committed,shooting
+6649634,2nd Half,109,11:04,NIU,Grambling,NIU,Colin Hardrick,"Colin Hardrick, foulon",52-63,player_event,105,Isaiah Miranda shooting foul (Colin Hardrick draws the foul),2,664.0,foul_drawn,
+6649634,2nd Half,147,07:31,NIU,Grambling,NIU,David Douglas Jr.,"David Douglas Jr., foul personal",62-67,player_event,148,David Douglas Jr. personal foul (Brandon Hardy draws the foul),2,451.0,foul_committed,personal
+6649634,2nd Half,148,07:31,NIU,Grambling,Grambling,Brandon Hardy,"Brandon Hardy, foulon",62-67,player_event,148,David Douglas Jr. personal foul (Brandon Hardy draws the foul),2,451.0,foul_drawn,
+6649634,2nd Half,162,06:04,NIU,Grambling,Grambling,Antoine Shannon,"Antoine Shannon, foul personal",65-72,player_event,162,Antoine Shannon personal foul (Max Weisbrod draws the foul),2,364.0,foul_committed,personal
+6649634,2nd Half,163,06:04,NIU,Grambling,NIU,Max Weisbrod,"Max Weisbrod, foulon",65-72,player_event,162,Antoine Shannon personal foul (Max Weisbrod draws the foul),2,364.0,foul_drawn,
+6649634,2nd Half,171,04:38,NIU,Grambling,Grambling,Antonio Shannon,"Antonio Shannon, foul personal",70-74,player_event,172,Antonio Shannon personal foul (David Douglas Jr. draws the foul),2,278.0,foul_committed,personal
+6649634,2nd Half,172,04:38,NIU,Grambling,NIU,David Douglas Jr.,"David Douglas Jr., foulon",70-74,player_event,172,Antonio Shannon personal foul (David Douglas Jr. draws the foul),2,278.0,foul_drawn,
+6649634,2nd Half,179,02:54,NIU,Grambling,NIU,Bennett Basich,"Bennett Basich, foul shooting",77-78,player_event,179,Bennett Basich shooting foul (Mekhi Fitts draws the foul),2,174.0,foul_committed,shooting
+6649634,2nd Half,180,02:54,NIU,Grambling,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",77-78,player_event,179,Bennett Basich shooting foul (Mekhi Fitts draws the foul),2,174.0,foul_drawn,
+6649634,2nd Half,187,02:12,NIU,Grambling,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul shooting",77-82,player_event,187,Nino Carter-Smith shooting foul (Dwayne Pierce draws the foul),2,132.0,foul_committed,shooting
+6649634,2nd Half,188,02:12,NIU,Grambling,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",77-82,player_event,187,Nino Carter-Smith shooting foul (Dwayne Pierce draws the foul),2,132.0,foul_drawn,
+6649634,2nd Half,205,00:40,NIU,Grambling,NIU,Trevor Polite,"Trevor Polite, foul shooting",82-87,player_event,205,Trevor Polite shooting foul (Mekhi Fitts draws the foul),2,40.0,foul_committed,shooting
+6649634,2nd Half,206,00:40,NIU,Grambling,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",82-87,player_event,205,Trevor Polite shooting foul (Mekhi Fitts draws the foul),2,40.0,foul_drawn,
+6649634,2nd Half,214,00:33,NIU,Grambling,Grambling,Isaiah Howard,"Isaiah Howard, foul shooting",84-87,player_event,213,Isaiah Howard shooting foul (Bennett Basich draws the foul),2,33.0,foul_committed,shooting
+6649634,2nd Half,215,00:33,NIU,Grambling,NIU,Bennett Basich,"Bennett Basich, foulon",84-87,player_event,213,Isaiah Howard shooting foul (Bennett Basich draws the foul),2,33.0,foul_drawn,
+6649634,2nd Half,223,00:30,NIU,Grambling,NIU,Colin Hardrick,"Colin Hardrick, foul personal",85-87,player_event,221,Colin Hardrick personal foul (Dwayne Pierce draws the foul),2,30.0,foul_committed,personal
+6649634,2nd Half,224,00:30,NIU,Grambling,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",85-87,player_event,221,Colin Hardrick personal foul (Dwayne Pierce draws the foul),2,30.0,foul_drawn,
+6649634,2nd Half,236,00:09,NIU,Grambling,NIU,Colin Hardrick,"Colin Hardrick, foul personal",85-87,player_event,234,Colin Hardrick personal foul (Dwayne Pierce draws the foul),2,9.0,foul_committed,personal
+6649634,2nd Half,237,00:09,NIU,Grambling,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",85-87,player_event,234,Colin Hardrick personal foul (Dwayne Pierce draws the foul),2,9.0,foul_drawn,
+6649634,2nd Half,242,00:06,NIU,Grambling,Grambling,Brandon Hardy,"Brandon Hardy, foul personal",85-88,player_event,239,Brandon Hardy personal foul (Nino Carter-Smith draws the foul),2,6.0,foul_committed,personal
+6649634,2nd Half,243,00:06,NIU,Grambling,NIU,Nino Carter-Smith,"Nino Carter-Smith, foulon",85-88,player_event,239,Brandon Hardy personal foul (Nino Carter-Smith draws the foul),2,6.0,foul_drawn,
+6649634,2nd Half,252,00:04,NIU,Grambling,NIU,Trevor Polite,"Trevor Polite, foul personal",87-88,player_event,248,Trevor Polite personal foul (Chancellor Perkins draws the foul),2,4.0,foul_committed,personal
+6649634,2nd Half,253,00:04,NIU,Grambling,Grambling,Chancellor Perkins,"Chancellor Perkins, foulon",87-88,player_event,248,Trevor Polite personal foul (Chancellor Perkins draws the foul),2,4.0,foul_drawn,

@@ -1,0 +1,74 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650489,1st Half,3,19:31,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",0-0,player_event,4,Ivan Juric defensive rebound,1,1171.0,rebound,defensive,player,False
+6650489,1st Half,5,19:17,Canisius,Penn St.,Canisius,Michael Wilson Jr.,"Michael Wilson Jr., rebound defensive",0-0,player_event,7,Michael Wilson Jr. defensive rebound,1,1157.0,rebound,defensive,player,False
+6650489,1st Half,7,19:09,Canisius,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",0-0,player_event,10,Josh Reed defensive rebound,1,1149.0,rebound,defensive,player,False
+6650489,1st Half,9,18:59,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, rebound defensive",0-0,player_event,13,Nate Fouts defensive rebound,1,1139.0,rebound,defensive,player,False
+6650489,1st Half,16,17:51,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, rebound defensive",0-0,player_event,21,Nate Fouts defensive rebound,1,1071.0,rebound,defensive,player,False
+6650489,1st Half,22,17:33,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",0-2,player_event,28,Ivan Juric defensive rebound,1,1053.0,rebound,defensive,player,False
+6650489,1st Half,35,16:19,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",2-7,player_event,41,Roko Prkačin defensive rebound,1,979.0,rebound,defensive,player,False
+6650489,1st Half,54,15:13,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",4-11,player_event,59,Ivan Juric defensive rebound,1,913.0,rebound,defensive,player,False
+6650489,1st Half,68,13:58,Canisius,Penn St.,Penn St.,François Wibaut,"François Wibaut, rebound defensive",6-15,player_event,72,François Wibaut defensive rebound,1,838.0,rebound,defensive,player,False
+6650489,1st Half,73,13:08,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, rebound defensive",8-17,player_event,78,Clinton Efinda defensive rebound,1,788.0,rebound,defensive,player,False
+6650489,1st Half,75,13:00,Canisius,Penn St.,Penn St.,Roberts Blums,"Roberts Blums, rebound defensive",8-17,player_event,81,Roberts Blums defensive rebound,1,780.0,rebound,defensive,player,False
+6650489,1st Half,97,11:39,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",8-19,player_event,102,Ivan Juric defensive rebound,1,699.0,rebound,defensive,player,False
+6650489,1st Half,99,11:26,Canisius,Penn St.,Canisius,Team,"Team, rebound defensive",8-19,player_event,105,Team defensive rebound,1,686.0,rebound,defensive,team,False
+6650489,1st Half,108,10:56,Canisius,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",8-19,player_event,115,Dasonte Bowen defensive rebound,1,656.0,rebound,defensive,player,False
+6650489,1st Half,110,10:49,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",8-19,player_event,118,Ivan Juric defensive rebound,1,649.0,rebound,defensive,player,False
+6650489,1st Half,119,10:41,Canisius,Penn St.,Canisius,Michael Wilson Jr.,"Michael Wilson Jr., rebound defensive",8-21,player_event,126,Michael Wilson Jr. defensive rebound,1,641.0,rebound,defensive,player,False
+6650489,1st Half,123,10:07,Canisius,Penn St.,Canisius,Vinny Sigona,"Vinny Sigona, rebound defensive",8-21,player_event,131,Vinny Sigona defensive rebound,1,607.0,rebound,defensive,player,False
+6650489,1st Half,125,09:56,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, rebound defensive",8-21,player_event,134,Preist Ryan defensive rebound,1,596.0,rebound,defensive,player,False
+6650489,1st Half,128,09:35,Canisius,Penn St.,Penn St.,Team,"Team, rebound defensive",10-21,player_event,138,Team defensive rebound,1,575.0,rebound,defensive,team,False
+6650489,1st Half,146,08:36,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, rebound defensive",12-25,player_event,154,Clinton Efinda defensive rebound,1,516.0,rebound,defensive,player,False
+6650489,1st Half,152,08:09,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, rebound defensive",12-25,player_event,160,Preist Ryan defensive rebound,1,489.0,rebound,defensive,player,False
+6650489,1st Half,154,08:03,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",12-25,player_event,163,Roko Prkačin defensive rebound,1,483.0,rebound,defensive,player,False
+6650489,1st Half,159,07:39,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",14-25,player_event,169,Roko Prkačin defensive rebound,1,459.0,rebound,defensive,player,False
+6650489,1st Half,169,07:04,Canisius,Penn St.,Canisius,Jerry Guerrero,"Jerry Guerrero, rebound defensive",14-28,player_event,179,Jerry Guerrero defensive rebound,1,424.0,rebound,defensive,player,False
+6650489,1st Half,171,07:00,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",14-28,player_event,182,Roko Prkačin defensive rebound,1,420.0,rebound,defensive,player,False
+6650489,1st Half,173,06:56,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, rebound defensive",14-28,player_event,185,Preist Ryan defensive rebound,1,416.0,rebound,defensive,player,False
+6650489,1st Half,175,06:42,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",14-28,player_event,188,Thomas Allard defensive rebound,1,402.0,rebound,defensive,player,False
+6650489,1st Half,194,05:03,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",19-33,player_event,205,Thomas Allard defensive rebound,1,303.0,rebound,defensive,player,False
+6650489,1st Half,197,04:47,Canisius,Penn St.,Penn St.,Jay Rodgers,"Jay Rodgers, rebound defensive",19-35,player_event,209,Jay Rodgers defensive rebound,1,287.0,rebound,defensive,player,False
+6650489,1st Half,201,04:29,Canisius,Penn St.,Canisius,Michael Wilson Jr.,"Michael Wilson Jr., rebound defensive",19-35,player_event,214,Michael Wilson Jr. defensive rebound,1,269.0,rebound,defensive,player,False
+6650489,1st Half,203,04:27,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",19-35,player_event,217,Ivan Juric defensive rebound,1,267.0,rebound,defensive,player,False
+6650489,1st Half,217,03:57,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",19-38,player_event,232,Thomas Allard defensive rebound,1,237.0,rebound,defensive,player,False
+6650489,1st Half,221,03:19,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",19-40,player_event,237,Thomas Allard defensive rebound,1,199.0,rebound,defensive,player,False
+6650489,1st Half,223,03:14,Canisius,Penn St.,Penn St.,Team,"Team, rebound defensive",19-40,player_event,240,Team defensive rebound,1,194.0,rebound,defensive,team,False
+6650489,1st Half,225,03:00,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, rebound defensive",19-40,player_event,243,Nate Fouts defensive rebound,1,180.0,rebound,defensive,player,False
+6650489,1st Half,227,02:54,Canisius,Penn St.,Penn St.,Roberts Blums,"Roberts Blums, rebound defensive",19-40,player_event,246,Roberts Blums defensive rebound,1,174.0,rebound,defensive,player,False
+6650489,1st Half,229,02:46,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, rebound defensive",19-40,player_event,249,Clinton Efinda defensive rebound,1,166.0,rebound,defensive,player,False
+6650489,1st Half,239,02:03,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, rebound defensive",22-41,player_event,258,Clinton Efinda defensive rebound,1,123.0,rebound,defensive,player,False
+6650489,1st Half,245,01:53,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",23-41,player_event,263,Ivan Juric defensive rebound,1,113.0,rebound,defensive,player,False
+6650489,1st Half,247,01:40,Canisius,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",23-41,player_event,266,Dasonte Bowen defensive rebound,1,100.0,rebound,defensive,player,False
+6650489,1st Half,251,01:07,Canisius,Penn St.,Penn St.,Brant Byers,"Brant Byers, rebound defensive",23-44,player_event,271,Brant Byers defensive rebound,1,67.0,rebound,defensive,player,False
+6650489,1st Half,255,01:03,Canisius,Penn St.,Penn St.,Team,"Team, rebound defensive",23-44,player_event,274,Team defensive rebound,1,63.0,rebound,defensive,team,False
+6650489,1st Half,265,00:00,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, rebound defensive",26-47,player_event,284,Preist Ryan defensive rebound,1,0.0,rebound,defensive,player,False
+6650489,2nd Half,12,19:36,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, rebound defensive",26-47,player_event,13,Preist Ryan defensive rebound,2,1176.0,rebound,defensive,player,False
+6650489,2nd Half,16,18:08,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, rebound defensive",28-49,player_event,18,Preist Ryan defensive rebound,2,1088.0,rebound,defensive,player,False
+6650489,2nd Half,18,18:07,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",28-49,player_event,21,Ivan Juric defensive rebound,2,1087.0,rebound,defensive,player,False
+6650489,2nd Half,20,17:47,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, rebound defensive",28-49,player_event,24,Preist Ryan defensive rebound,2,1067.0,rebound,defensive,player,False
+6650489,2nd Half,38,15:38,Canisius,Penn St.,Penn St.,François Wibaut,"François Wibaut, rebound defensive",33-56,player_event,42,François Wibaut defensive rebound,2,938.0,rebound,defensive,player,False
+6650489,2nd Half,40,15:30,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",33-56,player_event,45,Roko Prkačin defensive rebound,2,930.0,rebound,defensive,player,False
+6650489,2nd Half,50,15:10,Canisius,Penn St.,Penn St.,Roberts Blums,"Roberts Blums, rebound defensive",33-58,player_event,55,Roberts Blums defensive rebound,2,910.0,rebound,defensive,player,False
+6650489,2nd Half,62,13:26,Canisius,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",35-62,player_event,68,Josh Reed defensive rebound,2,806.0,rebound,defensive,player,False
+6650489,2nd Half,75,12:36,Canisius,Penn St.,Canisius,Preist Ryan,"Preist Ryan, rebound defensive",35-66,player_event,82,Preist Ryan defensive rebound,2,756.0,rebound,defensive,player,False
+6650489,2nd Half,77,12:33,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",35-66,player_event,85,Ivan Juric defensive rebound,2,753.0,rebound,defensive,player,False
+6650489,2nd Half,87,11:23,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",36-70,player_event,94,Ivan Juric defensive rebound,2,683.0,rebound,defensive,player,False
+6650489,2nd Half,97,10:58,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",36-70,player_event,104,Ivan Juric defensive rebound,2,658.0,rebound,defensive,player,False
+6650489,2nd Half,99,10:58,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",36-70,player_event,107,Ivan Juric defensive rebound,2,658.0,rebound,defensive,player,False
+6650489,2nd Half,110,09:58,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, rebound defensive",38-70,player_event,118,Clinton Efinda defensive rebound,2,598.0,rebound,defensive,player,False
+6650489,2nd Half,135,08:32,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, rebound defensive",42-75,player_event,141,Nate Fouts defensive rebound,2,512.0,rebound,defensive,player,False
+6650489,2nd Half,142,08:15,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",44-75,player_event,147,Ivan Juric defensive rebound,2,495.0,rebound,defensive,player,False
+6650489,2nd Half,152,07:11,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",44-79,player_event,158,Thomas Allard defensive rebound,2,431.0,rebound,defensive,player,False
+6650489,2nd Half,154,07:02,Canisius,Penn St.,Canisius,Jerry Guerrero,"Jerry Guerrero, rebound defensive",44-79,player_event,161,Jerry Guerrero defensive rebound,2,422.0,rebound,defensive,player,False
+6650489,2nd Half,159,06:33,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",44-81,player_event,167,Thomas Allard defensive rebound,2,393.0,rebound,defensive,player,False
+6650489,2nd Half,168,05:36,Canisius,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",46-83,player_event,175,Roko Prkačin defensive rebound,2,336.0,rebound,defensive,player,False
+6650489,2nd Half,181,04:43,Canisius,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",49-85,player_event,189,Dasonte Bowen defensive rebound,2,283.0,rebound,defensive,player,False
+6650489,2nd Half,183,04:33,Canisius,Penn St.,Canisius,Clinton Efinda,"Clinton Efinda, rebound defensive",49-85,player_event,192,Clinton Efinda defensive rebound,2,273.0,rebound,defensive,player,False
+6650489,2nd Half,185,04:16,Canisius,Penn St.,Penn St.,Brant Byers,"Brant Byers, rebound defensive",49-85,player_event,195,Brant Byers defensive rebound,2,256.0,rebound,defensive,player,False
+6650489,2nd Half,209,03:04,Canisius,Penn St.,Penn St.,Roberts Blums,"Roberts Blums, rebound defensive",50-89,player_event,217,Roberts Blums defensive rebound,2,184.0,rebound,defensive,player,False
+6650489,2nd Half,213,02:50,Canisius,Penn St.,Canisius,Jerry Guerrero,"Jerry Guerrero, rebound defensive",50-90,player_event,220,Jerry Guerrero defensive rebound,2,170.0,rebound,defensive,player,False
+6650489,2nd Half,218,02:28,Canisius,Penn St.,Canisius,Jerry Guerrero,"Jerry Guerrero, rebound defensive",50-91,player_event,224,Jerry Guerrero defensive rebound,2,148.0,rebound,defensive,player,False
+6650489,2nd Half,224,01:48,Canisius,Penn St.,Canisius,Team,"Team, rebound defensive",54-91,player_event,231,Team defensive rebound,2,108.0,rebound,defensive,team,False
+6650489,2nd Half,228,01:46,Canisius,Penn St.,Penn St.,Reggie Grodin,"Reggie Grodin, rebound defensive",54-91,player_event,234,Reggie Grodin defensive rebound,2,106.0,rebound,defensive,player,False
+6650489,2nd Half,244,00:49,Canisius,Penn St.,Penn St.,Team,"Team, rebound defensive",54-95,player_event,248,Team defensive rebound,2,49.0,rebound,defensive,team,False
+6650489,2nd Half,256,00:00,Canisius,Penn St.,Penn St.,Team,"Team, rebound defensive",57-97,player_event,259,Team defensive rebound,2,0.0,rebound,defensive,team,False

@@ -1,0 +1,35 @@
+Reading ncaa_html_backfill\6664457\6664457_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+              team  points  est_possessions  off_eff  def_eff
+            Morris      55             81.1     67.8    112.6
+South Carolina St.      94             83.5    112.6     67.8
+
+TEAM MINUTES VALIDATION
+              team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+            Morris        12000.0       15             12000            0.0          200.0       PASS
+South Carolina St.        12000.0       13             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 13:51:00 (34-63)
+Sustained analytically final: 2nd Half 13:51:00 (34-63)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 13:51:00 (34-63) — Bryce Adams, 2pt layup 2ndchance;pointsinthepaint;  made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+              team  points est_possessions  off_eff  def_eff
+            Morris      34          50.800     66.9    118.5
+South Carolina St.      63          53.175    118.5     66.9
+Game ID: 6664457
+Total records: 663
+Periods found: 2

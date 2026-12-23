@@ -1,0 +1,78 @@
+period,source_row,clock,team,issue,detail,api_text
+1st Half,9,18:36,American,duplicate_missed_field_goal,,Julen Iturbemisses three point jump shot
+1st Half,12,18:22,Clemson,duplicate_missed_field_goal,,Dylan Faulkner misses two point layup
+1st Half,20,17:00,Clemson,duplicate_missed_field_goal,,Ace Bucknermisses two point jump shot
+1st Half,23,16:52,American,duplicate_missed_field_goal,,Madden Collins misses two point layup
+1st Half,42,15:53,Clemson,duplicate_missed_field_goal,,Cole Certamisses three point jump shot
+1st Half,47,15:28,Clemson,duplicate_missed_field_goal,,Ace Bucknermisses three point jump shot
+1st Half,53,14:43,Clemson,duplicate_missed_field_goal,,Cole Certamisses three point jump shot
+1st Half,60,14:33,Clemson,duplicate_missed_field_goal,,Trent Steinourmisses two point jump shot
+1st Half,68,13:47,American,duplicate_missed_field_goal,,Kade Sebastianmisses three point jump shot
+1st Half,73,13:31,Clemson,duplicate_missed_field_goal,,Cole Certamisses two point jump shot
+1st Half,76,13:17,American,duplicate_missed_field_goal,,Greg Jones misses two point layup
+1st Half,86,12:40,American,duplicate_missed_field_goal,,Julen Iturbemisses three point jump shot
+1st Half,101,11:09,American,duplicate_missed_field_goal,,Eric Michaels misses two point layup
+1st Half,104,11:00,American,duplicate_missed_field_goal,,Madden Collinsmisses three point jump shot
+1st Half,107,10:53,American,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for American-Julen Iturbe
+1st Half,109,10:53,Clemson,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Clemson-Chase Thompson
+1st Half,119,09:41,American,duplicate_missed_field_goal,,Madden Collinsmisses two point jump shot
+1st Half,124,09:14,American,duplicate_missed_field_goal,,Dean Hogansmisses three point jump shot
+1st Half,132,09:00,Clemson,duplicate_missed_field_goal,,David Fuchs misses two point layup
+1st Half,142,08:16,Clemson,duplicate_missed_field_goal,,Chase Thompson misses two point layup
+1st Half,155,07:04,American,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Kade Sebastian turnover (bad pass)
+1st Half,163,05:47,American,duplicate_missed_field_goal,,Wyatt Nausadismisses three point jump shot
+1st Half,166,05:39,Clemson,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Clemson-Dallas Thomas
+1st Half,179,05:01,American,duplicate_missed_field_goal,,Greg Jones misses two point layup
+1st Half,182,04:57,Clemson,duplicate_missed_field_goal,,Ace Bucknermisses three point jump shot
+1st Half,189,04:43,Clemson,duplicate_missed_field_goal,,Chase Thompsonmisses three point jump shot
+1st Half,202,03:39,American,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for American-Kade Sebastian
+1st Half,214,01:58,American,duplicate_missed_field_goal,,Madden Collinsmisses three point jump shot
+1st Half,224,00:50,Clemson,duplicate_missed_field_goal,,Dallas Thomasmisses two point jump shot
+1st Half,233,00:26,Clemson,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Clemson-Ace Buckner
+1st Half,235,00:02,American,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Matt Mayock misses two point layup
+1st Half,236,00:02,American,duplicate_missed_field_goal,,Matt Mayock misses two point layup
+2nd Half,14,18:45,Clemson,duplicate_missed_field_goal,,David Fuchsmisses three point jump shot
+2nd Half,18,18:45,Clemson,duplicate_missed_field_goal,,Cole Certamisses three point jump shot
+2nd Half,21,18:45,Clemson,duplicate_missed_field_goal,,Cole Certa misses two point layup
+2nd Half,33,18:02,American,duplicate_missed_field_goal,,Julen Iturbe misses two point layup
+2nd Half,36,17:56,Clemson,duplicate_missed_field_goal,,Ace Buckner misses two point layup
+2nd Half,43,17:18,American,invalid_or_out_of_order_clock,,Madden Collinsmisses three point jump shot
+2nd Half,45,17:16,American,invalid_or_out_of_order_clock,,Madden Collins misses two point layup
+2nd Half,57,17:05,Clemson,duplicate_missed_field_goal,,Cole Certamisses three point jump shot
+2nd Half,62,16:26,American,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Subbing out for American-Merrick Smith
+2nd Half,71,16:02,American,duplicate_missed_field_goal,,Greg Jonesmisses two point jump shot
+2nd Half,76,15:54,Clemson,duplicate_missed_field_goal,,Cole Certamisses two point jump shot
+2nd Half,82,15:38,American,score_change_differs_from_play,"score change (3, 2); play points (3, 0)",Wyatt Nausadis makes three point jump shot
+2nd Half,88,15:12,Clemson,duplicate_missed_field_goal,,Cole Certamisses three point jump shot
+2nd Half,103,14:34,American,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Dylan Faulkner personal foul (Chris Eagan draws the foul)
+2nd Half,107,14:13,American,duplicate_missed_field_goal,,Wyatt Nausadismisses three point jump shot
+2nd Half,111,13:36,American,duplicate_missed_field_goal,,Wyatt Nausadismisses three point jump shot
+2nd Half,121,12:55,American,score_change_differs_from_play,"score change (2, 1); play points (2, 0)",Madden Collins makes two point layup
+2nd Half,123,12:37,Clemson,duplicate_missed_field_goal,,Dallas Thomasmisses two point jump shot
+2nd Half,141,11:16,Clemson,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Ace Buckner misses three point jump shot
+2nd Half,142,11:16,Clemson,duplicate_missed_field_goal,,Ace Bucknermisses three point jump shot
+2nd Half,145,11:08,American,duplicate_missed_field_goal,,Madden Collins misses two point layup
+2nd Half,161,09:44,Clemson,duplicate_missed_field_goal,,Chase Thompsonmisses three point jump shot
+2nd Half,165,09:01,Clemson,duplicate_missed_field_goal,,Cole Certamisses three point jump shot
+2nd Half,179,08:07,American,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Dallas Thomas personal foul (Madden Collins draws the foul)
+2nd Half,181,07:53,American,duplicate_missed_field_goal,,Madden Collins misses two point layup
+2nd Half,184,07:50,American,duplicate_missed_field_goal,,Merrick Smith misses two point layup
+2nd Half,187,07:47,Clemson,duplicate_missed_field_goal,,Cole Certa misses two point layup
+2nd Half,190,07:43,American,duplicate_missed_field_goal,,Dean Hogansmisses three point jump shot
+2nd Half,202,07:10,Clemson,score_change_differs_from_play,"score change (0, -2); play points (0, 0)",Dylan Faulkner misses two point layup
+2nd Half,203,07:09,Clemson,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Dallas Thomas defensive rebound
+2nd Half,204,07:10,Clemson,invalid_or_out_of_order_clock,,Dallas Thomas misses regular free throw 1 of 1
+2nd Half,207,06:18,Clemson,score_change_differs_from_play,"score change (2, 3); play points (0, 3)",Liutauras Lelevicius makes three point jump shot
+2nd Half,216,05:18,American,duplicate_missed_field_goal,,Wyatt Nausadismisses three point jump shot
+2nd Half,221,05:07,Clemson,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Dylan Faulkner misses regular free throw 2 of 2
+2nd Half,227,03:44,Clemson,duplicate_missed_field_goal,,Liutauras Leleviciusmisses two point jump shot
+2nd Half,231,03:31,American,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Julen Iturbe misses three point jump shot
+2nd Half,232,03:31,American,duplicate_missed_field_goal,,Julen Iturbemisses three point jump shot
+2nd Half,235,03:00,Clemson,duplicate_missed_field_goal,,Chase Thompsonmisses two point jump shot
+2nd Half,238,02:49,American,duplicate_missed_field_goal,,Wyatt Nausadismisses three point jump shot
+2nd Half,242,01:56,American,duplicate_missed_field_goal,,Julen Iturbemisses three point jump shot
+2nd Half,245,01:28,Clemson,duplicate_missed_field_goal,,Liutauras Leleviciusmisses three point jump shot
+2nd Half,248,01:10,Clemson,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Liutauras Lelevicius misses three point jump shot
+2nd Half,249,01:10,Clemson,duplicate_missed_field_goal,,Liutauras Leleviciusmisses three point jump shot
+2nd Half,257,00:43,Clemson,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Tigers 30 second timeout
+2nd Half,260,00:03,Clemson,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Tigers turnover (shot clock violation)

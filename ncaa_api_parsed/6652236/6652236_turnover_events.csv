@@ -1,0 +1,38 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652236,1st Half,14,18:04,Alcorn,Ole Miss,Alcorn,Calvin Sirmans,"Calvin Sirmans, turnover out of bounds",0-2,player_event,15,Calvin Sirmans turnover (out of bounds),1,1084.0,turnover,player,other
+6652236,1st Half,20,17:35,Alcorn,Ole Miss,Alcorn,Calvin Sirmans,"Calvin Sirmans, turnover lostball",0-4,player_event,21,Calvin Sirmans turnover (lost ball),1,1055.0,turnover,player,lost_ball
+6652236,1st Half,25,16:24,Alcorn,Ole Miss,Alcorn,Braylhan Thomas,"Braylhan Thomas, turnover lostball",3-8,player_event,26,Braylhan Thomas turnover (lost ball),1,984.0,turnover,player,lost_ball
+6652236,1st Half,44,15:40,Alcorn,Ole Miss,Alcorn,Ma'Kye Taylor,"Ma'Kye Taylor, turnover lostball",3-10,player_event,43,Ma'Kye Taylor turnover (lost ball),1,940.0,turnover,player,lost_ball
+6652236,1st Half,52,14:57,Alcorn,Ole Miss,Alcorn,Bobby Cannon,"Bobby Cannon, turnover out of bounds",3-13,player_event,50,Bobby Cannon turnover (out of bounds),1,897.0,turnover,player,other
+6652236,1st Half,57,14:08,Alcorn,Ole Miss,Ole Miss,Santiago Trouet,"Santiago Trouet, turnover offensive",3-13,player_event,57,Santiago Trouet turnover (offensive foul),1,848.0,turnover,player,offensive
+6652236,1st Half,66,14:06,Alcorn,Ole Miss,Alcorn,Saxby Sunderland,"Saxby Sunderland, turnover lostball",3-13,player_event,66,Saxby Sunderland turnover (lost ball),1,846.0,turnover,player,lost_ball
+6652236,1st Half,83,13:08,Alcorn,Ole Miss,Ole Miss,Roman Siulepa,"Roman Siulepa, turnover badpass",3-15,player_event,83,Roman Siulepa turnover (bad pass),1,788.0,turnover,player,bad_pass
+6652236,1st Half,101,12:23,Alcorn,Ole Miss,Alcorn,Calvin Sirmans,"Calvin Sirmans, turnover lostball",4-16,player_event,99,Calvin Sirmans turnover (lost ball),1,743.0,turnover,player,lost_ball
+6652236,1st Half,114,11:56,Alcorn,Ole Miss,Alcorn,Braylhan Thomas,"Braylhan Thomas, turnover badpass",4-18,player_event,113,Braylhan Thomas turnover (bad pass),1,716.0,turnover,player,bad_pass
+6652236,1st Half,121,11:16,Alcorn,Ole Miss,Alcorn,Bobby Cannon,"Bobby Cannon, turnover badpass",4-22,player_event,120,Bobby Cannon turnover (bad pass),1,676.0,turnover,player,bad_pass
+6652236,1st Half,129,10:20,Alcorn,Ole Miss,Alcorn,Christian Richardson,"Christian Richardson, turnover offensive",7-22,player_event,130,Christian Richardson turnover (offensive foul),1,620.0,turnover,player,offensive
+6652236,1st Half,155,09:16,Alcorn,Ole Miss,Alcorn,Ma'Kye Taylor,"Ma'Kye Taylor, turnover offensive",7-24,player_event,154,Ma'Kye Taylor turnover (offensive foul),1,556.0,turnover,player,offensive
+6652236,1st Half,207,05:19,Alcorn,Ole Miss,Alcorn,Calvin Sirmans,"Calvin Sirmans, turnover out of bounds",18-35,player_event,207,Calvin Sirmans turnover (out of bounds),1,319.0,turnover,player,other
+6652236,1st Half,218,04:53,Alcorn,Ole Miss,Ole Miss,Adam Clark,"Adam Clark, turnover lostball",18-35,player_event,219,Adam Clark turnover (lost ball),1,293.0,turnover,player,lost_ball
+6652236,1st Half,257,02:05,Alcorn,Ole Miss,Alcorn,Calvin Sirmans,"Calvin Sirmans, turnover badpass",26-43,player_event,260,Calvin Sirmans turnover (bad pass),1,125.0,turnover,player,bad_pass
+6652236,1st Half,259,02:01,Alcorn,Ole Miss,Ole Miss,Patton Pinkins,"Patton Pinkins, turnover lostball",26-43,player_event,262,Patton Pinkins turnover (lost ball),1,121.0,turnover,player,lost_ball
+6652236,1st Half,261,01:57,Alcorn,Ole Miss,Alcorn,Christian Richardson,"Christian Richardson, turnover badpass",26-43,player_event,264,Christian Richardson turnover (bad pass),1,117.0,turnover,player,bad_pass
+6652236,1st Half,284,00:26,Alcorn,Ole Miss,Alcorn,Calvin Sirmans,"Calvin Sirmans, turnover badpass",30-48,player_event,287,Calvin Sirmans turnover (bad pass),1,26.0,turnover,player,bad_pass
+6652236,2nd Half,19,19:14,Alcorn,Ole Miss,Ole Miss,Adam Clark,"Adam Clark, turnover lostball",31-52,player_event,21,Adam Clark turnover (lost ball),2,1154.0,turnover,player,lost_ball
+6652236,2nd Half,25,19:00,Alcorn,Ole Miss,Alcorn,Christian Richardson,"Christian Richardson, turnover lostball",31-52,player_event,27,Christian Richardson turnover (lost ball),2,1140.0,turnover,player,lost_ball
+6652236,2nd Half,33,18:24,Alcorn,Ole Miss,Alcorn,Braylhan Thomas,"Braylhan Thomas, turnover out of bounds",31-54,player_event,34,Braylhan Thomas turnover (out of bounds),2,1104.0,turnover,player,other
+6652236,2nd Half,60,16:15,Alcorn,Ole Miss,Alcorn,Braylhan Thomas,"Braylhan Thomas, turnover offensive",33-60,player_event,64,Braylhan Thomas turnover (offensive foul),2,975.0,turnover,player,offensive
+6652236,2nd Half,141,11:08,Alcorn,Ole Miss,Alcorn,Jayan Walker,"Jayan Walker, turnover badpass",46-74,player_event,146,Jayan Walker turnover (bad pass),2,668.0,turnover,player,bad_pass
+6652236,2nd Half,174,09:40,Alcorn,Ole Miss,Ole Miss,Roman Siulepa,"Roman Siulepa, turnover lostball",48-78,player_event,178,Roman Siulepa turnover (lost ball),2,580.0,turnover,player,lost_ball
+6652236,2nd Half,176,09:28,Alcorn,Ole Miss,Alcorn,Nigel Thomas,"Nigel Thomas, turnover badpass",48-78,player_event,180,Nigel Thomas turnover (bad pass),2,568.0,turnover,player,bad_pass
+6652236,2nd Half,188,09:00,Alcorn,Ole Miss,Alcorn,Jahseem Felton,"Jahseem Felton, turnover badpass",48-79,player_event,192,Jahseem Felton turnover (bad pass),2,540.0,turnover,player,bad_pass
+6652236,2nd Half,195,07:56,Alcorn,Ole Miss,Alcorn,Calvin Sirmans,"Calvin Sirmans, turnover badpass",50-83,player_event,199,Calvin Sirmans turnover (bad pass),2,476.0,turnover,player,bad_pass
+6652236,2nd Half,224,06:44,Alcorn,Ole Miss,Alcorn,Saxby Sunderland,"Saxby Sunderland, turnover badpass",50-85,player_event,230,Saxby Sunderland turnover (bad pass),2,404.0,turnover,player,bad_pass
+6652236,2nd Half,233,06:18,Alcorn,Ole Miss,Ole Miss,Dasear Haskins,"Dasear Haskins, turnover lostball",50-85,player_event,240,Dasear Haskins turnover (lost ball),2,378.0,turnover,player,lost_ball
+6652236,2nd Half,235,06:16,Alcorn,Ole Miss,Alcorn,Bobby Cannon,"Bobby Cannon, turnover badpass",50-85,player_event,242,Bobby Cannon turnover (bad pass),2,376.0,turnover,player,bad_pass
+6652236,2nd Half,259,03:45,Alcorn,Ole Miss,Alcorn,Adam Tokpah,"Adam Tokpah, turnover badpass",52-91,player_event,270,Adam Tokpah turnover (bad pass),2,225.0,turnover,player,bad_pass
+6652236,2nd Half,265,03:28,Alcorn,Ole Miss,Alcorn,Bobby Cannon,"Bobby Cannon, turnover badpass",52-92,player_event,275,Bobby Cannon turnover (bad pass),2,208.0,turnover,player,bad_pass
+6652236,2nd Half,268,03:12,Alcorn,Ole Miss,Ole Miss,Stefan Cicic,"Stefan Cicic, turnover lostball",52-92,player_event,278,Stefan Cicic turnover (lost ball),2,192.0,turnover,player,lost_ball
+6652236,2nd Half,271,02:45,Alcorn,Ole Miss,Ole Miss,Yohance Connor,"Yohance Connor, turnover lostball",52-92,player_event,282,Yohance Connor turnover (lost ball),2,165.0,turnover,player,lost_ball
+6652236,2nd Half,301,01:10,Alcorn,Ole Miss,Ole Miss,Zach Day,"Zach Day, turnover badpass",53-96,player_event,312,Zach Day turnover (bad pass),2,70.0,turnover,player,bad_pass
+6652236,2nd Half,313,00:22,Alcorn,Ole Miss,Ole Miss,Stefan Cicic,"Stefan Cicic, turnover lostball",56-99,player_event,323,Stefan Cicic turnover (lost ball),2,22.0,turnover,player,lost_ball

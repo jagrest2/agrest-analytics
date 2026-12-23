@@ -1,0 +1,88 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650256,1st Half,3,19:37,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",0-0,player_event,4,Somto Cyril defensive rebound,1,1177.0,rebound,defensive,player,False
+6650256,1st Half,16,17:11,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",7-7,player_event,18,Rueben Chinyelu defensive rebound,1,1031.0,rebound,defensive,player,False
+6650256,1st Half,20,17:11,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",7-7,player_event,21,Team defensive rebound,1,1031.0,rebound,defensive,team,False
+6650256,1st Half,23,16:33,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",9-8,player_event,25,Shelton Henderson defensive rebound,1,993.0,rebound,defensive,player,False
+6650256,1st Half,35,16:03,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",11-8,player_event,37,Shelton Henderson defensive rebound,1,963.0,rebound,defensive,player,False
+6650256,1st Half,49,15:24,Miami (FL),Florida,Florida,Urban Klavzar,"Urban Klavzar, rebound defensive",12-10,player_event,49,Urban Klavzar defensive rebound,1,924.0,rebound,defensive,player,False
+6650256,1st Half,51,15:07,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",12-10,player_event,52,Shelton Henderson defensive rebound,1,907.0,rebound,defensive,player,False
+6650256,1st Half,58,15:01,Miami (FL),Florida,Florida,Domen Petrovic,"Domen Petrovic, rebound defensive",12-10,player_event,58,Domen Petrovic defensive rebound,1,901.0,rebound,defensive,player,False
+6650256,1st Half,62,14:16,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, rebound defensive",12-13,player_event,63,Boogie Fland defensive rebound,1,856.0,rebound,defensive,player,False
+6650256,1st Half,72,13:45,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",15-13,player_event,74,Shelton Henderson defensive rebound,1,825.0,rebound,defensive,player,False
+6650256,1st Half,82,12:31,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",15-15,player_event,85,Somto Cyril defensive rebound,1,751.0,rebound,defensive,player,False
+6650256,1st Half,84,12:27,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",15-15,player_event,88,Rueben Chinyelu defensive rebound,1,747.0,rebound,defensive,player,False
+6650256,1st Half,86,12:17,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, rebound defensive",15-15,player_event,91,Dante Allen defensive rebound,1,737.0,rebound,defensive,player,False
+6650256,1st Half,94,12:15,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",17-15,player_event,98,Rueben Chinyelu defensive rebound,1,735.0,rebound,defensive,player,False
+6650256,1st Half,101,11:41,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",17-15,player_event,106,Thomas Haugh defensive rebound,1,701.0,rebound,defensive,player,False
+6650256,1st Half,114,10:36,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, rebound defensive",17-21,player_event,119,Malik Reneau defensive rebound,1,636.0,rebound,defensive,player,False
+6650256,1st Half,116,10:28,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, rebound defensive",17-21,player_event,122,Dante Allen defensive rebound,1,628.0,rebound,defensive,player,False
+6650256,1st Half,137,08:37,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, rebound defensive",21-28,player_event,143,Alex Condon defensive rebound,1,517.0,rebound,defensive,player,False
+6650256,1st Half,156,07:11,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",23-30,player_event,162,Rueben Chinyelu defensive rebound,1,431.0,rebound,defensive,player,False
+6650256,1st Half,160,06:43,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, rebound defensive",23-33,player_event,167,Robert Miller III defensive rebound,1,403.0,rebound,defensive,player,False
+6650256,1st Half,169,06:24,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, rebound defensive",25-33,player_event,176,Acaden Lewis defensive rebound,1,384.0,rebound,defensive,player,False
+6650256,1st Half,174,06:03,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",25-33,player_event,182,Rueben Chinyelu defensive rebound,1,363.0,rebound,defensive,player,False
+6650256,1st Half,185,05:41,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",25-35,player_event,191,Thomas Haugh defensive rebound,1,341.0,rebound,defensive,player,False
+6650256,1st Half,187,05:41,Miami (FL),Florida,Miami (FL),Brent Bland,"Brent Bland, rebound defensive",25-35,player_event,193,Brent Bland defensive rebound,1,341.0,rebound,defensive,player,False
+6650256,1st Half,200,04:45,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, rebound defensive",25-38,player_event,205,Robert Miller III defensive rebound,1,285.0,rebound,defensive,player,False
+6650256,1st Half,202,04:44,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",25-38,player_event,207,Thomas Haugh defensive rebound,1,284.0,rebound,defensive,player,False
+6650256,1st Half,216,03:14,Miami (FL),Florida,Florida,Urban Klavzar,"Urban Klavzar, rebound defensive",30-41,player_event,222,Urban Klavzar defensive rebound,1,194.0,rebound,defensive,player,False
+6650256,1st Half,218,03:01,Miami (FL),Florida,Miami (FL),Team,"Team, rebound defensive",30-41,player_event,225,Team defensive rebound,1,181.0,rebound,defensive,team,False
+6650256,1st Half,222,02:33,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",32-41,player_event,229,Thomas Haugh defensive rebound,1,153.0,rebound,defensive,player,False
+6650256,1st Half,226,02:27,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",32-41,player_event,232,Team defensive rebound,1,147.0,rebound,defensive,team,False
+6650256,1st Half,233,01:42,Miami (FL),Florida,Florida,Isaiah Brown,"Isaiah Brown, rebound defensive",32-42,player_event,240,Isaiah Brown defensive rebound,1,102.0,rebound,defensive,player,False
+6650256,1st Half,249,00:40,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",36-46,player_event,253,Team defensive rebound,1,40.0,rebound,defensive,team,False
+6650256,1st Half,253,00:40,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, rebound defensive",36-46,player_event,257,Dante Allen defensive rebound,1,40.0,rebound,defensive,player,False
+6650256,1st Half,255,00:06,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",36-46,player_event,260,Thomas Haugh defensive rebound,1,6.0,rebound,defensive,player,False
+6650256,1st Half,257,00:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, rebound defensive",36-46,player_event,263,Acaden Lewis defensive rebound,1,0.0,rebound,defensive,player,False
+6650256,2nd Half,12,18:57,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",38-46,player_event,13,Caleb Gaskins defensive rebound,2,1137.0,rebound,defensive,player,False
+6650256,2nd Half,21,18:08,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",41-46,player_event,20,Team defensive rebound,2,1088.0,rebound,defensive,team,False
+6650256,2nd Half,23,18:08,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",41-46,player_event,22,Shelton Henderson defensive rebound,2,1088.0,rebound,defensive,player,False
+6650256,2nd Half,45,16:04,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",46-53,player_event,44,Somto Cyril defensive rebound,2,964.0,rebound,defensive,player,False
+6650256,2nd Half,47,15:52,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",46-53,player_event,47,Somto Cyril defensive rebound,2,952.0,rebound,defensive,player,False
+6650256,2nd Half,56,15:19,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",48-53,player_event,56,Thomas Haugh defensive rebound,2,919.0,rebound,defensive,player,False
+6650256,2nd Half,58,15:09,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, rebound defensive",48-53,player_event,59,Acaden Lewis defensive rebound,2,909.0,rebound,defensive,player,False
+6650256,2nd Half,62,15:07,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",49-53,player_event,62,Somto Cyril defensive rebound,2,907.0,rebound,defensive,player,False
+6650256,2nd Half,65,14:44,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",51-53,player_event,66,Somto Cyril defensive rebound,2,884.0,rebound,defensive,player,False
+6650256,2nd Half,67,14:20,Miami (FL),Florida,Florida,Domen Petrovic,"Domen Petrovic, rebound defensive",51-53,player_event,69,Domen Petrovic defensive rebound,2,860.0,rebound,defensive,player,False
+6650256,2nd Half,80,13:24,Miami (FL),Florida,Florida,Domen Petrovic,"Domen Petrovic, rebound defensive",51-56,player_event,83,Domen Petrovic defensive rebound,2,804.0,rebound,defensive,player,False
+6650256,2nd Half,86,12:46,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",51-59,player_event,90,Thomas Haugh defensive rebound,2,766.0,rebound,defensive,player,False
+6650256,2nd Half,90,12:46,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",51-59,player_event,93,Team defensive rebound,2,766.0,rebound,defensive,team,False
+6650256,2nd Half,99,11:55,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, rebound defensive",53-60,player_event,103,Boogie Fland defensive rebound,2,715.0,rebound,defensive,player,False
+6650256,2nd Half,101,11:48,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, rebound defensive",53-60,player_event,106,Dante Allen defensive rebound,2,708.0,rebound,defensive,player,False
+6650256,2nd Half,103,11:40,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",53-60,player_event,109,Rueben Chinyelu defensive rebound,2,700.0,rebound,defensive,player,False
+6650256,2nd Half,112,11:36,Miami (FL),Florida,Miami (FL),Nick Dorn,"Nick Dorn, rebound defensive",53-61,player_event,117,Nick Dorn defensive rebound,2,696.0,rebound,defensive,player,False
+6650256,2nd Half,120,11:07,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",55-61,player_event,124,Rueben Chinyelu defensive rebound,2,667.0,rebound,defensive,player,False
+6650256,2nd Half,128,10:46,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, rebound defensive",55-61,player_event,132,Alex Condon defensive rebound,2,646.0,rebound,defensive,player,False
+6650256,2nd Half,131,10:22,Miami (FL),Florida,Florida,Isaiah Brown,"Isaiah Brown, rebound defensive",55-63,player_event,136,Isaiah Brown defensive rebound,2,622.0,rebound,defensive,player,False
+6650256,2nd Half,147,09:46,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",55-66,player_event,153,Thomas Haugh defensive rebound,2,586.0,rebound,defensive,player,False
+6650256,2nd Half,149,09:15,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, rebound defensive",55-66,player_event,156,Acaden Lewis defensive rebound,2,555.0,rebound,defensive,player,False
+6650256,2nd Half,151,09:06,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, rebound defensive",55-66,player_event,159,Alex Condon defensive rebound,2,546.0,rebound,defensive,player,False
+6650256,2nd Half,153,09:00,Miami (FL),Florida,Miami (FL),Brent Bland,"Brent Bland, rebound defensive",55-66,player_event,162,Brent Bland defensive rebound,2,540.0,rebound,defensive,player,False
+6650256,2nd Half,159,08:52,Miami (FL),Florida,Miami (FL),Team,"Team, rebound defensive",56-66,player_event,167,Team defensive rebound,2,532.0,rebound,defensive,team,False
+6650256,2nd Half,161,08:41,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",56-66,player_event,170,Rueben Chinyelu defensive rebound,2,521.0,rebound,defensive,player,False
+6650256,2nd Half,169,08:40,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",56-66,player_event,177,Somto Cyril defensive rebound,2,520.0,rebound,defensive,player,False
+6650256,2nd Half,179,07:38,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, rebound defensive",58-66,player_event,187,Alex Condon defensive rebound,2,458.0,rebound,defensive,player,False
+6650256,2nd Half,189,07:06,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",60-68,player_event,195,Thomas Haugh defensive rebound,2,426.0,rebound,defensive,player,False
+6650256,2nd Half,193,06:34,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",60-68,player_event,200,Rueben Chinyelu defensive rebound,2,394.0,rebound,defensive,player,False
+6650256,2nd Half,197,06:10,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",60-68,player_event,205,Rueben Chinyelu defensive rebound,2,370.0,rebound,defensive,player,False
+6650256,2nd Half,199,06:06,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",60-68,player_event,208,Shelton Henderson defensive rebound,2,366.0,rebound,defensive,player,False
+6650256,2nd Half,201,05:53,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",60-68,player_event,211,Rueben Chinyelu defensive rebound,2,353.0,rebound,defensive,player,False
+6650256,2nd Half,205,05:53,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",60-68,player_event,214,Team defensive rebound,2,353.0,rebound,defensive,team,False
+6650256,2nd Half,210,05:10,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",60-69,player_event,220,Shelton Henderson defensive rebound,2,310.0,rebound,defensive,player,False
+6650256,2nd Half,214,05:05,Miami (FL),Florida,Miami (FL),Team,"Team, rebound defensive",60-69,player_event,223,Team defensive rebound,2,305.0,rebound,defensive,team,False
+6650256,2nd Half,222,04:35,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",61-69,player_event,232,Caleb Gaskins defensive rebound,2,275.0,rebound,defensive,player,False
+6650256,2nd Half,228,04:35,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, rebound defensive",62-69,player_event,237,Thomas Haugh defensive rebound,2,275.0,rebound,defensive,player,False
+6650256,2nd Half,230,04:15,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, rebound defensive",62-69,player_event,240,Malik Reneau defensive rebound,2,255.0,rebound,defensive,player,False
+6650256,2nd Half,232,04:06,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, rebound defensive",62-69,player_event,243,Alex Condon defensive rebound,2,246.0,rebound,defensive,player,False
+6650256,2nd Half,243,03:55,Miami (FL),Florida,Miami (FL),Team,"Team, rebound defensive",62-71,player_event,255,Team defensive rebound,2,235.0,rebound,defensive,team,False
+6650256,2nd Half,245,03:46,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, rebound defensive",62-71,player_event,258,Alex Condon defensive rebound,2,226.0,rebound,defensive,player,False
+6650256,2nd Half,249,03:19,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, rebound defensive",62-71,player_event,263,Alex Condon defensive rebound,2,199.0,rebound,defensive,player,False
+6650256,2nd Half,251,03:01,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, rebound defensive",62-71,player_event,266,Malik Reneau defensive rebound,2,181.0,rebound,defensive,player,False
+6650256,2nd Half,255,03:01,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",63-71,player_event,269,Team defensive rebound,2,181.0,rebound,defensive,team,False
+6650256,2nd Half,260,02:06,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",63-71,player_event,275,Rueben Chinyelu defensive rebound,2,126.0,rebound,defensive,player,False
+6650256,2nd Half,266,01:50,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",63-72,player_event,280,Caleb Gaskins defensive rebound,2,110.0,rebound,defensive,player,False
+6650256,2nd Half,268,01:28,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, rebound defensive",63-72,player_event,283,Rueben Chinyelu defensive rebound,2,88.0,rebound,defensive,player,False
+6650256,2nd Half,284,01:18,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, rebound defensive",65-74,player_event,297,Boogie Fland defensive rebound,2,78.0,rebound,defensive,player,False
+6650256,2nd Half,292,01:03,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",65-74,player_event,304,Team defensive rebound,2,63.0,rebound,defensive,team,False
+6650256,2nd Half,305,00:35,Miami (FL),Florida,Florida,Team,"Team, rebound defensive",67-77,player_event,317,Team defensive rebound,2,35.0,rebound,defensive,team,False
+6650256,2nd Half,309,00:02,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",67-77,player_event,322,Shelton Henderson defensive rebound,2,2.0,rebound,defensive,player,False

@@ -1,0 +1,89 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649404,1st Half,6,18:44,Manhattan,Maine,Maine,Ace Flagg,"Ace Flagg, foul shooting",2-2,player_event,7,Ace Flagg shooting foul (Josiah Sabino draws the foul),1,1124.0,foul_committed,shooting
+6649404,1st Half,7,18:44,Manhattan,Maine,Manhattan,Josiah Sabino,"Josiah Sabino, foulon",2-2,player_event,7,Ace Flagg shooting foul (Josiah Sabino draws the foul),1,1124.0,foul_drawn,
+6649404,1st Half,14,17:57,Manhattan,Maine,Maine,Darius Lopes,"Darius Lopes, foul shooting",4-2,player_event,17,Darius Lopes shooting foul (Ben Tweedy draws the foul),1,1077.0,foul_committed,shooting
+6649404,1st Half,15,17:57,Manhattan,Maine,Manhattan,Ben Tweedy,"Ben Tweedy, foulon",4-2,player_event,17,Darius Lopes shooting foul (Ben Tweedy draws the foul),1,1077.0,foul_drawn,
+6649404,1st Half,24,16:58,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foul personal",5-5,player_event,28,Ben Pearce personal foul (Killian Gribben draws the foul),1,1018.0,foul_committed,personal
+6649404,1st Half,25,16:58,Manhattan,Maine,Maine,Killian Gribben,"Killian Gribben, foulon",5-5,player_event,28,Ben Pearce personal foul (Killian Gribben draws the foul),1,1018.0,foul_drawn,
+6649404,1st Half,29,16:19,Manhattan,Maine,Maine,DeAndre Williams,"DeAndre Williams, foul shooting",7-5,player_event,33,DeAndre Williams shooting foul (Josiah Sabino draws the foul),1,979.0,foul_committed,shooting
+6649404,1st Half,30,16:19,Manhattan,Maine,Manhattan,Josiah Sabino,"Josiah Sabino, foulon",7-5,player_event,33,DeAndre Williams shooting foul (Josiah Sabino draws the foul),1,979.0,foul_drawn,
+6649404,1st Half,36,16:09,Manhattan,Maine,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, foul shooting",8-7,player_event,39,Ognjen Stankovic shooting foul (Yanis Bamba draws the foul),1,969.0,foul_committed,shooting
+6649404,1st Half,37,16:09,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foulon",8-7,player_event,39,Ognjen Stankovic shooting foul (Yanis Bamba draws the foul),1,969.0,foul_drawn,
+6649404,1st Half,54,14:57,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foul personal",8-7,player_event,59,Yanis Bamba personal foul (Josiah Sabino draws the foul),1,897.0,foul_committed,personal
+6649404,1st Half,55,14:57,Manhattan,Maine,Manhattan,Josiah Sabino,"Josiah Sabino, foulon",8-7,player_event,59,Yanis Bamba personal foul (Josiah Sabino draws the foul),1,897.0,foul_drawn,
+6649404,1st Half,65,14:17,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foul personal",8-9,player_event,72,Yanis Bamba personal foul (Dusan Eric draws the foul),1,857.0,foul_committed,personal
+6649404,1st Half,66,14:17,Manhattan,Maine,Manhattan,Dusan Eric,"Dusan Eric, foulon",8-9,player_event,72,Yanis Bamba personal foul (Dusan Eric draws the foul),1,857.0,foul_drawn,
+6649404,1st Half,74,13:30,Manhattan,Maine,Maine,Caleb Crawford,"Caleb Crawford, foul personal",8-9,player_event,81,Caleb Crawford personal foul (Ben Pearce draws the foul),1,810.0,foul_committed,personal
+6649404,1st Half,75,13:30,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foulon",8-9,player_event,81,Caleb Crawford personal foul (Ben Pearce draws the foul),1,810.0,foul_drawn,
+6649404,1st Half,86,11:42,Manhattan,Maine,Maine,Caleb Crawford,"Caleb Crawford, foul personal",8-15,player_event,94,Caleb Crawford personal foul (Dusan Eric draws the foul),1,702.0,foul_committed,personal
+6649404,1st Half,87,11:42,Manhattan,Maine,Manhattan,Dusan Eric,"Dusan Eric, foulon",8-15,player_event,94,Caleb Crawford personal foul (Dusan Eric draws the foul),1,702.0,foul_drawn,
+6649404,1st Half,108,10:04,Manhattan,Maine,Manhattan,Liam McChesney,"Liam McChesney, foul personal",10-15,player_event,118,Liam McChesney personal foul (Ace Flagg draws the foul),1,604.0,foul_committed,personal
+6649404,1st Half,109,10:04,Manhattan,Maine,Maine,Ace Flagg,"Ace Flagg, foulon",10-15,player_event,118,Liam McChesney personal foul (Ace Flagg draws the foul),1,604.0,foul_drawn,
+6649404,1st Half,116,09:46,Manhattan,Maine,Manhattan,Quron Elliott,"Quron Elliott, foul personal",10-15,player_event,125,Quron Elliott personal foul (Darius Lopes draws the foul),1,586.0,foul_committed,personal
+6649404,1st Half,117,09:46,Manhattan,Maine,Maine,Darius Lopes,"Darius Lopes, foulon",10-15,player_event,125,Quron Elliott personal foul (Darius Lopes draws the foul),1,586.0,foul_drawn,
+6649404,1st Half,126,09:24,Manhattan,Maine,Maine,Hudson Franz,"Hudson Franz, foul personal",10-15,player_event,135,Hudson Franz personal foul (Ben Pearce draws the foul),1,564.0,foul_committed,personal
+6649404,1st Half,127,09:24,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foulon",10-15,player_event,135,Hudson Franz personal foul (Ben Pearce draws the foul),1,564.0,foul_drawn,
+6649404,1st Half,132,09:22,Manhattan,Maine,Maine,Ace Flagg,"Ace Flagg, foul personal",10-15,player_event,140,Ace Flagg personal foul (Ognjen Stankovic draws the foul),1,562.0,foul_committed,personal
+6649404,1st Half,133,09:22,Manhattan,Maine,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, foulon",10-15,player_event,140,Ace Flagg personal foul (Ognjen Stankovic draws the foul),1,562.0,foul_drawn,
+6649404,1st Half,154,07:50,Manhattan,Maine,Maine,Killian Gribben,"Killian Gribben, foul shooting",10-17,player_event,162,Killian Gribben shooting foul (Kevin Kearney draws the foul),1,470.0,foul_committed,shooting
+6649404,1st Half,155,07:50,Manhattan,Maine,Manhattan,Kevin Kearney,"Kevin Kearney, foulon",10-17,player_event,162,Killian Gribben shooting foul (Kevin Kearney draws the foul),1,470.0,foul_drawn,
+6649404,1st Half,168,07:00,Manhattan,Maine,Manhattan,Quron Elliott,"Quron Elliott, foul personal",11-17,player_event,176,Quron Elliott personal foul (DeAndre Williams draws the foul),1,420.0,foul_committed,personal
+6649404,1st Half,169,07:00,Manhattan,Maine,Maine,DeAndre Williams,"DeAndre Williams, foulon",11-17,player_event,176,Quron Elliott personal foul (DeAndre Williams draws the foul),1,420.0,foul_drawn,
+6649404,1st Half,176,06:42,Manhattan,Maine,Maine,Killian Gribben,"Killian Gribben, foul shooting",13-19,player_event,183,Killian Gribben shooting foul (Josiah Sabino draws the foul),1,402.0,foul_committed,shooting
+6649404,1st Half,177,06:42,Manhattan,Maine,Manhattan,Josiah Sabino,"Josiah Sabino, foulon",13-19,player_event,183,Killian Gribben shooting foul (Josiah Sabino draws the foul),1,402.0,foul_drawn,
+6649404,1st Half,190,05:14,Manhattan,Maine,Manhattan,Ben Tweedy,"Ben Tweedy, foul personal",16-19,player_event,198,Ben Tweedy personal foul (Ayden Evans draws the foul),1,314.0,foul_committed,personal
+6649404,1st Half,191,05:14,Manhattan,Maine,Maine,Ayden Evans,"Ayden Evans, foulon",16-19,player_event,198,Ben Tweedy personal foul (Ayden Evans draws the foul),1,314.0,foul_drawn,
+6649404,1st Half,213,03:04,Manhattan,Maine,Manhattan,Kevin Kearney,"Kevin Kearney, foul personal",20-22,player_event,222,Kevin Kearney personal foul (Wyatt Triestman draws the foul),1,184.0,foul_committed,personal
+6649404,1st Half,214,03:04,Manhattan,Maine,Maine,Wyatt Triestman,"Wyatt Triestman, foulon",20-22,player_event,222,Kevin Kearney personal foul (Wyatt Triestman draws the foul),1,184.0,foul_drawn,
+6649404,1st Half,235,00:38,Manhattan,Maine,Manhattan,Kevin Kearney,"Kevin Kearney, foul shooting",27-29,player_event,245,Kevin Kearney shooting foul (Villiam Garcia Adsten draws the foul),1,38.0,foul_committed,shooting
+6649404,1st Half,236,00:38,Manhattan,Maine,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foulon",27-29,player_event,245,Kevin Kearney shooting foul (Villiam Garcia Adsten draws the foul),1,38.0,foul_drawn,
+6649404,2nd Half,38,14:55,Manhattan,Maine,Maine,Ace Flagg,"Ace Flagg, foul personal",36-39,player_event,45,Ace Flagg personal foul (Ben Tweedy draws the foul),2,895.0,foul_committed,personal
+6649404,2nd Half,39,14:55,Manhattan,Maine,Manhattan,Ben Tweedy,"Ben Tweedy, foulon",36-39,player_event,45,Ace Flagg personal foul (Ben Tweedy draws the foul),2,895.0,foul_drawn,
+6649404,2nd Half,47,14:50,Manhattan,Maine,Maine,Darius Lopes,"Darius Lopes, foul shooting",36-39,player_event,53,Darius Lopes shooting foul (Ben Pearce draws the foul),2,890.0,foul_committed,shooting
+6649404,2nd Half,48,14:50,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foulon",36-39,player_event,53,Darius Lopes shooting foul (Ben Pearce draws the foul),2,890.0,foul_drawn,
+6649404,2nd Half,54,13:50,Manhattan,Maine,Manhattan,Josiah Sabino,"Josiah Sabino, foul personal",41-39,player_event,59,Josiah Sabino personal foul (Yanis Bamba draws the foul),2,830.0,foul_committed,personal
+6649404,2nd Half,55,13:50,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foulon",41-39,player_event,59,Josiah Sabino personal foul (Yanis Bamba draws the foul),2,830.0,foul_drawn,
+6649404,2nd Half,56,13:50,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foul personal",41-39,player_event,60,Ben Pearce personal foul (Hudson Franz draws the foul),2,830.0,foul_committed,personal
+6649404,2nd Half,57,13:50,Manhattan,Maine,Maine,Hudson Franz,"Hudson Franz, foulon",41-39,player_event,60,Ben Pearce personal foul (Hudson Franz draws the foul),2,830.0,foul_drawn,
+6649404,2nd Half,58,13:48,Manhattan,Maine,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, foul personal",41-39,player_event,61,Ognjen Stankovic personal foul (Yanis Bamba draws the foul),2,828.0,foul_committed,personal
+6649404,2nd Half,59,13:48,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foulon",41-39,player_event,61,Ognjen Stankovic personal foul (Yanis Bamba draws the foul),2,828.0,foul_drawn,
+6649404,2nd Half,66,12:44,Manhattan,Maine,Maine,DeAndre Williams,"DeAndre Williams, foul shooting",41-43,player_event,68,DeAndre Williams shooting foul (Josiah Sabino draws the foul),2,764.0,foul_committed,shooting
+6649404,2nd Half,67,12:44,Manhattan,Maine,Manhattan,Josiah Sabino,"Josiah Sabino, foulon",41-43,player_event,68,DeAndre Williams shooting foul (Josiah Sabino draws the foul),2,764.0,foul_drawn,
+6649404,2nd Half,75,11:33,Manhattan,Maine,Maine,Ayden Evans,"Ayden Evans, foul personal",44-47,player_event,77,Ayden Evans personal foul (Josiah Sabino draws the foul),2,693.0,foul_committed,personal
+6649404,2nd Half,76,11:33,Manhattan,Maine,Manhattan,Josiah Sabino,"Josiah Sabino, foulon",44-47,player_event,77,Ayden Evans personal foul (Josiah Sabino draws the foul),2,693.0,foul_drawn,
+6649404,2nd Half,86,11:09,Manhattan,Maine,Manhattan,Kevin Kearney,"Kevin Kearney, foul personal",44-47,player_event,88,Kevin Kearney personal foul (Yanis Bamba draws the foul),2,669.0,foul_committed,personal
+6649404,2nd Half,87,11:09,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foulon",44-47,player_event,88,Kevin Kearney personal foul (Yanis Bamba draws the foul),2,669.0,foul_drawn,
+6649404,2nd Half,104,08:58,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foul personal",48-51,player_event,106,Ben Pearce personal foul (Ayden Evans draws the foul),2,538.0,foul_committed,personal
+6649404,2nd Half,105,08:58,Manhattan,Maine,Maine,Ayden Evans,"Ayden Evans, foulon",48-51,player_event,106,Ben Pearce personal foul (Ayden Evans draws the foul),2,538.0,foul_drawn,
+6649404,2nd Half,110,08:26,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foul shooting",48-54,player_event,111,Yanis Bamba shooting foul (Ben Tweedy draws the foul),2,506.0,foul_committed,shooting
+6649404,2nd Half,111,08:26,Manhattan,Maine,Manhattan,Ben Tweedy,"Ben Tweedy, foulon",48-54,player_event,111,Yanis Bamba shooting foul (Ben Tweedy draws the foul),2,506.0,foul_drawn,
+6649404,2nd Half,124,07:40,Manhattan,Maine,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foul shooting",51-54,player_event,126,Villiam Garcia Adsten shooting foul (Ben Pearce draws the foul),2,460.0,foul_committed,shooting
+6649404,2nd Half,125,07:40,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foulon",51-54,player_event,126,Villiam Garcia Adsten shooting foul (Ben Pearce draws the foul),2,460.0,foul_drawn,
+6649404,2nd Half,139,06:57,Manhattan,Maine,Manhattan,Kevin Kearney,"Kevin Kearney, foul shooting",52-54,player_event,141,Kevin Kearney shooting foul (Yanis Bamba draws the foul),2,417.0,foul_committed,shooting
+6649404,2nd Half,140,06:57,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foulon",52-54,player_event,141,Kevin Kearney shooting foul (Yanis Bamba draws the foul),2,417.0,foul_drawn,
+6649404,2nd Half,146,06:19,Manhattan,Maine,Maine,Ace Flagg,"Ace Flagg, foul shooting",54-55,player_event,147,Ace Flagg shooting foul (Isaac Johnson draws the foul),2,379.0,foul_committed,shooting
+6649404,2nd Half,147,06:19,Manhattan,Maine,Manhattan,Isaac Johnson,"Isaac Johnson, foulon",54-55,player_event,147,Ace Flagg shooting foul (Isaac Johnson draws the foul),2,379.0,foul_drawn,
+6649404,2nd Half,152,06:08,Manhattan,Maine,Manhattan,Ben Tweedy,"Ben Tweedy, foul personal",54-55,player_event,152,Ben Tweedy personal foul (DeAndre Williams draws the foul),2,368.0,foul_committed,personal
+6649404,2nd Half,153,06:08,Manhattan,Maine,Maine,DeAndre Williams,"DeAndre Williams, foulon",54-55,player_event,152,Ben Tweedy personal foul (DeAndre Williams draws the foul),2,368.0,foul_drawn,
+6649404,2nd Half,156,06:02,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foul personal",54-55,player_event,155,Ben Pearce personal foul (Yanis Bamba draws the foul),2,362.0,foul_committed,personal
+6649404,2nd Half,157,06:02,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foulon",54-55,player_event,155,Ben Pearce personal foul (Yanis Bamba draws the foul),2,362.0,foul_drawn,
+6649404,2nd Half,162,05:38,Manhattan,Maine,Maine,Killian Gribben,"Killian Gribben, foul shooting",54-55,player_event,160,Killian Gribben shooting foul (Isaac Johnson draws the foul),2,338.0,foul_committed,shooting
+6649404,2nd Half,163,05:38,Manhattan,Maine,Manhattan,Isaac Johnson,"Isaac Johnson, foulon",54-55,player_event,160,Killian Gribben shooting foul (Isaac Johnson draws the foul),2,338.0,foul_drawn,
+6649404,2nd Half,168,05:29,Manhattan,Maine,Manhattan,Isaac Johnson,"Isaac Johnson, foul personal",55-55,player_event,165,Isaac Johnson personal foul (Killian Gribben draws the foul),2,329.0,foul_committed,personal
+6649404,2nd Half,169,05:29,Manhattan,Maine,Maine,Killian Gribben,"Killian Gribben, foulon",55-55,player_event,165,Isaac Johnson personal foul (Killian Gribben draws the foul),2,329.0,foul_drawn,
+6649404,2nd Half,174,05:15,Manhattan,Maine,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foul shooting",55-56,player_event,170,Villiam Garcia Adsten shooting foul (Ben Pearce draws the foul),2,315.0,foul_committed,shooting
+6649404,2nd Half,175,05:15,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foulon",55-56,player_event,170,Villiam Garcia Adsten shooting foul (Ben Pearce draws the foul),2,315.0,foul_drawn,
+6649404,2nd Half,184,04:36,Manhattan,Maine,Maine,Yanis Bamba,"Yanis Bamba, foul personal",56-56,player_event,181,Yanis Bamba personal foul (Ognjen Stankovic draws the foul),2,276.0,foul_committed,personal
+6649404,2nd Half,185,04:36,Manhattan,Maine,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, foulon",56-56,player_event,181,Yanis Bamba personal foul (Ognjen Stankovic draws the foul),2,276.0,foul_drawn,
+6649404,2nd Half,194,03:36,Manhattan,Maine,Manhattan,Kevin Kearney,"Kevin Kearney, foul personal",58-56,player_event,192,Kevin Kearney personal foul (Caleb Crawford draws the foul),2,216.0,foul_committed,personal
+6649404,2nd Half,195,03:36,Manhattan,Maine,Maine,Caleb Crawford,"Caleb Crawford, foulon",58-56,player_event,192,Kevin Kearney personal foul (Caleb Crawford draws the foul),2,216.0,foul_drawn,
+6649404,2nd Half,204,03:05,Manhattan,Maine,Maine,Caleb Crawford,"Caleb Crawford, foul shooting",60-56,player_event,201,Caleb Crawford shooting foul (Ben Tweedy draws the foul),2,185.0,foul_committed,shooting
+6649404,2nd Half,205,03:05,Manhattan,Maine,Manhattan,Ben Tweedy,"Ben Tweedy, foulon",60-56,player_event,201,Caleb Crawford shooting foul (Ben Tweedy draws the foul),2,185.0,foul_drawn,
+6649404,2nd Half,224,01:18,Manhattan,Maine,Manhattan,Ognjen Stankovic,"Ognjen Stankovic, foul personal",63-58,player_event,221,Ognjen Stankovic personal foul (Killian Gribben draws the foul),2,78.0,foul_committed,personal
+6649404,2nd Half,225,01:18,Manhattan,Maine,Maine,Killian Gribben,"Killian Gribben, foulon",63-58,player_event,221,Ognjen Stankovic personal foul (Killian Gribben draws the foul),2,78.0,foul_drawn,
+6649404,2nd Half,234,00:22,Manhattan,Maine,Maine,Hudson Franz,"Hudson Franz, foul personal",63-60,player_event,230,Hudson Franz personal foul (Ben Pearce draws the foul),2,22.0,foul_committed,personal
+6649404,2nd Half,235,00:22,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foulon",63-60,player_event,230,Hudson Franz personal foul (Ben Pearce draws the foul),2,22.0,foul_drawn,
+6649404,2nd Half,240,00:13,Manhattan,Maine,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foul personal",64-60,player_event,236,Villiam Garcia Adsten personal foul (Josiah Sabino draws the foul),2,13.0,foul_committed,personal
+6649404,2nd Half,241,00:13,Manhattan,Maine,Manhattan,Josiah Sabino,"Josiah Sabino, foulon",64-60,player_event,236,Villiam Garcia Adsten personal foul (Josiah Sabino draws the foul),2,13.0,foul_drawn,
+6649404,2nd Half,251,00:04,Manhattan,Maine,Maine,Ace Flagg,"Ace Flagg, foul personal",66-62,player_event,247,Ace Flagg personal foul (Ben Pearce draws the foul),2,4.0,foul_committed,personal
+6649404,2nd Half,252,00:04,Manhattan,Maine,Manhattan,Ben Pearce,"Ben Pearce, foulon",66-62,player_event,247,Ace Flagg personal foul (Ben Pearce draws the foul),2,4.0,foul_drawn,

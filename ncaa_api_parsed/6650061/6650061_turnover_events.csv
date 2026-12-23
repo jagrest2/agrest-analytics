@@ -1,0 +1,20 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650061,1st Half,17,17:09,Harvard,UChicago,UChicago,Phillip Lawrence,"Phillip Lawrence, turnover badpass",5-4,player_event,22,Phillip Lawrence turnover (bad pass),1,1029.0,turnover,player,bad_pass
+6650061,1st Half,33,14:41,Harvard,UChicago,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, turnover badpass",5-9,player_event,41,Luca Ace-Nasteski turnover (bad pass),1,881.0,turnover,player,bad_pass
+6650061,1st Half,114,06:08,Harvard,UChicago,Harvard,Jason Singleton,"Jason Singleton, turnover badpass",27-14,player_event,129,Jason Singleton turnover (bad pass),1,368.0,turnover,player,bad_pass
+6650061,1st Half,154,01:40,Harvard,UChicago,Harvard,Robert Hinton,"Robert Hinton, turnover offensive",35-20,player_event,170,Robert Hinton turnover (offensive foul),1,100.0,turnover,player,offensive
+6650061,1st Half,172,00:25,Harvard,UChicago,UChicago,Jacob Randall,"Jacob Randall, turnover badpass",35-20,player_event,190,Jacob Randall turnover (bad pass),1,25.0,turnover,player,bad_pass
+6650061,2nd Half,11,19:08,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, turnover lostball",39-20,player_event,11,Daniel Cochran turnover (lost ball),2,1148.0,turnover,player,lost_ball
+6650061,2nd Half,24,17:27,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, turnover badpass",43-20,player_event,26,Arhan Lapsiwala turnover (bad pass),2,1047.0,turnover,player,bad_pass
+6650061,2nd Half,26,17:22,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, turnover badpass",43-20,player_event,28,Tey Barbour turnover (bad pass),2,1042.0,turnover,player,bad_pass
+6650061,2nd Half,31,16:53,Harvard,UChicago,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, turnover badpass",43-23,player_event,33,Luca Ace-Nasteski turnover (bad pass),2,1013.0,turnover,player,bad_pass
+6650061,2nd Half,37,16:13,Harvard,UChicago,Harvard,Crimson,"Crimson, turnover shot clock violation",43-24,player_event,38,Crimson turnover (shot clock violation),2,973.0,turnover,player,other
+6650061,2nd Half,52,13:40,Harvard,UChicago,Harvard,Ben Eisendrath,"Ben Eisendrath, turnover lostball",45-27,player_event,56,Ben Eisendrath turnover (lost ball),2,820.0,turnover,player,lost_ball
+6650061,2nd Half,81,09:44,Harvard,UChicago,Harvard,Ben Eisendrath,"Ben Eisendrath, turnover lostball",49-35,player_event,93,Ben Eisendrath turnover (lost ball),2,584.0,turnover,player,lost_ball
+6650061,2nd Half,102,08:36,Harvard,UChicago,UChicago,Shane Wellman,"Shane Wellman, turnover traveling",51-35,player_event,114,Shane Wellman turnover (traveling),2,516.0,turnover,player,travel
+6650061,2nd Half,104,07:40,Harvard,UChicago,UChicago,Shane Wellman,"Shane Wellman, turnover lostball",53-35,player_event,116,Shane Wellman turnover (lost ball),2,460.0,turnover,player,lost_ball
+6650061,2nd Half,137,04:58,Harvard,UChicago,UChicago,DJ Harvey,"DJ Harvey, turnover lostball",57-37,player_event,149,DJ Harvey turnover (lost ball),2,298.0,turnover,player,lost_ball
+6650061,2nd Half,139,04:18,Harvard,UChicago,Harvard,Crimson,"Crimson, turnover shot clock violation",57-37,player_event,151,Crimson turnover (shot clock violation),2,258.0,turnover,player,other
+6650061,2nd Half,144,03:27,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, turnover badpass",57-39,player_event,157,Arhan Lapsiwala turnover (bad pass),2,207.0,turnover,player,bad_pass
+6650061,2nd Half,149,03:14,Harvard,UChicago,Harvard,Julian Adigun,"Julian Adigun, turnover lostball",57-39,player_event,162,Julian Adigun turnover (lost ball),2,194.0,turnover,player,lost_ball
+6650061,2nd Half,160,02:31,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, turnover badpass",57-41,player_event,174,Daniel Cochran turnover (bad pass),2,151.0,turnover,player,bad_pass

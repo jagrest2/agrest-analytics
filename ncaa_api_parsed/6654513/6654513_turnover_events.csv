@@ -1,0 +1,27 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654513,1st Half,18,17:45,Princeton,Siena,Siena,Pace Prosser,"Pace Prosser, turnover lostball",2-3,player_event,20,Pace Prosser turnover (lost ball),1,1065.0,turnover,player,lost_ball
+6654513,1st Half,21,17:13,Princeton,Siena,Siena,Reid Ducharme,"Reid Ducharme, turnover badpass",2-3,player_event,24,Reid Ducharme turnover (bad pass),1,1033.0,turnover,player,bad_pass
+6654513,1st Half,23,16:52,Princeton,Siena,Princeton,Malik Abdullahi,"Malik Abdullahi, turnover lostball",2-3,player_event,26,Malik Abdullahi turnover (lost ball),1,1012.0,turnover,player,lost_ball
+6654513,1st Half,62,14:54,Princeton,Siena,Siena,"Parrish Edmond, Jr.","Parrish Edmond, Jr., turnover lostball",2-6,player_event,66,"Parrish Edmond, Jr. turnover (lost ball)",1,894.0,turnover,player,lost_ball
+6654513,1st Half,112,11:35,Princeton,Siena,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover traveling",7-10,player_event,120,Tim Ibukunoluwa turnover (traveling),1,695.0,turnover,player,travel
+6654513,1st Half,113,11:13,Princeton,Siena,Princeton,Louis OKeefe,"Louis OKeefe, turnover badpass",7-10,player_event,121,Louis OKeefe turnover (bad pass),1,673.0,turnover,player,bad_pass
+6654513,1st Half,131,09:24,Princeton,Siena,Siena,Tan Yildizoglu,"Tan Yildizoglu, turnover lostball",9-15,player_event,141,Tan Yildizoglu turnover (lost ball),1,564.0,turnover,player,lost_ball
+6654513,1st Half,165,06:42,Princeton,Siena,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, turnover badpass",14-24,player_event,178,Christopher Kirkpatrick turnover (bad pass),1,402.0,turnover,player,bad_pass
+6654513,1st Half,167,06:40,Princeton,Siena,Siena,Trent Egbiremolen,"Trent Egbiremolen, turnover offensive",14-24,player_event,180,Trent Egbiremolen turnover (offensive foul),1,400.0,turnover,player,offensive
+6654513,1st Half,173,05:47,Princeton,Siena,Siena,Reid Ducharme,"Reid Ducharme, turnover lostball",14-26,player_event,187,Reid Ducharme turnover (lost ball),1,347.0,turnover,player,lost_ball
+6654513,1st Half,200,03:29,Princeton,Siena,Princeton,Jack Stanton,"Jack Stanton, turnover lostball",21-32,player_event,215,Jack Stanton turnover (lost ball),1,209.0,turnover,player,lost_ball
+6654513,2nd Half,58,16:03,Princeton,Siena,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, turnover offensive",35-50,player_event,56,Christopher Kirkpatrick turnover (offensive foul),2,963.0,turnover,player,offensive
+6654513,2nd Half,108,13:21,Princeton,Siena,Siena,Pace Prosser,"Pace Prosser, turnover lostball",38-56,player_event,107,Pace Prosser turnover (lost ball),2,801.0,turnover,player,lost_ball
+6654513,2nd Half,112,12:57,Princeton,Siena,Siena,Tan Yildizoglu,"Tan Yildizoglu, turnover badpass",41-56,player_event,111,Tan Yildizoglu turnover (bad pass),2,777.0,turnover,player,bad_pass
+6654513,2nd Half,129,11:42,Princeton,Siena,Princeton,Jackson Hicke,"Jackson Hicke, turnover out of bounds",45-59,player_event,131,Jackson Hicke turnover (out of bounds),2,702.0,turnover,player,other
+6654513,2nd Half,149,10:28,Princeton,Siena,Siena,Pace Prosser,"Pace Prosser, turnover lostball",47-60,player_event,152,Pace Prosser turnover (lost ball),2,628.0,turnover,player,lost_ball
+6654513,2nd Half,161,10:14,Princeton,Siena,Princeton,Ethan Sabec,"Ethan Sabec, turnover lostball",47-60,player_event,165,Ethan Sabec turnover (lost ball),2,614.0,turnover,player,lost_ball
+6654513,2nd Half,183,08:56,Princeton,Siena,Siena,Tan Yildizoglu,"Tan Yildizoglu, turnover badpass",47-62,player_event,187,Tan Yildizoglu turnover (bad pass),2,536.0,turnover,player,bad_pass
+6654513,2nd Half,190,08:30,Princeton,Siena,Siena,Tan Yildizoglu,"Tan Yildizoglu, turnover badpass",47-62,player_event,195,Tan Yildizoglu turnover (bad pass),2,510.0,turnover,player,bad_pass
+6654513,2nd Half,198,08:13,Princeton,Siena,Siena,Pace Prosser,"Pace Prosser, turnover badpass",50-62,player_event,203,Pace Prosser turnover (bad pass),2,493.0,turnover,player,bad_pass
+6654513,2nd Half,223,06:12,Princeton,Siena,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, turnover badpass",54-68,player_event,229,Tim Ibukunoluwa turnover (bad pass),2,372.0,turnover,player,bad_pass
+6654513,2nd Half,243,04:36,Princeton,Siena,Princeton,Landon Clark,"Landon Clark, turnover badpass",61-72,player_event,252,Landon Clark turnover (bad pass),2,276.0,turnover,player,bad_pass
+6654513,2nd Half,269,02:31,Princeton,Siena,Princeton,Jacob Huggins,"Jacob Huggins, turnover out of bounds",63-78,player_event,283,Jacob Huggins turnover (out of bounds),2,151.0,turnover,player,other
+6654513,2nd Half,270,02:21,Princeton,Siena,Siena,Trent Egbiremolen,"Trent Egbiremolen, turnover lostball",63-78,player_event,284,Trent Egbiremolen turnover (lost ball),2,141.0,turnover,player,lost_ball
+6654513,2nd Half,305,01:33,Princeton,Siena,Princeton,Cash McSweeney,"Cash McSweeney, turnover badpass",65-81,player_event,319,Cash McSweeney turnover (bad pass),2,93.0,turnover,player,bad_pass
+6654513,2nd Half,317,00:27,Princeton,Siena,Princeton,Jake Sussberg,"Jake Sussberg, turnover badpass",68-82,player_event,332,Jake Sussberg turnover (bad pass),2,27.0,turnover,player,bad_pass

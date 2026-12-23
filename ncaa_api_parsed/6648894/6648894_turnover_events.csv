@@ -1,0 +1,34 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6648894,1st Half,10,19:06,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, turnover lostball",3-1,player_event,10,Marsai Mason turnover (lost ball),1,1146.0,turnover,player,lost_ball
+6648894,1st Half,17,18:16,Lindenwood,TCU,Lindenwood,Shamiere Green,"Shamiere Green, turnover badpass",3-5,player_event,17,Shamiere Green turnover (bad pass),1,1096.0,turnover,player,bad_pass
+6648894,1st Half,19,18:04,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, turnover lostball",3-5,player_event,19,Brock Harding turnover (lost ball),1,1084.0,turnover,player,lost_ball
+6648894,1st Half,58,15:00,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, turnover lostball",10-14,player_event,58,Brock Harding turnover (lost ball),1,900.0,turnover,player,lost_ball
+6648894,1st Half,64,14:48,Lindenwood,TCU,Lindenwood,Malek Archie,"Malek Archie, turnover badpass",10-14,player_event,64,Malek Archie turnover (bad pass),1,888.0,turnover,player,bad_pass
+6648894,1st Half,67,14:25,Lindenwood,TCU,Lindenwood,Noah Taitz,"Noah Taitz, turnover badpass",10-16,player_event,67,Noah Taitz turnover (bad pass),1,865.0,turnover,player,bad_pass
+6648894,1st Half,69,14:21,Lindenwood,TCU,TCU,DJ Thomas,"DJ Thomas, turnover badpass",10-16,player_event,69,DJ Thomas turnover (bad pass),1,861.0,turnover,player,bad_pass
+6648894,1st Half,117,11:37,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, turnover lostball",15-24,player_event,119,Marsai Mason turnover (lost ball),1,697.0,turnover,player,lost_ball
+6648894,1st Half,126,09:57,Lindenwood,TCU,TCU,Tanner Toolson,"Tanner Toolson, turnover offensive",17-30,player_event,130,Tanner Toolson turnover (offensive foul),1,597.0,turnover,player,offensive
+6648894,1st Half,147,09:04,Lindenwood,TCU,Lindenwood,Noah Taitz,"Noah Taitz, turnover traveling",20-31,player_event,150,Noah Taitz turnover (traveling),1,544.0,turnover,player,travel
+6648894,1st Half,167,07:40,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, turnover badpass",24-34,player_event,170,Micah Robinson turnover (bad pass),1,460.0,turnover,player,bad_pass
+6648894,1st Half,186,07:02,Lindenwood,TCU,Lindenwood,Malek Archie,"Malek Archie, turnover badpass",24-37,player_event,188,Malek Archie turnover (bad pass),1,422.0,turnover,player,bad_pass
+6648894,1st Half,191,06:30,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, turnover offensive",27-39,player_event,193,Micah Robinson turnover (offensive foul),1,390.0,turnover,player,offensive
+6648894,1st Half,200,06:15,Lindenwood,TCU,Lindenwood,Dom Clay,"Dom Clay, turnover badpass",27-39,player_event,202,Dom Clay turnover (bad pass),1,375.0,turnover,player,bad_pass
+6648894,1st Half,220,05:17,Lindenwood,TCU,Lindenwood,Malek Archie,"Malek Archie, turnover lostball",27-41,player_event,224,Malek Archie turnover (lost ball),1,317.0,turnover,player,lost_ball
+6648894,1st Half,238,03:48,Lindenwood,TCU,Lindenwood,Noah Taitz,"Noah Taitz, turnover badpass",27-44,player_event,244,Noah Taitz turnover (bad pass),1,228.0,turnover,player,bad_pass
+6648894,1st Half,243,03:37,Lindenwood,TCU,TCU,Ryan Hunt,"Ryan Hunt, turnover offensive",27-44,player_event,249,Ryan Hunt turnover (offensive foul),1,217.0,turnover,player,offensive
+6648894,1st Half,291,01:19,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, turnover badpass",35-52,player_event,296,Xavier Spencer turnover (bad pass),1,79.0,turnover,player,bad_pass
+6648894,2nd Half,33,18:38,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, turnover lostball",37-60,player_event,33,Xavier Spencer turnover (lost ball),2,1118.0,turnover,player,lost_ball
+6648894,2nd Half,41,17:50,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, turnover lostball",37-62,player_event,42,Brock Harding turnover (lost ball),2,1070.0,turnover,player,lost_ball
+6648894,2nd Half,48,17:36,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, turnover badpass",37-62,player_event,48,Brock Harding turnover (bad pass),2,1056.0,turnover,player,bad_pass
+6648894,2nd Half,61,16:18,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, turnover badpass",40-64,player_event,61,Xavier Spencer turnover (bad pass),2,978.0,turnover,player,bad_pass
+6648894,2nd Half,108,13:45,Lindenwood,TCU,Lindenwood,Dom Clay,"Dom Clay, turnover badpass",42-72,player_event,109,Dom Clay turnover (bad pass),2,825.0,turnover,player,bad_pass
+6648894,2nd Half,118,13:01,Lindenwood,TCU,TCU,Trent Lincoln,"Trent Lincoln, turnover lostball",42-72,player_event,119,Trent Lincoln turnover (lost ball),2,781.0,turnover,player,lost_ball
+6648894,2nd Half,151,10:51,Lindenwood,TCU,Lindenwood,Marko Lukanoski,"Marko Lukanoski, turnover badpass",42-77,player_event,156,Marko Lukanoski turnover (bad pass),2,651.0,turnover,player,bad_pass
+6648894,2nd Half,161,09:40,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, turnover lostball",44-81,player_event,167,Micah Robinson turnover (lost ball),2,580.0,turnover,player,lost_ball
+6648894,2nd Half,169,09:19,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, turnover badpass",44-81,player_event,174,Xavier Spencer turnover (bad pass),2,559.0,turnover,player,bad_pass
+6648894,2nd Half,175,08:56,Lindenwood,TCU,Lindenwood,Marko Lukanoski,"Marko Lukanoski, turnover badpass",44-84,player_event,181,Marko Lukanoski turnover (bad pass),2,536.0,turnover,player,bad_pass
+6648894,2nd Half,198,07:29,Lindenwood,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, turnover offensive",44-86,player_event,209,Xavier Edmonds turnover (offensive foul),2,449.0,turnover,player,offensive
+6648894,2nd Half,232,05:40,Lindenwood,TCU,Lindenwood,Parker Seithel,"Parker Seithel, turnover badpass",44-86,player_event,248,Parker Seithel turnover (bad pass),2,340.0,turnover,player,bad_pass
+6648894,2nd Half,265,02:38,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, turnover badpass",53-94,player_event,278,Xavier Spencer turnover (bad pass),2,158.0,turnover,player,bad_pass
+6648894,2nd Half,270,01:40,Lindenwood,TCU,TCU,Trent Lincoln,"Trent Lincoln, turnover out of bounds",55-94,player_event,284,Trent Lincoln turnover (out of bounds),2,100.0,turnover,player,other
+6648894,2nd Half,285,00:37,Lindenwood,TCU,Lindenwood,Malek Archie,"Malek Archie, turnover lostball",58-96,player_event,297,Malek Archie turnover (lost ball),2,37.0,turnover,player,lost_ball

@@ -1,0 +1,76 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653491,1st Half,9,18:52,Tarleton St.,San Diego,Tarleton St.,TJ Cope,"TJ Cope, rebound defensive",3-0,player_event,9,TJ Cope defensive rebound,1,1132.0,rebound,defensive,player,False
+6653491,1st Half,31,16:25,Tarleton St.,San Diego,San Diego,Jevon Hill,"Jevon Hill, rebound defensive",9-6,player_event,31,Jevon Hill defensive rebound,1,985.0,rebound,defensive,player,False
+6653491,1st Half,39,15:59,Tarleton St.,San Diego,Tarleton St.,Leroy Kelly IV,"Leroy Kelly IV, rebound defensive",9-8,player_event,39,Leroy Kelly IV defensive rebound,1,959.0,rebound,defensive,player,False
+6653491,1st Half,54,15:13,Tarleton St.,San Diego,San Diego,Team,"Team, rebound defensive",12-8,player_event,54,Team defensive rebound,1,913.0,rebound,defensive,team,False
+6653491,1st Half,59,14:59,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",12-8,player_event,60,Team defensive rebound,1,899.0,rebound,defensive,team,False
+6653491,1st Half,63,14:43,Tarleton St.,San Diego,Tarleton St.,Ethan Carter,"Ethan Carter, rebound defensive",12-8,player_event,64,Ethan Carter defensive rebound,1,883.0,rebound,defensive,player,False
+6653491,1st Half,75,14:30,Tarleton St.,San Diego,San Diego,Jose Roberto Tanchyn,"Jose Roberto Tanchyn, rebound defensive",14-8,player_event,75,Jose Roberto Tanchyn defensive rebound,1,870.0,rebound,defensive,player,False
+6653491,1st Half,77,14:25,Tarleton St.,San Diego,San Diego,Jose Roberto Tanchyn,"Jose Roberto Tanchyn, rebound defensive",14-8,player_event,78,Jose Roberto Tanchyn defensive rebound,1,865.0,rebound,defensive,player,False
+6653491,1st Half,79,14:02,Tarleton St.,San Diego,Tarleton St.,TJ Cope,"TJ Cope, rebound defensive",14-8,player_event,81,TJ Cope defensive rebound,1,842.0,rebound,defensive,player,False
+6653491,1st Half,81,13:55,Tarleton St.,San Diego,San Diego,Team,"Team, rebound defensive",14-8,player_event,84,Team defensive rebound,1,835.0,rebound,defensive,team,False
+6653491,1st Half,91,13:30,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",14-8,player_event,94,Team defensive rebound,1,810.0,rebound,defensive,team,False
+6653491,1st Half,107,12:02,Tarleton St.,San Diego,San Diego,Sekou Konneh,"Sekou Konneh, rebound defensive",18-11,player_event,109,Sekou Konneh defensive rebound,1,722.0,rebound,defensive,player,False
+6653491,1st Half,111,12:02,Tarleton St.,San Diego,San Diego,Team,"Team, rebound defensive",18-11,player_event,112,Team defensive rebound,1,722.0,rebound,defensive,team,False
+6653491,1st Half,115,12:00,Tarleton St.,San Diego,Tarleton St.,Leroy Kelly IV,"Leroy Kelly IV, rebound defensive",18-11,player_event,116,Leroy Kelly IV defensive rebound,1,720.0,rebound,defensive,player,False
+6653491,1st Half,117,11:52,Tarleton St.,San Diego,Tarleton St.,TJ Cope,"TJ Cope, rebound defensive",18-11,player_event,119,TJ Cope defensive rebound,1,712.0,rebound,defensive,player,False
+6653491,1st Half,142,10:41,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",21-13,player_event,141,Team defensive rebound,1,641.0,rebound,defensive,team,False
+6653491,1st Half,164,08:57,Tarleton St.,San Diego,San Diego,Sekou Konneh,"Sekou Konneh, rebound defensive",25-15,player_event,162,Sekou Konneh defensive rebound,1,537.0,rebound,defensive,player,False
+6653491,1st Half,170,08:48,Tarleton St.,San Diego,San Diego,Dusty Stromer,"Dusty Stromer, rebound defensive",26-17,player_event,166,Dusty Stromer defensive rebound,1,528.0,rebound,defensive,player,False
+6653491,1st Half,182,07:51,Tarleton St.,San Diego,Tarleton St.,Trey Harris III,"Trey Harris III, rebound defensive",28-21,player_event,177,Trey Harris III defensive rebound,1,471.0,rebound,defensive,player,False
+6653491,1st Half,196,07:03,Tarleton St.,San Diego,Tarleton St.,Leroy Kelly IV,"Leroy Kelly IV, rebound defensive",31-24,player_event,191,Leroy Kelly IV defensive rebound,1,423.0,rebound,defensive,player,False
+6653491,1st Half,203,06:18,Tarleton St.,San Diego,Tarleton St.,Adrian Shackleton,"Adrian Shackleton, rebound defensive",35-24,player_event,199,Adrian Shackleton defensive rebound,1,378.0,rebound,defensive,player,False
+6653491,1st Half,221,04:25,Tarleton St.,San Diego,Tarleton St.,Adrian Shackleton,"Adrian Shackleton, rebound defensive",39-27,player_event,217,Adrian Shackleton defensive rebound,1,265.0,rebound,defensive,player,False
+6653491,1st Half,225,04:06,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",39-27,player_event,220,Team defensive rebound,1,246.0,rebound,defensive,team,False
+6653491,1st Half,237,04:03,Tarleton St.,San Diego,San Diego,Terry McMorris,"Terry McMorris, rebound defensive",39-27,player_event,232,Terry McMorris defensive rebound,1,243.0,rebound,defensive,player,False
+6653491,1st Half,241,03:29,Tarleton St.,San Diego,Tarleton St.,Adrian Shackleton,"Adrian Shackleton, rebound defensive",39-27,player_event,237,Adrian Shackleton defensive rebound,1,209.0,rebound,defensive,player,False
+6653491,1st Half,253,02:29,Tarleton St.,San Diego,San Diego,Terry McMorris,"Terry McMorris, rebound defensive",44-30,player_event,249,Terry McMorris defensive rebound,1,149.0,rebound,defensive,player,False
+6653491,1st Half,255,02:20,Tarleton St.,San Diego,Tarleton St.,Adrian Shackleton,"Adrian Shackleton, rebound defensive",44-30,player_event,252,Adrian Shackleton defensive rebound,1,140.0,rebound,defensive,player,False
+6653491,1st Half,263,01:21,Tarleton St.,San Diego,Tarleton St.,Adrian Shackleton,"Adrian Shackleton, rebound defensive",44-30,player_event,261,Adrian Shackleton defensive rebound,1,81.0,rebound,defensive,player,False
+6653491,1st Half,273,00:59,Tarleton St.,San Diego,Tarleton St.,Jac Mani,"Jac Mani, rebound defensive",44-32,player_event,270,Jac Mani defensive rebound,1,59.0,rebound,defensive,player,False
+6653491,1st Half,277,00:41,Tarleton St.,San Diego,San Diego,Jose Roberto Tanchyn,"Jose Roberto Tanchyn, rebound defensive",44-32,player_event,275,Jose Roberto Tanchyn defensive rebound,1,41.0,rebound,defensive,player,False
+6653491,1st Half,279,00:40,Tarleton St.,San Diego,San Diego,Terry McMorris,"Terry McMorris, rebound defensive",44-32,player_event,278,Terry McMorris defensive rebound,1,40.0,rebound,defensive,player,False
+6653491,1st Half,284,00:40,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",44-32,player_event,284,Team defensive rebound,1,40.0,rebound,defensive,team,False
+6653491,1st Half,288,00:03,Tarleton St.,San Diego,San Diego,Terry McMorris,"Terry McMorris, rebound defensive",46-32,player_event,289,Terry McMorris defensive rebound,1,3.0,rebound,defensive,player,False
+6653491,1st Half,294,00:00,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",46-32,player_event,296,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6653491,2nd Half,13,18:54,Tarleton St.,San Diego,San Diego,Marqui Worthy,"Marqui Worthy, rebound defensive",46-34,player_event,14,Marqui Worthy defensive rebound,2,1134.0,rebound,defensive,player,False
+6653491,2nd Half,23,18:05,Tarleton St.,San Diego,San Diego,Sekou Konneh,"Sekou Konneh, rebound defensive",46-37,player_event,24,Sekou Konneh defensive rebound,2,1085.0,rebound,defensive,player,False
+6653491,2nd Half,29,17:49,Tarleton St.,San Diego,San Diego,Davion Hill,"Davion Hill, rebound defensive",46-40,player_event,29,Davion Hill defensive rebound,2,1069.0,rebound,defensive,player,False
+6653491,2nd Half,35,17:14,Tarleton St.,San Diego,Tarleton St.,TJ Cope,"TJ Cope, rebound defensive",46-42,player_event,36,TJ Cope defensive rebound,2,1034.0,rebound,defensive,player,False
+6653491,2nd Half,41,16:56,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",48-42,player_event,42,Team defensive rebound,2,1016.0,rebound,defensive,team,False
+6653491,2nd Half,74,13:58,Tarleton St.,San Diego,Tarleton St.,Adrian Shackleton,"Adrian Shackleton, rebound defensive",55-47,player_event,73,Adrian Shackleton defensive rebound,2,838.0,rebound,defensive,player,False
+6653491,2nd Half,76,13:49,Tarleton St.,San Diego,San Diego,Jose Roberto Tanchyn,"Jose Roberto Tanchyn, rebound defensive",55-47,player_event,76,Jose Roberto Tanchyn defensive rebound,2,829.0,rebound,defensive,player,False
+6653491,2nd Half,78,13:32,Tarleton St.,San Diego,San Diego,Terry McMorris,"Terry McMorris, rebound defensive",55-47,player_event,79,Terry McMorris defensive rebound,2,812.0,rebound,defensive,player,False
+6653491,2nd Half,80,13:29,Tarleton St.,San Diego,Tarleton St.,Leroy Kelly IV,"Leroy Kelly IV, rebound defensive",55-47,player_event,82,Leroy Kelly IV defensive rebound,2,809.0,rebound,defensive,player,False
+6653491,2nd Half,90,13:19,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",55-47,player_event,91,Team defensive rebound,2,799.0,rebound,defensive,team,False
+6653491,2nd Half,96,12:55,Tarleton St.,San Diego,San Diego,Terry McMorris,"Terry McMorris, rebound defensive",56-47,player_event,98,Terry McMorris defensive rebound,2,775.0,rebound,defensive,player,False
+6653491,2nd Half,109,11:35,Tarleton St.,San Diego,San Diego,Jose Roberto Tanchyn,"Jose Roberto Tanchyn, rebound defensive",58-52,player_event,111,Jose Roberto Tanchyn defensive rebound,2,695.0,rebound,defensive,player,False
+6653491,2nd Half,111,11:27,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",58-52,player_event,114,Team defensive rebound,2,687.0,rebound,defensive,team,False
+6653491,2nd Half,130,11:00,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",61-52,player_event,132,Team defensive rebound,2,660.0,rebound,defensive,team,False
+6653491,2nd Half,134,11:00,Tarleton St.,San Diego,San Diego,Davion Hill,"Davion Hill, rebound defensive",61-52,player_event,136,Davion Hill defensive rebound,2,660.0,rebound,defensive,player,False
+6653491,2nd Half,140,10:05,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",61-54,player_event,142,Team defensive rebound,2,605.0,rebound,defensive,team,False
+6653491,2nd Half,148,09:45,Tarleton St.,San Diego,San Diego,Team,"Team, rebound defensive",61-54,player_event,149,Team defensive rebound,2,585.0,rebound,defensive,team,False
+6653491,2nd Half,156,08:58,Tarleton St.,San Diego,San Diego,Chace Holley,"Chace Holley, rebound defensive",63-58,player_event,158,Chace Holley defensive rebound,2,538.0,rebound,defensive,player,False
+6653491,2nd Half,164,08:07,Tarleton St.,San Diego,San Diego,Team,"Team, rebound defensive",65-61,player_event,165,Team defensive rebound,2,487.0,rebound,defensive,team,False
+6653491,2nd Half,177,07:55,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",65-62,player_event,177,Team defensive rebound,2,475.0,rebound,defensive,team,False
+6653491,2nd Half,188,07:23,Tarleton St.,San Diego,San Diego,Jevon Hill,"Jevon Hill, rebound defensive",66-64,player_event,187,Jevon Hill defensive rebound,2,443.0,rebound,defensive,player,False
+6653491,2nd Half,206,06:34,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",68-68,player_event,202,Team defensive rebound,2,394.0,rebound,defensive,team,False
+6653491,2nd Half,208,06:08,Tarleton St.,San Diego,Tarleton St.,Jac Mani,"Jac Mani, rebound defensive",69-68,player_event,205,Jac Mani defensive rebound,2,368.0,rebound,defensive,player,False
+6653491,2nd Half,210,05:54,Tarleton St.,San Diego,San Diego,Chace Holley,"Chace Holley, rebound defensive",69-68,player_event,208,Chace Holley defensive rebound,2,354.0,rebound,defensive,player,False
+6653491,2nd Half,214,05:25,Tarleton St.,San Diego,Tarleton St.,Leroy Kelly IV,"Leroy Kelly IV, rebound defensive",69-71,player_event,213,Leroy Kelly IV defensive rebound,2,325.0,rebound,defensive,player,False
+6653491,2nd Half,238,03:47,Tarleton St.,San Diego,San Diego,Dusty Stromer,"Dusty Stromer, rebound defensive",71-73,player_event,238,Dusty Stromer defensive rebound,2,227.0,rebound,defensive,player,False
+6653491,2nd Half,246,03:25,Tarleton St.,San Diego,San Diego,Jose Roberto Tanchyn,"Jose Roberto Tanchyn, rebound defensive",71-75,player_event,246,Jose Roberto Tanchyn defensive rebound,2,205.0,rebound,defensive,player,False
+6653491,2nd Half,248,02:55,Tarleton St.,San Diego,Tarleton St.,Franck Emmou,"Franck Emmou, rebound defensive",71-75,player_event,249,Franck Emmou defensive rebound,2,175.0,rebound,defensive,player,False
+6653491,2nd Half,260,01:47,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",75-77,player_event,258,Team defensive rebound,2,107.0,rebound,defensive,team,False
+6653491,2nd Half,262,01:19,Tarleton St.,San Diego,Tarleton St.,TJ Cope,"TJ Cope, rebound defensive",76-77,player_event,261,TJ Cope defensive rebound,2,79.0,rebound,defensive,player,False
+6653491,2nd Half,266,00:43,Tarleton St.,San Diego,San Diego,Jose Roberto Tanchyn,"Jose Roberto Tanchyn, rebound defensive",78-77,player_event,266,Jose Roberto Tanchyn defensive rebound,2,43.0,rebound,defensive,player,False
+6653491,2nd Half,271,00:17,Tarleton St.,San Diego,Tarleton St.,Leroy Kelly IV,"Leroy Kelly IV, rebound defensive",81-79,player_event,272,Leroy Kelly IV defensive rebound,2,17.0,rebound,defensive,player,False
+6653491,2nd Half,275,00:15,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",81-79,player_event,275,Team defensive rebound,2,15.0,rebound,defensive,team,False
+6653491,2nd Half,285,00:05,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",82-79,player_event,284,Team defensive rebound,2,5.0,rebound,defensive,team,False
+6653491,2nd Half,291,00:04,Tarleton St.,San Diego,San Diego,Davion Hill,"Davion Hill, rebound defensive",82-79,player_event,290,Davion Hill defensive rebound,2,4.0,rebound,defensive,player,False
+6653491,1 OT,20,02:56,Tarleton St.,San Diego,San Diego,Davion Hill,"Davion Hill, rebound defensive",85-86,player_event,20,Davion Hill defensive rebound,3,176.0,rebound,defensive,player,False
+6653491,1 OT,26,02:05,Tarleton St.,San Diego,Tarleton St.,Team,"Team, rebound defensive",85-88,player_event,26,Team defensive rebound,3,125.0,rebound,defensive,team,False
+6653491,1 OT,35,00:58,Tarleton St.,San Diego,Tarleton St.,Adrian Shackleton,"Adrian Shackleton, rebound defensive",88-90,player_event,35,Adrian Shackleton defensive rebound,3,58.0,rebound,defensive,player,False
+6653491,1 OT,37,00:34,Tarleton St.,San Diego,San Diego,Jose Roberto Tanchyn,"Jose Roberto Tanchyn, rebound defensive",88-90,player_event,38,Jose Roberto Tanchyn defensive rebound,3,34.0,rebound,defensive,player,False
+6653491,1 OT,44,00:19,Tarleton St.,San Diego,San Diego,Dusty Stromer,"Dusty Stromer, rebound defensive",88-94,player_event,45,Dusty Stromer defensive rebound,3,19.0,rebound,defensive,player,False
+6653491,1 OT,57,00:00,Tarleton St.,San Diego,San Diego,Terry McMorris,"Terry McMorris, rebound defensive",90-96,player_event,57,Terry McMorris defensive rebound,3,0.0,rebound,defensive,player,False

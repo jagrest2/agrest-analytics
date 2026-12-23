@@ -1,0 +1,140 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,shot_value,shot_result,shot_fastbreak,shot_second_chance,shot_from_turnover,shot_in_paint,shot_blocked
+6651453,1st Half,8,19:26:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt layup fromturnover;pointsinthepaint;  missed",0-0,player_event,1,1166.0,two_point_shot,2,missed,False,False,True,True,False
+6651453,1st Half,10,19:18:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 2pt floatingjumpshot pointsinthepaint;  made",0-2,player_event,1,1158.0,two_point_shot,2,made,False,False,False,True,False
+6651453,1st Half,14,18:48:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",0-4,player_event,1,1128.0,two_point_shot,2,made,True,False,True,True,False
+6651453,1st Half,16,18:15:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot fromturnover;  missed",0-4,player_event,1,1095.0,three_point_shot,3,missed,False,False,True,False,False
+6651453,1st Half,20,17:57:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt layup 2ndchance;fromturnover;pointsinthepaint;  made",0-6,player_event,1,1077.0,two_point_shot,2,made,False,True,True,True,False
+6651453,1st Half,23,17:30:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot fromturnover;  missed",0-6,player_event,1,1050.0,three_point_shot,3,missed,False,False,True,False,False
+6651453,1st Half,30,17:06:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt pullupjumpshot pointsinthepaint;  made",1-8,player_event,1,1026.0,two_point_shot,2,made,False,False,False,True,False
+6651453,1st Half,35,16:48:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot   missed",1-8,player_event,1,1008.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,1st Half,37,16:38:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, 2pt jumpshot 2ndchance;  missed",1-8,player_event,1,998.0,two_point_shot,2,missed,False,True,False,False,False
+6651453,1st Half,39,16:20:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, 2pt layup pointsinthepaint;  missed",1-8,player_event,1,980.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,1st Half,43,16:02:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",1-10,player_event,1,962.0,two_point_shot,2,made,True,False,True,True,False
+6651453,1st Half,52,15:47:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot   missed",1-10,player_event,1,947.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,1st Half,54,15:38:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 2pt jumpshot 2ndchance;  missed",1-10,player_event,1,938.0,two_point_shot,2,missed,False,True,False,False,False
+6651453,1st Half,56,15:21:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot   missed",1-10,player_event,1,921.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,1st Half,60,15:02:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, 3pt jumpshot 2ndchance;  made",1-13,player_event,1,902.0,three_point_shot,3,made,False,True,False,False,False
+6651453,1st Half,61,15:02:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot 2ndchance;  missed",1-10,player_event,1,902.0,three_point_shot,3,missed,False,True,False,False,False
+6651453,1st Half,64,14:54:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt layup pointsinthepaint;  missed",1-13,player_event,1,894.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,1st Half,66,14:47:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, 2pt drivinglayup pointsinthepaint;  missed",1-13,player_event,1,887.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,1st Half,68,14:24:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt drivinglayup pointsinthepaint;  made",3-13,player_event,1,864.0,two_point_shot,2,made,False,False,False,True,False
+6651453,1st Half,69,14:07:00,Fisk,Middle Tenn.,Middle Tenn.,Luka Jovanovic,"Luka Jovanovic, 2pt drivinglayup pointsinthepaint;  made",3-15,player_event,1,847.0,two_point_shot,2,made,False,False,False,True,False
+6651453,1st Half,70,13:55:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, 2pt stepbackjumpshot   made",5-15,player_event,1,835.0,two_point_shot,2,made,False,False,False,False,False
+6651453,1st Half,71,13:41:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, 3pt jumpshot   missed",5-15,player_event,1,821.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,1st Half,73,13:23:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, 2pt jumpshot pointsinthepaint;  missed",5-15,player_event,1,803.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,1st Half,88,12:54:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot   made",8-16,player_event,1,774.0,three_point_shot,3,made,False,False,False,False,False
+6651453,1st Half,89,12:41:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 2pt layup pointsinthepaint;  missed",8-16,player_event,1,761.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,1st Half,91,12:32:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 2pt jumpshot   missed",8-16,player_event,1,752.0,two_point_shot,2,missed,False,False,False,False,False
+6651453,1st Half,94,12:23:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot fastbreak;  made",8-19,player_event,1,743.0,three_point_shot,3,made,True,False,False,False,False
+6651453,1st Half,95,11:54:00,Fisk,Middle Tenn.,Fisk,M SEAY,"M SEAY, 2pt drivinglayup pointsinthepaint;  made",10-19,player_event,1,714.0,two_point_shot,2,made,False,False,False,True,False
+6651453,1st Half,96,11:34:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot   missed",10-19,player_event,1,694.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,1st Half,107,11:03:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot   missed",10-19,player_event,1,663.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,1st Half,112,10:48:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",10-21,player_event,1,648.0,two_point_shot,2,made,True,False,True,True,False
+6651453,1st Half,113,10:38:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, 3pt jumpshot   missed",10-21,player_event,1,638.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,1st Half,115,10:27:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 2pt layup pointsinthepaint;  missed",10-21,player_event,1,627.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,1st Half,122,10:13:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 2pt jumpshot 2ndchance;pointsinthepaint;blocked;  missed",10-21,player_event,1,613.0,two_point_shot,2,missed,False,True,False,True,True
+6651453,1st Half,128,10:05:00,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, 2pt layup fromturnover;pointsinthepaint;  missed",10-21,player_event,1,605.0,two_point_shot,2,missed,False,False,True,True,False
+6651453,1st Half,131,09:59:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 2pt dunk pointsinthepaint;fastbreak;  made",10-23,player_event,1,599.0,two_point_shot,2,made,True,False,False,True,False
+6651453,1st Half,133,09:48:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt layup pointsinthepaint;blocked;  missed",10-23,player_event,1,588.0,two_point_shot,2,missed,False,False,False,True,True
+6651453,1st Half,137,09:27:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",12-23,player_event,1,567.0,two_point_shot,2,made,True,False,True,True,False
+6651453,1st Half,138,09:09:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot   made",12-26,player_event,1,549.0,three_point_shot,3,made,False,False,False,False,False
+6651453,1st Half,140,08:51:00,Fisk,Middle Tenn.,Fisk,M SEAY,"M SEAY, 2pt jumpshot   made",14-26,player_event,1,531.0,two_point_shot,2,made,False,False,False,False,False
+6651453,1st Half,142,08:39:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 3pt jumpshot   made",14-29,player_event,1,519.0,three_point_shot,3,made,False,False,False,False,False
+6651453,1st Half,144,08:17:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 2pt jumpshot pointsinthepaint;blocked;  missed",14-29,player_event,1,497.0,two_point_shot,2,missed,False,False,False,True,True
+6651453,1st Half,146,08:12:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 2pt layup 2ndchance;pointsinthepaint;  made",16-29,player_event,1,492.0,two_point_shot,2,made,False,True,False,True,False
+6651453,1st Half,159,07:47:00,Fisk,Middle Tenn.,Fisk,T CONNOLLY,"T CONNOLLY, 3pt jumpshot fromturnover;  missed",16-29,player_event,1,467.0,three_point_shot,3,missed,False,False,True,False,False
+6651453,1st Half,163,07:27:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt layup pointsinthepaint;  missed",16-29,player_event,1,447.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,1st Half,177,06:47:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 2pt layup fromturnover;pointsinthepaint;blocked;  missed",16-30,player_event,1,407.0,two_point_shot,2,missed,False,False,True,True,True
+6651453,1st Half,188,06:32:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",16-33,player_event,1,392.0,two_point_shot,2,made,True,False,True,True,False
+6651453,1st Half,193,06:07:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, 2pt jumpshot   made",18-33,player_event,1,367.0,two_point_shot,2,made,False,False,False,False,False
+6651453,1st Half,194,05:54:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, 2pt alleyoop pointsinthepaint;  made",18-35,player_event,1,354.0,two_point_shot,2,made,False,False,False,True,False
+6651453,1st Half,196,05:31:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt pullupjumpshot   made",21-35,player_event,1,331.0,three_point_shot,3,made,False,False,False,False,False
+6651453,1st Half,197,05:06:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 3pt jumpshot   missed",21-35,player_event,1,306.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,1st Half,206,04:50:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot fromturnover;  made",24-35,player_event,1,290.0,three_point_shot,3,made,False,False,True,False,False
+6651453,1st Half,207,04:29:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 2pt drivinglayup pointsinthepaint;  made",24-37,player_event,1,269.0,two_point_shot,2,made,False,False,False,True,False
+6651453,1st Half,211,04:19:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt drivinglayup pointsinthepaint;  missed",24-38,player_event,1,259.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,1st Half,214,04:14:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot fastbreak;  made",24-41,player_event,1,254.0,three_point_shot,3,made,True,False,False,False,False
+6651453,1st Half,241,02:43:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot fromturnover;  missed",26-44,player_event,1,163.0,three_point_shot,3,missed,False,False,True,False,False
+6651453,1st Half,243,02:34:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, 3pt jumpshot 2ndchance;fromturnover;  missed",26-44,player_event,1,154.0,three_point_shot,3,missed,False,True,True,False,False
+6651453,1st Half,251,02:09:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 2pt jumpshot   missed",26-46,player_event,1,129.0,two_point_shot,2,missed,False,False,False,False,False
+6651453,1st Half,255,01:55:00,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, 2pt jumpshot 2ndchance;pointsinthepaint;  made",28-46,player_event,1,115.0,two_point_shot,2,made,False,True,False,True,False
+6651453,1st Half,256,01:36:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, 2pt jumpshot   missed",28-46,player_event,1,96.0,two_point_shot,2,missed,False,False,False,False,False
+6651453,1st Half,258,01:29:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt jumpshot   missed",28-46,player_event,1,89.0,two_point_shot,2,missed,False,False,False,False,False
+6651453,1st Half,260,01:18:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot   made",28-49,player_event,1,78.0,three_point_shot,3,made,False,False,False,False,False
+6651453,1st Half,272,00:37:70,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 3pt jumpshot   made",30-52,player_event,1,37.7,three_point_shot,3,made,False,False,False,False,False
+6651453,1st Half,273,00:03:00,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, 2pt jumpshot pointsinthepaint;  made",32-52,player_event,1,3.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,12,19:47:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, 2pt hookshot pointsinthepaint;  made",34-52,player_event,2,1187.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,13,19:23:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 2pt turnaroundjumpshot pointsinthepaint;  missed",34-52,player_event,2,1163.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,2nd Half,21,18:56:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt drivinglayup pointsinthepaint;  made",36-52,player_event,2,1136.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,22,18:51:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot   missed",36-52,player_event,2,1131.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,28,18:39:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, 2pt jumpshot 2ndchance;pointsinthepaint;  made",36-54,player_event,2,1119.0,two_point_shot,2,made,False,True,False,True,False
+6651453,2nd Half,29,18:26:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, 3pt jumpshot   missed",36-54,player_event,2,1106.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,33,18:12:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, 2pt layup 2ndchance;pointsinthepaint;  made",38-54,player_event,2,1092.0,two_point_shot,2,made,False,True,False,True,False
+6651453,2nd Half,35,17:57:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt layup pointsinthepaint;  missed",38-54,player_event,2,1077.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,2nd Half,37,17:53:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",38-54,player_event,2,1073.0,two_point_shot,2,missed,False,True,False,True,False
+6651453,2nd Half,40,17:50:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt layup pointsinthepaint;blocked;  missed",38-54,player_event,2,1070.0,two_point_shot,2,missed,False,False,False,True,True
+6651453,2nd Half,42,17:45:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt dunk pointsinthepaint;fastbreak;  made",38-56,player_event,2,1065.0,two_point_shot,2,made,True,False,False,True,False
+6651453,2nd Half,49,17:28:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, 2pt drivinglayup pointsinthepaint;  made",40-56,player_event,2,1048.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,50,17:00:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, 2pt hookshot pointsinthepaint;  made",40-58,player_event,2,1020.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,54,16:48:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot   missed",40-58,player_event,2,1008.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,55,16:43:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot fastbreak;  made",40-61,player_event,2,1003.0,three_point_shot,3,made,True,False,False,False,False
+6651453,2nd Half,57,16:30:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, 2pt layup pointsinthepaint;blocked;  missed",40-61,player_event,2,990.0,two_point_shot,2,missed,False,False,False,True,True
+6651453,2nd Half,61,16:24:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, 3pt jumpshot 2ndchance;  made",43-61,player_event,2,984.0,three_point_shot,3,made,False,True,False,False,False
+6651453,2nd Half,62,16:09:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot   missed",43-61,player_event,2,969.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,70,15:44:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, 2pt pullupjumpshot   made",45-63,player_event,2,944.0,two_point_shot,2,made,False,False,False,False,False
+6651453,2nd Half,71,15:31:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 3pt jumpshot   missed",45-63,player_event,2,931.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,81,15:09:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot fromturnover;  missed",45-63,player_event,2,909.0,three_point_shot,3,missed,False,False,True,False,False
+6651453,2nd Half,83,15:00:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot 2ndchance;fromturnover;  missed",45-63,player_event,2,900.0,three_point_shot,3,missed,False,True,True,False,False
+6651453,2nd Half,87,14:51:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt jumpshot 2ndchance;fromturnover;pointsinthepaint;  missed",45-63,player_event,2,891.0,two_point_shot,2,missed,False,True,True,True,False
+6651453,2nd Half,89,14:33:00,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, 2pt jumpshot   missed",45-63,player_event,2,873.0,two_point_shot,2,missed,False,False,False,False,False
+6651453,2nd Half,91,14:25:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot 2ndchance;  made",48-63,player_event,2,865.0,three_point_shot,3,made,False,True,False,False,False
+6651453,2nd Half,92,14:00:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 2pt jumpshot pointsinthepaint;  made",48-65,player_event,2,840.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,94,13:53:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot   missed",48-65,player_event,2,833.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,104,13:31:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt layup fromturnover;pointsinthepaint;blocked;  missed",48-65,player_event,2,811.0,two_point_shot,2,missed,False,False,True,True,True
+6651453,2nd Half,107,13:04:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot   missed",48-65,player_event,2,784.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,109,13:01:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 3pt jumpshot 2ndchance;  made",48-68,player_event,2,781.0,three_point_shot,3,made,False,True,False,False,False
+6651453,2nd Half,111,12:47:00,Fisk,Middle Tenn.,Fisk,T CONNOLLY,"T CONNOLLY, 3pt jumpshot   missed",48-68,player_event,2,767.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,122,12:33:00,Fisk,Middle Tenn.,Fisk,T CONNOLLY,"T CONNOLLY, 3pt jumpshot   missed",48-70,player_event,2,753.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,123,12:25:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, 2pt layup pointsinthepaint;  missed",48-70,player_event,2,745.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,2nd Half,125,12:22:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",48-72,player_event,2,742.0,two_point_shot,2,made,False,True,False,True,False
+6651453,2nd Half,128,12:01:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",48-74,player_event,2,721.0,two_point_shot,2,made,True,False,True,True,False
+6651453,2nd Half,129,11:47:00,Fisk,Middle Tenn.,Fisk,M SEAY,"M SEAY, 3pt jumpshot   missed",48-74,player_event,2,707.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,132,11:34:00,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, 2pt dunk pointsinthepaint;  made",48-76,player_event,2,694.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,142,11:17:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, 3pt jumpshot   made",51-76,player_event,2,677.0,three_point_shot,3,made,False,False,False,False,False
+6651453,2nd Half,144,11:04:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, 3pt jumpshot   missed",51-76,player_event,2,664.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,146,11:00:00,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",51-78,player_event,2,660.0,two_point_shot,2,made,False,True,False,True,False
+6651453,2nd Half,147,10:51:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 3pt jumpshot   made",54-78,player_event,2,651.0,three_point_shot,3,made,False,False,False,False,False
+6651453,2nd Half,149,10:29:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, 3pt jumpshot   made",54-81,player_event,2,629.0,three_point_shot,3,made,False,False,False,False,False
+6651453,2nd Half,150,10:16:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, 2pt drivinglayup pointsinthepaint;  missed",54-81,player_event,2,616.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,2nd Half,152,10:04:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 3pt jumpshot   missed",54-81,player_event,2,604.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,158,09:55:00,Fisk,Middle Tenn.,Middle Tenn.,Jax Howard,"Jax Howard, 3pt jumpshot 2ndchance;  missed",54-81,player_event,2,595.0,three_point_shot,3,missed,False,True,False,False,False
+6651453,2nd Half,160,09:42:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, 2pt dunk pointsinthepaint;  made",56-81,player_event,2,582.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,161,09:27:00,Fisk,Middle Tenn.,Middle Tenn.,Jax Howard,"Jax Howard, 3pt jumpshot   missed",56-81,player_event,2,567.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,176,09:01:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 2pt turnaroundjumpshot fromturnover;pointsinthepaint;  made",56-83,player_event,2,541.0,two_point_shot,2,made,False,False,True,True,False
+6651453,2nd Half,181,08:28:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, 3pt jumpshot   made",58-86,player_event,2,508.0,three_point_shot,3,made,False,False,False,False,False
+6651453,2nd Half,189,08:00:00,Fisk,Middle Tenn.,Fisk,J MORRIS,"J MORRIS, 2pt layup fromturnover;pointsinthepaint;  missed",60-86,player_event,2,480.0,two_point_shot,2,missed,False,False,True,True,False
+6651453,2nd Half,192,07:41:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, 2pt layup pointsinthepaint;  missed",60-86,player_event,2,461.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,2nd Half,200,07:39:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, 2pt layup 2ndchance;pointsinthepaint;  made",60-88,player_event,2,459.0,two_point_shot,2,made,False,True,False,True,False
+6651453,2nd Half,205,07:25:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, 3pt jumpshot   made",63-88,player_event,2,445.0,three_point_shot,3,made,False,False,False,False,False
+6651453,2nd Half,207,07:08:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot   made",63-91,player_event,2,428.0,three_point_shot,3,made,False,False,False,False,False
+6651453,2nd Half,208,06:44:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, 2pt jumpshot   missed",63-91,player_event,2,404.0,two_point_shot,2,missed,False,False,False,False,False
+6651453,2nd Half,210,06:36:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 3pt jumpshot   missed",63-91,player_event,2,396.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,221,06:11:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot   made",65-94,player_event,2,371.0,three_point_shot,3,made,False,False,False,False,False
+6651453,2nd Half,222,05:58:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, 2pt jumpshot pointsinthepaint;  made",67-94,player_event,2,358.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,226,05:24:00,Fisk,Middle Tenn.,Fisk,T COLEMAN,"T COLEMAN, 2pt drivinglayup fromturnover;pointsinthepaint;  missed",67-94,player_event,2,324.0,two_point_shot,2,missed,False,False,True,True,False
+6651453,2nd Half,227,05:21:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, 2pt jumpshot 2ndchance;fromturnover;pointsinthepaint;  made",69-94,player_event,2,321.0,two_point_shot,2,made,False,True,True,True,False
+6651453,2nd Half,237,04:49:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, 3pt jumpshot fromturnover;  made",69-99,player_event,2,289.0,three_point_shot,3,made,False,False,True,False,False
+6651453,2nd Half,246,04:20:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, 2pt drivinglayup fromturnover;pointsinthepaint;  made",69-101,player_event,2,260.0,two_point_shot,2,made,False,False,True,True,False
+6651453,2nd Half,253,03:52:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, 3pt jumpshot fromturnover;  missed",69-102,player_event,2,232.0,three_point_shot,3,missed,False,False,True,False,False
+6651453,2nd Half,262,03:35:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",69-104,player_event,2,215.0,two_point_shot,2,made,True,False,True,True,False
+6651453,2nd Half,264,03:19:00,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, 2pt drivinglayup pointsinthepaint;  missed",69-104,player_event,2,199.0,two_point_shot,2,missed,False,False,False,True,False
+6651453,2nd Half,269,03:03:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, 2pt layup pointsinthepaint;  made",69-106,player_event,2,183.0,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,283,02:26:00,Fisk,Middle Tenn.,Middle Tenn.,Garrison White,"Garrison White, 2pt jumpshot   made",70-108,player_event,2,146.0,two_point_shot,2,made,False,False,False,False,False
+6651453,2nd Half,298,01:34:00,Fisk,Middle Tenn.,Middle Tenn.,Braylin Davis,"Braylin Davis, 2pt floatingjumpshot fromturnover;pointsinthepaint;  missed",71-109,player_event,2,94.0,two_point_shot,2,missed,False,False,True,True,False
+6651453,2nd Half,301,01:29:00,Fisk,Middle Tenn.,Middle Tenn.,Aiden Bolden,"Aiden Bolden, 3pt jumpshot 2ndchance;fromturnover;  made",71-112,player_event,2,89.0,three_point_shot,3,made,False,True,True,False,False
+6651453,2nd Half,302,01:17:00,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, 3pt jumpshot   missed",71-112,player_event,2,77.0,three_point_shot,3,missed,False,False,False,False,False
+6651453,2nd Half,303,01:11:00,Fisk,Middle Tenn.,Fisk,K WILLIAMS,"K WILLIAMS, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",71-112,player_event,2,71.0,two_point_shot,2,missed,False,True,False,True,False
+6651453,2nd Half,306,00:58:60,Fisk,Middle Tenn.,Middle Tenn.,Jax Howard,"Jax Howard, 3pt jumpshot   made",71-115,player_event,2,58.6,three_point_shot,3,made,False,False,False,False,False
+6651453,2nd Half,308,00:44:10,Fisk,Middle Tenn.,Fisk,K WILLIAMS,"K WILLIAMS, 2pt drivinglayup pointsinthepaint;  made",73-115,player_event,2,44.1,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,309,00:33:90,Fisk,Middle Tenn.,Middle Tenn.,Aiden Bolden,"Aiden Bolden, 2pt stepbackjumpshot pointsinthepaint;  made",73-117,player_event,2,33.9,two_point_shot,2,made,False,False,False,True,False
+6651453,2nd Half,310,00:21:10,Fisk,Middle Tenn.,Fisk,T COLEMAN,"T COLEMAN, 2pt drivinglayup pointsinthepaint;  missed",73-117,player_event,2,21.1,two_point_shot,2,missed,False,False,False,True,False

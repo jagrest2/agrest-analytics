@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6648894,1st Half,2,19:47,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, foul shooting",0-0,player_event,2,Marsai Mason shooting foul (Tanner Toolson draws the foul),1,1187.0,foul_committed,shooting
+6648894,1st Half,3,19:47,Lindenwood,TCU,TCU,Tanner Toolson,"Tanner Toolson, foulon",0-0,player_event,2,Marsai Mason shooting foul (Tanner Toolson draws the foul),1,1187.0,foul_drawn,
+6648894,1st Half,15,18:32,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, foul shooting",3-3,player_event,16,Xavier Spencer shooting foul (Micah Robinson draws the foul),1,1112.0,foul_committed,shooting
+6648894,1st Half,16,18:32,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, foulon",3-3,player_event,16,Xavier Spencer shooting foul (Micah Robinson draws the foul),1,1112.0,foul_drawn,
+6648894,1st Half,25,17:22,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, foul personal",3-7,player_event,26,Brock Harding personal foul (Xavier Spencer draws the foul),1,1042.0,foul_committed,personal
+6648894,1st Half,26,17:22,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, foulon",3-7,player_event,26,Brock Harding personal foul (Xavier Spencer draws the foul),1,1042.0,foul_drawn,
+6648894,1st Half,34,16:55,Lindenwood,TCU,Lindenwood,Matar Diop,"Matar Diop, foul personal",5-7,player_event,35,Matar Diop personal foul (Luke Bamgboye draws the foul),1,1015.0,foul_committed,personal
+6648894,1st Half,35,16:55,Lindenwood,TCU,TCU,Luke Bamgboye,"Luke Bamgboye, foulon",5-7,player_event,35,Matar Diop personal foul (Luke Bamgboye draws the foul),1,1015.0,foul_drawn,
+6648894,1st Half,42,16:03,Lindenwood,TCU,Lindenwood,Matar Diop,"Matar Diop, foul shooting",8-10,player_event,42,Matar Diop shooting foul (Micah Robinson draws the foul),1,963.0,foul_committed,shooting
+6648894,1st Half,43,16:03,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, foulon",8-10,player_event,42,Matar Diop shooting foul (Micah Robinson draws the foul),1,963.0,foul_drawn,
+6648894,1st Half,98,12:30,Lindenwood,TCU,Lindenwood,Shamiere Green,"Shamiere Green, foul personal",14-19,player_event,103,Shamiere Green personal foul (Tanner Toolson draws the foul),1,750.0,foul_committed,personal
+6648894,1st Half,99,12:30,Lindenwood,TCU,TCU,Tanner Toolson,"Tanner Toolson, foulon",14-19,player_event,103,Shamiere Green personal foul (Tanner Toolson draws the foul),1,750.0,foul_drawn,
+6648894,1st Half,100,12:27,Lindenwood,TCU,Lindenwood,Marko Lukanoski,"Marko Lukanoski, foul shooting",14-19,player_event,104,Marko Lukanoski shooting foul (Brock Harding draws the foul),1,747.0,foul_committed,shooting
+6648894,1st Half,101,12:27,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, foulon",14-19,player_event,104,Marko Lukanoski shooting foul (Brock Harding draws the foul),1,747.0,foul_drawn,
+6648894,1st Half,104,12:13,Lindenwood,TCU,TCU,Luke Bamgboye,"Luke Bamgboye, foul shooting",14-21,player_event,108,Luke Bamgboye shooting foul (Shamiere Green draws the foul),1,733.0,foul_committed,shooting
+6648894,1st Half,105,12:13,Lindenwood,TCU,Lindenwood,Shamiere Green,"Shamiere Green, foulon",14-21,player_event,108,Luke Bamgboye shooting foul (Shamiere Green draws the foul),1,733.0,foul_drawn,
+6648894,1st Half,108,11:49,Lindenwood,TCU,Lindenwood,Shamiere Green,"Shamiere Green, foul shooting",15-21,player_event,111,Shamiere Green shooting foul (Brock Harding draws the foul),1,709.0,foul_committed,shooting
+6648894,1st Half,109,11:49,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, foulon",15-21,player_event,111,Shamiere Green shooting foul (Brock Harding draws the foul),1,709.0,foul_drawn,
+6648894,1st Half,137,09:23,Lindenwood,TCU,Lindenwood,Shamiere Green,"Shamiere Green, foul shooting",20-30,player_event,141,Shamiere Green shooting foul (Micah Robinson draws the foul),1,563.0,foul_committed,shooting
+6648894,1st Half,138,09:23,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, foulon",20-30,player_event,141,Shamiere Green shooting foul (Micah Robinson draws the foul),1,563.0,foul_drawn,
+6648894,1st Half,148,08:55,Lindenwood,TCU,Lindenwood,Derek Rollins,"Derek Rollins, foul personal",20-31,player_event,151,Derek Rollins personal foul (Xavier Edmonds draws the foul),1,535.0,foul_committed,personal
+6648894,1st Half,149,08:55,Lindenwood,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foulon",20-31,player_event,151,Derek Rollins personal foul (Xavier Edmonds draws the foul),1,535.0,foul_drawn,
+6648894,1st Half,154,08:37,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, foul personal",20-32,player_event,157,Xavier Spencer personal foul (Tanner Toolson draws the foul),1,517.0,foul_committed,personal
+6648894,1st Half,155,08:37,Lindenwood,TCU,TCU,Tanner Toolson,"Tanner Toolson, foulon",20-32,player_event,157,Xavier Spencer personal foul (Tanner Toolson draws the foul),1,517.0,foul_drawn,
+6648894,1st Half,173,07:30,Lindenwood,TCU,Lindenwood,Noah Taitz,"Noah Taitz, foul shooting",24-36,player_event,177,Noah Taitz shooting foul (Tanner Toolson draws the foul),1,450.0,foul_committed,shooting
+6648894,1st Half,174,07:30,Lindenwood,TCU,TCU,Tanner Toolson,"Tanner Toolson, foulon",24-36,player_event,177,Noah Taitz shooting foul (Tanner Toolson draws the foul),1,450.0,foul_drawn,
+6648894,1st Half,180,07:15,Lindenwood,TCU,TCU,Tanner Toolson,"Tanner Toolson, foul personal",24-37,player_event,184,Tanner Toolson personal foul (Noah Taitz draws the foul),1,435.0,foul_committed,personal
+6648894,1st Half,181,07:15,Lindenwood,TCU,Lindenwood,Noah Taitz,"Noah Taitz, foulon",24-37,player_event,184,Tanner Toolson personal foul (Noah Taitz draws the foul),1,435.0,foul_drawn,
+6648894,1st Half,184,07:04,Lindenwood,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foul personal",24-37,player_event,187,Xavier Edmonds personal foul (Noah Taitz draws the foul),1,424.0,foul_committed,personal
+6648894,1st Half,185,07:04,Lindenwood,TCU,Lindenwood,Noah Taitz,"Noah Taitz, foulon",24-37,player_event,187,Xavier Edmonds personal foul (Noah Taitz draws the foul),1,424.0,foul_drawn,
+6648894,1st Half,208,05:48,Lindenwood,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foul personal",27-41,player_event,211,Xavier Edmonds personal foul (Matar Diop draws the foul),1,348.0,foul_committed,personal
+6648894,1st Half,209,05:48,Lindenwood,TCU,Lindenwood,Matar Diop,"Matar Diop, foulon",27-41,player_event,211,Xavier Edmonds personal foul (Matar Diop draws the foul),1,348.0,foul_drawn,
+6648894,1st Half,234,04:11,Lindenwood,TCU,Lindenwood,Dom Clay,"Dom Clay, foul shooting",27-43,player_event,241,Dom Clay shooting foul (Micah Robinson draws the foul),1,251.0,foul_committed,shooting
+6648894,1st Half,235,04:11,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, foulon",27-43,player_event,241,Dom Clay shooting foul (Micah Robinson draws the foul),1,251.0,foul_drawn,
+6648894,1st Half,252,03:08,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, foul personal",29-44,player_event,260,Marsai Mason personal foul (Micah Robinson draws the foul),1,188.0,foul_committed,personal
+6648894,1st Half,253,03:08,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, foulon",29-44,player_event,260,Marsai Mason personal foul (Micah Robinson draws the foul),1,188.0,foul_drawn,
+6648894,1st Half,259,03:07,Lindenwood,TCU,TCU,Luke Bamgboye,"Luke Bamgboye, foul personal",29-45,player_event,266,Luke Bamgboye personal foul (Matar Diop draws the foul),1,187.0,foul_committed,personal
+6648894,1st Half,260,03:07,Lindenwood,TCU,Lindenwood,Matar Diop,"Matar Diop, foulon",29-45,player_event,266,Luke Bamgboye personal foul (Matar Diop draws the foul),1,187.0,foul_drawn,
+6648894,1st Half,275,01:50,Lindenwood,TCU,TCU,Luke Bamgboye,"Luke Bamgboye, foul shooting",34-50,player_event,282,Luke Bamgboye shooting foul (Derek Rollins draws the foul),1,110.0,foul_committed,shooting
+6648894,1st Half,276,01:50,Lindenwood,TCU,Lindenwood,Derek Rollins,"Derek Rollins, foulon",34-50,player_event,282,Luke Bamgboye shooting foul (Derek Rollins draws the foul),1,110.0,foul_drawn,
+6648894,1st Half,283,01:32,Lindenwood,TCU,Lindenwood,Dom Clay,"Dom Clay, foul shooting",35-50,player_event,289,Dom Clay shooting foul (Brock Harding draws the foul),1,92.0,foul_committed,shooting
+6648894,1st Half,284,01:32,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, foulon",35-50,player_event,289,Dom Clay shooting foul (Brock Harding draws the foul),1,92.0,foul_drawn,
+6648894,1st Half,301,00:29,Lindenwood,TCU,TCU,Ryan Hunt,"Ryan Hunt, foul shooting",37-55,player_event,308,Ryan Hunt shooting foul (Marsai Mason draws the foul),1,29.0,foul_committed,shooting
+6648894,1st Half,302,00:29,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, foulon",37-55,player_event,308,Ryan Hunt shooting foul (Marsai Mason draws the foul),1,29.0,foul_drawn,
+6648894,2nd Half,15,19:48,Lindenwood,TCU,Lindenwood,Shamiere Green,"Shamiere Green, foul personal",37-57,player_event,15,Shamiere Green personal foul (Xavier Edmonds draws the foul),2,1188.0,foul_committed,personal
+6648894,2nd Half,16,19:48,Lindenwood,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foulon",37-57,player_event,15,Shamiere Green personal foul (Xavier Edmonds draws the foul),2,1188.0,foul_drawn,
+6648894,2nd Half,21,19:42,Lindenwood,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foul personal",37-57,player_event,21,Xavier Edmonds personal foul (Marsai Mason draws the foul),2,1182.0,foul_committed,personal
+6648894,2nd Half,22,19:42,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, foulon",37-57,player_event,21,Xavier Edmonds personal foul (Marsai Mason draws the foul),2,1182.0,foul_drawn,
+6648894,2nd Half,25,19:18,Lindenwood,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foul personal",37-57,player_event,25,Xavier Edmonds personal foul (Matar Diop draws the foul),2,1158.0,foul_committed,personal
+6648894,2nd Half,26,19:18,Lindenwood,TCU,Lindenwood,Matar Diop,"Matar Diop, foulon",37-57,player_event,25,Xavier Edmonds personal foul (Matar Diop draws the foul),2,1158.0,foul_drawn,
+6648894,2nd Half,42,17:41,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, foul shooting",37-62,player_event,43,Micah Robinson shooting foul (Marsai Mason draws the foul),2,1061.0,foul_committed,shooting
+6648894,2nd Half,43,17:41,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, foulon",37-62,player_event,43,Micah Robinson shooting foul (Marsai Mason draws the foul),2,1061.0,foul_drawn,
+6648894,2nd Half,50,17:31,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, foul shooting",37-62,player_event,50,Brock Harding shooting foul (Matar Diop draws the foul),2,1051.0,foul_committed,shooting
+6648894,2nd Half,51,17:31,Lindenwood,TCU,Lindenwood,Matar Diop,"Matar Diop, foulon",37-62,player_event,50,Brock Harding shooting foul (Matar Diop draws the foul),2,1051.0,foul_drawn,
+6648894,2nd Half,77,15:05,Lindenwood,TCU,Lindenwood,Derek Rollins,"Derek Rollins, foul shooting",42-66,player_event,79,Derek Rollins shooting foul (DJ Thomas draws the foul),2,905.0,foul_committed,shooting
+6648894,2nd Half,78,15:05,Lindenwood,TCU,TCU,DJ Thomas,"DJ Thomas, foulon",42-66,player_event,79,Derek Rollins shooting foul (DJ Thomas draws the foul),2,905.0,foul_drawn,
+6648894,2nd Half,90,14:32,Lindenwood,TCU,Lindenwood,Parker Seithel,"Parker Seithel, foul shooting",42-70,player_event,92,Parker Seithel shooting foul (DJ Thomas draws the foul),2,872.0,foul_committed,shooting
+6648894,2nd Half,91,14:32,Lindenwood,TCU,TCU,DJ Thomas,"DJ Thomas, foulon",42-70,player_event,92,Parker Seithel shooting foul (DJ Thomas draws the foul),2,872.0,foul_drawn,
+6648894,2nd Half,100,13:59,Lindenwood,TCU,Lindenwood,Noah Taitz,"Noah Taitz, foul shooting",42-71,player_event,102,Noah Taitz shooting foul (Trent Lincoln draws the foul),2,839.0,foul_committed,shooting
+6648894,2nd Half,101,13:59,Lindenwood,TCU,TCU,Trent Lincoln,"Trent Lincoln, foulon",42-71,player_event,102,Noah Taitz shooting foul (Trent Lincoln draws the foul),2,839.0,foul_drawn,
+6648894,2nd Half,110,13:41,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, foul shooting",42-72,player_event,111,Xavier Spencer shooting foul (Ricards Aizpurs draws the foul),2,821.0,foul_committed,shooting
+6648894,2nd Half,111,13:41,Lindenwood,TCU,TCU,Ricards Aizpurs,"Ricards Aizpurs, foulon",42-72,player_event,111,Xavier Spencer shooting foul (Ricards Aizpurs draws the foul),2,821.0,foul_drawn,
+6648894,2nd Half,119,12:38,Lindenwood,TCU,TCU,DJ Thomas,"DJ Thomas, foul shooting",42-72,player_event,120,DJ Thomas shooting foul (Marsai Mason draws the foul),2,758.0,foul_committed,shooting
+6648894,2nd Half,120,12:38,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, foulon",42-72,player_event,120,DJ Thomas shooting foul (Marsai Mason draws the foul),2,758.0,foul_drawn,
+6648894,2nd Half,163,09:28,Lindenwood,TCU,TCU,Micah Robinson,"Micah Robinson, foul personal",44-81,player_event,169,Micah Robinson personal foul (Xavier Spencer draws the foul),2,568.0,foul_committed,personal
+6648894,2nd Half,164,09:28,Lindenwood,TCU,Lindenwood,Xavier Spencer,"Xavier Spencer, foulon",44-81,player_event,169,Micah Robinson personal foul (Xavier Spencer draws the foul),2,568.0,foul_drawn,
+6648894,2nd Half,212,06:36,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, foul personal",44-86,player_event,226,Brock Harding personal foul (Malek Archie draws the foul),2,396.0,foul_committed,personal
+6648894,2nd Half,213,06:36,Lindenwood,TCU,Lindenwood,Malek Archie,"Malek Archie, foulon",44-86,player_event,226,Brock Harding personal foul (Malek Archie draws the foul),2,396.0,foul_drawn,
+6648894,2nd Half,238,05:11,Lindenwood,TCU,TCU,DJ Thomas,"DJ Thomas, foul shooting",46-89,player_event,254,DJ Thomas shooting foul (Marsai Mason draws the foul),2,311.0,foul_committed,shooting
+6648894,2nd Half,239,05:11,Lindenwood,TCU,Lindenwood,Marsai Mason,"Marsai Mason, foulon",46-89,player_event,254,DJ Thomas shooting foul (Marsai Mason draws the foul),2,311.0,foul_drawn,
+6648894,2nd Half,242,05:02,Lindenwood,TCU,Lindenwood,Noah Taitz,"Noah Taitz, foul personal",47-89,player_event,257,Noah Taitz personal foul (Brock Harding draws the foul),2,302.0,foul_committed,personal
+6648894,2nd Half,243,05:02,Lindenwood,TCU,TCU,Brock Harding,"Brock Harding, foulon",47-89,player_event,257,Noah Taitz personal foul (Brock Harding draws the foul),2,302.0,foul_drawn,
+6648894,2nd Half,244,04:56,Lindenwood,TCU,Lindenwood,Derek Rollins,"Derek Rollins, foul shooting",47-89,player_event,258,Derek Rollins shooting foul (DJ Thomas draws the foul),2,296.0,foul_committed,shooting
+6648894,2nd Half,245,04:56,Lindenwood,TCU,TCU,DJ Thomas,"DJ Thomas, foulon",47-89,player_event,258,Derek Rollins shooting foul (DJ Thomas draws the foul),2,296.0,foul_drawn,
+6648894,2nd Half,258,03:20,Lindenwood,TCU,Lindenwood,Derek Rollins,"Derek Rollins, foul shooting",51-91,player_event,272,Derek Rollins shooting foul (Ryan Hunt draws the foul),2,200.0,foul_committed,shooting
+6648894,2nd Half,259,03:20,Lindenwood,TCU,TCU,Ryan Hunt,"Ryan Hunt, foulon",51-91,player_event,272,Derek Rollins shooting foul (Ryan Hunt draws the foul),2,200.0,foul_drawn,
+6648894,2nd Half,273,01:32,Lindenwood,TCU,TCU,Milos Sojic,"Milos Sojic, foul personal",55-94,player_event,287,Milos Sojic personal foul (Parker Seithel draws the foul),2,92.0,foul_committed,personal
+6648894,2nd Half,274,01:32,Lindenwood,TCU,Lindenwood,Parker Seithel,"Parker Seithel, foulon",55-94,player_event,287,Milos Sojic personal foul (Parker Seithel draws the foul),2,92.0,foul_drawn,
+6648894,2nd Half,279,01:20,Lindenwood,TCU,Lindenwood,Parker Seithel,"Parker Seithel, foul shooting",55-94,player_event,292,Parker Seithel shooting foul (DJ Thomas draws the foul),2,80.0,foul_committed,shooting
+6648894,2nd Half,280,01:20,Lindenwood,TCU,TCU,DJ Thomas,"DJ Thomas, foulon",55-94,player_event,292,Parker Seithel shooting foul (DJ Thomas draws the foul),2,80.0,foul_drawn,
+6648894,2nd Half,299,00:10,Lindenwood,TCU,TCU,Milos Sojic,"Milos Sojic, foul shooting",58-98,player_event,311,Milos Sojic shooting foul (RJ Chastang draws the foul),2,10.0,foul_committed,shooting
+6648894,2nd Half,300,00:10,Lindenwood,TCU,Lindenwood,RJ Chastang,"RJ Chastang, foulon",58-98,player_event,311,Milos Sojic shooting foul (RJ Chastang draws the foul),2,10.0,foul_drawn,

@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649642,1st Half,8,18:45,Bethune-Cookman,Furman,Bethune-Cookman,Vuk Boskovic,"Vuk Boskovic, turnover lostball",0-0,player_event,11,Vuk Boskovic turnover (lost ball),1,1125.0,turnover,player,lost_ball
+6649642,1st Half,9,18:24,Bethune-Cookman,Furman,Furman,Tom House,"Tom House, turnover badpass",0-0,player_event,12,Tom House turnover (bad pass),1,1104.0,turnover,player,bad_pass
+6649642,1st Half,39,15:59,Bethune-Cookman,Furman,Bethune-Cookman,Jameel Morris,"Jameel Morris, turnover lostball",7-6,player_event,42,Jameel Morris turnover (lost ball),1,959.0,turnover,player,lost_ball
+6649642,1st Half,78,11:58,Bethune-Cookman,Furman,Bethune-Cookman,Connor Teasley,"Connor Teasley, turnover badpass",12-17,player_event,86,Connor Teasley turnover (bad pass),1,718.0,turnover,player,bad_pass
+6649642,1st Half,99,10:16,Bethune-Cookman,Furman,Bethune-Cookman,Melian Martinez,"Melian Martinez, turnover badpass",14-22,player_event,108,Melian Martinez turnover (bad pass),1,616.0,turnover,player,bad_pass
+6649642,1st Half,113,09:16,Bethune-Cookman,Furman,Bethune-Cookman,Wildcats,"Wildcats, turnover shot clock violation",14-24,player_event,121,Wildcats turnover (shot clock violation),1,556.0,turnover,player,other
+6649642,1st Half,116,09:07,Bethune-Cookman,Furman,Furman,Marcus Kell,"Marcus Kell, turnover lostball",14-24,player_event,124,Marcus Kell turnover (lost ball),1,547.0,turnover,player,lost_ball
+6649642,1st Half,126,08:09,Bethune-Cookman,Furman,Bethune-Cookman,Jaylen Jones,"Jaylen Jones, turnover badpass",14-27,player_event,137,Jaylen Jones turnover (bad pass),1,489.0,turnover,player,bad_pass
+6649642,1st Half,147,07:25,Bethune-Cookman,Furman,Furman,Collin O'Neal,"Collin O'Neal, turnover lostball",14-27,player_event,159,Collin O'Neal turnover (lost ball),1,445.0,turnover,player,lost_ball
+6649642,1st Half,178,04:18,Bethune-Cookman,Furman,Furman,Collin O'Neal,"Collin O'Neal, turnover badpass",19-28,player_event,191,Collin O'Neal turnover (bad pass),1,258.0,turnover,player,bad_pass
+6649642,1st Half,180,04:08,Bethune-Cookman,Furman,Bethune-Cookman,Kevin Patton Jr.,"Kevin Patton Jr., turnover badpass",19-28,player_event,193,Kevin Patton Jr. turnover (bad pass),1,248.0,turnover,player,bad_pass
+6649642,1st Half,195,02:54,Bethune-Cookman,Furman,Bethune-Cookman,Vuk Boskovic,"Vuk Boskovic, turnover traveling",21-33,player_event,207,Vuk Boskovic turnover (traveling),1,174.0,turnover,player,travel
+6649642,1st Half,228,00:56,Bethune-Cookman,Furman,Furman,Luka Toews,"Luka Toews, turnover badpass",26-39,player_event,238,Luka Toews turnover (bad pass),1,56.0,turnover,player,bad_pass
+6649642,1st Half,231,00:37,Bethune-Cookman,Furman,Furman,Abijah Franklin,"Abijah Franklin, turnover lostball",28-39,player_event,241,Abijah Franklin turnover (lost ball),1,37.0,turnover,player,lost_ball
+6649642,1st Half,237,00:28,Bethune-Cookman,Furman,Furman,Abijah Franklin,"Abijah Franklin, turnover traveling",28-39,player_event,249,Abijah Franklin turnover (traveling),1,28.0,turnover,player,travel
+6649642,1st Half,240,00:08,Bethune-Cookman,Furman,Bethune-Cookman,Wildcats,"Wildcats, turnover shot clock violation",28-39,player_event,253,Wildcats turnover (shot clock violation),1,8.0,turnover,player,other
+6649642,2nd Half,9,19:41,Bethune-Cookman,Furman,Furman,Abijah Franklin,"Abijah Franklin, turnover badpass",28-39,player_event,9,Abijah Franklin turnover (bad pass),2,1181.0,turnover,player,bad_pass
+6649642,2nd Half,119,10:09,Bethune-Cookman,Furman,Bethune-Cookman,Vuk Boskovic,"Vuk Boskovic, turnover offensive",52-58,player_event,122,Vuk Boskovic turnover (offensive foul),2,609.0,turnover,player,offensive
+6649642,2nd Half,164,04:09,Bethune-Cookman,Furman,Furman,Tom House,"Tom House, turnover badpass",66-71,player_event,168,Tom House turnover (bad pass),2,249.0,turnover,player,bad_pass
+6649642,2nd Half,179,03:02,Bethune-Cookman,Furman,Furman,Luka Toews,"Luka Toews, turnover badpass",68-73,player_event,183,Luka Toews turnover (bad pass),2,182.0,turnover,player,bad_pass
+6649642,2nd Half,208,00:01,Bethune-Cookman,Furman,Furman,Paladins,"Paladins, turnover shot clock violation",70-79,player_event,216,Paladins turnover (shot clock violation),2,1.0,turnover,player,other

@@ -1,0 +1,31 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649382,1st Half,2,19:47,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, turnover badpass",0-0,player_event,2,Patrick Wessler turnover (bad pass),1,1187.0,turnover,player,bad_pass
+6649382,1st Half,13,18:14,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, turnover lostball",3-2,player_event,16,Patrick Wessler turnover (lost ball),1,1094.0,turnover,player,lost_ball
+6649382,1st Half,29,16:50,UNCW,East Carolina,UNCW,CJ Luster,"CJ Luster, turnover lostball",6-2,player_event,32,CJ Luster turnover (lost ball),1,1010.0,turnover,player,lost_ball
+6649382,1st Half,31,16:44,UNCW,East Carolina,East Carolina,Trevor Best,"Trevor Best, turnover lostball",6-2,player_event,34,Trevor Best turnover (lost ball),1,1004.0,turnover,player,lost_ball
+6649382,1st Half,56,14:51,UNCW,East Carolina,UNCW,Gavin Walsh,"Gavin Walsh, turnover badpass",13-5,player_event,60,Gavin Walsh turnover (bad pass),1,891.0,turnover,player,bad_pass
+6649382,1st Half,72,13:22,UNCW,East Carolina,UNCW,Tahlan Pettway,"Tahlan Pettway, turnover badpass",16-10,player_event,74,Tahlan Pettway turnover (bad pass),1,802.0,turnover,player,bad_pass
+6649382,1st Half,122,10:07,UNCW,East Carolina,East Carolina,Cian Medley,"Cian Medley, turnover badpass",23-16,player_event,125,Cian Medley turnover (bad pass),1,607.0,turnover,player,bad_pass
+6649382,1st Half,124,10:07,UNCW,East Carolina,UNCW,Xavier Brown,"Xavier Brown, turnover lostball",23-16,player_event,127,Xavier Brown turnover (lost ball),1,607.0,turnover,player,lost_ball
+6649382,1st Half,150,08:52,UNCW,East Carolina,UNCW,Xavier Brown,"Xavier Brown, turnover badpass",25-22,player_event,152,Xavier Brown turnover (bad pass),1,532.0,turnover,player,bad_pass
+6649382,1st Half,176,06:26,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, turnover badpass",28-24,player_event,182,Jahnathan Lamothe turnover (bad pass),1,386.0,turnover,player,bad_pass
+6649382,1st Half,192,05:52,UNCW,East Carolina,East Carolina,Cian Medley,"Cian Medley, turnover badpass",28-24,player_event,199,Cian Medley turnover (bad pass),1,352.0,turnover,player,bad_pass
+6649382,1st Half,199,05:02,UNCW,East Carolina,UNCW,Xavier Brown,"Xavier Brown, turnover offensive",30-24,player_event,208,Xavier Brown turnover (offensive foul),1,302.0,turnover,player,offensive
+6649382,1st Half,214,03:56,UNCW,East Carolina,UNCW,Seahawks,"Seahawks, turnover shot clock violation",30-26,player_event,224,Seahawks turnover (shot clock violation),1,236.0,turnover,player,other
+6649382,1st Half,234,03:01,UNCW,East Carolina,East Carolina,Kaseem Watson,"Kaseem Watson, turnover offensive",31-29,player_event,243,Kaseem Watson turnover (offensive foul),1,181.0,turnover,player,offensive
+6649382,1st Half,235,02:46,UNCW,East Carolina,UNCW,CJ Luster,"CJ Luster, turnover lostball",31-29,player_event,244,CJ Luster turnover (lost ball),1,166.0,turnover,player,lost_ball
+6649382,1st Half,236,02:25,UNCW,East Carolina,East Carolina,Cian Medley,"Cian Medley, turnover badpass",31-29,player_event,245,Cian Medley turnover (bad pass),1,145.0,turnover,player,bad_pass
+6649382,1st Half,240,02:01,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, turnover badpass",31-29,player_event,250,Brycen Blaine turnover (bad pass),1,121.0,turnover,player,bad_pass
+6649382,1st Half,257,00:55,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, turnover out of bounds",31-31,player_event,268,Brycen Blaine turnover (out of bounds),1,55.0,turnover,player,other
+6649382,1st Half,262,00:18,UNCW,East Carolina,UNCW,CJ Luster,"CJ Luster, turnover lostball",31-33,player_event,273,CJ Luster turnover (lost ball),1,18.0,turnover,player,lost_ball
+6649382,1st Half,268,00:01,UNCW,East Carolina,East Carolina,Cian Medley,"Cian Medley, turnover lostball",31-33,player_event,279,Cian Medley turnover (lost ball),1,1.0,turnover,player,lost_ball
+6649382,2nd Half,31,18:03,UNCW,East Carolina,UNCW,Tahlan Pettway,"Tahlan Pettway, turnover badpass",36-36,player_event,31,Tahlan Pettway turnover (bad pass),2,1083.0,turnover,player,bad_pass
+6649382,2nd Half,38,17:21,UNCW,East Carolina,UNCW,Patrick Wessler,"Patrick Wessler, turnover lostball",38-38,player_event,39,Patrick Wessler turnover (lost ball),2,1041.0,turnover,player,lost_ball
+6649382,2nd Half,42,17:03,UNCW,East Carolina,UNCW,Tahlan Pettway,"Tahlan Pettway, turnover badpass",38-38,player_event,44,Tahlan Pettway turnover (bad pass),2,1023.0,turnover,player,bad_pass
+6649382,2nd Half,50,16:17,UNCW,East Carolina,UNCW,Tahlan Pettway,"Tahlan Pettway, turnover badpass",41-38,player_event,54,Tahlan Pettway turnover (bad pass),2,977.0,turnover,player,bad_pass
+6649382,2nd Half,120,12:01,UNCW,East Carolina,UNCW,Tahlan Pettway,"Tahlan Pettway, turnover lostball",45-47,player_event,129,Tahlan Pettway turnover (lost ball),2,721.0,turnover,player,lost_ball
+6649382,2nd Half,188,06:17,UNCW,East Carolina,East Carolina,Trevor Best,"Trevor Best, turnover offensive",62-62,player_event,202,Trevor Best turnover (offensive foul),2,377.0,turnover,player,offensive
+6649382,2nd Half,233,02:45,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, turnover lostball",70-70,player_event,247,Brycen Blaine turnover (lost ball),2,165.0,turnover,player,lost_ball
+6649382,2nd Half,234,02:31,UNCW,East Carolina,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, turnover badpass",70-70,player_event,248,Jahnathan Lamothe turnover (bad pass),2,151.0,turnover,player,bad_pass
+6649382,2nd Half,245,01:36,UNCW,East Carolina,East Carolina,Brycen Blaine,"Brycen Blaine, turnover badpass",70-71,player_event,257,Brycen Blaine turnover (bad pass),2,96.0,turnover,player,bad_pass
+6649382,2nd Half,279,00:11,UNCW,East Carolina,UNCW,Tyler Nelson,"Tyler Nelson, turnover offensive",78-75,player_event,288,Tyler Nelson turnover (offensive foul),2,11.0,turnover,player,offensive

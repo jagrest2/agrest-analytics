@@ -1,0 +1,93 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652418,1st Half,3,19:36,Nicholls,UAB,Nicholls,AJ Dent,"AJ Dent, rebound defensive",0-0,player_event,4,AJ Dent defensive rebound,1,1176.0,rebound,defensive,player,False
+6652418,1st Half,5,19:06,Nicholls,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",0-0,player_event,7,Deuce Jones defensive rebound,1,1146.0,rebound,defensive,player,False
+6652418,1st Half,11,17:52,Nicholls,UAB,UAB,Elijah Duval,"Elijah Duval, rebound defensive",3-2,player_event,14,Elijah Duval defensive rebound,1,1072.0,rebound,defensive,player,False
+6652418,1st Half,19,17:11,Nicholls,UAB,UAB,Elijah Duval,"Elijah Duval, rebound defensive",3-2,player_event,23,Elijah Duval defensive rebound,1,1031.0,rebound,defensive,player,False
+6652418,1st Half,23,16:58,Nicholls,UAB,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, rebound defensive",3-2,player_event,27,Doyel Cockrill III defensive rebound,1,1018.0,rebound,defensive,player,False
+6652418,1st Half,25,16:50,Nicholls,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",3-2,player_event,30,Justyn Fernandez defensive rebound,1,1010.0,rebound,defensive,player,False
+6652418,1st Half,42,16:00,Nicholls,UAB,Nicholls,Mor Mboup,"Mor Mboup, rebound defensive",3-7,player_event,47,Mor Mboup defensive rebound,1,960.0,rebound,defensive,player,False
+6652418,1st Half,47,15:41,Nicholls,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",5-7,player_event,53,Deuce Jones defensive rebound,1,941.0,rebound,defensive,player,False
+6652418,1st Half,53,15:28,Nicholls,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",5-7,player_event,59,Aleks Alston defensive rebound,1,928.0,rebound,defensive,player,False
+6652418,1st Half,55,15:23,Nicholls,UAB,Nicholls,Mor Mboup,"Mor Mboup, rebound defensive",5-7,player_event,62,Mor Mboup defensive rebound,1,923.0,rebound,defensive,player,False
+6652418,1st Half,57,15:04,Nicholls,UAB,Nicholls,Team,"Team, rebound defensive",5-7,player_event,65,Team defensive rebound,1,904.0,rebound,defensive,team,False
+6652418,1st Half,65,14:49,Nicholls,UAB,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",5-7,player_event,74,Hunter Carter defensive rebound,1,889.0,rebound,defensive,player,False
+6652418,1st Half,67,14:49,Nicholls,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",5-7,player_event,77,Justyn Fernandez defensive rebound,1,889.0,rebound,defensive,player,False
+6652418,1st Half,73,14:37,Nicholls,UAB,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",5-7,player_event,83,Hunter Carter defensive rebound,1,877.0,rebound,defensive,player,False
+6652418,1st Half,75,14:11,Nicholls,UAB,UAB,Salim London,"Salim London, rebound defensive",5-7,player_event,86,Salim London defensive rebound,1,851.0,rebound,defensive,player,False
+6652418,1st Half,77,14:04,Nicholls,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",5-7,player_event,89,Matt Mbole defensive rebound,1,844.0,rebound,defensive,player,False
+6652418,1st Half,83,13:55,Nicholls,UAB,Nicholls,Jared Taylor,"Jared Taylor, rebound defensive",5-7,player_event,95,Jared Taylor defensive rebound,1,835.0,rebound,defensive,player,False
+6652418,1st Half,91,13:16,Nicholls,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",5-7,player_event,103,Matt Mbole defensive rebound,1,796.0,rebound,defensive,player,False
+6652418,1st Half,113,11:56,Nicholls,UAB,Nicholls,Cameron Simpson,"Cameron Simpson, rebound defensive",7-15,player_event,125,Cameron Simpson defensive rebound,1,716.0,rebound,defensive,player,False
+6652418,1st Half,140,08:39,Nicholls,UAB,UAB,Salim London,"Salim London, rebound defensive",14-22,player_event,151,Salim London defensive rebound,1,519.0,rebound,defensive,player,False
+6652418,1st Half,142,08:32,Nicholls,UAB,Nicholls,AJ Dent,"AJ Dent, rebound defensive",14-22,player_event,154,AJ Dent defensive rebound,1,512.0,rebound,defensive,player,False
+6652418,1st Half,144,08:21,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",14-22,player_event,157,Jeremy Elyzee defensive rebound,1,501.0,rebound,defensive,player,False
+6652418,1st Half,154,08:03,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",14-24,player_event,167,Jeremy Elyzee defensive rebound,1,483.0,rebound,defensive,player,False
+6652418,1st Half,165,07:29,Nicholls,UAB,Nicholls,Sheridan Sharp,"Sheridan Sharp, rebound defensive",16-24,player_event,178,Sheridan Sharp defensive rebound,1,449.0,rebound,defensive,player,False
+6652418,1st Half,169,07:16,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",16-24,player_event,183,Jeremy Elyzee defensive rebound,1,436.0,rebound,defensive,player,False
+6652418,1st Half,173,07:12,Nicholls,UAB,UAB,Team,"Team, rebound defensive",16-24,player_event,186,Team defensive rebound,1,432.0,rebound,defensive,team,False
+6652418,1st Half,184,06:03,Nicholls,UAB,Nicholls,Sheridan Sharp,"Sheridan Sharp, rebound defensive",21-27,player_event,198,Sheridan Sharp defensive rebound,1,363.0,rebound,defensive,player,False
+6652418,1st Half,186,05:48,Nicholls,UAB,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",21-27,player_event,201,Hunter Carter defensive rebound,1,348.0,rebound,defensive,player,False
+6652418,1st Half,188,05:35,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",21-27,player_event,204,Jeremy Elyzee defensive rebound,1,335.0,rebound,defensive,player,False
+6652418,1st Half,201,04:55,Nicholls,UAB,UAB,Salim London,"Salim London, rebound defensive",21-32,player_event,217,Salim London defensive rebound,1,295.0,rebound,defensive,player,False
+6652418,1st Half,203,04:36,Nicholls,UAB,Nicholls,AJ Dent,"AJ Dent, rebound defensive",21-32,player_event,220,AJ Dent defensive rebound,1,276.0,rebound,defensive,player,False
+6652418,1st Half,207,04:10,Nicholls,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, rebound defensive",21-32,player_event,224,Antallah Sandlin-El defensive rebound,1,250.0,rebound,defensive,player,False
+6652418,1st Half,209,03:44,Nicholls,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, rebound defensive",21-32,player_event,227,Antallah Sandlin-El defensive rebound,1,224.0,rebound,defensive,player,False
+6652418,1st Half,211,03:43,Nicholls,UAB,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",21-32,player_event,230,Hunter Carter defensive rebound,1,223.0,rebound,defensive,player,False
+6652418,1st Half,214,03:00,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",23-32,player_event,234,Jeremy Elyzee defensive rebound,1,180.0,rebound,defensive,player,False
+6652418,1st Half,217,02:23,Nicholls,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",23-34,player_event,238,Deuce Jones defensive rebound,1,143.0,rebound,defensive,player,False
+6652418,1st Half,248,00:40,Nicholls,UAB,Nicholls,Team,"Team, rebound defensive",28-36,player_event,267,Team defensive rebound,1,40.0,rebound,defensive,team,False
+6652418,1st Half,254,00:38,Nicholls,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",28-36,player_event,273,Justyn Fernandez defensive rebound,1,38.0,rebound,defensive,player,False
+6652418,1st Half,259,00:01,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",30-36,player_event,279,Jeremy Elyzee defensive rebound,1,1.0,rebound,defensive,player,False
+6652418,2nd Half,10,19:47,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",30-36,player_event,11,Jeremy Elyzee defensive rebound,2,1187.0,rebound,defensive,player,False
+6652418,2nd Half,14,19:46,Nicholls,UAB,UAB,Team,"Team, rebound defensive",30-36,player_event,14,Team defensive rebound,2,1186.0,rebound,defensive,team,False
+6652418,2nd Half,16,19:18,Nicholls,UAB,Nicholls,Christian Winborne,"Christian Winborne, rebound defensive",30-37,player_event,17,Christian Winborne defensive rebound,2,1158.0,rebound,defensive,player,False
+6652418,2nd Half,23,18:56,Nicholls,UAB,Nicholls,Team,"Team, rebound defensive",30-37,player_event,23,Team defensive rebound,2,1136.0,rebound,defensive,team,False
+6652418,2nd Half,27,18:44,Nicholls,UAB,UAB,Team,"Team, rebound defensive",31-37,player_event,26,Team defensive rebound,2,1124.0,rebound,defensive,team,False
+6652418,2nd Half,29,18:22,Nicholls,UAB,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",31-38,player_event,29,Hunter Carter defensive rebound,2,1102.0,rebound,defensive,player,False
+6652418,2nd Half,35,17:38,Nicholls,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",33-41,player_event,36,Justyn Fernandez defensive rebound,2,1058.0,rebound,defensive,player,False
+6652418,2nd Half,43,16:51,Nicholls,UAB,UAB,Elijah Duval,"Elijah Duval, rebound defensive",35-43,player_event,45,Elijah Duval defensive rebound,2,1011.0,rebound,defensive,player,False
+6652418,2nd Half,72,14:58,Nicholls,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",40-46,player_event,71,Justyn Fernandez defensive rebound,2,898.0,rebound,defensive,player,False
+6652418,2nd Half,74,14:41,Nicholls,UAB,Nicholls,Junior Sileu,"Junior Sileu, rebound defensive",40-46,player_event,74,Junior Sileu defensive rebound,2,881.0,rebound,defensive,player,False
+6652418,2nd Half,76,14:32,Nicholls,UAB,UAB,Salim London,"Salim London, rebound defensive",40-46,player_event,77,Salim London defensive rebound,2,872.0,rebound,defensive,player,False
+6652418,2nd Half,78,14:18,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",40-46,player_event,80,Jeremy Elyzee defensive rebound,2,858.0,rebound,defensive,player,False
+6652418,2nd Half,90,14:06,Nicholls,UAB,UAB,Team,"Team, rebound defensive",40-46,player_event,92,Team defensive rebound,2,846.0,rebound,defensive,team,False
+6652418,2nd Half,92,13:49,Nicholls,UAB,Nicholls,Sheridan Sharp,"Sheridan Sharp, rebound defensive",40-46,player_event,95,Sheridan Sharp defensive rebound,2,829.0,rebound,defensive,player,False
+6652418,2nd Half,94,13:41,Nicholls,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, rebound defensive",40-46,player_event,98,T.J. Caldwell defensive rebound,2,821.0,rebound,defensive,player,False
+6652418,2nd Half,106,12:49,Nicholls,UAB,Nicholls,AJ Dent,"AJ Dent, rebound defensive",42-48,player_event,110,AJ Dent defensive rebound,2,769.0,rebound,defensive,player,False
+6652418,2nd Half,108,12:36,Nicholls,UAB,Nicholls,Cameron Simpson,"Cameron Simpson, rebound defensive",42-48,player_event,113,Cameron Simpson defensive rebound,2,756.0,rebound,defensive,player,False
+6652418,2nd Half,110,12:28,Nicholls,UAB,UAB,Elijah Duval,"Elijah Duval, rebound defensive",42-48,player_event,116,Elijah Duval defensive rebound,2,748.0,rebound,defensive,player,False
+6652418,2nd Half,116,11:55,Nicholls,UAB,Nicholls,Cameron Simpson,"Cameron Simpson, rebound defensive",42-50,player_event,122,Cameron Simpson defensive rebound,2,715.0,rebound,defensive,player,False
+6652418,2nd Half,118,11:55,Nicholls,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",42-50,player_event,125,Aleks Alston defensive rebound,2,715.0,rebound,defensive,player,False
+6652418,2nd Half,120,11:47,Nicholls,UAB,Nicholls,Cameron Simpson,"Cameron Simpson, rebound defensive",42-50,player_event,128,Cameron Simpson defensive rebound,2,707.0,rebound,defensive,player,False
+6652418,2nd Half,122,11:25,Nicholls,UAB,UAB,Salim London,"Salim London, rebound defensive",42-50,player_event,131,Salim London defensive rebound,2,685.0,rebound,defensive,player,False
+6652418,2nd Half,124,11:06,Nicholls,UAB,Nicholls,Sheridan Sharp,"Sheridan Sharp, rebound defensive",42-50,player_event,134,Sheridan Sharp defensive rebound,2,666.0,rebound,defensive,player,False
+6652418,2nd Half,143,10:37,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",46-50,player_event,153,Jeremy Elyzee defensive rebound,2,637.0,rebound,defensive,player,False
+6652418,2nd Half,150,10:22,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",46-52,player_event,159,Jeremy Elyzee defensive rebound,2,622.0,rebound,defensive,player,False
+6652418,2nd Half,152,09:59,Nicholls,UAB,Nicholls,AJ Dent,"AJ Dent, rebound defensive",46-52,player_event,162,AJ Dent defensive rebound,2,599.0,rebound,defensive,player,False
+6652418,2nd Half,154,09:46,Nicholls,UAB,UAB,Salim London,"Salim London, rebound defensive",46-52,player_event,165,Salim London defensive rebound,2,586.0,rebound,defensive,player,False
+6652418,2nd Half,156,09:36,Nicholls,UAB,Nicholls,AJ Dent,"AJ Dent, rebound defensive",46-52,player_event,168,AJ Dent defensive rebound,2,576.0,rebound,defensive,player,False
+6652418,2nd Half,158,09:09,Nicholls,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",46-52,player_event,171,Matt Mbole defensive rebound,2,549.0,rebound,defensive,player,False
+6652418,2nd Half,165,08:45,Nicholls,UAB,Nicholls,Junior Sileu,"Junior Sileu, rebound defensive",46-52,player_event,179,Junior Sileu defensive rebound,2,525.0,rebound,defensive,player,False
+6652418,2nd Half,167,08:33,Nicholls,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",46-52,player_event,182,Matt Mbole defensive rebound,2,513.0,rebound,defensive,player,False
+6652418,2nd Half,175,08:21,Nicholls,UAB,UAB,Team,"Team, rebound defensive",46-52,player_event,189,Team defensive rebound,2,501.0,rebound,defensive,team,False
+6652418,2nd Half,181,07:36,Nicholls,UAB,UAB,Team,"Team, rebound defensive",49-53,player_event,196,Team defensive rebound,2,456.0,rebound,defensive,team,False
+6652418,2nd Half,186,06:45,Nicholls,UAB,Nicholls,Sheridan Sharp,"Sheridan Sharp, rebound defensive",49-53,player_event,202,Sheridan Sharp defensive rebound,2,405.0,rebound,defensive,player,False
+6652418,2nd Half,188,06:39,Nicholls,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",49-53,player_event,205,Deuce Jones defensive rebound,2,399.0,rebound,defensive,player,False
+6652418,2nd Half,195,05:12,Nicholls,UAB,Nicholls,AJ Dent,"AJ Dent, rebound defensive",51-58,player_event,213,AJ Dent defensive rebound,2,312.0,rebound,defensive,player,False
+6652418,2nd Half,197,05:08,Nicholls,UAB,UAB,Team,"Team, rebound defensive",51-58,player_event,216,Team defensive rebound,2,308.0,rebound,defensive,team,False
+6652418,2nd Half,207,04:47,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",51-59,player_event,225,Jeremy Elyzee defensive rebound,2,287.0,rebound,defensive,player,False
+6652418,2nd Half,209,04:38,Nicholls,UAB,Nicholls,Christian Winborne,"Christian Winborne, rebound defensive",51-59,player_event,228,Christian Winborne defensive rebound,2,278.0,rebound,defensive,player,False
+6652418,2nd Half,221,03:33,Nicholls,UAB,Nicholls,Cameron Simpson,"Cameron Simpson, rebound defensive",53-61,player_event,241,Cameron Simpson defensive rebound,2,213.0,rebound,defensive,player,False
+6652418,2nd Half,225,03:30,Nicholls,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",53-61,player_event,244,Deuce Jones defensive rebound,2,210.0,rebound,defensive,player,False
+6652418,2nd Half,233,02:48,Nicholls,UAB,Nicholls,Team,"Team, rebound defensive",53-63,player_event,250,Team defensive rebound,2,168.0,rebound,defensive,team,False
+6652418,2nd Half,241,02:11,Nicholls,UAB,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",56-65,player_event,257,Hunter Carter defensive rebound,2,131.0,rebound,defensive,player,False
+6652418,2nd Half,247,02:04,Nicholls,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",57-65,player_event,262,Justyn Fernandez defensive rebound,2,124.0,rebound,defensive,player,False
+6652418,2nd Half,250,01:47,Nicholls,UAB,UAB,Salim London,"Salim London, rebound defensive",57-67,player_event,266,Salim London defensive rebound,2,107.0,rebound,defensive,player,False
+6652418,2nd Half,252,01:34,Nicholls,UAB,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",57-67,player_event,269,Hunter Carter defensive rebound,2,94.0,rebound,defensive,player,False
+6652418,2nd Half,256,01:01,Nicholls,UAB,Nicholls,Jared Taylor,"Jared Taylor, rebound defensive",60-67,player_event,274,Jared Taylor defensive rebound,2,61.0,rebound,defensive,player,False
+6652418,2nd Half,258,00:53,Nicholls,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",60-67,player_event,277,Deuce Jones defensive rebound,2,53.0,rebound,defensive,player,False
+6652418,2nd Half,260,00:29,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",60-67,player_event,280,Jeremy Elyzee defensive rebound,2,29.0,rebound,defensive,player,False
+6652418,2nd Half,267,00:08,Nicholls,UAB,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",63-69,player_event,287,Hunter Carter defensive rebound,2,8.0,rebound,defensive,player,False
+6652418,2nd Half,269,00:05,Nicholls,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",63-69,player_event,290,Jeremy Elyzee defensive rebound,2,5.0,rebound,defensive,player,False
+6652418,2nd Half,273,00:05,Nicholls,UAB,UAB,Team,"Team, rebound defensive",63-69,player_event,293,Team defensive rebound,2,5.0,rebound,defensive,team,False
+6652418,2nd Half,275,00:00,Nicholls,UAB,UAB,Team,"Team, rebound defensive",63-70,player_event,296,Team defensive rebound,2,0.0,rebound,defensive,team,False

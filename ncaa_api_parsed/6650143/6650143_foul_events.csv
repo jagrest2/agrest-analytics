@@ -1,0 +1,77 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650143,1st Half,21,16:45,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, foul personal",4-6,player_event,24,Macarhy Morris personal foul (Nasir Meyer draws the foul),1,1005.0,foul_committed,personal
+6650143,1st Half,22,16:45,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, foulon",4-6,player_event,24,Macarhy Morris personal foul (Nasir Meyer draws the foul),1,1005.0,foul_drawn,
+6650143,1st Half,49,16:00,Idaho St.,Wyoming,Idaho St.,Isaac Palmer,"Isaac Palmer, foul personal",4-6,player_event,55,Isaac Palmer personal foul (Neil Summers draws the foul),1,960.0,foul_committed,personal
+6650143,1st Half,50,16:00,Idaho St.,Wyoming,Wyoming,Neil Summers,"Neil Summers, foulon",4-6,player_event,55,Isaac Palmer personal foul (Neil Summers draws the foul),1,960.0,foul_drawn,
+6650143,1st Half,51,16:00,Idaho St.,Wyoming,Idaho St.,Aden Goffe,"Aden Goffe, foul personal",4-6,player_event,56,Aden Goffe personal foul (Renars Sondors draws the foul),1,960.0,foul_committed,personal
+6650143,1st Half,52,16:00,Idaho St.,Wyoming,Wyoming,Renars Sondors,"Renars Sondors, foulon",4-6,player_event,56,Aden Goffe personal foul (Renars Sondors draws the foul),1,960.0,foul_drawn,
+6650143,1st Half,71,15:13,Idaho St.,Wyoming,Idaho St.,Isaac Palmer,"Isaac Palmer, foul personal",4-6,player_event,77,Isaac Palmer personal foul (Renars Sondors draws the foul),1,913.0,foul_committed,personal
+6650143,1st Half,72,15:13,Idaho St.,Wyoming,Wyoming,Renars Sondors,"Renars Sondors, foulon",4-6,player_event,77,Isaac Palmer personal foul (Renars Sondors draws the foul),1,913.0,foul_drawn,
+6650143,1st Half,83,14:14,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, foul personal",4-8,player_event,89,Nasir Meyer personal foul (Elijah Garner draws the foul),1,854.0,foul_committed,personal
+6650143,1st Half,84,14:14,Idaho St.,Wyoming,Idaho St.,Elijah Garner,"Elijah Garner, foulon",4-8,player_event,89,Nasir Meyer personal foul (Elijah Garner draws the foul),1,854.0,foul_drawn,
+6650143,1st Half,129,11:08,Idaho St.,Wyoming,Wyoming,Gavin Gores,"Gavin Gores, foul shooting",4-14,player_event,139,Gavin Gores shooting foul (Nathan Amoran draws the foul),1,668.0,foul_committed,shooting
+6650143,1st Half,130,11:08,Idaho St.,Wyoming,Idaho St.,Nathan Amoran,"Nathan Amoran, foulon",4-14,player_event,139,Gavin Gores shooting foul (Nathan Amoran draws the foul),1,668.0,foul_drawn,
+6650143,1st Half,150,10:08,Idaho St.,Wyoming,Idaho St.,Eyal Harel,"Eyal Harel, foul shooting",7-16,player_event,160,Eyal Harel shooting foul (Neil Summers draws the foul),1,608.0,foul_committed,shooting
+6650143,1st Half,151,10:08,Idaho St.,Wyoming,Wyoming,Neil Summers,"Neil Summers, foulon",7-16,player_event,160,Eyal Harel shooting foul (Neil Summers draws the foul),1,608.0,foul_drawn,
+6650143,1st Half,158,09:32,Idaho St.,Wyoming,Idaho St.,Nathan Amoran,"Nathan Amoran, foul shooting",7-18,player_event,169,Nathan Amoran shooting foul (Uriyah Rojas draws the foul),1,572.0,foul_committed,shooting
+6650143,1st Half,159,09:32,Idaho St.,Wyoming,Wyoming,Uriyah Rojas,"Uriyah Rojas, foulon",7-18,player_event,169,Nathan Amoran shooting foul (Uriyah Rojas draws the foul),1,572.0,foul_drawn,
+6650143,1st Half,213,04:55,Idaho St.,Wyoming,Idaho St.,Bryce Lowenbach,"Bryce Lowenbach, foul shooting",9-25,player_event,232,Bryce Lowenbach shooting foul (Khaden Bennett draws the foul),1,295.0,foul_committed,shooting
+6650143,1st Half,214,04:55,Idaho St.,Wyoming,Wyoming,Khaden Bennett,"Khaden Bennett, foulon",9-25,player_event,232,Bryce Lowenbach shooting foul (Khaden Bennett draws the foul),1,295.0,foul_drawn,
+6650143,1st Half,228,04:43,Idaho St.,Wyoming,Wyoming,Canin Jefferson,"Canin Jefferson, foul personal",9-26,player_event,246,Canin Jefferson personal foul (Aden Goffe draws the foul),1,283.0,foul_committed,personal
+6650143,1st Half,229,04:43,Idaho St.,Wyoming,Idaho St.,Aden Goffe,"Aden Goffe, foulon",9-26,player_event,246,Canin Jefferson personal foul (Aden Goffe draws the foul),1,283.0,foul_drawn,
+6650143,1st Half,236,04:28,Idaho St.,Wyoming,Idaho St.,Aden Goffe,"Aden Goffe, foul personal",9-26,player_event,253,Aden Goffe personal foul (Canin Jefferson draws the foul),1,268.0,foul_committed,personal
+6650143,1st Half,237,04:28,Idaho St.,Wyoming,Wyoming,Canin Jefferson,"Canin Jefferson, foulon",9-26,player_event,253,Aden Goffe personal foul (Canin Jefferson draws the foul),1,268.0,foul_drawn,
+6650143,1st Half,240,04:07,Idaho St.,Wyoming,Wyoming,Renars Sondors,"Renars Sondors, foul shooting",9-28,player_event,256,Renars Sondors shooting foul (Malachi Johnson draws the foul),1,247.0,foul_committed,shooting
+6650143,1st Half,241,04:07,Idaho St.,Wyoming,Idaho St.,Malachi Johnson,"Malachi Johnson, foulon",9-28,player_event,256,Renars Sondors shooting foul (Malachi Johnson draws the foul),1,247.0,foul_drawn,
+6650143,1st Half,248,03:15,Idaho St.,Wyoming,Idaho St.,Elijah Garner,"Elijah Garner, foul shooting",14-31,player_event,264,Elijah Garner shooting foul (Uriyah Rojas draws the foul),1,195.0,foul_committed,shooting
+6650143,1st Half,249,03:15,Idaho St.,Wyoming,Wyoming,Uriyah Rojas,"Uriyah Rojas, foulon",14-31,player_event,264,Elijah Garner shooting foul (Uriyah Rojas draws the foul),1,195.0,foul_drawn,
+6650143,1st Half,255,02:54,Idaho St.,Wyoming,Wyoming,Michael Mora,"Michael Mora, foul personal",14-33,player_event,270,Michael Mora personal foul (Macarhy Morris draws the foul),1,174.0,foul_committed,personal
+6650143,1st Half,256,02:54,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, foulon",14-33,player_event,270,Michael Mora personal foul (Macarhy Morris draws the foul),1,174.0,foul_drawn,
+6650143,1st Half,283,01:06,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, foul shooting",16-44,player_event,298,Nasir Meyer shooting foul (Isaac Palmer draws the foul),1,66.0,foul_committed,shooting
+6650143,1st Half,284,01:06,Idaho St.,Wyoming,Idaho St.,Isaac Palmer,"Isaac Palmer, foulon",16-44,player_event,298,Nasir Meyer shooting foul (Isaac Palmer draws the foul),1,66.0,foul_drawn,
+6650143,2nd Half,16,19:29,Idaho St.,Wyoming,Idaho St.,Nathan Amoran,"Nathan Amoran, foul personal",20-44,player_event,16,Nathan Amoran personal foul (Khaden Bennett draws the foul),2,1169.0,foul_committed,personal
+6650143,2nd Half,17,19:29,Idaho St.,Wyoming,Wyoming,Khaden Bennett,"Khaden Bennett, foulon",20-44,player_event,16,Nathan Amoran personal foul (Khaden Bennett draws the foul),2,1169.0,foul_drawn,
+6650143,2nd Half,20,19:21,Idaho St.,Wyoming,Idaho St.,Malachi Johnson,"Malachi Johnson, foul shooting",20-46,player_event,19,Malachi Johnson shooting foul (Gavin Gores draws the foul),2,1161.0,foul_committed,shooting
+6650143,2nd Half,21,19:21,Idaho St.,Wyoming,Wyoming,Gavin Gores,"Gavin Gores, foulon",20-46,player_event,19,Malachi Johnson shooting foul (Gavin Gores draws the foul),2,1161.0,foul_drawn,
+6650143,2nd Half,35,18:15,Idaho St.,Wyoming,Wyoming,Gavin Gores,"Gavin Gores, foul personal",20-51,player_event,35,Gavin Gores personal foul (Bryce Lowenbach draws the foul),2,1095.0,foul_committed,personal
+6650143,2nd Half,36,18:15,Idaho St.,Wyoming,Idaho St.,Bryce Lowenbach,"Bryce Lowenbach, foulon",20-51,player_event,35,Gavin Gores personal foul (Bryce Lowenbach draws the foul),2,1095.0,foul_drawn,
+6650143,2nd Half,64,16:41,Idaho St.,Wyoming,Idaho St.,Bryce Lowenbach,"Bryce Lowenbach, foul shooting",24-53,player_event,65,Bryce Lowenbach shooting foul (Neil Summers draws the foul),2,1001.0,foul_committed,shooting
+6650143,2nd Half,65,16:41,Idaho St.,Wyoming,Wyoming,Neil Summers,"Neil Summers, foulon",24-53,player_event,65,Bryce Lowenbach shooting foul (Neil Summers draws the foul),2,1001.0,foul_drawn,
+6650143,2nd Half,72,16:41,Idaho St.,Wyoming,Idaho St.,Isaac Palmer,"Isaac Palmer, foul shooting",24-53,player_event,72,Isaac Palmer shooting foul (Renars Sondors draws the foul),2,1001.0,foul_committed,shooting
+6650143,2nd Half,73,16:41,Idaho St.,Wyoming,Wyoming,Renars Sondors,"Renars Sondors, foulon",24-53,player_event,72,Isaac Palmer shooting foul (Renars Sondors draws the foul),2,1001.0,foul_drawn,
+6650143,2nd Half,87,15:56,Idaho St.,Wyoming,Idaho St.,Landen Birley,"Landen Birley, foul personal",24-55,player_event,87,Landen Birley personal foul (Madden Smiley draws the foul),2,956.0,foul_committed,personal
+6650143,2nd Half,88,15:56,Idaho St.,Wyoming,Wyoming,Madden Smiley,"Madden Smiley, foulon",24-55,player_event,87,Landen Birley personal foul (Madden Smiley draws the foul),2,956.0,foul_drawn,
+6650143,2nd Half,94,15:20,Idaho St.,Wyoming,Wyoming,Madden Smiley,"Madden Smiley, foul shooting",26-57,player_event,93,Madden Smiley shooting foul (Macarhy Morris draws the foul),2,920.0,foul_committed,shooting
+6650143,2nd Half,95,15:20,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, foulon",26-57,player_event,93,Madden Smiley shooting foul (Macarhy Morris draws the foul),2,920.0,foul_drawn,
+6650143,2nd Half,102,15:08,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, foul shooting",27-57,player_event,100,Macarhy Morris shooting foul (Nasir Meyer draws the foul),2,908.0,foul_committed,shooting
+6650143,2nd Half,103,15:08,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, foulon",27-57,player_event,100,Macarhy Morris shooting foul (Nasir Meyer draws the foul),2,908.0,foul_drawn,
+6650143,2nd Half,114,14:01,Idaho St.,Wyoming,Idaho St.,Elijah Garner,"Elijah Garner, foul personal",30-60,player_event,113,Elijah Garner personal foul (Michael Mora draws the foul),2,841.0,foul_committed,personal
+6650143,2nd Half,115,14:01,Idaho St.,Wyoming,Wyoming,Michael Mora,"Michael Mora, foulon",30-60,player_event,113,Elijah Garner personal foul (Michael Mora draws the foul),2,841.0,foul_drawn,
+6650143,2nd Half,124,13:31,Idaho St.,Wyoming,Wyoming,Parker Gerrits,"Parker Gerrits, foul shooting",30-62,player_event,124,Parker Gerrits shooting foul (Macarhy Morris draws the foul),2,811.0,foul_committed,shooting
+6650143,2nd Half,125,13:31,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, foulon",30-62,player_event,124,Parker Gerrits shooting foul (Macarhy Morris draws the foul),2,811.0,foul_drawn,
+6650143,2nd Half,128,13:10,Idaho St.,Wyoming,Idaho St.,Kenyon DeMuynck,"Kenyon DeMuynck, foul shooting",32-62,player_event,127,Kenyon DeMuynck shooting foul (Linus Ruf draws the foul),2,790.0,foul_committed,shooting
+6650143,2nd Half,129,13:10,Idaho St.,Wyoming,Wyoming,Linus Ruf,"Linus Ruf, foulon",32-62,player_event,127,Kenyon DeMuynck shooting foul (Linus Ruf draws the foul),2,790.0,foul_drawn,
+6650143,2nd Half,134,12:17,Idaho St.,Wyoming,Idaho St.,Aden Goffe,"Aden Goffe, foul personal",35-64,player_event,132,Aden Goffe personal foul (Nasir Meyer draws the foul),2,737.0,foul_committed,personal
+6650143,2nd Half,135,12:17,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, foulon",35-64,player_event,132,Aden Goffe personal foul (Nasir Meyer draws the foul),2,737.0,foul_drawn,
+6650143,2nd Half,142,12:03,Idaho St.,Wyoming,Idaho St.,Elijah Garner,"Elijah Garner, foul shooting",35-66,player_event,140,Elijah Garner shooting foul (Nasir Meyer draws the foul),2,723.0,foul_committed,shooting
+6650143,2nd Half,143,12:03,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, foulon",35-66,player_event,140,Elijah Garner shooting foul (Nasir Meyer draws the foul),2,723.0,foul_drawn,
+6650143,2nd Half,154,11:41,Idaho St.,Wyoming,Wyoming,Khaden Bennett,"Khaden Bennett, foul personal",35-67,player_event,152,Khaden Bennett personal foul (Landen Birley draws the foul),2,701.0,foul_committed,personal
+6650143,2nd Half,155,11:41,Idaho St.,Wyoming,Idaho St.,Landen Birley,"Landen Birley, foulon",35-67,player_event,152,Khaden Bennett personal foul (Landen Birley draws the foul),2,701.0,foul_drawn,
+6650143,2nd Half,188,08:42,Idaho St.,Wyoming,Wyoming,Canin Jefferson,"Canin Jefferson, foul shooting",40-73,player_event,189,Canin Jefferson shooting foul (Macarhy Morris draws the foul),2,522.0,foul_committed,shooting
+6650143,2nd Half,189,08:42,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, foulon",40-73,player_event,189,Canin Jefferson shooting foul (Macarhy Morris draws the foul),2,522.0,foul_drawn,
+6650143,2nd Half,225,06:41,Idaho St.,Wyoming,Idaho St.,Landen Birley,"Landen Birley, foul shooting",45-75,player_event,228,Landen Birley shooting foul (Parker Gerrits draws the foul),2,401.0,foul_committed,shooting
+6650143,2nd Half,226,06:41,Idaho St.,Wyoming,Wyoming,Parker Gerrits,"Parker Gerrits, foulon",45-75,player_event,228,Landen Birley shooting foul (Parker Gerrits draws the foul),2,401.0,foul_drawn,
+6650143,2nd Half,231,06:27,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, foul shooting",45-76,player_event,233,Nasir Meyer shooting foul (Joven Dulay draws the foul),2,387.0,foul_committed,shooting
+6650143,2nd Half,232,06:27,Idaho St.,Wyoming,Idaho St.,Joven Dulay,"Joven Dulay, foulon",45-76,player_event,233,Nasir Meyer shooting foul (Joven Dulay draws the foul),2,387.0,foul_drawn,
+6650143,2nd Half,234,05:55,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, foul personal",47-78,player_event,235,Nasir Meyer personal foul (Aden Goffe draws the foul),2,355.0,foul_committed,personal
+6650143,2nd Half,235,05:55,Idaho St.,Wyoming,Idaho St.,Aden Goffe,"Aden Goffe, foulon",47-78,player_event,235,Nasir Meyer personal foul (Aden Goffe draws the foul),2,355.0,foul_drawn,
+6650143,2nd Half,250,05:19,Idaho St.,Wyoming,Wyoming,Gavin Gores,"Gavin Gores, foul shooting",48-78,player_event,251,Gavin Gores shooting foul (Malik Johnson draws the foul),2,319.0,foul_committed,shooting
+6650143,2nd Half,251,05:19,Idaho St.,Wyoming,Idaho St.,Malik Johnson,"Malik Johnson, foulon",48-78,player_event,251,Gavin Gores shooting foul (Malik Johnson draws the foul),2,319.0,foul_drawn,
+6650143,2nd Half,256,04:56,Idaho St.,Wyoming,Idaho St.,Aden Goffe,"Aden Goffe, foul personal",49-78,player_event,256,Aden Goffe personal foul (Canin Jefferson draws the foul),2,296.0,foul_committed,personal
+6650143,2nd Half,257,04:56,Idaho St.,Wyoming,Wyoming,Canin Jefferson,"Canin Jefferson, foulon",49-78,player_event,256,Aden Goffe personal foul (Canin Jefferson draws the foul),2,296.0,foul_drawn,
+6650143,2nd Half,269,03:43,Idaho St.,Wyoming,Wyoming,Linus Ruf,"Linus Ruf, foul personal",51-82,player_event,270,Linus Ruf personal foul (Malik Johnson draws the foul),2,223.0,foul_committed,personal
+6650143,2nd Half,270,03:43,Idaho St.,Wyoming,Idaho St.,Malik Johnson,"Malik Johnson, foulon",51-82,player_event,270,Linus Ruf personal foul (Malik Johnson draws the foul),2,223.0,foul_drawn,
+6650143,2nd Half,277,03:03,Idaho St.,Wyoming,Wyoming,Uriyah Rojas,"Uriyah Rojas, foul personal",53-84,player_event,277,Uriyah Rojas personal foul (Elijah Garner draws the foul),2,183.0,foul_committed,personal
+6650143,2nd Half,278,03:03,Idaho St.,Wyoming,Idaho St.,Elijah Garner,"Elijah Garner, foulon",53-84,player_event,277,Uriyah Rojas personal foul (Elijah Garner draws the foul),2,183.0,foul_drawn,
+6650143,2nd Half,302,01:22,Idaho St.,Wyoming,Wyoming,Christopher Pohl,"Christopher Pohl, foul personal",57-91,player_event,302,Christopher Pohl personal foul (Joven Dulay draws the foul),2,82.0,foul_committed,personal
+6650143,2nd Half,303,01:22,Idaho St.,Wyoming,Idaho St.,Joven Dulay,"Joven Dulay, foulon",57-91,player_event,302,Christopher Pohl personal foul (Joven Dulay draws the foul),2,82.0,foul_drawn,

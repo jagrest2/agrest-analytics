@@ -1,0 +1,57 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653010,1st Half,3,19:46,Stetson,Clemson,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",0-0,player_event,4,Magnus Entenmann defensive rebound,1,1186.0,rebound,defensive,player,False
+6653010,1st Half,5,19:30,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",0-0,player_event,7,Dylan Faulkner defensive rebound,1,1170.0,rebound,defensive,player,False
+6653010,1st Half,7,19:14,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",0-0,player_event,10,Dylan Faulkner defensive rebound,1,1154.0,rebound,defensive,player,False
+6653010,1st Half,16,18:18,Stetson,Clemson,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",0-5,player_event,19,Magnus Entenmann defensive rebound,1,1098.0,rebound,defensive,player,False
+6653010,1st Half,25,17:14,Stetson,Clemson,Stetson,Finley Sheridan,"Finley Sheridan, rebound defensive",2-7,player_event,29,Finley Sheridan defensive rebound,1,1034.0,rebound,defensive,player,False
+6653010,1st Half,37,16:07,Stetson,Clemson,Stetson,Team,"Team, rebound defensive",7-10,player_event,41,Team defensive rebound,1,967.0,rebound,defensive,team,False
+6653010,1st Half,45,15:33,Stetson,Clemson,Stetson,Alex Doyle,"Alex Doyle, rebound defensive",7-10,player_event,50,Alex Doyle defensive rebound,1,933.0,rebound,defensive,player,False
+6653010,1st Half,47,15:28,Stetson,Clemson,Clemson,Team,"Team, rebound defensive",7-10,player_event,53,Team defensive rebound,1,928.0,rebound,defensive,team,False
+6653010,1st Half,62,14:35,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",7-10,player_event,67,Dylan Faulkner defensive rebound,1,875.0,rebound,defensive,player,False
+6653010,1st Half,64,14:22,Stetson,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, rebound defensive",7-10,player_event,70,Liutauras Lelevicius defensive rebound,1,862.0,rebound,defensive,player,False
+6653010,1st Half,70,13:59,Stetson,Clemson,Clemson,Ace Buckner,"Ace Buckner, rebound defensive",7-12,player_event,76,Ace Buckner defensive rebound,1,839.0,rebound,defensive,player,False
+6653010,1st Half,108,10:27,Stetson,Clemson,Clemson,Team,"Team, rebound defensive",13-24,player_event,109,Team defensive rebound,1,627.0,rebound,defensive,team,False
+6653010,1st Half,114,10:26,Stetson,Clemson,Clemson,David Fuchs,"David Fuchs, rebound defensive",13-24,player_event,115,David Fuchs defensive rebound,1,626.0,rebound,defensive,player,False
+6653010,1st Half,116,10:20,Stetson,Clemson,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",13-24,player_event,118,Magnus Entenmann defensive rebound,1,620.0,rebound,defensive,player,False
+6653010,1st Half,122,09:57,Stetson,Clemson,Clemson,Cole Certa,"Cole Certa, rebound defensive",13-24,player_event,124,Cole Certa defensive rebound,1,597.0,rebound,defensive,player,False
+6653010,1st Half,126,09:15,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",13-27,player_event,129,Dylan Faulkner defensive rebound,1,555.0,rebound,defensive,player,False
+6653010,1st Half,146,07:32,Stetson,Clemson,Clemson,Cole Certa,"Cole Certa, rebound defensive",18-30,player_event,148,Cole Certa defensive rebound,1,452.0,rebound,defensive,player,False
+6653010,1st Half,156,05:45,Stetson,Clemson,Stetson,Daniel Macgregor,"Daniel Macgregor, rebound defensive",24-37,player_event,159,Daniel Macgregor defensive rebound,1,345.0,rebound,defensive,player,False
+6653010,1st Half,158,05:27,Stetson,Clemson,Clemson,David Fuchs,"David Fuchs, rebound defensive",24-37,player_event,162,David Fuchs defensive rebound,1,327.0,rebound,defensive,player,False
+6653010,1st Half,170,04:41,Stetson,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, rebound defensive",24-39,player_event,175,Liutauras Lelevicius defensive rebound,1,281.0,rebound,defensive,player,False
+6653010,1st Half,180,04:05,Stetson,Clemson,Clemson,Harris Reynolds,"Harris Reynolds, rebound defensive",24-41,player_event,184,Harris Reynolds defensive rebound,1,245.0,rebound,defensive,player,False
+6653010,1st Half,186,03:10,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",24-43,player_event,190,Dylan Faulkner defensive rebound,1,190.0,rebound,defensive,player,False
+6653010,1st Half,189,02:44,Stetson,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, rebound defensive",24-45,player_event,194,Liutauras Lelevicius defensive rebound,1,164.0,rebound,defensive,player,False
+6653010,1st Half,193,02:25,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",24-47,player_event,199,Dylan Faulkner defensive rebound,1,145.0,rebound,defensive,player,False
+6653010,1st Half,195,02:00,Stetson,Clemson,Stetson,Team,"Team, rebound defensive",24-47,player_event,202,Team defensive rebound,1,120.0,rebound,defensive,team,False
+6653010,1st Half,203,01:09,Stetson,Clemson,Clemson,Harris Reynolds,"Harris Reynolds, rebound defensive",24-47,player_event,211,Harris Reynolds defensive rebound,1,69.0,rebound,defensive,player,False
+6653010,1st Half,213,00:31,Stetson,Clemson,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",24-49,player_event,221,Magnus Entenmann defensive rebound,1,31.0,rebound,defensive,player,False
+6653010,1st Half,215,00:03,Stetson,Clemson,Clemson,Dallas Thomas,"Dallas Thomas, rebound defensive",24-49,player_event,224,Dallas Thomas defensive rebound,1,3.0,rebound,defensive,player,False
+6653010,1st Half,219,00:03,Stetson,Clemson,Clemson,Team,"Team, rebound defensive",24-49,player_event,227,Team defensive rebound,1,3.0,rebound,defensive,team,False
+6653010,1st Half,221,00:03,Stetson,Clemson,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",24-49,player_event,229,Magnus Entenmann defensive rebound,1,3.0,rebound,defensive,player,False
+6653010,2nd Half,12,19:43,Stetson,Clemson,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",24-49,player_event,13,Collin Kuhl defensive rebound,2,1183.0,rebound,defensive,player,False
+6653010,2nd Half,45,16:08,Stetson,Clemson,Stetson,Thiago Sucatzky,"Thiago Sucatzky, rebound defensive",33-54,player_event,45,Thiago Sucatzky defensive rebound,2,968.0,rebound,defensive,player,False
+6653010,2nd Half,52,14:56,Stetson,Clemson,Stetson,Thiago Sucatzky,"Thiago Sucatzky, rebound defensive",38-57,player_event,53,Thiago Sucatzky defensive rebound,2,896.0,rebound,defensive,player,False
+6653010,2nd Half,65,13:30,Stetson,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, rebound defensive",42-60,player_event,65,Liutauras Lelevicius defensive rebound,2,810.0,rebound,defensive,player,False
+6653010,2nd Half,69,13:05,Stetson,Clemson,Clemson,Team,"Team, rebound defensive",42-62,player_event,70,Team defensive rebound,2,785.0,rebound,defensive,team,False
+6653010,2nd Half,73,12:38,Stetson,Clemson,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",42-62,player_event,75,Collin Kuhl defensive rebound,2,758.0,rebound,defensive,player,False
+6653010,2nd Half,75,12:26,Stetson,Clemson,Stetson,Makhi Myles,"Makhi Myles, rebound defensive",42-62,player_event,78,Makhi Myles defensive rebound,2,746.0,rebound,defensive,player,False
+6653010,2nd Half,77,12:16,Stetson,Clemson,Stetson,Sean Morgan,"Sean Morgan, rebound defensive",42-62,player_event,81,Sean Morgan defensive rebound,2,736.0,rebound,defensive,player,False
+6653010,2nd Half,96,10:46,Stetson,Clemson,Clemson,Ace Buckner,"Ace Buckner, rebound defensive",49-68,player_event,100,Ace Buckner defensive rebound,2,646.0,rebound,defensive,player,False
+6653010,2nd Half,104,10:17,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",49-68,player_event,108,Dylan Faulkner defensive rebound,2,617.0,rebound,defensive,player,False
+6653010,2nd Half,108,09:56,Stetson,Clemson,Stetson,Finley Sheridan,"Finley Sheridan, rebound defensive",49-69,player_event,111,Finley Sheridan defensive rebound,2,596.0,rebound,defensive,player,False
+6653010,2nd Half,110,09:33,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",49-69,player_event,114,Dylan Faulkner defensive rebound,2,573.0,rebound,defensive,player,False
+6653010,2nd Half,116,09:14,Stetson,Clemson,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",49-70,player_event,119,Collin Kuhl defensive rebound,2,554.0,rebound,defensive,player,False
+6653010,2nd Half,118,08:50,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",49-70,player_event,122,Dylan Faulkner defensive rebound,2,530.0,rebound,defensive,player,False
+6653010,2nd Half,123,08:00,Stetson,Clemson,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",51-72,player_event,128,Collin Kuhl defensive rebound,2,480.0,rebound,defensive,player,False
+6653010,2nd Half,134,07:20,Stetson,Clemson,Stetson,Team,"Team, rebound defensive",53-74,player_event,140,Team defensive rebound,2,440.0,rebound,defensive,team,False
+6653010,2nd Half,136,07:08,Stetson,Clemson,Clemson,Cole Certa,"Cole Certa, rebound defensive",53-74,player_event,143,Cole Certa defensive rebound,2,428.0,rebound,defensive,player,False
+6653010,2nd Half,140,06:29,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",53-76,player_event,148,Dylan Faulkner defensive rebound,2,389.0,rebound,defensive,player,False
+6653010,2nd Half,144,06:04,Stetson,Clemson,Stetson,Sean Morgan,"Sean Morgan, rebound defensive",53-76,player_event,153,Sean Morgan defensive rebound,2,364.0,rebound,defensive,player,False
+6653010,2nd Half,146,05:54,Stetson,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, rebound defensive",53-76,player_event,156,Liutauras Lelevicius defensive rebound,2,354.0,rebound,defensive,player,False
+6653010,2nd Half,154,05:14,Stetson,Clemson,Clemson,Team,"Team, rebound defensive",56-76,player_event,163,Team defensive rebound,2,314.0,rebound,defensive,team,False
+6653010,2nd Half,180,03:37,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, rebound defensive",62-80,player_event,187,Dylan Faulkner defensive rebound,2,217.0,rebound,defensive,player,False
+6653010,2nd Half,182,03:28,Stetson,Clemson,Stetson,Team,"Team, rebound defensive",62-80,player_event,190,Team defensive rebound,2,208.0,rebound,defensive,team,False
+6653010,2nd Half,192,02:41,Stetson,Clemson,Stetson,Jean-Ernest BOYOMO KEEDI,"Jean-Ernest BOYOMO KEEDI, rebound defensive",64-81,player_event,199,Jean-Ernest BOYOMO KEEDI defensive rebound,2,161.0,rebound,defensive,player,False
+6653010,2nd Half,203,01:32,Stetson,Clemson,Stetson,Team,"Team, rebound defensive",66-83,player_event,207,Team defensive rebound,2,92.0,rebound,defensive,team,False
+6653010,2nd Half,213,00:28,Stetson,Clemson,Stetson,Team,"Team, rebound defensive",69-85,player_event,217,Team defensive rebound,2,28.0,rebound,defensive,team,False

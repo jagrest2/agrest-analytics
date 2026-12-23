@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650248,1st Half,7,19:02,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",0-2,player_event,8,Caleb Gaskins defensive rebound,1,1142.0,rebound,defensive,player,False
+6650248,1st Half,10,18:19,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",0-4,player_event,12,Caleb Gaskins defensive rebound,1,1099.0,rebound,defensive,player,False
+6650248,1st Half,12,18:08,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, rebound defensive",0-4,player_event,15,Malik Reneau defensive rebound,1,1088.0,rebound,defensive,player,False
+6650248,1st Half,14,17:51,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, rebound defensive",0-4,player_event,18,AJ Rodriguez defensive rebound,1,1071.0,rebound,defensive,player,False
+6650248,1st Half,16,17:43,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",0-4,player_event,21,Tajae Jones defensive rebound,1,1063.0,rebound,defensive,player,False
+6650248,1st Half,29,15:46,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",8-8,player_event,33,Tajae Jones defensive rebound,1,946.0,rebound,defensive,player,False
+6650248,1st Half,33,14:56,Wagner,Miami (FL),Miami (FL),Team,"Team, rebound defensive",10-10,player_event,38,Team defensive rebound,1,896.0,rebound,defensive,team,False
+6650248,1st Half,46,14:15,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",10-13,player_event,52,Caleb Gaskins defensive rebound,1,855.0,rebound,defensive,player,False
+6650248,1st Half,52,13:30,Wagner,Miami (FL),Miami (FL),Acaden Lewis,"Acaden Lewis, rebound defensive",10-15,player_event,58,Acaden Lewis defensive rebound,1,810.0,rebound,defensive,player,False
+6650248,1st Half,54,13:22,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",10-15,player_event,61,Caleb Gaskins defensive rebound,1,802.0,rebound,defensive,player,False
+6650248,1st Half,56,13:17,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",10-15,player_event,64,Tajae Jones defensive rebound,1,797.0,rebound,defensive,player,False
+6650248,1st Half,61,12:50,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, rebound defensive",12-15,player_event,70,AJ Rodriguez defensive rebound,1,770.0,rebound,defensive,player,False
+6650248,1st Half,65,11:50,Wagner,Miami (FL),Wagner,William Patterson,"William Patterson, rebound defensive",12-17,player_event,75,William Patterson defensive rebound,1,710.0,rebound,defensive,player,False
+6650248,1st Half,67,11:43,Wagner,Miami (FL),Miami (FL),Brent Bland,"Brent Bland, rebound defensive",12-17,player_event,78,Brent Bland defensive rebound,1,703.0,rebound,defensive,player,False
+6650248,1st Half,70,11:12,Wagner,Miami (FL),Wagner,William Patterson,"William Patterson, rebound defensive",12-19,player_event,82,William Patterson defensive rebound,1,672.0,rebound,defensive,player,False
+6650248,1st Half,82,10:43,Wagner,Miami (FL),Wagner,Ryan Pettis,"Ryan Pettis, rebound defensive",12-19,player_event,95,Ryan Pettis defensive rebound,1,643.0,rebound,defensive,player,False
+6650248,1st Half,84,10:35,Wagner,Miami (FL),Miami (FL),Brent Bland,"Brent Bland, rebound defensive",12-19,player_event,98,Brent Bland defensive rebound,1,635.0,rebound,defensive,player,False
+6650248,1st Half,90,10:01,Wagner,Miami (FL),Wagner,Team,"Team, rebound defensive",12-22,player_event,103,Team defensive rebound,1,601.0,rebound,defensive,team,False
+6650248,1st Half,98,09:59,Wagner,Miami (FL),Miami (FL),Team,"Team, rebound defensive",12-22,player_event,111,Team defensive rebound,1,599.0,rebound,defensive,team,False
+6650248,1st Half,100,09:49,Wagner,Miami (FL),Wagner,Kareem Watson,"Kareem Watson, rebound defensive",12-22,player_event,114,Kareem Watson defensive rebound,1,589.0,rebound,defensive,player,False
+6650248,1st Half,109,09:13,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, rebound defensive",12-22,player_event,123,Malik Reneau defensive rebound,1,553.0,rebound,defensive,player,False
+6650248,1st Half,117,08:36,Wagner,Miami (FL),Wagner,Youssouf Singare,"Youssouf Singare, rebound defensive",12-22,player_event,131,Youssouf Singare defensive rebound,1,516.0,rebound,defensive,player,False
+6650248,1st Half,120,08:09,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",14-22,player_event,135,Tajae Jones defensive rebound,1,489.0,rebound,defensive,player,False
+6650248,1st Half,122,08:04,Wagner,Miami (FL),Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",14-22,player_event,138,Somto Cyril defensive rebound,1,484.0,rebound,defensive,player,False
+6650248,1st Half,131,07:34,Wagner,Miami (FL),Wagner,Cam Estevez,"Cam Estevez, rebound defensive",14-22,player_event,148,Cam Estevez defensive rebound,1,454.0,rebound,defensive,player,False
+6650248,1st Half,133,07:06,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, rebound defensive",14-22,player_event,151,Malik Reneau defensive rebound,1,426.0,rebound,defensive,player,False
+6650248,1st Half,137,06:34,Wagner,Miami (FL),Miami (FL),Nick Dorn,"Nick Dorn, rebound defensive",14-25,player_event,156,Nick Dorn defensive rebound,1,394.0,rebound,defensive,player,False
+6650248,1st Half,144,06:11,Wagner,Miami (FL),Miami (FL),Egor Ryzhov,"Egor Ryzhov, rebound defensive",14-25,player_event,164,Egor Ryzhov defensive rebound,1,371.0,rebound,defensive,player,False
+6650248,1st Half,151,05:46,Wagner,Miami (FL),Miami (FL),Team,"Team, rebound defensive",14-26,player_event,171,Team defensive rebound,1,346.0,rebound,defensive,team,False
+6650248,1st Half,155,05:22,Wagner,Miami (FL),Wagner,Kareem Watson,"Kareem Watson, rebound defensive",14-26,player_event,176,Kareem Watson defensive rebound,1,322.0,rebound,defensive,player,False
+6650248,1st Half,157,05:02,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",14-26,player_event,179,Tajae Jones defensive rebound,1,302.0,rebound,defensive,player,False
+6650248,1st Half,159,05:00,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, rebound defensive",14-26,player_event,182,Dante Allen defensive rebound,1,300.0,rebound,defensive,player,False
+6650248,1st Half,174,03:56,Wagner,Miami (FL),Wagner,Taj Bryant,"Taj Bryant, rebound defensive",16-30,player_event,197,Taj Bryant defensive rebound,1,236.0,rebound,defensive,player,False
+6650248,1st Half,176,03:41,Wagner,Miami (FL),Wagner,Youssouf Singare,"Youssouf Singare, rebound defensive",16-30,player_event,200,Youssouf Singare defensive rebound,1,221.0,rebound,defensive,player,False
+6650248,1st Half,185,03:23,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",16-30,player_event,209,Caleb Gaskins defensive rebound,1,203.0,rebound,defensive,player,False
+6650248,1st Half,188,02:54,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, rebound defensive",16-30,player_event,213,Dante Allen defensive rebound,1,174.0,rebound,defensive,player,False
+6650248,1st Half,190,02:48,Wagner,Miami (FL),Wagner,Youssouf Singare,"Youssouf Singare, rebound defensive",16-30,player_event,216,Youssouf Singare defensive rebound,1,168.0,rebound,defensive,player,False
+6650248,1st Half,192,02:36,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, rebound defensive",16-30,player_event,219,Dante Allen defensive rebound,1,156.0,rebound,defensive,player,False
+6650248,1st Half,194,02:25,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",16-30,player_event,222,Tajae Jones defensive rebound,1,145.0,rebound,defensive,player,False
+6650248,1st Half,204,01:44,Wagner,Miami (FL),Wagner,Taj Bryant,"Taj Bryant, rebound defensive",18-31,player_event,231,Taj Bryant defensive rebound,1,104.0,rebound,defensive,player,False
+6650248,1st Half,206,01:36,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, rebound defensive",18-31,player_event,234,Caleb Gaskins defensive rebound,1,96.0,rebound,defensive,player,False
+6650248,1st Half,213,00:57,Wagner,Miami (FL),Miami (FL),Egor Ryzhov,"Egor Ryzhov, rebound defensive",18-34,player_event,241,Egor Ryzhov defensive rebound,1,57.0,rebound,defensive,player,False
+6650248,1st Half,215,00:40,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",18-34,player_event,244,Tajae Jones defensive rebound,1,40.0,rebound,defensive,player,False
+6650248,1st Half,218,00:00,Wagner,Miami (FL),Wagner,Cam Estevez,"Cam Estevez, rebound defensive",21-34,player_event,248,Cam Estevez defensive rebound,1,0.0,rebound,defensive,player,False
+6650248,2nd Half,10,19:30,Wagner,Miami (FL),Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",21-34,player_event,11,Shelton Henderson defensive rebound,2,1170.0,rebound,defensive,player,False
+6650248,2nd Half,15,18:43,Wagner,Miami (FL),Wagner,Team,"Team, rebound defensive",21-34,player_event,17,Team defensive rebound,2,1123.0,rebound,defensive,team,False
+6650248,2nd Half,22,17:34,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",21-36,player_event,25,Tajae Jones defensive rebound,2,1054.0,rebound,defensive,player,False
+6650248,2nd Half,32,17:16,Wagner,Miami (FL),Wagner,Team,"Team, rebound defensive",21-36,player_event,33,Team defensive rebound,2,1036.0,rebound,defensive,team,False
+6650248,2nd Half,40,16:30,Wagner,Miami (FL),Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",23-38,player_event,39,Shelton Henderson defensive rebound,2,990.0,rebound,defensive,player,False
+6650248,2nd Half,42,16:23,Wagner,Miami (FL),Miami (FL),Somto Cyril,"Somto Cyril, rebound defensive",23-38,player_event,42,Somto Cyril defensive rebound,2,983.0,rebound,defensive,player,False
+6650248,2nd Half,80,13:15,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",28-46,player_event,80,Tajae Jones defensive rebound,2,795.0,rebound,defensive,player,False
+6650248,2nd Half,87,12:26,Wagner,Miami (FL),Miami (FL),Team,"Team, rebound defensive",28-48,player_event,87,Team defensive rebound,2,746.0,rebound,defensive,team,False
+6650248,2nd Half,103,11:41,Wagner,Miami (FL),Miami (FL),Brent Bland,"Brent Bland, rebound defensive",28-50,player_event,103,Brent Bland defensive rebound,2,701.0,rebound,defensive,player,False
+6650248,2nd Half,105,11:31,Wagner,Miami (FL),Wagner,Taj Bryant,"Taj Bryant, rebound defensive",28-50,player_event,106,Taj Bryant defensive rebound,2,691.0,rebound,defensive,player,False
+6650248,2nd Half,107,11:13,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, rebound defensive",28-50,player_event,109,Dante Allen defensive rebound,2,673.0,rebound,defensive,player,False
+6650248,2nd Half,133,09:08,Wagner,Miami (FL),Miami (FL),Shelton Henderson,"Shelton Henderson, rebound defensive",34-59,player_event,133,Shelton Henderson defensive rebound,2,548.0,rebound,defensive,player,False
+6650248,2nd Half,137,08:33,Wagner,Miami (FL),Wagner,Kareem Watson,"Kareem Watson, rebound defensive",34-61,player_event,138,Kareem Watson defensive rebound,2,513.0,rebound,defensive,player,False
+6650248,2nd Half,158,07:12,Wagner,Miami (FL),Wagner,Team,"Team, rebound defensive",39-65,player_event,157,Team defensive rebound,2,432.0,rebound,defensive,team,False
+6650248,2nd Half,166,06:38,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, rebound defensive",40-67,player_event,164,AJ Rodriguez defensive rebound,2,398.0,rebound,defensive,player,False
+6650248,2nd Half,175,05:14,Wagner,Miami (FL),Miami (FL),Acaden Lewis,"Acaden Lewis, rebound defensive",44-71,player_event,174,Acaden Lewis defensive rebound,2,314.0,rebound,defensive,player,False
+6650248,2nd Half,183,04:29,Wagner,Miami (FL),Wagner,Team,"Team, rebound defensive",44-75,player_event,183,Team defensive rebound,2,269.0,rebound,defensive,team,False
+6650248,2nd Half,199,04:17,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",46-75,player_event,199,Tajae Jones defensive rebound,2,257.0,rebound,defensive,player,False
+6650248,2nd Half,202,03:54,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, rebound defensive",48-75,player_event,203,Tajae Jones defensive rebound,2,234.0,rebound,defensive,player,False
+6650248,2nd Half,207,03:27,Wagner,Miami (FL),Miami (FL),Team,"Team, rebound defensive",48-75,player_event,209,Team defensive rebound,2,207.0,rebound,defensive,team,False
+6650248,2nd Half,209,03:05,Wagner,Miami (FL),Wagner,Kareem Watson,"Kareem Watson, rebound defensive",48-75,player_event,212,Kareem Watson defensive rebound,2,185.0,rebound,defensive,player,False
+6650248,2nd Half,211,02:49,Wagner,Miami (FL),Miami (FL),DeSean Goode,"DeSean Goode, rebound defensive",48-75,player_event,215,DeSean Goode defensive rebound,2,169.0,rebound,defensive,player,False
+6650248,2nd Half,219,01:26,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, rebound defensive",51-81,player_event,224,Dante Allen defensive rebound,2,86.0,rebound,defensive,player,False
+6650248,2nd Half,221,01:20,Wagner,Miami (FL),Wagner,Jaren Curtis,"Jaren Curtis, rebound defensive",51-81,player_event,227,Jaren Curtis defensive rebound,2,80.0,rebound,defensive,player,False
+6650248,2nd Half,223,01:09,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, rebound defensive",51-81,player_event,230,Dante Allen defensive rebound,2,69.0,rebound,defensive,player,False
+6650248,2nd Half,233,00:51,Wagner,Miami (FL),Miami (FL),Nick Dorn,"Nick Dorn, rebound defensive",51-83,player_event,240,Nick Dorn defensive rebound,2,51.0,rebound,defensive,player,False

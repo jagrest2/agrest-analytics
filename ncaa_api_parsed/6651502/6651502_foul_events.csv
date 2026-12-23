@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651502,1st Half,5,19:24,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, foul shooting",2-0,player_event,6,Cayden Ward shooting foul (Caleb Holt draws the foul),1,1164.0,foul_committed,shooting
+6651502,1st Half,6,19:24,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, foulon",2-0,player_event,6,Cayden Ward shooting foul (Caleb Holt draws the foul),1,1164.0,foul_drawn,
+6651502,1st Half,10,19:08,Cal Poly,Arizona,Cal Poly,Austin Goode,"Austin Goode, foul personal",2-1,player_event,10,Austin Goode personal foul (Motiejus Krivas draws the foul),1,1148.0,foul_committed,personal
+6651502,1st Half,11,19:08,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foulon",2-1,player_event,10,Austin Goode personal foul (Motiejus Krivas draws the foul),1,1148.0,foul_drawn,
+6651502,1st Half,12,19:05,Cal Poly,Arizona,Cal Poly,Jess Esso Essis,"Jess Esso Essis, foul shooting",2-1,player_event,11,Jess Esso Essis shooting foul (Motiejus Krivas draws the foul),1,1145.0,foul_committed,shooting
+6651502,1st Half,13,19:05,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foulon",2-1,player_event,11,Jess Esso Essis shooting foul (Motiejus Krivas draws the foul),1,1145.0,foul_drawn,
+6651502,1st Half,16,19:04,Cal Poly,Arizona,Cal Poly,Jess Esso Essis,"Jess Esso Essis, foul personal",2-2,player_event,14,Jess Esso Essis personal foul (Caleb Holt draws the foul),1,1144.0,foul_committed,personal
+6651502,1st Half,17,19:04,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, foulon",2-2,player_event,14,Jess Esso Essis personal foul (Caleb Holt draws the foul),1,1144.0,foul_drawn,
+6651502,1st Half,25,18:11,Cal Poly,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, foul personal",2-4,player_event,23,Ivan Kharchenkov personal foul (Jess Esso Essis draws the foul),1,1091.0,foul_committed,personal
+6651502,1st Half,26,18:11,Cal Poly,Arizona,Cal Poly,Jess Esso Essis,"Jess Esso Essis, foulon",2-4,player_event,23,Ivan Kharchenkov personal foul (Jess Esso Essis draws the foul),1,1091.0,foul_drawn,
+6651502,1st Half,31,17:50,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, foul shooting",2-4,player_event,29,Caleb Holt shooting foul (Cayden Ward draws the foul),1,1070.0,foul_committed,shooting
+6651502,1st Half,32,17:50,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, foulon",2-4,player_event,29,Caleb Holt shooting foul (Cayden Ward draws the foul),1,1070.0,foul_drawn,
+6651502,1st Half,51,16:16,Cal Poly,Arizona,Arizona,Bryce James,"Bryce James, foul personal",6-13,player_event,49,Bryce James personal foul (Guzman Vasilic draws the foul),1,976.0,foul_committed,personal
+6651502,1st Half,52,16:16,Cal Poly,Arizona,Cal Poly,Guzman Vasilic,"Guzman Vasilic, foulon",6-13,player_event,49,Bryce James personal foul (Guzman Vasilic draws the foul),1,976.0,foul_drawn,
+6651502,1st Half,77,14:19,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foul shooting",11-13,player_event,75,Motiejus Krivas shooting foul (Troy Plumtree draws the foul),1,859.0,foul_committed,shooting
+6651502,1st Half,78,14:19,Cal Poly,Arizona,Cal Poly,Troy Plumtree,"Troy Plumtree, foulon",11-13,player_event,75,Motiejus Krivas shooting foul (Troy Plumtree draws the foul),1,859.0,foul_drawn,
+6651502,1st Half,89,13:51,Cal Poly,Arizona,Cal Poly,Ali Assran,"Ali Assran, foul shooting",12-13,player_event,88,Ali Assran shooting foul (Ivan Kharchenkov draws the foul),1,831.0,foul_committed,shooting
+6651502,1st Half,90,13:51,Cal Poly,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, foulon",12-13,player_event,88,Ali Assran shooting foul (Ivan Kharchenkov draws the foul),1,831.0,foul_drawn,
+6651502,1st Half,101,13:28,Cal Poly,Arizona,Cal Poly,Ali Assran,"Ali Assran, foul personal",12-14,player_event,100,Ali Assran personal foul (Caleb Holt draws the foul),1,808.0,foul_committed,personal
+6651502,1st Half,102,13:28,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, foulon",12-14,player_event,100,Ali Assran personal foul (Caleb Holt draws the foul),1,808.0,foul_drawn,
+6651502,1st Half,123,11:59,Cal Poly,Arizona,Cal Poly,Jess Esso Essis,"Jess Esso Essis, foul personal",15-22,player_event,121,Jess Esso Essis personal foul (Motiejus Krivas draws the foul),1,719.0,foul_committed,personal
+6651502,1st Half,124,11:59,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foulon",15-22,player_event,121,Jess Esso Essis personal foul (Motiejus Krivas draws the foul),1,719.0,foul_drawn,
+6651502,1st Half,135,11:13,Cal Poly,Arizona,Cal Poly,Guzman Vasilic,"Guzman Vasilic, foul personal",15-23,player_event,132,Guzman Vasilic personal foul (Motiejus Krivas draws the foul),1,673.0,foul_committed,personal
+6651502,1st Half,136,11:13,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foulon",15-23,player_event,132,Guzman Vasilic personal foul (Motiejus Krivas draws the foul),1,673.0,foul_drawn,
+6651502,1st Half,146,10:30,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, foul shooting",15-25,player_event,144,Caleb Holt shooting foul (Austin Goode draws the foul),1,630.0,foul_committed,shooting
+6651502,1st Half,147,10:30,Cal Poly,Arizona,Cal Poly,Austin Goode,"Austin Goode, foulon",15-25,player_event,144,Caleb Holt shooting foul (Austin Goode draws the foul),1,630.0,foul_drawn,
+6651502,1st Half,155,09:37,Cal Poly,Arizona,Cal Poly,Austin Goode,"Austin Goode, foul shooting",17-27,player_event,153,Austin Goode shooting foul (Maksim Brnovic draws the foul),1,577.0,foul_committed,shooting
+6651502,1st Half,156,09:37,Cal Poly,Arizona,Arizona,Maksim Brnovic,"Maksim Brnovic, foulon",17-27,player_event,153,Austin Goode shooting foul (Maksim Brnovic draws the foul),1,577.0,foul_drawn,
+6651502,1st Half,174,07:53,Cal Poly,Arizona,Cal Poly,Jackson Mosley,"Jackson Mosley, foul personal",20-35,player_event,175,Jackson Mosley personal foul (Ivan Kharchenkov draws the foul),1,473.0,foul_committed,personal
+6651502,1st Half,175,07:53,Cal Poly,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, foulon",20-35,player_event,175,Jackson Mosley personal foul (Ivan Kharchenkov draws the foul),1,473.0,foul_drawn,
+6651502,1st Half,190,07:25,Cal Poly,Arizona,Arizona,Ugnius Jarusevicius,"Ugnius Jarusevicius, foul shooting",20-39,player_event,190,Ugnius Jarusevicius shooting foul (Troy Plumtree draws the foul),1,445.0,foul_committed,shooting
+6651502,1st Half,191,07:25,Cal Poly,Arizona,Cal Poly,Troy Plumtree,"Troy Plumtree, foulon",20-39,player_event,190,Ugnius Jarusevicius shooting foul (Troy Plumtree draws the foul),1,445.0,foul_drawn,
+6651502,1st Half,210,05:29,Cal Poly,Arizona,Arizona,JJ Mandaquit,"JJ Mandaquit, foul shooting",22-43,player_event,212,JJ Mandaquit shooting foul (Hamad Mousa draws the foul),1,329.0,foul_committed,shooting
+6651502,1st Half,211,05:29,Cal Poly,Arizona,Cal Poly,Hamad Mousa,"Hamad Mousa, foulon",22-43,player_event,212,JJ Mandaquit shooting foul (Hamad Mousa draws the foul),1,329.0,foul_drawn,
+6651502,1st Half,228,05:16,Cal Poly,Arizona,Cal Poly,Jason Scott,"Jason Scott, foul shooting",24-43,player_event,229,Jason Scott shooting foul (Motiejus Krivas draws the foul),1,316.0,foul_committed,shooting
+6651502,1st Half,229,05:16,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foulon",24-43,player_event,229,Jason Scott shooting foul (Motiejus Krivas draws the foul),1,316.0,foul_drawn,
+6651502,1st Half,234,04:51,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foul personal",24-45,player_event,235,Motiejus Krivas personal foul (Ali Assran draws the foul),1,291.0,foul_committed,personal
+6651502,1st Half,235,04:51,Cal Poly,Arizona,Cal Poly,Ali Assran,"Ali Assran, foulon",24-45,player_event,235,Motiejus Krivas personal foul (Ali Assran draws the foul),1,291.0,foul_drawn,
+6651502,1st Half,240,04:40,Cal Poly,Arizona,Cal Poly,Austin Goode,"Austin Goode, foul personal",25-45,player_event,240,Austin Goode personal foul (Evan Otten draws the foul),1,280.0,foul_committed,personal
+6651502,1st Half,241,04:40,Cal Poly,Arizona,Arizona,Evan Otten,"Evan Otten, foulon",25-45,player_event,240,Austin Goode personal foul (Evan Otten draws the foul),1,280.0,foul_drawn,
+6651502,1st Half,273,01:40,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, foul shooting",35-52,player_event,276,Cayden Ward shooting foul (Ivan Kharchenkov draws the foul),1,100.0,foul_committed,shooting
+6651502,1st Half,274,01:40,Cal Poly,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, foulon",35-52,player_event,276,Cayden Ward shooting foul (Ivan Kharchenkov draws the foul),1,100.0,foul_drawn,
+6651502,1st Half,289,01:02,Cal Poly,Arizona,Arizona,Ugnius Jarusevicius,"Ugnius Jarusevicius, foul personal",38-57,player_event,291,Ugnius Jarusevicius personal foul (Troy Plumtree draws the foul),1,62.0,foul_committed,personal
+6651502,1st Half,290,01:02,Cal Poly,Arizona,Cal Poly,Troy Plumtree,"Troy Plumtree, foulon",38-57,player_event,291,Ugnius Jarusevicius personal foul (Troy Plumtree draws the foul),1,62.0,foul_drawn,
+6651502,2nd Half,21,19:17,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, foul personal",41-61,player_event,22,Cayden Ward personal foul (Derek Dixon draws the foul),2,1157.0,foul_committed,personal
+6651502,2nd Half,22,19:17,Cal Poly,Arizona,Arizona,Derek Dixon,"Derek Dixon, foulon",41-61,player_event,22,Cayden Ward personal foul (Derek Dixon draws the foul),2,1157.0,foul_drawn,
+6651502,2nd Half,36,17:53,Cal Poly,Arizona,Arizona,Bryce James,"Bryce James, foul personal",45-63,player_event,38,Bryce James personal foul (Jess Esso Essis draws the foul),2,1073.0,foul_committed,personal
+6651502,2nd Half,37,17:53,Cal Poly,Arizona,Cal Poly,Jess Esso Essis,"Jess Esso Essis, foulon",45-63,player_event,38,Bryce James personal foul (Jess Esso Essis draws the foul),2,1073.0,foul_drawn,
+6651502,2nd Half,42,17:21,Cal Poly,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, foul shooting",45-63,player_event,43,Ivan Kharchenkov shooting foul (Austin Goode draws the foul),2,1041.0,foul_committed,shooting
+6651502,2nd Half,43,17:21,Cal Poly,Arizona,Cal Poly,Austin Goode,"Austin Goode, foulon",45-63,player_event,43,Ivan Kharchenkov shooting foul (Austin Goode draws the foul),2,1041.0,foul_drawn,
+6651502,2nd Half,50,17:04,Cal Poly,Arizona,Cal Poly,Braden Freeman,"Braden Freeman, foul personal",45-63,player_event,50,Braden Freeman personal foul (Motiejus Krivas draws the foul),2,1024.0,foul_committed,personal
+6651502,2nd Half,51,17:04,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foulon",45-63,player_event,50,Braden Freeman personal foul (Motiejus Krivas draws the foul),2,1024.0,foul_drawn,
+6651502,2nd Half,64,15:42,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, foul shooting",48-67,player_event,65,Caleb Holt shooting foul (Hamad Mousa draws the foul),2,942.0,foul_committed,shooting
+6651502,2nd Half,65,15:42,Cal Poly,Arizona,Cal Poly,Hamad Mousa,"Hamad Mousa, foulon",48-67,player_event,65,Caleb Holt shooting foul (Hamad Mousa draws the foul),2,942.0,foul_drawn,
+6651502,2nd Half,79,15:21,Cal Poly,Arizona,Cal Poly,Guzman Vasilic,"Guzman Vasilic, foul personal",48-67,player_event,80,Guzman Vasilic personal foul (Cameron Holmes draws the foul),2,921.0,foul_committed,personal
+6651502,2nd Half,80,15:21,Cal Poly,Arizona,Arizona,Cameron Holmes,"Cameron Holmes, foulon",48-67,player_event,80,Guzman Vasilic personal foul (Cameron Holmes draws the foul),2,921.0,foul_drawn,
+6651502,2nd Half,83,15:00,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foul personal",48-69,player_event,83,Motiejus Krivas personal foul (Cayden Ward draws the foul),2,900.0,foul_committed,personal
+6651502,2nd Half,84,15:00,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, foulon",48-69,player_event,83,Motiejus Krivas personal foul (Cayden Ward draws the foul),2,900.0,foul_drawn,
+6651502,2nd Half,101,13:46,Cal Poly,Arizona,Cal Poly,Ali Assran,"Ali Assran, foul shooting",50-69,player_event,105,Ali Assran shooting foul (JJ Mandaquit draws the foul),2,826.0,foul_committed,shooting
+6651502,2nd Half,102,13:46,Cal Poly,Arizona,Arizona,JJ Mandaquit,"JJ Mandaquit, foulon",50-69,player_event,105,Ali Assran shooting foul (JJ Mandaquit draws the foul),2,826.0,foul_drawn,
+6651502,2nd Half,121,13:03,Cal Poly,Arizona,Cal Poly,Jess Esso Essis,"Jess Esso Essis, foul shooting",50-71,player_event,128,Jess Esso Essis shooting foul (Evan Otten draws the foul),2,783.0,foul_committed,shooting
+6651502,2nd Half,122,13:03,Cal Poly,Arizona,Arizona,Evan Otten,"Evan Otten, foulon",50-71,player_event,128,Jess Esso Essis shooting foul (Evan Otten draws the foul),2,783.0,foul_drawn,
+6651502,2nd Half,138,11:44,Cal Poly,Arizona,Arizona,Cameron Holmes,"Cameron Holmes, foul personal",53-73,player_event,145,Cameron Holmes personal foul (Troy Plumtree draws the foul),2,704.0,foul_committed,personal
+6651502,2nd Half,139,11:44,Cal Poly,Arizona,Cal Poly,Troy Plumtree,"Troy Plumtree, foulon",53-73,player_event,145,Cameron Holmes personal foul (Troy Plumtree draws the foul),2,704.0,foul_drawn,
+6651502,2nd Half,146,11:20,Cal Poly,Arizona,Cal Poly,Jake Davis,"Jake Davis, foul personal",56-73,player_event,152,Jake Davis personal foul (Cameron Holmes draws the foul),2,680.0,foul_committed,personal
+6651502,2nd Half,147,11:20,Cal Poly,Arizona,Arizona,Cameron Holmes,"Cameron Holmes, foulon",56-73,player_event,152,Jake Davis personal foul (Cameron Holmes draws the foul),2,680.0,foul_drawn,
+6651502,2nd Half,169,10:10,Cal Poly,Arizona,Cal Poly,Braden Freeman,"Braden Freeman, foul personal",56-75,player_event,177,Braden Freeman personal foul (Motiejus Krivas draws the foul),2,610.0,foul_committed,personal
+6651502,2nd Half,170,10:10,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foulon",56-75,player_event,177,Braden Freeman personal foul (Motiejus Krivas draws the foul),2,610.0,foul_drawn,
+6651502,2nd Half,185,08:53,Cal Poly,Arizona,Cal Poly,Jess Esso Essis,"Jess Esso Essis, foul shooting",56-79,player_event,195,Jess Esso Essis shooting foul (Caleb Holt draws the foul),2,533.0,foul_committed,shooting
+6651502,2nd Half,186,08:53,Cal Poly,Arizona,Arizona,Caleb Holt,"Caleb Holt, foulon",56-79,player_event,195,Jess Esso Essis shooting foul (Caleb Holt draws the foul),2,533.0,foul_drawn,
+6651502,2nd Half,208,06:58,Cal Poly,Arizona,Cal Poly,Ali Assran,"Ali Assran, foul shooting",59-85,player_event,222,Ali Assran shooting foul (Motiejus Krivas draws the foul),2,418.0,foul_committed,shooting
+6651502,2nd Half,209,06:58,Cal Poly,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, foulon",59-85,player_event,222,Ali Assran shooting foul (Motiejus Krivas draws the foul),2,418.0,foul_drawn,
+6651502,2nd Half,233,05:19,Cal Poly,Arizona,Cal Poly,Jake Davis,"Jake Davis, foul personal",63-89,player_event,250,Jake Davis personal foul (Cameron Holmes draws the foul),2,319.0,foul_committed,personal
+6651502,2nd Half,234,05:19,Cal Poly,Arizona,Arizona,Cameron Holmes,"Cameron Holmes, foulon",63-89,player_event,250,Jake Davis personal foul (Cameron Holmes draws the foul),2,319.0,foul_drawn,
+6651502,2nd Half,251,04:14,Cal Poly,Arizona,Arizona,Derek Dixon,"Derek Dixon, foul shooting",71-96,player_event,268,Derek Dixon shooting foul (Cayden Ward draws the foul),2,254.0,foul_committed,shooting
+6651502,2nd Half,252,04:14,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, foulon",71-96,player_event,268,Derek Dixon shooting foul (Cayden Ward draws the foul),2,254.0,foul_drawn,
+6651502,2nd Half,262,03:44,Cal Poly,Arizona,Arizona,Maksim Brnovic,"Maksim Brnovic, foul personal",71-98,player_event,279,Maksim Brnovic personal foul (Troy Plumtree draws the foul),2,224.0,foul_committed,personal
+6651502,2nd Half,263,03:44,Cal Poly,Arizona,Cal Poly,Troy Plumtree,"Troy Plumtree, foulon",71-98,player_event,279,Maksim Brnovic personal foul (Troy Plumtree draws the foul),2,224.0,foul_drawn,
+6651502,2nd Half,274,02:59,Cal Poly,Arizona,Arizona,Bryce James,"Bryce James, foul shooting",71-100,player_event,290,Bryce James shooting foul (Cayden Ward draws the foul),2,179.0,foul_committed,shooting
+6651502,2nd Half,275,02:59,Cal Poly,Arizona,Cal Poly,Cayden Ward,"Cayden Ward, foulon",71-100,player_event,290,Bryce James shooting foul (Cayden Ward draws the foul),2,179.0,foul_drawn,
+6651502,2nd Half,298,00:44,Cal Poly,Arizona,Cal Poly,Jason Scott,"Jason Scott, foul personal",82-102,player_event,316,Jason Scott personal foul (Addison Arnold draws the foul),2,44.0,foul_committed,personal
+6651502,2nd Half,299,00:44,Cal Poly,Arizona,Arizona,Addison Arnold,"Addison Arnold, foulon",82-102,player_event,316,Jason Scott personal foul (Addison Arnold draws the foul),2,44.0,foul_drawn,

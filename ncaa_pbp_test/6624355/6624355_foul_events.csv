@@ -1,0 +1,81 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6624355,1st Half,9,19:24:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foul personal shooting;2freethrow;",0-0,player_event,1,1164.0,foul_committed,shooting
+6624355,1st Half,10,19:24:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",0-0,player_event,1,1164.0,foul_drawn,
+6624355,1st Half,17,18:21:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foul personal",3-0,player_event,1,1101.0,foul_committed,personal
+6624355,1st Half,18,18:21:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",3-0,player_event,1,1101.0,foul_drawn,
+6624355,1st Half,26,17:40:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",5-3,player_event,1,1060.0,foul_drawn,
+6624355,1st Half,29,17:40:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, foul personal shooting;2freethrow;",5-3,player_event,1,1060.0,foul_committed,shooting
+6624355,1st Half,58,15:24:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, foul personal",12-9,player_event,1,924.0,foul_committed,personal
+6624355,1st Half,59,15:24:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",12-9,player_event,1,924.0,foul_drawn,
+6624355,1st Half,60,15:15:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",12-9,player_event,1,915.0,foul_drawn,
+6624355,1st Half,61,15:15:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, foul personal",12-9,player_event,1,915.0,foul_committed,personal
+6624355,1st Half,69,14:14:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, foulon",14-9,player_event,1,854.0,foul_drawn,
+6624355,1st Half,72,14:14:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, foul personal shooting;2freethrow;",14-9,player_event,1,854.0,foul_committed,shooting
+6624355,1st Half,75,13:34:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal",16-12,player_event,1,814.0,foul_committed,personal
+6624355,1st Half,76,13:34:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",16-12,player_event,1,814.0,foul_drawn,
+6624355,1st Half,91,12:02:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",18-18,player_event,1,722.0,foul_drawn,
+6624355,1st Half,92,12:02:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foul personal shooting;2freethrow;",18-18,player_event,1,722.0,foul_committed,shooting
+6624355,1st Half,97,11:38:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, foulon",20-18,player_event,1,698.0,foul_drawn,
+6624355,1st Half,100,11:38:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foul personal shooting;2freethrow;",20-18,player_event,1,698.0,foul_committed,shooting
+6624355,1st Half,126,10:07:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal shooting;2freethrow;",24-18,player_event,1,607.0,foul_committed,shooting
+6624355,1st Half,129,10:07:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",24-18,player_event,1,607.0,foul_drawn,
+6624355,1st Half,148,08:17:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foul personal",26-24,player_event,1,497.0,foul_committed,personal
+6624355,1st Half,150,08:17:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",26-24,player_event,1,497.0,foul_drawn,
+6624355,1st Half,183,05:20:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal shooting;1freethrow;",35-27,player_event,1,320.0,foul_committed,shooting
+6624355,1st Half,185,05:20:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",35-27,player_event,1,320.0,foul_drawn,
+6624355,1st Half,201,04:37:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foul personal oneandone;",35-27,player_event,1,277.0,foul_committed,personal
+6624355,1st Half,202,04:37:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",35-27,player_event,1,277.0,foul_drawn,
+6624355,1st Half,205,04:15:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, foul personal",35-27,player_event,1,255.0,foul_committed,personal
+6624355,1st Half,206,04:15:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., foulon",35-27,player_event,1,255.0,foul_drawn,
+6624355,1st Half,232,02:11:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, foul personal oneandone;",37-33,player_event,1,131.0,foul_committed,personal
+6624355,1st Half,233,02:11:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",37-33,player_event,1,131.0,foul_drawn,
+6624355,1st Half,256,00:36:10,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",43-35,player_event,1,36.1,foul_drawn,
+6624355,1st Half,257,00:36:10,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foul personal shooting;2freethrow;",43-35,player_event,1,36.1,foul_committed,shooting
+6624355,2nd Half,11,19:11:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal shooting;3freethrow;",43-39,player_event,2,1151.0,foul_committed,shooting
+6624355,2nd Half,13,19:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, foulon",43-39,player_event,2,1151.0,foul_drawn,
+6624355,2nd Half,25,17:34:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",48-42,player_event,2,1054.0,foul_drawn,
+6624355,2nd Half,26,17:34:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, foul personal",48-42,player_event,2,1054.0,foul_committed,personal
+6624355,2nd Half,28,17:24:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal",48-42,player_event,2,1044.0,foul_committed,personal
+6624355,2nd Half,29,17:24:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foulon",48-42,player_event,2,1044.0,foul_drawn,
+6624355,2nd Half,31,17:18:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foul personal shooting;1freethrow;",48-44,player_event,2,1038.0,foul_committed,shooting
+6624355,2nd Half,32,17:18:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",48-44,player_event,2,1038.0,foul_drawn,
+6624355,2nd Half,36,16:52:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, foul personal",48-45,player_event,2,1012.0,foul_committed,personal
+6624355,2nd Half,37,16:52:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., foulon",48-45,player_event,2,1012.0,foul_drawn,
+6624355,2nd Half,40,16:30:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal shooting;3freethrow;",48-45,player_event,2,990.0,foul_committed,shooting
+6624355,2nd Half,42,16:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, foulon",48-45,player_event,2,990.0,foul_drawn,
+6624355,2nd Half,46,16:05:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal shooting;3freethrow;",51-45,player_event,2,965.0,foul_committed,shooting
+6624355,2nd Half,48,16:05:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foulon",51-45,player_event,2,965.0,foul_drawn,
+6624355,2nd Half,69,14:59:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal",54-50,player_event,2,899.0,foul_committed,personal
+6624355,2nd Half,70,14:59:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",54-50,player_event,2,899.0,foul_drawn,
+6624355,2nd Half,78,14:13:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal oneandone;",56-50,player_event,2,853.0,foul_committed,personal
+6624355,2nd Half,79,14:13:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",56-50,player_event,2,853.0,foul_drawn,
+6624355,2nd Half,113,11:47:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, foul personal oneandone;",62-50,player_event,2,707.0,foul_committed,personal
+6624355,2nd Half,114,11:47:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",62-50,player_event,2,707.0,foul_drawn,
+6624355,2nd Half,119,11:23:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foul personal shooting;2freethrow;",62-52,player_event,2,683.0,foul_committed,shooting
+6624355,2nd Half,120,11:23:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",62-52,player_event,2,683.0,foul_drawn,
+6624355,2nd Half,128,11:04:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foul personal shooting;2freethrow;",63-52,player_event,2,664.0,foul_committed,shooting
+6624355,2nd Half,129,11:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foulon",63-52,player_event,2,664.0,foul_drawn,
+6624355,2nd Half,164,07:31:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foulon",67-62,player_event,2,451.0,foul_drawn,
+6624355,2nd Half,167,07:31:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., foul personal",67-62,player_event,2,451.0,foul_committed,personal
+6624355,2nd Half,175,06:21:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foulon",70-65,player_event,2,381.0,foul_drawn,
+6624355,2nd Half,177,06:21:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, foul offensive",70-65,player_event,2,381.0,foul_committed,offensive
+6624355,2nd Half,186,06:04:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",72-65,player_event,2,364.0,foul_drawn,
+6624355,2nd Half,187,06:04:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, foul personal 2freethrow;",72-65,player_event,2,364.0,foul_committed,personal
+6624355,2nd Half,196,04:38:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, foul personal 2freethrow;",74-70,player_event,2,278.0,foul_committed,personal
+6624355,2nd Half,197,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., foulon",74-70,player_event,2,278.0,foul_drawn,
+6624355,2nd Half,206,02:54:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",78-77,player_event,2,174.0,foul_drawn,
+6624355,2nd Half,207,02:54:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, foul personal shooting;2freethrow;",78-77,player_event,2,174.0,foul_committed,shooting
+6624355,2nd Half,214,02:12:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal shooting;1freethrow;",82-77,player_event,2,132.0,foul_committed,shooting
+6624355,2nd Half,219,02:12:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",82-77,player_event,2,132.0,foul_drawn,
+6624355,2nd Half,232,00:40:10,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foul personal shooting;1freethrow;",87-82,player_event,2,40.1,foul_committed,shooting
+6624355,2nd Half,235,00:40:10,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",87-82,player_event,2,40.1,foul_drawn,
+6624355,2nd Half,242,00:33:90,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, foul personal shooting;1freethrow;",87-84,player_event,2,33.9,foul_committed,shooting
+6624355,2nd Half,248,00:33:90,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, foulon",87-84,player_event,2,33.9,foul_drawn,
+6624355,2nd Half,254,00:30:50,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",87-85,player_event,2,30.5,foul_drawn,
+6624355,2nd Half,256,00:30:50,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal oneandone;",87-85,player_event,2,30.5,foul_committed,personal
+6624355,2nd Half,260,00:09:30,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",87-85,player_event,2,9.3,foul_drawn,
+6624355,2nd Half,261,00:09:30,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal 2freethrow;",87-85,player_event,2,9.3,foul_committed,personal
+6624355,2nd Half,278,00:06:30,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foul personal 2freethrow;",88-85,player_event,2,6.3,foul_committed,personal
+6624355,2nd Half,283,00:06:30,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, foulon",88-85,player_event,2,6.3,foul_drawn,
+6624355,2nd Half,290,00:04:50,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foul personal 2freethrow;",88-87,player_event,2,4.5,foul_committed,personal
+6624355,2nd Half,291,00:04:50,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, foulon",88-87,player_event,2,4.5,foul_drawn,

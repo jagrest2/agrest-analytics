@@ -1,0 +1,13 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653731,1st Half,106,09:00,ETSU,Arizona St.,ETSU,Marqus Marion,"Marqus Marion, steal",12-18,player_event,116,Filip Malesevic turnover (lost ball) (Marqus Marion steals),1,540.0,steal
+6653731,1st Half,135,06:28,ETSU,Arizona St.,ETSU,Jayden Cooper,"Jayden Cooper, steal",16-25,player_event,145,Paulius Murauskas turnover (bad pass) (Jayden Cooper steals),1,388.0,steal
+6653731,1st Half,162,03:29,ETSU,Arizona St.,Arizona St.,JRob Croy,"JRob Croy, steal",23-32,player_event,176,BJ Ward turnover (bad pass) (JRob Croy steals),1,209.0,steal
+6653731,1st Half,164,03:13,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, steal",23-32,player_event,178,Ben Defty turnover (bad pass) (BJ Ward steals),1,193.0,steal
+6653731,1st Half,181,02:38,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, steal",26-32,player_event,196,Dillan Shaw turnover (bad pass) (BJ Ward steals),1,158.0,steal
+6653731,2nd Half,100,10:35,ETSU,Arizona St.,ETSU,Trevor Hennig,"Trevor Hennig, steal",47-55,player_event,109,Paulius Murauskas turnover (bad pass) (Trevor Hennig steals),2,635.0,steal
+6653731,2nd Half,108,10:16,ETSU,Arizona St.,ETSU,Jayden Cooper,"Jayden Cooper, steal",48-55,player_event,116,Paulius Murauskas turnover (lost ball) (Jayden Cooper steals),2,616.0,steal
+6653731,2nd Half,122,08:46,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, steal",50-55,player_event,129,Joel Foxwell turnover (bad pass) (BJ Ward steals),2,526.0,steal
+6653731,2nd Half,135,07:38,ETSU,Arizona St.,ETSU,Jayden Cooper,"Jayden Cooper, steal",52-57,player_event,140,Dillan Shaw turnover (bad pass) (Jayden Cooper steals),2,458.0,steal
+6653731,2nd Half,151,05:55,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, steal",54-61,player_event,158,BJ Ward turnover (bad pass) (Dillan Shaw steals),2,355.0,steal
+6653731,2nd Half,169,04:37,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, steal",54-63,player_event,175,Trevor Hennig turnover (bad pass) (Joel Foxwell steals),2,277.0,steal
+6653731,2nd Half,183,02:37,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, steal",57-65,player_event,191,Paulius Murauskas turnover (bad pass) (BJ Ward steals),2,157.0,steal

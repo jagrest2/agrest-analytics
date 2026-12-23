@@ -1,3 +1,9 @@
 .env
 .db
-.sqlite
+.sqlite/pbp/cbb_play_by_play/ncaa_mbb_pbp_2027.parquet
+/chrome_debug_profile/
+/app/pbp2/player_minutes_intervals_v2.csv
+/app/pbp2/plays.csv
+/app/pbp2/plays_d1_only.csv
+/app/pbp/cbb_play_by_play/raw_plays.json
+/app/py/cbb_pbp_analytics.db

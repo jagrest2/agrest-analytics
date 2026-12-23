@@ -1,0 +1,59 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654707,1st Half,23,18:05:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foul personal",0-7,player_event,1,1085.0,foul_committed,personal
+6654707,1st Half,24,18:05:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, foulon",0-7,player_event,1,1085.0,foul_drawn,
+6654707,1st Half,28,17:43:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, foul personal shooting;2freethrow;",0-7,player_event,1,1063.0,foul_committed,shooting
+6654707,1st Half,31,17:43:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, foulon",0-7,player_event,1,1063.0,foul_drawn,
+6654707,1st Half,39,16:58:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, foulon",0-11,player_event,1,1018.0,foul_drawn,
+6654707,1st Half,44,16:58:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foul personal",0-11,player_event,1,1018.0,foul_committed,personal
+6654707,1st Half,71,14:34:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, foul personal",2-19,player_event,1,874.0,foul_committed,personal
+6654707,1st Half,72,14:34:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foulon",2-19,player_event,1,874.0,foul_drawn,
+6654707,1st Half,91,13:09:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, foulon",6-24,player_event,1,789.0,foul_drawn,
+6654707,1st Half,92,13:09:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, foul personal shooting;1freethrow;",6-24,player_event,1,789.0,foul_committed,shooting
+6654707,1st Half,106,12:16:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",6-27,player_event,1,736.0,foul_drawn,
+6654707,1st Half,107,12:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foul personal",6-27,player_event,1,736.0,foul_committed,personal
+6654707,1st Half,153,09:14:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foulon",12-33,player_event,1,554.0,foul_drawn,
+6654707,1st Half,154,09:14:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal",12-33,player_event,1,554.0,foul_committed,personal
+6654707,1st Half,178,07:53:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal",12-38,player_event,1,473.0,foul_committed,personal
+6654707,1st Half,179,07:53:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foulon",12-38,player_event,1,473.0,foul_drawn,
+6654707,1st Half,182,07:38:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, foul personal shooting;1freethrow;",15-38,player_event,1,458.0,foul_committed,shooting
+6654707,1st Half,186,07:38:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foulon",15-38,player_event,1,458.0,foul_drawn,
+6654707,1st Half,188,07:29:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, foul personal",15-38,player_event,1,449.0,foul_committed,personal
+6654707,1st Half,189,07:29:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foulon",15-38,player_event,1,449.0,foul_drawn,
+6654707,1st Half,208,06:11:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, foul personal shooting;1freethrow;",17-43,player_event,1,371.0,foul_committed,shooting
+6654707,1st Half,209,06:11:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",17-43,player_event,1,371.0,foul_drawn,
+6654707,1st Half,225,04:38:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, foul personal oneandone;",17-50,player_event,1,278.0,foul_committed,personal
+6654707,1st Half,232,04:38:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, foulon",17-50,player_event,1,278.0,foul_drawn,
+6654707,1st Half,287,00:26:60,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, foulon",19-64,player_event,1,26.6,foul_drawn,
+6654707,1st Half,288,00:26:60,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, foul personal oneandone;",19-64,player_event,1,26.6,foul_committed,personal
+6654707,2nd Half,26,19:24:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foulon",20-69,player_event,2,1164.0,foul_drawn,
+6654707,2nd Half,27,19:24:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, foul offensive",20-69,player_event,2,1164.0,foul_committed,offensive
+6654707,2nd Half,33,18:46:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, foul personal",20-72,player_event,2,1126.0,foul_committed,personal
+6654707,2nd Half,34,18:46:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foulon",20-72,player_event,2,1126.0,foul_drawn,
+6654707,2nd Half,66,16:37:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foul personal",23-79,player_event,2,997.0,foul_committed,personal
+6654707,2nd Half,68,16:37:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, foulon",23-79,player_event,2,997.0,foul_drawn,
+6654707,2nd Half,71,16:19:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, foul personal shooting;2freethrow;",23-79,player_event,2,979.0,foul_committed,shooting
+6654707,2nd Half,73,16:19:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foulon",23-79,player_event,2,979.0,foul_drawn,
+6654707,2nd Half,90,15:40:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, foul personal shooting;1freethrow;",26-84,player_event,2,940.0,foul_committed,shooting
+6654707,2nd Half,92,15:40:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",26-84,player_event,2,940.0,foul_drawn,
+6654707,2nd Half,101,14:28:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, foulon",26-84,player_event,2,868.0,foul_drawn,
+6654707,2nd Half,102,14:28:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foul offensive",26-84,player_event,2,868.0,foul_committed,offensive
+6654707,2nd Half,109,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, foulon",28-87,player_event,2,822.0,foul_drawn,
+6654707,2nd Half,116,13:42:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, foul personal shooting;2freethrow;",28-87,player_event,2,822.0,foul_committed,shooting
+6654707,2nd Half,137,12:13:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foul personal",30-92,player_event,2,733.0,foul_committed,personal
+6654707,2nd Half,138,12:13:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, foulon",30-92,player_event,2,733.0,foul_drawn,
+6654707,2nd Half,154,10:16:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foul personal shooting;2freethrow;",30-96,player_event,2,616.0,foul_committed,shooting
+6654707,2nd Half,155,10:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foulon",30-96,player_event,2,616.0,foul_drawn,
+6654707,2nd Half,189,08:06:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, foul personal shooting;2freethrow;",33-104,player_event,2,486.0,foul_committed,shooting
+6654707,2nd Half,190,08:06:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",33-104,player_event,2,486.0,foul_drawn,
+6654707,2nd Half,196,07:25:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, foul personal oneandone;",36-104,player_event,2,445.0,foul_committed,personal
+6654707,2nd Half,200,07:25:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foulon",36-104,player_event,2,445.0,foul_drawn,
+6654707,2nd Half,215,06:42:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, foul personal oneandone;",36-105,player_event,2,402.0,foul_committed,personal
+6654707,2nd Half,216,06:42:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foulon",36-105,player_event,2,402.0,foul_drawn,
+6654707,2nd Half,221,06:17:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, foul personal oneandone;",39-107,player_event,2,377.0,foul_committed,personal
+6654707,2nd Half,224,06:17:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, foulon",39-107,player_event,2,377.0,foul_drawn,
+6654707,2nd Half,242,05:00:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, foul personal shooting;2freethrow;",41-111,player_event,2,300.0,foul_committed,shooting
+6654707,2nd Half,244,05:00:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, foulon",41-111,player_event,2,300.0,foul_drawn,
+6654707,2nd Half,285,01:08:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, foulon",45-118,player_event,2,68.0,foul_drawn,
+6654707,2nd Half,286,01:08:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, foul personal 2freethrow;",45-118,player_event,2,68.0,foul_committed,personal
+6654707,2nd Half,295,00:23:40,FDU,Illinois,FDU,Bol Agu,"Bol Agu, foulon",45-120,player_event,2,23.4,foul_drawn,
+6654707,2nd Half,296,00:23:40,FDU,Illinois,Illinois,Quentin McCoy,"Quentin McCoy, foul personal",45-120,player_event,2,23.4,foul_committed,personal

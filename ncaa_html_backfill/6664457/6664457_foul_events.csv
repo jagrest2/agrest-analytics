@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6664457,1st Half,12,19:11:00,Morris,South Carolina St.,Morris,Julian Miller,"Julian Miller, foul personal shooting;2freethrow;",0-0,player_event,1,1151.0,foul_committed,shooting
+6664457,1st Half,13,19:11:00,Morris,South Carolina St.,South Carolina St.,Teon Tindal,"Teon Tindal, foulon",0-0,player_event,1,1151.0,foul_drawn,
+6664457,1st Half,74,14:35:00,Morris,South Carolina St.,Morris,Troy Butler,"Troy Butler, foulon",6-3,player_event,1,875.0,foul_drawn,
+6664457,1st Half,75,14:35:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, foul personal",6-3,player_event,1,875.0,foul_committed,personal
+6664457,1st Half,88,13:53:00,Morris,South Carolina St.,Morris,Jordan Kwende,"Jordan Kwende, foul technical classa;",9-5,player_event,1,833.0,foul_committed,technical
+6664457,1st Half,90,13:53:00,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, foul technical classa;",9-5,player_event,1,833.0,foul_committed,technical
+6664457,1st Half,116,12:10:00,Morris,South Carolina St.,Morris,Kameron Rodriguez,"Kameron Rodriguez, foul personal shooting;2freethrow;",9-10,player_event,1,730.0,foul_committed,shooting
+6664457,1st Half,121,12:10:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, foulon",9-10,player_event,1,730.0,foul_drawn,
+6664457,1st Half,132,11:23:00,Morris,South Carolina St.,Morris,Julian Miller,"Julian Miller, foulon",9-15,player_event,1,683.0,foul_drawn,
+6664457,1st Half,134,11:23:00,Morris,South Carolina St.,South Carolina St.,Treven Raymon,"Treven Raymon, foul personal",9-15,player_event,1,683.0,foul_committed,personal
+6664457,1st Half,138,11:09:00,Morris,South Carolina St.,Morris,Julian Miller,"Julian Miller, foul personal",9-15,player_event,1,669.0,foul_committed,personal
+6664457,1st Half,139,11:09:00,Morris,South Carolina St.,South Carolina St.,Mitchell Taylor,"Mitchell Taylor, foulon",9-15,player_event,1,669.0,foul_drawn,
+6664457,1st Half,148,10:26:00,Morris,South Carolina St.,South Carolina St.,Christian Barnes,"Christian Barnes, foul personal",9-17,player_event,1,626.0,foul_committed,personal
+6664457,1st Half,149,10:26:00,Morris,South Carolina St.,Morris,Damian Mack,"Damian Mack, foulon",9-17,player_event,1,626.0,foul_drawn,
+6664457,1st Half,166,09:07:00,Morris,South Carolina St.,Morris,Jayden Hosien,"Jayden Hosien, foulon",12-19,player_event,1,547.0,foul_drawn,
+6664457,1st Half,167,09:07:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., foul personal",12-19,player_event,1,547.0,foul_committed,personal
+6664457,1st Half,171,08:32:00,Morris,South Carolina St.,South Carolina St.,Teon Tindal,"Teon Tindal, foulon",14-21,player_event,1,512.0,foul_drawn,
+6664457,1st Half,174,08:32:00,Morris,South Carolina St.,Morris,Jalen Kidd,"Jalen Kidd, foul personal shooting;1freethrow;",14-21,player_event,1,512.0,foul_committed,shooting
+6664457,1st Half,184,08:05:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, foul personal",16-21,player_event,1,485.0,foul_committed,personal
+6664457,1st Half,185,08:05:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., foulon",16-21,player_event,1,485.0,foul_drawn,
+6664457,1st Half,187,07:53:00,Morris,South Carolina St.,South Carolina St.,Braylon Jackson,"Braylon Jackson, foulon",16-23,player_event,1,473.0,foul_drawn,
+6664457,1st Half,191,07:53:00,Morris,South Carolina St.,Morris,Gary Blair,"Gary Blair, foul personal shooting;1freethrow;",16-23,player_event,1,473.0,foul_committed,shooting
+6664457,1st Half,193,07:44:00,Morris,South Carolina St.,Morris,Jalen Kidd,"Jalen Kidd, foulon",16-24,player_event,1,464.0,foul_drawn,
+6664457,1st Half,194,07:44:00,Morris,South Carolina St.,South Carolina St.,Braylon Jackson,"Braylon Jackson, foul personal",16-24,player_event,1,464.0,foul_committed,personal
+6664457,1st Half,208,06:44:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., foul personal shooting;2freethrow;",16-26,player_event,1,404.0,foul_committed,shooting
+6664457,1st Half,211,06:44:00,Morris,South Carolina St.,Morris,Gary Blair,"Gary Blair, foulon",16-26,player_event,1,404.0,foul_drawn,
+6664457,1st Half,237,04:43:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, foulon",22-34,player_event,1,283.0,foul_drawn,
+6664457,1st Half,242,04:43:00,Morris,South Carolina St.,South Carolina St.,Christian Barnes,"Christian Barnes, foul personal shooting;2freethrow;",22-34,player_event,1,283.0,foul_committed,shooting
+6664457,1st Half,260,03:41:00,Morris,South Carolina St.,South Carolina St.,Mitchell Taylor,"Mitchell Taylor, foulon",24-36,player_event,1,221.0,foul_drawn,
+6664457,1st Half,263,03:41:00,Morris,South Carolina St.,Morris,Damian Mack,"Damian Mack, foul personal oneandone;",24-36,player_event,1,221.0,foul_committed,personal
+6664457,1st Half,271,02:41:00,Morris,South Carolina St.,Morris,Gary Blair,"Gary Blair, foulon",24-40,player_event,1,161.0,foul_drawn,
+6664457,1st Half,274,02:41:00,Morris,South Carolina St.,South Carolina St.,Noah Treadwell,"Noah Treadwell, foul offensive",24-40,player_event,1,161.0,foul_committed,offensive
+6664457,1st Half,287,01:59:00,Morris,South Carolina St.,Morris,Jordan Gary,"Jordan Gary, foul personal shooting;1freethrow;",24-42,player_event,1,119.0,foul_committed,shooting
+6664457,1st Half,288,01:59:00,Morris,South Carolina St.,South Carolina St.,Treven Raymon,"Treven Raymon, foulon",24-42,player_event,1,119.0,foul_drawn,
+6664457,1st Half,298,01:21:00,Morris,South Carolina St.,South Carolina St.,Christopher Parker,"Christopher Parker, foulon",26-43,player_event,1,81.0,foul_drawn,
+6664457,1st Half,302,01:21:00,Morris,South Carolina St.,Morris,Jalen Kidd,"Jalen Kidd, foul personal shooting;2freethrow;",26-43,player_event,1,81.0,foul_committed,shooting
+6664457,2nd Half,20,19:28:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, foulon",28-51,player_event,2,1168.0,foul_drawn,
+6664457,2nd Half,21,19:28:00,Morris,South Carolina St.,South Carolina St.,Treven Raymon,"Treven Raymon, foul personal shooting;2freethrow;",28-51,player_event,2,1168.0,foul_committed,shooting
+6664457,2nd Half,38,18:42:00,Morris,South Carolina St.,South Carolina St.,Noah Treadwell,"Noah Treadwell, foulon",29-51,player_event,2,1122.0,foul_drawn,
+6664457,2nd Half,41,18:42:00,Morris,South Carolina St.,Morris,Julian Miller,"Julian Miller, foul personal shooting;2freethrow;",29-51,player_event,2,1122.0,foul_committed,shooting
+6664457,2nd Half,46,18:32:00,Morris,South Carolina St.,South Carolina St.,Teon Tindal,"Teon Tindal, foul personal shooting;2freethrow;",29-53,player_event,2,1112.0,foul_committed,shooting
+6664457,2nd Half,48,18:32:00,Morris,South Carolina St.,Morris,Jayden Hosien,"Jayden Hosien, foulon",29-53,player_event,2,1112.0,foul_drawn,
+6664457,2nd Half,50,18:24:00,Morris,South Carolina St.,Morris,Jalen Kidd,"Jalen Kidd, foul personal",30-53,player_event,2,1104.0,foul_committed,personal
+6664457,2nd Half,51,18:24:00,Morris,South Carolina St.,South Carolina St.,Teon Tindal,"Teon Tindal, foulon",30-53,player_event,2,1104.0,foul_drawn,
+6664457,2nd Half,57,18:01:00,Morris,South Carolina St.,South Carolina St.,Teon Tindal,"Teon Tindal, foulon",30-55,player_event,2,1081.0,foul_drawn,
+6664457,2nd Half,58,18:01:00,Morris,South Carolina St.,Morris,Jayden Hosien,"Jayden Hosien, foul personal",30-55,player_event,2,1081.0,foul_committed,personal
+6664457,2nd Half,63,17:40:00,Morris,South Carolina St.,South Carolina St.,Treven Raymon,"Treven Raymon, foulon",30-57,player_event,2,1060.0,foul_drawn,
+6664457,2nd Half,65,17:40:00,Morris,South Carolina St.,Morris,Eric Graham II,"Eric Graham II, foul personal",30-57,player_event,2,1060.0,foul_committed,personal
+6664457,2nd Half,87,15:36:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, foul personal",34-61,player_event,2,936.0,foul_committed,personal
+6664457,2nd Half,89,15:36:00,Morris,South Carolina St.,Morris,Damian Mack,"Damian Mack, foulon",34-61,player_event,2,936.0,foul_drawn,
+6664457,2nd Half,97,15:21:00,Morris,South Carolina St.,Morris,Kameron Rodriguez,"Kameron Rodriguez, foulon",34-61,player_event,2,921.0,foul_drawn,
+6664457,2nd Half,98,15:21:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, foul personal",34-61,player_event,2,921.0,foul_committed,personal
+6664457,2nd Half,120,13:29:00,Morris,South Carolina St.,Morris,Eric Graham II,"Eric Graham II, foul personal",34-63,player_event,2,809.0,foul_committed,personal
+6664457,2nd Half,121,13:29:00,Morris,South Carolina St.,South Carolina St.,Bryce Adams,"Bryce Adams, foulon",34-63,player_event,2,809.0,foul_drawn,
+6664457,2nd Half,124,13:19:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., foul personal",34-63,player_event,2,799.0,foul_committed,personal
+6664457,2nd Half,127,13:19:00,Morris,South Carolina St.,Morris,Kameron Rodriguez,"Kameron Rodriguez, foulon",34-63,player_event,2,799.0,foul_drawn,
+6664457,2nd Half,130,13:00:00,Morris,South Carolina St.,Morris,Jordan Kwende,"Jordan Kwende, foulon",34-63,player_event,2,780.0,foul_drawn,
+6664457,2nd Half,133,13:00:00,Morris,South Carolina St.,South Carolina St.,Bryce Adams,"Bryce Adams, foul offensive",34-63,player_event,2,780.0,foul_committed,offensive
+6664457,2nd Half,141,12:27:00,Morris,South Carolina St.,South Carolina St.,Bryce Adams,"Bryce Adams, foulon",34-65,player_event,2,747.0,foul_drawn,
+6664457,2nd Half,142,12:27:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, foul personal shooting;1freethrow;",34-65,player_event,2,747.0,foul_committed,shooting
+6664457,2nd Half,151,11:59:00,Morris,South Carolina St.,Morris,Gary Blair,"Gary Blair, foul personal shooting;1freethrow;",34-68,player_event,2,719.0,foul_committed,shooting
+6664457,2nd Half,158,11:59:00,Morris,South Carolina St.,South Carolina St.,Christopher Parker,"Christopher Parker, foulon",34-68,player_event,2,719.0,foul_drawn,
+6664457,2nd Half,192,09:28:00,Morris,South Carolina St.,South Carolina St.,Christian Barnes,"Christian Barnes, foul personal",37-72,player_event,2,568.0,foul_committed,personal
+6664457,2nd Half,193,09:28:00,Morris,South Carolina St.,Morris,Jalen Kidd,"Jalen Kidd, foulon",37-72,player_event,2,568.0,foul_drawn,
+6664457,2nd Half,195,09:22:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, foulon",37-72,player_event,2,562.0,foul_drawn,
+6664457,2nd Half,196,09:22:00,Morris,South Carolina St.,South Carolina St.,Christopher Parker,"Christopher Parker, foul personal oneandone;",37-72,player_event,2,562.0,foul_committed,personal
+6664457,2nd Half,233,06:34:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., foulon",42-80,player_event,2,394.0,foul_drawn,
+6664457,2nd Half,238,06:34:00,Morris,South Carolina St.,Morris,Jalen Kidd,"Jalen Kidd, foul personal shooting;2freethrow;",42-80,player_event,2,394.0,foul_committed,shooting
+6664457,2nd Half,253,05:41:00,Morris,South Carolina St.,Morris,Demetrius Brown,"Demetrius Brown, foulon",42-81,player_event,2,341.0,foul_drawn,
+6664457,2nd Half,255,05:41:00,Morris,South Carolina St.,South Carolina St.,Christian Barnes,"Christian Barnes, foul personal shooting;2freethrow;",42-81,player_event,2,341.0,foul_committed,shooting
+6664457,2nd Half,268,04:29:00,Morris,South Carolina St.,Morris,Jordan Kwende,"Jordan Kwende, foul personal shooting;1freethrow;",45-83,player_event,2,269.0,foul_committed,shooting
+6664457,2nd Half,269,04:29:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, foulon",45-83,player_event,2,269.0,foul_drawn,
+6664457,2nd Half,272,04:22:00,Morris,South Carolina St.,Morris,Jordan Kwende,"Jordan Kwende, foul offensive",45-84,player_event,2,262.0,foul_committed,offensive
+6664457,2nd Half,273,04:22:00,Morris,South Carolina St.,South Carolina St.,Andre Ngomabie,"Andre Ngomabie, foulon",45-84,player_event,2,262.0,foul_drawn,
+6664457,2nd Half,281,03:56:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., foul personal 2freethrow;",45-84,player_event,2,236.0,foul_committed,personal
+6664457,2nd Half,287,03:56:00,Morris,South Carolina St.,Morris,Julian Miller,"Julian Miller, foulon",45-84,player_event,2,236.0,foul_drawn,
+6664457,2nd Half,297,02:58:00,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, foulon",48-84,player_event,2,178.0,foul_drawn,
+6664457,2nd Half,298,02:58:00,Morris,South Carolina St.,Morris,Leith Kenon,"Leith Kenon, foul personal shooting;2freethrow;",48-84,player_event,2,178.0,foul_committed,shooting
+6664457,2nd Half,308,02:24:00,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, foulon",50-85,player_event,2,144.0,foul_drawn,
+6664457,2nd Half,309,02:24:00,Morris,South Carolina St.,Morris,Julian Miller,"Julian Miller, foul personal 2freethrow;",50-85,player_event,2,144.0,foul_committed,personal
+6664457,2nd Half,327,00:37:10,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, foul personal 2freethrow;",52-92,player_event,2,37.1,foul_committed,personal
+6664457,2nd Half,334,00:37:10,Morris,South Carolina St.,Morris,Leith Kenon,"Leith Kenon, foulon",52-92,player_event,2,37.1,foul_drawn,

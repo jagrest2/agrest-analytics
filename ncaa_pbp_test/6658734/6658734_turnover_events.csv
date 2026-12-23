@@ -1,0 +1,38 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6658734,1st Half,8,19:14:00,Bellarmine,Vanderbilt,Bellarmine,Team,"Team, turnover shotclock team;",0-3,player_event,1,1154.0,turnover,team,other
+6658734,1st Half,30,16:55:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, turnover lostball",3-5,player_event,1,1015.0,turnover,player,lost_ball
+6658734,1st Half,51,15:13:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, turnover badpass",5-8,player_event,1,913.0,turnover,player,bad_pass
+6658734,1st Half,92,12:15:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, turnover lostball",12-12,player_event,1,735.0,turnover,player,lost_ball
+6658734,1st Half,93,11:59:00,Bellarmine,Vanderbilt,Bellarmine,Julius Gizzi,"Julius Gizzi, turnover lostball",12-12,player_event,1,719.0,turnover,player,lost_ball
+6658734,1st Half,98,11:49:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, turnover offensive",12-12,player_event,1,709.0,turnover,player,offensive
+6658734,1st Half,104,11:28:00,Bellarmine,Vanderbilt,Bellarmine,Kenyon Goodin,"Kenyon Goodin, turnover badpass",12-12,player_event,1,688.0,turnover,player,bad_pass
+6658734,1st Half,116,10:00:00,Bellarmine,Vanderbilt,Bellarmine,Team,"Team, turnover shotclock team;",14-17,player_event,1,600.0,turnover,team,other
+6658734,1st Half,152,08:06:00,Bellarmine,Vanderbilt,Vanderbilt,Eric Sheffield,"Eric Sheffield, turnover offensive",14-21,player_event,1,486.0,turnover,player,offensive
+6658734,1st Half,158,07:50:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, turnover badpass",14-21,player_event,1,470.0,turnover,player,bad_pass
+6658734,1st Half,166,07:31:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, turnover lostball",14-23,player_event,1,451.0,turnover,player,lost_ball
+6658734,1st Half,185,05:15:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, turnover badpass",16-31,player_event,1,315.0,turnover,player,bad_pass
+6658734,1st Half,218,02:35:00,Bellarmine,Vanderbilt,Bellarmine,Team,"Team, turnover shotclock team;",17-38,player_event,1,155.0,turnover,team,other
+6658734,1st Half,245,01:19:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, turnover lostball",17-40,player_event,1,79.0,turnover,player,lost_ball
+6658734,2nd Half,20,18:55:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, turnover lostball",17-46,player_event,2,1135.0,turnover,player,lost_ball
+6658734,2nd Half,32,17:34:00,Bellarmine,Vanderbilt,Bellarmine,Team,"Team, turnover shotclock team;",17-51,player_event,2,1054.0,turnover,team,other
+6658734,2nd Half,35,17:13:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, turnover badpass",17-53,player_event,2,1033.0,turnover,player,bad_pass
+6658734,2nd Half,43,16:21:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, turnover lostball",19-57,player_event,2,981.0,turnover,player,lost_ball
+6658734,2nd Half,55,15:48:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, turnover badpass",19-59,player_event,2,948.0,turnover,player,bad_pass
+6658734,2nd Half,61,15:32:00,Bellarmine,Vanderbilt,Bellarmine,Team,"Team, turnover 5sec team;",19-60,player_event,2,932.0,turnover,team,other
+6658734,2nd Half,72,15:17:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, turnover offensive",19-62,player_event,2,917.0,turnover,player,offensive
+6658734,2nd Half,80,14:38:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, turnover offensive",21-64,player_event,2,878.0,turnover,player,offensive
+6658734,2nd Half,92,13:20:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, turnover badpass",23-66,player_event,2,800.0,turnover,player,bad_pass
+6658734,2nd Half,94,13:01:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, turnover outofbounds",23-66,player_event,2,781.0,turnover,player,other
+6658734,2nd Half,119,11:55:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, turnover offensive",23-68,player_event,2,715.0,turnover,player,offensive
+6658734,2nd Half,141,10:12:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, turnover lostball",28-72,player_event,2,612.0,turnover,player,lost_ball
+6658734,2nd Half,160,09:19:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, turnover lostball",30-74,player_event,2,559.0,turnover,player,lost_ball
+6658734,2nd Half,162,09:00:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, turnover lostball",30-74,player_event,2,540.0,turnover,player,lost_ball
+6658734,2nd Half,168,07:54:00,Bellarmine,Vanderbilt,Bellarmine,Jacob Wassler,"Jacob Wassler, turnover badpass",32-76,player_event,2,474.0,turnover,player,bad_pass
+6658734,2nd Half,173,07:17:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, turnover lostball",32-78,player_event,2,437.0,turnover,player,lost_ball
+6658734,2nd Half,197,05:47:00,Bellarmine,Vanderbilt,Vanderbilt,Eric Sheffield,"Eric Sheffield, turnover badpass",34-82,player_event,2,347.0,turnover,player,bad_pass
+6658734,2nd Half,227,04:15:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, turnover outofbounds",39-86,player_event,2,255.0,turnover,player,other
+6658734,2nd Half,259,02:28:00,Bellarmine,Vanderbilt,Vanderbilt,Mavrick Hawkins,"Mavrick Hawkins, turnover badpass",47-91,player_event,2,148.0,turnover,player,bad_pass
+6658734,2nd Half,260,02:18:00,Bellarmine,Vanderbilt,Bellarmine,Tommy Clark,"Tommy Clark, turnover badpass",47-91,player_event,2,138.0,turnover,player,bad_pass
+6658734,2nd Half,265,01:47:00,Bellarmine,Vanderbilt,Bellarmine,Mason Darrell,"Mason Darrell, turnover lostball",47-91,player_event,2,107.0,turnover,player,lost_ball
+6658734,2nd Half,267,01:42:00,Bellarmine,Vanderbilt,Vanderbilt,Chase Byington,"Chase Byington, turnover badpass",47-91,player_event,2,102.0,turnover,player,bad_pass
+6658734,2nd Half,272,00:58:70,Bellarmine,Vanderbilt,Bellarmine,Mason Darrell,"Mason Darrell, turnover lostball",47-91,player_event,2,58.7,turnover,player,lost_ball

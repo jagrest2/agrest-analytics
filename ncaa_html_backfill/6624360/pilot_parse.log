@@ -1,0 +1,35 @@
+Reading ncaa_html_backfill\6624360\6624360_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+       team  points  est_possessions  off_eff  def_eff
+Queens (NC)     103             80.3    128.2    123.7
+   Winthrop      98             79.2    123.7    128.2
+
+TEAM MINUTES VALIDATION
+       team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Queens (NC)        12000.0       10             12000            0.0          200.0       PASS
+   Winthrop        12000.0       10             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 01:25:00 (88-93)
+Sustained analytically final: 2nd Half 01:25:00 (88-93)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 01:25:00 (88-93) — Nasir Mann, 3pt jumpshot   missed
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+       team  points est_possessions  off_eff  def_eff
+Queens (NC)      93          76.075    122.2    119.2
+   Winthrop      88          73.800    119.2    122.2
+Game ID: 6624360
+Total records: 592
+Periods found: 2

@@ -1,0 +1,40 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650553,1st Half,2,19:32,Calumet Col.,Air Force,Calumet Col.,Kyrin Dock,"Kyrin Dock, turnover out of bounds",0-0,player_event,2,Kyrin Dock turnover (out of bounds),1,1172.0,turnover,player,other
+6650553,1st Half,33,17:13,Calumet Col.,Air Force,Calumet Col.,Antonio Leavy,"Antonio Leavy, turnover badpass",8-2,player_event,37,Antonio Leavy turnover (bad pass),1,1033.0,turnover,player,bad_pass
+6650553,1st Half,36,16:55,Calumet Col.,Air Force,Calumet Col.,Willie Miller,"Willie Miller, turnover badpass",8-5,player_event,40,Willie Miller turnover (bad pass),1,1015.0,turnover,player,bad_pass
+6650553,1st Half,39,16:45,Calumet Col.,Air Force,Calumet Col.,Willie Miller,"Willie Miller, turnover lostball",8-7,player_event,43,Willie Miller turnover (lost ball),1,1005.0,turnover,player,lost_ball
+6650553,1st Half,58,15:34,Calumet Col.,Air Force,Calumet Col.,Kyrin Dock,"Kyrin Dock, turnover badpass",10-10,player_event,64,Kyrin Dock turnover (bad pass),1,934.0,turnover,player,bad_pass
+6650553,1st Half,79,14:07,Calumet Col.,Air Force,Calumet Col.,Vinko Polovic,"Vinko Polovic, turnover badpass",13-15,player_event,83,Vinko Polovic turnover (bad pass),1,847.0,turnover,player,bad_pass
+6650553,1st Half,95,13:05,Calumet Col.,Air Force,Air Force,Grant Best,"Grant Best, turnover lostball",15-17,player_event,99,Grant Best turnover (lost ball),1,785.0,turnover,player,lost_ball
+6650553,1st Half,97,13:04,Calumet Col.,Air Force,Calumet Col.,AJ Austin-Robinson,"AJ Austin-Robinson, turnover traveling",15-17,player_event,101,AJ Austin-Robinson turnover (traveling),1,784.0,turnover,player,travel
+6650553,1st Half,103,12:29,Calumet Col.,Air Force,Air Force,Wesley Celichowski,"Wesley Celichowski, turnover lostball",18-19,player_event,108,Wesley Celichowski turnover (lost ball),1,749.0,turnover,player,lost_ball
+6650553,1st Half,111,12:05,Calumet Col.,Air Force,Air Force,AJ Patterson,"AJ Patterson, turnover traveling",18-19,player_event,117,AJ Patterson turnover (traveling),1,725.0,turnover,player,travel
+6650553,1st Half,115,11:53,Calumet Col.,Air Force,Calumet Col.,Malik Corley,"Malik Corley, turnover badpass",18-19,player_event,121,Malik Corley turnover (bad pass),1,713.0,turnover,player,bad_pass
+6650553,1st Half,125,10:49,Calumet Col.,Air Force,Calumet Col.,Javaughn Kuykendoll,"Javaughn Kuykendoll, turnover lostball",20-19,player_event,134,Javaughn Kuykendoll turnover (lost ball),1,649.0,turnover,player,lost_ball
+6650553,1st Half,145,10:17,Calumet Col.,Air Force,Calumet Col.,Antonio Foxwell,"Antonio Foxwell, turnover badpass",22-19,player_event,157,Antonio Foxwell turnover (bad pass),1,617.0,turnover,player,bad_pass
+6650553,1st Half,172,08:47,Calumet Col.,Air Force,Calumet Col.,Team,"Team, turnover offensive",22-24,player_event,188,Team turnover (offensive foul),1,527.0,turnover,team,offensive
+6650553,1st Half,199,07:09,Calumet Col.,Air Force,Air Force,Josh Gatete,"Josh Gatete, turnover offensive",22-28,player_event,215,Josh Gatete turnover (offensive foul),1,429.0,turnover,player,offensive
+6650553,1st Half,226,05:28,Calumet Col.,Air Force,Calumet Col.,Vinko Polovic,"Vinko Polovic, turnover lostball",23-29,player_event,243,Vinko Polovic turnover (lost ball),1,328.0,turnover,player,lost_ball
+6650553,1st Half,238,04:40,Calumet Col.,Air Force,Calumet Col.,Vinko Polovic,"Vinko Polovic, turnover badpass",26-33,player_event,255,Vinko Polovic turnover (bad pass),1,280.0,turnover,player,bad_pass
+6650553,1st Half,252,03:39,Calumet Col.,Air Force,Air Force,Eli Robinson,"Eli Robinson, turnover offensive",28-39,player_event,268,Eli Robinson turnover (offensive foul),1,219.0,turnover,player,offensive
+6650553,1st Half,268,03:01,Calumet Col.,Air Force,Calumet Col.,Javaughn Kuykendoll,"Javaughn Kuykendoll, turnover badpass",28-39,player_event,285,Javaughn Kuykendoll turnover (bad pass),1,181.0,turnover,player,bad_pass
+6650553,1st Half,285,01:43,Calumet Col.,Air Force,Calumet Col.,Antonio Leavy,"Antonio Leavy, turnover lostball",28-43,player_event,301,Antonio Leavy turnover (lost ball),1,103.0,turnover,player,lost_ball
+6650553,1st Half,303,00:48,Calumet Col.,Air Force,Calumet Col.,Malik Corley,"Malik Corley, turnover badpass",28-47,player_event,318,Malik Corley turnover (bad pass),1,48.0,turnover,player,bad_pass
+6650553,1st Half,308,00:09,Calumet Col.,Air Force,Calumet Col.,Malik Corley,"Malik Corley, turnover lostball",28-49,player_event,323,Malik Corley turnover (lost ball),1,9.0,turnover,player,lost_ball
+6650553,2nd Half,21,18:55,Calumet Col.,Air Force,Calumet Col.,Willie Miller,"Willie Miller, turnover badpass",31-52,player_event,20,Willie Miller turnover (bad pass),2,1135.0,turnover,player,bad_pass
+6650553,2nd Half,36,17:10,Calumet Col.,Air Force,Calumet Col.,Vinko Polovic,"Vinko Polovic, turnover badpass",36-56,player_event,35,Vinko Polovic turnover (bad pass),2,1030.0,turnover,player,bad_pass
+6650553,2nd Half,72,15:07,Calumet Col.,Air Force,Calumet Col.,Vinko Polovic,"Vinko Polovic, turnover badpass",41-63,player_event,72,Vinko Polovic turnover (bad pass),2,907.0,turnover,player,bad_pass
+6650553,2nd Half,74,14:40,Calumet Col.,Air Force,Calumet Col.,AJ Austin-Robinson,"AJ Austin-Robinson, turnover offensive",41-65,player_event,74,AJ Austin-Robinson turnover (offensive foul),2,880.0,turnover,player,offensive
+6650553,2nd Half,83,13:53,Calumet Col.,Air Force,Calumet Col.,Antonio Leavy,"Antonio Leavy, turnover badpass",43-65,player_event,86,Antonio Leavy turnover (bad pass),2,833.0,turnover,player,bad_pass
+6650553,2nd Half,113,12:09,Calumet Col.,Air Force,Air Force,Ethan Greenberg,"Ethan Greenberg, turnover lostball",43-69,player_event,118,Ethan Greenberg turnover (lost ball),2,729.0,turnover,player,lost_ball
+6650553,2nd Half,116,12:04,Calumet Col.,Air Force,Calumet Col.,Malik Corley,"Malik Corley, turnover badpass",43-69,player_event,121,Malik Corley turnover (bad pass),2,724.0,turnover,player,bad_pass
+6650553,2nd Half,137,10:22,Calumet Col.,Air Force,Calumet Col.,AJ Austin-Robinson,"AJ Austin-Robinson, turnover badpass",45-71,player_event,144,AJ Austin-Robinson turnover (bad pass),2,622.0,turnover,player,bad_pass
+6650553,2nd Half,171,08:34,Calumet Col.,Air Force,Calumet Col.,Willie Miller,"Willie Miller, turnover badpass",47-75,player_event,178,Willie Miller turnover (bad pass),2,514.0,turnover,player,bad_pass
+6650553,2nd Half,182,07:20,Calumet Col.,Air Force,Air Force,Grant Best,"Grant Best, turnover out of bounds",49-80,player_event,191,Grant Best turnover (out of bounds),2,440.0,turnover,player,other
+6650553,2nd Half,212,04:55,Calumet Col.,Air Force,Calumet Col.,AJ Austin-Robinson,"AJ Austin-Robinson, turnover lostball",51-88,player_event,224,AJ Austin-Robinson turnover (lost ball),2,295.0,turnover,player,lost_ball
+6650553,2nd Half,240,03:58,Calumet Col.,Air Force,Calumet Col.,Willie Miller,"Willie Miller, turnover badpass",51-91,player_event,253,Willie Miller turnover (bad pass),2,238.0,turnover,player,bad_pass
+6650553,2nd Half,274,02:20,Calumet Col.,Air Force,Calumet Col.,Nikolas Holman,"Nikolas Holman, turnover offensive",55-96,player_event,288,Nikolas Holman turnover (offensive foul),2,140.0,turnover,player,offensive
+6650553,2nd Half,280,01:56,Calumet Col.,Air Force,Calumet Col.,Max Bockelmann,"Max Bockelmann, turnover badpass",55-98,player_event,293,Max Bockelmann turnover (bad pass),2,116.0,turnover,player,bad_pass
+6650553,2nd Half,283,01:39,Calumet Col.,Air Force,Calumet Col.,Jarius Copeny,"Jarius Copeny, turnover badpass",55-100,player_event,296,Jarius Copeny turnover (bad pass),2,99.0,turnover,player,bad_pass
+6650553,2nd Half,292,01:20,Calumet Col.,Air Force,Calumet Col.,Nikolas Holman,"Nikolas Holman, turnover lostball",55-101,player_event,305,Nikolas Holman turnover (lost ball),2,80.0,turnover,player,lost_ball
+6650553,2nd Half,301,00:26,Calumet Col.,Air Force,Calumet Col.,Max Bockelmann,"Max Bockelmann, turnover badpass",55-105,player_event,316,Max Bockelmann turnover (bad pass),2,26.0,turnover,player,bad_pass

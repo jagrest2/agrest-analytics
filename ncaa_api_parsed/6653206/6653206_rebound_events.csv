@@ -1,0 +1,64 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653206,1st Half,12,18:17,Stetson,South Carolina,South Carolina,Juan Fernández,"Juan Fernández, rebound defensive",4-2,player_event,11,Juan Fernández defensive rebound,1,1097.0,rebound,defensive,player,False
+6653206,1st Half,14,18:07,Stetson,South Carolina,Stetson,Team,"Team, rebound defensive",4-2,player_event,14,Team defensive rebound,1,1087.0,rebound,defensive,team,False
+6653206,1st Half,24,17:08,Stetson,South Carolina,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",4-5,player_event,24,Magnus Entenmann defensive rebound,1,1028.0,rebound,defensive,player,False
+6653206,1st Half,28,16:30,Stetson,South Carolina,Stetson,Sean Morgan,"Sean Morgan, rebound defensive",7-5,player_event,29,Sean Morgan defensive rebound,1,990.0,rebound,defensive,player,False
+6653206,1st Half,30,16:14,Stetson,South Carolina,South Carolina,Juan Fernández,"Juan Fernández, rebound defensive",7-5,player_event,32,Juan Fernández defensive rebound,1,974.0,rebound,defensive,player,False
+6653206,1st Half,43,15:20,Stetson,South Carolina,Stetson,Team,"Team, rebound defensive",7-7,player_event,45,Team defensive rebound,1,920.0,rebound,defensive,team,False
+6653206,1st Half,51,14:42,Stetson,South Carolina,Stetson,Team,"Team, rebound defensive",7-9,player_event,51,Team defensive rebound,1,882.0,rebound,defensive,team,False
+6653206,1st Half,53,14:15,Stetson,South Carolina,South Carolina,Jakub Nečas,"Jakub Nečas, rebound defensive",8-9,player_event,54,Jakub Nečas defensive rebound,1,855.0,rebound,defensive,player,False
+6653206,1st Half,67,12:54,Stetson,South Carolina,South Carolina,Team,"Team, rebound defensive",8-13,player_event,68,Team defensive rebound,1,774.0,rebound,defensive,team,False
+6653206,1st Half,70,12:01,Stetson,South Carolina,South Carolina,Davion Hannah,"Davion Hannah, rebound defensive",8-16,player_event,72,Davion Hannah defensive rebound,1,721.0,rebound,defensive,player,False
+6653206,1st Half,72,11:49,Stetson,South Carolina,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",8-16,player_event,75,Collin Kuhl defensive rebound,1,709.0,rebound,defensive,player,False
+6653206,1st Half,95,09:49,Stetson,South Carolina,South Carolina,Juan Fernández,"Juan Fernández, rebound defensive",14-21,player_event,98,Juan Fernández defensive rebound,1,589.0,rebound,defensive,player,False
+6653206,1st Half,105,09:12,Stetson,South Carolina,South Carolina,Davion Hannah,"Davion Hannah, rebound defensive",14-21,player_event,108,Davion Hannah defensive rebound,1,552.0,rebound,defensive,player,False
+6653206,1st Half,133,06:34,Stetson,South Carolina,South Carolina,Team,"Team, rebound defensive",16-28,player_event,133,Team defensive rebound,1,394.0,rebound,defensive,team,False
+6653206,1st Half,139,06:13,Stetson,South Carolina,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",16-29,player_event,140,Magnus Entenmann defensive rebound,1,373.0,rebound,defensive,player,False
+6653206,1st Half,149,05:22,Stetson,South Carolina,South Carolina,Camden Heide,"Camden Heide, rebound defensive",19-31,player_event,150,Camden Heide defensive rebound,1,322.0,rebound,defensive,player,False
+6653206,1st Half,158,04:52,Stetson,South Carolina,South Carolina,Jakub Nečas,"Jakub Nečas, rebound defensive",19-34,player_event,160,Jakub Nečas defensive rebound,1,292.0,rebound,defensive,player,False
+6653206,1st Half,162,03:52,Stetson,South Carolina,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",21-36,player_event,165,Collin Kuhl defensive rebound,1,232.0,rebound,defensive,player,False
+6653206,1st Half,169,03:32,Stetson,South Carolina,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",22-36,player_event,171,Collin Kuhl defensive rebound,1,212.0,rebound,defensive,player,False
+6653206,1st Half,171,03:27,Stetson,South Carolina,South Carolina,Shane Blakeney,"Shane Blakeney, rebound defensive",22-36,player_event,174,Shane Blakeney defensive rebound,1,207.0,rebound,defensive,player,False
+6653206,1st Half,173,03:07,Stetson,South Carolina,South Carolina,Aleksas Bieliauskas,"Aleksas Bieliauskas, rebound defensive",22-36,player_event,177,Aleksas Bieliauskas defensive rebound,1,187.0,rebound,defensive,player,False
+6653206,1st Half,175,03:02,Stetson,South Carolina,South Carolina,Aleksas Bieliauskas,"Aleksas Bieliauskas, rebound defensive",22-36,player_event,180,Aleksas Bieliauskas defensive rebound,1,182.0,rebound,defensive,player,False
+6653206,1st Half,184,02:18,Stetson,South Carolina,South Carolina,Davion Hannah,"Davion Hannah, rebound defensive",22-40,player_event,188,Davion Hannah defensive rebound,1,138.0,rebound,defensive,player,False
+6653206,1st Half,195,01:26,Stetson,South Carolina,South Carolina,Aleksas Bieliauskas,"Aleksas Bieliauskas, rebound defensive",25-40,player_event,198,Aleksas Bieliauskas defensive rebound,1,86.0,rebound,defensive,player,False
+6653206,1st Half,197,00:56,Stetson,South Carolina,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",25-40,player_event,201,Magnus Entenmann defensive rebound,1,56.0,rebound,defensive,player,False
+6653206,1st Half,199,00:41,Stetson,South Carolina,South Carolina,Davion Hannah,"Davion Hannah, rebound defensive",25-40,player_event,204,Davion Hannah defensive rebound,1,41.0,rebound,defensive,player,False
+6653206,1st Half,201,00:12,Stetson,South Carolina,South Carolina,Hugo López,"Hugo López, rebound defensive",25-40,player_event,207,Hugo López defensive rebound,1,12.0,rebound,defensive,player,False
+6653206,1st Half,204,00:00,Stetson,South Carolina,Stetson,Team,"Team, rebound defensive",25-42,player_event,211,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6653206,2nd Half,21,18:08,Stetson,South Carolina,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",27-49,player_event,22,Collin Kuhl defensive rebound,2,1088.0,rebound,defensive,player,False
+6653206,2nd Half,28,17:47,Stetson,South Carolina,Stetson,Alex Doyle,"Alex Doyle, rebound defensive",30-49,player_event,29,Alex Doyle defensive rebound,2,1067.0,rebound,defensive,player,False
+6653206,2nd Half,30,17:31,Stetson,South Carolina,South Carolina,Aleksas Bieliauskas,"Aleksas Bieliauskas, rebound defensive",30-49,player_event,32,Aleksas Bieliauskas defensive rebound,2,1051.0,rebound,defensive,player,False
+6653206,2nd Half,36,16:26,Stetson,South Carolina,Stetson,Magnus Entenmann,"Magnus Entenmann, rebound defensive",32-51,player_event,39,Magnus Entenmann defensive rebound,2,986.0,rebound,defensive,player,False
+6653206,2nd Half,53,15:37,Stetson,South Carolina,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",34-53,player_event,56,Collin Kuhl defensive rebound,2,937.0,rebound,defensive,player,False
+6653206,2nd Half,57,14:46,Stetson,South Carolina,Stetson,Roman Miller,"Roman Miller, rebound defensive",34-53,player_event,61,Roman Miller defensive rebound,2,886.0,rebound,defensive,player,False
+6653206,2nd Half,59,14:39,Stetson,South Carolina,South Carolina,Camden Heide,"Camden Heide, rebound defensive",34-53,player_event,64,Camden Heide defensive rebound,2,879.0,rebound,defensive,player,False
+6653206,2nd Half,70,12:57,Stetson,South Carolina,Stetson,Sean Morgan,"Sean Morgan, rebound defensive",38-57,player_event,74,Sean Morgan defensive rebound,2,777.0,rebound,defensive,player,False
+6653206,2nd Half,74,12:50,Stetson,South Carolina,Stetson,Team,"Team, rebound defensive",38-57,player_event,77,Team defensive rebound,2,770.0,rebound,defensive,team,False
+6653206,2nd Half,85,11:55,Stetson,South Carolina,South Carolina,Kory Mincy,"Kory Mincy, rebound defensive",39-60,player_event,87,Kory Mincy defensive rebound,2,715.0,rebound,defensive,player,False
+6653206,2nd Half,89,11:13,Stetson,South Carolina,South Carolina,Juan Fernández,"Juan Fernández, rebound defensive",39-63,player_event,92,Juan Fernández defensive rebound,2,673.0,rebound,defensive,player,False
+6653206,2nd Half,106,10:09,Stetson,South Carolina,South Carolina,Kory Mincy,"Kory Mincy, rebound defensive",39-65,player_event,109,Kory Mincy defensive rebound,2,609.0,rebound,defensive,player,False
+6653206,2nd Half,108,10:00,Stetson,South Carolina,Stetson,Bankston Pourchier,"Bankston Pourchier, rebound defensive",39-65,player_event,112,Bankston Pourchier defensive rebound,2,600.0,rebound,defensive,player,False
+6653206,2nd Half,110,09:49,Stetson,South Carolina,South Carolina,Shane Blakeney,"Shane Blakeney, rebound defensive",39-65,player_event,115,Shane Blakeney defensive rebound,2,589.0,rebound,defensive,player,False
+6653206,2nd Half,122,09:21,Stetson,South Carolina,South Carolina,Juan Fernández,"Juan Fernández, rebound defensive",39-65,player_event,127,Juan Fernández defensive rebound,2,561.0,rebound,defensive,player,False
+6653206,2nd Half,125,08:41,Stetson,South Carolina,South Carolina,Davion Hannah,"Davion Hannah, rebound defensive",39-67,player_event,131,Davion Hannah defensive rebound,2,521.0,rebound,defensive,player,False
+6653206,2nd Half,129,08:31,Stetson,South Carolina,South Carolina,Team,"Team, rebound defensive",39-67,player_event,134,Team defensive rebound,2,511.0,rebound,defensive,team,False
+6653206,2nd Half,137,08:15,Stetson,South Carolina,South Carolina,Juan Fernández,"Juan Fernández, rebound defensive",39-68,player_event,143,Juan Fernández defensive rebound,2,495.0,rebound,defensive,player,False
+6653206,2nd Half,139,07:57,Stetson,South Carolina,South Carolina,Davion Hannah,"Davion Hannah, rebound defensive",39-68,player_event,146,Davion Hannah defensive rebound,2,477.0,rebound,defensive,player,False
+6653206,2nd Half,142,07:27,Stetson,South Carolina,South Carolina,Juan Fernández,"Juan Fernández, rebound defensive",39-70,player_event,150,Juan Fernández defensive rebound,2,447.0,rebound,defensive,player,False
+6653206,2nd Half,145,06:52,Stetson,South Carolina,South Carolina,Jakub Nečas,"Jakub Nečas, rebound defensive",39-72,player_event,154,Jakub Nečas defensive rebound,2,412.0,rebound,defensive,player,False
+6653206,2nd Half,154,06:32,Stetson,South Carolina,South Carolina,Team,"Team, rebound defensive",39-72,player_event,162,Team defensive rebound,2,392.0,rebound,defensive,team,False
+6653206,2nd Half,156,06:31,Stetson,South Carolina,Stetson,Finley Sheridan,"Finley Sheridan, rebound defensive",39-72,player_event,164,Finley Sheridan defensive rebound,2,391.0,rebound,defensive,player,False
+6653206,2nd Half,162,05:47,Stetson,South Carolina,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",42-72,player_event,170,Collin Kuhl defensive rebound,2,347.0,rebound,defensive,player,False
+6653206,2nd Half,165,05:13,Stetson,South Carolina,South Carolina,Team,"Team, rebound defensive",44-72,player_event,174,Team defensive rebound,2,313.0,rebound,defensive,team,False
+6653206,2nd Half,176,04:08,Stetson,South Carolina,Stetson,Collin Kuhl,"Collin Kuhl, rebound defensive",46-74,player_event,185,Collin Kuhl defensive rebound,2,248.0,rebound,defensive,player,False
+6653206,2nd Half,178,04:08,Stetson,South Carolina,Stetson,Finley Sheridan,"Finley Sheridan, rebound defensive",46-74,player_event,188,Finley Sheridan defensive rebound,2,248.0,rebound,defensive,player,False
+6653206,2nd Half,190,03:27,Stetson,South Carolina,South Carolina,Team,"Team, rebound defensive",46-74,player_event,201,Team defensive rebound,2,207.0,rebound,defensive,team,False
+6653206,2nd Half,198,03:25,Stetson,South Carolina,South Carolina,Hayden Assemian,"Hayden Assemian, rebound defensive",46-74,player_event,208,Hayden Assemian defensive rebound,2,205.0,rebound,defensive,player,False
+6653206,2nd Half,204,02:47,Stetson,South Carolina,Stetson,Team,"Team, rebound defensive",46-76,player_event,213,Team defensive rebound,2,167.0,rebound,defensive,team,False
+6653206,2nd Half,206,02:29,Stetson,South Carolina,South Carolina,Hayden Assemian,"Hayden Assemian, rebound defensive",47-76,player_event,216,Hayden Assemian defensive rebound,2,149.0,rebound,defensive,player,False
+6653206,2nd Half,218,01:59,Stetson,South Carolina,Stetson,Jean-Ernest BOYOMO KEEDI,"Jean-Ernest BOYOMO KEEDI, rebound defensive",48-79,player_event,227,Jean-Ernest BOYOMO KEEDI defensive rebound,2,119.0,rebound,defensive,player,False
+6653206,2nd Half,226,01:23,Stetson,South Carolina,South Carolina,Davion Hannah,"Davion Hannah, rebound defensive",51-79,player_event,234,Davion Hannah defensive rebound,2,83.0,rebound,defensive,player,False
+6653206,2nd Half,231,00:41,Stetson,South Carolina,South Carolina,Davion Hannah,"Davion Hannah, rebound defensive",54-79,player_event,240,Davion Hannah defensive rebound,2,41.0,rebound,defensive,player,False
+6653206,2nd Half,236,00:29,Stetson,South Carolina,Stetson,Team,"Team, rebound defensive",54-81,player_event,244,Team defensive rebound,2,29.0,rebound,defensive,team,False

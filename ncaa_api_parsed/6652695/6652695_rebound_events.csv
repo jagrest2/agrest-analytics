@@ -1,0 +1,82 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652695,1st Half,4,19:08,Randolph,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., rebound defensive",3-0,player_event,5,J.C. Riley Jr. defensive rebound,1,1148.0,rebound,defensive,player,False
+6652695,1st Half,7,18:34,Randolph,Norfolk St.,Randolph,Stacy Byrd,"Stacy Byrd, rebound defensive",3-2,player_event,9,Stacy Byrd defensive rebound,1,1114.0,rebound,defensive,player,False
+6652695,1st Half,9,18:31,Randolph,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., rebound defensive",3-2,player_event,12,J.C. Riley Jr. defensive rebound,1,1111.0,rebound,defensive,player,False
+6652695,1st Half,13,18:14,Randolph,Norfolk St.,Norfolk St.,Justin Jones,"Justin Jones, rebound defensive",3-2,player_event,17,Justin Jones defensive rebound,1,1094.0,rebound,defensive,player,False
+6652695,1st Half,17,18:02,Randolph,Norfolk St.,Randolph,Jamari Edwards,"Jamari Edwards, rebound defensive",3-2,player_event,22,Jamari Edwards defensive rebound,1,1082.0,rebound,defensive,player,False
+6652695,1st Half,22,17:31,Randolph,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., rebound defensive",5-4,player_event,27,J.C. Riley Jr. defensive rebound,1,1051.0,rebound,defensive,player,False
+6652695,1st Half,24,17:15,Randolph,Norfolk St.,Randolph,Greysen McCadden,"Greysen McCadden, rebound defensive",5-4,player_event,30,Greysen McCadden defensive rebound,1,1035.0,rebound,defensive,player,False
+6652695,1st Half,26,17:07,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",5-4,player_event,33,Team defensive rebound,1,1027.0,rebound,defensive,team,False
+6652695,1st Half,38,16:41,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",5-6,player_event,43,Team defensive rebound,1,1001.0,rebound,defensive,team,False
+6652695,1st Half,40,16:41,Randolph,Norfolk St.,Randolph,Chris Hayes,"Chris Hayes, rebound defensive",5-6,player_event,45,Chris Hayes defensive rebound,1,1001.0,rebound,defensive,player,False
+6652695,1st Half,42,16:31,Randolph,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., rebound defensive",5-6,player_event,48,J.C. Riley Jr. defensive rebound,1,991.0,rebound,defensive,player,False
+6652695,1st Half,50,15:24,Randolph,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., rebound defensive",7-13,player_event,57,J.C. Riley Jr. defensive rebound,1,924.0,rebound,defensive,player,False
+6652695,1st Half,60,14:45,Randolph,Norfolk St.,Randolph,Aveion Tucker,"Aveion Tucker, rebound defensive",7-15,player_event,67,Aveion Tucker defensive rebound,1,885.0,rebound,defensive,player,False
+6652695,1st Half,63,14:18,Randolph,Norfolk St.,Randolph,Greysen McCadden,"Greysen McCadden, rebound defensive",9-15,player_event,71,Greysen McCadden defensive rebound,1,858.0,rebound,defensive,player,False
+6652695,1st Half,65,13:53,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",9-15,player_event,74,Team defensive rebound,1,833.0,rebound,defensive,team,False
+6652695,1st Half,77,13:44,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",9-15,player_event,85,Team defensive rebound,1,824.0,rebound,defensive,team,False
+6652695,1st Half,79,13:13,Randolph,Norfolk St.,Norfolk St.,Ahmad Torrence,"Ahmad Torrence, rebound defensive",11-15,player_event,88,Ahmad Torrence defensive rebound,1,793.0,rebound,defensive,player,False
+6652695,1st Half,83,13:00,Randolph,Norfolk St.,Randolph,Stacy Byrd,"Stacy Byrd, rebound defensive",11-15,player_event,92,Stacy Byrd defensive rebound,1,780.0,rebound,defensive,player,False
+6652695,1st Half,92,12:29,Randolph,Norfolk St.,Randolph,Say'Quon Welsh,"Say'Quon Welsh, rebound defensive",11-15,player_event,102,Say'Quon Welsh defensive rebound,1,749.0,rebound,defensive,player,False
+6652695,1st Half,94,12:14,Randolph,Norfolk St.,Norfolk St.,Dramane Camara,"Dramane Camara, rebound defensive",11-15,player_event,105,Dramane Camara defensive rebound,1,734.0,rebound,defensive,player,False
+6652695,1st Half,103,11:13,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",16-15,player_event,115,Team defensive rebound,1,673.0,rebound,defensive,team,False
+6652695,1st Half,118,10:48,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",16-18,player_event,130,Team defensive rebound,1,648.0,rebound,defensive,team,False
+6652695,1st Half,132,09:53,Randolph,Norfolk St.,Randolph,Chris Hayes,"Chris Hayes, rebound defensive",16-18,player_event,143,Chris Hayes defensive rebound,1,593.0,rebound,defensive,player,False
+6652695,1st Half,152,08:53,Randolph,Norfolk St.,Randolph,Elijah Cox,"Elijah Cox, rebound defensive",16-20,player_event,163,Elijah Cox defensive rebound,1,533.0,rebound,defensive,player,False
+6652695,1st Half,156,08:34,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",18-20,player_event,168,Team defensive rebound,1,514.0,rebound,defensive,team,False
+6652695,1st Half,162,08:20,Randolph,Norfolk St.,Randolph,Greysen McCadden,"Greysen McCadden, rebound defensive",18-20,player_event,174,Greysen McCadden defensive rebound,1,500.0,rebound,defensive,player,False
+6652695,1st Half,164,08:13,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",18-20,player_event,177,Chase James defensive rebound,1,493.0,rebound,defensive,player,False
+6652695,1st Half,166,08:06,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",18-20,player_event,180,Chase James defensive rebound,1,486.0,rebound,defensive,player,False
+6652695,1st Half,172,07:16,Randolph,Norfolk St.,Randolph,Greysen McCadden,"Greysen McCadden, rebound defensive",18-20,player_event,187,Greysen McCadden defensive rebound,1,436.0,rebound,defensive,player,False
+6652695,1st Half,174,06:58,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",18-20,player_event,190,Chase James defensive rebound,1,418.0,rebound,defensive,player,False
+6652695,1st Half,188,06:24,Randolph,Norfolk St.,Randolph,Stacy Byrd,"Stacy Byrd, rebound defensive",20-22,player_event,203,Stacy Byrd defensive rebound,1,384.0,rebound,defensive,player,False
+6652695,1st Half,205,05:42,Randolph,Norfolk St.,Norfolk St.,Chris Walker,"Chris Walker, rebound defensive",22-24,player_event,220,Chris Walker defensive rebound,1,342.0,rebound,defensive,player,False
+6652695,1st Half,207,05:34,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",22-24,player_event,223,Chase James defensive rebound,1,334.0,rebound,defensive,player,False
+6652695,1st Half,209,05:14,Randolph,Norfolk St.,Randolph,Khalil Caple,"Khalil Caple, rebound defensive",22-24,player_event,226,Khalil Caple defensive rebound,1,314.0,rebound,defensive,player,False
+6652695,1st Half,219,05:08,Randolph,Norfolk St.,Randolph,Khalil Caple,"Khalil Caple, rebound defensive",24-24,player_event,236,Khalil Caple defensive rebound,1,308.0,rebound,defensive,player,False
+6652695,1st Half,221,05:02,Randolph,Norfolk St.,Norfolk St.,Bahsil Laster,"Bahsil Laster, rebound defensive",24-24,player_event,239,Bahsil Laster defensive rebound,1,302.0,rebound,defensive,player,False
+6652695,1st Half,225,04:58,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",24-25,player_event,242,Chase James defensive rebound,1,298.0,rebound,defensive,player,False
+6652695,1st Half,227,04:31,Randolph,Norfolk St.,Norfolk St.,Dramane Camara,"Dramane Camara, rebound defensive",24-25,player_event,245,Dramane Camara defensive rebound,1,271.0,rebound,defensive,player,False
+6652695,1st Half,229,04:21,Randolph,Norfolk St.,Randolph,Jamari Edwards,"Jamari Edwards, rebound defensive",24-25,player_event,248,Jamari Edwards defensive rebound,1,261.0,rebound,defensive,player,False
+6652695,1st Half,246,02:38,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",29-30,player_event,263,Team defensive rebound,1,158.0,rebound,defensive,team,False
+6652695,1st Half,252,02:20,Randolph,Norfolk St.,Norfolk St.,Dramane Camara,"Dramane Camara, rebound defensive",29-31,player_event,270,Dramane Camara defensive rebound,1,140.0,rebound,defensive,player,False
+6652695,1st Half,257,01:46,Randolph,Norfolk St.,Norfolk St.,Jamese Jordan,"Jamese Jordan, rebound defensive",29-33,player_event,276,Jamese Jordan defensive rebound,1,106.0,rebound,defensive,player,False
+6652695,1st Half,259,01:43,Randolph,Norfolk St.,Randolph,Khalil Caple,"Khalil Caple, rebound defensive",29-33,player_event,279,Khalil Caple defensive rebound,1,103.0,rebound,defensive,player,False
+6652695,1st Half,262,01:04,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",31-33,player_event,283,Chase James defensive rebound,1,64.0,rebound,defensive,player,False
+6652695,2nd Half,13,19:50,Randolph,Norfolk St.,Norfolk St.,Jordan Skyers,"Jordan Skyers, rebound defensive",34-37,player_event,12,Jordan Skyers defensive rebound,2,1190.0,rebound,defensive,player,False
+6652695,2nd Half,20,18:42,Randolph,Norfolk St.,Norfolk St.,Bahsil Laster,"Bahsil Laster, rebound defensive",34-39,player_event,20,Bahsil Laster defensive rebound,2,1122.0,rebound,defensive,player,False
+6652695,2nd Half,29,18:25,Randolph,Norfolk St.,Norfolk St.,Jamese Jordan,"Jamese Jordan, rebound defensive",34-41,player_event,30,Jamese Jordan defensive rebound,2,1105.0,rebound,defensive,player,False
+6652695,2nd Half,31,18:00,Randolph,Norfolk St.,Randolph,Stacy Byrd,"Stacy Byrd, rebound defensive",34-41,player_event,33,Stacy Byrd defensive rebound,2,1080.0,rebound,defensive,player,False
+6652695,2nd Half,34,17:30,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",36-41,player_event,37,Team defensive rebound,2,1050.0,rebound,defensive,team,False
+6652695,2nd Half,41,16:42,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",36-45,player_event,45,Team defensive rebound,2,1002.0,rebound,defensive,team,False
+6652695,2nd Half,54,16:01,Randolph,Norfolk St.,Randolph,Say'Quon Welsh,"Say'Quon Welsh, rebound defensive",38-45,player_event,58,Say'Quon Welsh defensive rebound,2,961.0,rebound,defensive,player,False
+6652695,2nd Half,64,14:59,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",38-47,player_event,69,Team defensive rebound,2,899.0,rebound,defensive,team,False
+6652695,2nd Half,66,14:53,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",38-47,player_event,72,Team defensive rebound,2,893.0,rebound,defensive,team,False
+6652695,2nd Half,80,14:40,Randolph,Norfolk St.,Norfolk St.,Chris Walker,"Chris Walker, rebound defensive",39-47,player_event,84,Chris Walker defensive rebound,2,880.0,rebound,defensive,player,False
+6652695,2nd Half,82,14:12,Randolph,Norfolk St.,Randolph,Khalil Caple,"Khalil Caple, rebound defensive",39-47,player_event,87,Khalil Caple defensive rebound,2,852.0,rebound,defensive,player,False
+6652695,2nd Half,84,13:59,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",39-47,player_event,90,Chase James defensive rebound,2,839.0,rebound,defensive,player,False
+6652695,2nd Half,88,13:17,Randolph,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., rebound defensive",41-49,player_event,95,J.C. Riley Jr. defensive rebound,2,797.0,rebound,defensive,player,False
+6652695,2nd Half,90,13:08,Randolph,Norfolk St.,Randolph,Khalil Caple,"Khalil Caple, rebound defensive",41-49,player_event,98,Khalil Caple defensive rebound,2,788.0,rebound,defensive,player,False
+6652695,2nd Half,103,12:43,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",45-49,player_event,112,Team defensive rebound,2,763.0,rebound,defensive,team,False
+6652695,2nd Half,107,12:20,Randolph,Norfolk St.,Norfolk St.,Ahmad Torrence,"Ahmad Torrence, rebound defensive",45-49,player_event,117,Ahmad Torrence defensive rebound,2,740.0,rebound,defensive,player,False
+6652695,2nd Half,115,12:20,Randolph,Norfolk St.,Randolph,Stacy Byrd,"Stacy Byrd, rebound defensive",45-50,player_event,124,Stacy Byrd defensive rebound,2,740.0,rebound,defensive,player,False
+6652695,2nd Half,119,11:23,Randolph,Norfolk St.,Norfolk St.,Ahmad Torrence,"Ahmad Torrence, rebound defensive",48-50,player_event,129,Ahmad Torrence defensive rebound,2,683.0,rebound,defensive,player,False
+6652695,2nd Half,121,11:19,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",48-50,player_event,132,Chase James defensive rebound,2,679.0,rebound,defensive,player,False
+6652695,2nd Half,140,08:58,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",48-60,player_event,152,Team defensive rebound,2,538.0,rebound,defensive,team,False
+6652695,2nd Half,152,08:17,Randolph,Norfolk St.,Randolph,Elijah Cox,"Elijah Cox, rebound defensive",51-60,player_event,165,Elijah Cox defensive rebound,2,497.0,rebound,defensive,player,False
+6652695,2nd Half,155,07:45,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",53-60,player_event,169,Chase James defensive rebound,2,465.0,rebound,defensive,player,False
+6652695,2nd Half,162,07:40,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",53-60,player_event,175,Team defensive rebound,2,460.0,rebound,defensive,team,False
+6652695,2nd Half,164,07:40,Randolph,Norfolk St.,Norfolk St.,Jamese Jordan,"Jamese Jordan, rebound defensive",53-60,player_event,177,Jamese Jordan defensive rebound,2,460.0,rebound,defensive,player,False
+6652695,2nd Half,166,07:18,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",53-60,player_event,180,Chase James defensive rebound,2,438.0,rebound,defensive,player,False
+6652695,2nd Half,168,07:10,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",53-60,player_event,183,Team defensive rebound,2,430.0,rebound,defensive,team,False
+6652695,2nd Half,182,06:49,Randolph,Norfolk St.,Norfolk St.,Team,"Team, rebound defensive",53-60,player_event,197,Team defensive rebound,2,409.0,rebound,defensive,team,False
+6652695,2nd Half,194,06:21,Randolph,Norfolk St.,Norfolk St.,Dramane Camara,"Dramane Camara, rebound defensive",55-64,player_event,207,Dramane Camara defensive rebound,2,381.0,rebound,defensive,player,False
+6652695,2nd Half,204,05:05,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",57-68,player_event,215,Team defensive rebound,2,305.0,rebound,defensive,team,False
+6652695,2nd Half,206,04:47,Randolph,Norfolk St.,Randolph,Team,"Team, rebound defensive",58-68,player_event,218,Team defensive rebound,2,287.0,rebound,defensive,team,False
+6652695,2nd Half,211,03:51,Randolph,Norfolk St.,Randolph,Elijah Cox,"Elijah Cox, rebound defensive",60-71,player_event,224,Elijah Cox defensive rebound,2,231.0,rebound,defensive,player,False
+6652695,2nd Half,227,02:52,Randolph,Norfolk St.,Randolph,Chase James,"Chase James, rebound defensive",63-75,player_event,241,Chase James defensive rebound,2,172.0,rebound,defensive,player,False
+6652695,2nd Half,238,01:38,Randolph,Norfolk St.,Randolph,Aveion Tucker,"Aveion Tucker, rebound defensive",67-78,player_event,252,Aveion Tucker defensive rebound,2,98.0,rebound,defensive,player,False
+6652695,2nd Half,242,01:24,Randolph,Norfolk St.,Norfolk St.,Chris Walker,"Chris Walker, rebound defensive",69-78,player_event,256,Chris Walker defensive rebound,2,84.0,rebound,defensive,player,False
+6652695,2nd Half,244,01:10,Randolph,Norfolk St.,Norfolk St.,Jordan Skyers,"Jordan Skyers, rebound defensive",69-78,player_event,259,Jordan Skyers defensive rebound,2,70.0,rebound,defensive,player,False
+6652695,2nd Half,246,01:05,Randolph,Norfolk St.,Randolph,Elijah Cox,"Elijah Cox, rebound defensive",69-78,player_event,262,Elijah Cox defensive rebound,2,65.0,rebound,defensive,player,False
+6652695,2nd Half,256,00:24,Randolph,Norfolk St.,Norfolk St.,Jordan Skyers,"Jordan Skyers, rebound defensive",71-78,player_event,272,Jordan Skyers defensive rebound,2,24.0,rebound,defensive,player,False

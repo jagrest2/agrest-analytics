@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653299,1st Half,8,18:58,N.C. Central,Longwood,Longwood,Jaylen Benard,"Jaylen Benard, turnover badpass",0-0,player_event,10,Jaylen Benard turnover (bad pass),1,1138.0,turnover,player,bad_pass
+6653299,1st Half,42,16:19,N.C. Central,Longwood,Longwood,Alphonzo Billups III,"Alphonzo Billups III, turnover badpass",4-6,player_event,46,Alphonzo Billups III turnover (bad pass),1,979.0,turnover,player,bad_pass
+6653299,1st Half,44,16:12,N.C. Central,Longwood,N.C. Central,Darius Kane,"Darius Kane, turnover lostball",4-6,player_event,48,Darius Kane turnover (lost ball),1,972.0,turnover,player,lost_ball
+6653299,1st Half,61,13:50,N.C. Central,Longwood,Longwood,Isaiah Kalala,"Isaiah Kalala, turnover traveling",7-10,player_event,69,Isaiah Kalala turnover (traveling),1,830.0,turnover,player,travel
+6653299,1st Half,73,13:34,N.C. Central,Longwood,N.C. Central,Isaiah Buckley,"Isaiah Buckley, turnover lostball",7-10,player_event,81,Isaiah Buckley turnover (lost ball),1,814.0,turnover,player,lost_ball
+6653299,1st Half,77,12:55,N.C. Central,Longwood,Longwood,Isaiah Kalala,"Isaiah Kalala, turnover offensive",9-12,player_event,85,Isaiah Kalala turnover (offensive foul),1,775.0,turnover,player,offensive
+6653299,1st Half,105,10:35,N.C. Central,Longwood,Longwood,TJ Robinson,"TJ Robinson, turnover badpass",12-15,player_event,113,TJ Robinson turnover (bad pass),1,635.0,turnover,player,bad_pass
+6653299,1st Half,120,09:48,N.C. Central,Longwood,N.C. Central,Isaiah Buckley,"Isaiah Buckley, turnover lostball",12-17,player_event,128,Isaiah Buckley turnover (lost ball),1,588.0,turnover,player,lost_ball
+6653299,1st Half,142,08:54,N.C. Central,Longwood,Longwood,Kany Musungay Tchanda,"Kany Musungay Tchanda, turnover lostball",14-19,player_event,150,Kany Musungay Tchanda turnover (lost ball),1,534.0,turnover,player,lost_ball
+6653299,1st Half,143,08:38,N.C. Central,Longwood,N.C. Central,Cristian Sanon,"Cristian Sanon, turnover badpass",14-19,player_event,151,Cristian Sanon turnover (bad pass),1,518.0,turnover,player,bad_pass
+6653299,1st Half,171,06:19,N.C. Central,Longwood,N.C. Central,Trey Brown,"Trey Brown, turnover out of bounds",19-27,player_event,182,Trey Brown turnover (out of bounds),1,379.0,turnover,player,other
+6653299,1st Half,177,05:42,N.C. Central,Longwood,N.C. Central,Darius Kane,"Darius Kane, turnover badpass",19-29,player_event,187,Darius Kane turnover (bad pass),1,342.0,turnover,player,bad_pass
+6653299,1st Half,239,01:10,N.C. Central,Longwood,N.C. Central,Cristian Sanon,"Cristian Sanon, turnover traveling",25-35,player_event,255,Cristian Sanon turnover (traveling),1,70.0,turnover,player,travel
+6653299,1st Half,242,01:03,N.C. Central,Longwood,Longwood,MJ Williams,"MJ Williams, turnover offensive",25-35,player_event,258,MJ Williams turnover (offensive foul),1,63.0,turnover,player,offensive
+6653299,1st Half,251,00:29,N.C. Central,Longwood,Longwood,Lazar Milosevic,"Lazar Milosevic, turnover badpass",25-35,player_event,266,Lazar Milosevic turnover (bad pass),1,29.0,turnover,player,bad_pass
+6653299,2nd Half,9,19:15,N.C. Central,Longwood,Longwood,Jaylen Benard,"Jaylen Benard, turnover badpass",29-35,player_event,9,Jaylen Benard turnover (bad pass),2,1155.0,turnover,player,bad_pass
+6653299,2nd Half,30,16:24,N.C. Central,Longwood,Longwood,MJ Williams,"MJ Williams, turnover lostball",38-40,player_event,32,MJ Williams turnover (lost ball),2,984.0,turnover,player,lost_ball
+6653299,2nd Half,41,15:50,N.C. Central,Longwood,Longwood,Isaiah Kalala,"Isaiah Kalala, turnover lostball",40-40,player_event,42,Isaiah Kalala turnover (lost ball),2,950.0,turnover,player,lost_ball
+6653299,2nd Half,108,09:46,N.C. Central,Longwood,N.C. Central,Jozohn Price,"Jozohn Price, turnover lostball",52-49,player_event,113,Jozohn Price turnover (lost ball),2,586.0,turnover,player,lost_ball
+6653299,2nd Half,129,07:49,N.C. Central,Longwood,N.C. Central,Tyler Mason,"Tyler Mason, turnover lostball",54-53,player_event,134,Tyler Mason turnover (lost ball),2,469.0,turnover,player,lost_ball
+6653299,2nd Half,138,07:35,N.C. Central,Longwood,Longwood,Jorke Aav,"Jorke Aav, turnover badpass",54-53,player_event,143,Jorke Aav turnover (bad pass),2,455.0,turnover,player,bad_pass
+6653299,2nd Half,150,05:13,N.C. Central,Longwood,N.C. Central,Ryan Archey,"Ryan Archey, turnover badpass",58-58,player_event,156,Ryan Archey turnover (bad pass),2,313.0,turnover,player,bad_pass
+6653299,2nd Half,185,01:52,N.C. Central,Longwood,Longwood,Jorke Aav,"Jorke Aav, turnover offensive",64-63,player_event,195,Jorke Aav turnover (offensive foul),2,112.0,turnover,player,offensive
+6653299,1 OT,54,00:02,N.C. Central,Longwood,Longwood,Jaylen Benard,"Jaylen Benard, turnover traveling",75-80,player_event,55,Jaylen Benard turnover (traveling),3,2.0,turnover,player,travel

@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654461,1st Half,10,19:13,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, turnover badpass",0-2,player_event,13,Kenneth Chime turnover (bad pass),1,1153.0,turnover,player,bad_pass
+6654461,1st Half,24,16:36,West Ga.,DePaul,DePaul,Magoon Gwath,"Magoon Gwath, turnover lostball",3-5,player_event,30,Magoon Gwath turnover (lost ball),1,996.0,turnover,player,lost_ball
+6654461,1st Half,55,14:37,West Ga.,DePaul,DePaul,Layden Blocker,"Layden Blocker, turnover offensive",7-7,player_event,61,Layden Blocker turnover (offensive foul),1,877.0,turnover,player,offensive
+6654461,1st Half,56,14:23,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, turnover lostball",7-7,player_event,62,Kenneth Chime turnover (lost ball),1,863.0,turnover,player,lost_ball
+6654461,1st Half,64,13:14,West Ga.,DePaul,DePaul,Kahmare Holmes,"Kahmare Holmes, turnover lostball",9-9,player_event,72,Kahmare Holmes turnover (lost ball),1,794.0,turnover,player,lost_ball
+6654461,1st Half,88,11:42,West Ga.,DePaul,DePaul,Kahmare Holmes,"Kahmare Holmes, turnover badpass",11-11,player_event,97,Kahmare Holmes turnover (bad pass),1,702.0,turnover,player,bad_pass
+6654461,1st Half,106,09:54,West Ga.,DePaul,DePaul,Blue Demons,"Blue Demons, turnover shot clock violation",13-11,player_event,119,Blue Demons turnover (shot clock violation),1,594.0,turnover,player,other
+6654461,1st Half,115,09:16,West Ga.,DePaul,DePaul,Fabian Flores,"Fabian Flores, turnover badpass",16-11,player_event,128,Fabian Flores turnover (bad pass),1,556.0,turnover,player,bad_pass
+6654461,1st Half,184,04:42,West Ga.,DePaul,DePaul,Noah Meeusen,"Noah Meeusen, turnover badpass",28-21,player_event,198,Noah Meeusen turnover (bad pass),1,282.0,turnover,player,bad_pass
+6654461,1st Half,186,04:37,West Ga.,DePaul,West Ga.,Amir Williams,"Amir Williams, turnover badpass",28-21,player_event,200,Amir Williams turnover (bad pass),1,277.0,turnover,player,bad_pass
+6654461,1st Half,193,04:13,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, turnover out of bounds",28-23,player_event,206,Chas Lewless turnover (out of bounds),1,253.0,turnover,player,other
+6654461,1st Half,204,02:44,West Ga.,DePaul,West Ga.,Marshal Destremau,"Marshal Destremau, turnover lostball",28-25,player_event,221,Marshal Destremau turnover (lost ball),1,164.0,turnover,player,lost_ball
+6654461,1st Half,217,02:03,West Ga.,DePaul,West Ga.,Xavier Shegog,"Xavier Shegog, turnover badpass",28-25,player_event,236,Xavier Shegog turnover (bad pass),1,123.0,turnover,player,bad_pass
+6654461,2nd Half,11,19:48,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, turnover traveling",31-29,player_event,11,Kenneth Chime turnover (traveling),2,1188.0,turnover,player,travel
+6654461,2nd Half,21,17:47,West Ga.,DePaul,DePaul,Kruz McClure,"Kruz McClure, turnover lostball",33-33,player_event,24,Kruz McClure turnover (lost ball),2,1067.0,turnover,player,lost_ball
+6654461,2nd Half,23,17:40,West Ga.,DePaul,West Ga.,Juaquin Dixon,"Juaquin Dixon, turnover lostball",33-33,player_event,26,Juaquin Dixon turnover (lost ball),2,1060.0,turnover,player,lost_ball
+6654461,2nd Half,53,16:36,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, turnover lostball",35-35,player_event,53,Chas Lewless turnover (lost ball),2,996.0,turnover,player,lost_ball
+6654461,2nd Half,126,11:18,West Ga.,DePaul,DePaul,Ade Popoola,"Ade Popoola, turnover lostball",38-51,player_event,127,Ade Popoola turnover (lost ball),2,678.0,turnover,player,lost_ball
+6654461,2nd Half,134,10:16,West Ga.,DePaul,DePaul,Fabian Flores,"Fabian Flores, turnover traveling",38-51,player_event,138,Fabian Flores turnover (traveling),2,616.0,turnover,player,travel
+6654461,2nd Half,149,09:20,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, turnover offensive",39-54,player_event,154,Kenneth Chime turnover (offensive foul),2,560.0,turnover,player,offensive
+6654461,2nd Half,166,07:10,West Ga.,DePaul,West Ga.,Juaquin Dixon,"Juaquin Dixon, turnover traveling",44-58,player_event,173,Juaquin Dixon turnover (traveling),2,430.0,turnover,player,travel
+6654461,2nd Half,212,04:22,West Ga.,DePaul,West Ga.,Marshal Destremau,"Marshal Destremau, turnover lostball",50-65,player_event,222,Marshal Destremau turnover (lost ball),2,262.0,turnover,player,lost_ball
+6654461,2nd Half,261,00:03,West Ga.,DePaul,DePaul,Kahmare Holmes,"Kahmare Holmes, turnover lostball",58-75,player_event,278,Kahmare Holmes turnover (lost ball),2,3.0,turnover,player,lost_ball

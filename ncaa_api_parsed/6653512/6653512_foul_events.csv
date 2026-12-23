@@ -1,0 +1,55 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653512,1st Half,32,16:04,Vermont,Iona,Iona,Aiden Disu,"Aiden Disu, foul personal",5-0,player_event,41,Aiden Disu personal foul (Will Davies draws the foul),1,964.0,foul_committed,personal
+6653512,1st Half,33,16:04,Vermont,Iona,Vermont,Will Davies,"Will Davies, foulon",5-0,player_event,41,Aiden Disu personal foul (Will Davies draws the foul),1,964.0,foul_drawn,
+6653512,1st Half,84,11:44,Vermont,Iona,Vermont,Daniil Glazkov,"Daniil Glazkov, foul personal",7-4,player_event,102,Daniil Glazkov personal foul (Kevon Vanderhorst draws the foul),1,704.0,foul_committed,personal
+6653512,1st Half,85,11:44,Vermont,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, foulon",7-4,player_event,102,Daniil Glazkov personal foul (Kevon Vanderhorst draws the foul),1,704.0,foul_drawn,
+6653512,1st Half,104,10:34,Vermont,Iona,Iona,Kosy Akametu,"Kosy Akametu, foul personal",7-6,player_event,123,Kosy Akametu personal foul (Darrel Yepdo draws the foul),1,634.0,foul_committed,personal
+6653512,1st Half,105,10:34,Vermont,Iona,Vermont,Darrel Yepdo,"Darrel Yepdo, foulon",7-6,player_event,123,Kosy Akametu personal foul (Darrel Yepdo draws the foul),1,634.0,foul_drawn,
+6653512,1st Half,138,06:53,Vermont,Iona,Iona,Alliou Fall,"Alliou Fall, foul personal",15-12,player_event,159,Alliou Fall personal foul (Khalil Badru draws the foul),1,413.0,foul_committed,personal
+6653512,1st Half,139,06:53,Vermont,Iona,Vermont,Khalil Badru,"Khalil Badru, foulon",15-12,player_event,159,Alliou Fall personal foul (Khalil Badru draws the foul),1,413.0,foul_drawn,
+6653512,1st Half,144,06:29,Vermont,Iona,Vermont,Khalil Badru,"Khalil Badru, foul personal",15-12,player_event,166,Khalil Badru personal foul (Alliou Fall draws the foul),1,389.0,foul_committed,personal
+6653512,1st Half,145,06:29,Vermont,Iona,Iona,Alliou Fall,"Alliou Fall, foulon",15-12,player_event,166,Khalil Badru personal foul (Alliou Fall draws the foul),1,389.0,foul_drawn,
+6653512,1st Half,156,05:35,Vermont,Iona,Vermont,Gus Yalden,"Gus Yalden, foul personal",15-12,player_event,180,Gus Yalden personal foul (Alliou Fall draws the foul),1,335.0,foul_committed,personal
+6653512,1st Half,157,05:35,Vermont,Iona,Iona,Alliou Fall,"Alliou Fall, foulon",15-12,player_event,180,Gus Yalden personal foul (Alliou Fall draws the foul),1,335.0,foul_drawn,
+6653512,1st Half,168,05:11,Vermont,Iona,Vermont,Momo Nkugwa,"Momo Nkugwa, foul shooting",17-14,player_event,191,Momo Nkugwa shooting foul (Kevon Vanderhorst draws the foul),1,311.0,foul_committed,shooting
+6653512,1st Half,169,05:11,Vermont,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, foulon",17-14,player_event,191,Momo Nkugwa shooting foul (Kevon Vanderhorst draws the foul),1,311.0,foul_drawn,
+6653512,1st Half,203,01:08,Vermont,Iona,Vermont,Daniil Glazkov,"Daniil Glazkov, foul shooting",26-19,player_event,228,Daniil Glazkov shooting foul (Aiden Disu draws the foul),1,68.0,foul_committed,shooting
+6653512,1st Half,204,01:08,Vermont,Iona,Iona,Aiden Disu,"Aiden Disu, foulon",26-19,player_event,228,Daniil Glazkov shooting foul (Aiden Disu draws the foul),1,68.0,foul_drawn,
+6653512,1st Half,223,00:06,Vermont,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, foul shooting",28-19,player_event,248,Sadiku Ibine Ayo shooting foul (Khalil Badru draws the foul),1,6.0,foul_committed,shooting
+6653512,1st Half,224,00:06,Vermont,Iona,Vermont,Khalil Badru,"Khalil Badru, foulon",28-19,player_event,248,Sadiku Ibine Ayo shooting foul (Khalil Badru draws the foul),1,6.0,foul_drawn,
+6653512,2nd Half,11,19:42,Vermont,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, foul personal",29-21,player_event,12,Keyshawn Mitchell personal foul (Gus Yalden draws the foul),2,1182.0,foul_committed,personal
+6653512,2nd Half,12,19:42,Vermont,Iona,Vermont,Gus Yalden,"Gus Yalden, foulon",29-21,player_event,12,Keyshawn Mitchell personal foul (Gus Yalden draws the foul),2,1182.0,foul_drawn,
+6653512,2nd Half,21,17:42,Vermont,Iona,Vermont,Gus Yalden,"Gus Yalden, foul shooting",29-24,player_event,22,Gus Yalden shooting foul (Keyshawn Mitchell draws the foul),2,1062.0,foul_committed,shooting
+6653512,2nd Half,22,17:42,Vermont,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, foulon",29-24,player_event,22,Gus Yalden shooting foul (Keyshawn Mitchell draws the foul),2,1062.0,foul_drawn,
+6653512,2nd Half,37,15:53,Vermont,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, foul personal",31-27,player_event,40,Sadiku Ibine Ayo personal foul (Will Davies draws the foul),2,953.0,foul_committed,personal
+6653512,2nd Half,38,15:53,Vermont,Iona,Vermont,Will Davies,"Will Davies, foulon",31-27,player_event,40,Sadiku Ibine Ayo personal foul (Will Davies draws the foul),2,953.0,foul_drawn,
+6653512,2nd Half,46,15:23,Vermont,Iona,Vermont,Will Davies,"Will Davies, foul shooting",31-27,player_event,49,Will Davies shooting foul (Kevon Vanderhorst draws the foul),2,923.0,foul_committed,shooting
+6653512,2nd Half,47,15:23,Vermont,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, foulon",31-27,player_event,49,Will Davies shooting foul (Kevon Vanderhorst draws the foul),2,923.0,foul_drawn,
+6653512,2nd Half,52,14:50,Vermont,Iona,Vermont,Gus Yalden,"Gus Yalden, foul shooting",34-28,player_event,54,Gus Yalden shooting foul (Kosy Akametu draws the foul),2,890.0,foul_committed,shooting
+6653512,2nd Half,53,14:50,Vermont,Iona,Iona,Kosy Akametu,"Kosy Akametu, foulon",34-28,player_event,54,Gus Yalden shooting foul (Kosy Akametu draws the foul),2,890.0,foul_drawn,
+6653512,2nd Half,60,14:48,Vermont,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, foul personal",34-28,player_event,61,Keyshawn Mitchell personal foul (Khalil Badru draws the foul),2,888.0,foul_committed,personal
+6653512,2nd Half,61,14:48,Vermont,Iona,Vermont,Khalil Badru,"Khalil Badru, foulon",34-28,player_event,61,Keyshawn Mitchell personal foul (Khalil Badru draws the foul),2,888.0,foul_drawn,
+6653512,2nd Half,64,14:42,Vermont,Iona,Iona,Aiden Disu,"Aiden Disu, foul personal",34-28,player_event,64,Aiden Disu personal foul (Daniil Glazkov draws the foul),2,882.0,foul_committed,personal
+6653512,2nd Half,65,14:42,Vermont,Iona,Vermont,Daniil Glazkov,"Daniil Glazkov, foulon",34-28,player_event,64,Aiden Disu personal foul (Daniil Glazkov draws the foul),2,882.0,foul_drawn,
+6653512,2nd Half,70,13:47,Vermont,Iona,Iona,Oliver Sassella,"Oliver Sassella, foul personal",34-28,player_event,70,Oliver Sassella personal foul (Will Davies draws the foul),2,827.0,foul_committed,personal
+6653512,2nd Half,71,13:47,Vermont,Iona,Vermont,Will Davies,"Will Davies, foulon",34-28,player_event,70,Oliver Sassella personal foul (Will Davies draws the foul),2,827.0,foul_drawn,
+6653512,2nd Half,78,13:33,Vermont,Iona,Iona,Oliver Sassella,"Oliver Sassella, foul personal",34-28,player_event,78,Oliver Sassella personal foul (John Broom draws the foul),2,813.0,foul_committed,personal
+6653512,2nd Half,79,13:33,Vermont,Iona,Vermont,John Broom,"John Broom, foulon",34-28,player_event,78,Oliver Sassella personal foul (John Broom draws the foul),2,813.0,foul_drawn,
+6653512,2nd Half,110,11:01,Vermont,Iona,Vermont,Momo Nkugwa,"Momo Nkugwa, foul personal",36-33,player_event,116,Momo Nkugwa personal foul (Sadiku Ibine Ayo draws the foul),2,661.0,foul_committed,personal
+6653512,2nd Half,111,11:01,Vermont,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, foulon",36-33,player_event,116,Momo Nkugwa personal foul (Sadiku Ibine Ayo draws the foul),2,661.0,foul_drawn,
+6653512,2nd Half,118,10:19,Vermont,Iona,Iona,Oliver Sassella,"Oliver Sassella, foul shooting",39-35,player_event,123,Oliver Sassella shooting foul (Momo Nkugwa draws the foul),2,619.0,foul_committed,shooting
+6653512,2nd Half,119,10:19,Vermont,Iona,Vermont,Momo Nkugwa,"Momo Nkugwa, foulon",39-35,player_event,123,Oliver Sassella shooting foul (Momo Nkugwa draws the foul),2,619.0,foul_drawn,
+6653512,2nd Half,131,09:27,Vermont,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, foul personal",40-38,player_event,136,Kevon Vanderhorst personal foul (Gus Yalden draws the foul),2,567.0,foul_committed,personal
+6653512,2nd Half,132,09:27,Vermont,Iona,Vermont,Gus Yalden,"Gus Yalden, foulon",40-38,player_event,136,Kevon Vanderhorst personal foul (Gus Yalden draws the foul),2,567.0,foul_drawn,
+6653512,2nd Half,141,08:42,Vermont,Iona,Vermont,Will Davies,"Will Davies, foul shooting",41-40,player_event,147,Will Davies shooting foul (Kevon Vanderhorst draws the foul),2,522.0,foul_committed,shooting
+6653512,2nd Half,142,08:42,Vermont,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, foulon",41-40,player_event,147,Will Davies shooting foul (Kevon Vanderhorst draws the foul),2,522.0,foul_drawn,
+6653512,2nd Half,145,08:22,Vermont,Iona,Iona,Oliver Sassella,"Oliver Sassella, foul personal",41-41,player_event,150,Oliver Sassella personal foul (John Broom draws the foul),2,502.0,foul_committed,personal
+6653512,2nd Half,146,08:22,Vermont,Iona,Vermont,John Broom,"John Broom, foulon",41-41,player_event,150,Oliver Sassella personal foul (John Broom draws the foul),2,502.0,foul_drawn,
+6653512,2nd Half,155,07:52,Vermont,Iona,Iona,Martin Kheil,"Martin Kheil, foul personal",43-43,player_event,159,Martin Kheil personal foul (Noah Barnett draws the foul),2,472.0,foul_committed,personal
+6653512,2nd Half,156,07:52,Vermont,Iona,Vermont,Noah Barnett,"Noah Barnett, foulon",43-43,player_event,159,Martin Kheil personal foul (Noah Barnett draws the foul),2,472.0,foul_drawn,
+6653512,2nd Half,158,07:34,Vermont,Iona,Vermont,Khalil Badru,"Khalil Badru, foul personal",45-43,player_event,161,Khalil Badru personal foul (Kosy Akametu draws the foul),2,454.0,foul_committed,personal
+6653512,2nd Half,159,07:34,Vermont,Iona,Iona,Kosy Akametu,"Kosy Akametu, foulon",45-43,player_event,161,Khalil Badru personal foul (Kosy Akametu draws the foul),2,454.0,foul_drawn,
+6653512,2nd Half,191,03:58,Vermont,Iona,Iona,Kosy Akametu,"Kosy Akametu, foul shooting",48-48,player_event,198,Kosy Akametu shooting foul (John Broom draws the foul),2,238.0,foul_committed,shooting
+6653512,2nd Half,192,03:58,Vermont,Iona,Vermont,John Broom,"John Broom, foulon",48-48,player_event,198,Kosy Akametu shooting foul (John Broom draws the foul),2,238.0,foul_drawn,
+6653512,2nd Half,213,02:00,Vermont,Iona,Vermont,Momo Nkugwa,"Momo Nkugwa, foul shooting",53-48,player_event,221,Momo Nkugwa shooting foul (Kevon Vanderhorst draws the foul),2,120.0,foul_committed,shooting
+6653512,2nd Half,214,02:00,Vermont,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, foulon",53-48,player_event,221,Momo Nkugwa shooting foul (Kevon Vanderhorst draws the foul),2,120.0,foul_drawn,

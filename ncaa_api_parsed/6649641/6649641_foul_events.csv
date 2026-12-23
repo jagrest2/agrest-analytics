@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649641,1st Half,17,17:46,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul shooting",6-4,player_event,20,Jerrell Colbert shooting foul (Antallah Sandlin-El draws the foul),1,1066.0,foul_committed,shooting
+6649641,1st Half,18,17:46,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, foulon",6-4,player_event,20,Jerrell Colbert shooting foul (Antallah Sandlin-El draws the foul),1,1066.0,foul_drawn,
+6649641,1st Half,46,15:16,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal",11-6,player_event,53,Jaylon Dean-Vines personal foul (Deuce Jones draws the foul),1,916.0,foul_committed,personal
+6649641,1st Half,47,15:16,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",11-6,player_event,53,Jaylon Dean-Vines personal foul (Deuce Jones draws the foul),1,916.0,foul_drawn,
+6649641,1st Half,53,14:51,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, foul shooting",11-6,player_event,59,Elijah Moore shooting foul (Salim London draws the foul),1,891.0,foul_committed,shooting
+6649641,1st Half,54,14:51,McNeese,UAB,UAB,Salim London,"Salim London, foulon",11-6,player_event,59,Elijah Moore shooting foul (Salim London draws the foul),1,891.0,foul_drawn,
+6649641,1st Half,61,14:31,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, foul personal",13-6,player_event,67,Corey Chest personal foul (Matt Mbole draws the foul),1,871.0,foul_committed,personal
+6649641,1st Half,62,14:31,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foulon",13-6,player_event,67,Corey Chest personal foul (Matt Mbole draws the foul),1,871.0,foul_drawn,
+6649641,1st Half,78,12:29,McNeese,UAB,UAB,Salim London,"Salim London, foul personal",15-8,player_event,86,Salim London personal foul (Christian Nitu draws the foul),1,749.0,foul_committed,personal
+6649641,1st Half,79,12:29,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",15-8,player_event,86,Salim London personal foul (Christian Nitu draws the foul),1,749.0,foul_drawn,
+6649641,1st Half,102,10:56,McNeese,UAB,UAB,Salim London,"Salim London, foul shooting",15-11,player_event,115,Salim London shooting foul (Larry Johnson draws the foul),1,656.0,foul_committed,shooting
+6649641,1st Half,103,10:56,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foulon",15-11,player_event,115,Salim London shooting foul (Larry Johnson draws the foul),1,656.0,foul_drawn,
+6649641,1st Half,115,10:45,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foul personal",15-13,player_event,127,Elijah Duval personal foul (Dellquan Warren draws the foul),1,645.0,foul_committed,personal
+6649641,1st Half,116,10:45,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",15-13,player_event,127,Elijah Duval personal foul (Dellquan Warren draws the foul),1,645.0,foul_drawn,
+6649641,1st Half,127,09:09,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul personal",15-18,player_event,141,Dellquan Warren personal foul (Antallah Sandlin-El draws the foul),1,549.0,foul_committed,personal
+6649641,1st Half,128,09:09,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, foulon",15-18,player_event,141,Dellquan Warren personal foul (Antallah Sandlin-El draws the foul),1,549.0,foul_drawn,
+6649641,1st Half,133,09:01,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul shooting",15-18,player_event,146,Dellquan Warren shooting foul (Justyn Fernandez draws the foul),1,541.0,foul_committed,shooting
+6649641,1st Half,134,09:01,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foulon",15-18,player_event,146,Dellquan Warren shooting foul (Justyn Fernandez draws the foul),1,541.0,foul_drawn,
+6649641,1st Half,143,08:53,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foul shooting",16-20,player_event,155,Elijah Duval shooting foul (Alier Maluk draws the foul),1,533.0,foul_committed,shooting
+6649641,1st Half,144,08:53,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foulon",16-20,player_event,155,Elijah Duval shooting foul (Alier Maluk draws the foul),1,533.0,foul_drawn,
+6649641,1st Half,166,07:21,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul shooting",16-25,player_event,177,Jaylon Dean-Vines shooting foul (Deuce Jones draws the foul),1,441.0,foul_committed,shooting
+6649641,1st Half,167,07:21,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",16-25,player_event,177,Jaylon Dean-Vines shooting foul (Deuce Jones draws the foul),1,441.0,foul_drawn,
+6649641,1st Half,177,05:42,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foul shooting",18-31,player_event,189,Matt Mbole shooting foul (Larry Johnson draws the foul),1,342.0,foul_committed,shooting
+6649641,1st Half,178,05:42,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foulon",18-31,player_event,189,Matt Mbole shooting foul (Larry Johnson draws the foul),1,342.0,foul_drawn,
+6649641,1st Half,194,04:12,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul shooting",23-34,player_event,207,Jeremy Elyzee shooting foul (Christian Nitu draws the foul),1,252.0,foul_committed,shooting
+6649641,1st Half,195,04:12,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",23-34,player_event,207,Jeremy Elyzee shooting foul (Christian Nitu draws the foul),1,252.0,foul_drawn,
+6649641,1st Half,211,03:24,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foul personal",23-36,player_event,225,Justyn Fernandez personal foul (Jaylon Dean-Vines draws the foul),1,204.0,foul_committed,personal
+6649641,1st Half,212,03:24,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foulon",23-36,player_event,225,Justyn Fernandez personal foul (Jaylon Dean-Vines draws the foul),1,204.0,foul_drawn,
+6649641,1st Half,220,02:54,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul shooting",23-40,player_event,233,Jaylon Dean-Vines shooting foul (Salim London draws the foul),1,174.0,foul_committed,shooting
+6649641,1st Half,221,02:54,McNeese,UAB,UAB,Salim London,"Salim London, foulon",23-40,player_event,233,Jaylon Dean-Vines shooting foul (Salim London draws the foul),1,174.0,foul_drawn,
+6649641,1st Half,245,00:55,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, foul shooting",33-42,player_event,259,Justyn Fernandez shooting foul (Dellquan Warren draws the foul),1,55.0,foul_committed,shooting
+6649641,1st Half,246,00:55,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",33-42,player_event,259,Justyn Fernandez shooting foul (Dellquan Warren draws the foul),1,55.0,foul_drawn,
+6649641,1st Half,253,00:49,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foul shooting",33-44,player_event,266,Christian Nitu shooting foul (Salim London draws the foul),1,49.0,foul_committed,shooting
+6649641,1st Half,254,00:49,McNeese,UAB,UAB,Salim London,"Salim London, foulon",33-44,player_event,266,Christian Nitu shooting foul (Salim London draws the foul),1,49.0,foul_drawn,
+6649641,2nd Half,15,18:54,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, foul shooting",37-46,player_event,15,Elijah Moore shooting foul (Deuce Jones draws the foul),2,1134.0,foul_committed,shooting
+6649641,2nd Half,16,18:54,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",37-46,player_event,15,Elijah Moore shooting foul (Deuce Jones draws the foul),2,1134.0,foul_drawn,
+6649641,2nd Half,19,18:24,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foul personal",39-48,player_event,18,Alier Maluk personal foul (Salim London draws the foul),2,1104.0,foul_committed,personal
+6649641,2nd Half,20,18:24,McNeese,UAB,UAB,Salim London,"Salim London, foulon",39-48,player_event,18,Alier Maluk personal foul (Salim London draws the foul),2,1104.0,foul_drawn,
+6649641,2nd Half,25,18:24,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foul personal",39-48,player_event,23,Jaylon Dean-Vines personal foul (Deuce Jones draws the foul),2,1104.0,foul_committed,personal
+6649641,2nd Half,26,18:24,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",39-48,player_event,23,Jaylon Dean-Vines personal foul (Deuce Jones draws the foul),2,1104.0,foul_drawn,
+6649641,2nd Half,48,16:35,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foul shooting",43-52,player_event,48,Larry Johnson shooting foul (Deuce Jones draws the foul),2,995.0,foul_committed,shooting
+6649641,2nd Half,49,16:35,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",43-52,player_event,48,Larry Johnson shooting foul (Deuce Jones draws the foul),2,995.0,foul_drawn,
+6649641,2nd Half,64,15:25,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul shooting",45-57,player_event,64,Dellquan Warren shooting foul (Matt Mbole draws the foul),2,925.0,foul_committed,shooting
+6649641,2nd Half,65,15:25,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, foulon",45-57,player_event,64,Dellquan Warren shooting foul (Matt Mbole draws the foul),2,925.0,foul_drawn,
+6649641,2nd Half,70,14:43,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, foul shooting",47-57,player_event,70,Larry Johnson shooting foul (Elijah Duval draws the foul),2,883.0,foul_committed,shooting
+6649641,2nd Half,71,14:43,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",47-57,player_event,70,Larry Johnson shooting foul (Elijah Duval draws the foul),2,883.0,foul_drawn,
+6649641,2nd Half,81,13:40,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, foul shooting",50-60,player_event,80,Corey Chest shooting foul (Deuce Jones draws the foul),2,820.0,foul_committed,shooting
+6649641,2nd Half,82,13:40,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foulon",50-60,player_event,80,Corey Chest shooting foul (Deuce Jones draws the foul),2,820.0,foul_drawn,
+6649641,2nd Half,93,12:26,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul personal",52-63,player_event,93,Jeremy Elyzee personal foul (Dellquan Warren draws the foul),2,746.0,foul_committed,personal
+6649641,2nd Half,94,12:26,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",52-63,player_event,93,Jeremy Elyzee personal foul (Dellquan Warren draws the foul),2,746.0,foul_drawn,
+6649641,2nd Half,104,11:41,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul personal",52-65,player_event,104,Jerrell Colbert personal foul (Elijah Duval draws the foul),2,701.0,foul_committed,personal
+6649641,2nd Half,105,11:41,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",52-65,player_event,104,Jerrell Colbert personal foul (Elijah Duval draws the foul),2,701.0,foul_drawn,
+6649641,2nd Half,114,10:39,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, foul personal",56-68,player_event,113,Aleks Alston personal foul (Alier Maluk draws the foul),2,639.0,foul_committed,personal
+6649641,2nd Half,115,10:39,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, foulon",56-68,player_event,113,Aleks Alston personal foul (Alier Maluk draws the foul),2,639.0,foul_drawn,
+6649641,2nd Half,118,10:38,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, foul shooting",56-68,player_event,116,Aleks Alston shooting foul (Jaylon Dean-Vines draws the foul),2,638.0,foul_committed,shooting
+6649641,2nd Half,119,10:38,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, foulon",56-68,player_event,116,Aleks Alston shooting foul (Jaylon Dean-Vines draws the foul),2,638.0,foul_drawn,
+6649641,2nd Half,129,09:45,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foul shooting",58-68,player_event,126,Jeremy Elyzee shooting foul (Christian Nitu draws the foul),2,585.0,foul_committed,shooting
+6649641,2nd Half,130,09:45,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, foulon",58-68,player_event,126,Jeremy Elyzee shooting foul (Christian Nitu draws the foul),2,585.0,foul_drawn,
+6649641,2nd Half,149,08:54,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foul shooting",58-74,player_event,146,Jerrell Colbert shooting foul (Jeremy Elyzee draws the foul),2,534.0,foul_committed,shooting
+6649641,2nd Half,150,08:54,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, foulon",58-74,player_event,146,Jerrell Colbert shooting foul (Jeremy Elyzee draws the foul),2,534.0,foul_drawn,
+6649641,2nd Half,159,07:28,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, foul shooting",62-80,player_event,155,T.J. Caldwell shooting foul (Jerrell Colbert draws the foul),2,448.0,foul_committed,shooting
+6649641,2nd Half,160,07:28,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, foulon",62-80,player_event,155,T.J. Caldwell shooting foul (Jerrell Colbert draws the foul),2,448.0,foul_drawn,
+6649641,2nd Half,183,05:56,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, foul personal",62-84,player_event,183,Deuce Jones personal foul (Dellquan Warren draws the foul),2,356.0,foul_committed,personal
+6649641,2nd Half,184,05:56,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foulon",62-84,player_event,183,Deuce Jones personal foul (Dellquan Warren draws the foul),2,356.0,foul_drawn,
+6649641,2nd Half,193,04:05,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, foul shooting",64-90,player_event,194,Dellquan Warren shooting foul (Korie Corbett draws the foul),2,245.0,foul_committed,shooting
+6649641,2nd Half,194,04:05,McNeese,UAB,UAB,Korie Corbett,"Korie Corbett, foulon",64-90,player_event,194,Dellquan Warren shooting foul (Korie Corbett draws the foul),2,245.0,foul_drawn,
+6649641,2nd Half,218,03:06,McNeese,UAB,McNeese,JJ Rembert,"JJ Rembert, foul shooting",65-93,player_event,219,JJ Rembert shooting foul (T.J. Caldwell draws the foul),2,186.0,foul_committed,shooting
+6649641,2nd Half,219,03:06,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, foulon",65-93,player_event,219,JJ Rembert shooting foul (T.J. Caldwell draws the foul),2,186.0,foul_drawn,
+6649641,2nd Half,229,02:13,McNeese,UAB,McNeese,Erik Villarreal,"Erik Villarreal, foul shooting",67-95,player_event,231,Erik Villarreal shooting foul (Elijah Duval draws the foul),2,133.0,foul_committed,shooting
+6649641,2nd Half,230,02:13,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, foulon",67-95,player_event,231,Erik Villarreal shooting foul (Elijah Duval draws the foul),2,133.0,foul_drawn,

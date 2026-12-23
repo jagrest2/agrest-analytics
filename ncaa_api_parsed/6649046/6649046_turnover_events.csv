@@ -1,0 +1,39 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649046,1st Half,2,19:46,Coppin St.,Virginia Tech,Coppin St.,Jamari Piercy,"Jamari Piercy, turnover lostball",0-0,player_event,2,Jamari Piercy turnover (lost ball),1,1186.0,turnover,player,lost_ball
+6649046,1st Half,13,18:04,Coppin St.,Virginia Tech,Coppin St.,Tafara Gapare,"Tafara Gapare, turnover lostball",2-3,player_event,14,Tafara Gapare turnover (lost ball),1,1084.0,turnover,player,lost_ball
+6649046,1st Half,17,17:28,Coppin St.,Virginia Tech,Coppin St.,Brendan Johnson,"Brendan Johnson, turnover lostball",2-6,player_event,18,Brendan Johnson turnover (lost ball),1,1048.0,turnover,player,lost_ball
+6649046,1st Half,20,16:56,Coppin St.,Virginia Tech,Coppin St.,Camaren Sparrow,"Camaren Sparrow, turnover badpass",2-8,player_event,21,Camaren Sparrow turnover (bad pass),1,1016.0,turnover,player,bad_pass
+6649046,1st Half,33,15:54,Coppin St.,Virginia Tech,Virginia Tech,Jaylen Curry,"Jaylen Curry, turnover lostball",2-8,player_event,36,Jaylen Curry turnover (lost ball),1,954.0,turnover,player,lost_ball
+6649046,1st Half,49,13:53,Coppin St.,Virginia Tech,Coppin St.,Brendan Johnson,"Brendan Johnson, turnover badpass",7-13,player_event,51,Brendan Johnson turnover (bad pass),1,833.0,turnover,player,bad_pass
+6649046,1st Half,63,12:45,Coppin St.,Virginia Tech,Coppin St.,Tafara Gapare,"Tafara Gapare, turnover badpass",9-15,player_event,65,Tafara Gapare turnover (bad pass),1,765.0,turnover,player,bad_pass
+6649046,1st Half,85,11:50,Coppin St.,Virginia Tech,Virginia Tech,Efrem Johnson,"Efrem Johnson, turnover badpass",10-19,player_event,88,Efrem Johnson turnover (bad pass),1,710.0,turnover,player,bad_pass
+6649046,1st Half,91,10:32,Coppin St.,Virginia Tech,Coppin St.,Sven Djopmo,"Sven Djopmo, turnover traveling",14-22,player_event,95,Sven Djopmo turnover (traveling),1,632.0,turnover,player,travel
+6649046,1st Half,94,10:21,Coppin St.,Virginia Tech,Virginia Tech,Efrem Johnson,"Efrem Johnson, turnover badpass",14-22,player_event,98,Efrem Johnson turnover (bad pass),1,621.0,turnover,player,bad_pass
+6649046,1st Half,119,08:47,Coppin St.,Virginia Tech,Coppin St.,Hussain Williams,"Hussain Williams, turnover badpass",14-26,player_event,123,Hussain Williams turnover (bad pass),1,527.0,turnover,player,bad_pass
+6649046,1st Half,122,08:13,Coppin St.,Virginia Tech,Coppin St.,Tafara Gapare,"Tafara Gapare, turnover badpass",14-26,player_event,127,Tafara Gapare turnover (bad pass),1,493.0,turnover,player,bad_pass
+6649046,1st Half,133,07:45,Coppin St.,Virginia Tech,Coppin St.,Jamari Piercy,"Jamari Piercy, turnover lostball",14-28,player_event,137,Jamari Piercy turnover (lost ball),1,465.0,turnover,player,lost_ball
+6649046,1st Half,141,07:23,Coppin St.,Virginia Tech,Virginia Tech,Ben Hammond,"Ben Hammond, turnover badpass",14-28,player_event,148,Ben Hammond turnover (bad pass),1,443.0,turnover,player,bad_pass
+6649046,1st Half,144,06:38,Coppin St.,Virginia Tech,Coppin St.,Jamari Piercy,"Jamari Piercy, turnover lostball",16-30,player_event,151,Jamari Piercy turnover (lost ball),1,398.0,turnover,player,lost_ball
+6649046,1st Half,167,05:32,Coppin St.,Virginia Tech,Coppin St.,Camaren Sparrow,"Camaren Sparrow, turnover traveling",17-35,player_event,172,Camaren Sparrow turnover (traveling),1,332.0,turnover,player,travel
+6649046,1st Half,178,04:37,Coppin St.,Virginia Tech,Coppin St.,Favour Aire,"Favour Aire, turnover badpass",17-35,player_event,184,Favour Aire turnover (bad pass),1,277.0,turnover,player,bad_pass
+6649046,1st Half,182,04:07,Coppin St.,Virginia Tech,Virginia Tech,Hokies,"Hokies, turnover shot clock violation",17-35,player_event,189,Hokies turnover (shot clock violation),1,247.0,turnover,player,other
+6649046,1st Half,196,03:16,Coppin St.,Virginia Tech,Virginia Tech,Miles Heide,"Miles Heide, turnover lostball",17-36,player_event,204,Miles Heide turnover (lost ball),1,196.0,turnover,player,lost_ball
+6649046,1st Half,213,02:18,Coppin St.,Virginia Tech,Virginia Tech,Jaylen Curry,"Jaylen Curry, turnover lostball",19-39,player_event,220,Jaylen Curry turnover (lost ball),1,138.0,turnover,player,lost_ball
+6649046,1st Half,222,01:22,Coppin St.,Virginia Tech,Coppin St.,Brendan Johnson,"Brendan Johnson, turnover lostball",21-42,player_event,230,Brendan Johnson turnover (lost ball),1,82.0,turnover,player,lost_ball
+6649046,1st Half,232,01:16,Coppin St.,Virginia Tech,Virginia Tech,Jaylen Curry,"Jaylen Curry, turnover badpass",23-42,player_event,238,Jaylen Curry turnover (bad pass),1,76.0,turnover,player,bad_pass
+6649046,2nd Half,23,18:57,Coppin St.,Virginia Tech,Coppin St.,Camaren Sparrow,"Camaren Sparrow, turnover out of bounds",27-48,player_event,25,Camaren Sparrow turnover (out of bounds),2,1137.0,turnover,player,other
+6649046,2nd Half,30,18:30,Coppin St.,Virginia Tech,Coppin St.,Favour Aire,"Favour Aire, turnover badpass",27-49,player_event,32,Favour Aire turnover (bad pass),2,1110.0,turnover,player,bad_pass
+6649046,2nd Half,33,17:58,Coppin St.,Virginia Tech,Coppin St.,Tafara Gapare,"Tafara Gapare, turnover badpass",27-51,player_event,35,Tafara Gapare turnover (bad pass),2,1078.0,turnover,player,bad_pass
+6649046,2nd Half,63,15:39,Coppin St.,Virginia Tech,Virginia Tech,Jaylen Curry,"Jaylen Curry, turnover badpass",32-54,player_event,65,Jaylen Curry turnover (bad pass),2,939.0,turnover,player,bad_pass
+6649046,2nd Half,67,15:10,Coppin St.,Virginia Tech,Virginia Tech,Jaylen Curry,"Jaylen Curry, turnover lostball",34-54,player_event,69,Jaylen Curry turnover (lost ball),2,910.0,turnover,player,lost_ball
+6649046,2nd Half,68,15:07,Coppin St.,Virginia Tech,Coppin St.,Sven Djopmo,"Sven Djopmo, turnover lostball",34-54,player_event,70,Sven Djopmo turnover (lost ball),2,907.0,turnover,player,lost_ball
+6649046,2nd Half,79,14:03,Coppin St.,Virginia Tech,Coppin St.,Josiah Brown,"Josiah Brown, turnover lostball",36-56,player_event,80,Josiah Brown turnover (lost ball),2,843.0,turnover,player,lost_ball
+6649046,2nd Half,119,11:01,Coppin St.,Virginia Tech,Coppin St.,Favour Aire,"Favour Aire, turnover offensive",38-65,player_event,120,Favour Aire turnover (offensive foul),2,661.0,turnover,player,offensive
+6649046,2nd Half,124,10:27,Coppin St.,Virginia Tech,Coppin St.,Hussain Williams,"Hussain Williams, turnover lostball",38-68,player_event,126,Hussain Williams turnover (lost ball),2,627.0,turnover,player,lost_ball
+6649046,2nd Half,126,10:23,Coppin St.,Virginia Tech,Virginia Tech,Kuol Atak,"Kuol Atak, turnover badpass",38-68,player_event,128,Kuol Atak turnover (bad pass),2,623.0,turnover,player,bad_pass
+6649046,2nd Half,140,09:42,Coppin St.,Virginia Tech,Coppin St.,Favour Aire,"Favour Aire, turnover lostball",40-68,player_event,141,Favour Aire turnover (lost ball),2,582.0,turnover,player,lost_ball
+6649046,2nd Half,142,09:42,Coppin St.,Virginia Tech,Virginia Tech,Jaylen Curry,"Jaylen Curry, turnover traveling",40-68,player_event,143,Jaylen Curry turnover (traveling),2,582.0,turnover,player,travel
+6649046,2nd Half,155,09:08,Coppin St.,Virginia Tech,Virginia Tech,Tyler Johnson,"Tyler Johnson, turnover badpass",40-68,player_event,156,Tyler Johnson turnover (bad pass),2,548.0,turnover,player,bad_pass
+6649046,2nd Half,178,07:35,Coppin St.,Virginia Tech,Coppin St.,Baasil Saunders,"Baasil Saunders, turnover traveling",44-68,player_event,179,Baasil Saunders turnover (traveling),2,455.0,turnover,player,travel
+6649046,2nd Half,197,05:31,Coppin St.,Virginia Tech,Virginia Tech,Ben Hammond,"Ben Hammond, turnover offensive",46-72,player_event,200,Ben Hammond turnover (offensive foul),2,331.0,turnover,player,offensive
+6649046,2nd Half,222,03:13,Coppin St.,Virginia Tech,Coppin St.,Josiah Brown,"Josiah Brown, turnover lostball",49-80,player_event,224,Josiah Brown turnover (lost ball),2,193.0,turnover,player,lost_ball

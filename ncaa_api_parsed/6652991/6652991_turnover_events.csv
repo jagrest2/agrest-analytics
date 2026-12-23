@@ -1,0 +1,36 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652991,1st Half,4,19:35,Central (IA),Drake,Central (IA),Kyle Cason,"Kyle Cason, turnover badpass",0-2,player_event,4,Kyle Cason turnover (bad pass),1,1175.0,turnover,player,bad_pass
+6652991,1st Half,10,18:50,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, turnover lostball",2-4,player_event,10,Jon Carroll turnover (lost ball),1,1130.0,turnover,player,lost_ball
+6652991,1st Half,14,18:16,Central (IA),Drake,Central (IA),Dutch,"Dutch, turnover shot clock violation",2-4,player_event,14,Dutch turnover (shot clock violation),1,1096.0,turnover,player,other
+6652991,1st Half,54,14:46,Central (IA),Drake,Central (IA),Braylon Thomsen,"Braylon Thomsen, turnover lostball",5-12,player_event,59,Braylon Thomsen turnover (lost ball),1,886.0,turnover,player,lost_ball
+6652991,1st Half,56,14:38,Central (IA),Drake,Drake,Eli Shetlar,"Eli Shetlar, turnover lostball",5-12,player_event,61,Eli Shetlar turnover (lost ball),1,878.0,turnover,player,lost_ball
+6652991,1st Half,87,12:24,Central (IA),Drake,Central (IA),Gilbert Flagel,"Gilbert Flagel, turnover lostball",5-15,player_event,94,Gilbert Flagel turnover (lost ball),1,744.0,turnover,player,lost_ball
+6652991,1st Half,89,12:21,Central (IA),Drake,Drake,Owen Larson,"Owen Larson, turnover badpass",5-15,player_event,96,Owen Larson turnover (bad pass),1,741.0,turnover,player,bad_pass
+6652991,1st Half,93,12:04,Central (IA),Drake,Drake,Dre Kindell,"Dre Kindell, turnover badpass",5-15,player_event,101,Dre Kindell turnover (bad pass),1,724.0,turnover,player,bad_pass
+6652991,1st Half,102,11:38,Central (IA),Drake,Central (IA),Carson Jones,"Carson Jones, turnover badpass",5-16,player_event,110,Carson Jones turnover (bad pass),1,698.0,turnover,player,bad_pass
+6652991,1st Half,136,09:04,Central (IA),Drake,Central (IA),Ryker Sanders,"Ryker Sanders, turnover badpass",7-25,player_event,145,Ryker Sanders turnover (bad pass),1,544.0,turnover,player,bad_pass
+6652991,1st Half,152,08:07,Central (IA),Drake,Central (IA),Kyle Cason,"Kyle Cason, turnover lostball",7-28,player_event,163,Kyle Cason turnover (lost ball),1,487.0,turnover,player,lost_ball
+6652991,1st Half,183,05:36,Central (IA),Drake,Central (IA),Owen Schipper,"Owen Schipper, turnover traveling",11-36,player_event,197,Owen Schipper turnover (traveling),1,336.0,turnover,player,travel
+6652991,1st Half,204,04:41,Central (IA),Drake,Central (IA),Braylon Thomsen,"Braylon Thomsen, turnover badpass",11-40,player_event,220,Braylon Thomsen turnover (bad pass),1,281.0,turnover,player,bad_pass
+6652991,1st Half,208,04:19,Central (IA),Drake,Central (IA),Owen Schipper,"Owen Schipper, turnover badpass",11-42,player_event,224,Owen Schipper turnover (bad pass),1,259.0,turnover,player,bad_pass
+6652991,1st Half,263,00:37,Central (IA),Drake,Drake,Dre Kindell,"Dre Kindell, turnover badpass",22-50,player_event,282,Dre Kindell turnover (bad pass),1,37.0,turnover,player,bad_pass
+6652991,2nd Half,30,18:06,Central (IA),Drake,Central (IA),Brad Curren,"Brad Curren, turnover traveling",25-57,player_event,30,Brad Curren turnover (traveling),2,1086.0,turnover,player,travel
+6652991,2nd Half,42,17:22,Central (IA),Drake,Central (IA),Kyle Cason,"Kyle Cason, turnover badpass",25-59,player_event,40,Kyle Cason turnover (bad pass),2,1042.0,turnover,player,bad_pass
+6652991,2nd Half,52,16:31,Central (IA),Drake,Central (IA),Anthony Gott,"Anthony Gott, turnover offensive",25-62,player_event,49,Anthony Gott turnover (offensive foul),2,991.0,turnover,player,offensive
+6652991,2nd Half,57,16:09,Central (IA),Drake,Central (IA),Carson Jones,"Carson Jones, turnover badpass",25-65,player_event,54,Carson Jones turnover (bad pass),2,969.0,turnover,player,bad_pass
+6652991,2nd Half,68,15:40,Central (IA),Drake,Drake,Dothan Ijadimbola,"Dothan Ijadimbola, turnover traveling",27-65,player_event,64,Dothan Ijadimbola turnover (traveling),2,940.0,turnover,player,travel
+6652991,2nd Half,74,15:13,Central (IA),Drake,Drake,Griffen Goodbary,"Griffen Goodbary, turnover lostball",30-65,player_event,70,Griffen Goodbary turnover (lost ball),2,913.0,turnover,player,lost_ball
+6652991,2nd Half,76,15:08,Central (IA),Drake,Central (IA),Carson Jones,"Carson Jones, turnover lostball",30-65,player_event,72,Carson Jones turnover (lost ball),2,908.0,turnover,player,lost_ball
+6652991,2nd Half,80,14:40,Central (IA),Drake,Central (IA),Sage Suntken,"Sage Suntken, turnover traveling",30-67,player_event,76,Sage Suntken turnover (traveling),2,880.0,turnover,player,travel
+6652991,2nd Half,103,13:29,Central (IA),Drake,Central (IA),Gilbert Flagel,"Gilbert Flagel, turnover lostball",30-70,player_event,102,Gilbert Flagel turnover (lost ball),2,809.0,turnover,player,lost_ball
+6652991,2nd Half,110,12:59,Central (IA),Drake,Central (IA),Ryker Sanders,"Ryker Sanders, turnover badpass",30-72,player_event,111,Ryker Sanders turnover (bad pass),2,779.0,turnover,player,bad_pass
+6652991,2nd Half,126,11:48,Central (IA),Drake,Drake,Jon Carroll,"Jon Carroll, turnover out of bounds",34-74,player_event,126,Jon Carroll turnover (out of bounds),2,708.0,turnover,player,other
+6652991,2nd Half,127,11:45,Central (IA),Drake,Central (IA),Carson Jones,"Carson Jones, turnover badpass",34-74,player_event,127,Carson Jones turnover (bad pass),2,705.0,turnover,player,bad_pass
+6652991,2nd Half,131,11:28,Central (IA),Drake,Central (IA),Gilbert Flagel,"Gilbert Flagel, turnover offensive",34-76,player_event,131,Gilbert Flagel turnover (offensive foul),2,688.0,turnover,player,offensive
+6652991,2nd Half,151,10:21,Central (IA),Drake,Central (IA),Sage Suntken,"Sage Suntken, turnover lostball",34-78,player_event,155,Sage Suntken turnover (lost ball),2,621.0,turnover,player,lost_ball
+6652991,2nd Half,169,09:06,Central (IA),Drake,Central (IA),James Wilson,"James Wilson, turnover badpass",34-82,player_event,172,James Wilson turnover (bad pass),2,546.0,turnover,player,bad_pass
+6652991,2nd Half,208,06:07,Central (IA),Drake,Drake,Griffen Goodbary,"Griffen Goodbary, turnover lostball",39-90,player_event,214,Griffen Goodbary turnover (lost ball),2,367.0,turnover,player,lost_ball
+6652991,2nd Half,228,03:55,Central (IA),Drake,Drake,Mason Matulis,"Mason Matulis, turnover lostball",39-93,player_event,236,Mason Matulis turnover (lost ball),2,235.0,turnover,player,lost_ball
+6652991,2nd Half,239,03:16,Central (IA),Drake,Central (IA),Sam Cooper,"Sam Cooper, turnover badpass",39-95,player_event,247,Sam Cooper turnover (bad pass),2,196.0,turnover,player,bad_pass
+6652991,2nd Half,267,01:15,Central (IA),Drake,Central (IA),Henry Stremlow,"Henry Stremlow, turnover lostball",46-100,player_event,271,Henry Stremlow turnover (lost ball),2,75.0,turnover,player,lost_ball
+6652991,2nd Half,275,00:30,Central (IA),Drake,Drake,Dothan Ijadimbola,"Dothan Ijadimbola, turnover badpass",48-101,player_event,278,Dothan Ijadimbola turnover (bad pass),2,30.0,turnover,player,bad_pass

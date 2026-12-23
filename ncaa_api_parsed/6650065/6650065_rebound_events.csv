@@ -1,0 +1,76 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650065,1st Half,3,19:37,Eastern Mich.,Xavier,Xavier,Jovan Milicevic,"Jovan Milicevic, rebound defensive",0-0,player_event,4,Jovan Milicevic defensive rebound,1,1177.0,rebound,defensive,player,False
+6650065,1st Half,5,19:34,Eastern Mich.,Xavier,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, rebound defensive",0-0,player_event,7,Jabri Fitzpatrick defensive rebound,1,1174.0,rebound,defensive,player,False
+6650065,1st Half,7,19:16,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, rebound defensive",0-0,player_event,10,Mohammad Habhab defensive rebound,1,1156.0,rebound,defensive,player,False
+6650065,1st Half,18,18:06,Eastern Mich.,Xavier,Eastern Mich.,Jaiden Martin,"Jaiden Martin, rebound defensive",5-0,player_event,21,Jaiden Martin defensive rebound,1,1086.0,rebound,defensive,player,False
+6650065,1st Half,24,17:08,Eastern Mich.,Xavier,Eastern Mich.,Team,"Team, rebound defensive",7-2,player_event,28,Team defensive rebound,1,1028.0,rebound,defensive,team,False
+6650065,1st Half,26,17:00,Eastern Mich.,Xavier,Eastern Mich.,Team,"Team, rebound defensive",7-2,player_event,31,Team defensive rebound,1,1020.0,rebound,defensive,team,False
+6650065,1st Half,30,16:54,Eastern Mich.,Xavier,Xavier,Filip Borovicanin,"Filip Borovicanin, rebound defensive",7-2,player_event,35,Filip Borovicanin defensive rebound,1,1014.0,rebound,defensive,player,False
+6650065,1st Half,34,16:24,Eastern Mich.,Xavier,Xavier,Tru Washington,"Tru Washington, rebound defensive",7-2,player_event,40,Tru Washington defensive rebound,1,984.0,rebound,defensive,player,False
+6650065,1st Half,51,15:52,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, rebound defensive",8-4,player_event,56,Mohammad Habhab defensive rebound,1,952.0,rebound,defensive,player,False
+6650065,1st Half,60,15:12,Eastern Mich.,Xavier,Xavier,Nikos Chitikoudis,"Nikos Chitikoudis, rebound defensive",10-7,player_event,65,Nikos Chitikoudis defensive rebound,1,912.0,rebound,defensive,player,False
+6650065,1st Half,62,15:06,Eastern Mich.,Xavier,Eastern Mich.,Braelon Green,"Braelon Green, rebound defensive",10-7,player_event,68,Braelon Green defensive rebound,1,906.0,rebound,defensive,player,False
+6650065,1st Half,74,14:04,Eastern Mich.,Xavier,Xavier,Team,"Team, rebound defensive",13-7,player_event,81,Team defensive rebound,1,844.0,rebound,defensive,team,False
+6650065,1st Half,100,13:16,Eastern Mich.,Xavier,Xavier,Team,"Team, rebound defensive",13-10,player_event,104,Team defensive rebound,1,796.0,rebound,defensive,team,False
+6650065,1st Half,104,13:01,Eastern Mich.,Xavier,Eastern Mich.,Jaiden Martin,"Jaiden Martin, rebound defensive",13-10,player_event,108,Jaiden Martin defensive rebound,1,781.0,rebound,defensive,player,False
+6650065,1st Half,108,12:26,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, rebound defensive",15-10,player_event,113,Mike Nwoko defensive rebound,1,746.0,rebound,defensive,player,False
+6650065,1st Half,112,12:26,Eastern Mich.,Xavier,Xavier,Team,"Team, rebound defensive",15-10,player_event,116,Team defensive rebound,1,746.0,rebound,defensive,team,False
+6650065,1st Half,121,11:39,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, rebound defensive",18-12,player_event,124,Emanuel Richards defensive rebound,1,699.0,rebound,defensive,player,False
+6650065,1st Half,131,10:47,Eastern Mich.,Xavier,Xavier,Nikos Chitikoudis,"Nikos Chitikoudis, rebound defensive",18-12,player_event,135,Nikos Chitikoudis defensive rebound,1,647.0,rebound,defensive,player,False
+6650065,1st Half,144,08:54,Eastern Mich.,Xavier,Eastern Mich.,Team,"Team, rebound defensive",18-17,player_event,149,Team defensive rebound,1,534.0,rebound,defensive,team,False
+6650065,1st Half,148,08:26,Eastern Mich.,Xavier,Xavier,Nikos Chitikoudis,"Nikos Chitikoudis, rebound defensive",18-17,player_event,154,Nikos Chitikoudis defensive rebound,1,506.0,rebound,defensive,player,False
+6650065,1st Half,150,08:16,Eastern Mich.,Xavier,Eastern Mich.,Braelon Green,"Braelon Green, rebound defensive",18-17,player_event,157,Braelon Green defensive rebound,1,496.0,rebound,defensive,player,False
+6650065,1st Half,156,07:41,Eastern Mich.,Xavier,Xavier,Nikos Chitikoudis,"Nikos Chitikoudis, rebound defensive",20-17,player_event,163,Nikos Chitikoudis defensive rebound,1,461.0,rebound,defensive,player,False
+6650065,1st Half,159,07:15,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, rebound defensive",20-19,player_event,167,Emanuel Richards defensive rebound,1,435.0,rebound,defensive,player,False
+6650065,1st Half,161,07:07,Eastern Mich.,Xavier,Xavier,Filip Borovicanin,"Filip Borovicanin, rebound defensive",20-19,player_event,170,Filip Borovicanin defensive rebound,1,427.0,rebound,defensive,player,False
+6650065,1st Half,168,06:40,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, rebound defensive",20-21,player_event,176,Emanuel Richards defensive rebound,1,400.0,rebound,defensive,player,False
+6650065,1st Half,172,06:09,Eastern Mich.,Xavier,Eastern Mich.,Kaden Johnson,"Kaden Johnson, rebound defensive",20-21,player_event,181,Kaden Johnson defensive rebound,1,369.0,rebound,defensive,player,False
+6650065,1st Half,181,05:48,Eastern Mich.,Xavier,Eastern Mich.,Kilian Brockhoff,"Kilian Brockhoff, rebound defensive",20-21,player_event,191,Kilian Brockhoff defensive rebound,1,348.0,rebound,defensive,player,False
+6650065,1st Half,183,05:19,Eastern Mich.,Xavier,Eastern Mich.,Team,"Team, rebound defensive",20-21,player_event,194,Team defensive rebound,1,319.0,rebound,defensive,team,False
+6650065,1st Half,186,04:47,Eastern Mich.,Xavier,Xavier,Jovan Milicevic,"Jovan Milicevic, rebound defensive",20-21,player_event,198,Jovan Milicevic defensive rebound,1,287.0,rebound,defensive,player,False
+6650065,1st Half,189,04:23,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, rebound defensive",20-23,player_event,202,Mike Nwoko defensive rebound,1,263.0,rebound,defensive,player,False
+6650065,1st Half,223,02:20,Eastern Mich.,Xavier,Xavier,Team,"Team, rebound defensive",20-28,player_event,233,Team defensive rebound,1,140.0,rebound,defensive,team,False
+6650065,1st Half,229,02:19,Eastern Mich.,Xavier,Xavier,Team,"Team, rebound defensive",20-28,player_event,239,Team defensive rebound,1,139.0,rebound,defensive,team,False
+6650065,1st Half,233,02:17,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, rebound defensive",20-29,player_event,242,Emanuel Richards defensive rebound,1,137.0,rebound,defensive,player,False
+6650065,1st Half,246,01:24,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, rebound defensive",20-32,player_event,255,Emanuel Richards defensive rebound,1,84.0,rebound,defensive,player,False
+6650065,1st Half,256,00:23,Eastern Mich.,Xavier,Xavier,Rolyns Aligbe,"Rolyns Aligbe, rebound defensive",25-34,player_event,266,Rolyns Aligbe defensive rebound,1,23.0,rebound,defensive,player,False
+6650065,1st Half,258,00:01,Eastern Mich.,Xavier,Xavier,Rolyns Aligbe,"Rolyns Aligbe, rebound defensive",25-34,player_event,269,Rolyns Aligbe defensive rebound,1,1.0,rebound,defensive,player,False
+6650065,1st Half,260,00:00,Eastern Mich.,Xavier,Eastern Mich.,Kaden Johnson,"Kaden Johnson, rebound defensive",25-34,player_event,272,Kaden Johnson defensive rebound,1,0.0,rebound,defensive,player,False
+6650065,2nd Half,14,19:38,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, rebound defensive",25-34,player_event,15,Emanuel Richards defensive rebound,2,1178.0,rebound,defensive,player,False
+6650065,2nd Half,18,19:20,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, rebound defensive",27-34,player_event,19,Emanuel Richards defensive rebound,2,1160.0,rebound,defensive,player,False
+6650065,2nd Half,26,17:54,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, rebound defensive",29-38,player_event,28,Mike Nwoko defensive rebound,2,1074.0,rebound,defensive,player,False
+6650065,2nd Half,30,17:48,Eastern Mich.,Xavier,Xavier,Team,"Team, rebound defensive",29-38,player_event,31,Team defensive rebound,2,1068.0,rebound,defensive,team,False
+6650065,2nd Half,36,17:12,Eastern Mich.,Xavier,Eastern Mich.,Emanuel Richards,"Emanuel Richards, rebound defensive",29-39,player_event,38,Emanuel Richards defensive rebound,2,1032.0,rebound,defensive,player,False
+6650065,2nd Half,38,17:11,Eastern Mich.,Xavier,Xavier,Tru Washington,"Tru Washington, rebound defensive",29-39,player_event,41,Tru Washington defensive rebound,2,1031.0,rebound,defensive,player,False
+6650065,2nd Half,40,16:54,Eastern Mich.,Xavier,Eastern Mich.,Gregory Lawson,"Gregory Lawson, rebound defensive",29-39,player_event,44,Gregory Lawson defensive rebound,2,1014.0,rebound,defensive,player,False
+6650065,2nd Half,50,16:18,Eastern Mich.,Xavier,Xavier,Filip Borovicanin,"Filip Borovicanin, rebound defensive",29-39,player_event,55,Filip Borovicanin defensive rebound,2,978.0,rebound,defensive,player,False
+6650065,2nd Half,52,16:05,Eastern Mich.,Xavier,Eastern Mich.,Gregory Lawson,"Gregory Lawson, rebound defensive",29-39,player_event,58,Gregory Lawson defensive rebound,2,965.0,rebound,defensive,player,False
+6650065,2nd Half,59,15:43,Eastern Mich.,Xavier,Eastern Mich.,Kaden Johnson,"Kaden Johnson, rebound defensive",31-39,player_event,65,Kaden Johnson defensive rebound,2,943.0,rebound,defensive,player,False
+6650065,2nd Half,61,15:14,Eastern Mich.,Xavier,Eastern Mich.,Kaden Johnson,"Kaden Johnson, rebound defensive",31-39,player_event,68,Kaden Johnson defensive rebound,2,914.0,rebound,defensive,player,False
+6650065,2nd Half,62,15:02,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, rebound defensive",31-39,player_event,69,Mohammad Habhab defensive rebound,2,902.0,rebound,defensive,player,False
+6650065,2nd Half,64,15:01,Eastern Mich.,Xavier,Xavier,Tru Washington,"Tru Washington, rebound defensive",31-39,player_event,72,Tru Washington defensive rebound,2,901.0,rebound,defensive,player,False
+6650065,2nd Half,73,14:15,Eastern Mich.,Xavier,Xavier,Nikos Chitikoudis,"Nikos Chitikoudis, rebound defensive",31-41,player_event,81,Nikos Chitikoudis defensive rebound,2,855.0,rebound,defensive,player,False
+6650065,2nd Half,85,13:54,Eastern Mich.,Xavier,Eastern Mich.,Team,"Team, rebound defensive",31-44,player_event,92,Team defensive rebound,2,834.0,rebound,defensive,team,False
+6650065,2nd Half,92,13:26,Eastern Mich.,Xavier,Xavier,Team,"Team, rebound defensive",32-44,player_event,98,Team defensive rebound,2,806.0,rebound,defensive,team,False
+6650065,2nd Half,94,13:14,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, rebound defensive",32-45,player_event,101,Mike Nwoko defensive rebound,2,794.0,rebound,defensive,player,False
+6650065,2nd Half,96,13:02,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, rebound defensive",32-45,player_event,104,Mohammad Habhab defensive rebound,2,782.0,rebound,defensive,player,False
+6650065,2nd Half,98,12:48,Eastern Mich.,Xavier,Eastern Mich.,Braelon Green,"Braelon Green, rebound defensive",32-45,player_event,107,Braelon Green defensive rebound,2,768.0,rebound,defensive,player,False
+6650065,2nd Half,107,12:23,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, rebound defensive",35-45,player_event,117,Mike Nwoko defensive rebound,2,743.0,rebound,defensive,player,False
+6650065,2nd Half,109,12:13,Eastern Mich.,Xavier,Xavier,Kalek House,"Kalek House, rebound defensive",35-45,player_event,120,Kalek House defensive rebound,2,733.0,rebound,defensive,player,False
+6650065,2nd Half,122,10:43,Eastern Mich.,Xavier,Xavier,Chance Westry,"Chance Westry, rebound defensive",38-51,player_event,134,Chance Westry defensive rebound,2,643.0,rebound,defensive,player,False
+6650065,2nd Half,124,10:35,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, rebound defensive",38-51,player_event,137,Mohammad Habhab defensive rebound,2,635.0,rebound,defensive,player,False
+6650065,2nd Half,126,10:26,Eastern Mich.,Xavier,Eastern Mich.,Kaden Johnson,"Kaden Johnson, rebound defensive",38-51,player_event,140,Kaden Johnson defensive rebound,2,626.0,rebound,defensive,player,False
+6650065,2nd Half,128,10:19,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, rebound defensive",38-51,player_event,143,Mohammad Habhab defensive rebound,2,619.0,rebound,defensive,player,False
+6650065,2nd Half,154,09:23,Eastern Mich.,Xavier,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, rebound defensive",40-53,player_event,169,Jabri Fitzpatrick defensive rebound,2,563.0,rebound,defensive,player,False
+6650065,2nd Half,160,08:50,Eastern Mich.,Xavier,Xavier,Tru Washington,"Tru Washington, rebound defensive",42-55,player_event,175,Tru Washington defensive rebound,2,530.0,rebound,defensive,player,False
+6650065,2nd Half,164,08:27,Eastern Mich.,Xavier,Eastern Mich.,Aviv Aronov,"Aviv Aronov, rebound defensive",42-55,player_event,180,Aviv Aronov defensive rebound,2,507.0,rebound,defensive,player,False
+6650065,2nd Half,168,08:24,Eastern Mich.,Xavier,Xavier,Filip Borovicanin,"Filip Borovicanin, rebound defensive",42-55,player_event,185,Filip Borovicanin defensive rebound,2,504.0,rebound,defensive,player,False
+6650065,2nd Half,182,07:37,Eastern Mich.,Xavier,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, rebound defensive",42-57,player_event,199,Mohammad Habhab defensive rebound,2,457.0,rebound,defensive,player,False
+6650065,2nd Half,194,06:52,Eastern Mich.,Xavier,Xavier,Tru Washington,"Tru Washington, rebound defensive",46-58,player_event,209,Tru Washington defensive rebound,2,412.0,rebound,defensive,player,False
+6650065,2nd Half,197,06:19,Eastern Mich.,Xavier,Xavier,Mike Nwoko,"Mike Nwoko, rebound defensive",46-60,player_event,213,Mike Nwoko defensive rebound,2,379.0,rebound,defensive,player,False
+6650065,2nd Half,200,05:41,Eastern Mich.,Xavier,Xavier,Tru Washington,"Tru Washington, rebound defensive",46-62,player_event,217,Tru Washington defensive rebound,2,341.0,rebound,defensive,player,False
+6650065,2nd Half,211,05:10,Eastern Mich.,Xavier,Xavier,Jovan Milicevic,"Jovan Milicevic, rebound defensive",46-62,player_event,229,Jovan Milicevic defensive rebound,2,310.0,rebound,defensive,player,False
+6650065,2nd Half,221,04:24,Eastern Mich.,Xavier,Xavier,Nikos Chitikoudis,"Nikos Chitikoudis, rebound defensive",46-64,player_event,239,Nikos Chitikoudis defensive rebound,2,264.0,rebound,defensive,player,False
+6650065,2nd Half,247,03:18,Eastern Mich.,Xavier,Eastern Mich.,Team,"Team, rebound defensive",48-70,player_event,264,Team defensive rebound,2,198.0,rebound,defensive,team,False
+6650065,2nd Half,257,02:44,Eastern Mich.,Xavier,Eastern Mich.,Team,"Team, rebound defensive",51-72,player_event,273,Team defensive rebound,2,164.0,rebound,defensive,team,False
+6650065,2nd Half,259,02:35,Eastern Mich.,Xavier,Xavier,Rolyns Aligbe,"Rolyns Aligbe, rebound defensive",51-72,player_event,276,Rolyns Aligbe defensive rebound,2,155.0,rebound,defensive,player,False

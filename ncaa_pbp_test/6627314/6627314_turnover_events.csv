@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6627314,1st Half,15,18:03:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, turnover lostball",5-4,player_event,1,1083.0,turnover,player,lost_ball
+6627314,1st Half,43,16:01:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, turnover offensive",11-8,player_event,1,961.0,turnover,player,offensive
+6627314,1st Half,75,14:12:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, turnover badpass",12-13,player_event,1,852.0,turnover,player,bad_pass
+6627314,1st Half,119,11:16:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, turnover badpass",17-18,player_event,1,676.0,turnover,player,bad_pass
+6627314,1st Half,134,10:28:00,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, turnover badpass",17-21,player_event,1,628.0,turnover,player,bad_pass
+6627314,1st Half,164,07:46:00,Miami (FL),Florida,Florida,Arturas Butajevas,"Arturas Butajevas, turnover offensive",23-30,player_event,1,466.0,turnover,player,offensive
+6627314,1st Half,191,06:20:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, turnover lostball",25-33,player_event,1,380.0,turnover,player,lost_ball
+6627314,1st Half,229,03:29:00,Miami (FL),Florida,Florida,Urban Klavzar,"Urban Klavzar, turnover travel",30-41,player_event,1,209.0,turnover,player,travel
+6627314,1st Half,256,02:05:00,Miami (FL),Florida,Miami (FL),Brent Bland,"Brent Bland, turnover outofbounds",32-42,player_event,1,125.0,turnover,player,other
+6627314,2nd Half,10,19:32:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, turnover lostball",36-46,player_event,2,1172.0,turnover,player,lost_ball
+6627314,2nd Half,35,16:50:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, turnover lostball",46-51,player_event,2,1010.0,turnover,player,lost_ball
+6627314,2nd Half,42,16:46:00,Miami (FL),Florida,Florida,Team,"Team, turnover other team;",46-53,player_event,2,1006.0,turnover,team,other
+6627314,2nd Half,46,16:28:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, turnover lostball",46-53,player_event,2,988.0,turnover,player,lost_ball
+6627314,2nd Half,77,13:40:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, turnover offensive",51-56,player_event,2,820.0,turnover,player,offensive
+6627314,2nd Half,93,13:02:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, turnover lostball",51-59,player_event,2,782.0,turnover,player,lost_ball
+6627314,2nd Half,105,12:23:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, turnover outofbounds",53-60,player_event,2,743.0,turnover,player,other
+6627314,2nd Half,106,12:14:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, turnover lostball",53-60,player_event,2,734.0,turnover,player,lost_ball
+6627314,2nd Half,194,07:47:00,Miami (FL),Florida,Florida,Denzel Aberdeen,"Denzel Aberdeen, turnover badpass",58-66,player_event,2,467.0,turnover,player,bad_pass
+6627314,2nd Half,211,06:46:00,Miami (FL),Florida,Florida,Denzel Aberdeen,"Denzel Aberdeen, turnover badpass",60-68,player_event,2,406.0,turnover,player,bad_pass
+6627314,2nd Half,230,05:39:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, turnover offensive",60-69,player_event,2,339.0,turnover,player,offensive
+6627314,2nd Half,245,04:43:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, turnover lostball",61-69,player_event,2,283.0,turnover,player,lost_ball
+6627314,2nd Half,273,03:28:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, turnover badpass",62-71,player_event,2,208.0,turnover,player,bad_pass
+6627314,2nd Half,283,02:26:00,Miami (FL),Florida,Florida,Team,"Team, turnover shotclock team;",63-71,player_event,2,146.0,turnover,team,other

@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650118,1st Half,3,19:17,Longwood,Saint Joseph's,Saint Joseph's,Austin Williford,"Austin Williford, turnover badpass",3-0,player_event,3,Austin Williford turnover (bad pass),1,1157.0,turnover,player,bad_pass
+6650118,1st Half,10,18:17,Longwood,Saint Joseph's,Longwood,Alphonzo Billups III,"Alphonzo Billups III, turnover lostball",6-4,player_event,11,Alphonzo Billups III turnover (lost ball),1,1097.0,turnover,player,lost_ball
+6650118,1st Half,14,18:07,Longwood,Saint Joseph's,Saint Joseph's,Davis Kemper,"Davis Kemper, turnover lostball",6-4,player_event,14,Davis Kemper turnover (lost ball),1,1087.0,turnover,player,lost_ball
+6650118,1st Half,29,16:33,Longwood,Saint Joseph's,Saint Joseph's,Sean Logan,"Sean Logan, turnover badpass",8-7,player_event,31,Sean Logan turnover (bad pass),1,993.0,turnover,player,bad_pass
+6650118,1st Half,38,16:14,Longwood,Saint Joseph's,Longwood,Elijah Kelly,"Elijah Kelly, turnover lostball",8-7,player_event,40,Elijah Kelly turnover (lost ball),1,974.0,turnover,player,lost_ball
+6650118,1st Half,52,14:42,Longwood,Saint Joseph's,Longwood,TJ Robinson,"TJ Robinson, turnover traveling",10-9,player_event,58,TJ Robinson turnover (traveling),1,882.0,turnover,player,travel
+6650118,1st Half,64,14:25,Longwood,Saint Joseph's,Saint Joseph's,Sean Logan,"Sean Logan, turnover offensive",10-9,player_event,69,Sean Logan turnover (offensive foul),1,865.0,turnover,player,offensive
+6650118,1st Half,105,12:28,Longwood,Saint Joseph's,Longwood,Jorke Aav,"Jorke Aav, turnover badpass",12-15,player_event,114,Jorke Aav turnover (bad pass),1,748.0,turnover,player,bad_pass
+6650118,1st Half,150,09:28,Longwood,Saint Joseph's,Longwood,Isaiah Kalala,"Isaiah Kalala, turnover lostball",15-18,player_event,163,Isaiah Kalala turnover (lost ball),1,568.0,turnover,player,lost_ball
+6650118,1st Half,195,07:38,Longwood,Saint Joseph's,Saint Joseph's,Sean Logan,"Sean Logan, turnover badpass",22-25,player_event,209,Sean Logan turnover (bad pass),1,458.0,turnover,player,bad_pass
+6650118,1st Half,219,06:17,Longwood,Saint Joseph's,Longwood,Domas Kauzonas,"Domas Kauzonas, turnover badpass",24-27,player_event,236,Domas Kauzonas turnover (bad pass),1,377.0,turnover,player,bad_pass
+6650118,1st Half,243,04:26,Longwood,Saint Joseph's,Longwood,MJ Williams,"MJ Williams, turnover badpass",25-31,player_event,262,MJ Williams turnover (bad pass),1,266.0,turnover,player,bad_pass
+6650118,2nd Half,11,19:50,Longwood,Saint Joseph's,Longwood,Kany Musungay Tchanda,"Kany Musungay Tchanda, turnover badpass",28-40,player_event,11,Kany Musungay Tchanda turnover (bad pass),2,1190.0,turnover,player,bad_pass
+6650118,2nd Half,22,18:33,Longwood,Saint Joseph's,Saint Joseph's,Sean Logan,"Sean Logan, turnover badpass",28-43,player_event,25,Sean Logan turnover (bad pass),2,1113.0,turnover,player,bad_pass
+6650118,2nd Half,26,17:36,Longwood,Saint Joseph's,Longwood,Alphonzo Billups III,"Alphonzo Billups III, turnover lostball",30-43,player_event,30,Alphonzo Billups III turnover (lost ball),2,1056.0,turnover,player,lost_ball
+6650118,2nd Half,38,17:08,Longwood,Saint Joseph's,Saint Joseph's,BJ Ranson,"BJ Ranson, turnover lostball",30-44,player_event,42,BJ Ranson turnover (lost ball),2,1028.0,turnover,player,lost_ball
+6650118,2nd Half,81,14:56,Longwood,Saint Joseph's,Longwood,TJ Robinson,"TJ Robinson, turnover badpass",35-49,player_event,86,TJ Robinson turnover (bad pass),2,896.0,turnover,player,bad_pass
+6650118,2nd Half,133,11:05,Longwood,Saint Joseph's,Saint Joseph's,Khaafiq Myers,"Khaafiq Myers, turnover lostball",45-54,player_event,143,Khaafiq Myers turnover (lost ball),2,665.0,turnover,player,lost_ball
+6650118,2nd Half,135,10:58,Longwood,Saint Joseph's,Longwood,Elijah Kelly,"Elijah Kelly, turnover lostball",45-54,player_event,145,Elijah Kelly turnover (lost ball),2,658.0,turnover,player,lost_ball
+6650118,2nd Half,257,00:47,Longwood,Saint Joseph's,Saint Joseph's,Jaiden Glover-Toscano,"Jaiden Glover-Toscano, turnover badpass",72-78,player_event,267,Jaiden Glover-Toscano turnover (bad pass),2,47.0,turnover,player,bad_pass
+6650118,2nd Half,263,00:44,Longwood,Saint Joseph's,Longwood,Jaylen Benard,"Jaylen Benard, turnover lostball",72-78,player_event,273,Jaylen Benard turnover (lost ball),2,44.0,turnover,player,lost_ball

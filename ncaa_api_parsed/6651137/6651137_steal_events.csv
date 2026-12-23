@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6651137,1st Half,7,18:56,VMI,SMU,VMI,AJ Clark,"AJ Clark, steal",0-2,player_event,8,Rowan Brumbaugh turnover (bad pass) (AJ Clark steals),1,1136.0,steal
+6651137,1st Half,13,18:04,VMI,SMU,VMI,AJ Clark,"AJ Clark, steal",2-2,player_event,15,Rowan Brumbaugh turnover (lost ball) (AJ Clark steals),1,1084.0,steal
+6651137,1st Half,26,16:53,VMI,SMU,SMU,David Terrell Jr.,"David Terrell Jr., steal",4-7,player_event,28,Alexander Daushvili turnover (bad pass) (David Terrell Jr. steals),1,1013.0,steal
+6651137,1st Half,93,12:00,VMI,SMU,VMI,Cal Liston,"Cal Liston, steal",10-18,player_event,100,Billy White III turnover (bad pass) (Cal Liston steals),1,720.0,steal
+6651137,1st Half,119,10:16,VMI,SMU,VMI,AJ Clark,"AJ Clark, steal",15-23,player_event,125,Cameron Lomax turnover (lost ball) (AJ Clark steals),1,616.0,steal
+6651137,1st Half,136,09:08,VMI,SMU,VMI,Trap Johnson,"Trap Johnson, steal",15-23,player_event,146,David Terrell Jr. turnover (bad pass) (Trap Johnson steals),1,548.0,steal
+6651137,1st Half,140,08:46,VMI,SMU,VMI,Rokas Zilys,"Rokas Zilys, steal",17-23,player_event,150,Jaden Toombs turnover (bad pass) (Rokas Zilys steals),1,526.0,steal
+6651137,1st Half,144,08:22,VMI,SMU,VMI,AJ Clark,"AJ Clark, steal",17-23,player_event,155,David Terrell Jr. turnover (lost ball) (AJ Clark steals),1,502.0,steal
+6651137,1st Half,167,07:09,VMI,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, steal",19-26,player_event,179,Joao Panzo turnover (lost ball) (Oziyah Sellers steals),1,429.0,steal
+6651137,1st Half,210,04:19,VMI,SMU,VMI,TJ Johnson,"TJ Johnson, steal",19-33,player_event,224,Jermaine O'Neal Jr. turnover (bad pass) (TJ Johnson steals),1,259.0,steal
+6651137,1st Half,266,00:41,VMI,SMU,SMU,Jaden Toombs,"Jaden Toombs, steal",28-47,player_event,281,Rickey Bradley turnover (lost ball) (Jaden Toombs steals),1,41.0,steal
+6651137,1st Half,270,00:33,VMI,SMU,SMU,Billy White III,"Billy White III, steal",28-47,player_event,286,Paulius Narvilas turnover (lost ball) (Billy White III steals),1,33.0,steal
+6651137,2nd Half,32,17:30,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, steal",32-51,player_event,33,Rowan Brumbaugh turnover (lost ball) (Rickey Bradley steals),2,1050.0,steal
+6651137,2nd Half,46,16:39,VMI,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, steal",34-53,player_event,45,Rickey Bradley turnover (lost ball) (Rowan Brumbaugh steals),2,999.0,steal
+6651137,2nd Half,52,16:24,VMI,SMU,SMU,Billy White III,"Billy White III, steal",34-55,player_event,51,Trap Johnson turnover (bad pass) (Billy White III steals),2,984.0,steal
+6651137,2nd Half,62,15:47,VMI,SMU,VMI,Alexander Daushvili,"Alexander Daushvili, steal",34-58,player_event,61,Billy White III turnover (bad pass) (Alexander Daushvili steals),2,947.0,steal
+6651137,2nd Half,66,15:28,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, steal",36-58,player_event,65,Billy White III turnover (bad pass) (Rickey Bradley steals),2,928.0,steal
+6651137,2nd Half,100,12:21,VMI,SMU,SMU,David Terrell Jr.,"David Terrell Jr., steal",42-64,player_event,101,Joao Panzo turnover (lost ball) (David Terrell Jr. steals),2,741.0,steal
+6651137,2nd Half,128,11:26,VMI,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., steal",44-64,player_event,130,Cal Liston turnover (lost ball) (Jermaine O'Neal Jr. steals),2,686.0,steal
+6651137,2nd Half,135,10:49,VMI,SMU,VMI,Paulius Narvilas,"Paulius Narvilas, steal",46-64,player_event,137,Oziyah Sellers turnover (bad pass) (Paulius Narvilas steals),2,649.0,steal
+6651137,2nd Half,137,10:39,VMI,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., steal",46-64,player_event,139,Rickey Bradley turnover (bad pass) (Jermaine O'Neal Jr. steals),2,639.0,steal
+6651137,2nd Half,172,08:12,VMI,SMU,SMU,Jaden Toombs,"Jaden Toombs, steal",53-72,player_event,176,Alexander Daushvili turnover (bad pass) (Jaden Toombs steals),2,492.0,steal
+6651137,2nd Half,183,07:31,VMI,SMU,SMU,Cameron Lomax,"Cameron Lomax, steal",53-72,player_event,187,TJ Johnson turnover (lost ball) (Cameron Lomax steals),2,451.0,steal
+6651137,2nd Half,190,06:58,VMI,SMU,VMI,Trap Johnson,"Trap Johnson, steal",53-75,player_event,194,Cameron Lomax turnover (lost ball) (Trap Johnson steals),2,418.0,steal
+6651137,2nd Half,217,05:10,VMI,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., steal",55-79,player_event,224,Rickey Bradley turnover (bad pass) (Jermaine O'Neal Jr. steals),2,310.0,steal

@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654196,1st Half,11,18:40,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",0-3,player_event,11,Team defensive rebound,1,1120.0,rebound,defensive,team,False
+6654196,1st Half,16,17:54,Radford,San Francisco,Radford,Frederik Erichsen,"Frederik Erichsen, rebound defensive",0-5,player_event,17,Frederik Erichsen defensive rebound,1,1074.0,rebound,defensive,player,False
+6654196,1st Half,21,17:00,Radford,San Francisco,San Francisco,Yoav Vitlem,"Yoav Vitlem, rebound defensive",2-8,player_event,23,Yoav Vitlem defensive rebound,1,1020.0,rebound,defensive,player,False
+6654196,1st Half,42,15:57,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",4-11,player_event,41,Team defensive rebound,1,957.0,rebound,defensive,team,False
+6654196,1st Half,46,15:08,Radford,San Francisco,Radford,Zion Walker,"Zion Walker, rebound defensive",7-12,player_event,46,Zion Walker defensive rebound,1,908.0,rebound,defensive,player,False
+6654196,1st Half,50,14:20,Radford,San Francisco,San Francisco,Dylan Bordon,"Dylan Bordon, rebound defensive",10-12,player_event,51,Dylan Bordon defensive rebound,1,860.0,rebound,defensive,player,False
+6654196,1st Half,54,13:52,Radford,San Francisco,Radford,Team,"Team, rebound defensive",12-14,player_event,56,Team defensive rebound,1,832.0,rebound,defensive,team,False
+6654196,1st Half,64,13:28,Radford,San Francisco,San Francisco,Dylan Bordon,"Dylan Bordon, rebound defensive",12-14,player_event,66,Dylan Bordon defensive rebound,1,808.0,rebound,defensive,player,False
+6654196,1st Half,66,13:18,Radford,San Francisco,San Francisco,Jaylen Hunter-Coleman,"Jaylen Hunter-Coleman, rebound defensive",12-14,player_event,69,Jaylen Hunter-Coleman defensive rebound,1,798.0,rebound,defensive,player,False
+6654196,1st Half,76,12:45,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",12-16,player_event,78,Team defensive rebound,1,765.0,rebound,defensive,team,False
+6654196,1st Half,82,12:44,Radford,San Francisco,San Francisco,Ben Oosterbaan,"Ben Oosterbaan, rebound defensive",12-16,player_event,84,Ben Oosterbaan defensive rebound,1,764.0,rebound,defensive,player,False
+6654196,1st Half,84,12:38,Radford,San Francisco,Radford,Parby Kabamba,"Parby Kabamba, rebound defensive",12-16,player_event,87,Parby Kabamba defensive rebound,1,758.0,rebound,defensive,player,False
+6654196,1st Half,91,12:04,Radford,San Francisco,Radford,Parby Kabamba,"Parby Kabamba, rebound defensive",12-16,player_event,94,Parby Kabamba defensive rebound,1,724.0,rebound,defensive,player,False
+6654196,1st Half,105,11:16,Radford,San Francisco,San Francisco,Yoav Vitlem,"Yoav Vitlem, rebound defensive",14-20,player_event,108,Yoav Vitlem defensive rebound,1,676.0,rebound,defensive,player,False
+6654196,1st Half,122,09:46,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",14-25,player_event,125,Ismaila Diagne defensive rebound,1,586.0,rebound,defensive,player,False
+6654196,1st Half,132,09:21,Radford,San Francisco,Radford,Tristan Gross,"Tristan Gross, rebound defensive",14-25,player_event,135,Tristan Gross defensive rebound,1,561.0,rebound,defensive,player,False
+6654196,1st Half,144,08:31,Radford,San Francisco,San Francisco,Ben Oosterbaan,"Ben Oosterbaan, rebound defensive",20-27,player_event,146,Ben Oosterbaan defensive rebound,1,511.0,rebound,defensive,player,False
+6654196,1st Half,152,07:51,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, rebound defensive",20-27,player_event,155,Ja'Corey Robinson defensive rebound,1,471.0,rebound,defensive,player,False
+6654196,1st Half,154,07:23,Radford,San Francisco,San Francisco,Dylan Bordon,"Dylan Bordon, rebound defensive",20-27,player_event,158,Dylan Bordon defensive rebound,1,443.0,rebound,defensive,player,False
+6654196,1st Half,166,07:05,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",21-29,player_event,169,Ismaila Diagne defensive rebound,1,425.0,rebound,defensive,player,False
+6654196,1st Half,174,06:09,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",21-31,player_event,177,Team defensive rebound,1,369.0,rebound,defensive,team,False
+6654196,1st Half,178,06:09,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",21-31,player_event,180,Team defensive rebound,1,369.0,rebound,defensive,team,False
+6654196,1st Half,182,06:07,Radford,San Francisco,Radford,Frederik Erichsen,"Frederik Erichsen, rebound defensive",21-31,player_event,184,Frederik Erichsen defensive rebound,1,367.0,rebound,defensive,player,False
+6654196,1st Half,187,05:28,Radford,San Francisco,Radford,Team,"Team, rebound defensive",21-31,player_event,190,Team defensive rebound,1,328.0,rebound,defensive,team,False
+6654196,1st Half,193,05:06,Radford,San Francisco,San Francisco,Gustav Knudsen,"Gustav Knudsen, rebound defensive",23-31,player_event,196,Gustav Knudsen defensive rebound,1,306.0,rebound,defensive,player,False
+6654196,1st Half,197,05:02,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",23-31,player_event,199,Team defensive rebound,1,302.0,rebound,defensive,team,False
+6654196,1st Half,205,04:48,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",23-32,player_event,208,Ismaila Diagne defensive rebound,1,288.0,rebound,defensive,player,False
+6654196,1st Half,208,04:24,Radford,San Francisco,San Francisco,Gustav Knudsen,"Gustav Knudsen, rebound defensive",23-32,player_event,212,Gustav Knudsen defensive rebound,1,264.0,rebound,defensive,player,False
+6654196,1st Half,212,04:24,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",23-32,player_event,215,Team defensive rebound,1,264.0,rebound,defensive,team,False
+6654196,1st Half,225,03:26,Radford,San Francisco,San Francisco,Gustav Knudsen,"Gustav Knudsen, rebound defensive",25-33,player_event,229,Gustav Knudsen defensive rebound,1,206.0,rebound,defensive,player,False
+6654196,1st Half,227,03:07,Radford,San Francisco,Radford,Team,"Team, rebound defensive",25-33,player_event,232,Team defensive rebound,1,187.0,rebound,defensive,team,False
+6654196,1st Half,235,01:55,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, rebound defensive",27-35,player_event,241,Ja'Corey Robinson defensive rebound,1,115.0,rebound,defensive,player,False
+6654196,1st Half,245,01:50,Radford,San Francisco,San Francisco,Yoav Vitlem,"Yoav Vitlem, rebound defensive",28-35,player_event,250,Yoav Vitlem defensive rebound,1,110.0,rebound,defensive,player,False
+6654196,1st Half,247,01:21,Radford,San Francisco,Radford,Team,"Team, rebound defensive",28-35,player_event,253,Team defensive rebound,1,81.0,rebound,defensive,team,False
+6654196,1st Half,254,00:51,Radford,San Francisco,Radford,Team,"Team, rebound defensive",28-35,player_event,259,Team defensive rebound,1,51.0,rebound,defensive,team,False
+6654196,1st Half,266,00:37,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",30-35,player_event,270,Ismaila Diagne defensive rebound,1,37.0,rebound,defensive,player,False
+6654196,1st Half,269,00:04,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",30-35,player_event,274,Ismaila Diagne defensive rebound,1,4.0,rebound,defensive,player,False
+6654196,2nd Half,18,18:50,Radford,San Francisco,Radford,Frederik Erichsen,"Frederik Erichsen, rebound defensive",35-38,player_event,16,Frederik Erichsen defensive rebound,2,1130.0,rebound,defensive,player,False
+6654196,2nd Half,26,17:28,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, rebound defensive",37-41,player_event,25,Ja'Corey Robinson defensive rebound,2,1048.0,rebound,defensive,player,False
+6654196,2nd Half,34,16:51,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",40-43,player_event,33,Ismaila Diagne defensive rebound,2,1011.0,rebound,defensive,player,False
+6654196,2nd Half,63,14:34,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",42-48,player_event,60,Ismaila Diagne defensive rebound,2,874.0,rebound,defensive,player,False
+6654196,2nd Half,65,14:21,Radford,San Francisco,Radford,Frederik Erichsen,"Frederik Erichsen, rebound defensive",42-48,player_event,63,Frederik Erichsen defensive rebound,2,861.0,rebound,defensive,player,False
+6654196,2nd Half,69,14:05,Radford,San Francisco,San Francisco,Ndewedo Newbury,"Ndewedo Newbury, rebound defensive",42-48,player_event,67,Ndewedo Newbury defensive rebound,2,845.0,rebound,defensive,player,False
+6654196,2nd Half,77,13:48,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",42-48,player_event,75,Ismaila Diagne defensive rebound,2,828.0,rebound,defensive,player,False
+6654196,2nd Half,84,12:59,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",47-52,player_event,83,Team defensive rebound,2,779.0,rebound,defensive,team,False
+6654196,2nd Half,94,12:49,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, rebound defensive",47-52,player_event,93,Ja'Corey Robinson defensive rebound,2,769.0,rebound,defensive,player,False
+6654196,2nd Half,96,12:38,Radford,San Francisco,San Francisco,Ben Oosterbaan,"Ben Oosterbaan, rebound defensive",47-52,player_event,96,Ben Oosterbaan defensive rebound,2,758.0,rebound,defensive,player,False
+6654196,2nd Half,98,12:27,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, rebound defensive",47-52,player_event,99,Ja'Corey Robinson defensive rebound,2,747.0,rebound,defensive,player,False
+6654196,2nd Half,107,11:55,Radford,San Francisco,Radford,Tristan Gross,"Tristan Gross, rebound defensive",47-52,player_event,107,Tristan Gross defensive rebound,2,715.0,rebound,defensive,player,False
+6654196,2nd Half,112,11:21,Radford,San Francisco,San Francisco,Jaroslavs Pihtovs,"Jaroslavs Pihtovs, rebound defensive",47-52,player_event,113,Jaroslavs Pihtovs defensive rebound,2,681.0,rebound,defensive,player,False
+6654196,2nd Half,125,10:02,Radford,San Francisco,Radford,Tristan Gross,"Tristan Gross, rebound defensive",49-58,player_event,127,Tristan Gross defensive rebound,2,602.0,rebound,defensive,player,False
+6654196,2nd Half,132,10:00,Radford,San Francisco,San Francisco,Jaroslavs Pihtovs,"Jaroslavs Pihtovs, rebound defensive",51-58,player_event,133,Jaroslavs Pihtovs defensive rebound,2,600.0,rebound,defensive,player,False
+6654196,2nd Half,136,09:56,Radford,San Francisco,Radford,Frederik Erichsen,"Frederik Erichsen, rebound defensive",51-58,player_event,136,Frederik Erichsen defensive rebound,2,596.0,rebound,defensive,player,False
+6654196,2nd Half,142,09:24,Radford,San Francisco,San Francisco,Ben Oosterbaan,"Ben Oosterbaan, rebound defensive",54-58,player_event,143,Ben Oosterbaan defensive rebound,2,564.0,rebound,defensive,player,False
+6654196,2nd Half,146,09:22,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",54-58,player_event,146,Team defensive rebound,2,562.0,rebound,defensive,team,False
+6654196,2nd Half,159,08:38,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",54-61,player_event,160,Ismaila Diagne defensive rebound,2,518.0,rebound,defensive,player,False
+6654196,2nd Half,162,07:56,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, rebound defensive",54-61,player_event,164,Mathieu Grujicic defensive rebound,2,476.0,rebound,defensive,player,False
+6654196,2nd Half,175,07:16,Radford,San Francisco,San Francisco,Gustav Knudsen,"Gustav Knudsen, rebound defensive",54-63,player_event,176,Gustav Knudsen defensive rebound,2,436.0,rebound,defensive,player,False
+6654196,2nd Half,177,06:55,Radford,San Francisco,Radford,Zion Walker,"Zion Walker, rebound defensive",54-63,player_event,179,Zion Walker defensive rebound,2,415.0,rebound,defensive,player,False
+6654196,2nd Half,194,05:34,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, rebound defensive",56-65,player_event,197,Mathieu Grujicic defensive rebound,2,334.0,rebound,defensive,player,False
+6654196,2nd Half,200,05:09,Radford,San Francisco,Radford,Gabriel Ferreira,"Gabriel Ferreira, rebound defensive",56-65,player_event,204,Gabriel Ferreira defensive rebound,2,309.0,rebound,defensive,player,False
+6654196,2nd Half,202,05:09,Radford,San Francisco,Radford,Team,"Team, rebound defensive",56-65,player_event,207,Team defensive rebound,2,309.0,rebound,defensive,team,False
+6654196,2nd Half,208,04:43,Radford,San Francisco,San Francisco,Gustav Knudsen,"Gustav Knudsen, rebound defensive",56-65,player_event,214,Gustav Knudsen defensive rebound,2,283.0,rebound,defensive,player,False
+6654196,2nd Half,210,04:42,Radford,San Francisco,Radford,Zion Walker,"Zion Walker, rebound defensive",56-65,player_event,217,Zion Walker defensive rebound,2,282.0,rebound,defensive,player,False
+6654196,2nd Half,226,03:43,Radford,San Francisco,Radford,Frederik Erichsen,"Frederik Erichsen, rebound defensive",58-69,player_event,232,Frederik Erichsen defensive rebound,2,223.0,rebound,defensive,player,False
+6654196,2nd Half,236,02:37,Radford,San Francisco,Radford,Tristan Gross,"Tristan Gross, rebound defensive",58-71,player_event,242,Tristan Gross defensive rebound,2,157.0,rebound,defensive,player,False
+6654196,2nd Half,238,02:24,Radford,San Francisco,San Francisco,Aidan Braccia,"Aidan Braccia, rebound defensive",58-71,player_event,245,Aidan Braccia defensive rebound,2,144.0,rebound,defensive,player,False
+6654196,2nd Half,244,02:02,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",58-71,player_event,250,Team defensive rebound,2,122.0,rebound,defensive,team,False
+6654196,2nd Half,247,01:21,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, rebound defensive",60-72,player_event,254,Ismaila Diagne defensive rebound,2,81.0,rebound,defensive,player,False
+6654196,2nd Half,267,00:32,Radford,San Francisco,San Francisco,Team,"Team, rebound defensive",62-76,player_event,273,Team defensive rebound,2,32.0,rebound,defensive,team,False
+6654196,2nd Half,271,00:00,Radford,San Francisco,Radford,Zion Walker,"Zion Walker, rebound defensive",62-76,player_event,278,Zion Walker defensive rebound,2,0.0,rebound,defensive,player,False

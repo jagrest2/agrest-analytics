@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651350,1st Half,16,17:07,Michigan,UConn,UConn,Nik Khamenia,"Nik Khamenia, foul personal",2-5,player_event,20,Nik Khamenia personal foul (J.P. Estrella draws the foul),1,1027.0,foul_committed,personal
+6651350,1st Half,17,17:07,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foulon",2-5,player_event,20,Nik Khamenia personal foul (J.P. Estrella draws the foul),1,1027.0,foul_drawn,
+6651350,1st Half,33,16:15,Michigan,UConn,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foul personal",5-7,player_event,38,Roddy Gayle Jr. personal foul (Silas Demary Jr. draws the foul),1,975.0,foul_committed,personal
+6651350,1st Half,34,16:15,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foulon",5-7,player_event,38,Roddy Gayle Jr. personal foul (Silas Demary Jr. draws the foul),1,975.0,foul_drawn,
+6651350,1st Half,35,16:13,Michigan,UConn,Michigan,Trey McKenney,"Trey McKenney, foul personal",5-7,player_event,39,Trey McKenney personal foul (Braylon Mullins draws the foul),1,973.0,foul_committed,personal
+6651350,1st Half,36,16:13,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foulon",5-7,player_event,39,Trey McKenney personal foul (Braylon Mullins draws the foul),1,973.0,foul_drawn,
+6651350,1st Half,69,13:36,Michigan,UConn,UConn,Jayden Ross,"Jayden Ross, foul shooting",9-13,player_event,81,Jayden Ross shooting foul (Elliot Cadeau draws the foul),1,816.0,foul_committed,shooting
+6651350,1st Half,70,13:36,Michigan,UConn,Michigan,Elliot Cadeau,"Elliot Cadeau, foulon",9-13,player_event,81,Jayden Ross shooting foul (Elliot Cadeau draws the foul),1,816.0,foul_drawn,
+6651350,1st Half,82,13:12,Michigan,UConn,UConn,Oskar Giltay,"Oskar Giltay, foul personal",9-13,player_event,94,Oskar Giltay personal foul (Elliot Cadeau draws the foul),1,792.0,foul_committed,personal
+6651350,1st Half,83,13:12,Michigan,UConn,Michigan,Elliot Cadeau,"Elliot Cadeau, foulon",9-13,player_event,94,Oskar Giltay personal foul (Elliot Cadeau draws the foul),1,792.0,foul_drawn,
+6651350,1st Half,90,12:38,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foul personal",9-15,player_event,101,Silas Demary Jr. personal foul (Roddy Gayle Jr. draws the foul),1,758.0,foul_committed,personal
+6651350,1st Half,91,12:38,Michigan,UConn,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",9-15,player_event,101,Silas Demary Jr. personal foul (Roddy Gayle Jr. draws the foul),1,758.0,foul_drawn,
+6651350,1st Half,98,12:17,Michigan,UConn,UConn,Na'jai Hines,"Na'jai Hines, foul shooting",11-15,player_event,109,Na'jai Hines shooting foul (Roddy Gayle Jr. draws the foul),1,737.0,foul_committed,shooting
+6651350,1st Half,99,12:17,Michigan,UConn,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",11-15,player_event,109,Na'jai Hines shooting foul (Roddy Gayle Jr. draws the foul),1,737.0,foul_drawn,
+6651350,1st Half,135,08:53,Michigan,UConn,UConn,Colben Landrew,"Colben Landrew, foul shooting",16-23,player_event,149,Colben Landrew shooting foul (J.P. Estrella draws the foul),1,533.0,foul_committed,shooting
+6651350,1st Half,136,08:53,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foulon",16-23,player_event,149,Colben Landrew shooting foul (J.P. Estrella draws the foul),1,533.0,foul_drawn,
+6651350,1st Half,138,08:34,Michigan,UConn,Michigan,Kenny Noland,"Kenny Noland, foul shooting",18-25,player_event,151,Kenny Noland shooting foul (Silas Demary Jr. draws the foul),1,514.0,foul_committed,shooting
+6651350,1st Half,139,08:34,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foulon",18-25,player_event,151,Kenny Noland shooting foul (Silas Demary Jr. draws the foul),1,514.0,foul_drawn,
+6651350,1st Half,145,08:20,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foul shooting",18-25,player_event,158,Braylon Mullins shooting foul (Roddy Gayle Jr. draws the foul),1,500.0,foul_committed,shooting
+6651350,1st Half,146,08:20,Michigan,UConn,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",18-25,player_event,158,Braylon Mullins shooting foul (Roddy Gayle Jr. draws the foul),1,500.0,foul_drawn,
+6651350,1st Half,151,07:47,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foul shooting",20-25,player_event,164,Braylon Mullins shooting foul (J.P. Estrella draws the foul),1,467.0,foul_committed,shooting
+6651350,1st Half,152,07:47,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foulon",20-25,player_event,164,Braylon Mullins shooting foul (J.P. Estrella draws the foul),1,467.0,foul_drawn,
+6651350,1st Half,166,06:29,Michigan,UConn,UConn,Nils Machowski,"Nils Machowski, foul shooting",24-27,player_event,182,Nils Machowski shooting foul (Roddy Gayle Jr. draws the foul),1,389.0,foul_committed,shooting
+6651350,1st Half,167,06:29,Michigan,UConn,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",24-27,player_event,182,Nils Machowski shooting foul (Roddy Gayle Jr. draws the foul),1,389.0,foul_drawn,
+6651350,1st Half,175,06:15,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foul shooting",25-29,player_event,190,J.P. Estrella shooting foul (Silas Demary Jr. draws the foul),1,375.0,foul_committed,shooting
+6651350,1st Half,176,06:15,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foulon",25-29,player_event,190,J.P. Estrella shooting foul (Silas Demary Jr. draws the foul),1,375.0,foul_drawn,
+6651350,1st Half,187,04:54,Michigan,UConn,UConn,Colben Landrew,"Colben Landrew, foul personal",27-32,player_event,202,Colben Landrew personal foul (J.P. Estrella draws the foul),1,294.0,foul_committed,personal
+6651350,1st Half,188,04:54,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foulon",27-32,player_event,202,Colben Landrew personal foul (J.P. Estrella draws the foul),1,294.0,foul_drawn,
+6651350,1st Half,195,04:40,Michigan,UConn,Michigan,Moustapha Thiam,"Moustapha Thiam, foul personal",28-32,player_event,209,Moustapha Thiam personal foul (Junior County draws the foul),1,280.0,foul_committed,personal
+6651350,1st Half,196,04:40,Michigan,UConn,UConn,Junior County,"Junior County, foulon",28-32,player_event,209,Moustapha Thiam personal foul (Junior County draws the foul),1,280.0,foul_drawn,
+6651350,1st Half,215,02:12,Michigan,UConn,Michigan,Jalen Reed,"Jalen Reed, foul shooting",30-34,player_event,231,Jalen Reed shooting foul (Colben Landrew draws the foul),1,132.0,foul_committed,shooting
+6651350,1st Half,216,02:12,Michigan,UConn,UConn,Colben Landrew,"Colben Landrew, foulon",30-34,player_event,231,Jalen Reed shooting foul (Colben Landrew draws the foul),1,132.0,foul_drawn,
+6651350,1st Half,219,01:35,Michigan,UConn,Michigan,Jalen Reed,"Jalen Reed, foul personal",30-36,player_event,235,Jalen Reed personal foul (Colben Landrew draws the foul),1,95.0,foul_committed,personal
+6651350,1st Half,220,01:35,Michigan,UConn,UConn,Colben Landrew,"Colben Landrew, foulon",30-36,player_event,235,Jalen Reed personal foul (Colben Landrew draws the foul),1,95.0,foul_drawn,
+6651350,2nd Half,25,17:51,Michigan,UConn,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foul shooting",34-48,player_event,26,Roddy Gayle Jr. shooting foul (Braylon Mullins draws the foul),2,1071.0,foul_committed,shooting
+6651350,2nd Half,26,17:51,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foulon",34-48,player_event,26,Roddy Gayle Jr. shooting foul (Braylon Mullins draws the foul),2,1071.0,foul_drawn,
+6651350,2nd Half,29,17:35,Michigan,UConn,UConn,Nik Khamenia,"Nik Khamenia, foul personal",34-49,player_event,30,Nik Khamenia personal foul (J.P. Estrella draws the foul),2,1055.0,foul_committed,personal
+6651350,2nd Half,30,17:35,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foulon",34-49,player_event,30,Nik Khamenia personal foul (J.P. Estrella draws the foul),2,1055.0,foul_drawn,
+6651350,2nd Half,37,16:53,Michigan,UConn,UConn,Na'jai Hines,"Na'jai Hines, foul personal",34-49,player_event,39,Na'jai Hines personal foul (Moustapha Thiam draws the foul),2,1013.0,foul_committed,personal
+6651350,2nd Half,38,16:53,Michigan,UConn,Michigan,Moustapha Thiam,"Moustapha Thiam, foulon",34-49,player_event,39,Na'jai Hines personal foul (Moustapha Thiam draws the foul),2,1013.0,foul_drawn,
+6651350,2nd Half,43,16:33,Michigan,UConn,Michigan,Moustapha Thiam,"Moustapha Thiam, foul personal",34-49,player_event,45,Moustapha Thiam personal foul (Silas Demary Jr. draws the foul),2,993.0,foul_committed,personal
+6651350,2nd Half,44,16:33,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foulon",34-49,player_event,45,Moustapha Thiam personal foul (Silas Demary Jr. draws the foul),2,993.0,foul_drawn,
+6651350,2nd Half,49,15:59,Michigan,UConn,UConn,Oskar Giltay,"Oskar Giltay, foul shooting",34-52,player_event,50,Oskar Giltay shooting foul (J.P. Estrella draws the foul),2,959.0,foul_committed,shooting
+6651350,2nd Half,50,15:59,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foulon",34-52,player_event,50,Oskar Giltay shooting foul (J.P. Estrella draws the foul),2,959.0,foul_drawn,
+6651350,2nd Half,53,15:44,Michigan,UConn,UConn,Colben Landrew,"Colben Landrew, foul personal",36-54,player_event,53,Colben Landrew personal foul (Elliot Cadeau draws the foul),2,944.0,foul_committed,personal
+6651350,2nd Half,54,15:44,Michigan,UConn,Michigan,Elliot Cadeau,"Elliot Cadeau, foulon",36-54,player_event,53,Colben Landrew personal foul (Elliot Cadeau draws the foul),2,944.0,foul_drawn,
+6651350,2nd Half,58,15:04,Michigan,UConn,UConn,Oskar Giltay,"Oskar Giltay, foul shooting",39-56,player_event,57,Oskar Giltay shooting foul (Elliot Cadeau draws the foul),2,904.0,foul_committed,shooting
+6651350,2nd Half,59,15:04,Michigan,UConn,Michigan,Elliot Cadeau,"Elliot Cadeau, foulon",39-56,player_event,57,Oskar Giltay shooting foul (Elliot Cadeau draws the foul),2,904.0,foul_drawn,
+6651350,2nd Half,62,15:03,Michigan,UConn,Michigan,Elliot Cadeau,"Elliot Cadeau, foul personal",40-56,player_event,60,Elliot Cadeau personal foul (Silas Demary Jr. draws the foul),2,903.0,foul_committed,personal
+6651350,2nd Half,63,15:03,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foulon",40-56,player_event,60,Elliot Cadeau personal foul (Silas Demary Jr. draws the foul),2,903.0,foul_drawn,
+6651350,2nd Half,66,14:44,Michigan,UConn,Michigan,Elliot Cadeau,"Elliot Cadeau, foul shooting",40-56,player_event,63,Elliot Cadeau shooting foul (Jayden Ross draws the foul),2,884.0,foul_committed,shooting
+6651350,2nd Half,67,14:44,Michigan,UConn,UConn,Jayden Ross,"Jayden Ross, foulon",40-56,player_event,63,Elliot Cadeau shooting foul (Jayden Ross draws the foul),2,884.0,foul_drawn,
+6651350,2nd Half,78,14:19,Michigan,UConn,Michigan,Kenny Noland,"Kenny Noland, foul shooting",40-57,player_event,76,Kenny Noland shooting foul (Colben Landrew draws the foul),2,859.0,foul_committed,shooting
+6651350,2nd Half,79,14:19,Michigan,UConn,UConn,Colben Landrew,"Colben Landrew, foulon",40-57,player_event,76,Kenny Noland shooting foul (Colben Landrew draws the foul),2,859.0,foul_drawn,
+6651350,2nd Half,94,12:42,Michigan,UConn,UConn,Colben Landrew,"Colben Landrew, foul shooting",42-58,player_event,94,Colben Landrew shooting foul (Ricky Liburd draws the foul),2,762.0,foul_committed,shooting
+6651350,2nd Half,95,12:42,Michigan,UConn,Michigan,Ricky Liburd,"Ricky Liburd, foulon",42-58,player_event,94,Colben Landrew shooting foul (Ricky Liburd draws the foul),2,762.0,foul_drawn,
+6651350,2nd Half,102,12:19,Michigan,UConn,Michigan,Moustapha Thiam,"Moustapha Thiam, foul shooting",44-58,player_event,101,Moustapha Thiam shooting foul (Na'jai Hines draws the foul),2,739.0,foul_committed,shooting
+6651350,2nd Half,103,12:19,Michigan,UConn,UConn,Na'jai Hines,"Na'jai Hines, foulon",44-58,player_event,101,Moustapha Thiam shooting foul (Na'jai Hines draws the foul),2,739.0,foul_drawn,
+6651350,2nd Half,119,10:52,Michigan,UConn,Michigan,Elliot Cadeau,"Elliot Cadeau, foul personal",49-60,player_event,118,Elliot Cadeau personal foul (Silas Demary Jr. draws the foul),2,652.0,foul_committed,personal
+6651350,2nd Half,120,10:52,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foulon",49-60,player_event,118,Elliot Cadeau personal foul (Silas Demary Jr. draws the foul),2,652.0,foul_drawn,
+6651350,2nd Half,125,10:24,Michigan,UConn,Michigan,Kenny Noland,"Kenny Noland, foul personal",52-62,player_event,123,Kenny Noland personal foul (Silas Demary Jr. draws the foul),2,624.0,foul_committed,personal
+6651350,2nd Half,126,10:24,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foulon",52-62,player_event,123,Kenny Noland personal foul (Silas Demary Jr. draws the foul),2,624.0,foul_drawn,
+6651350,2nd Half,143,09:01,Michigan,UConn,Michigan,Trey McKenney,"Trey McKenney, foul personal",55-64,player_event,144,Trey McKenney personal foul (Silas Demary Jr. draws the foul),2,541.0,foul_committed,personal
+6651350,2nd Half,144,09:01,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foulon",55-64,player_event,144,Trey McKenney personal foul (Silas Demary Jr. draws the foul),2,541.0,foul_drawn,
+6651350,2nd Half,157,07:50,Michigan,UConn,Michigan,Oscar Goodman,"Oscar Goodman, foul shooting",57-69,player_event,159,Oscar Goodman shooting foul (Braylon Mullins draws the foul),2,470.0,foul_committed,shooting
+6651350,2nd Half,158,07:50,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foulon",57-69,player_event,159,Oscar Goodman shooting foul (Braylon Mullins draws the foul),2,470.0,foul_drawn,
+6651350,2nd Half,166,07:39,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foul personal",57-73,player_event,167,Braylon Mullins personal foul (Trey McKenney draws the foul),2,459.0,foul_committed,personal
+6651350,2nd Half,167,07:39,Michigan,UConn,Michigan,Trey McKenney,"Trey McKenney, foulon",57-73,player_event,167,Braylon Mullins personal foul (Trey McKenney draws the foul),2,459.0,foul_drawn,
+6651350,2nd Half,196,04:45,Michigan,UConn,Michigan,Ricky Liburd,"Ricky Liburd, foul personal",61-75,player_event,204,Ricky Liburd personal foul (Na'jai Hines draws the foul),2,285.0,foul_committed,personal
+6651350,2nd Half,197,04:45,Michigan,UConn,UConn,Na'jai Hines,"Na'jai Hines, foulon",61-75,player_event,204,Ricky Liburd personal foul (Na'jai Hines draws the foul),2,285.0,foul_drawn,
+6651350,2nd Half,204,04:08,Michigan,UConn,Michigan,Trey McKenney,"Trey McKenney, foul personal",64-76,player_event,211,Trey McKenney personal foul (Braylon Mullins draws the foul),2,248.0,foul_committed,personal
+6651350,2nd Half,205,04:08,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foulon",64-76,player_event,211,Trey McKenney personal foul (Braylon Mullins draws the foul),2,248.0,foul_drawn,
+6651350,2nd Half,209,03:16,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foul shooting",66-78,player_event,216,J.P. Estrella shooting foul (Na'jai Hines draws the foul),2,196.0,foul_committed,shooting
+6651350,2nd Half,210,03:16,Michigan,UConn,UConn,Na'jai Hines,"Na'jai Hines, foulon",66-78,player_event,216,J.P. Estrella shooting foul (Na'jai Hines draws the foul),2,196.0,foul_drawn,
+6651350,2nd Half,216,02:17,Michigan,UConn,UConn,Silas Demary Jr.,"Silas Demary Jr., foul shooting",66-80,player_event,224,Silas Demary Jr. shooting foul (Roddy Gayle Jr. draws the foul),2,137.0,foul_committed,shooting
+6651350,2nd Half,217,02:17,Michigan,UConn,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",66-80,player_event,224,Silas Demary Jr. shooting foul (Roddy Gayle Jr. draws the foul),2,137.0,foul_drawn,
+6651350,2nd Half,218,02:16,Michigan,UConn,Michigan,Elliot Cadeau,"Elliot Cadeau, foul personal",68-80,player_event,225,Elliot Cadeau personal foul (Braylon Mullins draws the foul),2,136.0,foul_committed,personal
+6651350,2nd Half,219,02:16,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foulon",68-80,player_event,225,Elliot Cadeau personal foul (Braylon Mullins draws the foul),2,136.0,foul_drawn,
+6651350,2nd Half,226,01:54,Michigan,UConn,Michigan,J.P. Estrella,"J.P. Estrella, foul shooting",68-81,player_event,233,J.P. Estrella shooting foul (Braylon Mullins draws the foul),2,114.0,foul_committed,shooting
+6651350,2nd Half,227,01:54,Michigan,UConn,UConn,Braylon Mullins,"Braylon Mullins, foulon",68-81,player_event,233,J.P. Estrella shooting foul (Braylon Mullins draws the foul),2,114.0,foul_drawn,
+6651350,2nd Half,268,00:14,Michigan,UConn,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foul personal",75-83,player_event,277,Roddy Gayle Jr. personal foul (Jayden Ross draws the foul),2,14.0,foul_committed,personal
+6651350,2nd Half,269,00:14,Michigan,UConn,UConn,Jayden Ross,"Jayden Ross, foulon",75-83,player_event,277,Roddy Gayle Jr. personal foul (Jayden Ross draws the foul),2,14.0,foul_drawn,

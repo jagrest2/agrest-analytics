@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649986,1st Half,8,18:55,Lane,Austin Peay,Austin Peay,Bradley Floyd,"Bradley Floyd, foul personal",0-3,player_event,10,Bradley Floyd personal foul (Paul Pullins draws the foul),1,1135.0,foul_committed,personal
+6649986,1st Half,9,18:55,Lane,Austin Peay,Lane,Paul Pullins,"Paul Pullins, foulon",0-3,player_event,10,Bradley Floyd personal foul (Paul Pullins draws the foul),1,1135.0,foul_drawn,
+6649986,1st Half,12,18:39,Lane,Austin Peay,Lane,Taylor Conner,"Taylor Conner, foul shooting",0-3,player_event,14,Taylor Conner shooting foul (Rashaud Marshall draws the foul),1,1119.0,foul_committed,shooting
+6649986,1st Half,13,18:39,Lane,Austin Peay,Austin Peay,Rashaud Marshall,"Rashaud Marshall, foulon",0-3,player_event,14,Taylor Conner shooting foul (Rashaud Marshall draws the foul),1,1119.0,foul_drawn,
+6649986,1st Half,14,18:25,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, foul personal",0-5,player_event,15,Zyree Collins personal foul (Debrion Broomfield draws the foul),1,1105.0,foul_committed,personal
+6649986,1st Half,15,18:25,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, foulon",0-5,player_event,15,Zyree Collins personal foul (Debrion Broomfield draws the foul),1,1105.0,foul_drawn,
+6649986,1st Half,26,17:14,Lane,Austin Peay,Lane,Taylor Conner,"Taylor Conner, foul shooting",0-5,player_event,29,Taylor Conner shooting foul (Felipe Minzer draws the foul),1,1034.0,foul_committed,shooting
+6649986,1st Half,27,17:14,Lane,Austin Peay,Austin Peay,Felipe Minzer,"Felipe Minzer, foulon",0-5,player_event,29,Taylor Conner shooting foul (Felipe Minzer draws the foul),1,1034.0,foul_drawn,
+6649986,1st Half,88,12:45,Lane,Austin Peay,Lane,Israel Welton,"Israel Welton, foul personal",8-18,player_event,96,Israel Welton personal foul (Rashaud Marshall draws the foul),1,765.0,foul_committed,personal
+6649986,1st Half,89,12:45,Lane,Austin Peay,Austin Peay,Rashaud Marshall,"Rashaud Marshall, foulon",8-18,player_event,96,Israel Welton personal foul (Rashaud Marshall draws the foul),1,765.0,foul_drawn,
+6649986,1st Half,103,12:00,Lane,Austin Peay,Lane,Azavier Zanders,"Azavier Zanders, foul personal",8-22,player_event,112,Azavier Zanders personal foul (Cam Ryans draws the foul),1,720.0,foul_committed,personal
+6649986,1st Half,104,12:00,Lane,Austin Peay,Austin Peay,Cam Ryans,"Cam Ryans, foulon",8-22,player_event,112,Azavier Zanders personal foul (Cam Ryans draws the foul),1,720.0,foul_drawn,
+6649986,1st Half,112,11:22,Lane,Austin Peay,Lane,Azavier Zanders,"Azavier Zanders, foul shooting",8-26,player_event,121,Azavier Zanders shooting foul (Zyree Collins draws the foul),1,682.0,foul_committed,shooting
+6649986,1st Half,113,11:22,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, foulon",8-26,player_event,121,Azavier Zanders shooting foul (Zyree Collins draws the foul),1,682.0,foul_drawn,
+6649986,1st Half,134,09:44,Lane,Austin Peay,Austin Peay,PJ Singleton,"PJ Singleton, foul shooting",8-30,player_event,144,PJ Singleton shooting foul (Jordan Franklin draws the foul),1,584.0,foul_committed,shooting
+6649986,1st Half,135,09:44,Lane,Austin Peay,Lane,Jordan Franklin,"Jordan Franklin, foulon",8-30,player_event,144,PJ Singleton shooting foul (Jordan Franklin draws the foul),1,584.0,foul_drawn,
+6649986,1st Half,139,09:08,Lane,Austin Peay,Austin Peay,Cam Ryans,"Cam Ryans, foul shooting",10-32,player_event,148,Cam Ryans shooting foul (Naby Diaw draws the foul),1,548.0,foul_committed,shooting
+6649986,1st Half,140,09:08,Lane,Austin Peay,Lane,Naby Diaw,"Naby Diaw, foulon",10-32,player_event,148,Cam Ryans shooting foul (Naby Diaw draws the foul),1,548.0,foul_drawn,
+6649986,1st Half,152,08:09,Lane,Austin Peay,Lane,Taber Brown,"Taber Brown, foul shooting",11-36,player_event,161,Taber Brown shooting foul (PJ Singleton draws the foul),1,489.0,foul_committed,shooting
+6649986,1st Half,153,08:09,Lane,Austin Peay,Austin Peay,PJ Singleton,"PJ Singleton, foulon",11-36,player_event,161,Taber Brown shooting foul (PJ Singleton draws the foul),1,489.0,foul_drawn,
+6649986,1st Half,186,06:31,Lane,Austin Peay,Lane,Paul Pullins,"Paul Pullins, foul shooting",13-42,player_event,197,Paul Pullins shooting foul (Bradley Floyd draws the foul),1,391.0,foul_committed,shooting
+6649986,1st Half,187,06:31,Lane,Austin Peay,Austin Peay,Bradley Floyd,"Bradley Floyd, foulon",13-42,player_event,197,Paul Pullins shooting foul (Bradley Floyd draws the foul),1,391.0,foul_drawn,
+6649986,1st Half,192,06:20,Lane,Austin Peay,Austin Peay,Talon Todd,"Talon Todd, foul personal",13-42,player_event,202,Talon Todd personal foul (Princeton Davis draws the foul),1,380.0,foul_committed,personal
+6649986,1st Half,193,06:20,Lane,Austin Peay,Lane,Princeton Davis,"Princeton Davis, foulon",13-42,player_event,202,Talon Todd personal foul (Princeton Davis draws the foul),1,380.0,foul_drawn,
+6649986,1st Half,207,04:46,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, foul personal",19-42,player_event,220,Zyree Collins personal foul (Paul Pullins draws the foul),1,286.0,foul_committed,personal
+6649986,1st Half,208,04:46,Lane,Austin Peay,Lane,Paul Pullins,"Paul Pullins, foulon",19-42,player_event,220,Zyree Collins personal foul (Paul Pullins draws the foul),1,286.0,foul_drawn,
+6649986,1st Half,213,04:17,Lane,Austin Peay,Lane,Princeton Davis,"Princeton Davis, foul personal",19-42,player_event,226,Princeton Davis personal foul (Talon Todd draws the foul),1,257.0,foul_committed,personal
+6649986,1st Half,214,04:17,Lane,Austin Peay,Austin Peay,Talon Todd,"Talon Todd, foulon",19-42,player_event,226,Princeton Davis personal foul (Talon Todd draws the foul),1,257.0,foul_drawn,
+6649986,1st Half,245,02:02,Lane,Austin Peay,Lane,Jerome Beya,"Jerome Beya, foul shooting",23-55,player_event,259,Jerome Beya shooting foul (Rashaud Marshall draws the foul),1,122.0,foul_committed,shooting
+6649986,1st Half,246,02:02,Lane,Austin Peay,Austin Peay,Rashaud Marshall,"Rashaud Marshall, foulon",23-55,player_event,259,Jerome Beya shooting foul (Rashaud Marshall draws the foul),1,122.0,foul_drawn,
+6649986,1st Half,251,01:47,Lane,Austin Peay,Austin Peay,Felipe Minzer,"Felipe Minzer, foul personal",23-56,player_event,264,Felipe Minzer personal foul (Debrion Broomfield draws the foul),1,107.0,foul_committed,personal
+6649986,1st Half,252,01:47,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, foulon",23-56,player_event,264,Felipe Minzer personal foul (Debrion Broomfield draws the foul),1,107.0,foul_drawn,
+6649986,1st Half,263,00:44,Lane,Austin Peay,Lane,Randy Emerson,"Randy Emerson, foul shooting",23-58,player_event,278,Randy Emerson shooting foul (Shamarrie Hugie draws the foul),1,44.0,foul_committed,shooting
+6649986,1st Half,264,00:44,Lane,Austin Peay,Austin Peay,Shamarrie Hugie,"Shamarrie Hugie, foulon",23-58,player_event,278,Randy Emerson shooting foul (Shamarrie Hugie draws the foul),1,44.0,foul_drawn,
+6649986,2nd Half,17,19:29,Lane,Austin Peay,Lane,Xavier Bell,"Xavier Bell, foul shooting",27-64,player_event,17,Xavier Bell shooting foul (Rashaud Marshall draws the foul),2,1169.0,foul_committed,shooting
+6649986,2nd Half,18,19:29,Lane,Austin Peay,Austin Peay,Rashaud Marshall,"Rashaud Marshall, foulon",27-64,player_event,17,Xavier Bell shooting foul (Rashaud Marshall draws the foul),2,1169.0,foul_drawn,
+6649986,2nd Half,29,18:33,Lane,Austin Peay,Lane,Paul Pullins,"Paul Pullins, foul personal",27-65,player_event,32,Paul Pullins personal foul (Chuck Love III draws the foul),2,1113.0,foul_committed,personal
+6649986,2nd Half,30,18:33,Lane,Austin Peay,Austin Peay,Chuck Love III,"Chuck Love III, foulon",27-65,player_event,32,Paul Pullins personal foul (Chuck Love III draws the foul),2,1113.0,foul_drawn,
+6649986,2nd Half,42,17:10,Lane,Austin Peay,Austin Peay,Felipe Minzer,"Felipe Minzer, foul personal",29-68,player_event,47,Felipe Minzer personal foul (Taylor Conner draws the foul),2,1030.0,foul_committed,personal
+6649986,2nd Half,43,17:10,Lane,Austin Peay,Lane,Taylor Conner,"Taylor Conner, foulon",29-68,player_event,47,Felipe Minzer personal foul (Taylor Conner draws the foul),2,1030.0,foul_drawn,
+6649986,2nd Half,46,17:02,Lane,Austin Peay,Austin Peay,Chuck Love III,"Chuck Love III, foul personal",29-68,player_event,50,Chuck Love III personal foul (Jerome Beya draws the foul),2,1022.0,foul_committed,personal
+6649986,2nd Half,47,17:02,Lane,Austin Peay,Lane,Jerome Beya,"Jerome Beya, foulon",29-68,player_event,50,Chuck Love III personal foul (Jerome Beya draws the foul),2,1022.0,foul_drawn,
+6649986,2nd Half,68,15:37,Lane,Austin Peay,Austin Peay,Bradley Floyd,"Bradley Floyd, foul personal",35-71,player_event,74,Bradley Floyd personal foul (Xavier Bell draws the foul),2,937.0,foul_committed,personal
+6649986,2nd Half,69,15:37,Lane,Austin Peay,Lane,Xavier Bell,"Xavier Bell, foulon",35-71,player_event,74,Bradley Floyd personal foul (Xavier Bell draws the foul),2,937.0,foul_drawn,
+6649986,2nd Half,88,14:02,Lane,Austin Peay,Lane,Azavier Zanders,"Azavier Zanders, foul personal",40-71,player_event,94,Azavier Zanders personal foul (Shamarrie Hugie draws the foul),2,842.0,foul_committed,personal
+6649986,2nd Half,89,14:02,Lane,Austin Peay,Austin Peay,Shamarrie Hugie,"Shamarrie Hugie, foulon",40-71,player_event,94,Azavier Zanders personal foul (Shamarrie Hugie draws the foul),2,842.0,foul_drawn,
+6649986,2nd Half,94,13:43,Lane,Austin Peay,Lane,Israel Welton,"Israel Welton, foul shooting",40-71,player_event,99,Israel Welton shooting foul (Zyree Collins draws the foul),2,823.0,foul_committed,shooting
+6649986,2nd Half,95,13:43,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, foulon",40-71,player_event,99,Israel Welton shooting foul (Zyree Collins draws the foul),2,823.0,foul_drawn,
+6649986,2nd Half,98,13:36,Lane,Austin Peay,Lane,Azavier Zanders,"Azavier Zanders, foul personal",40-73,player_event,102,Azavier Zanders personal foul (Felipe Minzer draws the foul),2,816.0,foul_committed,personal
+6649986,2nd Half,99,13:36,Lane,Austin Peay,Austin Peay,Felipe Minzer,"Felipe Minzer, foulon",40-73,player_event,102,Azavier Zanders personal foul (Felipe Minzer draws the foul),2,816.0,foul_drawn,
+6649986,2nd Half,108,12:31,Lane,Austin Peay,Austin Peay,Felipe Minzer,"Felipe Minzer, foul personal",40-75,player_event,113,Felipe Minzer personal foul (Israel Welton draws the foul),2,751.0,foul_committed,personal
+6649986,2nd Half,109,12:31,Lane,Austin Peay,Lane,Israel Welton,"Israel Welton, foulon",40-75,player_event,113,Felipe Minzer personal foul (Israel Welton draws the foul),2,751.0,foul_drawn,
+6649986,2nd Half,118,12:23,Lane,Austin Peay,Austin Peay,Cam Ryans,"Cam Ryans, foul shooting",40-75,player_event,122,Cam Ryans shooting foul (Azavier Zanders draws the foul),2,743.0,foul_committed,shooting
+6649986,2nd Half,119,12:23,Lane,Austin Peay,Lane,Azavier Zanders,"Azavier Zanders, foulon",40-75,player_event,122,Cam Ryans shooting foul (Azavier Zanders draws the foul),2,743.0,foul_drawn,
+6649986,2nd Half,122,11:44,Lane,Austin Peay,Austin Peay,Talon Todd,"Talon Todd, foul personal",42-77,player_event,125,Talon Todd personal foul (Chase Murray draws the foul),2,704.0,foul_committed,personal
+6649986,2nd Half,123,11:44,Lane,Austin Peay,Lane,Chase Murray,"Chase Murray, foulon",42-77,player_event,125,Talon Todd personal foul (Chase Murray draws the foul),2,704.0,foul_drawn,
+6649986,2nd Half,124,11:28,Lane,Austin Peay,Lane,Z'von King,"Z'von King, foul shooting",44-77,player_event,126,Z'von King shooting foul (Shamarrie Hugie draws the foul),2,688.0,foul_committed,shooting
+6649986,2nd Half,125,11:28,Lane,Austin Peay,Austin Peay,Shamarrie Hugie,"Shamarrie Hugie, foulon",44-77,player_event,126,Z'von King shooting foul (Shamarrie Hugie draws the foul),2,688.0,foul_drawn,
+6649986,2nd Half,132,10:52,Lane,Austin Peay,Austin Peay,Shamarrie Hugie,"Shamarrie Hugie, foul personal",44-81,player_event,134,Shamarrie Hugie personal foul (Taber Brown draws the foul),2,652.0,foul_committed,personal
+6649986,2nd Half,133,10:52,Lane,Austin Peay,Lane,Taber Brown,"Taber Brown, foulon",44-81,player_event,134,Shamarrie Hugie personal foul (Taber Brown draws the foul),2,652.0,foul_drawn,
+6649986,2nd Half,136,10:51,Lane,Austin Peay,Austin Peay,PJ Singleton,"PJ Singleton, foul personal",44-81,player_event,137,PJ Singleton personal foul (Israel Welton draws the foul),2,651.0,foul_committed,personal
+6649986,2nd Half,137,10:51,Lane,Austin Peay,Lane,Israel Welton,"Israel Welton, foulon",44-81,player_event,137,PJ Singleton personal foul (Israel Welton draws the foul),2,651.0,foul_drawn,
+6649986,2nd Half,140,10:33,Lane,Austin Peay,Austin Peay,Cam Ryans,"Cam Ryans, foul personal",46-81,player_event,140,Cam Ryans personal foul (Israel Welton draws the foul),2,633.0,foul_committed,personal
+6649986,2nd Half,141,10:33,Lane,Austin Peay,Lane,Israel Welton,"Israel Welton, foulon",46-81,player_event,140,Cam Ryans personal foul (Israel Welton draws the foul),2,633.0,foul_drawn,
+6649986,2nd Half,142,10:19,Lane,Austin Peay,Lane,Israel Welton,"Israel Welton, foul shooting",48-81,player_event,141,Israel Welton shooting foul (Cam Ryans draws the foul),2,619.0,foul_committed,shooting
+6649986,2nd Half,143,10:19,Lane,Austin Peay,Austin Peay,Cam Ryans,"Cam Ryans, foulon",48-81,player_event,141,Israel Welton shooting foul (Cam Ryans draws the foul),2,619.0,foul_drawn,
+6649986,2nd Half,194,06:06,Lane,Austin Peay,Lane,Jordan Franklin,"Jordan Franklin, foul shooting",60-93,player_event,196,Jordan Franklin shooting foul (Bradley Floyd draws the foul),2,366.0,foul_committed,shooting
+6649986,2nd Half,195,06:06,Lane,Austin Peay,Austin Peay,Bradley Floyd,"Bradley Floyd, foulon",60-93,player_event,196,Jordan Franklin shooting foul (Bradley Floyd draws the foul),2,366.0,foul_drawn,
+6649986,2nd Half,207,05:21,Lane,Austin Peay,Lane,Jerome Beya,"Jerome Beya, foul shooting",60-96,player_event,209,Jerome Beya shooting foul (Rashaud Marshall draws the foul),2,321.0,foul_committed,shooting
+6649986,2nd Half,208,05:21,Lane,Austin Peay,Austin Peay,Rashaud Marshall,"Rashaud Marshall, foulon",60-96,player_event,209,Jerome Beya shooting foul (Rashaud Marshall draws the foul),2,321.0,foul_drawn,
+6649986,2nd Half,213,05:16,Lane,Austin Peay,Lane,Naby Diaw,"Naby Diaw, foul personal",60-96,player_event,214,Naby Diaw personal foul (Zyree Collins draws the foul),2,316.0,foul_committed,personal
+6649986,2nd Half,214,05:16,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, foulon",60-96,player_event,214,Naby Diaw personal foul (Zyree Collins draws the foul),2,316.0,foul_drawn,
+6649986,2nd Half,221,04:10,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, foul personal",60-100,player_event,221,Zyree Collins personal foul (Debrion Broomfield draws the foul),2,250.0,foul_committed,personal
+6649986,2nd Half,222,04:10,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, foulon",60-100,player_event,221,Zyree Collins personal foul (Debrion Broomfield draws the foul),2,250.0,foul_drawn,
+6649986,2nd Half,230,03:38,Lane,Austin Peay,Austin Peay,Bradley Floyd,"Bradley Floyd, foul personal",62-100,player_event,229,Bradley Floyd personal foul (Debrion Broomfield draws the foul),2,218.0,foul_committed,personal
+6649986,2nd Half,231,03:38,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, foulon",62-100,player_event,229,Bradley Floyd personal foul (Debrion Broomfield draws the foul),2,218.0,foul_drawn,
+6649986,2nd Half,257,01:50,Lane,Austin Peay,Austin Peay,PJ Singleton,"PJ Singleton, foul shooting",63-105,player_event,258,PJ Singleton shooting foul (Taylor Conner draws the foul),2,110.0,foul_committed,shooting
+6649986,2nd Half,258,01:50,Lane,Austin Peay,Lane,Taylor Conner,"Taylor Conner, foulon",63-105,player_event,258,PJ Singleton shooting foul (Taylor Conner draws the foul),2,110.0,foul_drawn,
+6649986,2nd Half,265,01:23,Lane,Austin Peay,Austin Peay,Talon Todd,"Talon Todd, foul personal",64-105,player_event,266,Talon Todd personal foul (Xavier Bell draws the foul),2,83.0,foul_committed,personal
+6649986,2nd Half,266,01:23,Lane,Austin Peay,Lane,Xavier Bell,"Xavier Bell, foulon",64-105,player_event,266,Talon Todd personal foul (Xavier Bell draws the foul),2,83.0,foul_drawn,
+6649986,2nd Half,271,01:21,Lane,Austin Peay,Austin Peay,Alex Davis,"Alex Davis, foul shooting",65-105,player_event,271,Alex Davis shooting foul (Jerome Beya draws the foul),2,81.0,foul_committed,shooting
+6649986,2nd Half,272,01:21,Lane,Austin Peay,Lane,Jerome Beya,"Jerome Beya, foulon",65-105,player_event,271,Alex Davis shooting foul (Jerome Beya draws the foul),2,81.0,foul_drawn,

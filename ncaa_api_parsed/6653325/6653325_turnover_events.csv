@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653325,1st Half,10,18:28,Western Ill.,Valparaiso,Valparaiso,Beacons,"Beacons, turnover shot clock violation",2-2,player_event,11,Beacons turnover (shot clock violation),1,1108.0,turnover,player,other
+6653325,1st Half,19,17:33,Western Ill.,Valparaiso,Western Ill.,Daivion Traylor,"Daivion Traylor, turnover lostball",3-2,player_event,21,Daivion Traylor turnover (lost ball),1,1053.0,turnover,player,lost_ball
+6653325,1st Half,34,16:23,Western Ill.,Valparaiso,Western Ill.,Makai Kvamme,"Makai Kvamme, turnover lostball",3-2,player_event,38,Makai Kvamme turnover (lost ball),1,983.0,turnover,player,lost_ball
+6653325,1st Half,42,15:50,Western Ill.,Valparaiso,Valparaiso,Sader Servilus,"Sader Servilus, turnover traveling",3-2,player_event,47,Sader Servilus turnover (traveling),1,950.0,turnover,player,travel
+6653325,1st Half,46,15:32,Western Ill.,Valparaiso,Western Ill.,Daivion Traylor,"Daivion Traylor, turnover badpass",3-2,player_event,51,Daivion Traylor turnover (bad pass),1,932.0,turnover,player,bad_pass
+6653325,1st Half,59,14:16,Western Ill.,Valparaiso,Valparaiso,Terron Garrett,"Terron Garrett, turnover badpass",3-5,player_event,64,Terron Garrett turnover (bad pass),1,856.0,turnover,player,bad_pass
+6653325,1st Half,73,12:09,Western Ill.,Valparaiso,Western Ill.,Hunter Vaughn,"Hunter Vaughn, turnover traveling",11-10,player_event,80,Hunter Vaughn turnover (traveling),1,729.0,turnover,player,travel
+6653325,1st Half,85,11:44,Western Ill.,Valparaiso,Western Ill.,Jordan Cain,"Jordan Cain, turnover badpass",11-11,player_event,91,Jordan Cain turnover (bad pass),1,704.0,turnover,player,bad_pass
+6653325,1st Half,88,11:00,Western Ill.,Valparaiso,Western Ill.,Daivion Traylor,"Daivion Traylor, turnover badpass",11-13,player_event,94,Daivion Traylor turnover (bad pass),1,660.0,turnover,player,bad_pass
+6653325,1st Half,124,08:41,Western Ill.,Valparaiso,Western Ill.,Hunter Vaughn,"Hunter Vaughn, turnover badpass",13-19,player_event,130,Hunter Vaughn turnover (bad pass),1,521.0,turnover,player,bad_pass
+6653325,1st Half,158,06:34,Western Ill.,Valparaiso,Western Ill.,Jack Riley,"Jack Riley, turnover badpass",15-20,player_event,165,Jack Riley turnover (bad pass),1,394.0,turnover,player,bad_pass
+6653325,1st Half,176,04:57,Western Ill.,Valparaiso,Western Ill.,Hunter Vaughn,"Hunter Vaughn, turnover lostball",15-26,player_event,183,Hunter Vaughn turnover (lost ball),1,297.0,turnover,player,lost_ball
+6653325,1st Half,202,03:35,Western Ill.,Valparaiso,Western Ill.,Leathernecks,"Leathernecks, turnover shot clock violation",15-30,player_event,210,Leathernecks turnover (shot clock violation),1,215.0,turnover,player,other
+6653325,1st Half,209,02:43,Western Ill.,Valparaiso,Western Ill.,Taye Moore,"Taye Moore, turnover badpass",15-30,player_event,218,Taye Moore turnover (bad pass),1,163.0,turnover,player,bad_pass
+6653325,1st Half,222,01:34,Western Ill.,Valparaiso,Western Ill.,Isaiah Davis,"Isaiah Davis, turnover lostball",17-34,player_event,230,Isaiah Davis turnover (lost ball),1,94.0,turnover,player,lost_ball
+6653325,2nd Half,48,15:45,Western Ill.,Valparaiso,Western Ill.,Matthieu Biembongo,"Matthieu Biembongo, turnover offensive",22-43,player_event,52,Matthieu Biembongo turnover (offensive foul),2,945.0,turnover,player,offensive
+6653325,2nd Half,58,15:18,Western Ill.,Valparaiso,Valparaiso,Rakim Chaney,"Rakim Chaney, turnover badpass",22-43,player_event,62,Rakim Chaney turnover (bad pass),2,918.0,turnover,player,bad_pass
+6653325,2nd Half,66,14:41,Western Ill.,Valparaiso,Valparaiso,Kai Yu,"Kai Yu, turnover offensive",22-43,player_event,70,Kai Yu turnover (offensive foul),2,881.0,turnover,player,offensive
+6653325,2nd Half,107,11:20,Western Ill.,Valparaiso,Western Ill.,Leathernecks,"Leathernecks, turnover shot clock violation",29-50,player_event,109,Leathernecks turnover (shot clock violation),2,680.0,turnover,player,other
+6653325,2nd Half,148,07:55,Western Ill.,Valparaiso,Valparaiso,Team,"Team, turnover offensive",35-58,player_event,150,Team turnover (offensive foul),2,475.0,turnover,team,offensive
+6653325,2nd Half,160,06:58,Western Ill.,Valparaiso,Valparaiso,Rajan Roberts,"Rajan Roberts, turnover badpass",39-60,player_event,161,Rajan Roberts turnover (bad pass),2,418.0,turnover,player,bad_pass
+6653325,2nd Half,162,06:50,Western Ill.,Valparaiso,Western Ill.,Jack Riley,"Jack Riley, turnover badpass",39-60,player_event,163,Jack Riley turnover (bad pass),2,410.0,turnover,player,bad_pass
+6653325,2nd Half,169,06:36,Western Ill.,Valparaiso,Western Ill.,Daivion Traylor,"Daivion Traylor, turnover badpass",39-61,player_event,169,Daivion Traylor turnover (bad pass),2,396.0,turnover,player,bad_pass
+6653325,2nd Half,183,05:22,Western Ill.,Valparaiso,Valparaiso,Rakim Chaney,"Rakim Chaney, turnover badpass",43-66,player_event,181,Rakim Chaney turnover (bad pass),2,322.0,turnover,player,bad_pass
+6653325,2nd Half,223,03:07,Western Ill.,Valparaiso,Valparaiso,Terron Garrett,"Terron Garrett, turnover badpass",53-72,player_event,215,Terron Garrett turnover (bad pass),2,187.0,turnover,player,bad_pass

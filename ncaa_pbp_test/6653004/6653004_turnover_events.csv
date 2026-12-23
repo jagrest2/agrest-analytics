@@ -1,0 +1,35 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653004,1st Half,21,17:49:00,Jackson St.,Texas Tech,Texas Tech,Dra Gibbs-Lawhorn,"Dra Gibbs-Lawhorn, turnover outofbounds",6-3,player_event,1,1069.0,turnover,player,other
+6653004,1st Half,25,17:28:00,Jackson St.,Texas Tech,Jackson St.,Ebo Wilson,"Ebo Wilson, turnover badpass",6-3,player_event,1,1048.0,turnover,player,bad_pass
+6653004,1st Half,39,16:03:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, turnover outofbounds",6-5,player_event,1,963.0,turnover,player,other
+6653004,1st Half,48,15:32:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover lostball",6-7,player_event,1,932.0,turnover,player,lost_ball
+6653004,1st Half,98,12:32:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, turnover badpass",7-13,player_event,1,752.0,turnover,player,bad_pass
+6653004,1st Half,109,10:40:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, turnover lostball",10-17,player_event,1,640.0,turnover,player,lost_ball
+6653004,1st Half,134,09:00:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, turnover badpass",12-22,player_event,1,540.0,turnover,player,bad_pass
+6653004,1st Half,173,06:06:00,Jackson St.,Texas Tech,Jackson St.,Blake Nettles,"Blake Nettles, turnover badpass",16-25,player_event,1,366.0,turnover,player,bad_pass
+6653004,1st Half,191,05:31:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, turnover offensive",16-27,player_event,1,331.0,turnover,player,offensive
+6653004,1st Half,203,03:58:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover badpass",16-29,player_event,1,238.0,turnover,player,bad_pass
+6653004,1st Half,230,02:16:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover badpass",16-33,player_event,1,136.0,turnover,player,bad_pass
+6653004,1st Half,242,01:07:00,Jackson St.,Texas Tech,Texas Tech,Dra Gibbs-Lawhorn,"Dra Gibbs-Lawhorn, turnover offensive",18-37,player_event,1,67.0,turnover,player,offensive
+6653004,1st Half,252,00:52:70,Jackson St.,Texas Tech,Jackson St.,Ebo Wilson,"Ebo Wilson, turnover offensive",18-37,player_event,1,52.7,turnover,player,offensive
+6653004,2nd Half,15,19:06:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, turnover shotclock team;",18-40,player_event,2,1146.0,turnover,team,other
+6653004,2nd Half,29,17:52:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover badpass",20-42,player_event,2,1072.0,turnover,player,bad_pass
+6653004,2nd Half,41,17:04:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, turnover badpass",20-44,player_event,2,1024.0,turnover,player,bad_pass
+6653004,2nd Half,63,15:31:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, turnover badpass",22-51,player_event,2,931.0,turnover,player,bad_pass
+6653004,2nd Half,65,15:15:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, turnover offensive",22-51,player_event,2,915.0,turnover,player,offensive
+6653004,2nd Half,69,14:32:00,Jackson St.,Texas Tech,Jackson St.,DJ Davis,"DJ Davis, turnover badpass",22-53,player_event,2,872.0,turnover,player,bad_pass
+6653004,2nd Half,91,13:27:00,Jackson St.,Texas Tech,Jackson St.,Chip Brunt,"Chip Brunt, turnover badpass",22-55,player_event,2,807.0,turnover,player,bad_pass
+6653004,2nd Half,151,09:26:00,Jackson St.,Texas Tech,Jackson St.,Blake Nettles,"Blake Nettles, turnover outofbounds",27-63,player_event,2,566.0,turnover,player,other
+6653004,2nd Half,160,08:51:00,Jackson St.,Texas Tech,Jackson St.,Blake Nettles,"Blake Nettles, turnover lostball",27-63,player_event,2,531.0,turnover,player,lost_ball
+6653004,2nd Half,181,07:52:00,Jackson St.,Texas Tech,Jackson St.,AT Manyuon,"AT Manyuon, turnover outofbounds",29-65,player_event,2,472.0,turnover,player,other
+6653004,2nd Half,184,07:31:00,Jackson St.,Texas Tech,Texas Tech,DaKari Spear,"DaKari Spear, turnover badpass",29-65,player_event,2,451.0,turnover,player,bad_pass
+6653004,2nd Half,187,07:26:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, turnover badpass",29-65,player_event,2,446.0,turnover,player,bad_pass
+6653004,2nd Half,203,06:08:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, turnover offensive",32-67,player_event,2,368.0,turnover,player,offensive
+6653004,2nd Half,213,05:18:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, turnover offensive",34-69,player_event,2,318.0,turnover,player,offensive
+6653004,2nd Half,221,05:10:00,Jackson St.,Texas Tech,Jackson St.,Dorian McMillian,"Dorian McMillian, turnover offensive",34-69,player_event,2,310.0,turnover,player,offensive
+6653004,2nd Half,243,03:46:00,Jackson St.,Texas Tech,Jackson St.,Team,"Team, turnover shotclock team;",36-71,player_event,2,226.0,turnover,team,other
+6653004,2nd Half,246,03:34:00,Jackson St.,Texas Tech,Texas Tech,Marial Akuentok,"Marial Akuentok, turnover lostball",36-71,player_event,2,214.0,turnover,player,lost_ball
+6653004,2nd Half,251,02:51:00,Jackson St.,Texas Tech,Texas Tech,Marial Akuentok,"Marial Akuentok, turnover 3sec",39-71,player_event,2,171.0,turnover,player,other
+6653004,2nd Half,253,02:36:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, turnover badpass",39-71,player_event,2,156.0,turnover,player,bad_pass
+6653004,2nd Half,279,01:12:00,Jackson St.,Texas Tech,Jackson St.,Ebo Wilson,"Ebo Wilson, turnover outofbounds",39-76,player_event,2,72.0,turnover,player,other
+6653004,2nd Half,285,00:26:60,Jackson St.,Texas Tech,Texas Tech,Amari Barrett,"Amari Barrett, turnover badpass",39-76,player_event,2,26.6,turnover,player,bad_pass

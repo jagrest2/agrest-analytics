@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653547,1st Half,3,19:38,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, rebound defensive",0-0,player_event,4,Aries Hull defensive rebound,1,1178.0,rebound,defensive,player,False
+6653547,1st Half,5,19:18,Ottawa (KS),Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, rebound defensive",0-0,player_event,7,Jaylen Lawal defensive rebound,1,1158.0,rebound,defensive,player,False
+6653547,1st Half,7,19:06,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, rebound defensive",0-0,player_event,10,Chris Loofe defensive rebound,1,1146.0,rebound,defensive,player,False
+6653547,1st Half,12,18:48,Ottawa (KS),Tulsa,Ottawa (KS),Team,"Team, rebound defensive",0-2,player_event,14,Team defensive rebound,1,1128.0,rebound,defensive,team,False
+6653547,1st Half,14,18:38,Ottawa (KS),Tulsa,Tulsa,Team,"Team, rebound defensive",1-2,player_event,17,Team defensive rebound,1,1118.0,rebound,defensive,team,False
+6653547,1st Half,16,18:31,Ottawa (KS),Tulsa,Tulsa,Macon Emory,"Macon Emory, rebound defensive",1-2,player_event,20,Macon Emory defensive rebound,1,1111.0,rebound,defensive,player,False
+6653547,1st Half,18,18:26,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, rebound defensive",1-2,player_event,23,Aries Hull defensive rebound,1,1106.0,rebound,defensive,player,False
+6653547,1st Half,20,18:09,Ottawa (KS),Tulsa,Tulsa,Kobi Williams,"Kobi Williams, rebound defensive",1-2,player_event,26,Kobi Williams defensive rebound,1,1089.0,rebound,defensive,player,False
+6653547,1st Half,26,17:43,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, rebound defensive",1-4,player_event,32,Aries Hull defensive rebound,1,1063.0,rebound,defensive,player,False
+6653547,1st Half,28,17:16,Ottawa (KS),Tulsa,Tulsa,Macon Emory,"Macon Emory, rebound defensive",1-4,player_event,35,Macon Emory defensive rebound,1,1036.0,rebound,defensive,player,False
+6653547,1st Half,34,16:29,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, rebound defensive",1-7,player_event,41,Aries Hull defensive rebound,1,989.0,rebound,defensive,player,False
+6653547,1st Half,36,16:17,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, rebound defensive",1-7,player_event,44,Chris Loofe defensive rebound,1,977.0,rebound,defensive,player,False
+6653547,1st Half,51,15:42,Ottawa (KS),Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, rebound defensive",1-7,player_event,59,Aleksa Dimitrijevic defensive rebound,1,942.0,rebound,defensive,player,False
+6653547,1st Half,55,15:21,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, rebound defensive",1-7,player_event,64,Myles Rigsby defensive rebound,1,921.0,rebound,defensive,player,False
+6653547,1st Half,60,14:47,Ottawa (KS),Tulsa,Tulsa,Kaleb Banks,"Kaleb Banks, rebound defensive",1-9,player_event,70,Kaleb Banks defensive rebound,1,887.0,rebound,defensive,player,False
+6653547,1st Half,70,14:34,Ottawa (KS),Tulsa,Tulsa,Leon Sifferlin,"Leon Sifferlin, rebound defensive",1-9,player_event,81,Leon Sifferlin defensive rebound,1,874.0,rebound,defensive,player,False
+6653547,1st Half,72,14:25,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, rebound defensive",1-9,player_event,84,Jackson Harding defensive rebound,1,865.0,rebound,defensive,player,False
+6653547,1st Half,74,14:09,Ottawa (KS),Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, rebound defensive",1-9,player_event,87,Aleksa Dimitrijevic defensive rebound,1,849.0,rebound,defensive,player,False
+6653547,1st Half,76,13:54,Ottawa (KS),Tulsa,Ottawa (KS),Landon Braun,"Landon Braun, rebound defensive",1-9,player_event,90,Landon Braun defensive rebound,1,834.0,rebound,defensive,player,False
+6653547,1st Half,78,13:29,Ottawa (KS),Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, rebound defensive",1-9,player_event,93,Aleksa Dimitrijevic defensive rebound,1,809.0,rebound,defensive,player,False
+6653547,1st Half,84,13:07,Ottawa (KS),Tulsa,Ottawa (KS),Team,"Team, rebound defensive",1-9,player_event,100,Team defensive rebound,1,787.0,rebound,defensive,team,False
+6653547,1st Half,87,12:41,Ottawa (KS),Tulsa,Ottawa (KS),Deng Luwal,"Deng Luwal, rebound defensive",1-9,player_event,104,Deng Luwal defensive rebound,1,761.0,rebound,defensive,player,False
+6653547,1st Half,102,11:33,Ottawa (KS),Tulsa,Tulsa,Leon Sifferlin,"Leon Sifferlin, rebound defensive",1-13,player_event,120,Leon Sifferlin defensive rebound,1,693.0,rebound,defensive,player,False
+6653547,1st Half,115,10:51,Ottawa (KS),Tulsa,Tulsa,Leon Sifferlin,"Leon Sifferlin, rebound defensive",1-18,player_event,134,Leon Sifferlin defensive rebound,1,651.0,rebound,defensive,player,False
+6653547,1st Half,117,10:31,Ottawa (KS),Tulsa,Tulsa,Kaleb Banks,"Kaleb Banks, rebound defensive",1-18,player_event,137,Kaleb Banks defensive rebound,1,631.0,rebound,defensive,player,False
+6653547,1st Half,119,10:28,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, rebound defensive",1-18,player_event,140,Jackson Harding defensive rebound,1,628.0,rebound,defensive,player,False
+6653547,1st Half,126,09:04,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, rebound defensive",6-21,player_event,148,Aiden Olmestead defensive rebound,1,544.0,rebound,defensive,player,False
+6653547,1st Half,128,08:44,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, rebound defensive",6-21,player_event,151,Denton Forsythe defensive rebound,1,524.0,rebound,defensive,player,False
+6653547,1st Half,132,08:38,Ottawa (KS),Tulsa,Tulsa,Team,"Team, rebound defensive",6-21,player_event,154,Team defensive rebound,1,518.0,rebound,defensive,team,False
+6653547,1st Half,151,07:17,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, rebound defensive",6-25,player_event,172,Chris Loofe defensive rebound,1,437.0,rebound,defensive,player,False
+6653547,1st Half,156,06:53,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, rebound defensive",6-28,player_event,178,Chris Loofe defensive rebound,1,413.0,rebound,defensive,player,False
+6653547,1st Half,165,06:15,Ottawa (KS),Tulsa,Ottawa (KS),Team,"Team, rebound defensive",6-33,player_event,186,Team defensive rebound,1,375.0,rebound,defensive,team,False
+6653547,1st Half,169,05:53,Ottawa (KS),Tulsa,Tulsa,Kobi Williams,"Kobi Williams, rebound defensive",7-33,player_event,191,Kobi Williams defensive rebound,1,353.0,rebound,defensive,player,False
+6653547,1st Half,171,05:37,Ottawa (KS),Tulsa,Ottawa (KS),Seb Khan,"Seb Khan, rebound defensive",7-33,player_event,194,Seb Khan defensive rebound,1,337.0,rebound,defensive,player,False
+6653547,1st Half,173,05:26,Ottawa (KS),Tulsa,Tulsa,Brent Moss,"Brent Moss, rebound defensive",7-33,player_event,197,Brent Moss defensive rebound,1,326.0,rebound,defensive,player,False
+6653547,1st Half,175,05:11,Ottawa (KS),Tulsa,Ottawa (KS),Landon Braun,"Landon Braun, rebound defensive",7-33,player_event,200,Landon Braun defensive rebound,1,311.0,rebound,defensive,player,False
+6653547,1st Half,184,04:23,Ottawa (KS),Tulsa,Tulsa,Team,"Team, rebound defensive",10-35,player_event,208,Team defensive rebound,1,263.0,rebound,defensive,team,False
+6653547,1st Half,200,03:49,Ottawa (KS),Tulsa,Tulsa,Mike Williams III,"Mike Williams III, rebound defensive",10-36,player_event,225,Mike Williams III defensive rebound,1,229.0,rebound,defensive,player,False
+6653547,1st Half,205,03:24,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, rebound defensive",10-36,player_event,230,Jayven Price defensive rebound,1,204.0,rebound,defensive,player,False
+6653547,1st Half,230,01:29,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, rebound defensive",12-39,player_event,254,Derelle Desire defensive rebound,1,89.0,rebound,defensive,player,False
+6653547,1st Half,236,00:58,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, rebound defensive",12-39,player_event,261,Derelle Desire defensive rebound,1,58.0,rebound,defensive,player,False
+6653547,1st Half,248,00:12,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, rebound defensive",12-42,player_event,273,Derelle Desire defensive rebound,1,12.0,rebound,defensive,player,False
+6653547,1st Half,250,00:00,Ottawa (KS),Tulsa,Tulsa,Leon Sifferlin,"Leon Sifferlin, rebound defensive",12-42,player_event,276,Leon Sifferlin defensive rebound,1,0.0,rebound,defensive,player,False
+6653547,2nd Half,12,19:41,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, rebound defensive",12-42,player_event,13,Chris Loofe defensive rebound,2,1181.0,rebound,defensive,player,False
+6653547,2nd Half,16,19:16,Ottawa (KS),Tulsa,Tulsa,Macon Emory,"Macon Emory, rebound defensive",12-45,player_event,18,Macon Emory defensive rebound,2,1156.0,rebound,defensive,player,False
+6653547,2nd Half,37,16:25,Ottawa (KS),Tulsa,Tulsa,Macon Emory,"Macon Emory, rebound defensive",18-53,player_event,37,Macon Emory defensive rebound,2,985.0,rebound,defensive,player,False
+6653547,2nd Half,49,15:40,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, rebound defensive",21-56,player_event,49,Myles Rigsby defensive rebound,2,940.0,rebound,defensive,player,False
+6653547,2nd Half,58,15:15,Ottawa (KS),Tulsa,Tulsa,Team,"Team, rebound defensive",23-58,player_event,56,Team defensive rebound,2,915.0,rebound,defensive,team,False
+6653547,2nd Half,62,15:15,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, rebound defensive",23-58,player_event,60,Myles Rigsby defensive rebound,2,915.0,rebound,defensive,player,False
+6653547,2nd Half,70,14:45,Ottawa (KS),Tulsa,Tulsa,Team,"Team, rebound defensive",23-61,player_event,67,Team defensive rebound,2,885.0,rebound,defensive,team,False
+6653547,2nd Half,72,14:44,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, rebound defensive",23-61,player_event,69,Aiden Olmestead defensive rebound,2,884.0,rebound,defensive,player,False
+6653547,2nd Half,86,14:13,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, rebound defensive",23-61,player_event,83,Aiden Olmestead defensive rebound,2,853.0,rebound,defensive,player,False
+6653547,2nd Half,92,12:59,Ottawa (KS),Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, rebound defensive",28-61,player_event,90,Aleksa Dimitrijevic defensive rebound,2,779.0,rebound,defensive,player,False
+6653547,2nd Half,103,11:41,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, rebound defensive",31-64,player_event,102,Jayven Price defensive rebound,2,701.0,rebound,defensive,player,False
+6653547,2nd Half,125,10:07,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, rebound defensive",35-68,player_event,123,Derelle Desire defensive rebound,2,607.0,rebound,defensive,player,False
+6653547,2nd Half,129,10:07,Ottawa (KS),Tulsa,Ottawa (KS),Josiah Pattinson,"Josiah Pattinson, rebound defensive",35-69,player_event,126,Josiah Pattinson defensive rebound,2,607.0,rebound,defensive,player,False
+6653547,2nd Half,131,09:51,Ottawa (KS),Tulsa,Tulsa,Brent Moss,"Brent Moss, rebound defensive",35-69,player_event,129,Brent Moss defensive rebound,2,591.0,rebound,defensive,player,False
+6653547,2nd Half,135,09:15,Ottawa (KS),Tulsa,Tulsa,Brent Moss,"Brent Moss, rebound defensive",35-72,player_event,134,Brent Moss defensive rebound,2,555.0,rebound,defensive,player,False
+6653547,2nd Half,137,08:58,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, rebound defensive",35-72,player_event,137,Denton Forsythe defensive rebound,2,538.0,rebound,defensive,player,False
+6653547,2nd Half,141,08:35,Ottawa (KS),Tulsa,Tulsa,Brent Moss,"Brent Moss, rebound defensive",35-75,player_event,142,Brent Moss defensive rebound,2,515.0,rebound,defensive,player,False
+6653547,2nd Half,143,08:14,Ottawa (KS),Tulsa,Ottawa (KS),Josiah Pattinson,"Josiah Pattinson, rebound defensive",35-75,player_event,145,Josiah Pattinson defensive rebound,2,494.0,rebound,defensive,player,False
+6653547,2nd Half,162,06:55,Ottawa (KS),Tulsa,Tulsa,Kobi Williams,"Kobi Williams, rebound defensive",37-80,player_event,165,Kobi Williams defensive rebound,2,415.0,rebound,defensive,player,False
+6653547,2nd Half,176,05:42,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, rebound defensive",43-80,player_event,179,Chris Loofe defensive rebound,2,342.0,rebound,defensive,player,False
+6653547,2nd Half,180,05:42,Ottawa (KS),Tulsa,Tulsa,Team,"Team, rebound defensive",43-80,player_event,182,Team defensive rebound,2,342.0,rebound,defensive,team,False
+6653547,2nd Half,195,04:46,Ottawa (KS),Tulsa,Ottawa (KS),Heustin Stroops,"Heustin Stroops, rebound defensive",43-84,player_event,198,Heustin Stroops defensive rebound,2,286.0,rebound,defensive,player,False
+6653547,2nd Half,211,03:51,Ottawa (KS),Tulsa,Tulsa,Brent Moss,"Brent Moss, rebound defensive",43-88,player_event,213,Brent Moss defensive rebound,2,231.0,rebound,defensive,player,False
+6653547,2nd Half,220,03:36,Ottawa (KS),Tulsa,Ottawa (KS),Carlos Arocho,"Carlos Arocho, rebound defensive",43-89,player_event,221,Carlos Arocho defensive rebound,2,216.0,rebound,defensive,player,False
+6653547,2nd Half,228,02:34,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, rebound defensive",45-91,player_event,230,Derelle Desire defensive rebound,2,154.0,rebound,defensive,player,False
+6653547,2nd Half,247,01:09,Ottawa (KS),Tulsa,Ottawa (KS),Brady Hasch,"Brady Hasch, rebound defensive",48-96,player_event,249,Brady Hasch defensive rebound,2,69.0,rebound,defensive,player,False
+6653547,2nd Half,249,00:57,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, rebound defensive",48-96,player_event,252,Derelle Desire defensive rebound,2,57.0,rebound,defensive,player,False
+6653547,2nd Half,257,00:07,Ottawa (KS),Tulsa,Tulsa,Brent Moss,"Brent Moss, rebound defensive",50-98,player_event,260,Brent Moss defensive rebound,2,7.0,rebound,defensive,player,False

@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653513,1st Half,12,18:02,Vermont,Fairfield,Vermont,Noah Barnett,"Noah Barnett, turnover lostball",5-4,player_event,15,Noah Barnett turnover (lost ball),1,1082.0,turnover,player,lost_ball
+6653513,1st Half,34,15:11,Vermont,Fairfield,Fairfield,Peyton Smith,"Peyton Smith, turnover out of bounds",9-7,player_event,42,Peyton Smith turnover (out of bounds),1,911.0,turnover,player,other
+6653513,1st Half,37,14:16,Vermont,Fairfield,Vermont,Daniil Glazkov,"Daniil Glazkov, turnover badpass",11-9,player_event,45,Daniil Glazkov turnover (bad pass),1,856.0,turnover,player,bad_pass
+6653513,1st Half,42,14:07,Vermont,Fairfield,Fairfield,Tony Williams,"Tony Williams, turnover traveling",11-9,player_event,50,Tony Williams turnover (traveling),1,847.0,turnover,player,travel
+6653513,1st Half,46,13:26,Vermont,Fairfield,Vermont,Daniil Glazkov,"Daniil Glazkov, turnover badpass",11-9,player_event,55,Daniil Glazkov turnover (bad pass),1,806.0,turnover,player,bad_pass
+6653513,1st Half,52,12:36,Vermont,Fairfield,Fairfield,Peyton Smith,"Peyton Smith, turnover offensive",13-11,player_event,62,Peyton Smith turnover (offensive foul),1,756.0,turnover,player,offensive
+6653513,1st Half,67,11:14,Vermont,Fairfield,Vermont,Daniil Glazkov,"Daniil Glazkov, turnover lostball",16-11,player_event,79,Daniil Glazkov turnover (lost ball),1,674.0,turnover,player,lost_ball
+6653513,1st Half,71,10:39,Vermont,Fairfield,Vermont,Daniil Glazkov,"Daniil Glazkov, turnover badpass",16-11,player_event,84,Daniil Glazkov turnover (bad pass),1,639.0,turnover,player,bad_pass
+6653513,1st Half,77,09:54,Vermont,Fairfield,Fairfield,Jah Hatchett,"Jah Hatchett, turnover badpass",18-11,player_event,91,Jah Hatchett turnover (bad pass),1,594.0,turnover,player,bad_pass
+6653513,1st Half,97,07:49,Vermont,Fairfield,Vermont,Gus Yalden,"Gus Yalden, turnover badpass",24-11,player_event,113,Gus Yalden turnover (bad pass),1,469.0,turnover,player,bad_pass
+6653513,1st Half,135,05:53,Vermont,Fairfield,Vermont,Daniil Glazkov,"Daniil Glazkov, turnover traveling",28-16,player_event,154,Daniil Glazkov turnover (traveling),1,353.0,turnover,player,travel
+6653513,1st Half,174,02:15,Vermont,Fairfield,Vermont,Gus Yalden,"Gus Yalden, turnover offensive",34-23,player_event,194,Gus Yalden turnover (offensive foul),1,135.0,turnover,player,offensive
+6653513,1st Half,187,01:18,Vermont,Fairfield,Fairfield,Declan Wucherpfennig,"Declan Wucherpfennig, turnover traveling",36-25,player_event,207,Declan Wucherpfennig turnover (traveling),1,78.0,turnover,player,travel
+6653513,2nd Half,10,18:48,Vermont,Fairfield,Vermont,Will Davies,"Will Davies, turnover badpass",40-27,player_event,8,Will Davies turnover (bad pass),2,1128.0,turnover,player,bad_pass
+6653513,2nd Half,12,18:45,Vermont,Fairfield,Fairfield,Tony Williams,"Tony Williams, turnover lostball",40-27,player_event,10,Tony Williams turnover (lost ball),2,1125.0,turnover,player,lost_ball
+6653513,2nd Half,36,16:08,Vermont,Fairfield,Vermont,Will Davies,"Will Davies, turnover badpass",47-31,player_event,38,Will Davies turnover (bad pass),2,968.0,turnover,player,bad_pass
+6653513,2nd Half,94,10:03,Vermont,Fairfield,Vermont,Gus Yalden,"Gus Yalden, turnover offensive",55-44,player_event,102,Gus Yalden turnover (offensive foul),2,603.0,turnover,player,offensive
+6653513,2nd Half,107,09:37,Vermont,Fairfield,Vermont,Gus Yalden,"Gus Yalden, turnover offensive",55-44,player_event,115,Gus Yalden turnover (offensive foul),2,577.0,turnover,player,offensive
+6653513,2nd Half,179,02:38,Vermont,Fairfield,Vermont,Darrel Yepdo,"Darrel Yepdo, turnover lostball",71-59,player_event,189,Darrel Yepdo turnover (lost ball),2,158.0,turnover,player,lost_ball
+6653513,2nd Half,182,02:13,Vermont,Fairfield,Vermont,Gus Yalden,"Gus Yalden, turnover offensive",71-61,player_event,192,Gus Yalden turnover (offensive foul),2,133.0,turnover,player,offensive
+6653513,2nd Half,191,01:49,Vermont,Fairfield,Fairfield,Cole Edelen,"Cole Edelen, turnover out of bounds",71-61,player_event,201,Cole Edelen turnover (out of bounds),2,109.0,turnover,player,other
+6653513,2nd Half,202,00:46,Vermont,Fairfield,Fairfield,Halon Rawlins,"Halon Rawlins, turnover badpass",75-63,player_event,212,Halon Rawlins turnover (bad pass),2,46.0,turnover,player,bad_pass

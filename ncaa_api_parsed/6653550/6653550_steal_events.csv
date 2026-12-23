@@ -1,0 +1,10 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653550,1st Half,8,18:31,UNC Greensboro,Elon,Elon,Bryson Cokley,"Bryson Cokley, steal",0-2,player_event,10,Cameron Grant turnover (lost ball) (Bryson Cokley steals),1,1111.0,steal
+6653550,1st Half,30,17:03,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, steal",2-4,player_event,34,Caleb Zhu turnover (lost ball) (Dionte Neal steals),1,1023.0,steal
+6653550,1st Half,71,12:49,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, steal",13-13,player_event,75,Hunter Harding turnover (bad pass) (Dionte Neal steals),1,769.0,steal
+6653550,1st Half,138,07:02,UNC Greensboro,Elon,Elon,Raúl Villar,"Raúl Villar, steal",16-27,player_event,148,Cameron Grant turnover (bad pass) (Raúl Villar steals),1,422.0,steal
+6653550,1st Half,213,00:01,UNC Greensboro,Elon,Elon,Isaiah Mbeng,"Isaiah Mbeng, steal",22-39,player_event,229,Brock Mishak turnover (lost ball) (Isaiah Mbeng steals),1,1.0,steal
+6653550,2nd Half,68,12:53,UNC Greensboro,Elon,UNC Greensboro,Cameron Grant,"Cameron Grant, steal",39-48,player_event,73,Raúl Villar turnover (bad pass) (Cameron Grant steals),2,773.0,steal
+6653550,2nd Half,107,09:57,UNC Greensboro,Elon,UNC Greensboro,RJ Greer,"RJ Greer, steal",41-55,player_event,114,Isaiah Mbeng turnover (bad pass) (RJ Greer steals),2,597.0,steal
+6653550,2nd Half,170,04:11,UNC Greensboro,Elon,UNC Greensboro,Cameron Grant,"Cameron Grant, steal",54-63,player_event,185,Joshua Dalton turnover (bad pass) (Cameron Grant steals),2,251.0,steal
+6653550,2nd Half,197,01:22,UNC Greensboro,Elon,UNC Greensboro,RJ Greer,"RJ Greer, steal",65-71,player_event,210,Isaiah Mbeng turnover (lost ball) (RJ Greer steals),2,82.0,steal

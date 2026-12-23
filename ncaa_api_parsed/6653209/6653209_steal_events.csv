@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653209,1st Half,2,19:41,St. Mary-Woods,Southern Ind.,Southern Ind.,Afan Trnka,"Afan Trnka, steal",0-0,player_event,2,Ben Chestnut turnover (bad pass) (Afan Trnka steals),1,1181.0,steal
+6653209,1st Half,47,14:18,St. Mary-Woods,Southern Ind.,Southern Ind.,Josiah Dunham,"Josiah Dunham, steal",4-11,player_event,55,Ben Chestnut turnover (lost ball) (Josiah Dunham steals),1,858.0,steal
+6653209,1st Half,54,13:19,St. Mary-Woods,Southern Ind.,Southern Ind.,Josiah Dunham,"Josiah Dunham, steal",6-15,player_event,62,Cristian Webster turnover (bad pass) (Josiah Dunham steals),1,799.0,steal
+6653209,1st Half,92,11:16,St. Mary-Woods,Southern Ind.,Southern Ind.,Donovan Hunter,"Donovan Hunter, steal",6-24,player_event,99,Marques Cooke turnover (bad pass) (Donovan Hunter steals),1,676.0,steal
+6653209,1st Half,98,10:53,St. Mary-Woods,Southern Ind.,Southern Ind.,Ari Gooch,"Ari Gooch, steal",6-24,player_event,107,Jacob Deister turnover (lost ball) (Ari Gooch steals),1,653.0,steal
+6653209,1st Half,137,08:34,St. Mary-Woods,Southern Ind.,Southern Ind.,Josh Smith,"Josh Smith, steal",10-36,player_event,144,Aiden Austin turnover (bad pass) (Josh Smith steals),1,514.0,steal
+6653209,1st Half,157,06:53,St. Mary-Woods,Southern Ind.,Southern Ind.,Alem Fejzic,"Alem Fejzic, steal",10-42,player_event,164,Kobe Long turnover (lost ball) (Alem Fejzic steals),1,413.0,steal
+6653209,1st Half,203,03:15,St. Mary-Woods,Southern Ind.,Southern Ind.,LA Hayes,"LA Hayes, steal",14-51,player_event,210,Demetrius Moss turnover (lost ball) (LA Hayes steals),1,195.0,steal
+6653209,1st Half,249,00:06,St. Mary-Woods,Southern Ind.,Southern Ind.,Josh Smith,"Josh Smith, steal",17-56,player_event,259,Kevay Shelby turnover (lost ball) (Josh Smith steals),1,6.0,steal
+6653209,2nd Half,40,17:07,St. Mary-Woods,Southern Ind.,Southern Ind.,Kaden Brown,"Kaden Brown, steal",24-69,player_event,41,Camryn Brewer turnover (lost ball) (Kaden Brown steals),2,1027.0,steal
+6653209,2nd Half,108,13:29,St. Mary-Woods,Southern Ind.,Southern Ind.,Ari Gooch,"Ari Gooch, steal",26-77,player_event,106,Kobe Long turnover (lost ball) (Ari Gooch steals),2,809.0,steal
+6653209,2nd Half,117,11:43,St. Mary-Woods,Southern Ind.,Southern Ind.,Ari Gooch,"Ari Gooch, steal",26-81,player_event,116,Jude Vetter turnover (bad pass) (Ari Gooch steals),2,703.0,steal
+6653209,2nd Half,147,10:56,St. Mary-Woods,Southern Ind.,Southern Ind.,Josh Smith,"Josh Smith, steal",26-83,player_event,147,Taylen Absher turnover (bad pass) (Josh Smith steals),2,656.0,steal
+6653209,2nd Half,152,10:22,St. Mary-Woods,Southern Ind.,Southern Ind.,Josh Smith,"Josh Smith, steal",26-83,player_event,153,Taylen Absher turnover (bad pass) (Josh Smith steals),2,622.0,steal
+6653209,2nd Half,160,09:54,St. Mary-Woods,Southern Ind.,Southern Ind.,Yuto Yamanouchi-Williams,"Yuto Yamanouchi-Williams, steal",26-85,player_event,161,Demetrius Moss turnover (bad pass) (Yuto Yamanouchi-Williams steals),2,594.0,steal
+6653209,2nd Half,192,07:27,St. Mary-Woods,Southern Ind.,St. Mary-Woods,Demetrius Moss,"Demetrius Moss, steal",33-93,player_event,194,LA Hayes turnover (lost ball) (Demetrius Moss steals),2,447.0,steal
+6653209,2nd Half,205,06:40,St. Mary-Woods,Southern Ind.,Southern Ind.,Josh Smith,"Josh Smith, steal",37-96,player_event,208,Demetrius Moss turnover (lost ball) (Josh Smith steals),2,400.0,steal
+6653209,2nd Half,265,01:23,St. Mary-Woods,Southern Ind.,St. Mary-Woods,Donavon Barnett,"Donavon Barnett, steal",42-107,player_event,273,LA Hayes turnover (bad pass) (Donavon Barnett steals),2,83.0,steal

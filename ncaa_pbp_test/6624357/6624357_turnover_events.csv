@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6624357,1st Half,6,19:42:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, turnover badpass",0-0,player_event,1,1182.0,turnover,player,bad_pass
+6624357,1st Half,43,15:35:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, turnover badpass",13-3,player_event,1,935.0,turnover,player,bad_pass
+6624357,1st Half,67,13:06:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., turnover lostball",20-3,player_event,1,786.0,turnover,player,lost_ball
+6624357,1st Half,84,12:20:00,Merrimack,App State,App State,Andrin Njock,"Andrin Njock, turnover badpass",23-3,player_event,1,740.0,turnover,player,bad_pass
+6624357,1st Half,126,09:35:00,Merrimack,App State,Merrimack,Jeremiah Anderson,"Jeremiah Anderson, turnover lostball",23-7,player_event,1,575.0,turnover,player,lost_ball
+6624357,1st Half,145,07:25:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, turnover badpass",28-9,player_event,1,445.0,turnover,player,bad_pass
+6624357,1st Half,173,05:40:00,Merrimack,App State,Merrimack,Clen David Jacob Moore,"Clen David Jacob Moore, turnover badpass",32-14,player_event,1,340.0,turnover,player,bad_pass
+6624357,1st Half,175,05:33:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, turnover badpass",32-14,player_event,1,333.0,turnover,player,bad_pass
+6624357,1st Half,180,05:27:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, turnover other",32-16,player_event,1,327.0,turnover,player,other
+6624357,1st Half,193,04:02:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, turnover lostball",33-19,player_event,1,242.0,turnover,player,lost_ball
+6624357,1st Half,202,03:29:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., turnover lostball",33-19,player_event,1,209.0,turnover,player,lost_ball
+6624357,1st Half,231,01:09:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, turnover travel",41-21,player_event,1,69.0,turnover,player,travel
+6624357,2nd Half,10,19:21:00,Merrimack,App State,App State,Jaylen Colon,"Jaylen Colon, turnover badpass",43-23,player_event,2,1161.0,turnover,player,bad_pass
+6624357,2nd Half,17,18:05:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, turnover badpass",45-28,player_event,2,1085.0,turnover,player,bad_pass
+6624357,2nd Half,28,16:59:00,Merrimack,App State,Merrimack,Denver Anglin,"Denver Anglin, turnover outofbounds",45-30,player_event,2,1019.0,turnover,player,other
+6624357,2nd Half,36,15:54:00,Merrimack,App State,Merrimack,Ayden Johnson,"Ayden Johnson, turnover badpass",49-30,player_event,2,954.0,turnover,player,bad_pass
+6624357,2nd Half,49,15:21:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, turnover badpass",51-30,player_event,2,921.0,turnover,player,bad_pass
+6624357,2nd Half,104,10:41:00,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, turnover badpass",55-34,player_event,2,641.0,turnover,player,bad_pass
+6624357,2nd Half,127,08:57:00,Merrimack,App State,App State,Mason Costello,"Mason Costello, turnover lostball",55-37,player_event,2,537.0,turnover,player,lost_ball
+6624357,2nd Half,133,07:56:00,Merrimack,App State,Merrimack,John Skoric,"John Skoric, turnover lostball",55-39,player_event,2,476.0,turnover,player,lost_ball
+6624357,2nd Half,152,07:07:00,Merrimack,App State,Merrimack,Team,"Team, turnover 5sec team;",58-39,player_event,2,427.0,turnover,team,other
+6624357,2nd Half,167,06:09:00,Merrimack,App State,App State,Team,"Team, turnover shotclock team;",59-41,player_event,2,369.0,turnover,team,other
+6624357,2nd Half,170,05:13:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, turnover lostball",59-43,player_event,2,313.0,turnover,player,lost_ball
+6624357,2nd Half,185,03:37:00,Merrimack,App State,App State,Team,"Team, turnover shotclock team;",59-43,player_event,2,217.0,turnover,team,other

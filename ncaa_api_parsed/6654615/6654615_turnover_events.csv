@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654615,1st Half,9,19:00,Davidson,Washington St.,Davidson,Nick Janowski,"Nick Janowski, turnover lostball",2-1,player_event,8,Nick Janowski turnover (lost ball),1,1140.0,turnover,player,lost_ball
+6654615,1st Half,31,16:21,Davidson,Washington St.,Davidson,Sam Brown,"Sam Brown, turnover badpass",7-1,player_event,34,Sam Brown turnover (bad pass),1,981.0,turnover,player,bad_pass
+6654615,1st Half,69,12:00,Davidson,Washington St.,Davidson,Nick Coval,"Nick Coval, turnover lostball",11-7,player_event,79,Nick Coval turnover (lost ball),1,720.0,turnover,player,lost_ball
+6654615,1st Half,95,10:18,Davidson,Washington St.,Davidson,Tom Stoiber,"Tom Stoiber, turnover offensive",13-11,player_event,106,Tom Stoiber turnover (offensive foul),1,618.0,turnover,player,offensive
+6654615,1st Half,126,07:27,Davidson,Washington St.,Washington St.,RJ Jones,"RJ Jones, turnover badpass",19-13,player_event,139,RJ Jones turnover (bad pass),1,447.0,turnover,player,bad_pass
+6654615,1st Half,153,05:22,Davidson,Washington St.,Washington St.,Jamari Phillips,"Jamari Phillips, turnover traveling",25-17,player_event,169,Jamari Phillips turnover (traveling),1,322.0,turnover,player,travel
+6654615,1st Half,164,04:36,Davidson,Washington St.,Davidson,Eetu Heinonen,"Eetu Heinonen, turnover lostball",28-17,player_event,180,Eetu Heinonen turnover (lost ball),1,276.0,turnover,player,lost_ball
+6654615,1st Half,166,04:24,Davidson,Washington St.,Washington St.,Jaylen Harrell,"Jaylen Harrell, turnover badpass",28-17,player_event,182,Jaylen Harrell turnover (bad pass),1,264.0,turnover,player,bad_pass
+6654615,1st Half,183,02:45,Davidson,Washington St.,Washington St.,Ladji Dembele,"Ladji Dembele, turnover lostball",30-20,player_event,203,Ladji Dembele turnover (lost ball),1,165.0,turnover,player,lost_ball
+6654615,1st Half,203,01:51,Davidson,Washington St.,Washington St.,Tyler Kropp,"Tyler Kropp, turnover lostball",31-20,player_event,225,Tyler Kropp turnover (lost ball),1,111.0,turnover,player,lost_ball
+6654615,1st Half,213,00:04,Davidson,Washington St.,Washington St.,Cougars,"Cougars, turnover shot clock violation",34-22,player_event,238,Cougars turnover (shot clock violation),1,4.0,turnover,player,other
+6654615,2nd Half,15,18:54,Davidson,Washington St.,Davidson,Ian Platteeuw,"Ian Platteeuw, turnover badpass",37-24,player_event,14,Ian Platteeuw turnover (bad pass),2,1134.0,turnover,player,bad_pass
+6654615,2nd Half,28,17:28,Davidson,Washington St.,Davidson,Ian Platteeuw,"Ian Platteeuw, turnover traveling",39-24,player_event,26,Ian Platteeuw turnover (traveling),2,1048.0,turnover,player,travel
+6654615,2nd Half,53,15:21,Davidson,Washington St.,Washington St.,Jamari Phillips,"Jamari Phillips, turnover badpass",47-28,player_event,53,Jamari Phillips turnover (bad pass),2,921.0,turnover,player,bad_pass
+6654615,2nd Half,55,15:14,Davidson,Washington St.,Davidson,"JaQualon ""JQ"" Roberts","JaQualon ""JQ"" Roberts, turnover badpass",47-28,player_event,55,"JaQualon ""JQ"" Roberts turnover (bad pass)",2,914.0,turnover,player,bad_pass
+6654615,2nd Half,84,13:19,Davidson,Washington St.,Washington St.,RJ Jones,"RJ Jones, turnover lostball",47-33,player_event,85,RJ Jones turnover (lost ball),2,799.0,turnover,player,lost_ball
+6654615,2nd Half,86,13:15,Davidson,Washington St.,Davidson,Josh Scovens,"Josh Scovens, turnover lostball",47-33,player_event,87,Josh Scovens turnover (lost ball),2,795.0,turnover,player,lost_ball
+6654615,2nd Half,93,12:48,Davidson,Washington St.,Davidson,Nick Janowski,"Nick Janowski, turnover traveling",47-35,player_event,94,Nick Janowski turnover (traveling),2,768.0,turnover,player,travel
+6654615,2nd Half,96,12:19,Davidson,Washington St.,Davidson,Eetu Heinonen,"Eetu Heinonen, turnover traveling",47-38,player_event,97,Eetu Heinonen turnover (traveling),2,739.0,turnover,player,travel
+6654615,2nd Half,131,09:29,Davidson,Washington St.,Davidson,Sam Brown,"Sam Brown, turnover lostball",53-40,player_event,132,Sam Brown turnover (lost ball),2,569.0,turnover,player,lost_ball
+6654615,2nd Half,176,05:27,Davidson,Washington St.,Davidson,Ian Platteeuw,"Ian Platteeuw, turnover badpass",65-51,player_event,178,Ian Platteeuw turnover (bad pass),2,327.0,turnover,player,bad_pass
+6654615,2nd Half,194,04:07,Davidson,Washington St.,Davidson,Sam Brown,"Sam Brown, turnover badpass",65-53,player_event,201,Sam Brown turnover (bad pass),2,247.0,turnover,player,bad_pass
+6654615,2nd Half,202,03:02,Davidson,Washington St.,Washington St.,RJ Jones,"RJ Jones, turnover badpass",69-57,player_event,208,RJ Jones turnover (bad pass),2,182.0,turnover,player,bad_pass

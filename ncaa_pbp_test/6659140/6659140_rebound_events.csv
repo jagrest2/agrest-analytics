@@ -1,0 +1,68 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6659140,1st Half,7,19:34:00,UTSA,San Jose St.,UTSA,Chinedum Okpukpara,"Chinedum Okpukpara, rebound defensive",0-0,player_event,1,1174.0,rebound,defensive,player,False
+6659140,1st Half,22,18:08:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound offensive",5-2,player_event,1,1088.0,rebound,offensive,player,False
+6659140,1st Half,24,17:56:00,UTSA,San Jose St.,UTSA,KJ Tenner,"KJ Tenner, rebound defensive",5-2,player_event,1,1076.0,rebound,defensive,player,False
+6659140,1st Half,26,17:46:00,UTSA,San Jose St.,UTSA,Chinedum Okpukpara,"Chinedum Okpukpara, rebound offensive",5-2,player_event,1,1066.0,rebound,offensive,player,False
+6659140,1st Half,28,17:41:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound defensive",5-2,player_event,1,1061.0,rebound,defensive,player,False
+6659140,1st Half,30,17:33:00,UTSA,San Jose St.,UTSA,JJ Kelly,"JJ Kelly, rebound defensive",5-2,player_event,1,1053.0,rebound,defensive,player,False
+6659140,1st Half,32,17:00:00,UTSA,San Jose St.,UTSA,JJ Kelly,"JJ Kelly, rebound offensive",5-2,player_event,1,1020.0,rebound,offensive,player,False
+6659140,1st Half,34,16:52:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound defensive",5-2,player_event,1,1012.0,rebound,defensive,player,False
+6659140,1st Half,38,16:17:00,UTSA,San Jose St.,San Jose St.,Zine Eddine Bedri,"Zine Eddine Bedri, rebound defensive",5-4,player_event,1,977.0,rebound,defensive,player,False
+6659140,1st Half,62,15:20:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, rebound offensive",7-6,player_event,1,920.0,rebound,offensive,player,False
+6659140,1st Half,65,15:06:00,UTSA,San Jose St.,UTSA,Isaiah Coleman,"Isaiah Coleman, rebound offensive",7-8,player_event,1,906.0,rebound,offensive,player,False
+6659140,1st Half,76,14:28:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, rebound offensive",9-11,player_event,1,868.0,rebound,offensive,player,False
+6659140,1st Half,78,14:10:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, rebound defensive",9-13,player_event,1,850.0,rebound,defensive,player,False
+6659140,1st Half,96,13:20:00,UTSA,San Jose St.,UTSA,Team,"Team, rebound offensivedeadball",12-16,player_event,1,800.0,rebound,offensive,team,True
+6659140,1st Half,98,13:19:00,UTSA,San Jose St.,San Jose St.,Team,"Team, rebound defensive team;",12-16,player_event,1,799.0,rebound,defensive,team,False
+6659140,1st Half,105,12:14:00,UTSA,San Jose St.,San Jose St.,KJ Martin Jr.,"KJ Martin Jr., rebound defensive",14-19,player_event,1,734.0,rebound,defensive,player,False
+6659140,1st Half,107,12:11:00,UTSA,San Jose St.,San Jose St.,Team,"Team, rebound offensive team;",14-19,player_event,1,731.0,rebound,offensive,team,False
+6659140,1st Half,109,11:56:00,UTSA,San Jose St.,UTSA,Jayson Peterson,"Jayson Peterson, rebound defensive",14-19,player_event,1,716.0,rebound,defensive,player,False
+6659140,1st Half,124,11:26:00,UTSA,San Jose St.,UTSA,Josiah LeGree,"Josiah LeGree, rebound defensive",16-19,player_event,1,686.0,rebound,defensive,player,False
+6659140,1st Half,130,10:36:00,UTSA,San Jose St.,San Jose St.,Team,"Team, rebound defensive team;",19-21,player_event,1,636.0,rebound,defensive,team,False
+6659140,1st Half,137,10:02:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound defensive",19-24,player_event,1,602.0,rebound,defensive,player,False
+6659140,1st Half,142,09:48:00,UTSA,San Jose St.,UTSA,Isaiah Watts,"Isaiah Watts, rebound defensive",19-24,player_event,1,588.0,rebound,defensive,player,False
+6659140,1st Half,144,09:38:00,UTSA,San Jose St.,UTSA,JJ Kelly,"JJ Kelly, rebound offensive",19-24,player_event,1,578.0,rebound,offensive,player,False
+6659140,1st Half,160,08:03:00,UTSA,San Jose St.,San Jose St.,KJ Martin Jr.,"KJ Martin Jr., rebound offensive",21-28,player_event,1,483.0,rebound,offensive,player,False
+6659140,1st Half,167,07:40:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, rebound defensive",21-28,player_event,1,460.0,rebound,defensive,player,False
+6659140,1st Half,173,07:10:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, rebound defensive",22-28,player_event,1,430.0,rebound,defensive,player,False
+6659140,1st Half,175,06:48:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, rebound defensive",22-28,player_event,1,408.0,rebound,defensive,player,False
+6659140,1st Half,177,06:25:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, rebound defensive",22-28,player_event,1,385.0,rebound,defensive,player,False
+6659140,1st Half,184,06:05:00,UTSA,San Jose St.,San Jose St.,KJ Martin Jr.,"KJ Martin Jr., rebound defensive",22-28,player_event,1,365.0,rebound,defensive,player,False
+6659140,1st Half,201,05:15:00,UTSA,San Jose St.,San Jose St.,Oliver Kullamäe,"Oliver Kullamäe, rebound defensive",25-28,player_event,1,315.0,rebound,defensive,player,False
+6659140,1st Half,205,04:46:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, rebound defensive",25-30,player_event,1,286.0,rebound,defensive,player,False
+6659140,1st Half,213,04:20:00,UTSA,San Jose St.,San Jose St.,Team,"Team, rebound defensive team;",25-32,player_event,1,260.0,rebound,defensive,team,False
+6659140,1st Half,215,03:58:00,UTSA,San Jose St.,San Jose St.,Zine Eddine Bedri,"Zine Eddine Bedri, rebound offensive",25-32,player_event,1,238.0,rebound,offensive,player,False
+6659140,1st Half,220,03:40:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, rebound defensive",25-34,player_event,1,220.0,rebound,defensive,player,False
+6659140,1st Half,222,03:25:00,UTSA,San Jose St.,San Jose St.,Oliver Kullamäe,"Oliver Kullamäe, rebound defensive",25-34,player_event,1,205.0,rebound,defensive,player,False
+6659140,1st Half,229,02:47:00,UTSA,San Jose St.,UTSA,Team,"Team, rebound offensive team;",25-36,player_event,1,167.0,rebound,offensive,team,False
+6659140,1st Half,234,02:41:00,UTSA,San Jose St.,UTSA,Team,"Team, rebound offensive team;",25-36,player_event,1,161.0,rebound,offensive,team,False
+6659140,1st Half,240,01:51:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound defensive",27-38,player_event,1,111.0,rebound,defensive,player,False
+6659140,1st Half,250,01:22:00,UTSA,San Jose St.,San Jose St.,KJ Martin Jr.,"KJ Martin Jr., rebound defensive",27-40,player_event,1,82.0,rebound,defensive,player,False
+6659140,1st Half,253,00:53:70,UTSA,San Jose St.,San Jose St.,KJ Martin Jr.,"KJ Martin Jr., rebound offensive",27-40,player_event,1,53.7,rebound,offensive,player,False
+6659140,1st Half,259,00:48:50,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, rebound defensive",27-42,player_event,1,48.5,rebound,defensive,player,False
+6659140,1st Half,263,00:25:30,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, rebound defensive",27-45,player_event,1,25.3,rebound,defensive,player,False
+6659140,1st Half,268,00:00:00,UTSA,San Jose St.,UTSA,Team,"Team, rebound defensive team;",27-45,player_event,1,0.0,rebound,defensive,team,False
+6659140,2nd Half,15,19:13:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, rebound defensive",29-46,player_event,2,1153.0,rebound,defensive,player,False
+6659140,2nd Half,22,18:31:00,UTSA,San Jose St.,UTSA,Team,"Team, rebound offensive team;",32-48,player_event,2,1111.0,rebound,offensive,team,False
+6659140,2nd Half,30,17:47:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound defensive",35-48,player_event,2,1067.0,rebound,defensive,player,False
+6659140,2nd Half,34,17:40:00,UTSA,San Jose St.,UTSA,Team,"Team, rebound offensive team;",35-48,player_event,2,1060.0,rebound,offensive,team,False
+6659140,2nd Half,44,16:44:00,UTSA,San Jose St.,San Jose St.,JaVaughn Hannah,"JaVaughn Hannah, rebound defensive",38-50,player_event,2,1004.0,rebound,defensive,player,False
+6659140,2nd Half,60,15:16:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound offensive",38-55,player_event,2,916.0,rebound,offensive,player,False
+6659140,2nd Half,65,14:33:00,UTSA,San Jose St.,San Jose St.,Team,"Team, rebound offensive team;",38-57,player_event,2,873.0,rebound,offensive,team,False
+6659140,2nd Half,79,14:09:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, rebound defensive",40-57,player_event,2,849.0,rebound,defensive,player,False
+6659140,2nd Half,81,13:55:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound offensive",40-57,player_event,2,835.0,rebound,offensive,player,False
+6659140,2nd Half,98,13:21:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, rebound defensive",40-61,player_event,2,801.0,rebound,defensive,player,False
+6659140,2nd Half,119,11:32:00,UTSA,San Jose St.,UTSA,Josiah LeGree,"Josiah LeGree, rebound defensive",43-67,player_event,2,692.0,rebound,defensive,player,False
+6659140,2nd Half,141,10:18:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, rebound defensive",49-70,player_event,2,618.0,rebound,defensive,player,False
+6659140,2nd Half,145,09:23:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, rebound offensive",52-70,player_event,2,563.0,rebound,offensive,player,False
+6659140,2nd Half,147,09:08:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, rebound offensive",52-70,player_event,2,548.0,rebound,offensive,player,False
+6659140,2nd Half,163,07:54:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, rebound defensive",56-70,player_event,2,474.0,rebound,defensive,player,False
+6659140,2nd Half,164,07:48:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, rebound offensive",56-70,player_event,2,468.0,rebound,offensive,player,False
+6659140,2nd Half,172,07:40:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, rebound defensive",56-70,player_event,2,460.0,rebound,defensive,player,False
+6659140,2nd Half,204,05:40:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound defensive",62-76,player_event,2,340.0,rebound,defensive,player,False
+6659140,2nd Half,215,05:02:00,UTSA,San Jose St.,UTSA,Team,"Team, rebound offensivedeadball",62-78,player_event,2,302.0,rebound,offensive,team,True
+6659140,2nd Half,226,04:24:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, rebound defensive",63-80,player_event,2,264.0,rebound,defensive,player,False
+6659140,2nd Half,232,03:39:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, rebound defensive",65-80,player_event,2,219.0,rebound,defensive,player,False
+6659140,2nd Half,256,02:37:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound offensive",69-85,player_event,2,157.0,rebound,offensive,player,False
+6659140,2nd Half,263,01:36:00,UTSA,San Jose St.,San Jose St.,Team,"Team, rebound defensive team;",71-90,player_event,2,96.0,rebound,defensive,team,False
+6659140,2nd Half,273,00:32:40,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, rebound defensive",74-95,player_event,2,32.4,rebound,defensive,player,False

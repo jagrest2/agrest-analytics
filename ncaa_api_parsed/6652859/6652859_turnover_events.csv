@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652859,1st Half,6,19:18,Mississippi Val.,Oklahoma,Oklahoma,Duke Brennan,"Duke Brennan, turnover lostball",0-0,player_event,8,Duke Brennan turnover (lost ball),1,1158.0,turnover,player,lost_ball
+6652859,1st Half,8,19:02,Mississippi Val.,Oklahoma,Mississippi Val.,Caleb Cameron,"Caleb Cameron, turnover lostball",0-0,player_event,10,Caleb Cameron turnover (lost ball),1,1142.0,turnover,player,lost_ball
+6652859,1st Half,24,17:00,Mississippi Val.,Oklahoma,Mississippi Val.,Tymias Williams,"Tymias Williams, turnover traveling",0-2,player_event,30,Tymias Williams turnover (traveling),1,1020.0,turnover,player,travel
+6652859,1st Half,27,16:45,Mississippi Val.,Oklahoma,Oklahoma,Duke Brennan,"Duke Brennan, turnover lostball",0-2,player_event,33,Duke Brennan turnover (lost ball),1,1005.0,turnover,player,lost_ball
+6652859,1st Half,28,16:25,Mississippi Val.,Oklahoma,Mississippi Val.,Eli Pippins,"Eli Pippins, turnover badpass",0-2,player_event,34,Eli Pippins turnover (bad pass),1,985.0,turnover,player,bad_pass
+6652859,1st Half,42,15:35,Mississippi Val.,Oklahoma,Mississippi Val.,AJ Abrams,"AJ Abrams, turnover badpass",0-2,player_event,49,AJ Abrams turnover (bad pass),1,935.0,turnover,player,bad_pass
+6652859,1st Half,46,15:16,Mississippi Val.,Oklahoma,Oklahoma,Xzayvier Brown,"Xzayvier Brown, turnover badpass",0-2,player_event,53,Xzayvier Brown turnover (bad pass),1,916.0,turnover,player,bad_pass
+6652859,1st Half,62,13:06,Mississippi Val.,Oklahoma,Oklahoma,Xzayvier Brown,"Xzayvier Brown, turnover badpass",4-6,player_event,73,Xzayvier Brown turnover (bad pass),1,786.0,turnover,player,bad_pass
+6652859,1st Half,86,11:48,Mississippi Val.,Oklahoma,Mississippi Val.,Caleb Cameron,"Caleb Cameron, turnover lostball",4-9,player_event,100,Caleb Cameron turnover (lost ball),1,708.0,turnover,player,lost_ball
+6652859,1st Half,102,09:43,Mississippi Val.,Oklahoma,Mississippi Val.,Matt Anglo,"Matt Anglo, turnover lostball",4-15,player_event,120,Matt Anglo turnover (lost ball),1,583.0,turnover,player,lost_ball
+6652859,1st Half,138,08:04,Mississippi Val.,Oklahoma,Mississippi Val.,Caleb Cameron,"Caleb Cameron, turnover lostball",5-17,player_event,160,Caleb Cameron turnover (lost ball),1,484.0,turnover,player,lost_ball
+6652859,1st Half,157,06:39,Mississippi Val.,Oklahoma,Mississippi Val.,Eli Pippins,"Eli Pippins, turnover out of bounds",5-19,player_event,181,Eli Pippins turnover (out of bounds),1,399.0,turnover,player,other
+6652859,1st Half,165,05:41,Mississippi Val.,Oklahoma,Mississippi Val.,Matt Anglo,"Matt Anglo, turnover lostball",7-22,player_event,191,Matt Anglo turnover (lost ball),1,341.0,turnover,player,lost_ball
+6652859,1st Half,168,05:25,Mississippi Val.,Oklahoma,Oklahoma,Duke Brennan,"Duke Brennan, turnover badpass",7-22,player_event,194,Duke Brennan turnover (bad pass),1,325.0,turnover,player,bad_pass
+6652859,1st Half,189,04:24,Mississippi Val.,Oklahoma,Oklahoma,Khani Rooths,"Khani Rooths, turnover badpass",10-22,player_event,217,Khani Rooths turnover (bad pass),1,264.0,turnover,player,bad_pass
+6652859,1st Half,196,04:18,Mississippi Val.,Oklahoma,Mississippi Val.,Matt Anglo,"Matt Anglo, turnover badpass",10-22,player_event,224,Matt Anglo turnover (bad pass),1,258.0,turnover,player,bad_pass
+6652859,2nd Half,17,18:36,Mississippi Val.,Oklahoma,Oklahoma,Pop Isaacs,"Pop Isaacs, turnover lostball",26-38,player_event,16,Pop Isaacs turnover (lost ball),2,1116.0,turnover,player,lost_ball
+6652859,2nd Half,25,18:07,Mississippi Val.,Oklahoma,Oklahoma,Xzayvier Brown,"Xzayvier Brown, turnover lostball",26-38,player_event,24,Xzayvier Brown turnover (lost ball),2,1087.0,turnover,player,lost_ball
+6652859,2nd Half,27,18:01,Mississippi Val.,Oklahoma,Mississippi Val.,Tymias Williams,"Tymias Williams, turnover lostball",26-38,player_event,26,Tymias Williams turnover (lost ball),2,1081.0,turnover,player,lost_ball
+6652859,2nd Half,41,17:31,Mississippi Val.,Oklahoma,Mississippi Val.,Tianhao (Howie) Wu,"Tianhao (Howie) Wu, turnover badpass",26-38,player_event,40,Tianhao (Howie) Wu turnover (bad pass),2,1051.0,turnover,player,bad_pass
+6652859,2nd Half,44,17:20,Mississippi Val.,Oklahoma,Oklahoma,Dayton Forsythe,"Dayton Forsythe, turnover badpass",26-38,player_event,43,Dayton Forsythe turnover (bad pass),2,1040.0,turnover,player,bad_pass
+6652859,2nd Half,61,14:47,Mississippi Val.,Oklahoma,Oklahoma,Kai Rogers,"Kai Rogers, turnover badpass",31-43,player_event,61,Kai Rogers turnover (bad pass),2,887.0,turnover,player,bad_pass
+6652859,2nd Half,67,13:41,Mississippi Val.,Oklahoma,Mississippi Val.,Eli Pippins,"Eli Pippins, turnover badpass",31-43,player_event,69,Eli Pippins turnover (bad pass),2,821.0,turnover,player,bad_pass
+6652859,2nd Half,81,13:01,Mississippi Val.,Oklahoma,Mississippi Val.,Matt Anglo,"Matt Anglo, turnover lostball",31-45,player_event,83,Matt Anglo turnover (lost ball),2,781.0,turnover,player,lost_ball
+6652859,2nd Half,87,12:42,Mississippi Val.,Oklahoma,Mississippi Val.,Gabriel Martinez,"Gabriel Martinez, turnover badpass",31-47,player_event,88,Gabriel Martinez turnover (bad pass),2,762.0,turnover,player,bad_pass
+6652859,2nd Half,89,12:29,Mississippi Val.,Oklahoma,Oklahoma,Dayton Forsythe,"Dayton Forsythe, turnover badpass",31-47,player_event,90,Dayton Forsythe turnover (bad pass),2,749.0,turnover,player,bad_pass
+6652859,2nd Half,148,07:45,Mississippi Val.,Oklahoma,Mississippi Val.,Tianhao (Howie) Wu,"Tianhao (Howie) Wu, turnover badpass",40-60,player_event,149,Tianhao (Howie) Wu turnover (bad pass),2,465.0,turnover,player,bad_pass
+6652859,2nd Half,185,04:30,Mississippi Val.,Oklahoma,Mississippi Val.,Caleb Cameron,"Caleb Cameron, turnover badpass",45-72,player_event,190,Caleb Cameron turnover (bad pass),2,270.0,turnover,player,bad_pass
+6652859,2nd Half,249,00:24,Mississippi Val.,Oklahoma,Oklahoma,Tyler Hendricks,"Tyler Hendricks, turnover badpass",56-84,player_event,260,Tyler Hendricks turnover (bad pass),2,24.0,turnover,player,bad_pass

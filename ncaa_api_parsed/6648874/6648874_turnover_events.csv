@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6648874,1st Half,28,18:00,East-West U.,Lindenwood,Lindenwood,Matar Diop,"Matar Diop, turnover badpass",3-7,player_event,26,Matar Diop turnover (bad pass),1,1080.0,turnover,player,bad_pass
+6648874,1st Half,29,17:44,East-West U.,Lindenwood,East-West U.,Caleb Harris,"Caleb Harris, turnover lostball",3-7,player_event,27,Caleb Harris turnover (lost ball),1,1064.0,turnover,player,lost_ball
+6648874,1st Half,74,14:08,East-West U.,Lindenwood,East-West U.,George Stewart,"George Stewart, turnover lostball",9-26,player_event,76,George Stewart turnover (lost ball),1,848.0,turnover,player,lost_ball
+6648874,1st Half,78,13:52,East-West U.,Lindenwood,East-West U.,Chris Hammonds Jr.,"Chris Hammonds Jr., turnover badpass",9-26,player_event,81,Chris Hammonds Jr. turnover (bad pass),1,832.0,turnover,player,bad_pass
+6648874,1st Half,165,07:12,East-West U.,Lindenwood,East-West U.,Phill Berryhill,"Phill Berryhill, turnover lostball",16-46,player_event,174,Phill Berryhill turnover (lost ball),1,432.0,turnover,player,lost_ball
+6648874,1st Half,171,06:42,East-West U.,Lindenwood,East-West U.,Phill Berryhill,"Phill Berryhill, turnover lostball",16-46,player_event,181,Phill Berryhill turnover (lost ball),1,402.0,turnover,player,lost_ball
+6648874,1st Half,190,05:04,East-West U.,Lindenwood,East-West U.,George Stewart,"George Stewart, turnover badpass",16-52,player_event,202,George Stewart turnover (bad pass),1,304.0,turnover,player,bad_pass
+6648874,1st Half,225,02:27,East-West U.,Lindenwood,East-West U.,Chris Hammonds Jr.,"Chris Hammonds Jr., turnover badpass",19-58,player_event,241,Chris Hammonds Jr. turnover (bad pass),1,147.0,turnover,player,bad_pass
+6648874,2nd Half,32,18:23,East-West U.,Lindenwood,Lindenwood,Xavier Spencer,"Xavier Spencer, turnover badpass",27-65,player_event,34,Xavier Spencer turnover (bad pass),2,1103.0,turnover,player,bad_pass
+6648874,2nd Half,40,18:07,East-West U.,Lindenwood,Lindenwood,Xavier Spencer,"Xavier Spencer, turnover lostball",29-65,player_event,42,Xavier Spencer turnover (lost ball),2,1087.0,turnover,player,lost_ball
+6648874,2nd Half,72,14:54,East-West U.,Lindenwood,East-West U.,Caleb Harris,"Caleb Harris, turnover lostball",31-75,player_event,77,Caleb Harris turnover (lost ball),2,894.0,turnover,player,lost_ball
+6648874,2nd Half,84,13:42,East-West U.,Lindenwood,Lindenwood,Makhan Diouf,"Makhan Diouf, turnover lostball",31-77,player_event,91,Makhan Diouf turnover (lost ball),2,822.0,turnover,player,lost_ball
+6648874,2nd Half,86,13:38,East-West U.,Lindenwood,East-West U.,Chris Hammonds Jr.,"Chris Hammonds Jr., turnover badpass",31-77,player_event,93,Chris Hammonds Jr. turnover (bad pass),2,818.0,turnover,player,bad_pass
+6648874,2nd Half,99,12:19,East-West U.,Lindenwood,East-West U.,Caleb Harris,"Caleb Harris, turnover badpass",31-81,player_event,107,Caleb Harris turnover (bad pass),2,739.0,turnover,player,bad_pass
+6648874,2nd Half,136,09:11,East-West U.,Lindenwood,East-West U.,Phill Berryhill,"Phill Berryhill, turnover lostball",31-90,player_event,148,Phill Berryhill turnover (lost ball),2,551.0,turnover,player,lost_ball
+6648874,2nd Half,141,08:39,East-West U.,Lindenwood,Lindenwood,Derek Rollins,"Derek Rollins, turnover badpass",31-92,player_event,154,Derek Rollins turnover (bad pass),2,519.0,turnover,player,bad_pass
+6648874,2nd Half,166,07:12,East-West U.,Lindenwood,East-West U.,Caleb Harris,"Caleb Harris, turnover out of bounds",36-96,player_event,181,Caleb Harris turnover (out of bounds),2,432.0,turnover,player,other
+6648874,2nd Half,193,05:53,East-West U.,Lindenwood,East-West U.,Jaden Garcia,"Jaden Garcia, turnover badpass",36-98,player_event,207,Jaden Garcia turnover (bad pass),2,353.0,turnover,player,bad_pass

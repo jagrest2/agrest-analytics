@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651199,1st Half,25,17:38,Saint Mary's (CA),Nevada,Saint Mary's (CA),Joshua Dent,"Joshua Dent, turnover badpass",9-2,player_event,27,Joshua Dent turnover (bad pass),1,1058.0,turnover,player,bad_pass
+6651199,1st Half,38,15:58,Saint Mary's (CA),Nevada,Saint Mary's (CA),Rory Hawke,"Rory Hawke, turnover lostball",9-5,player_event,42,Rory Hawke turnover (lost ball),1,958.0,turnover,player,lost_ball
+6651199,1st Half,42,15:40,Saint Mary's (CA),Nevada,Saint Mary's (CA),Vangelis Zougris,"Vangelis Zougris, turnover lostball",9-7,player_event,46,Vangelis Zougris turnover (lost ball),1,940.0,turnover,player,lost_ball
+6651199,1st Half,48,15:12,Saint Mary's (CA),Nevada,Nevada,Styles Phipps,"Styles Phipps, turnover offensive",9-9,player_event,53,Styles Phipps turnover (offensive foul),1,912.0,turnover,player,offensive
+6651199,1st Half,89,11:23,Saint Mary's (CA),Nevada,Nevada,TJ Coulter,"TJ Coulter, turnover badpass",17-16,player_event,98,TJ Coulter turnover (bad pass),1,683.0,turnover,player,bad_pass
+6651199,1st Half,114,09:28,Saint Mary's (CA),Nevada,Saint Mary's (CA),Jeremy Dent-Smith,"Jeremy Dent-Smith, turnover badpass",19-19,player_event,124,Jeremy Dent-Smith turnover (bad pass),1,568.0,turnover,player,bad_pass
+6651199,1st Half,133,07:27,Saint Mary's (CA),Nevada,Nevada,SJ Madison,"SJ Madison, turnover badpass",25-23,player_event,144,SJ Madison turnover (bad pass),1,447.0,turnover,player,bad_pass
+6651199,1st Half,148,06:36,Saint Mary's (CA),Nevada,Saint Mary's (CA),Luke Fennell,"Luke Fennell, turnover lostball",27-25,player_event,160,Luke Fennell turnover (lost ball),1,396.0,turnover,player,lost_ball
+6651199,1st Half,186,04:15,Saint Mary's (CA),Nevada,Nevada,Peter Bandelj,"Peter Bandelj, turnover lostball",29-32,player_event,199,Peter Bandelj turnover (lost ball),1,255.0,turnover,player,lost_ball
+6651199,1st Half,200,03:22,Saint Mary's (CA),Nevada,Nevada,Elijah Price,"Elijah Price, turnover lostball",32-34,player_event,213,Elijah Price turnover (lost ball),1,202.0,turnover,player,lost_ball
+6651199,1st Half,225,01:26,Saint Mary's (CA),Nevada,Saint Mary's (CA),Joshua Dent,"Joshua Dent, turnover badpass",32-40,player_event,241,Joshua Dent turnover (bad pass),1,86.0,turnover,player,bad_pass
+6651199,2nd Half,11,19:43,Saint Mary's (CA),Nevada,Saint Mary's (CA),Vangelis Zougris,"Vangelis Zougris, turnover lostball",35-42,player_event,11,Vangelis Zougris turnover (lost ball),2,1183.0,turnover,player,lost_ball
+6651199,2nd Half,46,16:19,Saint Mary's (CA),Nevada,Nevada,Peyton White,"Peyton White, turnover lostball",42-49,player_event,52,Peyton White turnover (lost ball),2,979.0,turnover,player,lost_ball
+6651199,2nd Half,83,12:37,Saint Mary's (CA),Nevada,Nevada,Myles Walker,"Myles Walker, turnover traveling",50-53,player_event,90,Myles Walker turnover (traveling),2,757.0,turnover,player,travel
+6651199,2nd Half,122,09:22,Saint Mary's (CA),Nevada,Nevada,Keyon Kensie Jr.,"Keyon Kensie Jr., turnover lostball",53-58,player_event,133,Keyon Kensie Jr. turnover (lost ball),2,562.0,turnover,player,lost_ball
+6651199,2nd Half,143,08:28,Saint Mary's (CA),Nevada,Nevada,Styles Phipps,"Styles Phipps, turnover badpass",53-60,player_event,153,Styles Phipps turnover (bad pass),2,508.0,turnover,player,bad_pass
+6651199,2nd Half,145,08:27,Saint Mary's (CA),Nevada,Saint Mary's (CA),Jeremy Dent-Smith,"Jeremy Dent-Smith, turnover badpass",53-60,player_event,155,Jeremy Dent-Smith turnover (bad pass),2,507.0,turnover,player,bad_pass
+6651199,2nd Half,175,06:03,Saint Mary's (CA),Nevada,Saint Mary's (CA),Joshua Dent,"Joshua Dent, turnover offensive",58-65,player_event,184,Joshua Dent turnover (offensive foul),2,363.0,turnover,player,offensive
+6651199,2nd Half,182,05:24,Saint Mary's (CA),Nevada,Nevada,Myles Walker,"Myles Walker, turnover badpass",60-67,player_event,190,Myles Walker turnover (bad pass),2,324.0,turnover,player,bad_pass
+6651199,2nd Half,186,05:13,Saint Mary's (CA),Nevada,Saint Mary's (CA),Vangelis Zougris,"Vangelis Zougris, turnover lostball",60-67,player_event,194,Vangelis Zougris turnover (lost ball),2,313.0,turnover,player,lost_ball
+6651199,2nd Half,229,01:48,Saint Mary's (CA),Nevada,Nevada,Elijah Price,"Elijah Price, turnover lostball",69-75,player_event,237,Elijah Price turnover (lost ball),2,108.0,turnover,player,lost_ball
+6651199,2nd Half,237,01:20,Saint Mary's (CA),Nevada,Nevada,Elijah Price,"Elijah Price, turnover lostball",71-75,player_event,244,Elijah Price turnover (lost ball),2,80.0,turnover,player,lost_ball

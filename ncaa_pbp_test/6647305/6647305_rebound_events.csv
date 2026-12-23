@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6647305,1st Half,7,19:39:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, rebound defensive",0-0,player_event,1,1179.0,rebound,defensive,player,False
+6647305,1st Half,12,18:52:00,Pepperdine,Cornell,Pepperdine,Evan Haywood,"Evan Haywood, rebound defensive",0-2,player_event,1,1132.0,rebound,defensive,player,False
+6647305,1st Half,21,17:52:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, rebound offensive",5-2,player_event,1,1072.0,rebound,offensive,player,False
+6647305,1st Half,23,17:51:00,Pepperdine,Cornell,Cornell,Anthony Nimani,"Anthony Nimani, rebound defensive",5-2,player_event,1,1071.0,rebound,defensive,player,False
+6647305,1st Half,30,16:30:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, rebound defensive",7-8,player_event,1,990.0,rebound,defensive,player,False
+6647305,1st Half,32,16:13:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, rebound defensive",7-8,player_event,1,973.0,rebound,defensive,player,False
+6647305,1st Half,49,16:04:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, rebound offensive",7-8,player_event,1,964.0,rebound,offensive,player,False
+6647305,1st Half,52,15:51:00,Pepperdine,Cornell,Pepperdine,Anto Balian,"Anto Balian, rebound offensive",7-8,player_event,1,951.0,rebound,offensive,player,False
+6647305,1st Half,55,15:19:00,Pepperdine,Cornell,Pepperdine,Youri Fritz,"Youri Fritz, rebound defensive",9-8,player_event,1,919.0,rebound,defensive,player,False
+6647305,1st Half,72,14:13:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, rebound defensive",12-11,player_event,1,853.0,rebound,defensive,player,False
+6647305,1st Half,74,13:51:00,Pepperdine,Cornell,Cornell,Ryan Burbach,"Ryan Burbach, rebound defensive",12-11,player_event,1,831.0,rebound,defensive,player,False
+6647305,1st Half,76,13:33:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, rebound defensive",12-11,player_event,1,813.0,rebound,defensive,player,False
+6647305,1st Half,81,12:45:00,Pepperdine,Cornell,Cornell,Luke Kennevan,"Luke Kennevan, rebound defensive",14-14,player_event,1,765.0,rebound,defensive,player,False
+6647305,1st Half,108,10:54:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, rebound offensive",18-17,player_event,1,654.0,rebound,offensive,player,False
+6647305,1st Half,114,10:34:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, rebound defensive",20-20,player_event,1,634.0,rebound,defensive,player,False
+6647305,1st Half,127,09:58:00,Pepperdine,Cornell,Pepperdine,Oliver Kanden,"Oliver Kanden, rebound offensive",20-22,player_event,1,598.0,rebound,offensive,player,False
+6647305,1st Half,129,09:50:00,Pepperdine,Cornell,Cornell,Anthony Nimani,"Anthony Nimani, rebound defensive",20-22,player_event,1,590.0,rebound,defensive,player,False
+6647305,1st Half,135,09:31:00,Pepperdine,Cornell,Cornell,Team,"Team, rebound defensive team;",21-24,player_event,1,571.0,rebound,defensive,team,False
+6647305,1st Half,142,09:16:00,Pepperdine,Cornell,Pepperdine,Anto Balian,"Anto Balian, rebound defensive",21-24,player_event,1,556.0,rebound,defensive,player,False
+6647305,1st Half,149,08:54:00,Pepperdine,Cornell,Pepperdine,Oliver Kanden,"Oliver Kanden, rebound offensive",23-24,player_event,1,534.0,rebound,offensive,player,False
+6647305,1st Half,161,08:27:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, rebound offensive",25-24,player_event,1,507.0,rebound,offensive,player,False
+6647305,1st Half,164,08:21:00,Pepperdine,Cornell,Pepperdine,Youri Fritz,"Youri Fritz, rebound defensive",25-24,player_event,1,501.0,rebound,defensive,player,False
+6647305,1st Half,166,08:09:00,Pepperdine,Cornell,Cornell,Blake Lecklitner,"Blake Lecklitner, rebound defensive",25-24,player_event,1,489.0,rebound,defensive,player,False
+6647305,1st Half,168,07:57:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, rebound defensive",25-24,player_event,1,477.0,rebound,defensive,player,False
+6647305,1st Half,182,07:29:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, rebound offensive",25-24,player_event,1,449.0,rebound,offensive,player,False
+6647305,1st Half,185,07:10:00,Pepperdine,Cornell,Pepperdine,Will McClendon,"Will McClendon, rebound offensive",25-26,player_event,1,430.0,rebound,offensive,player,False
+6647305,1st Half,198,06:58:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, rebound offensive",25-27,player_event,1,418.0,rebound,offensive,player,False
+6647305,1st Half,204,06:34:00,Pepperdine,Cornell,Cornell,Team,"Team, rebound defensivedeadball",25-27,player_event,1,394.0,rebound,defensive,team,True
+6647305,1st Half,208,06:08:00,Pepperdine,Cornell,Pepperdine,Jahari Williamson,"Jahari Williamson, rebound defensive",25-27,player_event,1,368.0,rebound,defensive,player,False
+6647305,1st Half,210,06:01:00,Pepperdine,Cornell,Cornell,Ryan Burbach,"Ryan Burbach, rebound defensive",25-27,player_event,1,361.0,rebound,defensive,player,False
+6647305,1st Half,219,05:34:00,Pepperdine,Cornell,Pepperdine,Will McClendon,"Will McClendon, rebound defensive",25-30,player_event,1,334.0,rebound,defensive,player,False
+6647305,1st Half,228,05:15:00,Pepperdine,Cornell,Cornell,Ryan Burbach,"Ryan Burbach, rebound offensive",27-30,player_event,1,315.0,rebound,offensive,player,False
+6647305,1st Half,230,04:59:00,Pepperdine,Cornell,Cornell,Luke Kennevan,"Luke Kennevan, rebound offensive",27-30,player_event,1,299.0,rebound,offensive,player,False
+6647305,1st Half,232,04:58:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, rebound defensive",27-30,player_event,1,298.0,rebound,defensive,player,False
+6647305,1st Half,234,04:50:00,Pepperdine,Cornell,Pepperdine,Team,"Team, rebound offensivedeadball",27-30,player_event,1,290.0,rebound,offensive,team,True
+6647305,1st Half,243,04:46:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, rebound offensive",27-30,player_event,1,286.0,rebound,offensive,player,False
+6647305,1st Half,258,04:15:00,Pepperdine,Cornell,Pepperdine,Team,"Team, rebound offensivedeadball",29-32,player_event,1,255.0,rebound,offensive,team,True
+6647305,1st Half,264,03:48:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, rebound defensive",30-32,player_event,1,228.0,rebound,defensive,player,False
+6647305,1st Half,269,03:35:00,Pepperdine,Cornell,Pepperdine,Team,"Team, rebound defensive team;",30-32,player_event,1,215.0,rebound,defensive,team,False
+6647305,1st Half,288,02:18:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, rebound offensive",34-36,player_event,1,138.0,rebound,offensive,player,False
+6647305,1st Half,300,01:50:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, rebound defensive",34-40,player_event,1,110.0,rebound,defensive,player,False
+6647305,1st Half,306,01:25:00,Pepperdine,Cornell,Cornell,Mikehi Williams,"Mikehi Williams, rebound offensive",34-42,player_event,1,85.0,rebound,offensive,player,False
+6647305,1st Half,317,00:44:00,Pepperdine,Cornell,Pepperdine,Jahari Williamson,"Jahari Williamson, rebound offensive",37-46,player_event,1,44.0,rebound,offensive,player,False
+6647305,1st Half,329,00:01:10,Pepperdine,Cornell,Cornell,Team,"Team, rebound offensivedeadball",40-46,player_event,1,1.1,rebound,offensive,team,True
+6647305,2nd Half,8,19:33:00,Pepperdine,Cornell,Pepperdine,Jahari Williamson,"Jahari Williamson, rebound defensive",40-46,player_event,2,1173.0,rebound,defensive,player,False
+6647305,2nd Half,20,17:42:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, rebound offensive",47-51,player_event,2,1062.0,rebound,offensive,player,False
+6647305,2nd Half,22,17:35:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, rebound defensive",47-51,player_event,2,1055.0,rebound,defensive,player,False
+6647305,2nd Half,24,17:26:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, rebound defensive",47-51,player_event,2,1046.0,rebound,defensive,player,False
+6647305,2nd Half,54,16:38:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, rebound offensive",47-57,player_event,2,998.0,rebound,offensive,player,False
+6647305,2nd Half,58,16:22:00,Pepperdine,Cornell,Cornell,Team,"Team, rebound defensive team;",47-57,player_event,2,982.0,rebound,defensive,team,False
+6647305,2nd Half,61,15:48:00,Pepperdine,Cornell,Pepperdine,Anto Balian,"Anto Balian, rebound offensive",47-59,player_event,2,948.0,rebound,offensive,player,False
+6647305,2nd Half,63,15:42:00,Pepperdine,Cornell,Pepperdine,Youri Fritz,"Youri Fritz, rebound offensive",47-59,player_event,2,942.0,rebound,offensive,player,False
+6647305,2nd Half,79,14:33:00,Pepperdine,Cornell,Pepperdine,Oliver Kanden,"Oliver Kanden, rebound defensive",49-62,player_event,2,873.0,rebound,defensive,player,False
+6647305,2nd Half,81,14:17:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, rebound offensive",49-62,player_event,2,857.0,rebound,offensive,player,False
+6647305,2nd Half,83,14:14:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, rebound offensive",49-62,player_event,2,854.0,rebound,offensive,player,False
+6647305,2nd Half,93,13:49:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, rebound offensive",52-62,player_event,2,829.0,rebound,offensive,player,False
+6647305,2nd Half,95,13:43:00,Pepperdine,Cornell,Cornell,Mikehi Williams,"Mikehi Williams, rebound offensive",52-62,player_event,2,823.0,rebound,offensive,player,False
+6647305,2nd Half,99,13:35:00,Pepperdine,Cornell,Cornell,Luke Kennevan,"Luke Kennevan, rebound defensive",52-64,player_event,2,815.0,rebound,defensive,player,False
+6647305,2nd Half,112,13:12:00,Pepperdine,Cornell,Pepperdine,Team,"Team, rebound offensivedeadball",52-66,player_event,2,792.0,rebound,offensive,team,True
+6647305,2nd Half,122,12:10:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, rebound offensive",55-68,player_event,2,730.0,rebound,offensive,player,False
+6647305,2nd Half,170,09:51:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, rebound offensive",68-75,player_event,2,591.0,rebound,offensive,player,False
+6647305,2nd Half,174,09:19:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, rebound defensive",68-75,player_event,2,559.0,rebound,defensive,player,False
+6647305,2nd Half,194,08:11:00,Pepperdine,Cornell,Cornell,Jacob Beccles,"Jacob Beccles, rebound defensive",70-78,player_event,2,491.0,rebound,defensive,player,False
+6647305,2nd Half,208,07:29:00,Pepperdine,Cornell,Pepperdine,Evan Haywood,"Evan Haywood, rebound defensive",70-80,player_event,2,449.0,rebound,defensive,player,False
+6647305,2nd Half,215,07:00:00,Pepperdine,Cornell,Pepperdine,Evan Haywood,"Evan Haywood, rebound defensive",72-80,player_event,2,420.0,rebound,defensive,player,False
+6647305,2nd Half,218,06:40:00,Pepperdine,Cornell,Cornell,Mikehi Williams,"Mikehi Williams, rebound defensive",72-80,player_event,2,400.0,rebound,defensive,player,False
+6647305,2nd Half,220,06:03:00,Pepperdine,Cornell,Pepperdine,Team,"Team, rebound offensivedeadball",72-82,player_event,2,363.0,rebound,offensive,team,True
+6647305,2nd Half,233,05:38:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, rebound defensive",73-82,player_event,2,338.0,rebound,defensive,player,False
+6647305,2nd Half,235,05:15:00,Pepperdine,Cornell,Pepperdine,Jahari Williamson,"Jahari Williamson, rebound defensive",73-82,player_event,2,315.0,rebound,defensive,player,False
+6647305,2nd Half,249,04:17:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, rebound defensive",76-82,player_event,2,257.0,rebound,defensive,player,False
+6647305,2nd Half,251,03:59:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, rebound defensive",76-82,player_event,2,239.0,rebound,defensive,player,False
+6647305,2nd Half,261,03:39:00,Pepperdine,Cornell,Cornell,Team,"Team, rebound offensive team;",76-82,player_event,2,219.0,rebound,offensive,team,False
+6647305,2nd Half,264,03:29:00,Pepperdine,Cornell,Pepperdine,Will McClendon,"Will McClendon, rebound defensive",76-82,player_event,2,209.0,rebound,defensive,player,False
+6647305,2nd Half,275,02:23:00,Pepperdine,Cornell,Pepperdine,Team,"Team, rebound offensivedeadball",79-82,player_event,2,143.0,rebound,offensive,team,True
+6647305,2nd Half,282,01:57:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, rebound defensive",80-82,player_event,2,117.0,rebound,defensive,player,False
+6647305,2nd Half,285,01:40:00,Pepperdine,Cornell,Cornell,Anthony Nimani,"Anthony Nimani, rebound defensive",80-82,player_event,2,100.0,rebound,defensive,player,False
+6647305,2nd Half,301,00:55:60,Pepperdine,Cornell,Pepperdine,Evan Haywood,"Evan Haywood, rebound offensive",83-84,player_event,2,55.6,rebound,offensive,player,False
+6647305,2nd Half,306,00:30:50,Pepperdine,Cornell,Cornell,Team,"Team, rebound offensivedeadball",85-84,player_event,2,30.5,rebound,offensive,team,True
+6647305,2nd Half,309,00:28:70,Pepperdine,Cornell,Cornell,Anthony Nimani,"Anthony Nimani, rebound offensive",85-84,player_event,2,28.7,rebound,offensive,player,False
+6647305,2nd Half,315,00:06:10,Pepperdine,Cornell,Cornell,Jacob Beccles,"Jacob Beccles, rebound defensive",85-86,player_event,2,6.1,rebound,defensive,player,False
+6647305,2nd Half,330,00:03:70,Pepperdine,Cornell,Pepperdine,Evan Haywood,"Evan Haywood, rebound defensive",85-86,player_event,2,3.7,rebound,defensive,player,False
+6647305,2nd Half,331,00:00:10,Pepperdine,Cornell,Pepperdine,Team,"Team, rebound offensivedeadball",85-86,player_event,2,0.1,rebound,offensive,team,True

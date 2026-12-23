@@ -1,0 +1,18 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653010,1st Half,10,18:54,Stetson,Clemson,Stetson,Thiago Sucatzky,"Thiago Sucatzky, turnover badpass",0-2,player_event,13,Thiago Sucatzky turnover (bad pass),1,1134.0,turnover,player,bad_pass
+6653010,1st Half,75,13:40,Stetson,Clemson,Stetson,Alex Doyle,"Alex Doyle, turnover badpass",7-14,player_event,80,Alex Doyle turnover (bad pass),1,820.0,turnover,player,bad_pass
+6653010,1st Half,93,12:16,Stetson,Clemson,Stetson,Roman Miller,"Roman Miller, turnover traveling",10-19,player_event,96,Roman Miller turnover (traveling),1,736.0,turnover,player,travel
+6653010,1st Half,96,11:36,Stetson,Clemson,Stetson,Thiago Sucatzky,"Thiago Sucatzky, turnover lostball",10-22,player_event,99,Thiago Sucatzky turnover (lost ball),1,696.0,turnover,player,lost_ball
+6653010,1st Half,184,03:30,Stetson,Clemson,Stetson,Magnus Entenmann,"Magnus Entenmann, turnover traveling",24-43,player_event,187,Magnus Entenmann turnover (traveling),1,210.0,turnover,player,travel
+6653010,1st Half,198,01:26,Stetson,Clemson,Stetson,Mason Fuentes,"Mason Fuentes, turnover badpass",24-47,player_event,205,Mason Fuentes turnover (bad pass),1,86.0,turnover,player,bad_pass
+6653010,1st Half,200,01:22,Stetson,Clemson,Clemson,Cole Certa,"Cole Certa, turnover badpass",24-47,player_event,207,Cole Certa turnover (bad pass),1,82.0,turnover,player,bad_pass
+6653010,1st Half,210,00:46,Stetson,Clemson,Stetson,Alex Doyle,"Alex Doyle, turnover badpass",24-49,player_event,217,Alex Doyle turnover (bad pass),1,46.0,turnover,player,bad_pass
+6653010,2nd Half,24,18:01,Stetson,Clemson,Stetson,Sean Morgan,"Sean Morgan, turnover badpass",29-51,player_event,23,Sean Morgan turnover (bad pass),2,1081.0,turnover,player,bad_pass
+6653010,2nd Half,26,18:01,Stetson,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, turnover badpass",29-51,player_event,25,Liutauras Lelevicius turnover (bad pass),2,1081.0,turnover,player,bad_pass
+6653010,2nd Half,29,17:16,Stetson,Clemson,Clemson,David Fuchs,"David Fuchs, turnover badpass",31-51,player_event,28,David Fuchs turnover (bad pass),2,1036.0,turnover,player,bad_pass
+6653010,2nd Half,43,16:33,Stetson,Clemson,Stetson,Collin Kuhl,"Collin Kuhl, turnover offensive",33-54,player_event,42,Collin Kuhl turnover (offensive foul),2,993.0,turnover,player,offensive
+6653010,2nd Half,58,14:27,Stetson,Clemson,Clemson,Ace Buckner,"Ace Buckner, turnover badpass",40-57,player_event,58,Ace Buckner turnover (bad pass),2,867.0,turnover,player,bad_pass
+6653010,2nd Half,86,11:56,Stetson,Clemson,Clemson,Ace Buckner,"Ace Buckner, turnover lostball",45-62,player_event,89,Ace Buckner turnover (lost ball),2,716.0,turnover,player,lost_ball
+6653010,2nd Half,99,10:27,Stetson,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, turnover lostball",49-68,player_event,102,Liutauras Lelevicius turnover (lost ball),2,627.0,turnover,player,lost_ball
+6653010,2nd Half,147,05:40,Stetson,Clemson,Clemson,Cole Certa,"Cole Certa, turnover badpass",53-76,player_event,157,Cole Certa turnover (bad pass),2,340.0,turnover,player,bad_pass
+6653010,2nd Half,164,04:39,Stetson,Clemson,Clemson,Dallas Thomas,"Dallas Thomas, turnover badpass",58-77,player_event,173,Dallas Thomas turnover (bad pass),2,279.0,turnover,player,bad_pass

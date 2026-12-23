@@ -1,0 +1,571 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type
+6649078,1st Half,1,20:00:00,Louisville,Memphis,,,game start,,game_marker,1,1200.0,game_marker
+6649078,1st Half,2,20:00:00,Louisville,Memphis,,,jumpball startperiod,,game_marker,1,1200.0,game_marker
+6649078,1st Half,3,20:00:00,Louisville,Memphis,,,period start,,game_marker,1,1200.0,game_marker
+6649078,1st Half,4,19:59:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, jumpball won",0-0,player_event,1,1199.0,jump_ball
+6649078,1st Half,5,19:59:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, jumpball lost",0-0,player_event,1,1199.0,jump_ball
+6649078,1st Half,6,19:48:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, turnover travel",0-0,player_event,1,1188.0,turnover
+6649078,1st Half,7,19:31:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, 3pt jumpshot fromturnover;  missed",0-0,player_event,1,1171.0,three_point_shot
+6649078,1st Half,8,19:26:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",0-0,player_event,1,1166.0,rebound
+6649078,1st Half,9,19:20:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt turnaroundjumpshot pointsinthepaint;  made",0-2,player_event,1,1160.0,two_point_shot
+6649078,1st Half,10,18:51:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, turnover badpass",0-2,player_event,1,1131.0,turnover
+6649078,1st Half,11,18:51:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, steal",0-2,player_event,1,1131.0,steal
+6649078,1st Half,12,18:40:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, turnover badpass",0-2,player_event,1,1120.0,turnover
+6649078,1st Half,13,18:40:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, steal",0-2,player_event,1,1120.0,steal
+6649078,1st Half,14,18:25:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, 2pt drivinglayup fromturnover;pointsinthepaint;  made",2-2,player_event,1,1105.0,two_point_shot
+6649078,1st Half,15,17:56:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foul offensive",2-2,player_event,1,1076.0,foul_committed
+6649078,1st Half,16,17:56:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, turnover offensive",2-2,player_event,1,1076.0,turnover
+6649078,1st Half,17,17:56:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foulon",2-2,player_event,1,1076.0,foul_drawn
+6649078,1st Half,18,17:47:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, 3pt jumpshot fromturnover;  made",5-2,player_event,1,1067.0,three_point_shot
+6649078,1st Half,19,17:47:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, assist",5-2,player_event,1,1067.0,assist
+6649078,1st Half,20,17:27:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt drivinglayup pointsinthepaint;  missed",5-2,player_event,1,1047.0,two_point_shot
+6649078,1st Half,21,17:23:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",5-2,player_event,1,1043.0,rebound
+6649078,1st Half,22,17:16:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt jumpshot   made",8-2,player_event,1,1036.0,three_point_shot
+6649078,1st Half,23,17:16:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, assist",8-2,player_event,1,1036.0,assist
+6649078,1st Half,24,17:01:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 3pt jumpshot blocked;  missed",8-2,player_event,1,1021.0,three_point_shot
+6649078,1st Half,25,17:01:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, block",8-2,player_event,1,1021.0,block
+6649078,1st Half,26,16:57:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, rebound defensive",8-2,player_event,1,1017.0,rebound
+6649078,1st Half,27,16:44:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 3pt jumpshot   missed",8-2,player_event,1,1004.0,three_point_shot
+6649078,1st Half,28,16:41:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",8-2,player_event,1,1001.0,rebound
+6649078,1st Half,29,16:16:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, substitution out",8-3,player_event,1,976.0,substitution
+6649078,1st Half,30,16:16:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, substitution out",8-3,player_event,1,976.0,substitution
+6649078,1st Half,31,16:16:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, substitution out",8-3,player_event,1,976.0,substitution
+6649078,1st Half,32,16:16:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, substitution in",8-3,player_event,1,976.0,substitution
+6649078,1st Half,33,16:16:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, substitution in",8-3,player_event,1,976.0,substitution
+6649078,1st Half,34,16:16:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution out",8-3,player_event,1,976.0,substitution
+6649078,1st Half,35,16:16:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution out",8-3,player_event,1,976.0,substitution
+6649078,1st Half,36,16:16:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution in",8-3,player_event,1,976.0,substitution
+6649078,1st Half,37,16:16:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution in",8-3,player_event,1,976.0,substitution
+6649078,1st Half,38,16:16:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2   made",8-4,player_event,1,976.0,free_throw
+6649078,1st Half,39,16:16:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2   made",8-3,player_event,1,976.0,free_throw
+6649078,1st Half,40,16:16:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",8-2,player_event,1,976.0,foul_drawn
+6649078,1st Half,41,16:16:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, foul personal shooting;2freethrow;",8-2,player_event,1,976.0,foul_committed
+6649078,1st Half,42,16:16:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, substitution in",8-3,player_event,1,976.0,substitution
+6649078,1st Half,43,16:05:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, assist",10-4,player_event,1,965.0,assist
+6649078,1st Half,44,16:05:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., 2pt dunk pointsinthepaint;  made",10-4,player_event,1,965.0,two_point_shot
+6649078,1st Half,45,15:54:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 3pt pullupjumpshot   missed",10-4,player_event,1,954.0,three_point_shot
+6649078,1st Half,46,15:51:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, rebound defensive",10-4,player_event,1,951.0,rebound
+6649078,1st Half,47,15:42:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, 3pt jumpshot   made",13-4,player_event,1,942.0,three_point_shot
+6649078,1st Half,48,15:42:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, assist",13-4,player_event,1,942.0,assist
+6649078,1st Half,49,15:31:00,Louisville,Memphis,,,timeout commercial,,game_marker,1,931.0,game_marker
+6649078,1st Half,50,15:31:00,Louisville,Memphis,Memphis,Team,"Team, timeout short",13-4,player_event,1,931.0,timeout
+6649078,1st Half,51,15:31:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution out",13-4,player_event,1,931.0,substitution
+6649078,1st Half,52,15:31:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution in",13-4,player_event,1,931.0,substitution
+6649078,1st Half,53,15:31:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution in",13-4,player_event,1,931.0,substitution
+6649078,1st Half,54,15:31:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, substitution out",13-4,player_event,1,931.0,substitution
+6649078,1st Half,55,15:20:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, 3pt jumpshot   missed",13-4,player_event,1,920.0,three_point_shot
+6649078,1st Half,56,15:15:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",13-4,player_event,1,915.0,rebound
+6649078,1st Half,57,15:12:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 2pt layup pointsinthepaint;fastbreak;  made",15-4,player_event,1,912.0,two_point_shot
+6649078,1st Half,58,15:12:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, assist",15-4,player_event,1,912.0,assist
+6649078,1st Half,59,14:46:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, turnover lostball",15-4,player_event,1,886.0,turnover
+6649078,1st Half,60,14:46:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, steal",15-4,player_event,1,886.0,steal
+6649078,1st Half,61,14:44:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, foul personal",15-4,player_event,1,884.0,foul_committed
+6649078,1st Half,62,14:44:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, foulon",15-4,player_event,1,884.0,foul_drawn
+6649078,1st Half,63,14:44:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, substitution out",15-4,player_event,1,884.0,substitution
+6649078,1st Half,64,14:44:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, substitution in",15-4,player_event,1,884.0,substitution
+6649078,1st Half,65,14:39:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt dunk fromturnover;pointsinthepaint;  made",17-4,player_event,1,879.0,two_point_shot
+6649078,1st Half,66,14:39:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, assist",17-4,player_event,1,879.0,assist
+6649078,1st Half,67,14:26:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, turnover badpass",17-4,player_event,1,866.0,turnover
+6649078,1st Half,68,14:26:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, steal",17-4,player_event,1,866.0,steal
+6649078,1st Half,69,14:23:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",19-4,player_event,1,863.0,two_point_shot
+6649078,1st Half,70,14:23:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, foul personal shooting;1freethrow;",19-4,player_event,1,863.0,foul_committed
+6649078,1st Half,71,14:23:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foulon",19-4,player_event,1,863.0,foul_drawn
+6649078,1st Half,72,14:23:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, freethrow 1of1 fastbreak;fromturnover;  made",20-4,player_event,1,863.0,free_throw
+6649078,1st Half,73,14:23:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, substitution out",20-4,player_event,1,863.0,substitution
+6649078,1st Half,74,14:23:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution in",20-4,player_event,1,863.0,substitution
+6649078,1st Half,75,14:08:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt pullupjumpshot pointsinthepaint;  made",20-6,player_event,1,848.0,two_point_shot
+6649078,1st Half,76,13:52:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt pullupjumpshot   made",23-6,player_event,1,832.0,three_point_shot
+6649078,1st Half,77,13:35:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, 2pt floatingjumpshot pointsinthepaint;  made",23-8,player_event,1,815.0,two_point_shot
+6649078,1st Half,78,13:25:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, turnover badpass",23-8,player_event,1,805.0,turnover
+6649078,1st Half,79,13:25:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, steal",23-8,player_event,1,805.0,steal
+6649078,1st Half,80,13:20:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, 2pt layup fromturnover;pointsinthepaint;  missed",23-8,player_event,1,800.0,two_point_shot
+6649078,1st Half,81,13:17:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",23-8,player_event,1,797.0,rebound
+6649078,1st Half,82,13:15:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 2pt layup pointsinthepaint;fastbreak;  made",25-8,player_event,1,795.0,two_point_shot
+6649078,1st Half,83,13:15:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, assist",25-8,player_event,1,795.0,assist
+6649078,1st Half,84,12:58:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, foul personal shooting;2freethrow;",25-8,player_event,1,778.0,foul_committed
+6649078,1st Half,85,12:58:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, substitution in",25-9,player_event,1,778.0,substitution
+6649078,1st Half,86,12:58:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, freethrow 2of2   made",25-10,player_event,1,778.0,free_throw
+6649078,1st Half,87,12:58:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution in",25-9,player_event,1,778.0,substitution
+6649078,1st Half,88,12:58:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",25-8,player_event,1,778.0,foul_drawn
+6649078,1st Half,89,12:58:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, substitution out",25-9,player_event,1,778.0,substitution
+6649078,1st Half,90,12:58:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, substitution in",25-9,player_event,1,778.0,substitution
+6649078,1st Half,91,12:58:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, substitution out",25-9,player_event,1,778.0,substitution
+6649078,1st Half,92,12:58:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, freethrow 1of2   made",25-9,player_event,1,778.0,free_throw
+6649078,1st Half,93,12:58:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution out",25-9,player_event,1,778.0,substitution
+6649078,1st Half,94,12:51:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, steal",25-10,player_event,1,771.0,steal
+6649078,1st Half,95,12:51:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, turnover lostball",25-10,player_event,1,771.0,turnover
+6649078,1st Half,96,12:29:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, 3pt jumpshot fromturnover;  missed",25-10,player_event,1,749.0,three_point_shot
+6649078,1st Half,97,12:25:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",25-10,player_event,1,745.0,rebound
+6649078,1st Half,98,12:18:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt stepbackjumpshot   made",28-10,player_event,1,738.0,three_point_shot
+6649078,1st Half,99,12:16:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, substitution out",28-10,player_event,1,736.0,substitution
+6649078,1st Half,100,12:16:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, substitution in",28-10,player_event,1,736.0,substitution
+6649078,1st Half,101,12:04:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, foulon",28-10,player_event,1,724.0,foul_drawn
+6649078,1st Half,102,12:04:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution out",28-11,player_event,1,724.0,substitution
+6649078,1st Half,103,12:04:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 1of2   made",28-11,player_event,1,724.0,free_throw
+6649078,1st Half,104,12:04:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 2of2   made",28-12,player_event,1,724.0,free_throw
+6649078,1st Half,105,12:04:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution in",28-11,player_event,1,724.0,substitution
+6649078,1st Half,106,12:04:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution out",28-11,player_event,1,724.0,substitution
+6649078,1st Half,107,12:04:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, substitution in",28-11,player_event,1,724.0,substitution
+6649078,1st Half,108,12:04:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, foul personal shooting;2freethrow;",28-10,player_event,1,724.0,foul_committed
+6649078,1st Half,109,11:58:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, steal",28-12,player_event,1,718.0,steal
+6649078,1st Half,110,11:58:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, turnover badpass",28-12,player_event,1,718.0,turnover
+6649078,1st Half,111,11:54:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",28-14,player_event,1,714.0,two_point_shot
+6649078,1st Half,112,11:53:00,Louisville,Memphis,,,timeout commercial,,game_marker,1,713.0,game_marker
+6649078,1st Half,113,11:53:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, foulon",28-14,player_event,1,713.0,foul_drawn
+6649078,1st Half,114,11:53:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, foul personal",28-14,player_event,1,713.0,foul_committed
+6649078,1st Half,115,11:53:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution out",28-14,player_event,1,713.0,substitution
+6649078,1st Half,116,11:53:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution in",28-14,player_event,1,713.0,substitution
+6649078,1st Half,117,11:34:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, foul personal",28-14,player_event,1,694.0,foul_committed
+6649078,1st Half,118,11:34:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foulon",28-14,player_event,1,694.0,foul_drawn
+6649078,1st Half,119,11:19:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 2pt stepbackjumpshot   made",30-14,player_event,1,679.0,two_point_shot
+6649078,1st Half,120,11:00:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, 3pt jumpshot   made",30-17,player_event,1,660.0,three_point_shot
+6649078,1st Half,121,11:00:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",30-17,player_event,1,660.0,assist
+6649078,1st Half,122,10:47:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt layup pointsinthepaint;blocked;  missed",30-17,player_event,1,647.0,two_point_shot
+6649078,1st Half,123,10:47:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, block",30-17,player_event,1,647.0,block
+6649078,1st Half,124,10:47:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound offensive",30-17,player_event,1,647.0,rebound
+6649078,1st Half,125,10:47:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt layup 2ndchance;pointsinthepaint;  made",32-17,player_event,1,647.0,two_point_shot
+6649078,1st Half,126,10:47:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, substitution in",33-17,player_event,1,647.0,substitution
+6649078,1st Half,127,10:47:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, foulon",32-17,player_event,1,647.0,foul_drawn
+6649078,1st Half,128,10:47:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, freethrow 1of1 2ndchance;  made",33-17,player_event,1,647.0,free_throw
+6649078,1st Half,129,10:47:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution out",33-17,player_event,1,647.0,substitution
+6649078,1st Half,130,10:47:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, foul personal shooting;1freethrow;",32-17,player_event,1,647.0,foul_committed
+6649078,1st Half,131,10:34:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, turnover badpass",33-17,player_event,1,634.0,turnover
+6649078,1st Half,132,10:34:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, substitution out",33-17,player_event,1,634.0,substitution
+6649078,1st Half,133,10:34:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, substitution in",33-17,player_event,1,634.0,substitution
+6649078,1st Half,134,10:29:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, turnover lostball",33-17,player_event,1,629.0,turnover
+6649078,1st Half,135,10:29:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, steal",33-17,player_event,1,629.0,steal
+6649078,1st Half,136,10:25:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, 2pt drivinglayup fromturnover;pointsinthepaint;  missed",33-17,player_event,1,625.0,two_point_shot
+6649078,1st Half,137,10:22:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, rebound defensive",33-17,player_event,1,622.0,rebound
+6649078,1st Half,138,10:19:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution out",33-17,player_event,1,619.0,substitution
+6649078,1st Half,139,10:19:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution in",33-17,player_event,1,619.0,substitution
+6649078,1st Half,140,10:12:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt drivinglayup pointsinthepaint;blocked;  missed",33-17,player_event,1,612.0,two_point_shot
+6649078,1st Half,141,10:12:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, block",33-17,player_event,1,612.0,block
+6649078,1st Half,142,10:11:00,Louisville,Memphis,Memphis,Team,"Team, rebound defensive team;",33-17,player_event,1,611.0,rebound
+6649078,1st Half,143,09:53:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, freethrow 1of2   made",33-18,player_event,1,593.0,free_throw
+6649078,1st Half,144,09:53:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, foul personal shooting;2freethrow;",33-17,player_event,1,593.0,foul_committed
+6649078,1st Half,145,09:53:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",33-17,player_event,1,593.0,foul_drawn
+6649078,1st Half,146,09:53:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, substitution out",33-18,player_event,1,593.0,substitution
+6649078,1st Half,147,09:53:00,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, substitution in",33-18,player_event,1,593.0,substitution
+6649078,1st Half,148,09:53:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, freethrow 2of2   missed",33-18,player_event,1,593.0,free_throw
+6649078,1st Half,149,09:51:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, rebound defensive",33-18,player_event,1,591.0,rebound
+6649078,1st Half,150,09:43:00,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, foul personal oneandone;",33-18,player_event,1,583.0,foul_committed
+6649078,1st Half,151,09:43:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foulon",33-18,player_event,1,583.0,foul_drawn
+6649078,1st Half,152,09:43:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, freethrow 1of2   made",34-18,player_event,1,583.0,free_throw
+6649078,1st Half,153,09:43:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, freethrow 2of2   made",35-18,player_event,1,583.0,free_throw
+6649078,1st Half,154,09:35:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, 2pt floatingjumpshot pointsinthepaint;  missed",35-18,player_event,1,575.0,two_point_shot
+6649078,1st Half,155,09:32:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, rebound defensive",35-18,player_event,1,572.0,rebound
+6649078,1st Half,156,09:30:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foul offensive",35-18,player_event,1,570.0,foul_committed
+6649078,1st Half,157,09:30:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, turnover offensive",35-18,player_event,1,570.0,turnover
+6649078,1st Half,158,09:30:00,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, foulon",35-18,player_event,1,570.0,foul_drawn
+6649078,1st Half,159,09:30:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, substitution out",35-18,player_event,1,570.0,substitution
+6649078,1st Half,160,09:30:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution in",35-18,player_event,1,570.0,substitution
+6649078,1st Half,161,09:30:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution out",35-18,player_event,1,570.0,substitution
+6649078,1st Half,162,09:30:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution in",35-18,player_event,1,570.0,substitution
+6649078,1st Half,163,09:16:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 3pt jumpshot fromturnover;  missed",35-18,player_event,1,556.0,three_point_shot
+6649078,1st Half,164,09:14:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., foul personal",35-18,player_event,1,554.0,foul_committed
+6649078,1st Half,165,09:14:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, rebound offensive",35-18,player_event,1,554.0,rebound
+6649078,1st Half,166,09:14:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, foulon",35-18,player_event,1,554.0,foul_drawn
+6649078,1st Half,167,09:05:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt layup 2ndchance;fromturnover;pointsinthepaint;  missed",35-18,player_event,1,545.0,two_point_shot
+6649078,1st Half,168,09:03:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, rebound defensive",35-18,player_event,1,543.0,rebound
+6649078,1st Half,169,09:00:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt layup pointsinthepaint;  missed",35-18,player_event,1,540.0,two_point_shot
+6649078,1st Half,170,08:57:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, rebound offensive",35-18,player_event,1,537.0,rebound
+6649078,1st Half,171,08:55:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt layup 2ndchance;pointsinthepaint;  missed",35-18,player_event,1,535.0,two_point_shot
+6649078,1st Half,172,08:52:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, rebound defensive",35-18,player_event,1,532.0,rebound
+6649078,1st Half,173,08:49:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution out",35-21,player_event,1,529.0,substitution
+6649078,1st Half,174,08:49:00,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, freethrow 1of1 fastbreak;  made",35-21,player_event,1,529.0,free_throw
+6649078,1st Half,175,08:49:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, substitution in",35-20,player_event,1,529.0,substitution
+6649078,1st Half,176,08:49:00,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, 2pt drivinglayup pointsinthepaint;fastbreak;  made",35-20,player_event,1,529.0,two_point_shot
+6649078,1st Half,177,08:49:00,Louisville,Memphis,Louisville,LJ Wells,"LJ Wells, substitution in",35-21,player_event,1,529.0,substitution
+6649078,1st Half,178,08:49:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., foul personal shooting;1freethrow;",35-20,player_event,1,529.0,foul_committed
+6649078,1st Half,179,08:49:00,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, foulon",35-20,player_event,1,529.0,foul_drawn
+6649078,1st Half,180,08:49:00,Louisville,Memphis,Memphis,Josh Holloway,"Josh Holloway, substitution out",35-20,player_event,1,529.0,substitution
+6649078,1st Half,181,08:23:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt pullupjumpshot   missed",35-21,player_event,1,503.0,three_point_shot
+6649078,1st Half,182,08:19:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, substitution out",35-21,player_event,1,499.0,substitution
+6649078,1st Half,183,08:19:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, substitution in",35-21,player_event,1,499.0,substitution
+6649078,1st Half,184,08:19:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution in",35-21,player_event,1,499.0,substitution
+6649078,1st Half,185,08:19:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, substitution out",35-21,player_event,1,499.0,substitution
+6649078,1st Half,186,08:19:00,Louisville,Memphis,Memphis,Team,"Team, rebound defensive team;",35-21,player_event,1,499.0,rebound
+6649078,1st Half,187,08:07:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt turnaroundjumpshot pointsinthepaint;  missed",35-21,player_event,1,487.0,two_point_shot
+6649078,1st Half,188,08:03:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, rebound offensive",35-21,player_event,1,483.0,rebound
+6649078,1st Half,189,08:03:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, 2pt layup 2ndchance;pointsinthepaint;  made",35-23,player_event,1,483.0,two_point_shot
+6649078,1st Half,190,07:50:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, 3pt jumpshot   made",38-23,player_event,1,470.0,three_point_shot
+6649078,1st Half,191,07:50:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, assist",38-23,player_event,1,470.0,assist
+6649078,1st Half,192,07:25:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, 2pt dunk pointsinthepaint;  made",38-25,player_event,1,445.0,two_point_shot
+6649078,1st Half,193,07:25:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",38-25,player_event,1,445.0,assist
+6649078,1st Half,194,07:17:00,Louisville,Memphis,Louisville,Team,"Team, timeout short",38-25,player_event,1,437.0,timeout
+6649078,1st Half,195,07:17:00,Louisville,Memphis,,,timeout commercial,,game_marker,1,437.0,game_marker
+6649078,1st Half,196,07:17:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution in",38-25,player_event,1,437.0,substitution
+6649078,1st Half,197,07:17:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution out",38-25,player_event,1,437.0,substitution
+6649078,1st Half,198,07:17:00,Louisville,Memphis,Louisville,LJ Wells,"LJ Wells, substitution out",38-25,player_event,1,437.0,substitution
+6649078,1st Half,199,07:17:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, substitution in",38-25,player_event,1,437.0,substitution
+6649078,1st Half,200,07:04:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 3pt pullupjumpshot   missed",38-25,player_event,1,424.0,three_point_shot
+6649078,1st Half,201,07:00:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",38-25,player_event,1,420.0,rebound
+6649078,1st Half,202,06:54:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt drivinglayup pointsinthepaint;  missed",38-25,player_event,1,414.0,two_point_shot
+6649078,1st Half,203,06:52:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., rebound defensive",38-25,player_event,1,412.0,rebound
+6649078,1st Half,204,06:41:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, foul personal oneandone;",38-25,player_event,1,401.0,foul_committed
+6649078,1st Half,205,06:41:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., foulon",38-25,player_event,1,401.0,foul_drawn
+6649078,1st Half,206,06:40:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., freethrow 1of1   missed",38-25,player_event,1,400.0,free_throw
+6649078,1st Half,207,06:39:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, rebound defensive",38-25,player_event,1,399.0,rebound
+6649078,1st Half,208,06:19:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 3pt jumpshot   made",38-28,player_event,1,379.0,three_point_shot
+6649078,1st Half,209,06:19:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",38-28,player_event,1,379.0,assist
+6649078,1st Half,210,06:07:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., 2pt layup pointsinthepaint;  made",40-28,player_event,1,367.0,two_point_shot
+6649078,1st Half,211,06:07:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, assist",40-28,player_event,1,367.0,assist
+6649078,1st Half,212,05:49:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, substitution out",40-28,player_event,1,349.0,substitution
+6649078,1st Half,213,05:49:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, substitution in",40-28,player_event,1,349.0,substitution
+6649078,1st Half,214,05:49:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution out",40-28,player_event,1,349.0,substitution
+6649078,1st Half,215,05:49:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution in",40-28,player_event,1,349.0,substitution
+6649078,1st Half,216,05:38:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt layup pointsinthepaint;  missed",40-28,player_event,1,338.0,two_point_shot
+6649078,1st Half,217,05:38:00,Louisville,Memphis,Memphis,Team,"Team, rebound offensive team;",40-28,player_event,1,338.0,rebound
+6649078,1st Half,218,05:38:00,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, substitution out",40-28,player_event,1,338.0,substitution
+6649078,1st Half,219,05:38:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, substitution in",40-28,player_event,1,338.0,substitution
+6649078,1st Half,220,05:34:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, 2pt drivinglayup 2ndchance;pointsinthepaint;  made",40-30,player_event,1,334.0,two_point_shot
+6649078,1st Half,221,05:34:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, assist",40-30,player_event,1,334.0,assist
+6649078,1st Half,222,05:16:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt layup pointsinthepaint;  missed",40-30,player_event,1,316.0,two_point_shot
+6649078,1st Half,223,05:14:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, rebound defensive",40-30,player_event,1,314.0,rebound
+6649078,1st Half,224,05:13:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, foul personal oneandone;",40-30,player_event,1,313.0,foul_committed
+6649078,1st Half,225,05:13:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, foulon",40-30,player_event,1,313.0,foul_drawn
+6649078,1st Half,226,05:13:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution out",40-30,player_event,1,313.0,substitution
+6649078,1st Half,227,05:13:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution in",40-30,player_event,1,313.0,substitution
+6649078,1st Half,228,05:12:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, freethrow 1of1   missed",40-30,player_event,1,312.0,free_throw
+6649078,1st Half,229,05:11:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., rebound defensive",40-30,player_event,1,311.0,rebound
+6649078,1st Half,230,04:49:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt turnaroundjumpshot pointsinthepaint;  missed",40-30,player_event,1,289.0,two_point_shot
+6649078,1st Half,231,04:46:00,Louisville,Memphis,Louisville,Team,"Team, jumpball heldball",40-30,player_event,1,286.0,jump_ball
+6649078,1st Half,232,04:46:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound offensive",40-30,player_event,1,286.0,rebound
+6649078,1st Half,233,04:46:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution out",40-30,player_event,1,286.0,substitution
+6649078,1st Half,234,04:46:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, substitution in",40-30,player_event,1,286.0,substitution
+6649078,1st Half,235,04:43:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., 3pt jumpshot 2ndchance;  missed",40-30,player_event,1,283.0,three_point_shot
+6649078,1st Half,236,04:39:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, rebound offensive",40-30,player_event,1,279.0,rebound
+6649078,1st Half,237,04:37:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, assist",43-30,player_event,1,277.0,assist
+6649078,1st Half,238,04:37:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt jumpshot 2ndchance;  made",43-30,player_event,1,277.0,three_point_shot
+6649078,1st Half,239,04:13:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt drivinglayup pointsinthepaint;  missed",43-30,player_event,1,253.0,two_point_shot
+6649078,1st Half,240,04:11:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, rebound defensive",43-30,player_event,1,251.0,rebound
+6649078,1st Half,241,04:11:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, foul personal oneandone;",43-30,player_event,1,251.0,foul_committed
+6649078,1st Half,242,04:11:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, freethrow 2of2   made",45-30,player_event,1,251.0,free_throw
+6649078,1st Half,243,04:11:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, substitution out",43-30,player_event,1,251.0,substitution
+6649078,1st Half,244,04:11:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution in",43-30,player_event,1,251.0,substitution
+6649078,1st Half,245,04:11:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, freethrow 1of2   made",44-30,player_event,1,251.0,free_throw
+6649078,1st Half,246,04:11:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution out",44-30,player_event,1,251.0,substitution
+6649078,1st Half,247,04:11:00,Louisville,Memphis,Louisville,Isaac Ellis,"Isaac Ellis, substitution in",44-30,player_event,1,251.0,substitution
+6649078,1st Half,248,04:11:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, foulon",43-30,player_event,1,251.0,foul_drawn
+6649078,1st Half,249,03:56:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, 2pt layup pointsinthepaint;blocked;  missed",45-30,player_event,1,236.0,two_point_shot
+6649078,1st Half,250,03:56:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, block",45-30,player_event,1,236.0,block
+6649078,1st Half,251,03:52:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound defensive",45-30,player_event,1,232.0,rebound
+6649078,1st Half,252,03:50:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution out",45-30,player_event,1,230.0,substitution
+6649078,1st Half,253,03:50:00,Louisville,Memphis,,,timeout commercial,,game_marker,1,230.0,game_marker
+6649078,1st Half,254,03:50:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, foulon",45-30,player_event,1,230.0,foul_drawn
+6649078,1st Half,255,03:50:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, foul personal shooting;2freethrow;",45-30,player_event,1,230.0,foul_committed
+6649078,1st Half,256,03:50:00,Louisville,Memphis,Louisville,Isaac Ellis,"Isaac Ellis, substitution out",45-30,player_event,1,230.0,substitution
+6649078,1st Half,257,03:50:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, freethrow 1of2 fastbreak;  made",46-30,player_event,1,230.0,free_throw
+6649078,1st Half,258,03:50:00,Louisville,Memphis,Louisville,LJ Wells,"LJ Wells, substitution in",45-30,player_event,1,230.0,substitution
+6649078,1st Half,259,03:50:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution in",45-30,player_event,1,230.0,substitution
+6649078,1st Half,260,03:49:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, freethrow 2of2 fastbreak;  missed",46-30,player_event,1,229.0,free_throw
+6649078,1st Half,261,03:48:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, rebound defensive",46-30,player_event,1,228.0,rebound
+6649078,1st Half,262,03:20:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, 2pt stepbackjumpshot   made",46-32,player_event,1,200.0,two_point_shot
+6649078,1st Half,263,03:20:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, assist",46-32,player_event,1,200.0,assist
+6649078,1st Half,264,02:52:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, 3pt jumpshot   missed",46-32,player_event,1,172.0,three_point_shot
+6649078,1st Half,265,02:49:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, rebound defensive",46-32,player_event,1,169.0,rebound
+6649078,1st Half,266,02:24:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, 2pt turnaroundjumpshot   made",46-34,player_event,1,144.0,two_point_shot
+6649078,1st Half,267,02:12:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 2pt drivinglayup pointsinthepaint;blocked;  missed",46-34,player_event,1,132.0,two_point_shot
+6649078,1st Half,268,02:12:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, block",46-34,player_event,1,132.0,block
+6649078,1st Half,269,02:09:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound offensive",46-34,player_event,1,129.0,rebound
+6649078,1st Half,270,02:08:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 2pt layup 2ndchance;pointsinthepaint;  made",48-34,player_event,1,128.0,two_point_shot
+6649078,1st Half,271,01:51:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, 3pt jumpshot   missed",48-34,player_event,1,111.0,three_point_shot
+6649078,1st Half,272,01:47:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound offensive",48-34,player_event,1,107.0,rebound
+6649078,1st Half,273,01:43:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, 3pt jumpshot 2ndchance;  missed",48-34,player_event,1,103.0,three_point_shot
+6649078,1st Half,274,01:40:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, foul personal 2freethrow;",48-34,player_event,1,100.0,foul_committed
+6649078,1st Half,275,01:40:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, foulon",48-34,player_event,1,100.0,foul_drawn
+6649078,1st Half,276,01:40:00,Louisville,Memphis,Louisville,Team,"Team, rebound defensivedeadball",48-34,player_event,1,100.0,rebound
+6649078,1st Half,277,01:40:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, substitution out",48-34,player_event,1,100.0,substitution
+6649078,1st Half,278,01:40:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution in",48-34,player_event,1,100.0,substitution
+6649078,1st Half,279,01:40:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, freethrow 1of2   missed",48-34,player_event,1,100.0,free_throw
+6649078,1st Half,280,01:40:00,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",48-34,player_event,1,100.0,rebound
+6649078,1st Half,281,01:40:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, freethrow 2of2   made",49-34,player_event,1,100.0,free_throw
+6649078,1st Half,282,01:20:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, 2pt layup pointsinthepaint;  made",49-36,player_event,1,80.0,two_point_shot
+6649078,1st Half,283,01:20:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, assist",49-36,player_event,1,80.0,assist
+6649078,1st Half,284,01:12:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, foul personal 2freethrow;",49-36,player_event,1,72.0,foul_committed
+6649078,1st Half,285,01:12:00,Louisville,Memphis,Louisville,LJ Wells,"LJ Wells, foulon",49-36,player_event,1,72.0,foul_drawn
+6649078,1st Half,286,01:12:00,Louisville,Memphis,Louisville,LJ Wells,"LJ Wells, freethrow 1of2   missed",49-36,player_event,1,72.0,free_throw
+6649078,1st Half,287,01:12:00,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",49-36,player_event,1,72.0,rebound
+6649078,1st Half,288,01:12:00,Louisville,Memphis,Louisville,LJ Wells,"LJ Wells, freethrow 2of2   made",50-36,player_event,1,72.0,free_throw
+6649078,1st Half,289,01:12:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, substitution in",49-36,player_event,1,72.0,substitution
+6649078,1st Half,290,01:12:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution out",49-36,player_event,1,72.0,substitution
+6649078,1st Half,291,01:12:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, substitution in",49-36,player_event,1,72.0,substitution
+6649078,1st Half,292,01:12:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution out",49-36,player_event,1,72.0,substitution
+6649078,1st Half,293,00:50:70,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt pullupjumpshot   missed",50-36,player_event,1,50.7,two_point_shot
+6649078,1st Half,294,00:47:70,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound offensive",50-36,player_event,1,47.7,rebound
+6649078,1st Half,295,00:45:40,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, assist",50-39,player_event,1,45.4,assist
+6649078,1st Half,296,00:45:40,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, 3pt jumpshot 2ndchance;  made",50-39,player_event,1,45.4,three_point_shot
+6649078,1st Half,297,00:45:20,Louisville,Memphis,Louisville,LJ Wells,"LJ Wells, substitution out",50-39,player_event,1,45.2,substitution
+6649078,1st Half,298,00:45:20,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution in",50-39,player_event,1,45.2,substitution
+6649078,1st Half,299,00:45:20,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, substitution in",50-39,player_event,1,45.2,substitution
+6649078,1st Half,300,00:45:20,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, substitution out",50-39,player_event,1,45.2,substitution
+6649078,1st Half,301,00:45:20,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, freethrow 1of1 2ndchance;  made",50-40,player_event,1,45.2,free_throw
+6649078,1st Half,302,00:45:20,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foul personal shooting;1freethrow;",50-39,player_event,1,45.2,foul_committed
+6649078,1st Half,303,00:45:20,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, foulon",50-39,player_event,1,45.2,foul_drawn
+6649078,1st Half,304,00:43:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 2pt dunk pointsinthepaint;fastbreak;  made",52-40,player_event,1,43.0,two_point_shot
+6649078,1st Half,305,00:43:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, assist",52-40,player_event,1,43.0,assist
+6649078,1st Half,306,00:25:50,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, foul personal shooting;3freethrow;",52-40,player_event,1,25.5,foul_committed
+6649078,1st Half,307,00:25:50,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, foulon",52-40,player_event,1,25.5,foul_drawn
+6649078,1st Half,308,00:25:50,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, freethrow 1of3   missed",52-40,player_event,1,25.5,free_throw
+6649078,1st Half,309,00:25:50,Louisville,Memphis,Memphis,Team,"Team, rebound offensivedeadball",52-40,player_event,1,25.5,rebound
+6649078,1st Half,310,00:25:50,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, freethrow 2of3   missed",52-40,player_event,1,25.5,free_throw
+6649078,1st Half,311,00:25:50,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, freethrow 3of3   made",52-41,player_event,1,25.5,free_throw
+6649078,1st Half,312,00:25:50,Louisville,Memphis,Memphis,Team,"Team, rebound offensivedeadball",52-40,player_event,1,25.5,rebound
+6649078,1st Half,313,00:03:40,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 3pt jumpshot   missed",52-41,player_event,1,3.4,three_point_shot
+6649078,1st Half,314,00:00:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",52-41,player_event,1,0.0,rebound
+6649078,1st Half,315,00:00:00,Louisville,Memphis,,,period end confirmed;,,game_marker,1,0.0,game_marker
+6649078,2nd Half,1,20:00:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, substitution out",52-41,player_event,2,1200.0,substitution
+6649078,2nd Half,2,20:00:00,Louisville,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, substitution out",52-41,player_event,2,1200.0,substitution
+6649078,2nd Half,3,20:00:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, substitution in",52-41,player_event,2,1200.0,substitution
+6649078,2nd Half,4,20:00:00,Louisville,Memphis,,,period start,,game_marker,2,1200.0,game_marker
+6649078,2nd Half,5,20:00:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution out",52-41,player_event,2,1200.0,substitution
+6649078,2nd Half,6,20:00:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution in",52-41,player_event,2,1200.0,substitution
+6649078,2nd Half,7,20:00:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution in",52-41,player_event,2,1200.0,substitution
+6649078,2nd Half,8,19:37:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, 3pt pullupjumpshot   missed",52-41,player_event,2,1177.0,three_point_shot
+6649078,2nd Half,9,19:32:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound defensive",52-41,player_event,2,1172.0,rebound
+6649078,2nd Half,10,19:24:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, turnover badpass",52-41,player_event,2,1164.0,turnover
+6649078,2nd Half,11,19:24:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, steal",52-41,player_event,2,1164.0,steal
+6649078,2nd Half,12,19:19:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",52-43,player_event,2,1159.0,two_point_shot
+6649078,2nd Half,13,18:52:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt jumpshot   missed",52-43,player_event,2,1132.0,three_point_shot
+6649078,2nd Half,14,18:48:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, rebound offensive",52-43,player_event,2,1128.0,rebound
+6649078,2nd Half,15,18:36:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foul personal",52-43,player_event,2,1116.0,foul_committed
+6649078,2nd Half,16,18:36:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, foulon",52-43,player_event,2,1116.0,foul_drawn
+6649078,2nd Half,17,18:19:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, turnover badpass",52-43,player_event,2,1099.0,turnover
+6649078,2nd Half,18,18:04:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt drivinglayup fromturnover;pointsinthepaint;  missed",52-43,player_event,2,1084.0,two_point_shot
+6649078,2nd Half,19,18:04:00,Louisville,Memphis,Memphis,Team,"Team, rebound offensivedeadball",52-43,player_event,2,1084.0,rebound
+6649078,2nd Half,20,18:04:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, foul personal looseball;",52-43,player_event,2,1084.0,foul_committed
+6649078,2nd Half,21,18:04:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, foulon",52-43,player_event,2,1084.0,foul_drawn
+6649078,2nd Half,22,17:59:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, 2pt hookshot 2ndchance;fromturnover;pointsinthepaint;  made",52-45,player_event,2,1079.0,two_point_shot
+6649078,2nd Half,23,17:59:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",52-45,player_event,2,1079.0,assist
+6649078,2nd Half,24,17:43:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt layup pointsinthepaint;blocked;  missed",52-45,player_event,2,1063.0,two_point_shot
+6649078,2nd Half,25,17:43:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, block",52-45,player_event,2,1063.0,block
+6649078,2nd Half,26,17:40:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",52-45,player_event,2,1060.0,rebound
+6649078,2nd Half,27,17:37:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, 3pt jumpshot fastbreak;  made",52-48,player_event,2,1057.0,three_point_shot
+6649078,2nd Half,28,17:37:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",52-48,player_event,2,1057.0,assist
+6649078,2nd Half,29,17:31:00,Louisville,Memphis,Louisville,Team,"Team, timeout short",52-48,player_event,2,1051.0,timeout
+6649078,2nd Half,30,17:31:00,Louisville,Memphis,,,timeout commercial,,game_marker,2,1051.0,game_marker
+6649078,2nd Half,31,17:13:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, freethrow 2of2   missed",52-48,player_event,2,1033.0,free_throw
+6649078,2nd Half,32,17:13:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution in",52-48,player_event,2,1033.0,substitution
+6649078,2nd Half,33,17:13:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution out",52-48,player_event,2,1033.0,substitution
+6649078,2nd Half,34,17:13:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, substitution in",52-48,player_event,2,1033.0,substitution
+6649078,2nd Half,35,17:13:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution out",52-48,player_event,2,1033.0,substitution
+6649078,2nd Half,36,17:13:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, foulon",52-48,player_event,2,1033.0,foul_drawn
+6649078,2nd Half,37,17:13:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, freethrow 1of2   missed",52-48,player_event,2,1033.0,free_throw
+6649078,2nd Half,38,17:13:00,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",52-48,player_event,2,1033.0,rebound
+6649078,2nd Half,39,17:13:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, foul personal shooting;2freethrow;",52-48,player_event,2,1033.0,foul_committed
+6649078,2nd Half,40,17:10:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound offensive",52-48,player_event,2,1030.0,rebound
+6649078,2nd Half,41,17:07:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 2pt drivinglayup 2ndchance;pointsinthepaint;  made",54-48,player_event,2,1027.0,two_point_shot
+6649078,2nd Half,42,16:48:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",54-51,player_event,2,1008.0,assist
+6649078,2nd Half,43,16:48:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 3pt jumpshot   made",54-51,player_event,2,1008.0,three_point_shot
+6649078,2nd Half,44,16:24:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foulon",54-51,player_event,2,984.0,foul_drawn
+6649078,2nd Half,45,16:24:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, foul personal shooting;2freethrow;",54-51,player_event,2,984.0,foul_committed
+6649078,2nd Half,46,16:24:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, freethrow 1of2   missed",54-51,player_event,2,984.0,free_throw
+6649078,2nd Half,47,16:24:00,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",54-51,player_event,2,984.0,rebound
+6649078,2nd Half,48,16:24:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, freethrow 2of2   made",55-51,player_event,2,984.0,free_throw
+6649078,2nd Half,49,16:24:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, substitution out",55-51,player_event,2,984.0,substitution
+6649078,2nd Half,50,16:24:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution in",55-51,player_event,2,984.0,substitution
+6649078,2nd Half,51,16:10:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt pullupjumpshot   made",55-53,player_event,2,970.0,two_point_shot
+6649078,2nd Half,52,15:39:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 3pt jumpshot   missed",55-53,player_event,2,939.0,three_point_shot
+6649078,2nd Half,53,15:35:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",55-53,player_event,2,935.0,rebound
+6649078,2nd Half,54,15:28:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt pullupjumpshot   missed",55-53,player_event,2,928.0,two_point_shot
+6649078,2nd Half,55,15:26:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., foul personal looseball;",55-53,player_event,2,926.0,foul_committed
+6649078,2nd Half,56,15:26:00,Louisville,Memphis,Memphis,Team,"Team, rebound offensivedeadball",55-53,player_event,2,926.0,rebound
+6649078,2nd Half,57,15:26:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, foulon",55-53,player_event,2,926.0,foul_drawn
+6649078,2nd Half,58,15:26:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, substitution in",55-53,player_event,2,926.0,substitution
+6649078,2nd Half,59,15:26:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution out",55-53,player_event,2,926.0,substitution
+6649078,2nd Half,60,15:26:00,Louisville,Memphis,,,timeout commercial,,game_marker,2,926.0,game_marker
+6649078,2nd Half,61,15:24:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, 3pt jumpshot 2ndchance;  made",55-56,player_event,2,924.0,three_point_shot
+6649078,2nd Half,62,15:24:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, assist",55-56,player_event,2,924.0,assist
+6649078,2nd Half,63,15:13:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt drivinglayup pointsinthepaint;  made",57-56,player_event,2,913.0,two_point_shot
+6649078,2nd Half,64,14:49:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 3pt jumpshot   made",57-59,player_event,2,889.0,three_point_shot
+6649078,2nd Half,65,14:49:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",57-59,player_event,2,889.0,assist
+6649078,2nd Half,66,14:28:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 2pt drivinglayup pointsinthepaint;  made",59-59,player_event,2,868.0,two_point_shot
+6649078,2nd Half,67,14:11:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, 3pt jumpshot   made",59-62,player_event,2,851.0,three_point_shot
+6649078,2nd Half,68,14:11:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, assist",59-62,player_event,2,851.0,assist
+6649078,2nd Half,69,13:52:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, block",59-62,player_event,2,832.0,block
+6649078,2nd Half,70,13:52:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt dunk pointsinthepaint;blocked;  missed",59-62,player_event,2,832.0,two_point_shot
+6649078,2nd Half,71,13:48:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, rebound defensive",59-62,player_event,2,828.0,rebound
+6649078,2nd Half,72,13:46:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, substitution in",59-62,player_event,2,826.0,substitution
+6649078,2nd Half,73,13:46:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution out",59-62,player_event,2,826.0,substitution
+6649078,2nd Half,74,13:46:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, substitution out",59-62,player_event,2,826.0,substitution
+6649078,2nd Half,75,13:46:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",59-62,player_event,2,826.0,foul_drawn
+6649078,2nd Half,76,13:46:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, foul personal",59-62,player_event,2,826.0,foul_committed
+6649078,2nd Half,77,13:46:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution in",59-62,player_event,2,826.0,substitution
+6649078,2nd Half,78,13:38:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt floatingjumpshot pointsinthepaint;  made",59-64,player_event,2,818.0,two_point_shot
+6649078,2nd Half,79,13:17:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt layup pointsinthepaint;  made",61-64,player_event,2,797.0,two_point_shot
+6649078,2nd Half,80,13:03:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, substitution in",61-64,player_event,2,783.0,substitution
+6649078,2nd Half,81,13:03:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, substitution out",61-64,player_event,2,783.0,substitution
+6649078,2nd Half,82,13:03:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution in",61-64,player_event,2,783.0,substitution
+6649078,2nd Half,83,13:03:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, substitution out",61-64,player_event,2,783.0,substitution
+6649078,2nd Half,84,13:03:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, substitution out",61-64,player_event,2,783.0,substitution
+6649078,2nd Half,85,13:03:00,Louisville,Memphis,Memphis,Maxim Logue,"Maxim Logue, turnover travel",61-64,player_event,2,783.0,turnover
+6649078,2nd Half,86,13:03:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, substitution in",61-64,player_event,2,783.0,substitution
+6649078,2nd Half,87,12:50:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt turnaroundjumpshot fromturnover;  made",63-64,player_event,2,770.0,two_point_shot
+6649078,2nd Half,88,12:25:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, freethrow 1of1   made",63-67,player_event,2,745.0,free_throw
+6649078,2nd Half,89,12:25:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution out",63-66,player_event,2,745.0,substitution
+6649078,2nd Half,90,12:25:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foulon",63-66,player_event,2,745.0,foul_drawn
+6649078,2nd Half,91,12:25:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, foul personal shooting;1freethrow;",63-66,player_event,2,745.0,foul_committed
+6649078,2nd Half,92,12:25:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt layup pointsinthepaint;  made",63-66,player_event,2,745.0,two_point_shot
+6649078,2nd Half,93,12:25:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution in",63-66,player_event,2,745.0,substitution
+6649078,2nd Half,94,12:15:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, substitution in",65-67,player_event,2,735.0,substitution
+6649078,2nd Half,95,12:15:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt drivinglayup pointsinthepaint;  made",65-67,player_event,2,735.0,two_point_shot
+6649078,2nd Half,96,12:15:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, foul personal shooting;1freethrow;",65-67,player_event,2,735.0,foul_committed
+6649078,2nd Half,97,12:15:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foulon",65-67,player_event,2,735.0,foul_drawn
+6649078,2nd Half,98,12:15:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution out",65-67,player_event,2,735.0,substitution
+6649078,2nd Half,99,12:14:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, freethrow 1of1   missed",65-67,player_event,2,734.0,free_throw
+6649078,2nd Half,100,12:13:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, rebound defensive",65-67,player_event,2,733.0,rebound
+6649078,2nd Half,101,12:04:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution out",65-70,player_event,2,724.0,substitution
+6649078,2nd Half,102,12:04:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of1   made",65-70,player_event,2,724.0,free_throw
+6649078,2nd Half,103,12:04:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",65-69,player_event,2,724.0,foul_drawn
+6649078,2nd Half,104,12:04:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, foul personal shooting;1freethrow;",65-69,player_event,2,724.0,foul_committed
+6649078,2nd Half,105,12:04:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt floatingjumpshot   made",65-69,player_event,2,724.0,two_point_shot
+6649078,2nd Half,106,12:04:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution in",65-70,player_event,2,724.0,substitution
+6649078,2nd Half,107,11:53:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, turnover lostball",65-70,player_event,2,713.0,turnover
+6649078,2nd Half,108,11:53:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, steal",65-70,player_event,2,713.0,steal
+6649078,2nd Half,109,11:46:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 3pt pullupjumpshot fromturnover;blocked;  missed",65-70,player_event,2,706.0,three_point_shot
+6649078,2nd Half,110,11:46:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, block",65-70,player_event,2,706.0,block
+6649078,2nd Half,111,11:41:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound defensive",65-70,player_event,2,701.0,rebound
+6649078,2nd Half,112,11:38:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt jumpshot   missed",65-70,player_event,2,698.0,three_point_shot
+6649078,2nd Half,113,11:34:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, rebound defensive",65-70,player_event,2,694.0,rebound
+6649078,2nd Half,114,11:18:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 3pt pullupjumpshot   made",65-73,player_event,2,678.0,three_point_shot
+6649078,2nd Half,115,11:06:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 2pt drivinglayup pointsinthepaint;blocked;  missed",65-73,player_event,2,666.0,two_point_shot
+6649078,2nd Half,116,11:06:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, block",65-73,player_event,2,666.0,block
+6649078,2nd Half,117,11:05:00,Louisville,Memphis,Louisville,Team,"Team, jumpball lodgedball",65-73,player_event,2,665.0,jump_ball
+6649078,2nd Half,118,11:05:00,Louisville,Memphis,Louisville,Team,"Team, rebound offensivedeadball",65-73,player_event,2,665.0,rebound
+6649078,2nd Half,119,11:05:00,Louisville,Memphis,,,timeout commercial,,game_marker,2,665.0,game_marker
+6649078,2nd Half,120,11:05:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution out",65-73,player_event,2,665.0,substitution
+6649078,2nd Half,121,11:05:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, substitution in",65-73,player_event,2,665.0,substitution
+6649078,2nd Half,122,11:02:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt jumpshot 2ndchance;  missed",65-73,player_event,2,662.0,three_point_shot
+6649078,2nd Half,123,10:58:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound offensive",65-73,player_event,2,658.0,rebound
+6649078,2nd Half,124,10:55:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, turnover badpass",65-73,player_event,2,655.0,turnover
+6649078,2nd Half,125,10:55:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, steal",65-73,player_event,2,655.0,steal
+6649078,2nd Half,126,10:34:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt turnaroundjumpshot fromturnover;pointsinthepaint;  made",65-75,player_event,2,634.0,two_point_shot
+6649078,2nd Half,127,10:15:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution out",65-75,player_event,2,615.0,substitution
+6649078,2nd Half,128,10:15:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution in",65-75,player_event,2,615.0,substitution
+6649078,2nd Half,129,10:09:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, foul personal",65-75,player_event,2,609.0,foul_committed
+6649078,2nd Half,130,10:09:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foulon",65-75,player_event,2,609.0,foul_drawn
+6649078,2nd Half,131,10:09:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, substitution out",65-75,player_event,2,609.0,substitution
+6649078,2nd Half,132,10:09:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, substitution in",65-75,player_event,2,609.0,substitution
+6649078,2nd Half,133,10:09:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution out",65-75,player_event,2,609.0,substitution
+6649078,2nd Half,134,10:09:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution in",65-75,player_event,2,609.0,substitution
+6649078,2nd Half,135,09:51:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt dunk pointsinthepaint;  missed",65-75,player_event,2,591.0,two_point_shot
+6649078,2nd Half,136,09:48:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",65-75,player_event,2,588.0,rebound
+6649078,2nd Half,137,09:27:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt pullupjumpshot   missed",65-75,player_event,2,567.0,two_point_shot
+6649078,2nd Half,138,09:24:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound defensive",65-75,player_event,2,564.0,rebound
+6649078,2nd Half,139,09:21:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt layup pointsinthepaint;fastbreak;  made",67-75,player_event,2,561.0,two_point_shot
+6649078,2nd Half,140,09:21:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, assist",67-75,player_event,2,561.0,assist
+6649078,2nd Half,141,09:16:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, foulon",67-75,player_event,2,556.0,foul_drawn
+6649078,2nd Half,142,09:16:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foul offensive",67-75,player_event,2,556.0,foul_committed
+6649078,2nd Half,143,09:16:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, turnover offensive",67-75,player_event,2,556.0,turnover
+6649078,2nd Half,144,09:01:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt pullupjumpshot fromturnover;pointsinthepaint;  made",69-75,player_event,2,541.0,two_point_shot
+6649078,2nd Half,145,08:52:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, substitution in",69-75,player_event,2,532.0,substitution
+6649078,2nd Half,146,08:52:00,Louisville,Memphis,Memphis,Corneilous Williams,"Corneilous Williams, substitution out",69-75,player_event,2,532.0,substitution
+6649078,2nd Half,147,08:52:00,Louisville,Memphis,Memphis,Team,"Team, timeout short",69-75,player_event,2,532.0,timeout
+6649078,2nd Half,148,08:30:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt stepbackjumpshot   made",69-77,player_event,2,510.0,two_point_shot
+6649078,2nd Half,149,08:15:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 3pt jumpshot   missed",69-77,player_event,2,495.0,three_point_shot
+6649078,2nd Half,150,08:11:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound offensive",69-77,player_event,2,491.0,rebound
+6649078,2nd Half,151,08:09:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 3pt stepbackjumpshot 2ndchance;  missed",69-77,player_event,2,489.0,three_point_shot
+6649078,2nd Half,152,08:07:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",69-77,player_event,2,487.0,rebound
+6649078,2nd Half,153,07:43:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 3pt pullupjumpshot   made",69-80,player_event,2,463.0,three_point_shot
+6649078,2nd Half,154,07:21:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., foulon",69-80,player_event,2,441.0,foul_drawn
+6649078,2nd Half,155,07:21:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, foul personal shooting;2freethrow;",69-80,player_event,2,441.0,foul_committed
+6649078,2nd Half,156,07:21:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, substitution out",69-80,player_event,2,441.0,substitution
+6649078,2nd Half,157,07:21:00,Louisville,Memphis,,,timeout commercial,,game_marker,2,441.0,game_marker
+6649078,2nd Half,158,07:21:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, substitution in",69-80,player_event,2,441.0,substitution
+6649078,2nd Half,159,07:21:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., freethrow 1of2   made",70-80,player_event,2,441.0,free_throw
+6649078,2nd Half,160,07:20:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., freethrow 2of2   missed",70-80,player_event,2,440.0,free_throw
+6649078,2nd Half,161,07:18:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",70-80,player_event,2,438.0,rebound
+6649078,2nd Half,162,07:00:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",70-82,player_event,2,420.0,assist
+6649078,2nd Half,163,07:00:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, 2pt floatingjumpshot pointsinthepaint;  made",70-82,player_event,2,420.0,two_point_shot
+6649078,2nd Half,164,06:51:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., 3pt jumpshot   missed",70-82,player_event,2,411.0,three_point_shot
+6649078,2nd Half,165,06:47:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound offensive",70-82,player_event,2,407.0,rebound
+6649078,2nd Half,166,06:39:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., 3pt jumpshot 2ndchance;  missed",70-82,player_event,2,399.0,three_point_shot
+6649078,2nd Half,167,06:37:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution in",70-82,player_event,2,397.0,substitution
+6649078,2nd Half,168,06:37:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution out",70-82,player_event,2,397.0,substitution
+6649078,2nd Half,169,06:37:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",70-82,player_event,2,397.0,rebound
+6649078,2nd Half,170,06:37:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., substitution out",70-82,player_event,2,397.0,substitution
+6649078,2nd Half,171,06:37:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, substitution in",70-82,player_event,2,397.0,substitution
+6649078,2nd Half,172,06:37:00,Louisville,Memphis,Louisville,Obinna Ekezie Jr.,"Obinna Ekezie Jr., foul personal",70-82,player_event,2,397.0,foul_committed
+6649078,2nd Half,173,06:37:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, foulon",70-82,player_event,2,397.0,foul_drawn
+6649078,2nd Half,174,06:16:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",70-84,player_event,2,376.0,assist
+6649078,2nd Half,175,06:16:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, 2pt drivinglayup pointsinthepaint;  made",70-84,player_event,2,376.0,two_point_shot
+6649078,2nd Half,176,06:12:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, substitution out",70-84,player_event,2,372.0,substitution
+6649078,2nd Half,177,06:12:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, foulon",70-84,player_event,2,372.0,foul_drawn
+6649078,2nd Half,178,06:12:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution in",70-84,player_event,2,372.0,substitution
+6649078,2nd Half,179,06:12:00,Louisville,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 1of1   made",70-85,player_event,2,372.0,free_throw
+6649078,2nd Half,180,06:12:00,Louisville,Memphis,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, foul personal shooting;1freethrow;",70-84,player_event,2,372.0,foul_committed
+6649078,2nd Half,181,06:04:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 2pt drivinglayup pointsinthepaint;  missed",70-85,player_event,2,364.0,two_point_shot
+6649078,2nd Half,182,06:01:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound offensive",70-85,player_event,2,361.0,rebound
+6649078,2nd Half,183,05:57:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 3pt jumpshot 2ndchance;  missed",70-85,player_event,2,357.0,three_point_shot
+6649078,2nd Half,184,05:53:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, rebound offensive",70-85,player_event,2,353.0,rebound
+6649078,2nd Half,185,05:46:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, freethrow 2of2 2ndchance;  made",72-85,player_event,2,346.0,free_throw
+6649078,2nd Half,186,05:46:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, freethrow 1of2 2ndchance;  made",71-85,player_event,2,346.0,free_throw
+6649078,2nd Half,187,05:46:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, foulon",70-85,player_event,2,346.0,foul_drawn
+6649078,2nd Half,188,05:46:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, foul personal shooting;2freethrow;",70-85,player_event,2,346.0,foul_committed
+6649078,2nd Half,189,05:20:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",72-85,player_event,2,320.0,foul_drawn
+6649078,2nd Half,190,05:20:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, foul personal shooting;2freethrow;",72-85,player_event,2,320.0,foul_committed
+6649078,2nd Half,191,05:20:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2   made",72-87,player_event,2,320.0,free_throw
+6649078,2nd Half,192,05:20:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2   made",72-86,player_event,2,320.0,free_throw
+6649078,2nd Half,193,05:03:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 2pt turnaroundjumpshot pointsinthepaint;  missed",72-87,player_event,2,303.0,two_point_shot
+6649078,2nd Half,194,05:00:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, rebound defensive",72-87,player_event,2,300.0,rebound
+6649078,2nd Half,195,04:36:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, 3pt jumpshot   missed",72-87,player_event,2,276.0,three_point_shot
+6649078,2nd Half,196,04:31:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound offensive",72-87,player_event,2,271.0,rebound
+6649078,2nd Half,197,04:12:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, turnover badpass",72-87,player_event,2,252.0,turnover
+6649078,2nd Half,198,04:12:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, steal",72-87,player_event,2,252.0,steal
+6649078,2nd Half,199,04:05:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, steal",72-87,player_event,2,245.0,steal
+6649078,2nd Half,200,04:05:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, turnover badpass",72-87,player_event,2,245.0,turnover
+6649078,2nd Half,201,03:38:00,Louisville,Memphis,Memphis,Brandin Cummings,"Brandin Cummings, substitution out",72-87,player_event,2,218.0,substitution
+6649078,2nd Half,202,03:38:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, substitution in",72-87,player_event,2,218.0,substitution
+6649078,2nd Half,203,03:38:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution out",72-87,player_event,2,218.0,substitution
+6649078,2nd Half,204,03:38:00,Louisville,Memphis,Louisville,Isaac Ellis,"Isaac Ellis, substitution in",72-87,player_event,2,218.0,substitution
+6649078,2nd Half,205,03:38:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2 fromturnover;  made",72-88,player_event,2,218.0,free_throw
+6649078,2nd Half,206,03:38:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2 fromturnover;  made",72-89,player_event,2,218.0,free_throw
+6649078,2nd Half,207,03:38:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, foul personal shooting;2freethrow;",72-87,player_event,2,218.0,foul_committed
+6649078,2nd Half,208,03:38:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, foulon",72-87,player_event,2,218.0,foul_drawn
+6649078,2nd Half,209,03:38:00,Louisville,Memphis,,,timeout commercial,,game_marker,2,218.0,game_marker
+6649078,2nd Half,210,03:19:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, 3pt pullupjumpshot   missed",72-89,player_event,2,199.0,three_point_shot
+6649078,2nd Half,211,03:16:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",72-89,player_event,2,196.0,rebound
+6649078,2nd Half,212,02:48:00,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt pullupjumpshot   missed",72-89,player_event,2,168.0,two_point_shot
+6649078,2nd Half,213,02:45:00,Louisville,Memphis,Memphis,Team,"Team, rebound offensive team;",72-89,player_event,2,165.0,rebound
+6649078,2nd Half,214,02:45:00,Louisville,Memphis,Louisville,Seth Trimble,"Seth Trimble, substitution out",72-89,player_event,2,165.0,substitution
+6649078,2nd Half,215,02:45:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, substitution in",72-89,player_event,2,165.0,substitution
+6649078,2nd Half,216,02:28:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, 2pt turnaroundjumpshot 2ndchance;pointsinthepaint;  made",72-91,player_event,2,148.0,two_point_shot
+6649078,2nd Half,217,02:17:00,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 2pt stepbackjumpshot   missed",72-91,player_event,2,137.0,two_point_shot
+6649078,2nd Half,218,02:13:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound offensive",72-91,player_event,2,133.0,rebound
+6649078,2nd Half,219,02:13:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 2pt layup 2ndchance;pointsinthepaint;  made",74-91,player_event,2,133.0,two_point_shot
+6649078,2nd Half,220,02:13:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, foul personal shooting;1freethrow;",74-91,player_event,2,133.0,foul_committed
+6649078,2nd Half,221,02:13:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, foulon",74-91,player_event,2,133.0,foul_drawn
+6649078,2nd Half,222,02:11:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, freethrow 1of1 2ndchance;  missed",74-91,player_event,2,131.0,free_throw
+6649078,2nd Half,223,02:09:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",74-91,player_event,2,129.0,rebound
+6649078,2nd Half,224,01:46:00,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, turnover lostball",74-91,player_event,2,106.0,turnover
+6649078,2nd Half,225,01:46:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, steal",74-91,player_event,2,106.0,steal
+6649078,2nd Half,226,01:41:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, 2pt layup fromturnover;pointsinthepaint;blocked;  missed",74-91,player_event,2,101.0,two_point_shot
+6649078,2nd Half,227,01:41:00,Louisville,Memphis,Memphis,William Whorton,"William Whorton, block",74-91,player_event,2,101.0,block
+6649078,2nd Half,228,01:38:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound offensive",74-91,player_event,2,98.0,rebound
+6649078,2nd Half,229,01:37:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 2pt dunk 2ndchance;fromturnover;pointsinthepaint;fastbreak;  made",76-91,player_event,2,97.0,two_point_shot
+6649078,2nd Half,230,01:28:00,Louisville,Memphis,Louisville,Flory Bidunga,"Flory Bidunga, foul personal shooting;2freethrow;",76-91,player_event,2,88.0,foul_committed
+6649078,2nd Half,231,01:28:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, foulon",76-91,player_event,2,88.0,foul_drawn
+6649078,2nd Half,232,01:28:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, freethrow 1of2 fastbreak;  made",76-92,player_event,2,88.0,free_throw
+6649078,2nd Half,233,01:28:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, freethrow 2of2 fastbreak;  made",76-93,player_event,2,88.0,free_throw
+6649078,2nd Half,234,01:22:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 3pt stepbackjumpshot   missed",76-93,player_event,2,82.0,three_point_shot
+6649078,2nd Half,235,01:20:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, rebound defensive",76-93,player_event,2,80.0,rebound
+6649078,2nd Half,236,01:20:00,Louisville,Memphis,Louisville,Isaac Ellis,"Isaac Ellis, foul personal 2freethrow;",76-93,player_event,2,80.0,foul_committed
+6649078,2nd Half,237,01:20:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, freethrow 2of2   missed",76-94,player_event,2,80.0,free_throw
+6649078,2nd Half,238,01:20:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, freethrow 1of2   made",76-94,player_event,2,80.0,free_throw
+6649078,2nd Half,239,01:20:00,Louisville,Memphis,Memphis,Julius Thedford,"Julius Thedford, foulon",76-93,player_event,2,80.0,foul_drawn
+6649078,2nd Half,240,01:19:00,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, rebound defensive",76-94,player_event,2,79.0,rebound
+6649078,2nd Half,241,01:13:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 3pt pullupjumpshot   missed",76-94,player_event,2,73.0,three_point_shot
+6649078,2nd Half,242,01:11:00,Louisville,Memphis,Louisville,Team,"Team, rebound offensive team;",76-94,player_event,2,71.0,rebound
+6649078,2nd Half,243,01:09:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, 3pt jumpshot 2ndchance;  missed",76-94,player_event,2,69.0,three_point_shot
+6649078,2nd Half,244,01:03:00,Louisville,Memphis,Louisville,Adrian Wooley,"Adrian Wooley, rebound offensive",76-94,player_event,2,63.0,rebound
+6649078,2nd Half,245,00:58:20,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 3pt pullupjumpshot 2ndchance;  missed",76-94,player_event,2,58.2,three_point_shot
+6649078,2nd Half,246,00:53:70,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, rebound defensive",76-94,player_event,2,53.7,rebound
+6649078,2nd Half,247,00:51:90,Louisville,Memphis,Memphis,William Whorton,"William Whorton, 2pt alleyoop pointsinthepaint;fastbreak;  made",76-96,player_event,2,51.9,two_point_shot
+6649078,2nd Half,248,00:51:90,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, assist",76-96,player_event,2,51.9,assist
+6649078,2nd Half,249,00:40:90,Louisville,Memphis,Louisville,Jackson Shelstad,"Jackson Shelstad, 2pt layup pointsinthepaint;  made",78-96,player_event,2,40.9,two_point_shot
+6649078,2nd Half,250,00:40:90,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, assist",78-96,player_event,2,40.9,assist
+6649078,2nd Half,251,00:13:90,Louisville,Memphis,Memphis,Jayden Reid,"Jayden Reid, 2pt stepbackjumpshot   made",78-98,player_event,2,13.9,two_point_shot
+6649078,2nd Half,252,00:09:10,Louisville,Memphis,Louisville,Karter Knox,"Karter Knox, 3pt pullupjumpshot   missed",78-98,player_event,2,9.1,three_point_shot
+6649078,2nd Half,253,00:01:80,Louisville,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, rebound defensive",78-98,player_event,2,1.8,rebound
+6649078,2nd Half,254,00:00:00,Louisville,Memphis,,,period end confirmed;,,game_marker,2,0.0,game_marker
+6649078,2nd Half,255,00:00:00,Louisville,Memphis,,,game end confirmed;,,game_marker,2,0.0,game_marker

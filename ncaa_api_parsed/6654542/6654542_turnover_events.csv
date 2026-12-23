@@ -1,0 +1,16 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654542,1st Half,2,19:59,Morehead St.,Louisville,Louisville,Seth Trimble,"Seth Trimble, turnover badpass",0-0,player_event,2,Seth Trimble turnover (bad pass),1,1199.0,turnover,player,bad_pass
+6654542,1st Half,25,17:43,Morehead St.,Louisville,Louisville,Adrian Wooley,"Adrian Wooley, turnover offensive",6-0,player_event,26,Adrian Wooley turnover (offensive foul),1,1063.0,turnover,player,offensive
+6654542,1st Half,33,16:36,Morehead St.,Louisville,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, turnover badpass",6-2,player_event,36,Alvaro Folgueiras turnover (bad pass),1,996.0,turnover,player,bad_pass
+6654542,1st Half,57,14:19,Morehead St.,Louisville,Louisville,Alvaro Folgueiras,"Alvaro Folgueiras, turnover badpass",12-9,player_event,60,Alvaro Folgueiras turnover (bad pass),1,859.0,turnover,player,bad_pass
+6654542,1st Half,138,08:10,Morehead St.,Louisville,Morehead St.,Justin Payne,"Justin Payne, turnover lostball",22-29,player_event,145,Justin Payne turnover (lost ball),1,490.0,turnover,player,lost_ball
+6654542,1st Half,145,07:15,Morehead St.,Louisville,Morehead St.,Jaden Priester,"Jaden Priester, turnover offensive",22-33,player_event,152,Jaden Priester turnover (offensive foul),1,435.0,turnover,player,offensive
+6654542,1st Half,161,05:59,Morehead St.,Louisville,Louisville,Jackson Shelstad,"Jackson Shelstad, turnover out of bounds",22-33,player_event,169,Jackson Shelstad turnover (out of bounds),1,359.0,turnover,player,other
+6654542,2nd Half,29,16:58,Morehead St.,Louisville,Morehead St.,Clayton Parker,"Clayton Parker, turnover lostball",35-57,player_event,31,Clayton Parker turnover (lost ball),2,1018.0,turnover,player,lost_ball
+6654542,2nd Half,31,16:53,Morehead St.,Louisville,Louisville,Seth Trimble,"Seth Trimble, turnover badpass",35-57,player_event,33,Seth Trimble turnover (bad pass),2,1013.0,turnover,player,bad_pass
+6654542,2nd Half,33,16:48,Morehead St.,Louisville,Morehead St.,Dalman Alexander,"Dalman Alexander, turnover badpass",35-57,player_event,35,Dalman Alexander turnover (bad pass),2,1008.0,turnover,player,bad_pass
+6654542,2nd Half,76,14:36,Morehead St.,Louisville,Morehead St.,Jarvis Wright,"Jarvis Wright, turnover badpass",35-65,player_event,82,Jarvis Wright turnover (bad pass),2,876.0,turnover,player,bad_pass
+6654542,2nd Half,79,14:10,Morehead St.,Louisville,Morehead St.,Kyrell Shaw,"Kyrell Shaw, turnover badpass",35-67,player_event,85,Kyrell Shaw turnover (bad pass),2,850.0,turnover,player,bad_pass
+6654542,2nd Half,167,08:08,Morehead St.,Louisville,Morehead St.,Vince Dawson III,"Vince Dawson III, turnover badpass",35-84,player_event,180,Vince Dawson III turnover (bad pass),2,488.0,turnover,player,bad_pass
+6654542,2nd Half,169,08:03,Morehead St.,Louisville,Louisville,Adrian Wooley,"Adrian Wooley, turnover traveling",35-84,player_event,182,Adrian Wooley turnover (traveling),2,483.0,turnover,player,travel
+6654542,2nd Half,276,00:55,Morehead St.,Louisville,Morehead St.,Jaden Priester,"Jaden Priester, turnover badpass",52-102,player_event,293,Jaden Priester turnover (bad pass),2,55.0,turnover,player,bad_pass

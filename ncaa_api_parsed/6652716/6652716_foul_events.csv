@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652716,1st Half,28,16:36,Elon,Columbia,Elon,Cam Thrower,"Cam Thrower, foul shooting",7-2,player_event,31,Cam Thrower shooting foul (Connor Igoe draws the foul),1,996.0,foul_committed,shooting
+6652716,1st Half,29,16:36,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, foulon",7-2,player_event,31,Cam Thrower shooting foul (Connor Igoe draws the foul),1,996.0,foul_drawn,
+6652716,1st Half,34,16:09,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, foul shooting",7-4,player_event,37,Mason Ritter shooting foul (Joshua Dalton draws the foul),1,969.0,foul_committed,shooting
+6652716,1st Half,35,16:09,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, foulon",7-4,player_event,37,Mason Ritter shooting foul (Joshua Dalton draws the foul),1,969.0,foul_drawn,
+6652716,1st Half,65,13:46,Elon,Columbia,Columbia,Michael Madueme,"Michael Madueme, foul shooting",14-8,player_event,70,Michael Madueme shooting foul (Bryson Cokley draws the foul),1,826.0,foul_committed,shooting
+6652716,1st Half,66,13:46,Elon,Columbia,Elon,Bryson Cokley,"Bryson Cokley, foulon",14-8,player_event,70,Michael Madueme shooting foul (Bryson Cokley draws the foul),1,826.0,foul_drawn,
+6652716,1st Half,86,12:59,Elon,Columbia,Elon,Iker Garmendia,"Iker Garmendia, foul shooting",17-10,player_event,91,Iker Garmendia shooting foul (Josiah Cunningham draws the foul),1,779.0,foul_committed,shooting
+6652716,1st Half,87,12:59,Elon,Columbia,Columbia,Josiah Cunningham,"Josiah Cunningham, foulon",17-10,player_event,91,Iker Garmendia shooting foul (Josiah Cunningham draws the foul),1,779.0,foul_drawn,
+6652716,1st Half,97,12:13,Elon,Columbia,Columbia,Josiah Cunningham,"Josiah Cunningham, foul personal",17-11,player_event,101,Josiah Cunningham personal foul (Joshua Dalton draws the foul),1,733.0,foul_committed,personal
+6652716,1st Half,98,12:13,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, foulon",17-11,player_event,101,Josiah Cunningham personal foul (Joshua Dalton draws the foul),1,733.0,foul_drawn,
+6652716,1st Half,117,10:52,Elon,Columbia,Columbia,Richard Nweke,"Richard Nweke, foul personal",21-11,player_event,122,Richard Nweke personal foul (Joshua Dalton draws the foul),1,652.0,foul_committed,personal
+6652716,1st Half,118,10:52,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, foulon",21-11,player_event,122,Richard Nweke personal foul (Joshua Dalton draws the foul),1,652.0,foul_drawn,
+6652716,1st Half,133,09:49,Elon,Columbia,Elon,Isaiah Mbeng,"Isaiah Mbeng, foul personal",21-11,player_event,139,Isaiah Mbeng personal foul (Connor Igoe draws the foul),1,589.0,foul_committed,personal
+6652716,1st Half,134,09:49,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, foulon",21-11,player_event,139,Isaiah Mbeng personal foul (Connor Igoe draws the foul),1,589.0,foul_drawn,
+6652716,1st Half,154,07:55,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, foul shooting",23-15,player_event,160,Hunter Harding shooting foul (Josh Pratt draws the foul),1,475.0,foul_committed,shooting
+6652716,1st Half,155,07:55,Elon,Columbia,Columbia,Josh Pratt,"Josh Pratt, foulon",23-15,player_event,160,Hunter Harding shooting foul (Josh Pratt draws the foul),1,475.0,foul_drawn,
+6652716,1st Half,167,07:25,Elon,Columbia,Elon,Iker Garmendia,"Iker Garmendia, foul personal",25-16,player_event,172,Iker Garmendia personal foul (Connor Igoe draws the foul),1,445.0,foul_committed,personal
+6652716,1st Half,168,07:25,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, foulon",25-16,player_event,172,Iker Garmendia personal foul (Connor Igoe draws the foul),1,445.0,foul_drawn,
+6652716,1st Half,175,06:19,Elon,Columbia,Columbia,Gabe Hornberger,"Gabe Hornberger, foul personal",28-18,player_event,180,Gabe Hornberger personal foul (Bryson Cokley draws the foul),1,379.0,foul_committed,personal
+6652716,1st Half,176,06:19,Elon,Columbia,Elon,Bryson Cokley,"Bryson Cokley, foulon",28-18,player_event,180,Gabe Hornberger personal foul (Bryson Cokley draws the foul),1,379.0,foul_drawn,
+6652716,1st Half,186,05:24,Elon,Columbia,Columbia,Gabe Hornberger,"Gabe Hornberger, foul personal",30-20,player_event,190,Gabe Hornberger personal foul (Hunter Harding draws the foul),1,324.0,foul_committed,personal
+6652716,1st Half,187,05:24,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, foulon",30-20,player_event,190,Gabe Hornberger personal foul (Hunter Harding draws the foul),1,324.0,foul_drawn,
+6652716,1st Half,214,03:17,Elon,Columbia,Elon,Raúl Villar,"Raúl Villar, foul personal",30-25,player_event,219,Raúl Villar personal foul (Hampton Sanders draws the foul),1,197.0,foul_committed,personal
+6652716,1st Half,215,03:17,Elon,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, foulon",30-25,player_event,219,Raúl Villar personal foul (Hampton Sanders draws the foul),1,197.0,foul_drawn,
+6652716,1st Half,223,02:38,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, foul shooting",30-25,player_event,227,Mason Ritter shooting foul (Randall Pettus II draws the foul),1,158.0,foul_committed,shooting
+6652716,1st Half,224,02:38,Elon,Columbia,Elon,Randall Pettus II,"Randall Pettus II, foulon",30-25,player_event,227,Mason Ritter shooting foul (Randall Pettus II draws the foul),1,158.0,foul_drawn,
+6652716,1st Half,243,00:34,Elon,Columbia,Elon,Raúl Villar,"Raúl Villar, foul shooting",38-27,player_event,248,Raúl Villar shooting foul (Josiah Cunningham draws the foul),1,34.0,foul_committed,shooting
+6652716,1st Half,244,00:34,Elon,Columbia,Columbia,Josiah Cunningham,"Josiah Cunningham, foulon",38-27,player_event,248,Raúl Villar shooting foul (Josiah Cunningham draws the foul),1,34.0,foul_drawn,
+6652716,2nd Half,35,16:19,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, foul personal",49-38,player_event,40,Hunter Harding personal foul (Mason Ritter draws the foul),2,979.0,foul_committed,personal
+6652716,2nd Half,36,16:19,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, foulon",49-38,player_event,40,Hunter Harding personal foul (Mason Ritter draws the foul),2,979.0,foul_drawn,
+6652716,2nd Half,48,15:06,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, foul shooting",52-40,player_event,53,Joshua Dalton shooting foul (Connor Igoe draws the foul),2,906.0,foul_committed,shooting
+6652716,2nd Half,49,15:06,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, foulon",52-40,player_event,53,Joshua Dalton shooting foul (Connor Igoe draws the foul),2,906.0,foul_drawn,
+6652716,2nd Half,62,14:42,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, foul personal",52-41,player_event,67,Hunter Harding personal foul (Mason Ritter draws the foul),2,882.0,foul_committed,personal
+6652716,2nd Half,63,14:42,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, foulon",52-41,player_event,67,Hunter Harding personal foul (Mason Ritter draws the foul),2,882.0,foul_drawn,
+6652716,2nd Half,67,14:08,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, foul shooting",52-43,player_event,71,Mason Ritter shooting foul (Caleb Zhu draws the foul),2,848.0,foul_committed,shooting
+6652716,2nd Half,68,14:08,Elon,Columbia,Elon,Caleb Zhu,"Caleb Zhu, foulon",52-43,player_event,71,Mason Ritter shooting foul (Caleb Zhu draws the foul),2,848.0,foul_drawn,
+6652716,2nd Half,76,13:25,Elon,Columbia,Elon,Iker Garmendia,"Iker Garmendia, foul personal",56-43,player_event,80,Iker Garmendia personal foul (Connor Igoe draws the foul),2,805.0,foul_committed,personal
+6652716,2nd Half,77,13:25,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, foulon",56-43,player_event,80,Iker Garmendia personal foul (Connor Igoe draws the foul),2,805.0,foul_drawn,
+6652716,2nd Half,106,09:55,Elon,Columbia,Elon,Raúl Villar,"Raúl Villar, foul shooting",60-50,player_event,111,Raúl Villar shooting foul (Hampton Sanders draws the foul),2,595.0,foul_committed,shooting
+6652716,2nd Half,107,09:55,Elon,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, foulon",60-50,player_event,111,Raúl Villar shooting foul (Hampton Sanders draws the foul),2,595.0,foul_drawn,
+6652716,2nd Half,116,09:20,Elon,Columbia,Elon,Bryson Cokley,"Bryson Cokley, foul shooting",62-52,player_event,120,Bryson Cokley shooting foul (Josh Pratt draws the foul),2,560.0,foul_committed,shooting
+6652716,2nd Half,117,09:20,Elon,Columbia,Columbia,Josh Pratt,"Josh Pratt, foulon",62-52,player_event,120,Bryson Cokley shooting foul (Josh Pratt draws the foul),2,560.0,foul_drawn,
+6652716,2nd Half,120,09:08,Elon,Columbia,Columbia,Josh Pratt,"Josh Pratt, foul personal",62-54,player_event,123,Josh Pratt personal foul (Joshua Dalton draws the foul),2,548.0,foul_committed,personal
+6652716,2nd Half,121,09:08,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, foulon",62-54,player_event,123,Josh Pratt personal foul (Joshua Dalton draws the foul),2,548.0,foul_drawn,
+6652716,2nd Half,129,08:05,Elon,Columbia,Elon,Raúl Villar,"Raúl Villar, foul personal",67-54,player_event,133,Raúl Villar personal foul (Mason Ritter draws the foul),2,485.0,foul_committed,personal
+6652716,2nd Half,130,08:05,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, foulon",67-54,player_event,133,Raúl Villar personal foul (Mason Ritter draws the foul),2,485.0,foul_drawn,
+6652716,2nd Half,146,06:55,Elon,Columbia,Elon,Cam Thrower,"Cam Thrower, foul personal",71-56,player_event,149,Cam Thrower personal foul (Hampton Sanders draws the foul),2,415.0,foul_committed,personal
+6652716,2nd Half,147,06:55,Elon,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, foulon",71-56,player_event,149,Cam Thrower personal foul (Hampton Sanders draws the foul),2,415.0,foul_drawn,
+6652716,2nd Half,157,06:45,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, foul personal",71-57,player_event,160,Joshua Dalton personal foul (Connor Igoe draws the foul),2,405.0,foul_committed,personal
+6652716,2nd Half,158,06:45,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, foulon",71-57,player_event,160,Joshua Dalton personal foul (Connor Igoe draws the foul),2,405.0,foul_drawn,
+6652716,2nd Half,163,05:57,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, foul personal",71-59,player_event,166,Connor Igoe personal foul (Joshua Dalton draws the foul),2,357.0,foul_committed,personal
+6652716,2nd Half,164,05:57,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, foulon",71-59,player_event,166,Connor Igoe personal foul (Joshua Dalton draws the foul),2,357.0,foul_drawn,
+6652716,2nd Half,171,05:46,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, foul personal",71-59,player_event,175,Mason Ritter personal foul (Hunter Harding draws the foul),2,346.0,foul_committed,personal
+6652716,2nd Half,172,05:46,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, foulon",71-59,player_event,175,Mason Ritter personal foul (Hunter Harding draws the foul),2,346.0,foul_drawn,
+6652716,2nd Half,176,05:43,Elon,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, foul shooting",73-59,player_event,180,Hampton Sanders shooting foul (Joshua Dalton draws the foul),2,343.0,foul_committed,shooting
+6652716,2nd Half,177,05:43,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, foulon",73-59,player_event,180,Hampton Sanders shooting foul (Joshua Dalton draws the foul),2,343.0,foul_drawn,
+6652716,2nd Half,193,03:56,Elon,Columbia,Elon,Isaiah Mbeng,"Isaiah Mbeng, foul personal",77-61,player_event,197,Isaiah Mbeng personal foul (Josh Pratt draws the foul),2,236.0,foul_committed,personal
+6652716,2nd Half,194,03:56,Elon,Columbia,Columbia,Josh Pratt,"Josh Pratt, foulon",77-61,player_event,197,Isaiah Mbeng personal foul (Josh Pratt draws the foul),2,236.0,foul_drawn,
+6652716,2nd Half,205,03:30,Elon,Columbia,Columbia,Josh Pratt,"Josh Pratt, foul personal",77-65,player_event,208,Josh Pratt personal foul (Raúl Villar draws the foul),2,210.0,foul_committed,personal
+6652716,2nd Half,206,03:30,Elon,Columbia,Elon,Raúl Villar,"Raúl Villar, foulon",77-65,player_event,208,Josh Pratt personal foul (Raúl Villar draws the foul),2,210.0,foul_drawn,
+6652716,2nd Half,213,02:26,Elon,Columbia,Columbia,Josh Pratt,"Josh Pratt, foul personal",79-67,player_event,216,Josh Pratt personal foul (Raúl Villar draws the foul),2,146.0,foul_committed,personal
+6652716,2nd Half,214,02:26,Elon,Columbia,Elon,Raúl Villar,"Raúl Villar, foulon",79-67,player_event,216,Josh Pratt personal foul (Raúl Villar draws the foul),2,146.0,foul_drawn,
+6652716,2nd Half,249,00:28,Elon,Columbia,Columbia,Josiah Cunningham,"Josiah Cunningham, foul personal",83-71,player_event,255,Josiah Cunningham personal foul (Raúl Villar draws the foul),2,28.0,foul_committed,personal
+6652716,2nd Half,250,00:28,Elon,Columbia,Elon,Raúl Villar,"Raúl Villar, foulon",83-71,player_event,255,Josiah Cunningham personal foul (Raúl Villar draws the foul),2,28.0,foul_drawn,

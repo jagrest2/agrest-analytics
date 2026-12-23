@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652297,1st Half,68,14:41,UNI,Furman,Furman,Tom House,"Tom House, turnover out of bounds",10-14,player_event,72,Tom House turnover (out of bounds),1,881.0,turnover,player,other
+6652297,1st Half,71,14:26,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, turnover badpass",10-14,player_event,76,Collin O'Neal turnover (bad pass),1,866.0,turnover,player,bad_pass
+6652297,1st Half,73,13:57,UNI,Furman,UNI,Jules Isebaert,"Jules Isebaert, turnover lostball",10-14,player_event,78,Jules Isebaert turnover (lost ball),1,837.0,turnover,player,lost_ball
+6652297,1st Half,89,13:08,UNI,Furman,UNI,Carson Vis,"Carson Vis, turnover badpass",10-16,player_event,93,Carson Vis turnover (bad pass),1,788.0,turnover,player,bad_pass
+6652297,1st Half,121,10:51,UNI,Furman,UNI,Greyson Uelmen,"Greyson Uelmen, turnover lostball",12-19,player_event,128,Greyson Uelmen turnover (lost ball),1,651.0,turnover,player,lost_ball
+6652297,1st Half,123,10:42,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, turnover badpass",12-19,player_event,130,Charles Johnston turnover (bad pass),1,642.0,turnover,player,bad_pass
+6652297,1st Half,191,05:24,UNI,Furman,Furman,Davis Molnar,"Davis Molnar, turnover lostball",20-32,player_event,202,Davis Molnar turnover (lost ball),1,324.0,turnover,player,lost_ball
+6652297,1st Half,194,05:14,UNI,Furman,UNI,Will Gerdes,"Will Gerdes, turnover offensive",20-32,player_event,205,Will Gerdes turnover (offensive foul),1,314.0,turnover,player,offensive
+6652297,1st Half,214,03:48,UNI,Furman,UNI,Will Gerdes,"Will Gerdes, turnover badpass",22-35,player_event,224,Will Gerdes turnover (bad pass),1,228.0,turnover,player,bad_pass
+6652297,1st Half,235,02:35,UNI,Furman,UNI,Redek Born,"Redek Born, turnover badpass",25-36,player_event,247,Redek Born turnover (bad pass),1,155.0,turnover,player,bad_pass
+6652297,2nd Half,51,15:27,UNI,Furman,UNI,Will Gerdes,"Will Gerdes, turnover badpass",42-55,player_event,53,Will Gerdes turnover (bad pass),2,927.0,turnover,player,bad_pass
+6652297,2nd Half,122,10:43,UNI,Furman,UNI,Carson Vis,"Carson Vis, turnover badpass",53-71,player_event,128,Carson Vis turnover (bad pass),2,643.0,turnover,player,bad_pass
+6652297,2nd Half,123,10:31,UNI,Furman,Furman,Charles Johnston,"Charles Johnston, turnover badpass",53-71,player_event,129,Charles Johnston turnover (bad pass),2,631.0,turnover,player,bad_pass
+6652297,2nd Half,137,09:54,UNI,Furman,Furman,Tom House,"Tom House, turnover lostball",56-73,player_event,142,Tom House turnover (lost ball),2,594.0,turnover,player,lost_ball
+6652297,2nd Half,139,09:44,UNI,Furman,UNI,Carson Vis,"Carson Vis, turnover badpass",56-73,player_event,144,Carson Vis turnover (bad pass),2,584.0,turnover,player,bad_pass
+6652297,2nd Half,235,03:31,UNI,Furman,Furman,Davis Molnar,"Davis Molnar, turnover badpass",75-90,player_event,238,Davis Molnar turnover (bad pass),2,211.0,turnover,player,bad_pass
+6652297,2nd Half,240,02:42,UNI,Furman,Furman,Tom House,"Tom House, turnover lostball",77-90,player_event,242,Tom House turnover (lost ball),2,162.0,turnover,player,lost_ball
+6652297,2nd Half,267,01:20,UNI,Furman,Furman,Collin O'Neal,"Collin O'Neal, turnover out of bounds",81-96,player_event,266,Collin O'Neal turnover (out of bounds),2,80.0,turnover,player,other

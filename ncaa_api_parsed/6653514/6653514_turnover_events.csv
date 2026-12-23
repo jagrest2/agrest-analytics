@@ -1,0 +1,10 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653514,1st Half,42,14:34,Quinnipiac,Vermont,Vermont,Momo Nkugwa,"Momo Nkugwa, turnover badpass",9-12,player_event,46,Momo Nkugwa turnover (bad pass),1,874.0,turnover,player,bad_pass
+6653514,1st Half,105,08:56,Quinnipiac,Vermont,Vermont,Sublime Gbiegba,"Sublime Gbiegba, turnover badpass",21-21,player_event,116,Sublime Gbiegba turnover (bad pass),1,536.0,turnover,player,bad_pass
+6653514,1st Half,115,08:28,Quinnipiac,Vermont,Vermont,John Broom,"John Broom, turnover lostball",23-21,player_event,126,John Broom turnover (lost ball),1,508.0,turnover,player,lost_ball
+6653514,1st Half,126,07:15,Quinnipiac,Vermont,Vermont,Gus Yalden,"Gus Yalden, turnover traveling",23-23,player_event,140,Gus Yalden turnover (traveling),1,435.0,turnover,player,travel
+6653514,2nd Half,7,19:44,Quinnipiac,Vermont,Vermont,Darrel Yepdo,"Darrel Yepdo, turnover lostball",37-40,player_event,6,Darrel Yepdo turnover (lost ball),2,1184.0,turnover,player,lost_ball
+6653514,2nd Half,52,16:34,Quinnipiac,Vermont,Quinnipiac,Keith McKnight,"Keith McKnight, turnover out of bounds",41-46,player_event,52,Keith McKnight turnover (out of bounds),2,994.0,turnover,player,other
+6653514,2nd Half,106,11:51,Quinnipiac,Vermont,Vermont,Momo Nkugwa,"Momo Nkugwa, turnover badpass",49-58,player_event,106,Momo Nkugwa turnover (bad pass),2,711.0,turnover,player,bad_pass
+6653514,2nd Half,145,08:31,Quinnipiac,Vermont,Vermont,Khalil Badru,"Khalil Badru, turnover offensive",57-61,player_event,147,Khalil Badru turnover (offensive foul),2,511.0,turnover,player,offensive
+6653514,2nd Half,150,08:02,Quinnipiac,Vermont,Quinnipiac,Keith McKnight,"Keith McKnight, turnover badpass",57-61,player_event,152,Keith McKnight turnover (bad pass),2,482.0,turnover,player,bad_pass

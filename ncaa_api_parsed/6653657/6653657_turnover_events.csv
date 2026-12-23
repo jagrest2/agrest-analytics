@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653657,1st Half,17,17:44,Rider,Pittsburgh,Rider,Rich Brisco,"Rich Brisco, turnover badpass",6-5,player_event,20,Rich Brisco turnover (bad pass),1,1064.0,turnover,player,bad_pass
+6653657,1st Half,20,17:29,Rider,Pittsburgh,Rider,Ty Bevins,"Ty Bevins, turnover lostball",6-7,player_event,23,Ty Bevins turnover (lost ball),1,1049.0,turnover,player,lost_ball
+6653657,1st Half,73,12:59,Rider,Pittsburgh,Rider,Mark Butler,"Mark Butler, turnover lostball",14-21,player_event,77,Mark Butler turnover (lost ball),1,779.0,turnover,player,lost_ball
+6653657,1st Half,81,12:08,Rider,Pittsburgh,Rider,Bryce Baker,"Bryce Baker, turnover badpass",14-24,player_event,87,Bryce Baker turnover (bad pass),1,728.0,turnover,player,bad_pass
+6653657,1st Half,96,11:14,Rider,Pittsburgh,Rider,Mark Butler,"Mark Butler, turnover lostball",16-26,player_event,102,Mark Butler turnover (lost ball),1,674.0,turnover,player,lost_ball
+6653657,1st Half,125,09:39,Rider,Pittsburgh,Rider,Rich Brisco,"Rich Brisco, turnover badpass",19-27,player_event,132,Rich Brisco turnover (bad pass),1,579.0,turnover,player,bad_pass
+6653657,1st Half,128,09:04,Rider,Pittsburgh,Rider,Kam Wylie,"Kam Wylie, turnover offensive",19-29,player_event,135,Kam Wylie turnover (offensive foul),1,544.0,turnover,player,offensive
+6653657,1st Half,135,08:46,Rider,Pittsburgh,Rider,Horace Simmons Jr.,"Horace Simmons Jr., turnover badpass",19-29,player_event,143,Horace Simmons Jr. turnover (bad pass),1,526.0,turnover,player,bad_pass
+6653657,1st Half,139,08:25,Rider,Pittsburgh,Rider,Rich Brisco,"Rich Brisco, turnover lostball",19-29,player_event,148,Rich Brisco turnover (lost ball),1,505.0,turnover,player,lost_ball
+6653657,1st Half,158,06:53,Rider,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, turnover badpass",19-33,player_event,168,Chase Foster turnover (bad pass),1,413.0,turnover,player,bad_pass
+6653657,1st Half,164,06:42,Rider,Pittsburgh,Rider,Richie Rosa,"Richie Rosa, turnover traveling",19-33,player_event,174,Richie Rosa turnover (traveling),1,402.0,turnover,player,travel
+6653657,1st Half,199,05:12,Rider,Pittsburgh,Rider,Ty Bevins,"Ty Bevins, turnover lostball",23-36,player_event,206,Ty Bevins turnover (lost ball),1,312.0,turnover,player,lost_ball
+6653657,1st Half,201,05:10,Rider,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, turnover traveling",23-36,player_event,208,Jonathan Powell turnover (traveling),1,310.0,turnover,player,travel
+6653657,1st Half,226,02:58,Rider,Pittsburgh,Rider,Bryce Baker,"Bryce Baker, turnover lostball",23-39,player_event,238,Bryce Baker turnover (lost ball),1,178.0,turnover,player,lost_ball
+6653657,1st Half,229,02:23,Rider,Pittsburgh,Rider,Bryce Baker,"Bryce Baker, turnover lostball",23-42,player_event,241,Bryce Baker turnover (lost ball),1,143.0,turnover,player,lost_ball
+6653657,1st Half,242,01:51,Rider,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, turnover lostball",25-45,player_event,252,Chase Foster turnover (lost ball),1,111.0,turnover,player,lost_ball
+6653657,1st Half,245,01:28,Rider,Pittsburgh,Pittsburgh,Akir Souare,"Akir Souare, turnover offensive",25-45,player_event,256,Akir Souare turnover (offensive foul),1,88.0,turnover,player,offensive
+6653657,2nd Half,32,17:40,Rider,Pittsburgh,Rider,Mark Butler,"Mark Butler, turnover badpass",32-57,player_event,33,Mark Butler turnover (bad pass),2,1060.0,turnover,player,bad_pass
+6653657,2nd Half,44,16:23,Rider,Pittsburgh,Pittsburgh,Akir Souare,"Akir Souare, turnover badpass",34-59,player_event,46,Akir Souare turnover (bad pass),2,983.0,turnover,player,bad_pass
+6653657,2nd Half,49,15:54,Rider,Pittsburgh,Pittsburgh,Naithan George,"Naithan George, turnover badpass",34-59,player_event,52,Naithan George turnover (bad pass),2,954.0,turnover,player,bad_pass
+6653657,2nd Half,66,14:59,Rider,Pittsburgh,Rider,Broncs,"Broncs, turnover shot clock violation",34-62,player_event,72,Broncs turnover (shot clock violation),2,899.0,turnover,player,other
+6653657,2nd Half,123,11:08,Rider,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, turnover lostball",44-71,player_event,127,Baye Ndongo turnover (lost ball),2,668.0,turnover,player,lost_ball
+6653657,2nd Half,139,10:09,Rider,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, turnover badpass",46-71,player_event,147,Jonathan Powell turnover (bad pass),2,609.0,turnover,player,bad_pass
+6653657,2nd Half,174,06:42,Rider,Pittsburgh,Pittsburgh,Macari Moore,"Macari Moore, turnover lostball",50-80,player_event,186,Macari Moore turnover (lost ball),2,402.0,turnover,player,lost_ball
+6653657,2nd Half,202,05:13,Rider,Pittsburgh,Rider,Mark Butler,"Mark Butler, turnover badpass",50-85,player_event,215,Mark Butler turnover (bad pass),2,313.0,turnover,player,bad_pass
+6653657,2nd Half,251,02:27,Rider,Pittsburgh,Rider,Bryce Presley,"Bryce Presley, turnover badpass",53-88,player_event,266,Bryce Presley turnover (bad pass),2,147.0,turnover,player,bad_pass
+6653657,2nd Half,256,01:46,Rider,Pittsburgh,Pittsburgh,Jermal Jones,"Jermal Jones, turnover lostball",53-90,player_event,272,Jermal Jones turnover (lost ball),2,106.0,turnover,player,lost_ball

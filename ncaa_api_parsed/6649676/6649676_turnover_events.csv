@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649676,1st Half,6,19:14,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, turnover badpass",2-2,player_event,6,Jordan Brathwaite turnover (bad pass),1,1154.0,turnover,player,bad_pass
+6649676,1st Half,18,16:57,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, turnover badpass",9-4,player_event,19,Cam Gillus turnover (bad pass),1,1017.0,turnover,player,bad_pass
+6649676,1st Half,40,14:55,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, turnover lostball",10-8,player_event,44,Cedric Taylor III turnover (lost ball),1,895.0,turnover,player,lost_ball
+6649676,1st Half,47,14:30,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, turnover badpass",10-8,player_event,52,Cedric Taylor III turnover (bad pass),1,870.0,turnover,player,bad_pass
+6649676,1st Half,53,13:21,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, turnover badpass",10-11,player_event,59,Jordan Brathwaite turnover (bad pass),1,801.0,turnover,player,bad_pass
+6649676,1st Half,55,13:10,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, turnover badpass",10-11,player_event,61,Cam Gillus turnover (bad pass),1,790.0,turnover,player,bad_pass
+6649676,1st Half,108,09:25,Howard,Yale,Howard,BJ Powell,"BJ Powell, turnover badpass",15-21,player_event,119,BJ Powell turnover (bad pass),1,565.0,turnover,player,bad_pass
+6649676,1st Half,117,08:26,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, turnover lostball",17-23,player_event,127,Trevor Mullin turnover (lost ball),1,506.0,turnover,player,lost_ball
+6649676,1st Half,191,02:22,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, turnover badpass",26-38,player_event,211,Jordan Brathwaite turnover (bad pass),1,142.0,turnover,player,bad_pass
+6649676,1st Half,211,00:44,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, turnover badpass",28-38,player_event,238,Daniel Ogunyemi turnover (bad pass),1,44.0,turnover,player,bad_pass
+6649676,1st Half,212,00:16,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, turnover offensive",28-38,player_event,239,Cedric Taylor III turnover (offensive foul),1,16.0,turnover,player,offensive
+6649676,2nd Half,19,17:57,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, turnover badpass",30-42,player_event,20,Jordan Brathwaite turnover (bad pass),2,1077.0,turnover,player,bad_pass
+6649676,2nd Half,27,16:29,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, turnover lostball",35-44,player_event,27,Daniel Ogunyemi turnover (lost ball),2,989.0,turnover,player,lost_ball
+6649676,2nd Half,33,16:12,Howard,Yale,Howard,Alex Cotton,"Alex Cotton, turnover offensive",35-44,player_event,34,Alex Cotton turnover (offensive foul),2,972.0,turnover,player,offensive
+6649676,2nd Half,45,15:20,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, turnover lostball",37-44,player_event,46,Courtney Wallace turnover (lost ball),2,920.0,turnover,player,lost_ball
+6649676,2nd Half,68,14:09,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, turnover badpass",39-47,player_event,70,Courtney Wallace turnover (bad pass),2,849.0,turnover,player,bad_pass
+6649676,2nd Half,74,13:48,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, turnover traveling",39-47,player_event,75,Cedric Taylor III turnover (traveling),2,828.0,turnover,player,travel
+6649676,2nd Half,93,12:22,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, turnover badpass",41-50,player_event,94,Courtney Wallace turnover (bad pass),2,742.0,turnover,player,bad_pass
+6649676,2nd Half,107,11:20,Howard,Yale,Howard,Josiah Lawson,"Josiah Lawson, turnover offensive",41-52,player_event,111,Josiah Lawson turnover (offensive foul),2,680.0,turnover,player,offensive
+6649676,2nd Half,119,10:38,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, turnover lostball",41-52,player_event,127,Jordan Brathwaite turnover (lost ball),2,638.0,turnover,player,lost_ball
+6649676,2nd Half,127,10:14,Howard,Yale,Howard,Jeremiah Johnson,"Jeremiah Johnson, turnover traveling",41-52,player_event,136,Jeremiah Johnson turnover (traveling),2,614.0,turnover,player,travel
+6649676,2nd Half,138,08:45,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, turnover offensive",41-55,player_event,148,Cedric Taylor III turnover (offensive foul),2,525.0,turnover,player,offensive
+6649676,2nd Half,169,06:16,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, turnover lostball",46-60,player_event,180,Trevor Mullin turnover (lost ball),2,376.0,turnover,player,lost_ball
+6649676,2nd Half,184,05:37,Howard,Yale,Yale,Riley Fox,"Riley Fox, turnover lostball",48-60,player_event,195,Riley Fox turnover (lost ball),2,337.0,turnover,player,lost_ball
+6649676,2nd Half,234,02:58,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, turnover lostball",54-66,player_event,243,Trevor Mullin turnover (lost ball),2,178.0,turnover,player,lost_ball

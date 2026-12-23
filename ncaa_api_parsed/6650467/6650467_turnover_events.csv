@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650467,1st Half,21,17:36,Kalamazoo,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., turnover badpass",2-7,player_event,24,Rob Lee Jr. turnover (bad pass),1,1056.0,turnover,player,bad_pass
+6650467,1st Half,50,16:32,Kalamazoo,Western Mich.,Kalamazoo,Brayden Lee,"Brayden Lee, turnover lostball",2-8,player_event,52,Brayden Lee turnover (lost ball),1,992.0,turnover,player,lost_ball
+6650467,1st Half,61,15:55,Kalamazoo,Western Mich.,Western Mich.,Mason Bendinger,"Mason Bendinger, turnover badpass",4-10,player_event,62,Mason Bendinger turnover (bad pass),1,955.0,turnover,player,bad_pass
+6650467,1st Half,68,15:13,Kalamazoo,Western Mich.,Kalamazoo,Jordan Harrison,"Jordan Harrison, turnover out of bounds",4-12,player_event,69,Jordan Harrison turnover (out of bounds),1,913.0,turnover,player,other
+6650467,1st Half,117,12:14,Kalamazoo,Western Mich.,Kalamazoo,Jordan Harrison,"Jordan Harrison, turnover out of bounds",10-17,player_event,121,Jordan Harrison turnover (out of bounds),1,734.0,turnover,player,other
+6650467,1st Half,143,09:31,Kalamazoo,Western Mich.,Western Mich.,Tanner Hayhurst,"Tanner Hayhurst, turnover lostball",13-23,player_event,155,Tanner Hayhurst turnover (lost ball),1,571.0,turnover,player,lost_ball
+6650467,1st Half,185,06:23,Kalamazoo,Western Mich.,Kalamazoo,Connor Kouki,"Connor Kouki, turnover lostball",17-34,player_event,200,Connor Kouki turnover (lost ball),1,383.0,turnover,player,lost_ball
+6650467,1st Half,187,06:15,Kalamazoo,Western Mich.,Western Mich.,Jaylen Washington,"Jaylen Washington, turnover badpass",17-34,player_event,202,Jaylen Washington turnover (bad pass),1,375.0,turnover,player,bad_pass
+6650467,1st Half,222,03:57,Kalamazoo,Western Mich.,Kalamazoo,Connor Kouki,"Connor Kouki, turnover badpass",19-38,player_event,243,Connor Kouki turnover (bad pass),1,237.0,turnover,player,bad_pass
+6650467,1st Half,242,02:00,Kalamazoo,Western Mich.,Western Mich.,Joshua Eli,"Joshua Eli, turnover lostball",19-42,player_event,265,Joshua Eli turnover (lost ball),1,120.0,turnover,player,lost_ball
+6650467,1st Half,258,00:56,Kalamazoo,Western Mich.,Western Mich.,Ramere Draper,"Ramere Draper, turnover badpass",19-42,player_event,284,Ramere Draper turnover (bad pass),1,56.0,turnover,player,bad_pass
+6650467,1st Half,262,00:29,Kalamazoo,Western Mich.,Western Mich.,Jordan Sigmon,"Jordan Sigmon, turnover lostball",19-42,player_event,289,Jordan Sigmon turnover (lost ball),1,29.0,turnover,player,lost_ball
+6650467,2nd Half,23,19:16,Kalamazoo,Western Mich.,Western Mich.,Rob Lee Jr.,"Rob Lee Jr., turnover badpass",19-45,player_event,26,Rob Lee Jr. turnover (bad pass),2,1156.0,turnover,player,bad_pass
+6650467,2nd Half,31,18:44,Kalamazoo,Western Mich.,Western Mich.,Adam Harakow,"Adam Harakow, turnover badpass",19-45,player_event,36,Adam Harakow turnover (bad pass),2,1124.0,turnover,player,bad_pass
+6650467,2nd Half,41,17:17,Kalamazoo,Western Mich.,Western Mich.,Jaylen Washington,"Jaylen Washington, turnover badpass",21-48,player_event,45,Jaylen Washington turnover (bad pass),2,1037.0,turnover,player,bad_pass
+6650467,2nd Half,125,11:46,Kalamazoo,Western Mich.,Kalamazoo,Dawson Dunn,"Dawson Dunn, turnover badpass",29-60,player_event,133,Dawson Dunn turnover (bad pass),2,706.0,turnover,player,bad_pass
+6650467,2nd Half,160,10:08,Kalamazoo,Western Mich.,Western Mich.,Mason Bendinger,"Mason Bendinger, turnover lostball",32-67,player_event,166,Mason Bendinger turnover (lost ball),2,608.0,turnover,player,lost_ball
+6650467,2nd Half,223,06:36,Kalamazoo,Western Mich.,Western Mich.,Joshua Eli,"Joshua Eli, turnover badpass",41-74,player_event,232,Joshua Eli turnover (bad pass),2,396.0,turnover,player,bad_pass
+6650467,2nd Half,241,05:40,Kalamazoo,Western Mich.,Kalamazoo,Truman Brennan,"Truman Brennan, turnover badpass",44-77,player_event,251,Truman Brennan turnover (bad pass),2,340.0,turnover,player,bad_pass
+6650467,2nd Half,253,04:49,Kalamazoo,Western Mich.,Western Mich.,Jordan Sigmon,"Jordan Sigmon, turnover badpass",45-79,player_event,262,Jordan Sigmon turnover (bad pass),2,289.0,turnover,player,bad_pass
+6650467,2nd Half,282,02:31,Kalamazoo,Western Mich.,Western Mich.,Janis Jünemann,"Janis Jünemann, turnover offensive",52-89,player_event,290,Janis Jünemann turnover (offensive foul),2,151.0,turnover,player,offensive
+6650467,2nd Half,289,01:44,Kalamazoo,Western Mich.,Kalamazoo,Truman Brennan,"Truman Brennan, turnover lostball",52-92,player_event,298,Truman Brennan turnover (lost ball),2,104.0,turnover,player,lost_ball
+6650467,2nd Half,307,00:00,Kalamazoo,Western Mich.,Western Mich.,Broncos,"Broncos, turnover shot clock violation",52-99,player_event,318,Broncos turnover (shot clock violation),2,0.0,turnover,player,other

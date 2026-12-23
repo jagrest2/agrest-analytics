@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649678,1st Half,3,19:39,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",0-0,player_event,4,Jack Sullivan defensive rebound,1,1179.0,rebound,defensive,player,False
+6649678,1st Half,11,19:03,Yale,UCF,UCF,Team,"Team, rebound defensive",3-0,player_event,10,Team defensive rebound,1,1143.0,rebound,defensive,team,False
+6649678,1st Half,13,19:02,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound defensive",3-1,player_event,12,Isaiah Malone defensive rebound,1,1142.0,rebound,defensive,player,False
+6649678,1st Half,15,18:37,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",3-1,player_event,15,Daniel Ogunyemi defensive rebound,1,1117.0,rebound,defensive,player,False
+6649678,1st Half,17,18:33,Yale,UCF,UCF,Arturo Dean,"Arturo Dean, rebound defensive",3-1,player_event,18,Arturo Dean defensive rebound,1,1113.0,rebound,defensive,player,False
+6649678,1st Half,19,18:25,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",3-1,player_event,21,Daniel Ogunyemi defensive rebound,1,1105.0,rebound,defensive,player,False
+6649678,1st Half,27,16:44,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",8-3,player_event,30,Jack Sullivan defensive rebound,1,1004.0,rebound,defensive,player,False
+6649678,1st Half,29,16:20,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",8-3,player_event,33,Dior Johnson defensive rebound,1,980.0,rebound,defensive,player,False
+6649678,1st Half,31,16:10,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",8-3,player_event,36,Jack Sullivan defensive rebound,1,970.0,rebound,defensive,player,False
+6649678,1st Half,33,15:58,Yale,UCF,UCF,Riley Kugel,"Riley Kugel, rebound defensive",8-3,player_event,39,Riley Kugel defensive rebound,1,958.0,rebound,defensive,player,False
+6649678,1st Half,42,15:51,Yale,UCF,Yale,Riley Fox,"Riley Fox, rebound defensive",8-4,player_event,47,Riley Fox defensive rebound,1,951.0,rebound,defensive,player,False
+6649678,1st Half,46,15:17,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",10-4,player_event,52,Jack Sullivan defensive rebound,1,917.0,rebound,defensive,player,False
+6649678,1st Half,48,15:00,Yale,UCF,UCF,John Bol,"John Bol, rebound defensive",10-4,player_event,55,John Bol defensive rebound,1,900.0,rebound,defensive,player,False
+6649678,1st Half,55,13:45,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",12-8,player_event,63,Jack Sullivan defensive rebound,1,825.0,rebound,defensive,player,False
+6649678,1st Half,76,12:32,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",14-11,player_event,82,Daniel Ogunyemi defensive rebound,1,752.0,rebound,defensive,player,False
+6649678,1st Half,88,11:44,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",16-11,player_event,94,Daniel Ogunyemi defensive rebound,1,704.0,rebound,defensive,player,False
+6649678,1st Half,91,10:58,Yale,UCF,Yale,Riley Fox,"Riley Fox, rebound defensive",18-11,player_event,98,Riley Fox defensive rebound,1,658.0,rebound,defensive,player,False
+6649678,1st Half,93,10:36,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",18-11,player_event,101,Daniel Ogunyemi defensive rebound,1,636.0,rebound,defensive,player,False
+6649678,1st Half,95,10:28,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",18-11,player_event,104,Daniel Ogunyemi defensive rebound,1,628.0,rebound,defensive,player,False
+6649678,1st Half,119,08:22,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",27-18,player_event,127,Elijah Hulsewe defensive rebound,1,502.0,rebound,defensive,player,False
+6649678,1st Half,121,08:13,Yale,UCF,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",27-18,player_event,130,Courtney Wallace defensive rebound,1,493.0,rebound,defensive,player,False
+6649678,1st Half,127,07:58,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",27-18,player_event,136,Elijah Hulsewe defensive rebound,1,478.0,rebound,defensive,player,False
+6649678,1st Half,129,07:50,Yale,UCF,Yale,Team,"Team, rebound defensive",27-18,player_event,139,Team defensive rebound,1,470.0,rebound,defensive,team,False
+6649678,1st Half,143,06:34,Yale,UCF,UCF,Team,"Team, rebound defensive",27-20,player_event,154,Team defensive rebound,1,394.0,rebound,defensive,team,False
+6649678,1st Half,145,06:06,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",27-20,player_event,157,Jack Sullivan defensive rebound,1,366.0,rebound,defensive,player,False
+6649678,1st Half,149,05:36,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",30-20,player_event,162,Daniel Ogunyemi defensive rebound,1,336.0,rebound,defensive,player,False
+6649678,1st Half,154,04:57,Yale,UCF,UCF,Jason Asemota,"Jason Asemota, rebound defensive",33-20,player_event,168,Jason Asemota defensive rebound,1,297.0,rebound,defensive,player,False
+6649678,1st Half,156,04:52,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",33-20,player_event,171,Elijah Hulsewe defensive rebound,1,292.0,rebound,defensive,player,False
+6649678,1st Half,162,04:19,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",35-22,player_event,178,Elijah Hulsewe defensive rebound,1,259.0,rebound,defensive,player,False
+6649678,1st Half,177,03:28,Yale,UCF,UCF,Jason Asemota,"Jason Asemota, rebound defensive",35-26,player_event,191,Jason Asemota defensive rebound,1,208.0,rebound,defensive,player,False
+6649678,1st Half,179,03:10,Yale,UCF,Yale,Team,"Team, rebound defensive",35-26,player_event,194,Team defensive rebound,1,190.0,rebound,defensive,team,False
+6649678,1st Half,181,02:51,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, rebound defensive",35-26,player_event,197,Trevor Mullin defensive rebound,1,171.0,rebound,defensive,player,False
+6649678,1st Half,191,02:20,Yale,UCF,UCF,Cayden Vasko,"Cayden Vasko, rebound defensive",37-28,player_event,206,Cayden Vasko defensive rebound,1,140.0,rebound,defensive,player,False
+6649678,1st Half,208,00:39,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",42-37,player_event,222,Dior Johnson defensive rebound,1,39.0,rebound,defensive,player,False
+6649678,1st Half,211,00:00,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",42-39,player_event,226,Elijah Hulsewe defensive rebound,1,0.0,rebound,defensive,player,False
+6649678,2nd Half,23,18:21,Yale,UCF,UCF,John Bol,"John Bol, rebound defensive",42-43,player_event,23,John Bol defensive rebound,2,1101.0,rebound,defensive,player,False
+6649678,2nd Half,25,18:13,Yale,UCF,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",42-43,player_event,26,Courtney Wallace defensive rebound,2,1093.0,rebound,defensive,player,False
+6649678,2nd Half,29,17:36,Yale,UCF,UCF,John Bol,"John Bol, rebound defensive",44-45,player_event,31,John Bol defensive rebound,2,1056.0,rebound,defensive,player,False
+6649678,2nd Half,34,17:10,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",44-45,player_event,37,Dior Johnson defensive rebound,2,1030.0,rebound,defensive,player,False
+6649678,2nd Half,42,16:36,Yale,UCF,Yale,Team,"Team, rebound defensive",44-47,player_event,44,Team defensive rebound,2,996.0,rebound,defensive,team,False
+6649678,2nd Half,56,15:26,Yale,UCF,Yale,Jordan Brathwaite,"Jordan Brathwaite, rebound defensive",46-49,player_event,59,Jordan Brathwaite defensive rebound,2,926.0,rebound,defensive,player,False
+6649678,2nd Half,62,14:59,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",47-49,player_event,64,Elijah Hulsewe defensive rebound,2,899.0,rebound,defensive,player,False
+6649678,2nd Half,64,14:39,Yale,UCF,Yale,Riley Fox,"Riley Fox, rebound defensive",47-49,player_event,67,Riley Fox defensive rebound,2,879.0,rebound,defensive,player,False
+6649678,2nd Half,66,14:15,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",47-49,player_event,70,Daniel Ogunyemi defensive rebound,2,855.0,rebound,defensive,player,False
+6649678,2nd Half,69,13:59,Yale,UCF,UCF,Riley Kugel,"Riley Kugel, rebound defensive",49-49,player_event,74,Riley Kugel defensive rebound,2,839.0,rebound,defensive,player,False
+6649678,2nd Half,74,13:25,Yale,UCF,Yale,Team,"Team, rebound defensive",49-51,player_event,78,Team defensive rebound,2,805.0,rebound,defensive,team,False
+6649678,2nd Half,84,13:07,Yale,UCF,UCF,Team,"Team, rebound defensive",50-51,player_event,87,Team defensive rebound,2,787.0,rebound,defensive,team,False
+6649678,2nd Half,86,12:39,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",50-52,player_event,90,Dior Johnson defensive rebound,2,759.0,rebound,defensive,player,False
+6649678,2nd Half,92,11:59,Yale,UCF,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",53-54,player_event,97,Courtney Wallace defensive rebound,2,719.0,rebound,defensive,player,False
+6649678,2nd Half,110,11:04,Yale,UCF,UCF,John Bol,"John Bol, rebound defensive",56-56,player_event,115,John Bol defensive rebound,2,664.0,rebound,defensive,player,False
+6649678,2nd Half,123,09:17,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound defensive",61-63,player_event,128,Isaiah Malone defensive rebound,2,557.0,rebound,defensive,player,False
+6649678,2nd Half,131,09:02,Yale,UCF,UCF,Team,"Team, rebound defensive",61-63,player_event,137,Team defensive rebound,2,542.0,rebound,defensive,team,False
+6649678,2nd Half,139,08:40,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound defensive",61-65,player_event,144,Isaiah Malone defensive rebound,2,520.0,rebound,defensive,player,False
+6649678,2nd Half,155,07:57,Yale,UCF,UCF,John Bol,"John Bol, rebound defensive",61-71,player_event,160,John Bol defensive rebound,2,477.0,rebound,defensive,player,False
+6649678,2nd Half,159,07:18,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",61-74,player_event,165,Dior Johnson defensive rebound,2,438.0,rebound,defensive,player,False
+6649678,2nd Half,161,07:04,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, rebound defensive",61-74,player_event,168,Trevor Mullin defensive rebound,2,424.0,rebound,defensive,player,False
+6649678,2nd Half,163,06:58,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",61-74,player_event,171,Dior Johnson defensive rebound,2,418.0,rebound,defensive,player,False
+6649678,2nd Half,165,06:32,Yale,UCF,Yale,Jordan Brathwaite,"Jordan Brathwaite, rebound defensive",61-74,player_event,174,Jordan Brathwaite defensive rebound,2,392.0,rebound,defensive,player,False
+6649678,2nd Half,168,06:03,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",63-74,player_event,178,Jack Sullivan defensive rebound,2,363.0,rebound,defensive,player,False
+6649678,2nd Half,170,05:52,Yale,UCF,UCF,John Bol,"John Bol, rebound defensive",63-74,player_event,181,John Bol defensive rebound,2,352.0,rebound,defensive,player,False
+6649678,2nd Half,187,04:05,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",66-78,player_event,199,Elijah Hulsewe defensive rebound,2,245.0,rebound,defensive,player,False
+6649678,2nd Half,189,03:48,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound defensive",66-78,player_event,202,Isaiah Malone defensive rebound,2,228.0,rebound,defensive,player,False
+6649678,2nd Half,192,03:30,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",66-80,player_event,206,Elijah Hulsewe defensive rebound,2,210.0,rebound,defensive,player,False
+6649678,2nd Half,194,03:08,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",66-80,player_event,209,Elijah Hulsewe defensive rebound,2,188.0,rebound,defensive,player,False
+6649678,2nd Half,202,02:35,Yale,UCF,Yale,Riley Fox,"Riley Fox, rebound defensive",70-82,player_event,217,Riley Fox defensive rebound,2,155.0,rebound,defensive,player,False
+6649678,2nd Half,206,02:31,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",70-82,player_event,221,Elijah Hulsewe defensive rebound,2,151.0,rebound,defensive,player,False
+6649678,2nd Half,208,01:51,Yale,UCF,Yale,Riley Fox,"Riley Fox, rebound defensive",70-82,player_event,224,Riley Fox defensive rebound,2,111.0,rebound,defensive,player,False
+6649678,2nd Half,214,01:38,Yale,UCF,Yale,Riley Fox,"Riley Fox, rebound defensive",70-83,player_event,229,Riley Fox defensive rebound,2,98.0,rebound,defensive,player,False
+6649678,2nd Half,231,00:17,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound defensive",75-87,player_event,245,Isaiah Malone defensive rebound,2,17.0,rebound,defensive,player,False
+6649678,2nd Half,233,00:00,Yale,UCF,Yale,Riley Fox,"Riley Fox, rebound defensive",75-87,player_event,248,Riley Fox defensive rebound,2,0.0,rebound,defensive,player,False

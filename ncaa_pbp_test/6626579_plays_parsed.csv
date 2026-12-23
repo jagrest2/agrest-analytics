@@ -1,0 +1,672 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type
+6626579,1st Period,1,10:00:00,Wofford,Ga. Southern,,,game start,,game_marker,1,600.0,game_marker
+6626579,1st Period,2,10:00:00,Wofford,Ga. Southern,,,jumpball startperiod,,game_marker,1,600.0,game_marker
+6626579,1st Period,3,10:00:00,Wofford,Ga. Southern,,,period start,,game_marker,1,600.0,game_marker
+6626579,1st Period,4,09:56:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, jumpball won",0-0,player_event,1,596.0,jump_ball
+6626579,1st Period,5,09:56:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, jumpball lost",0-0,player_event,1,596.0,jump_ball
+6626579,1st Period,6,09:51:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, 2pt jumpshot   made",2-0,player_event,1,591.0,two_point_shot
+6626579,1st Period,7,09:51:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, assist",2-0,player_event,1,591.0,assist
+6626579,1st Period,8,08:45:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, foul personal shooting;2freethrow;",2-0,player_event,1,525.0,foul_committed
+6626579,1st Period,9,08:45:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, foulon",2-0,player_event,1,525.0,foul_drawn
+6626579,1st Period,10,08:45:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, freethrow 1of2   made",2-1,player_event,1,525.0,free_throw
+6626579,1st Period,11,08:45:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, freethrow 2of2   made",2-2,player_event,1,525.0,free_throw
+6626579,1st Period,12,08:37:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, foul personal shooting;2freethrow;",2-2,player_event,1,517.0,foul_committed
+6626579,1st Period,13,08:37:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, foulon",2-2,player_event,1,517.0,foul_drawn
+6626579,1st Period,14,08:31:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, freethrow 1of2 fastbreak;  made",3-2,player_event,1,511.0,free_throw
+6626579,1st Period,15,08:31:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, freethrow 2of2 fastbreak;  made",4-2,player_event,1,511.0,free_throw
+6626579,1st Period,16,08:26:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, 2pt jumpshot pointsinthepaint;  missed",4-2,player_event,1,506.0,two_point_shot
+6626579,1st Period,17,08:26:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, rebound offensive",4-2,player_event,1,506.0,rebound
+6626579,1st Period,18,08:26:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, jumpball heldball",4-2,player_event,1,506.0,jump_ball
+6626579,1st Period,19,08:26:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, foul personal shooting;2freethrow;",4-2,player_event,1,506.0,foul_committed
+6626579,1st Period,20,08:26:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, foulon",4-2,player_event,1,506.0,foul_drawn
+6626579,1st Period,21,08:26:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, freethrow 1of2 2ndchance;  made",4-3,player_event,1,506.0,free_throw
+6626579,1st Period,22,08:26:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, freethrow 2of2 2ndchance;  made",4-4,player_event,1,506.0,free_throw
+6626579,1st Period,23,07:53:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound defensive team;",6-4,player_event,1,473.0,rebound
+6626579,1st Period,24,07:53:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 3pt jumpshot   missed",6-4,player_event,1,473.0,three_point_shot
+6626579,1st Period,25,07:53:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 2pt layup pointsinthepaint;  made",6-4,player_event,1,473.0,two_point_shot
+6626579,1st Period,26,07:49:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 3pt jumpshot fastbreak;  made",9-4,player_event,1,469.0,three_point_shot
+6626579,1st Period,27,07:39:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 2pt layup pointsinthepaint;  missed",9-4,player_event,1,459.0,two_point_shot
+6626579,1st Period,28,07:36:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, rebound offensive",9-4,player_event,1,456.0,rebound
+6626579,1st Period,29,07:34:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, assist",9-7,player_event,1,454.0,assist
+6626579,1st Period,30,07:34:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, 3pt jumpshot 2ndchance;  made",9-7,player_event,1,454.0,three_point_shot
+6626579,1st Period,31,07:16:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution out",9-7,player_event,1,436.0,substitution
+6626579,1st Period,32,07:16:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution out",9-7,player_event,1,436.0,substitution
+6626579,1st Period,33,07:16:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution in",9-7,player_event,1,436.0,substitution
+6626579,1st Period,34,07:16:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution in",9-7,player_event,1,436.0,substitution
+6626579,1st Period,35,07:16:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution out",9-7,player_event,1,436.0,substitution
+6626579,1st Period,36,07:16:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution in",9-7,player_event,1,436.0,substitution
+6626579,1st Period,37,07:16:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound offensive team;",9-7,player_event,1,436.0,rebound
+6626579,1st Period,38,07:16:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution out",9-7,player_event,1,436.0,substitution
+6626579,1st Period,39,07:16:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, block",9-7,player_event,1,436.0,block
+6626579,1st Period,40,07:16:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 2pt layup pointsinthepaint;blocked;  missed",9-7,player_event,1,436.0,two_point_shot
+6626579,1st Period,41,07:16:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution in",9-7,player_event,1,436.0,substitution
+6626579,1st Period,42,06:54:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, foul personal shooting;2freethrow;",9-7,player_event,1,414.0,foul_committed
+6626579,1st Period,43,06:54:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, foulon",9-7,player_event,1,414.0,foul_drawn
+6626579,1st Period,44,06:54:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, freethrow 1of2 2ndchance;  missed",9-7,player_event,1,414.0,free_throw
+6626579,1st Period,45,06:54:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound offensivedeadball",9-7,player_event,1,414.0,rebound
+6626579,1st Period,46,06:54:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, freethrow 2of2 2ndchance;  missed",9-7,player_event,1,414.0,free_throw
+6626579,1st Period,47,06:52:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, rebound defensive",9-7,player_event,1,412.0,rebound
+6626579,1st Period,48,06:42:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 3pt jumpshot   made",9-10,player_event,1,402.0,three_point_shot
+6626579,1st Period,49,06:28:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, turnover badpass",9-10,player_event,1,388.0,turnover
+6626579,1st Period,50,06:28:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, steal",9-10,player_event,1,388.0,steal
+6626579,1st Period,51,06:23:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, 2pt layup fromturnover;pointsinthepaint;  missed",9-10,player_event,1,383.0,two_point_shot
+6626579,1st Period,52,06:21:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, rebound offensive",9-10,player_event,1,381.0,rebound
+6626579,1st Period,53,06:08:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 2pt pullupjumpshot 2ndchance;fromturnover;pointsinthepaint;  made",9-12,player_event,1,368.0,two_point_shot
+6626579,1st Period,54,05:56:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 3pt jumpshot   missed",9-12,player_event,1,356.0,three_point_shot
+6626579,1st Period,55,05:53:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, rebound offensive",9-12,player_event,1,353.0,rebound
+6626579,1st Period,56,05:52:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, 2pt layup 2ndchance;pointsinthepaint;  missed",9-12,player_event,1,352.0,two_point_shot
+6626579,1st Period,57,05:50:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound offensive team;",9-12,player_event,1,350.0,rebound
+6626579,1st Period,58,05:40:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, 2pt layup 2ndchance;pointsinthepaint;  missed",9-12,player_event,1,340.0,two_point_shot
+6626579,1st Period,59,05:37:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, rebound offensive",9-12,player_event,1,337.0,rebound
+6626579,1st Period,60,05:33:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, 3pt jumpshot 2ndchance;  missed",9-12,player_event,1,333.0,three_point_shot
+6626579,1st Period,61,05:30:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, rebound defensive",9-12,player_event,1,330.0,rebound
+6626579,1st Period,62,05:24:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 2pt pullupjumpshot   made",9-14,player_event,1,324.0,two_point_shot
+6626579,1st Period,63,04:53:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, assist",12-14,player_event,1,293.0,assist
+6626579,1st Period,64,04:53:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 3pt jumpshot   made",12-14,player_event,1,293.0,three_point_shot
+6626579,1st Period,65,04:39:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 3pt jumpshot   missed",12-14,player_event,1,279.0,three_point_shot
+6626579,1st Period,66,04:37:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",12-14,player_event,1,277.0,substitution
+6626579,1st Period,67,04:37:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution out",12-14,player_event,1,277.0,substitution
+6626579,1st Period,68,04:37:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution in",12-14,player_event,1,277.0,substitution
+6626579,1st Period,69,04:37:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, foulon",12-14,player_event,1,277.0,foul_drawn
+6626579,1st Period,70,04:37:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foul personal",12-14,player_event,1,277.0,foul_committed
+6626579,1st Period,71,04:37:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, rebound defensive",12-14,player_event,1,277.0,rebound
+6626579,1st Period,72,04:37:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution in",12-14,player_event,1,277.0,substitution
+6626579,1st Period,73,04:37:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution in",12-14,player_event,1,277.0,substitution
+6626579,1st Period,74,04:37:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution out",12-14,player_event,1,277.0,substitution
+6626579,1st Period,75,04:25:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, foul personal",12-14,player_event,1,265.0,foul_committed
+6626579,1st Period,76,04:25:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, foulon",12-14,player_event,1,265.0,foul_drawn
+6626579,1st Period,77,04:20:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, foul personal shooting;2freethrow;",12-14,player_event,1,260.0,foul_committed
+6626579,1st Period,78,04:20:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foulon",12-14,player_event,1,260.0,foul_drawn
+6626579,1st Period,79,04:20:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, freethrow 2of2   made",14-14,player_event,1,260.0,free_throw
+6626579,1st Period,80,04:20:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, freethrow 1of2   made",13-14,player_event,1,260.0,free_throw
+6626579,1st Period,81,04:11:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 2pt drivinglayup pointsinthepaint;  made",14-16,player_event,1,251.0,two_point_shot
+6626579,1st Period,82,03:48:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, 2pt turnaroundjumpshot pointsinthepaint;  missed",14-16,player_event,1,228.0,two_point_shot
+6626579,1st Period,83,03:45:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, rebound defensive",14-16,player_event,1,225.0,rebound
+6626579,1st Period,84,03:37:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, assist",14-19,player_event,1,217.0,assist
+6626579,1st Period,85,03:37:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 3pt jumpshot   made",14-19,player_event,1,217.0,three_point_shot
+6626579,1st Period,86,03:12:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution in",14-19,player_event,1,192.0,substitution
+6626579,1st Period,87,03:12:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution in",14-19,player_event,1,192.0,substitution
+6626579,1st Period,88,03:12:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution out",14-19,player_event,1,192.0,substitution
+6626579,1st Period,89,03:12:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution out",14-19,player_event,1,192.0,substitution
+6626579,1st Period,90,03:12:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution out",14-19,player_event,1,192.0,substitution
+6626579,1st Period,91,03:12:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, substitution in",14-19,player_event,1,192.0,substitution
+6626579,1st Period,92,03:12:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound defensive team;",14-19,player_event,1,192.0,rebound
+6626579,1st Period,93,03:12:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, 2pt jumpshot   missed",14-19,player_event,1,192.0,two_point_shot
+6626579,1st Period,94,02:57:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 3pt stepbackjumpshot   made",14-22,player_event,1,177.0,three_point_shot
+6626579,1st Period,95,02:30:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 2pt pullupjumpshot   made",16-22,player_event,1,150.0,two_point_shot
+6626579,1st Period,96,02:14:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 3pt jumpshot   missed",16-22,player_event,1,134.0,three_point_shot
+6626579,1st Period,97,02:11:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound defensive team;",16-22,player_event,1,131.0,rebound
+6626579,1st Period,98,02:07:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution out",16-22,player_event,1,127.0,substitution
+6626579,1st Period,99,02:07:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution in",16-22,player_event,1,127.0,substitution
+6626579,1st Period,100,02:07:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution out",16-22,player_event,1,127.0,substitution
+6626579,1st Period,101,02:07:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution in",16-22,player_event,1,127.0,substitution
+6626579,1st Period,102,02:00:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, turnover lostball",16-22,player_event,1,120.0,turnover
+6626579,1st Period,103,02:00:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, steal",16-22,player_event,1,120.0,steal
+6626579,1st Period,104,02:00:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foul personal",16-22,player_event,1,120.0,foul_committed
+6626579,1st Period,105,02:00:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, foulon",16-22,player_event,1,120.0,foul_drawn
+6626579,1st Period,106,01:57:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 2pt jumpshot fromturnover;  missed",16-22,player_event,1,117.0,two_point_shot
+6626579,1st Period,107,01:54:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, rebound defensive",16-22,player_event,1,114.0,rebound
+6626579,1st Period,108,01:45:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, turnover badpass",16-22,player_event,1,105.0,turnover
+6626579,1st Period,109,01:36:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 3pt jumpshot fromturnover;  missed",16-22,player_event,1,96.0,three_point_shot
+6626579,1st Period,110,01:32:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, rebound defensive",16-22,player_event,1,92.0,rebound
+6626579,1st Period,111,01:19:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, 3pt jumpshot   made",19-22,player_event,1,79.0,three_point_shot
+6626579,1st Period,112,01:19:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, assist",19-22,player_event,1,79.0,assist
+6626579,1st Period,113,01:12:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, 3pt jumpshot fastbreak;  made",19-25,player_event,1,72.0,three_point_shot
+6626579,1st Period,114,01:12:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, assist",19-25,player_event,1,72.0,assist
+6626579,1st Period,115,00:53:10,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, 2pt turnaroundjumpshot   missed",19-25,player_event,1,53.1,two_point_shot
+6626579,1st Period,116,00:49:70,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, rebound defensive",19-25,player_event,1,49.7,rebound
+6626579,1st Period,117,00:47:90,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, foul personal shooting;2freethrow;",19-25,player_event,1,47.9,foul_committed
+6626579,1st Period,118,00:47:90,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, foulon",19-25,player_event,1,47.9,foul_drawn
+6626579,1st Period,119,00:47:80,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, substitution out",19-25,player_event,1,47.8,substitution
+6626579,1st Period,120,00:47:80,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution in",19-25,player_event,1,47.8,substitution
+6626579,1st Period,121,00:47:80,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution out",19-25,player_event,1,47.8,substitution
+6626579,1st Period,122,00:47:80,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution in",19-25,player_event,1,47.8,substitution
+6626579,1st Period,123,00:47:80,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution out",19-25,player_event,1,47.8,substitution
+6626579,1st Period,124,00:47:80,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution in",19-25,player_event,1,47.8,substitution
+6626579,1st Period,125,00:47:80,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, freethrow 2of2 fastbreak;  made",19-27,player_event,1,47.8,free_throw
+6626579,1st Period,126,00:47:80,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, freethrow 1of2 fastbreak;  made",19-26,player_event,1,47.8,free_throw
+6626579,1st Period,127,00:42:60,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, freethrow 1of2 fastbreak;  made",20-27,player_event,1,42.6,free_throw
+6626579,1st Period,128,00:42:60,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, substitution in",19-27,player_event,1,42.6,substitution
+6626579,1st Period,129,00:42:60,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution out",19-27,player_event,1,42.6,substitution
+6626579,1st Period,130,00:42:60,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foulon",19-27,player_event,1,42.6,foul_drawn
+6626579,1st Period,131,00:42:60,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, foul personal 2freethrow;",19-27,player_event,1,42.6,foul_committed
+6626579,1st Period,132,00:42:60,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, freethrow 2of2 fastbreak;  made",21-27,player_event,1,42.6,free_throw
+6626579,1st Period,133,00:33:50,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution out",21-29,player_event,1,33.5,substitution
+6626579,1st Period,134,00:33:50,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, freethrow 2of2   made",21-29,player_event,1,33.5,free_throw
+6626579,1st Period,135,00:33:50,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, freethrow 1of2   made",21-28,player_event,1,33.5,free_throw
+6626579,1st Period,136,00:33:50,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, foulon",21-27,player_event,1,33.5,foul_drawn
+6626579,1st Period,137,00:33:50,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foul personal shooting;2freethrow;",21-27,player_event,1,33.5,foul_committed
+6626579,1st Period,138,00:33:50,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution in",21-29,player_event,1,33.5,substitution
+6626579,1st Period,139,00:22:60,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt drivinglayup pointsinthepaint;  made",23-29,player_event,1,22.6,two_point_shot
+6626579,1st Period,140,00:07:40,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 3pt jumpshot   missed",23-29,player_event,1,7.4,three_point_shot
+6626579,1st Period,141,00:03:80,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, rebound defensive",23-29,player_event,1,3.8,rebound
+6626579,1st Period,142,00:01:10,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foulon",23-29,player_event,1,1.1,foul_drawn
+6626579,1st Period,143,00:01:10,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, foul personal shooting;3freethrow;",23-29,player_event,1,1.1,foul_committed
+6626579,1st Period,144,00:01:10,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, freethrow 1of3 fastbreak;  made",24-29,player_event,1,1.1,free_throw
+6626579,1st Period,145,00:01:10,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, freethrow 2of3 fastbreak;  made",25-29,player_event,1,1.1,free_throw
+6626579,1st Period,146,00:01:10,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, freethrow 3of3 fastbreak;  made",26-29,player_event,1,1.1,free_throw
+6626579,1st Period,147,00:01:10,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution in",26-29,player_event,1,1.1,substitution
+6626579,1st Period,148,00:01:10,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution out",26-29,player_event,1,1.1,substitution
+6626579,1st Period,149,00:00:00,Wofford,Ga. Southern,,,period end confirmed;,,game_marker,1,0.0,game_marker
+6626579,2nd Period,1,10:00:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution in",26-29,player_event,2,600.0,substitution
+6626579,2nd Period,2,10:00:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",26-29,player_event,2,600.0,substitution
+6626579,2nd Period,3,10:00:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution in",26-29,player_event,2,600.0,substitution
+6626579,2nd Period,4,10:00:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, substitution out",26-29,player_event,2,600.0,substitution
+6626579,2nd Period,5,10:00:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution out",26-29,player_event,2,600.0,substitution
+6626579,2nd Period,6,10:00:00,Wofford,Ga. Southern,,,period start,,game_marker,2,600.0,game_marker
+6626579,2nd Period,7,10:00:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution in",26-29,player_event,2,600.0,substitution
+6626579,2nd Period,8,09:46:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, turnover badpass",26-29,player_event,2,586.0,turnover
+6626579,2nd Period,9,09:46:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, steal",26-29,player_event,2,586.0,steal
+6626579,2nd Period,10,09:24:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, 2pt layup fromturnover;pointsinthepaint;  made",26-31,player_event,2,564.0,two_point_shot
+6626579,2nd Period,11,09:24:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, assist",26-31,player_event,2,564.0,assist
+6626579,2nd Period,12,09:14:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 3pt jumpshot   missed",26-31,player_event,2,554.0,three_point_shot
+6626579,2nd Period,13,09:10:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, rebound defensive",26-31,player_event,2,550.0,rebound
+6626579,2nd Period,14,08:57:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, foulon",26-31,player_event,2,537.0,foul_drawn
+6626579,2nd Period,15,08:57:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution in",26-31,player_event,2,537.0,substitution
+6626579,2nd Period,16,08:57:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution out",26-31,player_event,2,537.0,substitution
+6626579,2nd Period,17,08:57:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, foul personal",26-31,player_event,2,537.0,foul_committed
+6626579,2nd Period,18,08:57:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, rebound defensive",26-31,player_event,2,537.0,rebound
+6626579,2nd Period,19,08:57:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 2pt layup pointsinthepaint;  missed",26-31,player_event,2,537.0,two_point_shot
+6626579,2nd Period,20,08:47:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, turnover badpass",26-31,player_event,2,527.0,turnover
+6626579,2nd Period,21,08:47:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, steal",26-31,player_event,2,527.0,steal
+6626579,2nd Period,22,08:44:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, turnover lostball",26-31,player_event,2,524.0,turnover
+6626579,2nd Period,23,08:38:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",28-31,player_event,2,518.0,two_point_shot
+6626579,2nd Period,24,08:38:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, assist",28-31,player_event,2,518.0,assist
+6626579,2nd Period,25,08:28:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 3pt pullupjumpshot   made",28-34,player_event,2,508.0,three_point_shot
+6626579,2nd Period,26,08:13:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, 3pt jumpshot   missed",28-34,player_event,2,493.0,three_point_shot
+6626579,2nd Period,27,08:08:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, rebound offensive",28-34,player_event,2,488.0,rebound
+6626579,2nd Period,28,08:07:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, 2pt jumpshot 2ndchance;  missed",28-34,player_event,2,487.0,two_point_shot
+6626579,2nd Period,29,08:03:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, rebound offensive",28-34,player_event,2,483.0,rebound
+6626579,2nd Period,30,08:02:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt layup 2ndchance;pointsinthepaint;  missed",28-34,player_event,2,482.0,two_point_shot
+6626579,2nd Period,31,08:00:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, rebound defensive",28-34,player_event,2,480.0,rebound
+6626579,2nd Period,32,07:54:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 2pt layup pointsinthepaint;  made",28-36,player_event,2,474.0,two_point_shot
+6626579,2nd Period,33,07:45:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, turnover lostball",28-36,player_event,2,465.0,turnover
+6626579,2nd Period,34,07:45:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution in",28-36,player_event,2,465.0,substitution
+6626579,2nd Period,35,07:45:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution out",28-36,player_event,2,465.0,substitution
+6626579,2nd Period,36,07:45:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution in",28-36,player_event,2,465.0,substitution
+6626579,2nd Period,37,07:45:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution out",28-36,player_event,2,465.0,substitution
+6626579,2nd Period,38,07:34:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 2pt drivinglayup fromturnover;pointsinthepaint;  made",28-38,player_event,2,454.0,two_point_shot
+6626579,2nd Period,39,07:20:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, steal",28-38,player_event,2,440.0,steal
+6626579,2nd Period,40,07:20:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, turnover lostball",28-38,player_event,2,440.0,turnover
+6626579,2nd Period,41,07:15:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, turnover offensive",28-38,player_event,2,435.0,turnover
+6626579,2nd Period,42,07:15:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, foul offensive",28-38,player_event,2,435.0,foul_committed
+6626579,2nd Period,43,07:15:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, foulon",28-38,player_event,2,435.0,foul_drawn
+6626579,2nd Period,44,07:04:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, foul offensive",28-38,player_event,2,424.0,foul_committed
+6626579,2nd Period,45,07:04:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, turnover offensive",28-38,player_event,2,424.0,turnover
+6626579,2nd Period,46,07:04:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foulon",28-38,player_event,2,424.0,foul_drawn
+6626579,2nd Period,47,07:04:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution out",28-38,player_event,2,424.0,substitution
+6626579,2nd Period,48,07:04:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution in",28-38,player_event,2,424.0,substitution
+6626579,2nd Period,49,06:55:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, assist",28-41,player_event,2,415.0,assist
+6626579,2nd Period,50,06:55:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 3pt jumpshot fromturnover;  made",28-41,player_event,2,415.0,three_point_shot
+6626579,2nd Period,51,06:39:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, 3pt jumpshot   missed",28-41,player_event,2,399.0,three_point_shot
+6626579,2nd Period,52,06:36:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, rebound defensive",28-41,player_event,2,396.0,rebound
+6626579,2nd Period,53,06:31:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 2pt pullupjumpshot fastbreak;  made",28-43,player_event,2,391.0,two_point_shot
+6626579,2nd Period,54,06:16:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution out",28-43,player_event,2,376.0,substitution
+6626579,2nd Period,55,06:16:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution in",28-43,player_event,2,376.0,substitution
+6626579,2nd Period,56,06:16:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution out",28-43,player_event,2,376.0,substitution
+6626579,2nd Period,57,06:16:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, foulon",28-43,player_event,2,376.0,foul_drawn
+6626579,2nd Period,58,06:16:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution in",28-43,player_event,2,376.0,substitution
+6626579,2nd Period,59,06:16:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, foul personal",28-43,player_event,2,376.0,foul_committed
+6626579,2nd Period,60,06:12:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, assist",31-43,player_event,2,372.0,assist
+6626579,2nd Period,61,06:12:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 3pt jumpshot   made",31-43,player_event,2,372.0,three_point_shot
+6626579,2nd Period,62,05:59:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 2pt layup pointsinthepaint;  missed",31-43,player_event,2,359.0,two_point_shot
+6626579,2nd Period,63,05:58:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound offensive team;",31-43,player_event,2,358.0,rebound
+6626579,2nd Period,64,05:51:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 2pt layup 2ndchance;pointsinthepaint;  missed",31-43,player_event,2,351.0,two_point_shot
+6626579,2nd Period,65,05:49:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, rebound defensive",31-43,player_event,2,349.0,rebound
+6626579,2nd Period,66,05:38:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",31-43,player_event,2,338.0,substitution
+6626579,2nd Period,67,05:38:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, foulon",31-43,player_event,2,338.0,foul_drawn
+6626579,2nd Period,68,05:38:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, foul personal",31-43,player_event,2,338.0,foul_committed
+6626579,2nd Period,69,05:38:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, substitution out",31-43,player_event,2,338.0,substitution
+6626579,2nd Period,70,05:38:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution in",31-43,player_event,2,338.0,substitution
+6626579,2nd Period,71,05:38:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution in",31-43,player_event,2,338.0,substitution
+6626579,2nd Period,72,05:30:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, 2pt layup pointsinthepaint;  made",33-43,player_event,2,330.0,two_point_shot
+6626579,2nd Period,73,05:30:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, assist",33-43,player_event,2,330.0,assist
+6626579,2nd Period,74,05:07:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 3pt jumpshot   missed",33-43,player_event,2,307.0,three_point_shot
+6626579,2nd Period,75,05:05:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foul personal",33-43,player_event,2,305.0,foul_committed
+6626579,2nd Period,76,05:05:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, rebound offensive",33-43,player_event,2,305.0,rebound
+6626579,2nd Period,77,05:05:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foulon",33-43,player_event,2,305.0,foul_drawn
+6626579,2nd Period,78,04:56:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 3pt jumpshot 2ndchance;  missed",33-43,player_event,2,296.0,three_point_shot
+6626579,2nd Period,79,04:53:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, rebound offensive",33-43,player_event,2,293.0,rebound
+6626579,2nd Period,80,04:53:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, foul personal",33-43,player_event,2,293.0,foul_committed
+6626579,2nd Period,81,04:53:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, foulon",33-43,player_event,2,293.0,foul_drawn
+6626579,2nd Period,82,04:53:00,Wofford,Ga. Southern,,,timeout commercial,,game_marker,2,293.0,game_marker
+6626579,2nd Period,83,04:48:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 2pt layup 2ndchance;pointsinthepaint;  missed",33-43,player_event,2,288.0,two_point_shot
+6626579,2nd Period,84,04:45:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, rebound defensive",33-43,player_event,2,285.0,rebound
+6626579,2nd Period,85,04:39:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 3pt jumpshot   missed",33-43,player_event,2,279.0,three_point_shot
+6626579,2nd Period,86,04:36:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, rebound offensive",33-43,player_event,2,276.0,rebound
+6626579,2nd Period,87,04:36:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, freethrow 2of2 2ndchance;  missed",34-43,player_event,2,276.0,free_throw
+6626579,2nd Period,88,04:36:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, freethrow 1of2 2ndchance;  made",34-43,player_event,2,276.0,free_throw
+6626579,2nd Period,89,04:36:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, foulon",33-43,player_event,2,276.0,foul_drawn
+6626579,2nd Period,90,04:36:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foul personal 2freethrow;",33-43,player_event,2,276.0,foul_committed
+6626579,2nd Period,91,04:34:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, rebound offensive",34-43,player_event,2,274.0,rebound
+6626579,2nd Period,92,04:26:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt jumpshot 2ndchance;  missed",34-43,player_event,2,266.0,two_point_shot
+6626579,2nd Period,93,04:21:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, rebound defensive",34-43,player_event,2,261.0,rebound
+6626579,2nd Period,94,04:01:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, 3pt jumpshot   made",34-46,player_event,2,241.0,three_point_shot
+6626579,2nd Period,95,04:01:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, assist",34-46,player_event,2,241.0,assist
+6626579,2nd Period,96,03:41:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 3pt jumpshot   missed",34-46,player_event,2,221.0,three_point_shot
+6626579,2nd Period,97,03:41:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, rebound defensive",34-46,player_event,2,221.0,rebound
+6626579,2nd Period,98,03:41:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foul personal",34-46,player_event,2,221.0,foul_committed
+6626579,2nd Period,99,03:41:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, foulon",34-46,player_event,2,221.0,foul_drawn
+6626579,2nd Period,100,03:41:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution out",34-46,player_event,2,221.0,substitution
+6626579,2nd Period,101,03:41:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution in",34-46,player_event,2,221.0,substitution
+6626579,2nd Period,102,03:41:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution out",34-46,player_event,2,221.0,substitution
+6626579,2nd Period,103,03:41:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution in",34-46,player_event,2,221.0,substitution
+6626579,2nd Period,104,03:30:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, foul personal 2freethrow;",34-46,player_event,2,210.0,foul_committed
+6626579,2nd Period,105,03:30:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, freethrow 2of2   made",34-48,player_event,2,210.0,free_throw
+6626579,2nd Period,106,03:30:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, freethrow 1of2   made",34-47,player_event,2,210.0,free_throw
+6626579,2nd Period,107,03:30:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, substitution in",34-46,player_event,2,210.0,substitution
+6626579,2nd Period,108,03:30:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, foulon",34-46,player_event,2,210.0,foul_drawn
+6626579,2nd Period,109,03:30:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution out",34-46,player_event,2,210.0,substitution
+6626579,2nd Period,110,03:18:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, 3pt stepbackjumpshot   made",37-48,player_event,2,198.0,three_point_shot
+6626579,2nd Period,111,03:07:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 3pt jumpshot   missed",37-48,player_event,2,187.0,three_point_shot
+6626579,2nd Period,112,03:04:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound offensive team;",37-48,player_event,2,184.0,rebound
+6626579,2nd Period,113,03:01:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 3pt jumpshot 2ndchance;  missed",37-48,player_event,2,181.0,three_point_shot
+6626579,2nd Period,114,02:59:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, foul personal 2freethrow;",37-48,player_event,2,179.0,foul_committed
+6626579,2nd Period,115,02:59:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, freethrow 2of2 fastbreak;  made",38-48,player_event,2,179.0,free_throw
+6626579,2nd Period,116,02:59:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound offensivedeadball",37-48,player_event,2,179.0,rebound
+6626579,2nd Period,117,02:59:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, freethrow 1of2 fastbreak;  missed",37-48,player_event,2,179.0,free_throw
+6626579,2nd Period,118,02:59:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, foulon",37-48,player_event,2,179.0,foul_drawn
+6626579,2nd Period,119,02:59:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, rebound defensive",37-48,player_event,2,179.0,rebound
+6626579,2nd Period,120,02:44:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, foulon",38-48,player_event,2,164.0,foul_drawn
+6626579,2nd Period,121,02:44:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, foul personal 2freethrow;",38-48,player_event,2,164.0,foul_committed
+6626579,2nd Period,122,02:44:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, freethrow 1of2   missed",38-48,player_event,2,164.0,free_throw
+6626579,2nd Period,123,02:44:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound offensivedeadball",38-48,player_event,2,164.0,rebound
+6626579,2nd Period,124,02:44:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, freethrow 2of2   made",38-49,player_event,2,164.0,free_throw
+6626579,2nd Period,125,02:37:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 3pt jumpshot   missed",38-49,player_event,2,157.0,three_point_shot
+6626579,2nd Period,126,02:34:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, rebound defensive",38-49,player_event,2,154.0,rebound
+6626579,2nd Period,127,02:24:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 3pt jumpshot   made",38-52,player_event,2,144.0,three_point_shot
+6626579,2nd Period,128,02:24:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, assist",38-52,player_event,2,144.0,assist
+6626579,2nd Period,129,02:13:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, steal",38-52,player_event,2,133.0,steal
+6626579,2nd Period,130,02:13:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, turnover lostball",38-52,player_event,2,133.0,turnover
+6626579,2nd Period,131,02:07:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 2pt layup fromturnover;pointsinthepaint;  missed",38-52,player_event,2,127.0,two_point_shot
+6626579,2nd Period,132,02:03:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, rebound offensive",38-52,player_event,2,123.0,rebound
+6626579,2nd Period,133,02:03:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, 2pt tipinlayup 2ndchance;fromturnover;pointsinthepaint;  made",38-54,player_event,2,123.0,two_point_shot
+6626579,2nd Period,134,01:37:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, 2pt layup pointsinthepaint;  missed",38-54,player_event,2,97.0,two_point_shot
+6626579,2nd Period,135,01:33:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, rebound offensive",38-54,player_event,2,93.0,rebound
+6626579,2nd Period,136,01:33:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",40-54,player_event,2,93.0,two_point_shot
+6626579,2nd Period,137,01:31:00,Wofford,Ga. Southern,Wofford,Team,"Team, timeout short",40-54,player_event,2,91.0,timeout
+6626579,2nd Period,138,01:19:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 2pt drivinglayup pointsinthepaint;  made",40-56,player_event,2,79.0,two_point_shot
+6626579,2nd Period,139,01:06:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, turnover badpass",40-56,player_event,2,66.0,turnover
+6626579,2nd Period,140,00:56:60,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 2pt jumpshot fromturnover;  missed",40-56,player_event,2,56.6,two_point_shot
+6626579,2nd Period,141,00:54:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, rebound offensive",40-56,player_event,2,54.0,rebound
+6626579,2nd Period,142,00:52:90,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 3pt jumpshot 2ndchance;fromturnover;  missed",40-56,player_event,2,52.9,three_point_shot
+6626579,2nd Period,143,00:48:90,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, rebound offensive",40-56,player_event,2,48.9,rebound
+6626579,2nd Period,144,00:46:70,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 3pt jumpshot 2ndchance;fromturnover;  missed",40-56,player_event,2,46.7,three_point_shot
+6626579,2nd Period,145,00:44:30,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, rebound defensive",40-56,player_event,2,44.3,rebound
+6626579,2nd Period,146,00:40:40,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, steal",40-56,player_event,2,40.4,steal
+6626579,2nd Period,147,00:40:40,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, turnover badpass",40-56,player_event,2,40.4,turnover
+6626579,2nd Period,148,00:37:40,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",40-58,player_event,2,37.4,two_point_shot
+6626579,2nd Period,149,00:22:80,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, 3pt jumpshot   missed",40-58,player_event,2,22.8,three_point_shot
+6626579,2nd Period,150,00:19:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, rebound defensive",40-58,player_event,2,19.0,rebound
+6626579,2nd Period,151,00:07:20,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 3pt jumpshot   missed",40-58,player_event,2,7.2,three_point_shot
+6626579,2nd Period,152,00:04:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, rebound offensive",40-58,player_event,2,4.0,rebound
+6626579,2nd Period,153,00:02:40,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, 2pt layup 2ndchance;pointsinthepaint;  missed",40-58,player_event,2,2.4,two_point_shot
+6626579,2nd Period,154,00:00:20,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, rebound offensive",40-58,player_event,2,0.2,rebound
+6626579,2nd Period,155,00:00:10,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, 2pt layup 2ndchance;pointsinthepaint;  missed",40-58,player_event,2,0.1,two_point_shot
+6626579,2nd Period,156,00:00:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, rebound defensive",40-58,player_event,2,0.0,rebound
+6626579,2nd Period,157,00:00:00,Wofford,Ga. Southern,,,period end confirmed;,,game_marker,2,0.0,game_marker
+6626579,3rd Period,1,10:00:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution out",40-58,player_event,3,600.0,substitution
+6626579,3rd Period,2,10:00:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution out",40-58,player_event,3,600.0,substitution
+6626579,3rd Period,3,10:00:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution in",40-58,player_event,3,600.0,substitution
+6626579,3rd Period,4,10:00:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, substitution in",40-58,player_event,3,600.0,substitution
+6626579,3rd Period,5,10:00:00,Wofford,Ga. Southern,,,period start,,game_marker,3,600.0,game_marker
+6626579,3rd Period,6,10:00:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution out",40-58,player_event,3,600.0,substitution
+6626579,3rd Period,7,10:00:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution in",40-58,player_event,3,600.0,substitution
+6626579,3rd Period,8,10:00:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution in",40-58,player_event,3,600.0,substitution
+6626579,3rd Period,9,10:00:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, substitution out",40-58,player_event,3,600.0,substitution
+6626579,3rd Period,10,09:51:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 2pt layup pointsinthepaint;  made",40-60,player_event,3,591.0,two_point_shot
+6626579,3rd Period,11,09:42:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, turnover badpass",40-60,player_event,3,582.0,turnover
+6626579,3rd Period,12,09:42:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, steal",40-60,player_event,3,582.0,steal
+6626579,3rd Period,13,09:36:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, turnover badpass",40-60,player_event,3,576.0,turnover
+6626579,3rd Period,14,09:36:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, turnover badpass",40-60,player_event,3,576.0,turnover
+6626579,3rd Period,15,09:36:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, steal",40-60,player_event,3,576.0,steal
+6626579,3rd Period,16,09:24:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, turnover badpass",40-60,player_event,3,564.0,turnover
+6626579,3rd Period,17,09:24:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, steal",40-60,player_event,3,564.0,steal
+6626579,3rd Period,18,09:14:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, turnover badpass",40-60,player_event,3,554.0,turnover
+6626579,3rd Period,19,09:14:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, steal",40-60,player_event,3,554.0,steal
+6626579,3rd Period,20,09:01:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 2pt layup fromturnover;pointsinthepaint;  missed",40-60,player_event,3,541.0,two_point_shot
+6626579,3rd Period,21,09:01:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, rebound defensive",40-60,player_event,3,541.0,rebound
+6626579,3rd Period,22,08:58:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, turnover lostball",40-60,player_event,3,538.0,turnover
+6626579,3rd Period,23,08:58:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, steal",40-60,player_event,3,538.0,steal
+6626579,3rd Period,24,08:54:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 3pt jumpshot fromturnover;fastbreak;  made",40-63,player_event,3,534.0,three_point_shot
+6626579,3rd Period,25,08:54:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, assist",40-63,player_event,3,534.0,assist
+6626579,3rd Period,26,08:40:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, turnover lostball",40-63,player_event,3,520.0,turnover
+6626579,3rd Period,27,08:40:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, steal",40-63,player_event,3,520.0,steal
+6626579,3rd Period,28,08:35:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",40-65,player_event,3,515.0,two_point_shot
+6626579,3rd Period,29,08:35:00,Wofford,Ga. Southern,,,timeout commercial,,game_marker,3,515.0,game_marker
+6626579,3rd Period,30,08:35:00,Wofford,Ga. Southern,Wofford,Team,"Team, timeout short",40-65,player_event,3,515.0,timeout
+6626579,3rd Period,31,08:25:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, assist",42-65,player_event,3,505.0,assist
+6626579,3rd Period,32,08:25:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, 2pt layup pointsinthepaint;  made",42-65,player_event,3,505.0,two_point_shot
+6626579,3rd Period,33,08:08:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, foulon",42-65,player_event,3,488.0,foul_drawn
+6626579,3rd Period,34,08:08:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution out",42-65,player_event,3,488.0,substitution
+6626579,3rd Period,35,08:08:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution in",42-65,player_event,3,488.0,substitution
+6626579,3rd Period,36,08:08:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, freethrow 1of2   made",42-66,player_event,3,488.0,free_throw
+6626579,3rd Period,37,08:08:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, freethrow 2of2   made",42-67,player_event,3,488.0,free_throw
+6626579,3rd Period,38,08:08:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, foul personal shooting;2freethrow;",42-65,player_event,3,488.0,foul_committed
+6626579,3rd Period,39,07:57:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 2pt jumpshot   made",44-67,player_event,3,477.0,two_point_shot
+6626579,3rd Period,40,07:57:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, assist",44-67,player_event,3,477.0,assist
+6626579,3rd Period,41,07:41:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 3pt jumpshot   missed",44-67,player_event,3,461.0,three_point_shot
+6626579,3rd Period,42,07:41:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound defensive team;",44-67,player_event,3,461.0,rebound
+6626579,3rd Period,43,07:32:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, 3pt jumpshot   missed",44-67,player_event,3,452.0,three_point_shot
+6626579,3rd Period,44,07:28:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, rebound defensive",44-67,player_event,3,448.0,rebound
+6626579,3rd Period,45,07:22:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 2pt jumpshot pointsinthepaint;blocked;  missed",44-67,player_event,3,442.0,two_point_shot
+6626579,3rd Period,46,07:22:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, block",44-67,player_event,3,442.0,block
+6626579,3rd Period,47,07:13:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, rebound defensive",44-67,player_event,3,433.0,rebound
+6626579,3rd Period,48,07:11:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, 3pt jumpshot   missed",44-67,player_event,3,431.0,three_point_shot
+6626579,3rd Period,49,07:08:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, rebound defensive",44-67,player_event,3,428.0,rebound
+6626579,3rd Period,50,07:02:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 3pt jumpshot   missed",44-67,player_event,3,422.0,three_point_shot
+6626579,3rd Period,51,06:58:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, rebound offensive",44-67,player_event,3,418.0,rebound
+6626579,3rd Period,52,06:56:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 3pt jumpshot 2ndchance;  missed",44-67,player_event,3,416.0,three_point_shot
+6626579,3rd Period,53,06:52:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, rebound offensive",44-67,player_event,3,412.0,rebound
+6626579,3rd Period,54,06:50:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, assist",44-70,player_event,3,410.0,assist
+6626579,3rd Period,55,06:50:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 3pt jumpshot 2ndchance;  made",44-70,player_event,3,410.0,three_point_shot
+6626579,3rd Period,56,06:40:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, steal",44-70,player_event,3,400.0,steal
+6626579,3rd Period,57,06:40:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, turnover lostball",44-70,player_event,3,400.0,turnover
+6626579,3rd Period,58,06:36:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 2pt jumpshot fromturnover;pointsinthepaint;  missed",44-70,player_event,3,396.0,two_point_shot
+6626579,3rd Period,59,06:32:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution out",44-70,player_event,3,392.0,substitution
+6626579,3rd Period,60,06:32:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, substitution in",44-70,player_event,3,392.0,substitution
+6626579,3rd Period,61,06:32:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution in",44-70,player_event,3,392.0,substitution
+6626579,3rd Period,62,06:32:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, rebound offensive",44-70,player_event,3,392.0,rebound
+6626579,3rd Period,63,06:32:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution out",44-70,player_event,3,392.0,substitution
+6626579,3rd Period,64,06:32:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution in",44-70,player_event,3,392.0,substitution
+6626579,3rd Period,65,06:32:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution out",44-70,player_event,3,392.0,substitution
+6626579,3rd Period,66,06:30:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, foulon",44-70,player_event,3,390.0,foul_drawn
+6626579,3rd Period,67,06:30:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foul personal shooting;2freethrow;",44-70,player_event,3,390.0,foul_committed
+6626579,3rd Period,68,06:29:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, freethrow 2of2 2ndchance;fromturnover;  missed",44-71,player_event,3,389.0,free_throw
+6626579,3rd Period,69,06:29:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, freethrow 1of2 2ndchance;fromturnover;  made",44-71,player_event,3,389.0,free_throw
+6626579,3rd Period,70,06:28:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound offensive team;",44-71,player_event,3,388.0,rebound
+6626579,3rd Period,71,06:26:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 3pt jumpshot 2ndchance;  missed",44-71,player_event,3,386.0,three_point_shot
+6626579,3rd Period,72,06:23:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, foul personal",44-71,player_event,3,383.0,foul_committed
+6626579,3rd Period,73,06:23:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution in",44-71,player_event,3,383.0,substitution
+6626579,3rd Period,74,06:23:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution out",44-71,player_event,3,383.0,substitution
+6626579,3rd Period,75,06:23:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foulon",44-71,player_event,3,383.0,foul_drawn
+6626579,3rd Period,76,06:23:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, rebound defensive",44-71,player_event,3,383.0,rebound
+6626579,3rd Period,77,06:12:00,Wofford,Ga. Southern,Wofford,Team,"Team, turnover 10sec team;",44-71,player_event,3,372.0,turnover
+6626579,3rd Period,78,05:58:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, assist",44-73,player_event,3,358.0,assist
+6626579,3rd Period,79,05:58:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 2pt jumpshot fromturnover;  made",44-73,player_event,3,358.0,two_point_shot
+6626579,3rd Period,80,05:42:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, 2pt jumpshot pointsinthepaint;  missed",44-73,player_event,3,342.0,two_point_shot
+6626579,3rd Period,81,05:39:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",44-73,player_event,3,339.0,substitution
+6626579,3rd Period,82,05:39:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution in",44-73,player_event,3,339.0,substitution
+6626579,3rd Period,83,05:39:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, substitution out",44-73,player_event,3,339.0,substitution
+6626579,3rd Period,84,05:39:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution out",44-73,player_event,3,339.0,substitution
+6626579,3rd Period,85,05:39:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution in",44-73,player_event,3,339.0,substitution
+6626579,3rd Period,86,05:39:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, foulon",44-73,player_event,3,339.0,foul_drawn
+6626579,3rd Period,87,05:39:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foul personal",44-73,player_event,3,339.0,foul_committed
+6626579,3rd Period,88,05:39:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, rebound defensive",44-73,player_event,3,339.0,rebound
+6626579,3rd Period,89,05:39:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution in",44-73,player_event,3,339.0,substitution
+6626579,3rd Period,90,05:23:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foul personal shooting;2freethrow;",44-73,player_event,3,323.0,foul_committed
+6626579,3rd Period,91,05:23:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, foulon",44-73,player_event,3,323.0,foul_drawn
+6626579,3rd Period,92,05:23:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, freethrow 1of2   made",44-74,player_event,3,323.0,free_throw
+6626579,3rd Period,93,05:23:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, freethrow 2of2   made",44-75,player_event,3,323.0,free_throw
+6626579,3rd Period,94,05:17:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, turnover lostball",44-75,player_event,3,317.0,turnover
+6626579,3rd Period,95,05:17:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, steal",44-75,player_event,3,317.0,steal
+6626579,3rd Period,96,05:13:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, foul personal shooting;2freethrow;",44-75,player_event,3,313.0,foul_committed
+6626579,3rd Period,97,05:13:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foulon",44-75,player_event,3,313.0,foul_drawn
+6626579,3rd Period,98,05:13:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, freethrow 1of2 fastbreak;fromturnover;  made",44-76,player_event,3,313.0,free_throw
+6626579,3rd Period,99,05:13:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, freethrow 2of2 fastbreak;fromturnover;  made",44-77,player_event,3,313.0,free_throw
+6626579,3rd Period,100,05:09:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, foul personal",44-77,player_event,3,309.0,foul_committed
+6626579,3rd Period,101,05:09:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, foulon",44-77,player_event,3,309.0,foul_drawn
+6626579,3rd Period,102,04:58:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, 2pt jumpshot pointsinthepaint;  missed",44-77,player_event,3,298.0,two_point_shot
+6626579,3rd Period,103,04:54:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, rebound defensive",44-77,player_event,3,294.0,rebound
+6626579,3rd Period,104,04:51:00,Wofford,Ga. Southern,,,timeout commercial,,game_marker,3,291.0,game_marker
+6626579,3rd Period,105,04:47:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 3pt jumpshot   missed",44-77,player_event,3,287.0,three_point_shot
+6626579,3rd Period,106,04:44:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound defensive team;",44-77,player_event,3,284.0,rebound
+6626579,3rd Period,107,04:34:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, 2pt jumpshot pointsinthepaint;  missed",44-77,player_event,3,274.0,two_point_shot
+6626579,3rd Period,108,04:29:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, rebound defensive",44-77,player_event,3,269.0,rebound
+6626579,3rd Period,109,04:27:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 2pt jumpshot   missed",44-77,player_event,3,267.0,two_point_shot
+6626579,3rd Period,110,04:22:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, rebound defensive",44-77,player_event,3,262.0,rebound
+6626579,3rd Period,111,03:58:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, turnover lostball",44-77,player_event,3,238.0,turnover
+6626579,3rd Period,112,03:58:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, steal",44-77,player_event,3,238.0,steal
+6626579,3rd Period,113,03:45:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution out",44-77,player_event,3,225.0,substitution
+6626579,3rd Period,114,03:45:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, freethrow 2of2 fromturnover;  made",44-79,player_event,3,225.0,free_throw
+6626579,3rd Period,115,03:45:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution in",44-77,player_event,3,225.0,substitution
+6626579,3rd Period,116,03:45:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution in",44-77,player_event,3,225.0,substitution
+6626579,3rd Period,117,03:45:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution out",44-77,player_event,3,225.0,substitution
+6626579,3rd Period,118,03:45:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution in",44-77,player_event,3,225.0,substitution
+6626579,3rd Period,119,03:45:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, freethrow 1of2 fromturnover;  made",44-78,player_event,3,225.0,free_throw
+6626579,3rd Period,120,03:45:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, foulon",44-77,player_event,3,225.0,foul_drawn
+6626579,3rd Period,121,03:45:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, foul personal shooting;2freethrow;",44-77,player_event,3,225.0,foul_committed
+6626579,3rd Period,122,03:45:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution out",44-77,player_event,3,225.0,substitution
+6626579,3rd Period,123,03:44:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foulon",44-79,player_event,3,224.0,foul_drawn
+6626579,3rd Period,124,03:44:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, foul personal",44-79,player_event,3,224.0,foul_committed
+6626579,3rd Period,125,03:40:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, foul personal",44-79,player_event,3,220.0,foul_committed
+6626579,3rd Period,126,03:40:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, foulon",44-79,player_event,3,220.0,foul_drawn
+6626579,3rd Period,127,03:24:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, 2pt layup pointsinthepaint;  missed",44-79,player_event,3,204.0,two_point_shot
+6626579,3rd Period,128,03:20:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, rebound defensive",44-79,player_event,3,200.0,rebound
+6626579,3rd Period,129,03:12:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, 2pt layup pointsinthepaint;  missed",44-79,player_event,3,192.0,two_point_shot
+6626579,3rd Period,130,03:09:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, rebound defensive",44-79,player_event,3,189.0,rebound
+6626579,3rd Period,131,03:04:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, steal",44-79,player_event,3,184.0,steal
+6626579,3rd Period,132,03:04:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, turnover badpass",44-79,player_event,3,184.0,turnover
+6626579,3rd Period,133,02:59:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, 3pt jumpshot fromturnover;  missed",44-79,player_event,3,179.0,three_point_shot
+6626579,3rd Period,134,02:57:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, rebound offensive",44-79,player_event,3,177.0,rebound
+6626579,3rd Period,135,02:56:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, assist",44-81,player_event,3,176.0,assist
+6626579,3rd Period,136,02:56:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, 2pt layup 2ndchance;fromturnover;pointsinthepaint;  made",44-81,player_event,3,176.0,two_point_shot
+6626579,3rd Period,137,02:47:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 2pt jumpshot   missed",44-81,player_event,3,167.0,two_point_shot
+6626579,3rd Period,138,02:44:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound defensive team;",44-81,player_event,3,164.0,rebound
+6626579,3rd Period,139,02:26:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, 2pt jumpshot   missed",44-81,player_event,3,146.0,two_point_shot
+6626579,3rd Period,140,02:22:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, rebound defensive",44-81,player_event,3,142.0,rebound
+6626579,3rd Period,141,02:12:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, freethrow 2of2   made",46-81,player_event,3,132.0,free_throw
+6626579,3rd Period,142,02:12:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, freethrow 1of2   made",45-81,player_event,3,132.0,free_throw
+6626579,3rd Period,143,02:12:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution in",44-81,player_event,3,132.0,substitution
+6626579,3rd Period,144,02:12:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, substitution out",44-81,player_event,3,132.0,substitution
+6626579,3rd Period,145,02:12:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution out",44-81,player_event,3,132.0,substitution
+6626579,3rd Period,146,02:12:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution in",44-81,player_event,3,132.0,substitution
+6626579,3rd Period,147,02:12:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution in",44-81,player_event,3,132.0,substitution
+6626579,3rd Period,148,02:12:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",44-81,player_event,3,132.0,substitution
+6626579,3rd Period,149,02:12:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foulon",44-81,player_event,3,132.0,foul_drawn
+6626579,3rd Period,150,02:12:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, foul personal shooting;2freethrow;",44-81,player_event,3,132.0,foul_committed
+6626579,3rd Period,151,02:03:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 3pt jumpshot   made",46-84,player_event,3,123.0,three_point_shot
+6626579,3rd Period,152,02:03:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, assist",46-84,player_event,3,123.0,assist
+6626579,3rd Period,153,01:50:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, 2pt jumpshot pointsinthepaint;  missed",46-84,player_event,3,110.0,two_point_shot
+6626579,3rd Period,154,01:43:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, rebound offensive",46-84,player_event,3,103.0,rebound
+6626579,3rd Period,155,01:42:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, 2pt jumpshot 2ndchance;  missed",46-84,player_event,3,102.0,two_point_shot
+6626579,3rd Period,156,01:40:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound defensive team;",46-84,player_event,3,100.0,rebound
+6626579,3rd Period,157,01:40:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution out",46-84,player_event,3,100.0,substitution
+6626579,3rd Period,158,01:40:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, substitution in",46-84,player_event,3,100.0,substitution
+6626579,3rd Period,159,01:35:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, assist",46-87,player_event,3,95.0,assist
+6626579,3rd Period,160,01:35:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, 3pt jumpshot fastbreak;  made",46-87,player_event,3,95.0,three_point_shot
+6626579,3rd Period,161,01:27:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, foul personal 2freethrow;",46-87,player_event,3,87.0,foul_committed
+6626579,3rd Period,162,01:27:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, foulon",46-87,player_event,3,87.0,foul_drawn
+6626579,3rd Period,163,01:27:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution out",46-87,player_event,3,87.0,substitution
+6626579,3rd Period,164,01:27:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution in",46-87,player_event,3,87.0,substitution
+6626579,3rd Period,165,01:27:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution out",46-87,player_event,3,87.0,substitution
+6626579,3rd Period,166,01:27:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution in",46-87,player_event,3,87.0,substitution
+6626579,3rd Period,167,01:27:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound offensivedeadball",46-87,player_event,3,87.0,rebound
+6626579,3rd Period,168,01:27:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, freethrow 1of2 fastbreak;  missed",46-87,player_event,3,87.0,free_throw
+6626579,3rd Period,169,01:27:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, freethrow 2of2 fastbreak;  made",47-87,player_event,3,87.0,free_throw
+6626579,3rd Period,170,01:22:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, turnover offensive",47-87,player_event,3,82.0,turnover
+6626579,3rd Period,171,01:22:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foul offensive",47-87,player_event,3,82.0,foul_committed
+6626579,3rd Period,172,01:22:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, foulon",47-87,player_event,3,82.0,foul_drawn
+6626579,3rd Period,173,01:22:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, substitution out",47-87,player_event,3,82.0,substitution
+6626579,3rd Period,174,01:22:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution in",47-87,player_event,3,82.0,substitution
+6626579,3rd Period,175,00:59:70,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 2pt jumpshot fromturnover;pointsinthepaint;  made",49-87,player_event,3,59.7,two_point_shot
+6626579,3rd Period,176,00:41:20,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, turnover travel",49-87,player_event,3,41.2,turnover
+6626579,3rd Period,177,00:41:20,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution out",49-87,player_event,3,41.2,substitution
+6626579,3rd Period,178,00:41:20,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution in",49-87,player_event,3,41.2,substitution
+6626579,3rd Period,179,00:32:30,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt jumpshot fromturnover;pointsinthepaint;  missed",49-87,player_event,3,32.3,two_point_shot
+6626579,3rd Period,180,00:29:70,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, rebound offensive",49-87,player_event,3,29.7,rebound
+6626579,3rd Period,181,00:28:90,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, block",49-87,player_event,3,28.9,block
+6626579,3rd Period,182,00:28:90,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, 2pt layup 2ndchance;fromturnover;pointsinthepaint;blocked;  missed",49-87,player_event,3,28.9,two_point_shot
+6626579,3rd Period,183,00:27:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, freethrow 2of2 2ndchance;fromturnover;  made",51-87,player_event,3,27.0,free_throw
+6626579,3rd Period,184,00:27:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, freethrow 1of2 2ndchance;fromturnover;  made",50-87,player_event,3,27.0,free_throw
+6626579,3rd Period,185,00:27:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution in",49-87,player_event,3,27.0,substitution
+6626579,3rd Period,186,00:27:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution out",49-87,player_event,3,27.0,substitution
+6626579,3rd Period,187,00:27:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution in",49-87,player_event,3,27.0,substitution
+6626579,3rd Period,188,00:27:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",49-87,player_event,3,27.0,substitution
+6626579,3rd Period,189,00:27:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foulon",49-87,player_event,3,27.0,foul_drawn
+6626579,3rd Period,190,00:27:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, foul personal 2freethrow;",49-87,player_event,3,27.0,foul_committed
+6626579,3rd Period,191,00:27:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, rebound offensive",49-87,player_event,3,27.0,rebound
+6626579,3rd Period,192,00:05:30,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, foulon",51-87,player_event,3,5.3,foul_drawn
+6626579,3rd Period,193,00:05:30,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, turnover offensive",51-87,player_event,3,5.3,turnover
+6626579,3rd Period,194,00:05:30,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, foul offensive",51-87,player_event,3,5.3,foul_committed
+6626579,3rd Period,195,00:05:30,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution out",51-87,player_event,3,5.3,substitution
+6626579,3rd Period,196,00:05:30,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",51-87,player_event,3,5.3,substitution
+6626579,3rd Period,197,00:05:30,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution in",51-87,player_event,3,5.3,substitution
+6626579,3rd Period,198,00:05:30,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution in",51-87,player_event,3,5.3,substitution
+6626579,3rd Period,199,00:00:00,Wofford,Ga. Southern,,,period end confirmed;,,game_marker,3,0.0,game_marker
+6626579,4th Period,1,10:00:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution out",51-87,player_event,4,600.0,substitution
+6626579,4th Period,2,10:00:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, substitution out",51-87,player_event,4,600.0,substitution
+6626579,4th Period,3,10:00:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution out",51-87,player_event,4,600.0,substitution
+6626579,4th Period,4,10:00:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution in",51-87,player_event,4,600.0,substitution
+6626579,4th Period,5,10:00:00,Wofford,Ga. Southern,,,period start,,game_marker,4,600.0,game_marker
+6626579,4th Period,6,10:00:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution in",51-87,player_event,4,600.0,substitution
+6626579,4th Period,7,10:00:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution out",51-87,player_event,4,600.0,substitution
+6626579,4th Period,8,10:00:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution in",51-87,player_event,4,600.0,substitution
+6626579,4th Period,9,10:00:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, substitution in",51-87,player_event,4,600.0,substitution
+6626579,4th Period,10,09:40:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 3pt jumpshot   made",54-87,player_event,4,580.0,three_point_shot
+6626579,4th Period,11,09:40:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, assist",54-87,player_event,4,580.0,assist
+6626579,4th Period,12,09:22:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, 3pt jumpshot   missed",54-87,player_event,4,562.0,three_point_shot
+6626579,4th Period,13,09:20:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, rebound defensive",54-87,player_event,4,560.0,rebound
+6626579,4th Period,14,09:04:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, turnover lostball",54-87,player_event,4,544.0,turnover
+6626579,4th Period,15,09:04:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, steal",54-87,player_event,4,544.0,steal
+6626579,4th Period,16,09:00:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 2pt layup fromturnover;pointsinthepaint;  made",54-89,player_event,4,540.0,two_point_shot
+6626579,4th Period,17,09:00:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, assist",54-89,player_event,4,540.0,assist
+6626579,4th Period,18,08:48:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 3pt jumpshot   missed",54-89,player_event,4,528.0,three_point_shot
+6626579,4th Period,19,08:43:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, rebound defensive",54-89,player_event,4,523.0,rebound
+6626579,4th Period,20,08:31:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution in",54-89,player_event,4,511.0,substitution
+6626579,4th Period,21,08:31:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution out",54-89,player_event,4,511.0,substitution
+6626579,4th Period,22,08:31:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, foul offensive",54-89,player_event,4,511.0,foul_committed
+6626579,4th Period,23,08:31:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, foulon",54-89,player_event,4,511.0,foul_drawn
+6626579,4th Period,24,08:31:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, turnover offensive",54-89,player_event,4,511.0,turnover
+6626579,4th Period,25,08:31:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound defensive team;",54-89,player_event,4,511.0,rebound
+6626579,4th Period,26,08:31:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, 3pt jumpshot   missed",54-89,player_event,4,511.0,three_point_shot
+6626579,4th Period,27,08:31:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution in",54-89,player_event,4,511.0,substitution
+6626579,4th Period,28,08:31:00,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, substitution in",54-89,player_event,4,511.0,substitution
+6626579,4th Period,29,08:31:00,Wofford,Ga. Southern,Wofford,Angelina Pelayo,"Angelina Pelayo, substitution out",54-89,player_event,4,511.0,substitution
+6626579,4th Period,30,08:31:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution out",54-89,player_event,4,511.0,substitution
+6626579,4th Period,31,08:31:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution in",54-89,player_event,4,511.0,substitution
+6626579,4th Period,32,08:31:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",54-89,player_event,4,511.0,substitution
+6626579,4th Period,33,08:23:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, turnover travel",54-89,player_event,4,503.0,turnover
+6626579,4th Period,34,08:22:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, steal",54-89,player_event,4,502.0,steal
+6626579,4th Period,35,08:22:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, turnover badpass",54-89,player_event,4,502.0,turnover
+6626579,4th Period,36,08:17:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, assist",54-91,player_event,4,497.0,assist
+6626579,4th Period,37,08:17:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, 2pt layup fromturnover;pointsinthepaint;  made",54-91,player_event,4,497.0,two_point_shot
+6626579,4th Period,38,08:09:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, 2pt layup pointsinthepaint;  made",56-91,player_event,4,489.0,two_point_shot
+6626579,4th Period,39,08:09:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, assist",56-91,player_event,4,489.0,assist
+6626579,4th Period,40,07:58:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, 3pt jumpshot   made",56-94,player_event,4,478.0,three_point_shot
+6626579,4th Period,41,07:58:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, assist",56-94,player_event,4,478.0,assist
+6626579,4th Period,42,07:50:00,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, substitution out",56-94,player_event,4,470.0,substitution
+6626579,4th Period,43,07:50:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution in",56-94,player_event,4,470.0,substitution
+6626579,4th Period,44,07:48:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foulon",58-94,player_event,4,468.0,foul_drawn
+6626579,4th Period,45,07:48:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt layup 2ndchance;pointsinthepaint;  made",58-94,player_event,4,468.0,two_point_shot
+6626579,4th Period,46,07:48:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foul personal",56-94,player_event,4,468.0,foul_committed
+6626579,4th Period,47,07:48:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, rebound offensive",58-94,player_event,4,468.0,rebound
+6626579,4th Period,48,07:48:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt layup pointsinthepaint;  missed",58-94,player_event,4,468.0,two_point_shot
+6626579,4th Period,49,07:17:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, block",58-94,player_event,4,437.0,block
+6626579,4th Period,50,07:17:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, 2pt jumpshot blocked;  missed",58-94,player_event,4,437.0,two_point_shot
+6626579,4th Period,51,07:16:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, rebound defensive",58-94,player_event,4,436.0,rebound
+6626579,4th Period,52,07:10:00,Wofford,Ga. Southern,Wofford,Courtney Swider,"Courtney Swider, substitution out",58-94,player_event,4,430.0,substitution
+6626579,4th Period,53,07:10:00,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, substitution in",58-94,player_event,4,430.0,substitution
+6626579,4th Period,54,07:10:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution out",58-94,player_event,4,430.0,substitution
+6626579,4th Period,55,07:10:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foulon",58-94,player_event,4,430.0,foul_drawn
+6626579,4th Period,56,07:10:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution in",58-94,player_event,4,430.0,substitution
+6626579,4th Period,57,07:10:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution in",58-94,player_event,4,430.0,substitution
+6626579,4th Period,58,07:10:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution out",58-94,player_event,4,430.0,substitution
+6626579,4th Period,59,07:10:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution out",58-94,player_event,4,430.0,substitution
+6626579,4th Period,60,07:10:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, turnover offensive",58-94,player_event,4,430.0,turnover
+6626579,4th Period,61,07:10:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, foul offensive",58-94,player_event,4,430.0,foul_committed
+6626579,4th Period,62,07:10:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, substitution in",58-94,player_event,4,430.0,substitution
+6626579,4th Period,63,06:57:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 2pt jumpshot fromturnover;  missed",58-94,player_event,4,417.0,two_point_shot
+6626579,4th Period,64,06:57:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, rebound offensive",58-94,player_event,4,417.0,rebound
+6626579,4th Period,65,06:54:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, freethrow 2of2 2ndchance;fromturnover;  made",58-95,player_event,4,414.0,free_throw
+6626579,4th Period,66,06:54:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound offensivedeadball",58-95,player_event,4,414.0,rebound
+6626579,4th Period,67,06:54:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, freethrow 1of2 2ndchance;fromturnover;  missed",58-95,player_event,4,414.0,free_throw
+6626579,4th Period,68,06:54:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foulon",58-95,player_event,4,414.0,foul_drawn
+6626579,4th Period,69,06:54:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, foul personal shooting;2freethrow;",58-94,player_event,4,414.0,foul_committed
+6626579,4th Period,70,06:54:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, substitution in",58-95,player_event,4,414.0,substitution
+6626579,4th Period,71,06:54:00,Wofford,Ga. Southern,Wofford,Emmanuelle Broude,"Emmanuelle Broude, substitution out",58-94,player_event,4,414.0,substitution
+6626579,4th Period,72,06:45:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, foul personal",58-95,player_event,4,405.0,foul_committed
+6626579,4th Period,73,06:45:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, foulon",58-95,player_event,4,405.0,foul_drawn
+6626579,4th Period,74,06:32:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, 2pt jumpshot blocked;  missed",58-95,player_event,4,392.0,two_point_shot
+6626579,4th Period,75,06:32:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, block",58-95,player_event,4,392.0,block
+6626579,4th Period,76,06:27:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, rebound defensive",60-96,player_event,4,387.0,rebound
+6626579,4th Period,77,06:27:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, substitution in",60-95,player_event,4,387.0,substitution
+6626579,4th Period,78,06:27:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, foulon",60-96,player_event,4,387.0,foul_drawn
+6626579,4th Period,79,06:27:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, freethrow 1of2   missed",58-95,player_event,4,387.0,free_throw
+6626579,4th Period,80,06:27:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound offensivedeadball",60-96,player_event,4,387.0,rebound
+6626579,4th Period,81,06:27:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, freethrow 2of2   made",60-96,player_event,4,387.0,free_throw
+6626579,4th Period,82,06:27:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, substitution out",60-95,player_event,4,387.0,substitution
+6626579,4th Period,83,06:27:00,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, 2pt jumpshot pointsinthepaint;  made",60-95,player_event,4,387.0,two_point_shot
+6626579,4th Period,84,06:27:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, assist",60-96,player_event,4,387.0,assist
+6626579,4th Period,85,06:27:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foul personal shooting;2freethrow;",58-95,player_event,4,387.0,foul_committed
+6626579,4th Period,86,05:59:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, 3pt jumpshot   missed",60-96,player_event,4,359.0,three_point_shot
+6626579,4th Period,87,05:59:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, rebound defensive",60-96,player_event,4,359.0,rebound
+6626579,4th Period,88,05:43:00,Wofford,Ga. Southern,Ga. Southern,Kayla Cleaveland,"Kayla Cleaveland, substitution out",60-96,player_event,4,343.0,substitution
+6626579,4th Period,89,05:43:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, substitution in",60-96,player_event,4,343.0,substitution
+6626579,4th Period,90,05:43:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, substitution in",60-96,player_event,4,343.0,substitution
+6626579,4th Period,91,05:43:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution in",60-96,player_event,4,343.0,substitution
+6626579,4th Period,92,05:43:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution in",60-96,player_event,4,343.0,substitution
+6626579,4th Period,93,05:43:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution out",60-96,player_event,4,343.0,substitution
+6626579,4th Period,94,05:43:00,Wofford,Ga. Southern,Ga. Southern,Kyra Perkins,"Kyra Perkins, substitution out",60-96,player_event,4,343.0,substitution
+6626579,4th Period,95,05:43:00,Wofford,Ga. Southern,Ga. Southern,Kyla Bryant,"Kyla Bryant, substitution out",60-96,player_event,4,343.0,substitution
+6626579,4th Period,96,05:31:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, turnover badpass",60-96,player_event,4,331.0,turnover
+6626579,4th Period,97,05:27:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, turnover dribbling",60-96,player_event,4,327.0,turnover
+6626579,4th Period,98,05:18:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt layup fromturnover;pointsinthepaint;  made",62-96,player_event,4,318.0,two_point_shot
+6626579,4th Period,99,05:07:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, 3pt jumpshot   missed",62-96,player_event,4,307.0,three_point_shot
+6626579,4th Period,100,05:07:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, rebound offensive",62-96,player_event,4,307.0,rebound
+6626579,4th Period,101,05:01:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, 2pt layup 2ndchance;pointsinthepaint;  made",62-98,player_event,4,301.0,two_point_shot
+6626579,4th Period,102,04:50:00,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, 2pt layup pointsinthepaint;  made",64-98,player_event,4,290.0,two_point_shot
+6626579,4th Period,103,04:50:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, assist",64-98,player_event,4,290.0,assist
+6626579,4th Period,104,04:41:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, 3pt jumpshot   missed",64-98,player_event,4,281.0,three_point_shot
+6626579,4th Period,105,04:37:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, rebound defensive",64-98,player_event,4,277.0,rebound
+6626579,4th Period,106,04:19:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, foul personal shooting;2freethrow;",64-98,player_event,4,259.0,foul_committed
+6626579,4th Period,107,04:19:00,Wofford,Ga. Southern,Ga. Southern,Kiara Anderson,"Kiara Anderson, substitution in",66-98,player_event,4,259.0,substitution
+6626579,4th Period,108,04:19:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, freethrow 1of2   made",65-98,player_event,4,259.0,free_throw
+6626579,4th Period,109,04:19:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, freethrow 2of2   made",66-98,player_event,4,259.0,free_throw
+6626579,4th Period,110,04:19:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, substitution in",66-98,player_event,4,259.0,substitution
+6626579,4th Period,111,04:19:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution out",66-98,player_event,4,259.0,substitution
+6626579,4th Period,112,04:19:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, substitution in",66-98,player_event,4,259.0,substitution
+6626579,4th Period,113,04:19:00,Wofford,Ga. Southern,Ga. Southern,Jamiria Jones,"Jamiria Jones, substitution out",66-98,player_event,4,259.0,substitution
+6626579,4th Period,114,04:19:00,Wofford,Ga. Southern,Ga. Southern,Nevaeh Brown,"Nevaeh Brown, substitution in",66-98,player_event,4,259.0,substitution
+6626579,4th Period,115,04:19:00,Wofford,Ga. Southern,Ga. Southern,Unique Horton,"Unique Horton, substitution out",66-98,player_event,4,259.0,substitution
+6626579,4th Period,116,04:19:00,Wofford,Ga. Southern,Ga. Southern,Markayla Holland,"Markayla Holland, substitution out",66-98,player_event,4,259.0,substitution
+6626579,4th Period,117,04:19:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, foulon",64-98,player_event,4,259.0,foul_drawn
+6626579,4th Period,118,04:11:00,Wofford,Ga. Southern,Ga. Southern,Nevaeh Brown,"Nevaeh Brown, 3pt jumpshot   missed",66-98,player_event,4,251.0,three_point_shot
+6626579,4th Period,119,04:07:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound offensive team;",66-98,player_event,4,247.0,rebound
+6626579,4th Period,120,03:52:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, turnover badpass",66-98,player_event,4,232.0,turnover
+6626579,4th Period,121,03:48:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, turnover travel",66-98,player_event,4,228.0,turnover
+6626579,4th Period,122,03:34:00,Wofford,Ga. Southern,Ga. Southern,Kiara Anderson,"Kiara Anderson, assist",66-101,player_event,4,214.0,assist
+6626579,4th Period,123,03:34:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, 3pt jumpshot fromturnover;  made",66-101,player_event,4,214.0,three_point_shot
+6626579,4th Period,124,03:15:00,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, 3pt jumpshot   missed",66-101,player_event,4,195.0,three_point_shot
+6626579,4th Period,125,03:10:00,Wofford,Ga. Southern,Ga. Southern,Nevaeh Brown,"Nevaeh Brown, rebound defensive",66-101,player_event,4,190.0,rebound
+6626579,4th Period,126,03:06:00,Wofford,Ga. Southern,Ga. Southern,Kiara Anderson,"Kiara Anderson, turnover travel",66-101,player_event,4,186.0,turnover
+6626579,4th Period,127,02:47:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, foulon",66-101,player_event,4,167.0,foul_drawn
+6626579,4th Period,128,02:47:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, foul personal",66-101,player_event,4,167.0,foul_committed
+6626579,4th Period,129,02:32:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, 2pt jumpshot fromturnover;pointsinthepaint;  missed",66-101,player_event,4,152.0,two_point_shot
+6626579,4th Period,130,02:30:00,Wofford,Ga. Southern,Ga. Southern,Team,"Team, rebound defensive team;",66-101,player_event,4,150.0,rebound
+6626579,4th Period,131,02:22:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, substitution in",66-101,player_event,4,142.0,substitution
+6626579,4th Period,132,02:22:00,Wofford,Ga. Southern,Wofford,Molly Masingale,"Molly Masingale, substitution out",66-101,player_event,4,142.0,substitution
+6626579,4th Period,133,02:22:00,Wofford,Ga. Southern,Ga. Southern,Kiara Anderson,"Kiara Anderson, 3pt jumpshot   missed",66-101,player_event,4,142.0,three_point_shot
+6626579,4th Period,134,02:22:00,Wofford,Ga. Southern,Wofford,Team,"Team, rebound defensive team;",66-101,player_event,4,142.0,rebound
+6626579,4th Period,135,02:15:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, assist",69-101,player_event,4,135.0,assist
+6626579,4th Period,136,02:15:00,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, 3pt jumpshot   made",69-101,player_event,4,135.0,three_point_shot
+6626579,4th Period,137,01:58:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, foulon",69-101,player_event,4,118.0,foul_drawn
+6626579,4th Period,138,01:58:00,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, foul personal shooting;2freethrow;",69-101,player_event,4,118.0,foul_committed
+6626579,4th Period,139,01:58:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, freethrow 2of2   made",69-103,player_event,4,118.0,free_throw
+6626579,4th Period,140,01:58:00,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, freethrow 1of2   made",69-102,player_event,4,118.0,free_throw
+6626579,4th Period,141,01:45:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, foul personal shooting;2freethrow;",69-103,player_event,4,105.0,foul_committed
+6626579,4th Period,142,01:45:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, foulon",69-103,player_event,4,105.0,foul_drawn
+6626579,4th Period,143,01:45:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, freethrow 2of2   made",71-103,player_event,4,105.0,free_throw
+6626579,4th Period,144,01:45:00,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, freethrow 1of2   made",70-103,player_event,4,105.0,free_throw
+6626579,4th Period,145,01:32:00,Wofford,Ga. Southern,Ga. Southern,Kiara Anderson,"Kiara Anderson, 2pt jumpshot   missed",71-103,player_event,4,92.0,two_point_shot
+6626579,4th Period,146,01:29:00,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, rebound defensive",71-103,player_event,4,89.0,rebound
+6626579,4th Period,147,01:16:00,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, 2pt jumpshot blocked;  missed",71-103,player_event,4,76.0,two_point_shot
+6626579,4th Period,148,01:16:00,Wofford,Ga. Southern,Ga. Southern,Lia Anderson,"Lia Anderson, block",71-103,player_event,4,76.0,block
+6626579,4th Period,149,01:12:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, rebound defensive",71-103,player_event,4,72.0,rebound
+6626579,4th Period,150,01:07:00,Wofford,Ga. Southern,Ga. Southern,Jailyn Williams,"Jailyn Williams, assist",71-106,player_event,4,67.0,assist
+6626579,4th Period,151,01:07:00,Wofford,Ga. Southern,Ga. Southern,Nevaeh Brown,"Nevaeh Brown, 3pt jumpshot   made",71-106,player_event,4,67.0,three_point_shot
+6626579,4th Period,152,00:51:10,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt jumpshot pointsinthepaint;  missed",71-106,player_event,4,51.1,two_point_shot
+6626579,4th Period,153,00:48:80,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, rebound offensive",71-106,player_event,4,48.8,rebound
+6626579,4th Period,154,00:47:00,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, 2pt jumpshot 2ndchance;pointsinthepaint;  missed",71-106,player_event,4,47.0,two_point_shot
+6626579,4th Period,155,00:44:50,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, rebound offensive",71-106,player_event,4,44.5,rebound
+6626579,4th Period,156,00:42:90,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, 2pt jumpshot 2ndchance;pointsinthepaint;  missed",71-106,player_event,4,42.9,two_point_shot
+6626579,4th Period,157,00:38:80,Wofford,Ga. Southern,Wofford,Sienna Wolfe,"Sienna Wolfe, rebound offensive",71-106,player_event,4,38.8,rebound
+6626579,4th Period,158,00:37:10,Wofford,Ga. Southern,Wofford,Abby Eller,"Abby Eller, 3pt jumpshot 2ndchance;  made",74-106,player_event,4,37.1,three_point_shot
+6626579,4th Period,159,00:37:10,Wofford,Ga. Southern,Wofford,Maddie Heiss,"Maddie Heiss, assist",74-106,player_event,4,37.1,assist
+6626579,4th Period,160,00:30:60,Wofford,Ga. Southern,Ga. Southern,Kiyah Lewis,"Kiyah Lewis, 3pt jumpshot fastbreak;  made",74-109,player_event,4,30.6,three_point_shot
+6626579,4th Period,161,00:30:60,Wofford,Ga. Southern,Ga. Southern,Kiara Anderson,"Kiara Anderson, assist",74-109,player_event,4,30.6,assist
+6626579,4th Period,162,00:14:70,Wofford,Ga. Southern,Wofford,Aleksandra Noworol,"Aleksandra Noworol, 2pt jumpshot   missed",74-109,player_event,4,14.7,two_point_shot
+6626579,4th Period,163,00:13:10,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",76-109,player_event,4,13.1,two_point_shot
+6626579,4th Period,164,00:13:10,Wofford,Ga. Southern,Wofford,Mearah Whitehead,"Mearah Whitehead, rebound offensive",74-109,player_event,4,13.1,rebound
+6626579,4th Period,165,00:00:00,Wofford,Ga. Southern,,,period end confirmed;,,game_marker,4,0.0,game_marker
+6626579,4th Period,166,00:00:00,Wofford,Ga. Southern,,,game end confirmed;,,game_marker,4,0.0,game_marker

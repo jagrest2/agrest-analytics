@@ -1,0 +1,87 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649320,1st Half,22,17:19,West Florida,FIU,FIU,Trey Beamer,"Trey Beamer, foul shooting",2-5,player_event,26,Trey Beamer shooting foul (Isaiah Alexander draws the foul),1,1039.0,foul_committed,shooting
+6649320,1st Half,23,17:19,West Florida,FIU,West Florida,Isaiah Alexander,"Isaiah Alexander, foulon",2-5,player_event,26,Trey Beamer shooting foul (Isaiah Alexander draws the foul),1,1039.0,foul_drawn,
+6649320,1st Half,67,13:45,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foul personal",6-10,player_event,79,DJ Shine personal foul (Tijan Saine Jr. draws the foul),1,825.0,foul_committed,personal
+6649320,1st Half,68,13:45,West Florida,FIU,FIU,Tijan Saine Jr.,"Tijan Saine Jr., foulon",6-10,player_event,79,DJ Shine personal foul (Tijan Saine Jr. draws the foul),1,825.0,foul_drawn,
+6649320,1st Half,84,13:10,West Florida,FIU,West Florida,Christian Valarezo,"Christian Valarezo, foul personal",9-12,player_event,95,Christian Valarezo personal foul (Corey Caulker draws the foul),1,790.0,foul_committed,personal
+6649320,1st Half,85,13:10,West Florida,FIU,FIU,Corey Caulker,"Corey Caulker, foulon",9-12,player_event,95,Christian Valarezo personal foul (Corey Caulker draws the foul),1,790.0,foul_drawn,
+6649320,1st Half,94,12:30,West Florida,FIU,West Florida,Daylon Dickerson,"Daylon Dickerson, foul personal",9-15,player_event,105,Daylon Dickerson personal foul (Noah Mendy draws the foul),1,750.0,foul_committed,personal
+6649320,1st Half,95,12:30,West Florida,FIU,FIU,Noah Mendy,"Noah Mendy, foulon",9-15,player_event,105,Daylon Dickerson personal foul (Noah Mendy draws the foul),1,750.0,foul_drawn,
+6649320,1st Half,111,11:30,West Florida,FIU,West Florida,Christian Valarezo,"Christian Valarezo, foul shooting",9-17,player_event,123,Christian Valarezo shooting foul (Seydina N'Diaye draws the foul),1,690.0,foul_committed,shooting
+6649320,1st Half,112,11:30,West Florida,FIU,FIU,Seydina N'Diaye,"Seydina N'Diaye, foulon",9-17,player_event,123,Christian Valarezo shooting foul (Seydina N'Diaye draws the foul),1,690.0,foul_drawn,
+6649320,1st Half,115,11:14,West Florida,FIU,FIU,Seydina N'Diaye,"Seydina N'Diaye, foul shooting",9-19,player_event,126,Seydina N'Diaye shooting foul (DJ Shine draws the foul),1,674.0,foul_committed,shooting
+6649320,1st Half,116,11:14,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",9-19,player_event,126,Seydina N'Diaye shooting foul (DJ Shine draws the foul),1,674.0,foul_drawn,
+6649320,1st Half,140,09:30,West Florida,FIU,West Florida,Christian Valarezo,"Christian Valarezo, foul shooting",13-22,player_event,158,Christian Valarezo shooting foul (Seydina N'Diaye draws the foul),1,570.0,foul_committed,shooting
+6649320,1st Half,141,09:30,West Florida,FIU,FIU,Seydina N'Diaye,"Seydina N'Diaye, foulon",13-22,player_event,158,Christian Valarezo shooting foul (Seydina N'Diaye draws the foul),1,570.0,foul_drawn,
+6649320,1st Half,155,08:52,West Florida,FIU,West Florida,Alex Godley,"Alex Godley, foul personal",16-24,player_event,173,Alex Godley personal foul (Justin Román draws the foul),1,532.0,foul_committed,personal
+6649320,1st Half,156,08:52,West Florida,FIU,FIU,Justin Román,"Justin Román, foulon",16-24,player_event,173,Alex Godley personal foul (Justin Román draws the foul),1,532.0,foul_drawn,
+6649320,1st Half,182,06:37,West Florida,FIU,FIU,Trey Beamer,"Trey Beamer, foul personal",18-29,player_event,204,Trey Beamer personal foul (Daylon Dickerson draws the foul),1,397.0,foul_committed,personal
+6649320,1st Half,183,06:37,West Florida,FIU,West Florida,Daylon Dickerson,"Daylon Dickerson, foulon",18-29,player_event,204,Trey Beamer personal foul (Daylon Dickerson draws the foul),1,397.0,foul_drawn,
+6649320,1st Half,207,05:19,West Florida,FIU,West Florida,Eze Wali,"Eze Wali, foul personal",18-32,player_event,230,Eze Wali personal foul (Tijan Saine Jr. draws the foul),1,319.0,foul_committed,personal
+6649320,1st Half,208,05:19,West Florida,FIU,FIU,Tijan Saine Jr.,"Tijan Saine Jr., foulon",18-32,player_event,230,Eze Wali personal foul (Tijan Saine Jr. draws the foul),1,319.0,foul_drawn,
+6649320,1st Half,213,04:50,West Florida,FIU,West Florida,Sano Rutatika,"Sano Rutatika, foul personal",18-34,player_event,236,Sano Rutatika personal foul (Tijan Saine Jr. draws the foul),1,290.0,foul_committed,personal
+6649320,1st Half,214,04:50,West Florida,FIU,FIU,Tijan Saine Jr.,"Tijan Saine Jr., foulon",18-34,player_event,236,Sano Rutatika personal foul (Tijan Saine Jr. draws the foul),1,290.0,foul_drawn,
+6649320,1st Half,221,03:43,West Florida,FIU,FIU,Mason Blazer,"Mason Blazer, foul personal",21-39,player_event,244,Mason Blazer personal foul (Alex Godley draws the foul),1,223.0,foul_committed,personal
+6649320,1st Half,222,03:43,West Florida,FIU,West Florida,Alex Godley,"Alex Godley, foulon",21-39,player_event,244,Mason Blazer personal foul (Alex Godley draws the foul),1,223.0,foul_drawn,
+6649320,1st Half,229,03:28,West Florida,FIU,FIU,Mason Blazer,"Mason Blazer, foul shooting",21-39,player_event,251,Mason Blazer shooting foul (DJ Shine draws the foul),1,208.0,foul_committed,shooting
+6649320,1st Half,230,03:28,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",21-39,player_event,251,Mason Blazer shooting foul (DJ Shine draws the foul),1,208.0,foul_drawn,
+6649320,1st Half,231,03:19,West Florida,FIU,West Florida,Isaiah Alexander,"Isaiah Alexander, foul shooting",23-39,player_event,252,Isaiah Alexander shooting foul (Noah Mendy draws the foul),1,199.0,foul_committed,shooting
+6649320,1st Half,232,03:19,West Florida,FIU,FIU,Noah Mendy,"Noah Mendy, foulon",23-39,player_event,252,Isaiah Alexander shooting foul (Noah Mendy draws the foul),1,199.0,foul_drawn,
+6649320,1st Half,247,01:33,West Florida,FIU,FIU,Corey Caulker,"Corey Caulker, foul personal",27-41,player_event,270,Corey Caulker personal foul (DJ Shine draws the foul),1,93.0,foul_committed,personal
+6649320,1st Half,248,01:33,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",27-41,player_event,270,Corey Caulker personal foul (DJ Shine draws the foul),1,93.0,foul_drawn,
+6649320,1st Half,269,00:09,West Florida,FIU,FIU,Corey Caulker,"Corey Caulker, foul personal",27-43,player_event,292,Corey Caulker personal foul (DJ Shine draws the foul),1,9.0,foul_committed,personal
+6649320,1st Half,270,00:09,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",27-43,player_event,292,Corey Caulker personal foul (DJ Shine draws the foul),1,9.0,foul_drawn,
+6649320,2nd Half,12,19:16,West Florida,FIU,West Florida,Sano Rutatika,"Sano Rutatika, foul shooting",31-43,player_event,13,Sano Rutatika shooting foul (Noah Mendy draws the foul),2,1156.0,foul_committed,shooting
+6649320,2nd Half,13,19:16,West Florida,FIU,FIU,Noah Mendy,"Noah Mendy, foulon",31-43,player_event,13,Sano Rutatika shooting foul (Noah Mendy draws the foul),2,1156.0,foul_drawn,
+6649320,2nd Half,33,17:33,West Florida,FIU,FIU,Corey Caulker,"Corey Caulker, foul personal",33-45,player_event,36,Corey Caulker personal foul (Eze Wali draws the foul),2,1053.0,foul_committed,personal
+6649320,2nd Half,34,17:33,West Florida,FIU,West Florida,Eze Wali,"Eze Wali, foulon",33-45,player_event,36,Corey Caulker personal foul (Eze Wali draws the foul),2,1053.0,foul_drawn,
+6649320,2nd Half,43,16:44,West Florida,FIU,FIU,Mason Blazer,"Mason Blazer, foul personal",33-47,player_event,46,Mason Blazer personal foul (Daylon Dickerson draws the foul),2,1004.0,foul_committed,personal
+6649320,2nd Half,44,16:44,West Florida,FIU,West Florida,Daylon Dickerson,"Daylon Dickerson, foulon",33-47,player_event,46,Mason Blazer personal foul (Daylon Dickerson draws the foul),2,1004.0,foul_drawn,
+6649320,2nd Half,55,16:33,West Florida,FIU,FIU,Jaylin Payne,"Jaylin Payne, foul personal",33-47,player_event,58,Jaylin Payne personal foul (Sano Rutatika draws the foul),2,993.0,foul_committed,personal
+6649320,2nd Half,56,16:33,West Florida,FIU,West Florida,Sano Rutatika,"Sano Rutatika, foulon",33-47,player_event,58,Jaylin Payne personal foul (Sano Rutatika draws the foul),2,993.0,foul_drawn,
+6649320,2nd Half,70,15:34,West Florida,FIU,FIU,Noah Mendy,"Noah Mendy, foul shooting",39-47,player_event,73,Noah Mendy shooting foul (Sano Rutatika draws the foul),2,934.0,foul_committed,shooting
+6649320,2nd Half,71,15:34,West Florida,FIU,West Florida,Sano Rutatika,"Sano Rutatika, foulon",39-47,player_event,73,Noah Mendy shooting foul (Sano Rutatika draws the foul),2,934.0,foul_drawn,
+6649320,2nd Half,78,15:27,West Florida,FIU,West Florida,Sano Rutatika,"Sano Rutatika, foul shooting",39-49,player_event,80,Sano Rutatika shooting foul (Trey Beamer draws the foul),2,927.0,foul_committed,shooting
+6649320,2nd Half,79,15:27,West Florida,FIU,FIU,Trey Beamer,"Trey Beamer, foulon",39-49,player_event,80,Sano Rutatika shooting foul (Trey Beamer draws the foul),2,927.0,foul_drawn,
+6649320,2nd Half,92,13:52,West Florida,FIU,FIU,Tijan Saine Jr.,"Tijan Saine Jr., foul shooting",42-50,player_event,97,Tijan Saine Jr. shooting foul (DJ Shine draws the foul),2,832.0,foul_committed,shooting
+6649320,2nd Half,93,13:52,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",42-50,player_event,97,Tijan Saine Jr. shooting foul (DJ Shine draws the foul),2,832.0,foul_drawn,
+6649320,2nd Half,103,13:25,West Florida,FIU,FIU,Noah Mendy,"Noah Mendy, foul personal",44-52,player_event,109,Noah Mendy personal foul (Isaiah Alexander draws the foul),2,805.0,foul_committed,personal
+6649320,2nd Half,104,13:25,West Florida,FIU,West Florida,Isaiah Alexander,"Isaiah Alexander, foulon",44-52,player_event,109,Noah Mendy personal foul (Isaiah Alexander draws the foul),2,805.0,foul_drawn,
+6649320,2nd Half,108,13:07,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foul shooting",45-54,player_event,113,DJ Shine shooting foul (Corey Caulker draws the foul),2,787.0,foul_committed,shooting
+6649320,2nd Half,109,13:07,West Florida,FIU,FIU,Corey Caulker,"Corey Caulker, foulon",45-54,player_event,113,DJ Shine shooting foul (Corey Caulker draws the foul),2,787.0,foul_drawn,
+6649320,2nd Half,123,11:58,West Florida,FIU,FIU,Mason Blazer,"Mason Blazer, foul personal",45-58,player_event,127,Mason Blazer personal foul (Daylon Dickerson draws the foul),2,718.0,foul_committed,personal
+6649320,2nd Half,124,11:58,West Florida,FIU,West Florida,Daylon Dickerson,"Daylon Dickerson, foulon",45-58,player_event,127,Mason Blazer personal foul (Daylon Dickerson draws the foul),2,718.0,foul_drawn,
+6649320,2nd Half,134,11:26,West Florida,FIU,FIU,Noah Mendy,"Noah Mendy, foul personal",47-58,player_event,137,Noah Mendy personal foul (Rodrigo Farias draws the foul),2,686.0,foul_committed,personal
+6649320,2nd Half,135,11:26,West Florida,FIU,West Florida,Rodrigo Farias,"Rodrigo Farias, foulon",47-58,player_event,137,Noah Mendy personal foul (Rodrigo Farias draws the foul),2,686.0,foul_drawn,
+6649320,2nd Half,162,08:52,West Florida,FIU,West Florida,Alex Godley,"Alex Godley, foul shooting",52-63,player_event,170,Alex Godley shooting foul (Trey Beamer draws the foul),2,532.0,foul_committed,shooting
+6649320,2nd Half,163,08:52,West Florida,FIU,FIU,Trey Beamer,"Trey Beamer, foulon",52-63,player_event,170,Alex Godley shooting foul (Trey Beamer draws the foul),2,532.0,foul_drawn,
+6649320,2nd Half,172,08:25,West Florida,FIU,West Florida,Rodrigo Farias,"Rodrigo Farias, foul personal",55-64,player_event,179,Rodrigo Farias personal foul (Tijan Saine Jr. draws the foul),2,505.0,foul_committed,personal
+6649320,2nd Half,173,08:25,West Florida,FIU,FIU,Tijan Saine Jr.,"Tijan Saine Jr., foulon",55-64,player_event,179,Rodrigo Farias personal foul (Tijan Saine Jr. draws the foul),2,505.0,foul_drawn,
+6649320,2nd Half,176,08:16,West Florida,FIU,FIU,Corey Caulker,"Corey Caulker, foul personal",55-64,player_event,183,Corey Caulker personal foul (DJ Shine draws the foul),2,496.0,foul_committed,personal
+6649320,2nd Half,177,08:16,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",55-64,player_event,183,Corey Caulker personal foul (DJ Shine draws the foul),2,496.0,foul_drawn,
+6649320,2nd Half,184,07:58,West Florida,FIU,West Florida,Christian Valarezo,"Christian Valarezo, foul personal",57-64,player_event,191,Christian Valarezo personal foul (Jaylin Payne draws the foul),2,478.0,foul_committed,personal
+6649320,2nd Half,185,07:58,West Florida,FIU,FIU,Jaylin Payne,"Jaylin Payne, foulon",57-64,player_event,191,Christian Valarezo personal foul (Jaylin Payne draws the foul),2,478.0,foul_drawn,
+6649320,2nd Half,189,07:56,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foul personal",57-64,player_event,195,DJ Shine personal foul (Tijan Saine Jr. draws the foul),2,476.0,foul_committed,personal
+6649320,2nd Half,190,07:56,West Florida,FIU,FIU,Tijan Saine Jr.,"Tijan Saine Jr., foulon",57-64,player_event,195,DJ Shine personal foul (Tijan Saine Jr. draws the foul),2,476.0,foul_drawn,
+6649320,2nd Half,195,07:11,West Florida,FIU,FIU,Jaylin Payne,"Jaylin Payne, foul shooting",61-66,player_event,201,Jaylin Payne shooting foul (Alex Godley draws the foul),2,431.0,foul_committed,shooting
+6649320,2nd Half,196,07:11,West Florida,FIU,West Florida,Alex Godley,"Alex Godley, foulon",61-66,player_event,201,Jaylin Payne shooting foul (Alex Godley draws the foul),2,431.0,foul_drawn,
+6649320,2nd Half,215,06:16,West Florida,FIU,FIU,Corey Caulker,"Corey Caulker, foul shooting",61-69,player_event,223,Corey Caulker shooting foul (DJ Shine draws the foul),2,376.0,foul_committed,shooting
+6649320,2nd Half,216,06:16,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",61-69,player_event,223,Corey Caulker shooting foul (DJ Shine draws the foul),2,376.0,foul_drawn,
+6649320,2nd Half,230,05:02,West Florida,FIU,FIU,Trey Beamer,"Trey Beamer, foul shooting",65-71,player_event,239,Trey Beamer shooting foul (Alex Godley draws the foul),2,302.0,foul_committed,shooting
+6649320,2nd Half,231,05:02,West Florida,FIU,West Florida,Alex Godley,"Alex Godley, foulon",65-71,player_event,239,Trey Beamer shooting foul (Alex Godley draws the foul),2,302.0,foul_drawn,
+6649320,2nd Half,236,04:51,West Florida,FIU,West Florida,Eze Wali,"Eze Wali, foul personal",65-71,player_event,244,Eze Wali personal foul (Tijan Saine Jr. draws the foul),2,291.0,foul_committed,personal
+6649320,2nd Half,237,04:51,West Florida,FIU,FIU,Tijan Saine Jr.,"Tijan Saine Jr., foulon",65-71,player_event,244,Eze Wali personal foul (Tijan Saine Jr. draws the foul),2,291.0,foul_drawn,
+6649320,2nd Half,252,03:58,West Florida,FIU,West Florida,Alex Godley,"Alex Godley, foul personal",69-73,player_event,259,Alex Godley personal foul (Trey Beamer draws the foul),2,238.0,foul_committed,personal
+6649320,2nd Half,253,03:58,West Florida,FIU,FIU,Trey Beamer,"Trey Beamer, foulon",69-73,player_event,259,Alex Godley personal foul (Trey Beamer draws the foul),2,238.0,foul_drawn,
+6649320,2nd Half,254,03:38,West Florida,FIU,FIU,Seydina N'Diaye,"Seydina N'Diaye, foul shooting",69-75,player_event,260,Seydina N'Diaye shooting foul (DJ Shine draws the foul),2,218.0,foul_committed,shooting
+6649320,2nd Half,255,03:38,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",69-75,player_event,260,Seydina N'Diaye shooting foul (DJ Shine draws the foul),2,218.0,foul_drawn,
+6649320,2nd Half,259,03:21,West Florida,FIU,West Florida,Isaiah Alexander,"Isaiah Alexander, foul shooting",71-75,player_event,264,Isaiah Alexander shooting foul (Trey Beamer draws the foul),2,201.0,foul_committed,shooting
+6649320,2nd Half,260,03:21,West Florida,FIU,FIU,Trey Beamer,"Trey Beamer, foulon",71-75,player_event,264,Isaiah Alexander shooting foul (Trey Beamer draws the foul),2,201.0,foul_drawn,
+6649320,2nd Half,263,03:00,West Florida,FIU,West Florida,Tim Hall Jr.,"Tim Hall Jr., foul personal",71-77,player_event,268,Tim Hall Jr. personal foul (Noah Mendy draws the foul),2,180.0,foul_committed,personal
+6649320,2nd Half,264,03:00,West Florida,FIU,FIU,Noah Mendy,"Noah Mendy, foulon",71-77,player_event,268,Tim Hall Jr. personal foul (Noah Mendy draws the foul),2,180.0,foul_drawn,
+6649320,2nd Half,269,02:35,West Florida,FIU,FIU,Justin Román,"Justin Román, foul personal",71-77,player_event,273,Justin Román personal foul (DJ Shine draws the foul),2,155.0,foul_committed,personal
+6649320,2nd Half,270,02:35,West Florida,FIU,West Florida,DJ Shine,"DJ Shine, foulon",71-77,player_event,273,Justin Román personal foul (DJ Shine draws the foul),2,155.0,foul_drawn,
+6649320,2nd Half,301,00:21,West Florida,FIU,FIU,Seydina N'Diaye,"Seydina N'Diaye, foul shooting",74-83,player_event,306,Seydina N'Diaye shooting foul (Alex Godley draws the foul),2,21.0,foul_committed,shooting
+6649320,2nd Half,302,00:21,West Florida,FIU,West Florida,Alex Godley,"Alex Godley, foulon",74-83,player_event,306,Seydina N'Diaye shooting foul (Alex Godley draws the foul),2,21.0,foul_drawn,
+6649320,2nd Half,303,00:21,West Florida,FIU,West Florida,Daylon Dickerson,"Daylon Dickerson, foul personal",75-83,player_event,307,Daylon Dickerson personal foul (Tijan Saine Jr. draws the foul),2,21.0,foul_committed,personal
+6649320,2nd Half,304,00:21,West Florida,FIU,FIU,Tijan Saine Jr.,"Tijan Saine Jr., foulon",75-83,player_event,307,Daylon Dickerson personal foul (Tijan Saine Jr. draws the foul),2,21.0,foul_drawn,

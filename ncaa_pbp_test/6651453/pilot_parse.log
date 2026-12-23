@@ -1,0 +1,128 @@
+Downloading NCAA game 6651453 from https://stats.ncaa.org/contests/6651453/play_by_play
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 166, in download_game
+    return WebDriverWait(driver, 45).until(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        lambda browser: browser.page_source
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        else False
+        ^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\support\wait.py", line 112, in until
+    value = method(self._driver)
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 168, in <lambda>
+    if browser.find_elements(
+       ~~~~~~~~~~~~~~~~~~~~~^
+        "css selector", ".card .card-body table tbody tr td:nth-child(4)"
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 1005, in find_elements
+    return self.execute(Command.FIND_ELEMENTS, {"using": by, "value": value})["value"] or []
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 566, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=158.0.8127.37); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6eacd0f05]
+	(No symbol) [0x7ff6eabd1db0]
+	(No symbol) [0x7ff6eaa53433]
+	(No symbol) [0x7ff6eaa47d7f]
+	(No symbol) [0x7ff6eaa59a4d]
+	(No symbol) [0x7ff6eaa81546]
+	(No symbol) [0x7ff6eaa8583f]
+	(No symbol) [0x7ff6eaa6bea1]
+	(No symbol) [0x7ff6eaa6d1d3]
+	(No symbol) [0x7ff6eb170f4f]
+	(No symbol) [0x7ff6eb197678]
+	(No symbol) [0x7ff6eb18af68]
+	(No symbol) [0x7ff6eadee62e]
+	(No symbol) [0x7ff6eabe16f3]
+	(No symbol) [0x7ff6eabdc304]
+	(No symbol) [0x7ff6eabdc494]
+	(No symbol) [0x7ff6eabc509c]
+	(No symbol) [0x7ffe4bd4dda7]
+	(No symbol) [0x7ffe4cb59c5c]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 849, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 520, in <module>
+    html = download_game(GAME_ID, args.chromedriver, args.chrome_profile)
+  File "C:\Users\Josh Agrest\Desktop\agrest_analytics\parse_ncaa_pbp.py", line 158, in download_game
+    with open_chrome(chromedriver, chrome_profile) as driver:
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 385, in __exit__
+    self.quit()
+    ~~~~~~~~~^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\webdriver.py", line 42, in quit
+    self.service.stop()
+    ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\service.py", line 169, in stop
+    self.send_remote_shutdown_command()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\service.py", line 154, in send_remote_shutdown_command
+    if not self.is_connectable():
+           ~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\service.py", line 144, in is_connectable
+    return utils.is_url_connectable(self.port)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\site-packages\selenium\webdriver\common\utils.py", line 156, in is_url_connectable
+    with opener.open(request, timeout=1) as res:
+         ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 489, in open
+    response = self._open(req, data)
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 506, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1348, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 1319, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1338, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1384, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1333, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1093, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1037, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\http\client.py", line 1003, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Josh Agrest\AppData\Local\Programs\Python\Python313\Lib\socket.py", line 856, in create_connection
+    exceptions.clear()  # raise only the last error
+    ~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt

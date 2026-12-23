@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6624387,1st Half,9,19:23:00,Army West Point,Duke,Army West Point,Team,"Team, rebound offensive team;",0-2,player_event,1,1163.0,rebound,offensive,team,False
+6624387,1st Half,13,18:45:00,Army West Point,Duke,Duke,Team,"Team, rebound defensive team;",0-4,player_event,1,1125.0,rebound,defensive,team,False
+6624387,1st Half,17,17:55:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound defensive",0-6,player_event,1,1075.0,rebound,defensive,player,False
+6624387,1st Half,32,17:01:00,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, rebound offensive",0-10,player_event,1,1021.0,rebound,offensive,player,False
+6624387,1st Half,36,16:28:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",0-10,player_event,1,988.0,rebound,defensive,player,False
+6624387,1st Half,49,15:35:00,Army West Point,Duke,Army West Point,Ryan Curry,"Ryan Curry, rebound offensive",0-12,player_event,1,935.0,rebound,offensive,player,False
+6624387,1st Half,62,14:41:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound offensive",2-14,player_event,1,881.0,rebound,offensive,player,False
+6624387,1st Half,66,13:56:00,Army West Point,Duke,Army West Point,Nnaemeka Ikechi,"Nnaemeka Ikechi, rebound defensive",4-16,player_event,1,836.0,rebound,defensive,player,False
+6624387,1st Half,70,13:26:00,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, rebound defensive",4-16,player_event,1,806.0,rebound,defensive,player,False
+6624387,1st Half,72,13:11:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, rebound defensive",4-16,player_event,1,791.0,rebound,defensive,player,False
+6624387,1st Half,83,12:37:00,Army West Point,Duke,Duke,Drew Scharnowski,"Drew Scharnowski, rebound defensive",4-16,player_event,1,757.0,rebound,defensive,player,False
+6624387,1st Half,93,12:11:00,Army West Point,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, rebound defensive",4-18,player_event,1,731.0,rebound,defensive,player,False
+6624387,1st Half,97,12:02:00,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, rebound defensive",4-18,player_event,1,722.0,rebound,defensive,player,False
+6624387,1st Half,99,11:48:00,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, rebound offensive",4-18,player_event,1,708.0,rebound,offensive,player,False
+6624387,1st Half,111,11:11:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",6-18,player_event,1,671.0,rebound,defensive,player,False
+6624387,1st Half,114,10:57:00,Army West Point,Duke,Army West Point,Nnaemeka Ikechi,"Nnaemeka Ikechi, rebound defensive",6-18,player_event,1,657.0,rebound,defensive,player,False
+6624387,1st Half,118,10:28:00,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, rebound defensive",9-18,player_event,1,628.0,rebound,defensive,player,False
+6624387,1st Half,120,10:17:00,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, rebound offensive",9-18,player_event,1,617.0,rebound,offensive,player,False
+6624387,1st Half,129,09:52:00,Army West Point,Duke,Duke,Drew Scharnowski,"Drew Scharnowski, rebound offensive",9-18,player_event,1,592.0,rebound,offensive,player,False
+6624387,1st Half,132,09:26:00,Army West Point,Duke,Duke,Cayden Boozer,"Cayden Boozer, rebound defensive",9-20,player_event,1,566.0,rebound,defensive,player,False
+6624387,1st Half,145,08:50:00,Army West Point,Duke,Duke,Team,"Team, rebound offensivedeadball",11-22,player_event,1,530.0,rebound,offensive,team,True
+6624387,1st Half,146,08:48:00,Army West Point,Duke,Army West Point,Dylan Murans,"Dylan Murans, rebound defensive",11-22,player_event,1,528.0,rebound,defensive,player,False
+6624387,1st Half,154,08:11:00,Army West Point,Duke,Duke,Team,"Team, rebound defensive team;",11-22,player_event,1,491.0,rebound,defensive,team,False
+6624387,1st Half,173,07:03:00,Army West Point,Duke,Duke,Team,"Team, rebound defensive team;",11-26,player_event,1,423.0,rebound,defensive,team,False
+6624387,1st Half,179,06:32:00,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, rebound defensive",14-26,player_event,1,392.0,rebound,defensive,player,False
+6624387,1st Half,183,05:43:00,Army West Point,Duke,Army West Point,Dylan Benner,"Dylan Benner, rebound defensive",16-26,player_event,1,343.0,rebound,defensive,player,False
+6624387,1st Half,186,05:29:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, rebound defensive",16-26,player_event,1,329.0,rebound,defensive,player,False
+6624387,1st Half,190,05:19:00,Army West Point,Duke,Army West Point,Team,"Team, rebound defensive team;",16-26,player_event,1,319.0,rebound,defensive,team,False
+6624387,1st Half,219,04:00:00,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, rebound defensive",16-29,player_event,1,240.0,rebound,defensive,player,False
+6624387,1st Half,224,02:57:00,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, rebound offensive",16-29,player_event,1,177.0,rebound,offensive,player,False
+6624387,1st Half,229,02:20:00,Army West Point,Duke,Duke,Deron Rippey Jr.,"Deron Rippey Jr., rebound offensive",16-29,player_event,1,140.0,rebound,offensive,player,False
+6624387,1st Half,240,01:23:00,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, rebound defensive",18-33,player_event,1,83.0,rebound,defensive,player,False
+6624387,1st Half,242,01:12:00,Army West Point,Duke,Duke,Caleb Foster,"Caleb Foster, rebound defensive",18-33,player_event,1,72.0,rebound,defensive,player,False
+6624387,1st Half,244,01:03:00,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, rebound defensive",18-33,player_event,1,63.0,rebound,defensive,player,False
+6624387,1st Half,255,00:33:70,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",18-33,player_event,1,33.7,rebound,defensive,player,False
+6624387,1st Half,260,00:01:10,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound offensive",18-33,player_event,1,1.1,rebound,offensive,player,False
+6624387,2nd Half,9,19:26:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",18-35,player_event,2,1166.0,rebound,defensive,player,False
+6624387,2nd Half,12,18:51:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",18-37,player_event,2,1131.0,rebound,defensive,player,False
+6624387,2nd Half,15,18:16:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound defensive",18-37,player_event,2,1096.0,rebound,defensive,player,False
+6624387,2nd Half,20,18:06:00,Army West Point,Duke,Duke,Cayden Boozer,"Cayden Boozer, rebound offensive",18-37,player_event,2,1086.0,rebound,offensive,player,False
+6624387,2nd Half,23,18:04:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, rebound offensive",18-37,player_event,2,1084.0,rebound,offensive,player,False
+6624387,2nd Half,28,17:47:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",18-39,player_event,2,1067.0,rebound,defensive,player,False
+6624387,2nd Half,30,17:41:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound offensive",18-39,player_event,2,1061.0,rebound,offensive,player,False
+6624387,2nd Half,38,17:00:00,Army West Point,Duke,Duke,Cayden Boozer,"Cayden Boozer, rebound defensive",18-41,player_event,2,1020.0,rebound,defensive,player,False
+6624387,2nd Half,46,16:00:00,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, rebound defensive",21-44,player_event,2,960.0,rebound,defensive,player,False
+6624387,2nd Half,54,15:52:00,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, rebound defensive",21-44,player_event,2,952.0,rebound,defensive,player,False
+6624387,2nd Half,68,14:34:00,Army West Point,Duke,Army West Point,Team,"Team, rebound offensivedeadball",24-44,player_event,2,874.0,rebound,offensive,team,True
+6624387,2nd Half,76,14:06:00,Army West Point,Duke,Army West Point,Team,"Team, rebound offensive team;",24-44,player_event,2,846.0,rebound,offensive,team,False
+6624387,2nd Half,86,12:32:00,Army West Point,Duke,Army West Point,Team,"Team, rebound offensivedeadball",30-47,player_event,2,752.0,rebound,offensive,team,True
+6624387,2nd Half,106,12:04:00,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, rebound offensive",31-50,player_event,2,724.0,rebound,offensive,player,False
+6624387,2nd Half,122,11:01:00,Army West Point,Duke,Duke,Team,"Team, rebound offensivedeadball",35-52,player_event,2,661.0,rebound,offensive,team,True
+6624387,2nd Half,124,11:01:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound offensive",35-52,player_event,2,661.0,rebound,offensive,player,False
+6624387,2nd Half,132,10:59:00,Army West Point,Duke,Duke,John Blackwell,"John Blackwell, rebound offensive",35-52,player_event,2,659.0,rebound,offensive,player,False
+6624387,2nd Half,146,10:12:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, rebound defensive",37-54,player_event,2,612.0,rebound,defensive,player,False
+6624387,2nd Half,149,10:02:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound offensive",37-54,player_event,2,602.0,rebound,offensive,player,False
+6624387,2nd Half,156,09:29:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",37-56,player_event,2,569.0,rebound,defensive,player,False
+6624387,2nd Half,162,08:55:00,Army West Point,Duke,Army West Point,Team,"Team, rebound offensivedeadball",37-59,player_event,2,535.0,rebound,offensive,team,True
+6624387,2nd Half,188,07:29:00,Army West Point,Duke,Army West Point,Team,"Team, rebound offensivedeadball",40-66,player_event,2,449.0,rebound,offensive,team,True
+6624387,2nd Half,204,06:30:00,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, rebound defensive",40-70,player_event,2,390.0,rebound,defensive,player,False
+6624387,2nd Half,210,05:53:00,Army West Point,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, rebound offensive",42-70,player_event,2,353.0,rebound,offensive,player,False
+6624387,2nd Half,217,04:22:00,Army West Point,Duke,Duke,Cameron Williams,"Cameron Williams, rebound offensive",42-72,player_event,2,262.0,rebound,offensive,player,False
+6624387,2nd Half,231,03:48:00,Army West Point,Duke,Army West Point,Dylan Benner,"Dylan Benner, rebound offensive",42-74,player_event,2,228.0,rebound,offensive,player,False
+6624387,2nd Half,239,03:28:00,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, rebound defensive",42-74,player_event,2,208.0,rebound,defensive,player,False
+6624387,2nd Half,242,03:20:00,Army West Point,Duke,Army West Point,Jahaan Green,"Jahaan Green, rebound defensive",44-74,player_event,2,200.0,rebound,defensive,player,False
+6624387,2nd Half,261,02:19:00,Army West Point,Duke,Duke,Cameron Williams,"Cameron Williams, rebound defensive",47-78,player_event,2,139.0,rebound,defensive,player,False
+6624387,2nd Half,263,02:09:00,Army West Point,Duke,Duke,Maxime Meyer,"Maxime Meyer, rebound offensive",47-78,player_event,2,129.0,rebound,offensive,player,False
+6624387,2nd Half,267,01:53:00,Army West Point,Duke,Duke,Cameron Williams,"Cameron Williams, rebound defensive",47-80,player_event,2,113.0,rebound,defensive,player,False
+6624387,2nd Half,269,01:38:00,Army West Point,Duke,Duke,Bryson Howard,"Bryson Howard, rebound offensive",47-80,player_event,2,98.0,rebound,offensive,player,False
+6624387,2nd Half,272,01:13:00,Army West Point,Duke,Army West Point,Jacen Holloway,"Jacen Holloway, rebound offensive",47-82,player_event,2,73.0,rebound,offensive,player,False
+6624387,2nd Half,275,00:51:10,Army West Point,Duke,Duke,Deron Rippey Jr.,"Deron Rippey Jr., rebound defensive",47-82,player_event,2,51.1,rebound,defensive,player,False
+6624387,2nd Half,282,00:00:00,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, rebound defensive",50-84,player_event,2,0.0,rebound,defensive,player,False

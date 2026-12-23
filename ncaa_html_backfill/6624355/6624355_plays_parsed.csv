@@ -1,0 +1,573 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,analytical_seconds_left,analytical_score_margin,trailing_team,trailing_ppp,trailing_est_possessions_left,trailing_projected_points,analytically_final
+6624355,1st Half,1,20:00:00,Grambling,NIU,,,game start,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6624355,1st Half,2,20:00:00,Grambling,NIU,,,jumpball startperiod,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6624355,1st Half,3,20:00:00,Grambling,NIU,,,period start,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6624355,1st Half,4,19:57:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, jumpball won",0-0,player_event,1,1197.0,jump_ball,2397.0,0,,,,,False
+6624355,1st Half,5,19:57:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, jumpball lost",0-0,player_event,1,1197.0,jump_ball,2397.0,0,,,,,False
+6624355,1st Half,6,19:44:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 3pt jumpshot   missed",0-0,player_event,1,1184.0,three_point_shot,2384.0,0,,,,,False
+6624355,1st Half,7,19:36:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",0-0,player_event,1,1176.0,rebound,2376.0,0,,,,,False
+6624355,1st Half,8,19:24:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 2of2   made",1-0,player_event,1,1164.0,free_throw,2364.0,1,NIU,,,,False
+6624355,1st Half,9,19:24:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foul personal shooting;2freethrow;",0-0,player_event,1,1164.0,foul_committed,2364.0,1,NIU,,,,False
+6624355,1st Half,10,19:24:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",0-0,player_event,1,1164.0,foul_drawn,2364.0,1,NIU,,,,False
+6624355,1st Half,11,19:24:00,Grambling,NIU,Grambling,Team,"Team, rebound offensivedeadball",0-0,player_event,1,1164.0,rebound,2364.0,1,NIU,,,,False
+6624355,1st Half,12,19:24:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of2   missed",0-0,player_event,1,1164.0,free_throw,2364.0,1,NIU,,,,False
+6624355,1st Half,13,18:52:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 2pt jumpshot   missed",1-0,player_event,1,1132.0,two_point_shot,2332.0,1,NIU,,,,False
+6624355,1st Half,14,18:50:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, rebound defensive",1-0,player_event,1,1130.0,rebound,2330.0,1,NIU,,,,False
+6624355,1st Half,15,18:34:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 2pt turnaroundjumpshot   made",3-0,player_event,1,1114.0,two_point_shot,2314.0,3,NIU,,,,False
+6624355,1st Half,16,18:34:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, assist",3-0,player_event,1,1114.0,assist,2314.0,3,NIU,,,,False
+6624355,1st Half,17,18:21:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foul personal",3-0,player_event,1,1101.0,foul_committed,2301.0,3,NIU,,,,False
+6624355,1st Half,18,18:21:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",3-0,player_event,1,1101.0,foul_drawn,2301.0,3,NIU,,,,False
+6624355,1st Half,19,18:11:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, 3pt jumpshot   made",3-3,player_event,1,1091.0,three_point_shot,2291.0,0,,,,,False
+6624355,1st Half,20,18:11:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, assist",3-3,player_event,1,1091.0,assist,2291.0,0,,,,,False
+6624355,1st Half,21,17:50:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt jumpshot pointsinthepaint;  missed",3-3,player_event,1,1070.0,two_point_shot,2270.0,0,,,,,False
+6624355,1st Half,22,17:46:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 2pt tipindunk 2ndchance;pointsinthepaint;  made",5-3,player_event,1,1066.0,two_point_shot,2266.0,2,NIU,,,,False
+6624355,1st Half,23,17:46:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound offensive",3-3,player_event,1,1066.0,rebound,2266.0,2,NIU,,,,False
+6624355,1st Half,24,17:40:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 2of2   made",5-5,player_event,1,1060.0,free_throw,2260.0,1,NIU,,,,False
+6624355,1st Half,25,17:40:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, substitution out",5-4,player_event,1,1060.0,substitution,2260.0,1,NIU,,,,False
+6624355,1st Half,26,17:40:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",5-3,player_event,1,1060.0,foul_drawn,2260.0,1,NIU,,,,False
+6624355,1st Half,27,17:40:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution in",5-4,player_event,1,1060.0,substitution,2260.0,1,NIU,,,,False
+6624355,1st Half,28,17:40:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 1of2   made",5-4,player_event,1,1060.0,free_throw,2260.0,0,,,,,False
+6624355,1st Half,29,17:40:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, foul personal shooting;2freethrow;",5-3,player_event,1,1060.0,foul_committed,2260.0,0,,,,,False
+6624355,1st Half,30,17:18:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt turnaroundjumpshot pointsinthepaint;  made",7-5,player_event,1,1038.0,two_point_shot,2238.0,2,NIU,,,,False
+6624355,1st Half,31,17:00:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 2pt jumpshot blocked;  missed",7-5,player_event,1,1020.0,two_point_shot,2220.0,2,NIU,,,,False
+6624355,1st Half,32,17:00:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, block",7-5,player_event,1,1020.0,block,2220.0,2,NIU,,,,False
+6624355,1st Half,33,17:00:00,Grambling,NIU,NIU,Team,"Team, rebound offensive team;",7-5,player_event,1,1020.0,rebound,2220.0,2,NIU,,,,False
+6624355,1st Half,34,16:55:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 3pt jumpshot 2ndchance;  missed",7-5,player_event,1,1015.0,three_point_shot,2215.0,2,NIU,,,,False
+6624355,1st Half,35,16:49:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 2pt tipinlayup 2ndchance;pointsinthepaint;  made",7-7,player_event,1,1009.0,two_point_shot,2209.0,0,,,,,False
+6624355,1st Half,36,16:49:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., rebound offensive",7-5,player_event,1,1009.0,rebound,2209.0,0,,,,,False
+6624355,1st Half,37,16:42:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 3pt stepbackjumpshot   made",10-7,player_event,1,1002.0,three_point_shot,2202.0,3,NIU,,,,False
+6624355,1st Half,38,16:24:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, assist",10-9,player_event,1,984.0,assist,2184.0,3,NIU,,,,False
+6624355,1st Half,39,16:24:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 2pt dunk pointsinthepaint;  made",10-9,player_event,1,984.0,two_point_shot,2184.0,1,NIU,,,,False
+6624355,1st Half,40,16:08:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt dunk pointsinthepaint;  made",12-9,player_event,1,968.0,two_point_shot,2168.0,3,NIU,,,,False
+6624355,1st Half,41,15:50:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, 3pt jumpshot   missed",12-9,player_event,1,950.0,three_point_shot,2150.0,3,NIU,,,,False
+6624355,1st Half,42,15:46:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, rebound defensive",12-9,player_event,1,946.0,rebound,2146.0,3,NIU,,,,False
+6624355,1st Half,43,15:40:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, 3pt jumpshot   missed",12-9,player_event,1,940.0,three_point_shot,2140.0,3,NIU,,,,False
+6624355,1st Half,44,15:37:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",12-9,player_event,1,937.0,rebound,2137.0,3,NIU,,,,False
+6624355,1st Half,45,15:24:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution out",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,46,15:24:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, substitution in",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,47,15:24:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, substitution in",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,48,15:24:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution in",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,49,15:24:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., substitution out",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,50,15:24:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, substitution out",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,51,15:24:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, substitution out",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,52,15:24:00,Grambling,NIU,,,timeout commercial,,game_marker,1,924.0,game_marker,2124.0,3,NIU,,,,False
+6624355,1st Half,53,15:24:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution in",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,54,15:24:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, substitution in",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,55,15:24:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,56,15:24:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution out",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,57,15:24:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution out",12-9,player_event,1,924.0,substitution,2124.0,3,NIU,,,,False
+6624355,1st Half,58,15:24:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, foul personal",12-9,player_event,1,924.0,foul_committed,2124.0,3,NIU,,,,False
+6624355,1st Half,59,15:24:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",12-9,player_event,1,924.0,foul_drawn,2124.0,3,NIU,,,,False
+6624355,1st Half,60,15:15:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",12-9,player_event,1,915.0,foul_drawn,2115.0,3,NIU,,,,False
+6624355,1st Half,61,15:15:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, foul personal",12-9,player_event,1,915.0,foul_committed,2115.0,3,NIU,,,,False
+6624355,1st Half,62,15:08:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, 3pt jumpshot   missed",12-9,player_event,1,908.0,three_point_shot,2108.0,3,NIU,,,,False
+6624355,1st Half,63,15:04:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, rebound defensive",12-9,player_event,1,904.0,rebound,2104.0,3,NIU,,,,False
+6624355,1st Half,64,14:50:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, 2pt stepbackjumpshot   made",14-9,player_event,1,890.0,two_point_shot,2090.0,5,NIU,,,,False
+6624355,1st Half,65,14:22:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, 3pt jumpshot   missed",14-9,player_event,1,862.0,three_point_shot,2062.0,5,NIU,,,,False
+6624355,1st Half,66,14:19:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, rebound defensive",14-9,player_event,1,859.0,rebound,2059.0,5,NIU,,,,False
+6624355,1st Half,67,14:14:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution out",15-9,player_event,1,854.0,substitution,2054.0,5,NIU,,,,False
+6624355,1st Half,68,14:14:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, substitution in",15-9,player_event,1,854.0,substitution,2054.0,5,NIU,,,,False
+6624355,1st Half,69,14:14:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, foulon",14-9,player_event,1,854.0,foul_drawn,2054.0,5,NIU,,,,False
+6624355,1st Half,70,14:14:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 2of2   made",16-9,player_event,1,854.0,free_throw,2054.0,6,NIU,,,,False
+6624355,1st Half,71,14:14:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 1of2   made",15-9,player_event,1,854.0,free_throw,2054.0,7,NIU,,,,False
+6624355,1st Half,72,14:14:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, foul personal shooting;2freethrow;",14-9,player_event,1,854.0,foul_committed,2054.0,7,NIU,,,,False
+6624355,1st Half,73,13:52:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, 3pt jumpshot   made",16-12,player_event,1,832.0,three_point_shot,2032.0,4,NIU,,,,False
+6624355,1st Half,74,13:52:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, assist",16-12,player_event,1,832.0,assist,2032.0,4,NIU,,,,False
+6624355,1st Half,75,13:34:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal",16-12,player_event,1,814.0,foul_committed,2014.0,4,NIU,,,,False
+6624355,1st Half,76,13:34:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",16-12,player_event,1,814.0,foul_drawn,2014.0,4,NIU,,,,False
+6624355,1st Half,77,13:27:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, block",16-12,player_event,1,807.0,block,2007.0,4,NIU,,,,False
+6624355,1st Half,78,13:27:00,Grambling,NIU,Grambling,Team,"Team, rebound offensive team;",16-12,player_event,1,807.0,rebound,2007.0,4,NIU,,,,False
+6624355,1st Half,79,13:27:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt layup pointsinthepaint;blocked;  missed",16-12,player_event,1,807.0,two_point_shot,2007.0,4,NIU,,,,False
+6624355,1st Half,80,12:59:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt stepbackjumpshot 2ndchance;  made",18-12,player_event,1,779.0,two_point_shot,1979.0,6,NIU,,,,False
+6624355,1st Half,81,12:54:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, assist",18-15,player_event,1,774.0,assist,1974.0,6,NIU,,,,False
+6624355,1st Half,82,12:54:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, 3pt jumpshot   made",18-15,player_event,1,774.0,three_point_shot,1974.0,3,NIU,,,,False
+6624355,1st Half,83,12:45:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, 3pt jumpshot   missed",18-15,player_event,1,765.0,three_point_shot,1965.0,3,NIU,,,,False
+6624355,1st Half,84,12:41:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, rebound defensive",18-15,player_event,1,761.0,rebound,1961.0,3,NIU,,,,False
+6624355,1st Half,85,12:30:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, 3pt jumpshot   made",18-18,player_event,1,750.0,three_point_shot,1950.0,0,,,,,False
+6624355,1st Half,86,12:30:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, assist",18-18,player_event,1,750.0,assist,1950.0,0,,,,,False
+6624355,1st Half,87,12:02:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 2of2   made",20-18,player_event,1,722.0,free_throw,1922.0,1,NIU,,,,False
+6624355,1st Half,88,12:02:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution in",19-18,player_event,1,722.0,substitution,1922.0,1,NIU,,,,False
+6624355,1st Half,89,12:02:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution in",20-18,player_event,1,722.0,substitution,1922.0,1,NIU,,,,False
+6624355,1st Half,90,12:02:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 1of2   made",19-18,player_event,1,722.0,free_throw,1922.0,2,NIU,,,,False
+6624355,1st Half,91,12:02:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",18-18,player_event,1,722.0,foul_drawn,1922.0,2,NIU,,,,False
+6624355,1st Half,92,12:02:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foul personal shooting;2freethrow;",18-18,player_event,1,722.0,foul_committed,1922.0,2,NIU,,,,False
+6624355,1st Half,93,12:02:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution out",20-18,player_event,1,722.0,substitution,1922.0,2,NIU,,,,False
+6624355,1st Half,94,12:02:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution out",19-18,player_event,1,722.0,substitution,1922.0,2,NIU,,,,False
+6624355,1st Half,95,11:38:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution out",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,96,11:38:00,Grambling,NIU,NIU,Team,"Team, rebound offensivedeadball",20-18,player_event,1,698.0,rebound,1898.0,2,NIU,,,,False
+6624355,1st Half,97,11:38:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, foulon",20-18,player_event,1,698.0,foul_drawn,1898.0,2,NIU,,,,False
+6624355,1st Half,98,11:38:00,Grambling,NIU,,,timeout commercial,,game_marker,1,698.0,game_marker,1898.0,2,NIU,,,,False
+6624355,1st Half,99,11:38:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, substitution out",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,100,11:38:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foul personal shooting;2freethrow;",20-18,player_event,1,698.0,foul_committed,1898.0,2,NIU,,,,False
+6624355,1st Half,101,11:38:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, substitution in",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,102,11:38:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution out",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,103,11:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., substitution in",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,104,11:38:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, substitution in",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,105,11:38:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,106,11:38:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, substitution out",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,107,11:38:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution in",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,108,11:38:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, substitution in",20-18,player_event,1,698.0,substitution,1898.0,2,NIU,,,,False
+6624355,1st Half,109,11:38:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, freethrow 1of2   missed",20-18,player_event,1,698.0,free_throw,1898.0,2,NIU,,,,False
+6624355,1st Half,110,11:36:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, freethrow 2of2   missed",20-18,player_event,1,696.0,free_throw,1896.0,2,NIU,,,,False
+6624355,1st Half,111,11:35:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",20-18,player_event,1,695.0,rebound,1895.0,2,NIU,,,,False
+6624355,1st Half,112,11:25:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 2pt dunk pointsinthepaint;  made",22-18,player_event,1,685.0,two_point_shot,1885.0,4,NIU,,,,False
+6624355,1st Half,113,11:25:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, assist",22-18,player_event,1,685.0,assist,1885.0,4,NIU,,,,False
+6624355,1st Half,114,10:56:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 3pt jumpshot   missed",22-18,player_event,1,656.0,three_point_shot,1856.0,4,NIU,,,,False
+6624355,1st Half,115,10:51:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, rebound defensive",22-18,player_event,1,651.0,rebound,1851.0,4,NIU,,,,False
+6624355,1st Half,116,10:48:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, block",22-18,player_event,1,648.0,block,1848.0,4,NIU,,,,False
+6624355,1st Half,117,10:48:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt layup pointsinthepaint;blocked;  missed",22-18,player_event,1,648.0,two_point_shot,1848.0,4,NIU,,,,False
+6624355,1st Half,118,10:41:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound offensive",22-18,player_event,1,641.0,rebound,1841.0,4,NIU,,,,False
+6624355,1st Half,119,10:41:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",24-18,player_event,1,641.0,two_point_shot,1841.0,6,NIU,,,,False
+6624355,1st Half,120,10:28:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, 3pt jumpshot   missed",24-18,player_event,1,628.0,three_point_shot,1828.0,6,NIU,,,,False
+6624355,1st Half,121,10:25:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, rebound offensive",24-18,player_event,1,625.0,rebound,1825.0,6,NIU,,,,False
+6624355,1st Half,122,10:23:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, 2pt layup 2ndchance;pointsinthepaint;  missed",24-18,player_event,1,623.0,two_point_shot,1823.0,6,NIU,,,,False
+6624355,1st Half,123,10:22:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution in",24-18,player_event,1,622.0,substitution,1822.0,6,NIU,,,,False
+6624355,1st Half,124,10:22:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, substitution out",24-18,player_event,1,622.0,substitution,1822.0,6,NIU,,,,False
+6624355,1st Half,125,10:22:00,Grambling,NIU,Grambling,Team,"Team, rebound defensive team;",24-18,player_event,1,622.0,rebound,1822.0,6,NIU,,,,False
+6624355,1st Half,126,10:07:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal shooting;2freethrow;",24-18,player_event,1,607.0,foul_committed,1807.0,6,NIU,,,,False
+6624355,1st Half,127,10:07:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 2of2   made",26-18,player_event,1,607.0,free_throw,1807.0,7,NIU,,,,False
+6624355,1st Half,128,10:07:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of2   made",25-18,player_event,1,607.0,free_throw,1807.0,8,NIU,,,,False
+6624355,1st Half,129,10:07:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",24-18,player_event,1,607.0,foul_drawn,1807.0,8,NIU,,,,False
+6624355,1st Half,130,09:51:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, turnover lostball",26-18,player_event,1,591.0,turnover,1791.0,8,NIU,,,,False
+6624355,1st Half,131,09:51:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, steal",26-18,player_event,1,591.0,steal,1791.0,8,NIU,,,,False
+6624355,1st Half,132,09:47:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, turnover lostball",26-18,player_event,1,587.0,turnover,1787.0,8,NIU,,,,False
+6624355,1st Half,133,09:47:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, steal",26-18,player_event,1,587.0,steal,1787.0,8,NIU,,,,False
+6624355,1st Half,134,09:35:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, block",26-18,player_event,1,575.0,block,1775.0,8,NIU,,,,False
+6624355,1st Half,135,09:35:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 2pt layup fromturnover;pointsinthepaint;blocked;  missed",26-18,player_event,1,575.0,two_point_shot,1775.0,8,NIU,,,,False
+6624355,1st Half,136,09:28:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",26-18,player_event,1,568.0,rebound,1768.0,8,NIU,,,,False
+6624355,1st Half,137,09:27:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, steal",26-18,player_event,1,567.0,steal,1767.0,8,NIU,,,,False
+6624355,1st Half,138,09:27:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, turnover badpass",26-18,player_event,1,567.0,turnover,1767.0,8,NIU,,,,False
+6624355,1st Half,139,09:20:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, 3pt jumpshot fromturnover;  made",26-21,player_event,1,560.0,three_point_shot,1760.0,5,NIU,,,,False
+6624355,1st Half,140,09:20:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, assist",26-21,player_event,1,560.0,assist,1760.0,5,NIU,,,,False
+6624355,1st Half,141,09:07:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, 3pt jumpshot   missed",26-21,player_event,1,547.0,three_point_shot,1747.0,5,NIU,,,,False
+6624355,1st Half,142,09:03:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, rebound offensive",26-21,player_event,1,543.0,rebound,1743.0,5,NIU,,,,False
+6624355,1st Half,143,09:01:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, 2pt jumpshot 2ndchance;  missed",26-21,player_event,1,541.0,two_point_shot,1741.0,5,NIU,,,,False
+6624355,1st Half,144,08:59:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., rebound defensive",26-21,player_event,1,539.0,rebound,1739.0,5,NIU,,,,False
+6624355,1st Half,145,08:39:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, assist",26-24,player_event,1,519.0,assist,1719.0,5,NIU,,,,False
+6624355,1st Half,146,08:39:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, 3pt jumpshot   made",26-24,player_event,1,519.0,three_point_shot,1719.0,2,NIU,,,,False
+6624355,1st Half,147,08:17:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution in",26-24,player_event,1,497.0,substitution,1697.0,2,NIU,,,,False
+6624355,1st Half,148,08:17:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foul personal",26-24,player_event,1,497.0,foul_committed,1697.0,2,NIU,,,,False
+6624355,1st Half,149,08:17:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, substitution out",26-24,player_event,1,497.0,substitution,1697.0,2,NIU,,,,False
+6624355,1st Half,150,08:17:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",26-24,player_event,1,497.0,foul_drawn,1697.0,2,NIU,,,,False
+6624355,1st Half,151,08:08:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, steal",26-24,player_event,1,488.0,steal,1688.0,2,NIU,,,,False
+6624355,1st Half,152,08:08:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, turnover badpass",26-24,player_event,1,488.0,turnover,1688.0,2,NIU,,,,False
+6624355,1st Half,153,08:00:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., turnover lostball",26-24,player_event,1,480.0,turnover,1680.0,2,NIU,,,,False
+6624355,1st Half,154,07:59:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution out",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,155,07:59:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, substitution out",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,156,07:59:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution in",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,157,07:59:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution out",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,158,07:59:00,Grambling,NIU,,,timeout commercial,,game_marker,1,479.0,game_marker,1679.0,2,NIU,,,,False
+6624355,1st Half,159,07:59:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution out",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,160,07:59:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,161,07:59:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, substitution out",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,162,07:59:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., substitution out",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,163,07:59:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution in",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,164,07:59:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, substitution in",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,165,07:59:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, substitution in",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,166,07:59:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, substitution in",26-24,player_event,1,479.0,substitution,1679.0,2,NIU,,,,False
+6624355,1st Half,167,07:42:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 2pt turnaroundjumpshot fromturnover;pointsinthepaint;  missed",26-24,player_event,1,462.0,two_point_shot,1662.0,2,NIU,,,,False
+6624355,1st Half,168,07:39:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, rebound defensive",26-24,player_event,1,459.0,rebound,1659.0,2,NIU,,,,False
+6624355,1st Half,169,07:16:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, steal",26-24,player_event,1,436.0,steal,1636.0,2,NIU,,,,False
+6624355,1st Half,170,07:16:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, turnover lostball",26-24,player_event,1,436.0,turnover,1636.0,2,NIU,,,,False
+6624355,1st Half,171,07:12:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",28-24,player_event,1,432.0,two_point_shot,1632.0,4,NIU,,,,False
+6624355,1st Half,172,07:12:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, assist",28-24,player_event,1,432.0,assist,1632.0,4,NIU,,,,False
+6624355,1st Half,173,06:40:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, 3pt jumpshot   made",28-27,player_event,1,400.0,three_point_shot,1600.0,1,NIU,,,,False
+6624355,1st Half,174,06:40:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, assist",28-27,player_event,1,400.0,assist,1600.0,1,NIU,,,,False
+6624355,1st Half,175,06:19:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, assist",30-27,player_event,1,379.0,assist,1579.0,1,NIU,,,,False
+6624355,1st Half,176,06:19:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 2pt dunk pointsinthepaint;  made",30-27,player_event,1,379.0,two_point_shot,1579.0,3,NIU,,,,False
+6624355,1st Half,177,06:00:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, 3pt jumpshot   missed",30-27,player_event,1,360.0,three_point_shot,1560.0,3,NIU,,,,False
+6624355,1st Half,178,05:57:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",30-27,player_event,1,357.0,rebound,1557.0,3,NIU,,,,False
+6624355,1st Half,179,05:52:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 3pt jumpshot   made",33-27,player_event,1,352.0,three_point_shot,1552.0,6,NIU,,,,False
+6624355,1st Half,180,05:52:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, assist",33-27,player_event,1,352.0,assist,1552.0,6,NIU,,,,False
+6624355,1st Half,181,05:29:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, 2pt jumpshot pointsinthepaint;  missed",33-27,player_event,1,329.0,two_point_shot,1529.0,6,NIU,,,,False
+6624355,1st Half,182,05:26:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",33-27,player_event,1,326.0,rebound,1526.0,6,NIU,,,,False
+6624355,1st Half,183,05:20:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal shooting;1freethrow;",35-27,player_event,1,320.0,foul_committed,1520.0,6,NIU,,,,False
+6624355,1st Half,184,05:20:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 2pt drivinglayup pointsinthepaint;  made",35-27,player_event,1,320.0,two_point_shot,1520.0,8,NIU,,,,False
+6624355,1st Half,185,05:20:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",35-27,player_event,1,320.0,foul_drawn,1520.0,8,NIU,,,,False
+6624355,1st Half,186,05:19:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of1   missed",35-27,player_event,1,319.0,free_throw,1519.0,8,NIU,,,,False
+6624355,1st Half,187,05:17:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",35-27,player_event,1,317.0,rebound,1517.0,8,NIU,,,,False
+6624355,1st Half,188,05:03:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution in",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,189,05:03:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, substitution in",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,190,05:03:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, substitution in",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,191,05:03:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution in",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,192,05:03:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, turnover badpass",35-27,player_event,1,303.0,turnover,1503.0,8,NIU,,,,False
+6624355,1st Half,193,05:03:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution out",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,194,05:03:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution in",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,195,05:03:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,196,05:03:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution out",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,197,05:03:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, substitution out",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,198,05:03:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, substitution out",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,199,05:03:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, substitution out",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,200,05:03:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., substitution in",35-27,player_event,1,303.0,substitution,1503.0,8,NIU,,,,False
+6624355,1st Half,201,04:37:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foul personal oneandone;",35-27,player_event,1,277.0,foul_committed,1477.0,8,NIU,1.0843373493975905,39.845395449620796,64.80877573131094,False
+6624355,1st Half,202,04:37:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",35-27,player_event,1,277.0,foul_drawn,1477.0,8,NIU,1.0843373493975905,39.845395449620796,64.80877573131094,False
+6624355,1st Half,203,04:35:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 1of1 fromturnover;  missed",35-27,player_event,1,275.0,free_throw,1475.0,8,NIU,1.0843373493975905,39.70540540540541,64.5810810810811,False
+6624355,1st Half,204,04:34:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., rebound defensive",35-27,player_event,1,274.0,rebound,1474.0,8,NIU,1.0843373493975905,39.63563714902808,64.46760259179267,False
+6624355,1st Half,205,04:15:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, foul personal",35-27,player_event,1,255.0,foul_committed,1455.0,8,NIU,1.0843373493975905,38.338095238095235,62.35714285714286,False
+6624355,1st Half,206,04:15:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., foulon",35-27,player_event,1,255.0,foul_drawn,1455.0,8,NIU,1.0843373493975905,38.338095238095235,62.35714285714286,False
+6624355,1st Half,207,03:59:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, turnover lostball",35-27,player_event,1,239.0,turnover,1439.0,8,NIU,1.0424710424710426,38.78262226847034,60.644640998959424,False
+6624355,1st Half,208,03:59:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, steal",35-27,player_event,1,239.0,steal,1439.0,8,NIU,1.0424710424710426,38.78262226847034,60.644640998959424,False
+6624355,1st Half,209,03:55:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",37-27,player_event,1,235.0,two_point_shot,1435.0,10,NIU,1.0424710424710426,38.51450777202073,60.22538860103628,False
+6624355,1st Half,210,03:55:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, assist",37-27,player_event,1,235.0,assist,1435.0,10,NIU,1.0424710424710426,38.51450777202073,60.22538860103628,False
+6624355,1st Half,211,03:24:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 2pt layup pointsinthepaint;  missed",37-27,player_event,1,204.0,two_point_shot,1404.0,10,NIU,1.0037174721189592,37.91927710843373,57.09036144578314,False
+6624355,1st Half,212,03:21:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",37-29,player_event,1,201.0,two_point_shot,1401.0,8,NIU,1.039426523297491,39.127027027027026,61.0045045045045,False
+6624355,1st Half,213,03:21:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, rebound offensive",37-27,player_event,1,201.0,rebound,1401.0,8,NIU,1.0780669144981414,37.724624624624624,61.00450450450451,False
+6624355,1st Half,214,03:10:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt pullupjumpshot   missed",37-29,player_event,1,190.0,two_point_shot,1390.0,8,NIU,1.0780669144981414,37.02079207920792,59.86633663366337,False
+6624355,1st Half,215,03:07:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, rebound defensive",37-29,player_event,1,187.0,rebound,1387.0,8,NIU,1.0780669144981414,36.8314906219151,59.560217176702864,False
+6624355,1st Half,216,02:52:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, 2pt jumpshot pointsinthepaint;  made",37-31,player_event,1,172.0,two_point_shot,1372.0,6,NIU,1.1111111111111112,37.23618677042801,62.06031128404669,False
+6624355,1st Half,217,02:31:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, 2pt layup pointsinthepaint;  missed",37-31,player_event,1,151.0,two_point_shot,1351.0,6,NIU,1.1111111111111112,35.93222116301239,59.887035271687324,False
+6624355,1st Half,218,02:29:00,Grambling,NIU,,,timeout commercial,,game_marker,1,149.0,game_marker,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,219,02:29:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., substitution out",37-31,player_event,1,149.0,substitution,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,220,02:29:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution out",37-31,player_event,1,149.0,substitution,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,221,02:29:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, substitution in",37-31,player_event,1,149.0,substitution,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,222,02:29:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",37-31,player_event,1,149.0,substitution,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,223,02:29:00,Grambling,NIU,Grambling,Team,"Team, rebound offensive team;",37-31,player_event,1,149.0,rebound,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,224,02:29:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, substitution in",37-31,player_event,1,149.0,substitution,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,225,02:29:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, substitution out",37-31,player_event,1,149.0,substitution,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,226,02:29:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution out",37-31,player_event,1,149.0,substitution,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,227,02:29:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution in",37-31,player_event,1,149.0,substitution,1349.0,6,NIU,1.1111111111111112,35.81075166508087,59.684586108468125,False
+6624355,1st Half,228,02:28:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, steal",37-31,player_event,1,148.0,steal,1348.0,6,NIU,1.1111111111111112,35.75019011406844,59.583650190114064,False
+6624355,1st Half,229,02:28:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, turnover badpass",37-31,player_event,1,148.0,turnover,1348.0,6,NIU,1.1111111111111112,35.75019011406844,59.583650190114064,False
+6624355,1st Half,230,02:23:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, assist",37-33,player_event,1,143.0,assist,1343.0,6,NIU,1.1111111111111112,35.44910122989593,59.081835383159884,False
+6624355,1st Half,231,02:23:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, 2pt jumpshot fromturnover;pointsinthepaint;fastbreak;  made",37-33,player_event,1,143.0,two_point_shot,1343.0,4,NIU,1.1418685121107266,36.71967833491012,62.89356669820245,False
+6624355,1st Half,232,02:11:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, foul personal oneandone;",37-33,player_event,1,131.0,foul_committed,1331.0,4,NIU,1.1418685121107266,35.98306828811974,61.63189897100093,False
+6624355,1st Half,233,02:11:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",37-33,player_event,1,131.0,foul_drawn,1331.0,4,NIU,1.1418685121107266,35.98306828811974,61.63189897100093,False
+6624355,1st Half,234,02:11:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 2of2   missed",38-33,player_event,1,131.0,free_throw,1331.0,4,NIU,1.1418685121107266,35.98306828811974,61.63189897100093,False
+6624355,1st Half,235,02:11:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of2   made",38-33,player_event,1,131.0,free_throw,1331.0,5,NIU,1.1418685121107266,35.98306828811974,61.63189897100093,False
+6624355,1st Half,236,02:10:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, rebound defensive",38-33,player_event,1,130.0,rebound,1330.0,5,NIU,1.1418685121107266,35.92242990654206,61.52803738317756,False
+6624355,1st Half,237,01:45:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, 3pt jumpshot   missed",38-33,player_event,1,105.0,three_point_shot,1305.0,5,NIU,1.1036789297658864,35.634246575342466,58.993150684931514,False
+6624355,1st Half,238,01:42:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, rebound defensive",38-33,player_event,1,102.0,rebound,1302.0,5,NIU,1.1036789297658864,35.455191256830595,58.69672131147541,False
+6624355,1st Half,239,01:25:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt turnaroundjumpshot pointsinthepaint;  made",40-33,player_event,1,85.0,two_point_shot,1285.0,7,NIU,1.1036789297658864,34.45874439461883,57.04708520179373,False
+6624355,1st Half,240,01:14:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 3pt jumpshot   missed",40-33,player_event,1,74.0,three_point_shot,1274.0,7,NIU,1.0679611650485437,34.961456483126106,56.00621669626997,False
+6624355,1st Half,241,01:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, rebound offensive",40-33,player_event,1,64.0,rebound,1264.0,7,NIU,1.1036789297658864,33.26901408450704,55.0774647887324,False
+6624355,1st Half,242,01:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",40-33,player_event,1,64.0,two_point_shot,1264.0,7,NIU,1.0679611650485437,34.381690140845066,55.077464788732385,False
+6624355,1st Half,243,01:03:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, rebound offensive",40-33,player_event,1,63.0,rebound,1263.0,7,NIU,1.1036789297658864,33.213456464379945,54.98548812664908,False
+6624355,1st Half,244,01:03:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution in",40-35,player_event,1,63.0,substitution,1263.0,7,NIU,1.1036789297658864,33.213456464379945,54.98548812664908,False
+6624355,1st Half,245,01:03:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, substitution in",40-35,player_event,1,63.0,substitution,1263.0,7,NIU,1.1036789297658864,33.213456464379945,54.98548812664908,False
+6624355,1st Half,246,01:03:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, substitution out",40-35,player_event,1,63.0,substitution,1263.0,7,NIU,1.1036789297658864,33.213456464379945,54.98548812664908,False
+6624355,1st Half,247,01:03:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",40-35,player_event,1,63.0,two_point_shot,1263.0,5,NIU,1.132686084142395,34.32427440633245,58.317941952506594,False
+6624355,1st Half,248,01:03:00,Grambling,NIU,NIU,Team,"Team, timeout short",40-35,player_event,1,63.0,timeout,1263.0,5,NIU,1.132686084142395,34.32427440633245,58.317941952506594,False
+6624355,1st Half,249,01:03:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., substitution in",40-35,player_event,1,63.0,substitution,1263.0,5,NIU,1.132686084142395,34.32427440633245,58.317941952506594,False
+6624355,1st Half,250,01:03:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution out",40-35,player_event,1,63.0,substitution,1263.0,5,NIU,1.132686084142395,34.32427440633245,58.317941952506594,False
+6624355,1st Half,251,01:03:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",40-35,player_event,1,63.0,substitution,1263.0,5,NIU,1.132686084142395,34.32427440633245,58.317941952506594,False
+6624355,1st Half,252,00:46:30,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 3pt jumpshot   made",43-35,player_event,1,46.3,three_point_shot,1246.3,8,NIU,1.132686084142395,33.380142151339165,56.713833752275285,False
+6624355,1st Half,253,00:36:10,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",43-36,player_event,1,36.1,substitution,1236.1,8,NIU,1.132686084142395,32.81681415929203,55.75672308617578,False
+6624355,1st Half,254,00:36:10,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution out",43-35,player_event,1,36.1,substitution,1236.1,8,NIU,1.132686084142395,32.81681415929203,55.75672308617578,False
+6624355,1st Half,255,00:36:10,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 1of2   missed",43-35,player_event,1,36.1,free_throw,1236.1,8,NIU,1.1155378486055776,33.321279749119334,55.756723086175775,False
+6624355,1st Half,256,00:36:10,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",43-35,player_event,1,36.1,foul_drawn,1236.1,8,NIU,1.1155378486055776,33.321279749119334,55.756723086175775,False
+6624355,1st Half,257,00:36:10,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foul personal shooting;2freethrow;",43-35,player_event,1,36.1,foul_committed,1236.1,8,NIU,1.1155378486055776,33.321279749119334,55.756723086175775,False
+6624355,1st Half,258,00:36:10,Grambling,NIU,NIU,Team,"Team, rebound offensivedeadball",43-35,player_event,1,36.1,rebound,1236.1,8,NIU,1.1155378486055776,33.321279749119334,55.756723086175775,False
+6624355,1st Half,259,00:36:10,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, substitution out",43-36,player_event,1,36.1,substitution,1236.1,8,NIU,1.1155378486055776,33.321279749119334,55.756723086175775,False
+6624355,1st Half,260,00:36:10,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 2of2   made",43-36,player_event,1,36.1,free_throw,1236.1,7,NIU,1.1302982731554159,33.82574533894664,57.349772317209364,False
+6624355,1st Half,261,00:36:10,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution in",43-35,player_event,1,36.1,substitution,1236.1,7,NIU,1.1302982731554159,33.82574533894664,57.349772317209364,False
+6624355,1st Half,262,00:30:30,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, substitution out",43-36,player_event,1,30.3,substitution,1230.3,7,NIU,1.1302982731554159,33.50008976660682,56.79764042062066,False
+6624355,1st Half,263,00:30:30,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution in",43-36,player_event,1,30.3,substitution,1230.3,7,NIU,1.1302982731554159,33.50008976660682,56.79764042062066,False
+6624355,1st Half,264,00:30:30,Grambling,NIU,Grambling,Team,"Team, timeout short",43-36,player_event,1,30.3,timeout,1230.3,7,NIU,1.1302982731554159,33.50008976660682,56.79764042062066,False
+6624355,1st Half,265,00:11:50,Grambling,NIU,Grambling,Team,"Team, jumpball heldball",43-36,player_event,1,11.5,jump_ball,1211.5,7,NIU,1.1302982731554159,32.466365166175855,55.045014724442574,False
+6624355,1st Half,266,00:07:70,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, 2pt layup pointsinthepaint;  missed",43-36,player_event,1,7.7,two_point_shot,1207.7,7,NIU,1.1302982731554159,32.261381363750736,54.69747546758366,False
+6624355,1st Half,267,00:04:30,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, rebound defensive",43-36,player_event,1,4.3,rebound,1204.3,7,NIU,1.1302982731554159,32.07907920046834,54.38839173705778,False
+6624355,1st Half,268,00:03:60,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, turnover dribbling",43-36,player_event,1,3.6,turnover,1203.6,7,NIU,1.095890410958904,33.04769307923771,54.32497492477432,False
+6624355,1st Half,269,00:00:10,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 3pt jumpshot fromturnover;  missed",43-36,player_event,1,0.1,three_point_shot,1200.1,7,NIU,1.095890410958904,32.85547545628802,54.00900075006249,False
+6624355,1st Half,270,00:00:10,Grambling,NIU,NIU,Team,"Team, rebound defensivedeadball",43-36,player_event,1,0.1,rebound,1200.1,7,NIU,1.095890410958904,32.85547545628802,54.00900075006249,False
+6624355,1st Half,271,00:00:00,Grambling,NIU,,,period end confirmed;,,game_marker,1,0.0,game_marker,1200.0,7,NIU,1.095890410958904,32.85,54.0,False
+6624355,2nd Half,1,20:00:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution in",43-36,player_event,2,1200.0,substitution,1200.0,7,NIU,1.095890410958904,32.85,54.0,False
+6624355,2nd Half,2,20:00:00,Grambling,NIU,,,period start,,game_marker,2,1200.0,game_marker,1200.0,7,NIU,1.095890410958904,32.85,54.0,False
+6624355,2nd Half,3,20:00:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",43-36,player_event,2,1200.0,substitution,1200.0,7,NIU,1.095890410958904,32.85,54.0,False
+6624355,2nd Half,4,20:00:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution out",43-36,player_event,2,1200.0,substitution,1200.0,7,NIU,1.095890410958904,32.85,54.0,False
+6624355,2nd Half,5,20:00:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution in",43-36,player_event,2,1200.0,substitution,1200.0,7,NIU,1.095890410958904,32.85,54.0,False
+6624355,2nd Half,6,20:00:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution out",43-36,player_event,2,1200.0,substitution,1200.0,7,NIU,1.095890410958904,32.85,54.0,False
+6624355,2nd Half,7,20:00:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, substitution in",43-36,player_event,2,1200.0,substitution,1200.0,7,NIU,1.095890410958904,32.85,54.0,False
+6624355,2nd Half,8,19:45:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 3pt jumpshot   made",43-39,player_event,2,1185.0,three_point_shot,1185.0,4,NIU,1.1521418020679468,33.014197530864195,57.05555555555555,False
+6624355,2nd Half,9,19:45:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, assist",43-39,player_event,2,1185.0,assist,1185.0,4,NIU,1.1521418020679468,33.014197530864195,57.05555555555555,False
+6624355,2nd Half,10,19:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, freethrow 2of3   made",45-39,player_event,2,1151.0,free_throw,1151.0,5,NIU,1.1521418020679468,31.194035228182546,53.90992794235389,False
+6624355,2nd Half,11,19:11:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal shooting;3freethrow;",43-39,player_event,2,1151.0,foul_committed,1151.0,5,NIU,1.1521418020679468,31.194035228182546,53.90992794235389,False
+6624355,2nd Half,12,19:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, freethrow 1of3   made",44-39,player_event,2,1151.0,free_throw,1151.0,6,NIU,1.1521418020679468,31.194035228182546,53.90992794235389,False
+6624355,2nd Half,13,19:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, foulon",43-39,player_event,2,1151.0,foul_drawn,1151.0,6,NIU,1.1521418020679468,31.194035228182546,53.90992794235389,False
+6624355,2nd Half,14,19:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, freethrow 3of3   made",46-39,player_event,2,1151.0,free_throw,1151.0,7,NIU,1.1521418020679468,31.194035228182546,53.90992794235389,False
+6624355,2nd Half,15,18:41:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, block",46-39,player_event,2,1121.0,block,1121.0,7,NIU,1.1521418020679468,29.66837372947615,51.27326035965598,False
+6624355,2nd Half,16,18:41:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, 2pt turnaroundjumpshot blocked;  missed",46-39,player_event,2,1121.0,two_point_shot,1121.0,7,NIU,1.1190817790530847,30.5448397185301,51.27326035965598,False
+6624355,2nd Half,17,18:37:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",46-39,player_event,2,1117.0,rebound,1117.0,7,NIU,1.1190817790530847,30.340958690568982,50.93102104442713,False
+6624355,2nd Half,18,18:22:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, assist",48-39,player_event,2,1102.0,assist,1102.0,7,NIU,1.1190817790530847,29.587596302003085,49.66640986132512,False
+6624355,2nd Half,19,18:22:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 2pt alleyoop pointsinthepaint;  made",48-39,player_event,2,1102.0,two_point_shot,1102.0,9,NIU,1.1190817790530847,29.587596302003085,49.66640986132512,False
+6624355,2nd Half,20,18:06:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, assist",48-42,player_event,2,1086.0,assist,1086.0,9,NIU,1.1190817790530847,28.80296803652968,48.349315068493155,False
+6624355,2nd Half,21,18:06:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 3pt jumpshot   made",48-42,player_event,2,1086.0,three_point_shot,1086.0,6,NIU,1.1715481171548117,29.62945205479452,52.06849315068493,False
+6624355,2nd Half,22,17:43:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 3pt jumpshot   missed",48-42,player_event,2,1063.0,three_point_shot,1063.0,6,NIU,1.1715481171548117,28.503029169783098,50.089005235602095,False
+6624355,2nd Half,23,17:39:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, rebound defensive",48-42,player_event,2,1059.0,rebound,1059.0,6,NIU,1.1715481171548117,28.311073825503357,49.75167785234899,False
+6624355,2nd Half,24,17:34:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution out",48-42,player_event,2,1054.0,substitution,1054.0,6,NIU,1.1715481171548117,28.072734026745916,49.332838038632985,False
+6624355,2nd Half,25,17:34:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",48-42,player_event,2,1054.0,foul_drawn,1054.0,6,NIU,1.1715481171548117,28.072734026745916,49.332838038632985,False
+6624355,2nd Half,26,17:34:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, foul personal",48-42,player_event,2,1054.0,foul_committed,1054.0,6,NIU,1.1715481171548117,28.072734026745916,49.332838038632985,False
+6624355,2nd Half,27,17:34:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution in",48-42,player_event,2,1054.0,substitution,1054.0,6,NIU,1.1715481171548117,28.072734026745916,49.332838038632985,False
+6624355,2nd Half,28,17:24:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal",48-42,player_event,2,1044.0,foul_committed,1044.0,6,NIU,1.1715481171548117,27.60132743362832,48.50442477876106,False
+6624355,2nd Half,29,17:24:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foulon",48-42,player_event,2,1044.0,foul_drawn,1044.0,6,NIU,1.1715481171548117,27.60132743362832,48.50442477876106,False
+6624355,2nd Half,30,17:18:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 1of1   made",48-45,player_event,2,1038.0,free_throw,1038.0,5,NIU,1.183757742601514,27.68381057268723,49.15638766519824,False
+6624355,2nd Half,31,17:18:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foul personal shooting;1freethrow;",48-44,player_event,2,1038.0,foul_committed,1038.0,5,NIU,1.183757742601514,27.68381057268723,49.15638766519824,False
+6624355,2nd Half,32,17:18:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",48-44,player_event,2,1038.0,foul_drawn,1038.0,5,NIU,1.183757742601514,27.68381057268723,49.15638766519824,False
+6624355,2nd Half,33,17:18:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, 2pt layup pointsinthepaint;  made",48-44,player_event,2,1038.0,two_point_shot,1038.0,3,NIU,1.2056262558606832,28.445925110132162,51.44273127753304,False
+6624355,2nd Half,34,17:04:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt jumpshot pointsinthepaint;  missed",48-45,player_event,2,1024.0,two_point_shot,1024.0,3,NIU,1.2056262558606832,27.776744186046514,50.23255813953489,False
+6624355,2nd Half,35,17:01:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",48-45,player_event,2,1021.0,rebound,1021.0,3,NIU,1.2056262558606832,27.635116026105877,49.97643219724438,False
+6624355,2nd Half,36,16:52:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, foul personal",48-45,player_event,2,1012.0,foul_committed,1012.0,3,NIU,1.2056262558606832,27.213904899135446,49.21469740634005,False
+6624355,2nd Half,37,16:52:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., foulon",48-45,player_event,2,1012.0,foul_drawn,1012.0,3,NIU,1.2056262558606832,27.213904899135446,49.21469740634005,False
+6624355,2nd Half,38,16:43:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 2pt jumpshot   missed",48-45,player_event,2,1003.0,two_point_shot,1003.0,3,NIU,1.1741682974559686,27.51608804581246,48.46277738010022,False
+6624355,2nd Half,39,16:39:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, rebound defensive",48-45,player_event,2,999.0,rebound,999.0,3,NIU,1.1741682974559686,27.328104925053534,48.13169164882227,False
+6624355,2nd Half,40,16:30:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal shooting;3freethrow;",48-45,player_event,2,990.0,foul_committed,990.0,3,NIU,1.1741682974559686,26.90904255319149,47.3936170212766,False
+6624355,2nd Half,41,16:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 1of3   made",49-45,player_event,2,990.0,free_throw,990.0,4,NIU,1.1741682974559686,26.90904255319149,47.3936170212766,False
+6624355,2nd Half,42,16:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, foulon",48-45,player_event,2,990.0,foul_drawn,990.0,4,NIU,1.1741682974559686,26.90904255319149,47.3936170212766,False
+6624355,2nd Half,43,16:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 3of3   made",51-45,player_event,2,990.0,free_throw,990.0,5,NIU,1.1741682974559686,26.90904255319149,47.3936170212766,False
+6624355,2nd Half,44,16:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 2of3   made",50-45,player_event,2,990.0,free_throw,990.0,6,NIU,1.1741682974559686,26.90904255319149,47.3936170212766,False
+6624355,2nd Half,45,16:05:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, freethrow 2of3   made",51-47,player_event,2,965.0,free_throw,965.0,5,NIU,1.1855670103092781,26.091986062717776,46.4006968641115,False
+6624355,2nd Half,46,16:05:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal shooting;3freethrow;",51-45,player_event,2,965.0,foul_committed,965.0,5,NIU,1.1855670103092781,26.091986062717776,46.4006968641115,False
+6624355,2nd Half,47,16:05:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, freethrow 1of3   made",51-46,player_event,2,965.0,free_throw,965.0,4,NIU,1.1966900063653723,26.41141114982579,47.40940766550523,False
+6624355,2nd Half,48,16:05:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foulon",51-45,player_event,2,965.0,foul_drawn,965.0,4,NIU,1.1966900063653723,26.41141114982579,47.40940766550523,False
+6624355,2nd Half,49,16:05:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, freethrow 3of3   made",51-48,player_event,2,965.0,free_throw,965.0,3,NIU,1.2075471698113205,26.730836236933804,48.41811846689895,False
+6624355,2nd Half,50,15:52:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, assist",54-48,player_event,2,952.0,assist,952.0,3,NIU,1.2075471698113205,26.13397790055249,47.33701657458563,False
+6624355,2nd Half,51,15:52:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 3pt jumpshot   made",54-48,player_event,2,952.0,three_point_shot,952.0,6,NIU,1.2075471698113205,26.13397790055249,47.33701657458563,False
+6624355,2nd Half,52,15:37:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, 2pt layup pointsinthepaint;  made",54-50,player_event,2,937.0,two_point_shot,937.0,4,NIU,1.2269938650306746,26.098940533151065,48.03485987696514,False
+6624355,2nd Half,53,15:21:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, 3pt jumpshot   missed",54-50,player_event,2,921.0,three_point_shot,921.0,4,NIU,1.2269938650306746,25.375760649087226,46.70385395537525,False
+6624355,2nd Half,54,15:16:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",54-50,player_event,2,916.0,rebound,916.0,4,NIU,1.2269938650306746,25.152964959568738,46.293800539083556,False
+6624355,2nd Half,55,15:01:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 3pt jumpshot   missed",54-50,player_event,2,901.0,three_point_shot,901.0,4,NIU,1.1976047904191616,25.094563042028025,45.080053368912615,False
+6624355,2nd Half,56,14:59:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, rebound offensive",54-50,player_event,2,899.0,rebound,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,57,14:59:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution out",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,58,14:59:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution out",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,59,14:59:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, substitution in",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,60,14:59:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, substitution in",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,61,14:59:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,62,14:59:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution in",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,63,14:59:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution out",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,64,14:59:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., substitution out",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,65,14:59:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, substitution in",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,66,14:59:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, substitution out",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,67,14:59:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, substitution in",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,68,14:59:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution out",54-50,player_event,2,899.0,substitution,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,69,14:59:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal",54-50,player_event,2,899.0,foul_committed,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,70,14:59:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",54-50,player_event,2,899.0,foul_drawn,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,71,14:59:00,Grambling,NIU,,,timeout commercial,,game_marker,2,899.0,game_marker,899.0,4,NIU,1.2269938650306746,24.406562291805468,44.920053297801466,False
+6624355,2nd Half,72,14:48:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, turnover lostball",54-50,player_event,2,888.0,turnover,888.0,4,NIU,1.1976047904191616,24.519841269841276,44.04761904761906,False
+6624355,2nd Half,73,14:48:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, steal",54-50,player_event,2,888.0,steal,888.0,4,NIU,1.1976047904191616,24.519841269841276,44.04761904761906,False
+6624355,2nd Half,74,14:43:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, assist",56-50,player_event,2,883.0,assist,883.0,4,NIU,1.1976047904191616,24.30141727092947,43.655240606460126,False
+6624355,2nd Half,75,14:43:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",56-50,player_event,2,883.0,two_point_shot,883.0,6,NIU,1.1976047904191616,24.30141727092947,43.655240606460126,False
+6624355,2nd Half,76,14:13:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, substitution out",56-50,player_event,2,853.0,substitution,853.0,6,NIU,1.1976047904191616,23.02052359405301,41.35423400129283,False
+6624355,2nd Half,77,14:13:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution in",56-50,player_event,2,853.0,substitution,853.0,6,NIU,1.1976047904191616,23.02052359405301,41.35423400129283,False
+6624355,2nd Half,78,14:13:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foul personal oneandone;",56-50,player_event,2,853.0,foul_committed,853.0,6,NIU,1.1976047904191616,23.02052359405301,41.35423400129283,False
+6624355,2nd Half,79,14:13:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",56-50,player_event,2,853.0,foul_drawn,853.0,6,NIU,1.1976047904191616,23.02052359405301,41.35423400129283,False
+6624355,2nd Half,80,14:12:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 1of1   missed",56-50,player_event,2,852.0,free_throw,852.0,6,NIU,1.1841326228537594,23.24011627906977,41.279069767441854,False
+6624355,2nd Half,81,14:08:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",56-50,player_event,2,848.0,rebound,848.0,6,NIU,1.1841326228537594,23.071391752577327,40.97938144329897,False
+6624355,2nd Half,82,13:56:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, turnover badpass",56-50,player_event,2,836.0,turnover,836.0,6,NIU,1.1841326228537594,22.570396419437344,40.089514066496164,False
+6624355,2nd Half,83,13:28:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, 3pt turnaroundjumpshot fromturnover;  missed",56-50,player_event,2,808.0,three_point_shot,808.0,6,NIU,1.1567379988432618,21.93831658291458,38.06532663316583,False
+6624355,2nd Half,84,13:25:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, rebound defensive",56-50,player_event,2,805.0,rebound,805.0,6,NIU,1.1567379988432618,21.815752351097185,37.85266457680251,False
+6624355,2nd Half,85,13:21:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, 2pt layup pointsinthepaint;fastbreak;  made",58-50,player_event,2,801.0,two_point_shot,801.0,8,NIU,1.1567379988432618,21.653048780487808,37.570356472795496,False
+6624355,2nd Half,86,12:59:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, 2pt layup pointsinthepaint;blocked;  missed",58-50,player_event,2,779.0,two_point_shot,779.0,8,NIU,1.130582249858677,21.253099938309692,36.04256631708822,False
+6624355,2nd Half,87,12:59:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, block",58-50,player_event,2,779.0,block,779.0,8,NIU,1.130582249858677,21.253099938309692,36.04256631708822,False
+6624355,2nd Half,88,12:56:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",58-50,player_event,2,776.0,rebound,776.0,8,NIU,1.130582249858677,21.13214285714286,35.83743842364532,False
+6624355,2nd Half,89,12:54:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, 2pt layup pointsinthepaint;fastbreak;  made",60-50,player_event,2,774.0,two_point_shot,774.0,10,NIU,1.130582249858677,21.05175276752768,35.701107011070114,False
+6624355,2nd Half,90,12:45:00,Grambling,NIU,NIU,Team,"Team, timeout short",60-50,player_event,2,765.0,timeout,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,91,12:45:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution in",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,92,12:45:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, substitution in",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,93,12:45:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, substitution in",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,94,12:45:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution in",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,95,12:45:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., substitution in",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,96,12:45:00,Grambling,NIU,,,timeout commercial,,game_marker,2,765.0,game_marker,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,97,12:45:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,98,12:45:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution out",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,99,12:45:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, substitution out",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,100,12:45:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, substitution out",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,101,12:45:00,Grambling,NIU,NIU,Jack Daugherty,"Jack Daugherty, substitution out",60-50,player_event,2,765.0,substitution,765.0,10,NIU,1.130582249858677,20.692431192660553,35.091743119266056,False
+6624355,2nd Half,102,12:30:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 2pt jumpshot pointsinthepaint;  missed",60-50,player_event,2,750.0,two_point_shot,750.0,10,NIU,1.1055831951354338,20.556818181818187,34.09090909090909,False
+6624355,2nd Half,103,12:24:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",60-50,player_event,2,744.0,rebound,744.0,10,NIU,1.1055831951354338,20.318478260869572,33.695652173913054,False
+6624355,2nd Half,104,12:15:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution out",60-50,player_event,2,735.0,substitution,735.0,10,NIU,1.1055831951354338,19.964189189189195,33.10810810810811,False
+6624355,2nd Half,105,12:15:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution in",60-50,player_event,2,735.0,substitution,735.0,10,NIU,1.1055831951354338,19.964189189189195,33.10810810810811,False
+6624355,2nd Half,106,12:10:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, 2pt layup pointsinthepaint;  made",62-50,player_event,2,730.0,two_point_shot,730.0,12,NIU,1.1055831951354338,19.76901197604791,32.78443113772455,False
+6624355,2nd Half,107,12:10:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, assist",62-50,player_event,2,730.0,assist,730.0,12,NIU,1.1055831951354338,19.76901197604791,32.78443113772455,False
+6624355,2nd Half,108,11:47:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 1of2   made",62-51,player_event,2,707.0,free_throw,707.0,11,NIU,1.1159737417943105,19.08440637920851,31.946544595392794,False
+6624355,2nd Half,109,11:47:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution in",62-50,player_event,2,707.0,substitution,707.0,11,NIU,1.1159737417943105,19.08440637920851,31.946544595392794,False
+6624355,2nd Half,110,11:47:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution out",62-50,player_event,2,707.0,substitution,707.0,11,NIU,1.1159737417943105,19.08440637920851,31.946544595392794,False
+6624355,2nd Half,111,11:47:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 2of2   made",62-52,player_event,2,707.0,free_throw,707.0,10,NIU,1.1261505143475905,19.28276727702304,32.57294743059658,False
+6624355,2nd Half,112,11:47:00,Grambling,NIU,,,timeout commercial,,game_marker,2,707.0,game_marker,707.0,10,NIU,1.1261505143475905,19.28276727702304,32.57294743059658,False
+6624355,2nd Half,113,11:47:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, foul personal oneandone;",62-50,player_event,2,707.0,foul_committed,707.0,10,NIU,1.1261505143475905,19.28276727702304,32.57294743059658,False
+6624355,2nd Half,114,11:47:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, foulon",62-50,player_event,2,707.0,foul_drawn,707.0,10,NIU,1.1261505143475905,19.28276727702304,32.57294743059658,False
+6624355,2nd Half,115,11:43:00,Grambling,NIU,Grambling,Team,"Team, timeout short",62-52,player_event,2,703.0,timeout,703.0,10,NIU,1.1261505143475905,19.12847672362994,32.31231585150266,False
+6624355,2nd Half,116,11:25:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution in",62-52,player_event,2,685.0,substitution,685.0,10,NIU,1.1261505143475905,18.443075801749277,31.154518950437325,False
+6624355,2nd Half,117,11:25:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, substitution out",62-52,player_event,2,685.0,substitution,685.0,10,NIU,1.1261505143475905,18.443075801749277,31.154518950437325,False
+6624355,2nd Half,118,11:23:00,Grambling,NIU,Grambling,Team,"Team, rebound offensivedeadball",62-52,player_event,2,683.0,rebound,683.0,10,NIU,1.1261505143475905,18.367807221898666,31.027373325567858,False
+6624355,2nd Half,119,11:23:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foul personal shooting;2freethrow;",62-52,player_event,2,683.0,foul_committed,683.0,10,NIU,1.1261505143475905,18.367807221898666,31.027373325567858,False
+6624355,2nd Half,120,11:23:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foulon",62-52,player_event,2,683.0,foul_drawn,683.0,10,NIU,1.1261505143475905,18.367807221898666,31.027373325567858,False
+6624355,2nd Half,121,11:23:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of2   missed",62-52,player_event,2,683.0,free_throw,683.0,10,NIU,1.1261505143475905,18.367807221898666,31.027373325567858,False
+6624355,2nd Half,122,11:23:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 2of2   made",63-52,player_event,2,683.0,free_throw,683.0,11,NIU,1.1261505143475905,18.367807221898666,31.027373325567858,False
+6624355,2nd Half,123,11:09:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 3pt jumpshot   missed",63-52,player_event,2,669.0,three_point_shot,669.0,11,NIU,1.1022787493375725,18.23227902946274,30.145580589254763,False
+6624355,2nd Half,124,11:05:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, rebound offensive",63-52,player_event,2,665.0,rebound,665.0,11,NIU,1.1261505143475905,17.69819884726225,29.896253602305478,False
+6624355,2nd Half,125,11:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, freethrow 1of2 2ndchance;  missed",63-52,player_event,2,664.0,free_throw,664.0,11,NIU,1.1146838156484455,17.843087557603692,29.83410138248848,False
+6624355,2nd Half,126,11:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, freethrow 2of2 2ndchance;  made",63-53,player_event,2,664.0,free_throw,664.0,10,NIU,1.1246684350132623,18.024769585253463,30.407834101382488,False
+6624355,2nd Half,127,11:04:00,Grambling,NIU,NIU,Team,"Team, rebound offensivedeadball",63-52,player_event,2,664.0,rebound,664.0,10,NIU,1.1246684350132623,18.024769585253463,30.407834101382488,False
+6624355,2nd Half,128,11:04:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, foul personal shooting;2freethrow;",63-52,player_event,2,664.0,foul_committed,664.0,10,NIU,1.1246684350132623,18.024769585253463,30.407834101382488,False
+6624355,2nd Half,129,11:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foulon",63-52,player_event,2,664.0,foul_drawn,664.0,10,NIU,1.1246684350132623,18.024769585253463,30.407834101382488,False
+6624355,2nd Half,130,11:00:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, turnover outofbounds",63-53,player_event,2,660.0,turnover,660.0,10,NIU,1.1246684350132623,17.875000000000007,30.155172413793107,False
+6624355,2nd Half,131,10:53:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 3pt jumpshot fromturnover;  missed",63-53,player_event,2,653.0,three_point_shot,653.0,10,NIU,1.101298701298701,17.988337149398976,29.715798511734405,False
+6624355,2nd Half,132,10:49:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, rebound offensive",63-53,player_event,2,649.0,rebound,649.0,10,NIU,1.1246684350132623,17.466661907481445,29.466304968589377,False
+6624355,2nd Half,133,10:32:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 3pt jumpshot 2ndchance;fromturnover;  missed",63-53,player_event,2,632.0,three_point_shot,632.0,10,NIU,1.101298701298701,17.203054298642538,28.418552036199095,False
+6624355,2nd Half,134,10:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, rebound defensive",63-53,player_event,2,630.0,rebound,630.0,10,NIU,1.101298701298701,17.1292372881356,28.29661016949153,False
+6624355,2nd Half,135,10:23:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, 2pt layup pointsinthepaint;  made",65-53,player_event,2,623.0,two_point_shot,623.0,12,NIU,1.101298701298701,16.87218626899269,27.87197523916714,False
+6624355,2nd Half,136,10:06:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",65-53,player_event,2,606.0,substitution,606.0,12,NIU,1.101298701298701,16.256270903010037,26.854515050167226,False
+6624355,2nd Half,137,10:06:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution out",65-53,player_event,2,606.0,substitution,606.0,12,NIU,1.101298701298701,16.256270903010037,26.854515050167226,False
+6624355,2nd Half,138,10:06:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution in",65-53,player_event,2,606.0,substitution,606.0,12,NIU,1.101298701298701,16.256270903010037,26.854515050167226,False
+6624355,2nd Half,139,10:06:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution in",65-53,player_event,2,606.0,substitution,606.0,12,NIU,1.101298701298701,16.256270903010037,26.854515050167226,False
+6624355,2nd Half,140,10:06:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution out",65-53,player_event,2,606.0,substitution,606.0,12,NIU,1.101298701298701,16.256270903010037,26.854515050167226,False
+6624355,2nd Half,141,10:06:00,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, substitution out",65-53,player_event,2,606.0,substitution,606.0,12,NIU,1.101298701298701,16.256270903010037,26.854515050167226,False
+6624355,2nd Half,142,10:06:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 2pt layup pointsinthepaint;  made",65-55,player_event,2,606.0,two_point_shot,606.0,10,NIU,1.1195928753180657,16.594063545150505,27.86789297658862,False
+6624355,2nd Half,143,10:06:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution out",65-53,player_event,2,606.0,substitution,606.0,10,NIU,1.1195928753180657,16.594063545150505,27.86789297658862,False
+6624355,2nd Half,144,10:06:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, substitution in",65-53,player_event,2,606.0,substitution,606.0,10,NIU,1.1195928753180657,16.594063545150505,27.86789297658862,False
+6624355,2nd Half,145,09:23:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, 3pt jumpshot   missed",65-55,player_event,2,563.0,three_point_shot,563.0,10,NIU,1.1195928753180657,15.055729450190531,25.284431137724546,False
+6624355,2nd Half,146,09:19:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",65-55,player_event,2,559.0,rebound,559.0,10,NIU,1.1195928753180657,14.916281912004349,25.050244432373706,False
+6624355,2nd Half,147,09:13:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 2pt layup pointsinthepaint;  missed",65-55,player_event,2,553.0,two_point_shot,553.0,10,NIU,1.0972568578553612,15.007647536545754,24.70086626962642,False
+6624355,2nd Half,148,09:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",65-55,player_event,2,551.0,rebound,551.0,10,NIU,1.0972568578553612,14.937195781503519,24.58491076257436,False
+6624355,2nd Half,149,09:00:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, steal",65-55,player_event,2,540.0,steal,540.0,10,NIU,1.0972568578553612,14.552419354838714,23.951612903225804,False
+6624355,2nd Half,150,09:00:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, turnover badpass",65-55,player_event,2,540.0,turnover,540.0,10,NIU,1.0972568578553612,14.552419354838714,23.951612903225804,False
+6624355,2nd Half,151,08:54:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",65-57,player_event,2,534.0,two_point_shot,534.0,8,NIU,1.1149144254278724,14.630627009646306,24.467845659163984,False
+6624355,2nd Half,152,08:36:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, 2pt stepbackjumpshot   missed",65-57,player_event,2,516.0,two_point_shot,516.0,8,NIU,1.1149144254278724,14.002388535031852,23.4171974522293,False
+6624355,2nd Half,153,08:31:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, rebound defensive",65-57,player_event,2,511.0,rebound,511.0,8,NIU,1.1149144254278724,13.830002646903127,23.128904182106933,False
+6624355,2nd Half,154,08:29:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, assist",65-60,player_event,2,509.0,assist,509.0,8,NIU,1.1149144254278724,13.761303543098894,23.014013749338975,False
+6624355,2nd Half,155,08:29:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, 3pt jumpshot fastbreak;  made",65-60,player_event,2,509.0,three_point_shot,509.0,5,NIU,1.1510791366906472,14.03047329455315,24.22527763088313,False
+6624355,2nd Half,156,08:24:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution out",65-60,player_event,2,504.0,substitution,504.0,5,NIU,1.1510791366906472,13.856012658227852,23.924050632911392,False
+6624355,2nd Half,157,08:24:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution in",65-60,player_event,2,504.0,substitution,504.0,5,NIU,1.1510791366906472,13.856012658227852,23.924050632911392,False
+6624355,2nd Half,158,07:56:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, 2pt layup pointsinthepaint;  made",67-60,player_event,2,476.0,two_point_shot,476.0,7,NIU,1.1510791366906472,12.895790020790024,22.266112266112266,False
+6624355,2nd Half,159,07:44:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, 2pt layup pointsinthepaint;  made",67-62,player_event,2,464.0,two_point_shot,464.0,5,NIU,1.1670588235294115,12.73243801652893,22.289256198347108,False
+6624355,2nd Half,160,07:31:00,Grambling,NIU,Grambling,Team,"Team, jumpball heldball",67-62,player_event,2,451.0,jump_ball,451.0,5,NIU,1.1670588235294115,12.293163160595181,21.52026680348897,False
+6624355,2nd Half,161,07:31:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, substitution out",67-62,player_event,2,451.0,substitution,451.0,5,NIU,1.1670588235294115,12.293163160595181,21.52026680348897,False
+6624355,2nd Half,162,07:31:00,Grambling,NIU,,,timeout commercial,,game_marker,2,451.0,game_marker,451.0,5,NIU,1.1670588235294115,12.293163160595181,21.52026680348897,False
+6624355,2nd Half,163,07:31:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution out",67-62,player_event,2,451.0,substitution,451.0,5,NIU,1.1670588235294115,12.293163160595181,21.52026680348897,False
+6624355,2nd Half,164,07:31:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foulon",67-62,player_event,2,451.0,foul_drawn,451.0,5,NIU,1.1670588235294115,12.293163160595181,21.52026680348897,False
+6624355,2nd Half,165,07:31:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution in",67-62,player_event,2,451.0,substitution,451.0,5,NIU,1.1670588235294115,12.293163160595181,21.52026680348897,False
+6624355,2nd Half,166,07:31:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution in",67-62,player_event,2,451.0,substitution,451.0,5,NIU,1.1670588235294115,12.293163160595181,21.52026680348897,False
+6624355,2nd Half,167,07:31:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., foul personal",67-62,player_event,2,451.0,foul_committed,451.0,5,NIU,1.1670588235294115,12.293163160595181,21.52026680348897,False
+6624355,2nd Half,168,07:23:00,Grambling,NIU,NIU,Team,"Team, jumpball heldball",67-62,player_event,2,443.0,jump_ball,443.0,5,NIU,1.1670588235294115,12.025740929994894,21.052120592743996,False
+6624355,2nd Half,169,07:23:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, turnover lostball",67-62,player_event,2,443.0,turnover,443.0,5,NIU,1.1670588235294115,12.025740929994894,21.052120592743996,False
+6624355,2nd Half,170,07:23:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, steal",67-62,player_event,2,443.0,steal,443.0,5,NIU,1.1670588235294115,12.025740929994894,21.052120592743996,False
+6624355,2nd Half,171,07:06:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, assist",67-65,player_event,2,426.0,assist,426.0,5,NIU,1.1670588235294115,11.464665653495445,20.069908814589667,False
+6624355,2nd Half,172,07:06:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 3pt jumpshot fromturnover;  made",67-65,player_event,2,426.0,three_point_shot,426.0,2,NIU,1.200923787528868,11.680471124620064,21.041033434650455,False
+6624355,2nd Half,173,06:49:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, assist",70-65,player_event,2,409.0,assist,409.0,2,NIU,1.200923787528868,11.118596182822706,20.02887995981919,False
+6624355,2nd Half,174,06:49:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, 3pt jumpshot   made",70-65,player_event,2,409.0,three_point_shot,409.0,5,NIU,1.200923787528868,11.118596182822706,20.02887995981919,False
+6624355,2nd Half,175,06:21:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foulon",70-65,player_event,2,381.0,foul_drawn,381.0,5,NIU,1.200923787528868,10.21378157503715,18.398959881129272,False
+6624355,2nd Half,176,06:21:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution out",70-65,player_event,2,381.0,substitution,381.0,5,NIU,1.200923787528868,10.21378157503715,18.398959881129272,False
+6624355,2nd Half,177,06:21:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, foul offensive",70-65,player_event,2,381.0,foul_committed,381.0,5,NIU,1.200923787528868,10.21378157503715,18.398959881129272,False
+6624355,2nd Half,178,06:21:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution in",70-65,player_event,2,381.0,substitution,381.0,5,NIU,1.200923787528868,10.21378157503715,18.398959881129272,False
+6624355,2nd Half,179,06:21:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution out",70-65,player_event,2,381.0,substitution,381.0,5,NIU,1.200923787528868,10.21378157503715,18.398959881129272,False
+6624355,2nd Half,180,06:21:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, substitution in",70-65,player_event,2,381.0,substitution,381.0,5,NIU,1.200923787528868,10.21378157503715,18.398959881129272,False
+6624355,2nd Half,181,06:21:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, turnover offensive",70-65,player_event,2,381.0,turnover,381.0,5,NIU,1.1791383219954645,10.402488855869244,18.39895988112927,False
+6624355,2nd Half,182,06:14:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, 2pt layup fromturnover;pointsinthepaint;  made",72-65,player_event,2,374.0,two_point_shot,374.0,7,NIU,1.1791383219954645,10.176085883514316,17.99851924975321,False
+6624355,2nd Half,183,06:14:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, assist",72-65,player_event,2,374.0,assist,374.0,7,NIU,1.1791383219954645,10.176085883514316,17.99851924975321,False
+6624355,2nd Half,184,06:04:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 2of2   made",72-67,player_event,2,364.0,free_throw,364.0,6,NIU,1.18705035971223,9.940275049115916,17.69941060903733,False
+6624355,2nd Half,185,06:04:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 1of2   made",72-66,player_event,2,364.0,free_throw,364.0,5,NIU,1.1948283548818543,10.025196463654227,17.967583497053045,False
+6624355,2nd Half,186,06:04:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, foulon",72-65,player_event,2,364.0,foul_drawn,364.0,5,NIU,1.1948283548818543,10.025196463654227,17.967583497053045,False
+6624355,2nd Half,187,06:04:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, foul personal 2freethrow;",72-65,player_event,2,364.0,foul_committed,364.0,5,NIU,1.1948283548818543,10.025196463654227,17.967583497053045,False
+6624355,2nd Half,188,05:32:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 3pt jumpshot   missed",72-67,player_event,2,332.0,three_point_shot,332.0,5,NIU,1.1948283548818543,9.00236943907157,16.13442940038685,False
+6624355,2nd Half,189,05:29:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, rebound defensive",72-67,player_event,2,329.0,rebound,329.0,5,NIU,1.1948283548818543,8.908099951714151,15.965475615644618,False
+6624355,2nd Half,190,05:23:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, 3pt jumpshot   made",72-70,player_event,2,323.0,three_point_shot,323.0,2,NIU,1.2264564169951815,8.875890707751568,16.328839672604722,False
+6624355,2nd Half,191,05:02:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, 2pt layup pointsinthepaint;  made",74-70,player_event,2,302.0,two_point_shot,302.0,4,NIU,1.2264564169951815,8.215753098188754,15.114394661582462,False
+6624355,2nd Half,192,05:02:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, assist",74-70,player_event,2,302.0,assist,302.0,4,NIU,1.2264564169951815,8.215753098188754,15.114394661582462,False
+6624355,2nd Half,193,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 2pt layup pointsinthepaint;  missed",74-70,player_event,2,278.0,two_point_shot,278.0,4,NIU,1.2053379250968572,7.608317624882188,13.755890669180019,False
+6624355,2nd Half,194,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., freethrow 2of2 2ndchance;  made",74-72,player_event,2,278.0,free_throw,278.0,3,NIU,1.21263877028181,7.670546654099908,13.952403393025447,False
+6624355,2nd Half,195,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., freethrow 1of2 2ndchance;  made",74-71,player_event,2,278.0,free_throw,278.0,2,NIU,1.2198221092757302,7.732775683317627,14.148916116870874,False
+6624355,2nd Half,196,04:38:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, foul personal 2freethrow;",74-70,player_event,2,278.0,foul_committed,278.0,2,NIU,1.2198221092757302,7.732775683317627,14.148916116870874,False
+6624355,2nd Half,197,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., foulon",74-70,player_event,2,278.0,foul_drawn,278.0,2,NIU,1.2198221092757302,7.732775683317627,14.148916116870874,False
+6624355,2nd Half,198,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., rebound offensive",74-70,player_event,2,278.0,rebound,278.0,2,NIU,1.2408444635932783,7.601767200754009,14.148916116870875,False
+6624355,2nd Half,199,04:14:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, assist",76-72,player_event,2,254.0,assist,254.0,2,NIU,1.2408444635932783,6.867823858341103,12.782851817334576,False
+6624355,2nd Half,200,04:14:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, 2pt layup pointsinthepaint;  made",76-72,player_event,2,254.0,two_point_shot,254.0,4,NIU,1.2408444635932783,6.867823858341103,12.782851817334576,False
+6624355,2nd Half,201,03:56:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 2pt dunk pointsinthepaint;  made",76-74,player_event,2,236.0,two_point_shot,236.0,2,NIU,1.2537060567556115,6.437107208872461,12.10536044362292,False
+6624355,2nd Half,202,03:56:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, assist",76-74,player_event,2,236.0,assist,236.0,2,NIU,1.2537060567556115,6.437107208872461,12.10536044362292,False
+6624355,2nd Half,203,03:38:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt layup pointsinthepaint;  made",78-74,player_event,2,218.0,two_point_shot,218.0,4,NIU,1.2537060567556115,5.897089825847848,11.089825847846013,False
+6624355,2nd Half,204,03:13:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 3pt jumpshot   made",78-77,player_event,2,193.0,three_point_shot,193.0,1,NIU,1.2827988338192415,5.249127775260536,10.100362483008608,False
+6624355,2nd Half,205,02:54:00,Grambling,NIU,,,timeout commercial,,game_marker,2,174.0,game_marker,174.0,1,NIU,1.2827988338192415,4.691981132075473,9.028301886792452,False
+6624355,2nd Half,206,02:54:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",78-77,player_event,2,174.0,foul_drawn,174.0,1,NIU,1.2827988338192415,4.691981132075473,9.028301886792452,False
+6624355,2nd Half,207,02:54:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, foul personal shooting;2freethrow;",78-77,player_event,2,174.0,foul_committed,174.0,1,NIU,1.2827988338192415,4.691981132075473,9.028301886792452,False
+6624355,2nd Half,208,02:54:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 2of2   made",80-77,player_event,2,174.0,free_throw,174.0,2,NIU,1.2827988338192415,4.691981132075473,9.028301886792452,False
+6624355,2nd Half,209,02:54:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, substitution out",78-77,player_event,2,174.0,substitution,174.0,2,NIU,1.2827988338192415,4.691981132075473,9.028301886792452,False
+6624355,2nd Half,210,02:54:00,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, substitution in",78-77,player_event,2,174.0,substitution,174.0,2,NIU,1.2827988338192415,4.691981132075473,9.028301886792452,False
+6624355,2nd Half,211,02:54:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 1of2   made",79-77,player_event,2,174.0,free_throw,174.0,3,NIU,1.2827988338192415,4.691981132075473,9.028301886792452,False
+6624355,2nd Half,212,02:30:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, 2pt layup pointsinthepaint;  missed",80-77,player_event,2,150.0,two_point_shot,150.0,3,NIU,1.261777959852519,4.068333333333335,7.700000000000001,False
+6624355,2nd Half,213,02:28:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",80-77,player_event,2,148.0,rebound,148.0,3,NIU,1.261777959852519,4.0105239786856135,7.590586145648311,False
+6624355,2nd Half,214,02:12:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal shooting;1freethrow;",82-77,player_event,2,132.0,foul_committed,132.0,3,NIU,1.261777959852519,3.551719576719578,6.722222222222222,False
+6624355,2nd Half,215,02:12:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution in",82-77,player_event,2,132.0,substitution,132.0,3,NIU,1.261777959852519,3.551719576719578,6.722222222222222,False
+6624355,2nd Half,216,02:12:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 1of1   made",83-77,player_event,2,132.0,free_throw,132.0,4,NIU,1.261777959852519,3.551719576719578,6.722222222222222,False
+6624355,2nd Half,217,02:12:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",82-77,player_event,2,132.0,substitution,132.0,4,NIU,1.261777959852519,3.551719576719578,6.722222222222222,False
+6624355,2nd Half,218,02:12:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution in",82-77,player_event,2,132.0,substitution,132.0,4,NIU,1.261777959852519,3.551719576719578,6.722222222222222,False
+6624355,2nd Half,219,02:12:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",82-77,player_event,2,132.0,foul_drawn,132.0,4,NIU,1.261777959852519,3.551719576719578,6.722222222222222,False
+6624355,2nd Half,220,02:12:00,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution out",82-77,player_event,2,132.0,substitution,132.0,4,NIU,1.261777959852519,3.551719576719578,6.722222222222222,False
+6624355,2nd Half,221,02:12:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt jumpshot pointsinthepaint;  made",82-77,player_event,2,132.0,two_point_shot,132.0,6,NIU,1.261777959852519,3.551719576719578,6.722222222222222,False
+6624355,2nd Half,222,01:57:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, assist",83-79,player_event,2,117.0,assist,117.0,6,NIU,1.261777959852519,3.1274310118265447,5.919185282522995,True
+6624355,2nd Half,223,01:57:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, 2pt layup pointsinthepaint;  made",83-79,player_event,2,117.0,two_point_shot,117.0,4,NIU,1.273679967754937,3.1786793692509865,6.072930354796321,False
+6624355,2nd Half,224,01:41:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, 2pt dunk pointsinthepaint;  made",85-79,player_event,2,101.0,two_point_shot,101.0,6,NIU,1.273679967754937,2.7248912570682915,5.205959112657677,True
+6624355,2nd Half,225,01:31:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, assist",85-82,player_event,2,91.0,assist,91.0,6,NIU,1.273679967754937,2.4444673018622787,4.670203551320918,True
+6624355,2nd Half,226,01:31:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., 3pt jumpshot   made",85-82,player_event,2,91.0,three_point_shot,91.0,3,NIU,1.3010710035700115,2.4838783022953668,4.847553053269814,False
+6624355,2nd Half,227,01:30:00,Grambling,NIU,NIU,Team,"Team, timeout short",85-82,player_event,2,90.0,timeout,90.0,3,NIU,1.3010710035700115,2.4555194805194813,4.792207792207792,False
+6624355,2nd Half,228,01:21:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, turnover badpass",85-82,player_event,2,81.0,turnover,81.0,3,NIU,1.3010710035700115,2.2013906856403627,4.2962483829236735,False
+6624355,2nd Half,229,01:21:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, steal",85-82,player_event,2,81.0,steal,81.0,3,NIU,1.3010710035700115,2.2013906856403627,4.2962483829236735,False
+6624355,2nd Half,230,01:12:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, 3pt jumpshot fromturnover;  missed",85-82,player_event,2,72.0,three_point_shot,72.0,3,NIU,1.2807497071456457,1.9801546391752582,3.8041237113402055,False
+6624355,2nd Half,231,01:10:00,Grambling,NIU,Grambling,Team,"Team, rebound defensive team;",85-82,player_event,2,70.0,rebound,70.0,3,NIU,1.2807497071456457,1.923497854077254,3.695278969957082,False
+6624355,2nd Half,232,00:40:10,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foul personal shooting;1freethrow;",87-82,player_event,2,40.1,foul_committed,40.1,3,NIU,1.2807497071456457,1.0879285139200818,2.0900461883978134,False
+6624355,2nd Half,233,00:40:10,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, 2pt layup pointsinthepaint;  made",87-82,player_event,2,40.1,two_point_shot,40.1,5,NIU,1.2807497071456457,1.0879285139200818,2.0900461883978134,False
+6624355,2nd Half,234,00:40:10,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, assist",87-82,player_event,2,40.1,assist,40.1,5,NIU,1.2807497071456457,1.0879285139200818,2.0900461883978134,False
+6624355,2nd Half,235,00:40:10,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, foulon",87-82,player_event,2,40.1,foul_drawn,40.1,5,NIU,1.2807497071456457,1.0879285139200818,2.0900461883978134,False
+6624355,2nd Half,236,00:40:10,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",87-82,player_event,2,40.1,substitution,40.1,5,NIU,1.2807497071456457,1.0879285139200818,2.0900461883978134,False
+6624355,2nd Half,237,00:40:10,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution out",87-82,player_event,2,40.1,substitution,40.1,5,NIU,1.2807497071456457,1.0879285139200818,2.0900461883978134,False
+6624355,2nd Half,238,00:40:10,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution out",87-82,player_event,2,40.1,substitution,40.1,5,NIU,1.2807497071456457,1.0879285139200818,2.0900461883978134,False
+6624355,2nd Half,239,00:40:10,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution in",87-82,player_event,2,40.1,substitution,40.1,5,NIU,1.2807497071456457,1.0879285139200818,2.0900461883978134,False
+6624355,2nd Half,240,00:38:60,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 1of1   missed",87-82,player_event,2,38.6,free_throw,38.6,5,NIU,1.2807497071456457,1.0465677140679261,2.0105869399508767,False
+6624355,2nd Half,241,00:37:80,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",87-82,player_event,2,37.8,rebound,37.8,5,NIU,1.2807497071456457,1.0245300990601984,1.968249936499873,False
+6624355,2nd Half,242,00:33:90,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, foul personal shooting;1freethrow;",87-84,player_event,2,33.9,foul_committed,33.9,5,NIU,1.2807497071456457,0.9173101305946497,1.7622670216812475,False
+6624355,2nd Half,243,00:33:90,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, 2pt layup pointsinthepaint;fastbreak;  made",87-84,player_event,2,33.9,two_point_shot,33.9,3,NIU,1.2918108419838519,0.9316375047546599,1.805249144161278,False
+6624355,2nd Half,244,00:33:90,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, freethrow 1of1   made",87-85,player_event,2,33.9,free_throw,33.9,2,NIU,1.2977099236641219,0.9384430074806646,1.8267402054012931,False
+6624355,2nd Half,245,00:33:90,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution in",87-85,player_event,2,33.9,substitution,33.9,2,NIU,1.2977099236641219,0.9384430074806646,1.8267402054012931,False
+6624355,2nd Half,246,00:33:90,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution out",87-84,player_event,2,33.9,substitution,33.9,2,NIU,1.2977099236641219,0.9384430074806646,1.8267402054012931,False
+6624355,2nd Half,247,00:33:90,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution in",87-84,player_event,2,33.9,substitution,33.9,2,NIU,1.2977099236641219,0.9384430074806646,1.8267402054012931,False
+6624355,2nd Half,248,00:33:90,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, foulon",87-84,player_event,2,33.9,foul_drawn,33.9,2,NIU,1.2977099236641219,0.9384430074806646,1.8267402054012931,False
+6624355,2nd Half,249,00:33:90,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",87-85,player_event,2,33.9,substitution,33.9,2,NIU,1.2977099236641219,0.9384430074806646,1.8267402054012931,False
+6624355,2nd Half,250,00:32:90,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution out",87-85,player_event,2,32.9,substitution,32.9,2,NIU,1.2977099236641219,0.9103755650373877,1.7721051075155252,False
+6624355,2nd Half,251,00:32:90,Grambling,NIU,Grambling,Team,"Team, timeout short",87-85,player_event,2,32.9,timeout,32.9,2,NIU,1.2977099236641219,0.9103755650373877,1.7721051075155252,False
+6624355,2nd Half,252,00:32:90,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, substitution in",87-85,player_event,2,32.9,substitution,32.9,2,NIU,1.2977099236641219,0.9103755650373877,1.7721051075155252,False
+6624355,2nd Half,253,00:30:50,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution out",87-85,player_event,2,30.5,substitution,30.5,2,NIU,1.2977099236641219,0.8431103608356195,1.641169023000633,False
+6624355,2nd Half,254,00:30:50,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",87-85,player_event,2,30.5,foul_drawn,30.5,2,NIU,1.2977099236641219,0.8431103608356195,1.641169023000633,False
+6624355,2nd Half,255,00:30:50,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",87-85,player_event,2,30.5,substitution,30.5,2,NIU,1.2977099236641219,0.8431103608356195,1.641169023000633,False
+6624355,2nd Half,256,00:30:50,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal oneandone;",87-85,player_event,2,30.5,foul_committed,30.5,2,NIU,1.2977099236641219,0.8431103608356195,1.641169023000633,False
+6624355,2nd Half,257,00:29:70,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 1of1   missed",87-85,player_event,2,29.7,free_throw,29.7,2,NIU,1.2977099236641219,0.8207188963422353,1.5975825844829767,False
+6624355,2nd Half,258,00:28:10,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, rebound defensive",87-85,player_event,2,28.1,rebound,28.1,2,NIU,1.2977099236641219,0.7759812808297147,1.510497913065475,False
+6624355,2nd Half,259,00:09:30,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution out",87-85,player_event,2,9.3,substitution,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,260,00:09:30,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, foulon",87-85,player_event,2,9.3,foul_drawn,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,261,00:09:30,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, foul personal 2freethrow;",87-85,player_event,2,9.3,foul_committed,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,262,00:09:30,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",87-85,player_event,2,9.3,substitution,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,263,00:09:30,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution in",87-85,player_event,2,9.3,substitution,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,264,00:09:30,Grambling,NIU,Grambling,Team,"Team, timeout full",87-85,player_event,2,9.3,timeout,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,265,00:09:30,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, substitution in",87-85,player_event,2,9.3,substitution,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,266,00:09:30,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",87-85,player_event,2,9.3,substitution,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,267,00:09:30,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution out",87-85,player_event,2,9.3,substitution,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,268,00:09:30,Grambling,NIU,Grambling,Team,"Team, rebound defensivedeadball",87-85,player_event,2,9.3,rebound,9.3,2,NIU,1.2977099236641219,0.254799849416489,0.4959844397038525,False
+6624355,2nd Half,269,00:09:30,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 2pt jumpshot pointsinthepaint;  missed",87-85,player_event,2,9.3,two_point_shot,9.3,2,NIU,1.2781954887218043,0.25868992345338193,0.4959844397038525,False
+6624355,2nd Half,270,00:09:30,Grambling,NIU,Grambling,Team,"Team, jumpball lodgedball",87-85,player_event,2,9.3,jump_ball,9.3,2,NIU,1.2781954887218043,0.25868992345338193,0.4959844397038525,False
+6624355,2nd Half,271,00:09:30,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 1of2   missed",87-85,player_event,2,9.3,free_throw,9.3,2,NIU,1.2781954887218043,0.25868992345338193,0.4959844397038525,False
+6624355,2nd Half,272,00:09:30,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 2of2   made",88-85,player_event,2,9.3,free_throw,9.3,3,NIU,1.2781954887218043,0.25868992345338193,0.4959844397038525,False
+6624355,2nd Half,273,00:09:30,Grambling,NIU,Grambling,Team,"Team, rebound offensivedeadball",87-85,player_event,2,9.3,rebound,9.3,3,NIU,1.2781954887218043,0.25868992345338193,0.4959844397038525,False
+6624355,2nd Half,274,00:06:30,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution out",88-87,player_event,2,6.3,substitution,6.3,3,NIU,1.2781954887218043,0.1750219325730042,0.33556836696327863,False
+6624355,2nd Half,275,00:06:30,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, freethrow 1of2   made",88-86,player_event,2,6.3,free_throw,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,276,00:06:30,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, substitution in",88-85,player_event,2,6.3,substitution,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,277,00:06:30,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution out",88-85,player_event,2,6.3,substitution,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,278,00:06:30,Grambling,NIU,Grambling,Brandon Hardy,"Brandon Hardy, foul personal 2freethrow;",88-85,player_event,2,6.3,foul_committed,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,279,00:06:30,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, substitution in",88-87,player_event,2,6.3,substitution,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,280,00:06:30,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution out",88-87,player_event,2,6.3,substitution,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,281,00:06:30,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution in",88-87,player_event,2,6.3,substitution,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,282,00:06:30,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution out",88-87,player_event,2,6.3,substitution,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,283,00:06:30,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, foulon",88-85,player_event,2,6.3,foul_drawn,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,284,00:06:30,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, substitution in",88-87,player_event,2,6.3,substitution,6.3,2,NIU,1.284061216871967,0.17627208923423993,0.3395162301040231,False
+6624355,2nd Half,285,00:06:30,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, freethrow 2of2   made",88-87,player_event,2,6.3,free_throw,6.3,1,NIU,1.2898443291326909,0.17752224589547563,0.3434640932447675,False
+6624355,2nd Half,286,00:04:50,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, freethrow 2of2   made",89-87,player_event,2,4.5,free_throw,4.5,2,NIU,1.2898443291326909,0.12670632435817158,0.24514715090795244,False
+6624355,2nd Half,287,00:04:50,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, substitution out",88-87,player_event,2,4.5,substitution,4.5,2,NIU,1.2898443291326909,0.12670632435817158,0.24514715090795244,False
+6624355,2nd Half,288,00:04:50,Grambling,NIU,Grambling,Team,"Team, rebound offensivedeadball",88-87,player_event,2,4.5,rebound,4.5,2,NIU,1.2898443291326909,0.12670632435817158,0.24514715090795244,False
+6624355,2nd Half,289,00:04:50,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, freethrow 1of2   missed",88-87,player_event,2,4.5,free_throw,4.5,2,NIU,1.2898443291326909,0.12670632435817158,0.24514715090795244,False
+6624355,2nd Half,290,00:04:50,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, foul personal 2freethrow;",88-87,player_event,2,4.5,foul_committed,4.5,2,NIU,1.2898443291326909,0.12670632435817158,0.24514715090795244,False
+6624355,2nd Half,291,00:04:50,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, foulon",88-87,player_event,2,4.5,foul_drawn,4.5,2,NIU,1.2898443291326909,0.12670632435817158,0.24514715090795244,False
+6624355,2nd Half,292,00:04:50,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, substitution in",88-87,player_event,2,4.5,substitution,4.5,2,NIU,1.2898443291326909,0.12670632435817158,0.24514715090795244,False
+6624355,2nd Half,293,00:03:10,Grambling,NIU,NIU,Team,"Team, timeout full",89-87,player_event,2,3.1,timeout,3.1,2,NIU,1.2898443291326909,0.08723559597813843,0.16878050815636864,False
+6624355,2nd Half,294,00:03:10,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, substitution out",89-87,player_event,2,3.1,substitution,3.1,2,NIU,1.2898443291326909,0.08723559597813843,0.16878050815636864,False
+6624355,2nd Half,295,00:03:10,Grambling,NIU,NIU,Keller Hanson,"Keller Hanson, substitution in",89-87,player_event,2,3.1,substitution,3.1,2,NIU,1.2898443291326909,0.08723559597813843,0.16878050815636864,False
+6624355,2nd Half,296,00:03:10,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, substitution in",89-87,player_event,2,3.1,substitution,3.1,2,NIU,1.2898443291326909,0.08723559597813843,0.16878050815636864,False
+6624355,2nd Half,297,00:03:10,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, substitution out",89-87,player_event,2,3.1,substitution,3.1,2,NIU,1.2898443291326909,0.08723559597813843,0.16878050815636864,False
+6624355,2nd Half,298,00:00:10,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, rebound defensive",89-87,player_event,2,0.1,rebound,0.1,2,NIU,1.2898443291326909,0.0028105337722405103,0.005437726571940498,False
+6624355,2nd Half,299,00:00:10,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, 3pt jumpshot   missed",89-87,player_event,2,0.1,three_point_shot,0.1,2,NIU,1.2710007304601898,0.002852202175090629,0.005437726571940497,False
+6624355,2nd Half,300,00:00:00,Grambling,NIU,,,period end confirmed;,,game_marker,2,0.0,game_marker,0.0,2,NIU,1.2710007304601898,0.0,0.0,False
+6624355,2nd Half,301,00:00:00,Grambling,NIU,,,game end confirmed;,,game_marker,2,0.0,game_marker,0.0,2,NIU,1.2710007304601898,0.0,0.0,False

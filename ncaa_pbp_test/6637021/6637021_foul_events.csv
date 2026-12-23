@@ -1,0 +1,61 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6637021,1st Half,15,18:34:00,Massachusetts,Troy,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, foulon",2-2,player_event,1,1114.0,foul_drawn,
+6637021,1st Half,16,18:34:00,Massachusetts,Troy,Massachusetts,Abdullah Ahmed,"Abdullah Ahmed, foul personal",2-2,player_event,1,1114.0,foul_committed,personal
+6637021,1st Half,19,18:15:00,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, foulon",4-2,player_event,1,1095.0,foul_drawn,
+6637021,1st Half,22,18:15:00,Massachusetts,Troy,Troy,Kerrington Kiel,"Kerrington Kiel, foul personal shooting;1freethrow;",4-2,player_event,1,1095.0,foul_committed,shooting
+6637021,1st Half,26,18:02:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, foulon",4-2,player_event,1,1082.0,foul_drawn,
+6637021,1st Half,31,18:02:00,Massachusetts,Troy,Massachusetts,Abdullah Ahmed,"Abdullah Ahmed, foul personal shooting;2freethrow;",4-2,player_event,1,1082.0,foul_committed,shooting
+6637021,1st Half,34,17:38:00,Massachusetts,Troy,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, foulon",4-2,player_event,1,1058.0,foul_drawn,
+6637021,1st Half,35,17:38:00,Massachusetts,Troy,Massachusetts,Dimitri Clerc,"Dimitri Clerc, foul personal",4-2,player_event,1,1058.0,foul_committed,personal
+6637021,1st Half,53,16:04:00,Massachusetts,Troy,Troy,Robert Davis Jr.,"Robert Davis Jr., foulon",6-2,player_event,1,964.0,foul_drawn,
+6637021,1st Half,54,16:04:00,Massachusetts,Troy,Massachusetts,Jordan Clayton,"Jordan Clayton, foul personal",6-2,player_event,1,964.0,foul_committed,personal
+6637021,1st Half,68,14:39:00,Massachusetts,Troy,Troy,Caden Diggs,"Caden Diggs, foulon",6-7,player_event,1,879.0,foul_drawn,
+6637021,1st Half,69,14:39:00,Massachusetts,Troy,Massachusetts,Dimitri Clerc,"Dimitri Clerc, foul personal shooting;2freethrow;",6-7,player_event,1,879.0,foul_committed,shooting
+6637021,1st Half,78,14:02:00,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., foul personal",6-9,player_event,1,842.0,foul_committed,personal
+6637021,1st Half,79,14:02:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, foulon",6-9,player_event,1,842.0,foul_drawn,
+6637021,1st Half,86,13:15:00,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, foul personal",6-11,player_event,1,795.0,foul_committed,personal
+6637021,1st Half,87,13:15:00,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., foulon",6-11,player_event,1,795.0,foul_drawn,
+6637021,1st Half,134,09:20:00,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, foulon",13-18,player_event,1,560.0,foul_drawn,
+6637021,1st Half,135,09:20:00,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, foul personal shooting;1freethrow;",13-18,player_event,1,560.0,foul_committed,shooting
+6637021,1st Half,144,08:31:00,Massachusetts,Troy,Massachusetts,Noa Zemljić,"Noa Zemljić, foulon",15-20,player_event,1,511.0,foul_drawn,
+6637021,1st Half,148,08:31:00,Massachusetts,Troy,Troy,Robert Davis Jr.,"Robert Davis Jr., foul personal shooting;1freethrow;",15-20,player_event,1,511.0,foul_committed,shooting
+6637021,1st Half,200,03:56:00,Massachusetts,Troy,Troy,Sam Walters,"Sam Walters, foul personal shooting;1freethrow;",30-27,player_event,1,236.0,foul_committed,shooting
+6637021,1st Half,201,03:56:00,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, foulon",30-27,player_event,1,236.0,foul_drawn,
+6637021,1st Half,206,03:45:00,Massachusetts,Troy,Troy,Sam Walters,"Sam Walters, foul personal shooting;1freethrow;",32-27,player_event,1,225.0,foul_committed,shooting
+6637021,1st Half,209,03:45:00,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, foulon",32-27,player_event,1,225.0,foul_drawn,
+6637021,1st Half,223,01:53:00,Massachusetts,Troy,Troy,Caden Diggs,"Caden Diggs, foulon",36-27,player_event,1,113.0,foul_drawn,
+6637021,1st Half,225,01:53:00,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, foul personal shooting;2freethrow;",36-27,player_event,1,113.0,foul_committed,shooting
+6637021,1st Half,230,01:05:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, foul personal oneandone;",38-28,player_event,1,65.0,foul_committed,personal
+6637021,1st Half,231,01:05:00,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, foulon",38-28,player_event,1,65.0,foul_drawn,
+6637021,2nd Half,12,19:35:00,Massachusetts,Troy,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, foul personal shooting;1freethrow;",40-28,player_event,2,1175.0,foul_committed,shooting
+6637021,2nd Half,14,19:35:00,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, foulon",40-28,player_event,2,1175.0,foul_drawn,
+6637021,2nd Half,24,18:57:00,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, foul personal",43-28,player_event,2,1137.0,foul_committed,personal
+6637021,2nd Half,25,18:57:00,Massachusetts,Troy,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, foulon",43-28,player_event,2,1137.0,foul_drawn,
+6637021,2nd Half,72,14:43:00,Massachusetts,Troy,Massachusetts,Christian Martin,"Christian Martin, foul personal shooting;2freethrow;",53-31,player_event,2,883.0,foul_committed,shooting
+6637021,2nd Half,73,14:43:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, foulon",53-31,player_event,2,883.0,foul_drawn,
+6637021,2nd Half,88,13:09:00,Massachusetts,Troy,Massachusetts,Dimitri Clerc,"Dimitri Clerc, foulon",56-36,player_event,2,789.0,foul_drawn,
+6637021,2nd Half,93,13:09:00,Massachusetts,Troy,Troy,Sam Walters,"Sam Walters, foul personal",56-36,player_event,2,789.0,foul_committed,personal
+6637021,2nd Half,103,11:58:00,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, foul personal",56-38,player_event,2,718.0,foul_committed,personal
+6637021,2nd Half,109,11:58:00,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., foulon",56-38,player_event,2,718.0,foul_drawn,
+6637021,2nd Half,113,11:23:00,Massachusetts,Troy,Troy,Caden Diggs,"Caden Diggs, foulon",56-38,player_event,2,683.0,foul_drawn,
+6637021,2nd Half,114,11:23:00,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, foul personal",56-38,player_event,2,683.0,foul_committed,personal
+6637021,2nd Half,124,10:12:00,Massachusetts,Troy,Troy,Willie Piggott Jr,"Willie Piggott Jr, foul personal shooting;1freethrow;",60-42,player_event,2,612.0,foul_committed,shooting
+6637021,2nd Half,125,10:12:00,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, foulon",60-42,player_event,2,612.0,foul_drawn,
+6637021,2nd Half,133,09:09:00,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, foul personal shooting;2freethrow;",63-45,player_event,2,549.0,foul_committed,shooting
+6637021,2nd Half,135,09:09:00,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, foulon",63-45,player_event,2,549.0,foul_drawn,
+6637021,2nd Half,150,08:36:00,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, foul personal shooting;2freethrow;",63-46,player_event,2,516.0,foul_committed,shooting
+6637021,2nd Half,151,08:36:00,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., foulon",63-46,player_event,2,516.0,foul_drawn,
+6637021,2nd Half,177,06:59:00,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, foul personal shooting;2freethrow;",65-48,player_event,2,419.0,foul_committed,shooting
+6637021,2nd Half,178,06:59:00,Massachusetts,Troy,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, foulon",65-48,player_event,2,419.0,foul_drawn,
+6637021,2nd Half,185,06:07:00,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., foulon",65-52,player_event,2,367.0,foul_drawn,
+6637021,2nd Half,186,06:07:00,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, foul personal",65-52,player_event,2,367.0,foul_committed,personal
+6637021,2nd Half,225,01:52:00,Massachusetts,Troy,Troy,Willie Piggott Jr,"Willie Piggott Jr, foul technical classa;",67-57,player_event,2,112.0,foul_committed,technical
+6637021,2nd Half,229,01:52:00,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., foul technical classa;",67-57,player_event,2,112.0,foul_committed,technical
+6637021,2nd Half,240,01:01:00,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, foulon",67-57,player_event,2,61.0,foul_drawn,
+6637021,2nd Half,241,01:01:00,Massachusetts,Troy,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, foul personal oneandone;",67-57,player_event,2,61.0,foul_committed,personal
+6637021,2nd Half,247,00:49:90,Massachusetts,Troy,Massachusetts,Dimitri Clerc,"Dimitri Clerc, foul personal shooting;2freethrow;",67-57,player_event,2,49.9,foul_committed,shooting
+6637021,2nd Half,248,00:49:90,Massachusetts,Troy,Troy,Willie Piggott Jr,"Willie Piggott Jr, foulon",67-57,player_event,2,49.9,foul_drawn,
+6637021,2nd Half,254,00:27:60,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, foul personal oneandone;",67-58,player_event,2,27.6,foul_committed,personal
+6637021,2nd Half,256,00:27:60,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, foulon",67-58,player_event,2,27.6,foul_drawn,
+6637021,2nd Half,263,00:13:50,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, foulon",69-58,player_event,2,13.5,foul_drawn,
+6637021,2nd Half,264,00:13:50,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, foul personal 2freethrow;",69-58,player_event,2,13.5,foul_committed,personal

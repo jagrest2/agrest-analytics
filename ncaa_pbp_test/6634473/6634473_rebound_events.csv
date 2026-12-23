@@ -1,0 +1,77 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6634473,1st Half,10,18:55:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, rebound defensive",2-2,player_event,1,1135.0,rebound,defensive,player,False
+6634473,1st Half,14,18:16:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound defensive team;",5-2,player_event,1,1096.0,rebound,defensive,team,False
+6634473,1st Half,22,17:29:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensive team;",7-4,player_event,1,1049.0,rebound,offensive,team,False
+6634473,1st Half,25,17:21:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, rebound defensive",7-4,player_event,1,1041.0,rebound,defensive,player,False
+6634473,1st Half,33,16:48:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",7-6,player_event,1,1008.0,rebound,defensive,player,False
+6634473,1st Half,43,16:03:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, rebound defensive",9-6,player_event,1,963.0,rebound,defensive,player,False
+6634473,1st Half,57,15:25:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, rebound offensive",11-10,player_event,1,925.0,rebound,offensive,player,False
+6634473,1st Half,80,13:43:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound defensive",15-12,player_event,1,823.0,rebound,defensive,player,False
+6634473,1st Half,85,13:37:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",15-12,player_event,1,817.0,rebound,defensive,player,False
+6634473,1st Half,90,13:13:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, rebound defensive",15-12,player_event,1,793.0,rebound,defensive,player,False
+6634473,1st Half,97,12:46:00,Mississippi St.,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound offensive",15-12,player_event,1,766.0,rebound,offensive,player,False
+6634473,1st Half,113,11:59:00,Mississippi St.,UCF,UCF,Team,"Team, rebound offensivedeadball",17-14,player_event,1,719.0,rebound,offensive,team,True
+6634473,1st Half,118,11:39:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound offensive",17-15,player_event,1,699.0,rebound,offensive,player,False
+6634473,1st Half,125,11:14:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, rebound defensive",19-15,player_event,1,674.0,rebound,defensive,player,False
+6634473,1st Half,127,11:04:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, rebound defensive",19-15,player_event,1,664.0,rebound,defensive,player,False
+6634473,1st Half,146,10:36:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, rebound defensive",20-17,player_event,1,636.0,rebound,defensive,player,False
+6634473,1st Half,148,10:17:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, rebound defensive",20-17,player_event,1,617.0,rebound,defensive,player,False
+6634473,1st Half,151,09:53:00,Mississippi St.,UCF,UCF,Team,"Team, rebound offensive team;",20-17,player_event,1,593.0,rebound,offensive,team,False
+6634473,1st Half,161,09:45:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound defensive team;",20-17,player_event,1,585.0,rebound,defensive,team,False
+6634473,1st Half,164,09:12:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, rebound defensive",22-17,player_event,1,552.0,rebound,defensive,player,False
+6634473,1st Half,166,08:54:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, rebound defensive",22-17,player_event,1,534.0,rebound,defensive,player,False
+6634473,1st Half,173,08:24:00,Mississippi St.,UCF,UCF,Team,"Team, rebound defensive team;",22-19,player_event,1,504.0,rebound,defensive,team,False
+6634473,1st Half,193,06:36:00,Mississippi St.,UCF,Mississippi St.,Tajuan Simpkins,"Tajuan Simpkins, rebound defensive",24-23,player_event,1,396.0,rebound,defensive,player,False
+6634473,1st Half,196,06:27:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",24-23,player_event,1,387.0,rebound,defensive,player,False
+6634473,1st Half,204,06:07:00,Mississippi St.,UCF,UCF,Jahda Swann,"Jahda Swann, rebound defensive",24-25,player_event,1,367.0,rebound,defensive,player,False
+6634473,1st Half,206,05:37:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound offensive",24-25,player_event,1,337.0,rebound,offensive,player,False
+6634473,1st Half,210,05:20:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound offensive",24-27,player_event,1,320.0,rebound,offensive,player,False
+6634473,1st Half,213,05:08:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound defensive",26-27,player_event,1,308.0,rebound,defensive,player,False
+6634473,1st Half,230,03:52:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound defensive team;",28-30,player_event,1,232.0,rebound,defensive,team,False
+6634473,1st Half,233,03:22:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound offensive",28-30,player_event,1,202.0,rebound,offensive,player,False
+6634473,1st Half,238,03:20:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensivedeadball",28-30,player_event,1,200.0,rebound,offensive,team,True
+6634473,1st Half,255,01:51:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, rebound defensive",33-35,player_event,1,111.0,rebound,defensive,player,False
+6634473,1st Half,260,01:39:00,Mississippi St.,UCF,UCF,Team,"Team, rebound offensivedeadball",35-35,player_event,1,99.0,rebound,offensive,team,True
+6634473,1st Half,275,00:32:20,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, rebound defensive",37-42,player_event,1,32.2,rebound,defensive,player,False
+6634473,1st Half,277,00:24:20,Mississippi St.,UCF,UCF,Mister Dean,"Mister Dean, rebound offensive",37-42,player_event,1,24.2,rebound,offensive,player,False
+6634473,1st Half,281,00:18:70,Mississippi St.,UCF,Mississippi St.,ND Okafor,"ND Okafor, rebound defensive",37-42,player_event,1,18.7,rebound,defensive,player,False
+6634473,1st Half,283,00:01:50,Mississippi St.,UCF,Mississippi St.,ND Okafor,"ND Okafor, rebound offensive",37-42,player_event,1,1.5,rebound,offensive,player,False
+6634473,2nd Half,14,18:35:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, rebound defensive",41-44,player_event,2,1115.0,rebound,defensive,player,False
+6634473,2nd Half,25,17:48:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, rebound offensive",44-46,player_event,2,1068.0,rebound,offensive,player,False
+6634473,2nd Half,30,17:34:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensivedeadball",44-46,player_event,2,1054.0,rebound,offensive,team,True
+6634473,2nd Half,33,17:34:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound offensive",44-46,player_event,2,1054.0,rebound,offensive,player,False
+6634473,2nd Half,41,17:20:00,Mississippi St.,UCF,UCF,Team,"Team, rebound offensivedeadball",44-46,player_event,2,1040.0,rebound,offensive,team,True
+6634473,2nd Half,50,16:53:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound defensive",46-48,player_event,2,1013.0,rebound,defensive,player,False
+6634473,2nd Half,77,14:52:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound defensive",53-51,player_event,2,892.0,rebound,defensive,player,False
+6634473,2nd Half,85,14:43:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound offensive",53-51,player_event,2,883.0,rebound,offensive,player,False
+6634473,2nd Half,87,14:16:00,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, rebound defensive",55-51,player_event,2,856.0,rebound,defensive,player,False
+6634473,2nd Half,89,14:06:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, rebound offensive",55-51,player_event,2,846.0,rebound,offensive,player,False
+6634473,2nd Half,99,13:48:00,Mississippi St.,UCF,UCF,Team,"Team, rebound offensivedeadball",57-51,player_event,2,828.0,rebound,offensive,team,True
+6634473,2nd Half,121,12:22:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, rebound defensive",61-54,player_event,2,742.0,rebound,defensive,player,False
+6634473,2nd Half,131,12:08:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensivedeadball",63-54,player_event,2,728.0,rebound,offensive,team,True
+6634473,2nd Half,133,12:07:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",63-54,player_event,2,727.0,rebound,defensive,player,False
+6634473,2nd Half,137,11:30:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensive team;",63-56,player_event,2,690.0,rebound,offensive,team,False
+6634473,2nd Half,158,10:41:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, rebound offensive",63-58,player_event,2,641.0,rebound,offensive,player,False
+6634473,2nd Half,159,10:39:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound offensive",64-58,player_event,2,639.0,rebound,offensive,player,False
+6634473,2nd Half,161,10:26:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, rebound defensive",64-58,player_event,2,626.0,rebound,defensive,player,False
+6634473,2nd Half,166,09:46:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, rebound defensive",66-60,player_event,2,586.0,rebound,defensive,player,False
+6634473,2nd Half,177,09:04:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, rebound defensive",69-62,player_event,2,544.0,rebound,defensive,player,False
+6634473,2nd Half,180,08:53:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, rebound offensive",69-62,player_event,2,533.0,rebound,offensive,player,False
+6634473,2nd Half,182,08:45:00,Mississippi St.,UCF,UCF,Team,"Team, rebound defensive team;",69-62,player_event,2,525.0,rebound,defensive,team,False
+6634473,2nd Half,188,08:09:00,Mississippi St.,UCF,UCF,Mister Dean,"Mister Dean, rebound defensive",69-64,player_event,2,489.0,rebound,defensive,player,False
+6634473,2nd Half,196,07:56:00,Mississippi St.,UCF,Mississippi St.,ND Okafor,"ND Okafor, rebound defensive",69-65,player_event,2,476.0,rebound,defensive,player,False
+6634473,2nd Half,218,06:29:00,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensivedeadball",71-69,player_event,2,389.0,rebound,offensive,team,True
+6634473,2nd Half,222,06:29:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, rebound defensive",71-69,player_event,2,389.0,rebound,defensive,player,False
+6634473,2nd Half,233,04:42:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, rebound defensive",77-73,player_event,2,282.0,rebound,defensive,player,False
+6634473,2nd Half,235,04:30:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",77-73,player_event,2,270.0,rebound,defensive,player,False
+6634473,2nd Half,240,04:23:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound offensive",77-73,player_event,2,263.0,rebound,offensive,player,False
+6634473,2nd Half,244,04:23:00,Mississippi St.,UCF,UCF,Team,"Team, rebound offensivedeadball",77-73,player_event,2,263.0,rebound,offensive,team,True
+6634473,2nd Half,252,04:03:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, rebound offensive",77-74,player_event,2,243.0,rebound,offensive,player,False
+6634473,2nd Half,266,03:15:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, rebound defensive",82-76,player_event,2,195.0,rebound,defensive,player,False
+6634473,2nd Half,268,02:33:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound defensive",82-76,player_event,2,153.0,rebound,defensive,player,False
+6634473,2nd Half,272,02:20:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, rebound offensive",82-76,player_event,2,140.0,rebound,offensive,player,False
+6634473,2nd Half,277,02:19:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, rebound defensive",82-77,player_event,2,139.0,rebound,defensive,player,False
+6634473,2nd Half,288,00:56:30,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensive team;",82-79,player_event,2,56.3,rebound,offensive,team,False
+6634473,2nd Half,297,00:12:10,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensivedeadball",82-81,player_event,2,12.1,rebound,offensive,team,True
+6634473,2nd Half,300,00:11:20,Mississippi St.,UCF,Mississippi St.,Team,"Team, rebound offensive team;",82-81,player_event,2,11.2,rebound,offensive,team,False
+6634473,2nd Half,338,00:00:80,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, rebound defensive",86-83,player_event,2,0.8,rebound,defensive,player,False

@@ -1,0 +1,85 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6656175,1st Half,6,19:48:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, foul personal",0-0,player_event,1,1188.0,foul_committed,personal
+6656175,1st Half,7,19:48:00,St. Francis (IL),UIC,UIC,Ahmad Henderson II,"Ahmad Henderson II, foulon",0-0,player_event,1,1188.0,foul_drawn,
+6656175,1st Half,13,18:51:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, foulon",0-2,player_event,1,1131.0,foul_drawn,
+6656175,1st Half,14,18:51:00,St. Francis (IL),UIC,St. Francis (IL),Justen Morgan,"Justen Morgan, foul personal shooting;2freethrow;",0-2,player_event,1,1131.0,foul_committed,shooting
+6656175,1st Half,19,18:42:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, foulon",0-3,player_event,1,1122.0,foul_drawn,
+6656175,1st Half,21,18:42:00,St. Francis (IL),UIC,St. Francis (IL),Justen Morgan,"Justen Morgan, foul personal shooting;2freethrow;",0-3,player_event,1,1122.0,foul_committed,shooting
+6656175,1st Half,32,17:10:00,St. Francis (IL),UIC,St. Francis (IL),Nick Niego,"Nick Niego, foulon",3-7,player_event,1,1030.0,foul_drawn,
+6656175,1st Half,33,17:10:00,St. Francis (IL),UIC,UIC,Ahmad Henderson II,"Ahmad Henderson II, foul personal",3-7,player_event,1,1030.0,foul_committed,personal
+6656175,1st Half,65,14:11:00,St. Francis (IL),UIC,St. Francis (IL),Joe Niego,"Joe Niego, foul personal",6-16,player_event,1,851.0,foul_committed,personal
+6656175,1st Half,66,14:11:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, foulon",6-16,player_event,1,851.0,foul_drawn,
+6656175,1st Half,87,12:51:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, foulon",6-18,player_event,1,771.0,foul_drawn,
+6656175,1st Half,88,12:51:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, foul personal shooting;2freethrow;",6-18,player_event,1,771.0,foul_committed,shooting
+6656175,1st Half,111,10:45:00,St. Francis (IL),UIC,St. Francis (IL),Justen Morgan,"Justen Morgan, foulon",9-24,player_event,1,645.0,foul_drawn,
+6656175,1st Half,115,10:45:00,St. Francis (IL),UIC,UIC,Dikembe Shaw,"Dikembe Shaw, foul personal",9-24,player_event,1,645.0,foul_committed,personal
+6656175,1st Half,119,10:32:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, foulon",9-24,player_event,1,632.0,foul_drawn,
+6656175,1st Half,120,10:32:00,St. Francis (IL),UIC,St. Francis (IL),Ognjen Petkovic,"Ognjen Petkovic, foul personal",9-24,player_event,1,632.0,foul_committed,personal
+6656175,1st Half,128,09:29:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, foul personal",9-26,player_event,1,569.0,foul_committed,personal
+6656175,1st Half,133,09:29:00,St. Francis (IL),UIC,St. Francis (IL),Connor Casper,"Connor Casper, foulon",9-26,player_event,1,569.0,foul_drawn,
+6656175,1st Half,140,08:46:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, foul personal",9-28,player_event,1,526.0,foul_committed,personal
+6656175,1st Half,141,08:46:00,St. Francis (IL),UIC,St. Francis (IL),Greyson Harrington,"Greyson Harrington, foulon",9-28,player_event,1,526.0,foul_drawn,
+6656175,1st Half,145,08:19:00,St. Francis (IL),UIC,St. Francis (IL),Greyson Harrington,"Greyson Harrington, foulon",11-28,player_event,1,499.0,foul_drawn,
+6656175,1st Half,147,08:19:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, foul offensive",11-28,player_event,1,499.0,foul_committed,offensive
+6656175,1st Half,160,07:33:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, foul personal",11-30,player_event,1,453.0,foul_committed,personal
+6656175,1st Half,162,07:33:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, foulon",11-30,player_event,1,453.0,foul_drawn,
+6656175,1st Half,164,07:32:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, foulon",11-30,player_event,1,452.0,foul_drawn,
+6656175,1st Half,166,07:32:00,St. Francis (IL),UIC,UIC,Dikembe Shaw,"Dikembe Shaw, foul personal oneandone;",11-30,player_event,1,452.0,foul_committed,personal
+6656175,1st Half,185,05:34:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, foul personal shooting;2freethrow;",18-34,player_event,1,334.0,foul_committed,shooting
+6656175,1st Half,186,05:34:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, foulon",18-34,player_event,1,334.0,foul_drawn,
+6656175,1st Half,200,03:38:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, foulon",24-36,player_event,1,218.0,foul_drawn,
+6656175,1st Half,202,03:38:00,St. Francis (IL),UIC,UIC,Ahmad Henderson II,"Ahmad Henderson II, foul personal shooting;3freethrow;",24-36,player_event,1,218.0,foul_committed,shooting
+6656175,1st Half,210,03:21:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, foul personal shooting;2freethrow;",27-36,player_event,1,201.0,foul_committed,shooting
+6656175,1st Half,211,03:21:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, foulon",27-36,player_event,1,201.0,foul_drawn,
+6656175,1st Half,216,02:51:00,St. Francis (IL),UIC,St. Francis (IL),Prayoga Putra,"Prayoga Putra, foul personal shooting;2freethrow;",29-37,player_event,1,171.0,foul_committed,shooting
+6656175,1st Half,217,02:51:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, foulon",29-37,player_event,1,171.0,foul_drawn,
+6656175,1st Half,222,02:34:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, foulon",29-39,player_event,1,154.0,foul_drawn,
+6656175,1st Half,223,02:34:00,St. Francis (IL),UIC,St. Francis (IL),Prayoga Putra,"Prayoga Putra, foul personal oneandone;",29-39,player_event,1,154.0,foul_committed,personal
+6656175,1st Half,235,01:19:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, foul personal 2freethrow;",29-45,player_event,1,79.0,foul_committed,personal
+6656175,1st Half,237,01:19:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, foulon",29-45,player_event,1,79.0,foul_drawn,
+6656175,1st Half,253,00:18:10,St. Francis (IL),UIC,St. Francis (IL),Justen Morgan,"Justen Morgan, foul personal 2freethrow;",31-48,player_event,1,18.1,foul_committed,personal
+6656175,1st Half,257,00:18:10,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, foulon",31-48,player_event,1,18.1,foul_drawn,
+6656175,2nd Half,12,18:44:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, foulon",34-53,player_event,2,1124.0,foul_drawn,
+6656175,2nd Half,15,18:44:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, foul personal shooting;2freethrow;",34-53,player_event,2,1124.0,foul_committed,shooting
+6656175,2nd Half,24,18:01:00,St. Francis (IL),UIC,St. Francis (IL),Nick Niego,"Nick Niego, foul personal",34-55,player_event,2,1081.0,foul_committed,personal
+6656175,2nd Half,25,18:01:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, foulon",34-55,player_event,2,1081.0,foul_drawn,
+6656175,2nd Half,27,17:59:00,St. Francis (IL),UIC,St. Francis (IL),Connor Casper,"Connor Casper, foul personal shooting;1freethrow;",34-57,player_event,2,1079.0,foul_committed,shooting
+6656175,2nd Half,28,17:59:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, foulon",34-57,player_event,2,1079.0,foul_drawn,
+6656175,2nd Half,71,14:54:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, foul offensive",36-65,player_event,2,894.0,foul_committed,offensive
+6656175,2nd Half,76,14:54:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, foulon",36-65,player_event,2,894.0,foul_drawn,
+6656175,2nd Half,81,14:23:00,St. Francis (IL),UIC,UIC,Ahmad Henderson II,"Ahmad Henderson II, foul personal",36-65,player_event,2,863.0,foul_committed,personal
+6656175,2nd Half,82,14:23:00,St. Francis (IL),UIC,St. Francis (IL),Ognjen Petkovic,"Ognjen Petkovic, foulon",36-65,player_event,2,863.0,foul_drawn,
+6656175,2nd Half,88,13:40:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, foul personal",36-68,player_event,2,820.0,foul_committed,personal
+6656175,2nd Half,90,13:40:00,St. Francis (IL),UIC,St. Francis (IL),JaMil Wilson,"JaMil Wilson, foulon",36-68,player_event,2,820.0,foul_drawn,
+6656175,2nd Half,112,11:04:00,St. Francis (IL),UIC,St. Francis (IL),Joe Niego,"Joe Niego, foulon",38-72,player_event,2,664.0,foul_drawn,
+6656175,2nd Half,115,11:04:00,St. Francis (IL),UIC,UIC,Dikembe Shaw,"Dikembe Shaw, foul personal",38-72,player_event,2,664.0,foul_committed,personal
+6656175,2nd Half,120,10:52:00,St. Francis (IL),UIC,St. Francis (IL),Joe Niego,"Joe Niego, foulon",38-72,player_event,2,652.0,foul_drawn,
+6656175,2nd Half,121,10:52:00,St. Francis (IL),UIC,UIC,Dikembe Shaw,"Dikembe Shaw, foul personal",38-72,player_event,2,652.0,foul_committed,personal
+6656175,2nd Half,128,09:50:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, foulon",38-74,player_event,2,590.0,foul_drawn,
+6656175,2nd Half,133,09:50:00,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, foul personal shooting;2freethrow;",38-74,player_event,2,590.0,foul_committed,shooting
+6656175,2nd Half,155,08:09:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, foulon",40-74,player_event,2,489.0,foul_drawn,
+6656175,2nd Half,156,08:09:00,St. Francis (IL),UIC,St. Francis (IL),Nick Niego,"Nick Niego, foul personal",40-74,player_event,2,489.0,foul_committed,personal
+6656175,2nd Half,173,06:40:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, foul personal shooting;1freethrow;",42-79,player_event,2,400.0,foul_committed,shooting
+6656175,2nd Half,175,06:40:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, foulon",42-79,player_event,2,400.0,foul_drawn,
+6656175,2nd Half,179,06:23:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, foulon",42-80,player_event,2,383.0,foul_drawn,
+6656175,2nd Half,180,06:23:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, foul personal oneandone;",42-80,player_event,2,383.0,foul_committed,personal
+6656175,2nd Half,185,05:53:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, foul personal",42-80,player_event,2,353.0,foul_committed,personal
+6656175,2nd Half,188,05:53:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, foulon",42-80,player_event,2,353.0,foul_drawn,
+6656175,2nd Half,201,04:57:00,St. Francis (IL),UIC,St. Francis (IL),Joe Niego,"Joe Niego, foul personal oneandone;",42-83,player_event,2,297.0,foul_committed,personal
+6656175,2nd Half,205,04:57:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, foulon",42-83,player_event,2,297.0,foul_drawn,
+6656175,2nd Half,222,03:56:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, foul personal shooting;1freethrow;",42-87,player_event,2,236.0,foul_committed,shooting
+6656175,2nd Half,223,03:56:00,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, foulon",42-87,player_event,2,236.0,foul_drawn,
+6656175,2nd Half,234,03:54:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, foulon",42-87,player_event,2,234.0,foul_drawn,
+6656175,2nd Half,237,03:54:00,St. Francis (IL),UIC,St. Francis (IL),JaMil Wilson,"JaMil Wilson, foul personal shooting;2freethrow;",42-87,player_event,2,234.0,foul_committed,shooting
+6656175,2nd Half,250,02:18:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, foul personal 2freethrow;",44-90,player_event,2,138.0,foul_committed,personal
+6656175,2nd Half,255,02:18:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, foulon",44-90,player_event,2,138.0,foul_drawn,
+6656175,2nd Half,261,02:05:00,St. Francis (IL),UIC,St. Francis (IL),Jaden Reyes,"Jaden Reyes, foul personal 2freethrow;",44-91,player_event,2,125.0,foul_committed,personal
+6656175,2nd Half,264,02:05:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, foulon",44-91,player_event,2,125.0,foul_drawn,
+6656175,2nd Half,267,01:30:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, foul personal oneandone;",44-94,player_event,2,90.0,foul_committed,personal
+6656175,2nd Half,268,01:30:00,St. Francis (IL),UIC,St. Francis (IL),Jaden Reyes,"Jaden Reyes, foulon",44-94,player_event,2,90.0,foul_drawn,
+6656175,2nd Half,275,00:43:20,St. Francis (IL),UIC,UIC,Mario Wooden Jr,"Mario Wooden Jr, foul personal oneandone;",44-96,player_event,2,43.2,foul_committed,personal
+6656175,2nd Half,276,00:43:20,St. Francis (IL),UIC,St. Francis (IL),Prayoga Putra,"Prayoga Putra, foulon",44-96,player_event,2,43.2,foul_drawn,
+6656175,2nd Half,279,00:32:80,St. Francis (IL),UIC,St. Francis (IL),Jaden Reyes,"Jaden Reyes, foulon",46-96,player_event,2,32.8,foul_drawn,
+6656175,2nd Half,281,00:32:80,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, foul offensive",46-96,player_event,2,32.8,foul_committed,offensive
+6656175,2nd Half,282,00:14:10,St. Francis (IL),UIC,St. Francis (IL),Ibrahim Mobayed,"Ibrahim Mobayed, foulon",46-96,player_event,2,14.1,foul_drawn,
+6656175,2nd Half,284,00:14:10,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, foul personal shooting;2freethrow;",46-96,player_event,2,14.1,foul_committed,shooting

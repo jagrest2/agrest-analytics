@@ -1,0 +1,14 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650061,1st Half,18,17:09,Harvard,UChicago,Harvard,Xavier Nesbitt,"Xavier Nesbitt, steal",5-4,player_event,23,Phillip Lawrence turnover (bad pass) (Xavier Nesbitt steals),1,1029.0,steal
+6650061,1st Half,115,06:08,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, steal",27-14,player_event,130,Jason Singleton turnover (bad pass) (Daniel Cochran steals),1,368.0,steal
+6650061,1st Half,173,00:25,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, steal",35-20,player_event,191,Jacob Randall turnover (bad pass) (Thomas Batties II steals),1,25.0,steal
+6650061,2nd Half,12,19:08,Harvard,UChicago,Harvard,Ben Eisendrath,"Ben Eisendrath, steal",39-20,player_event,12,Daniel Cochran turnover (lost ball) (Ben Eisendrath steals),2,1148.0,steal
+6650061,2nd Half,25,17:27,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, steal",43-20,player_event,27,Arhan Lapsiwala turnover (bad pass) (Tey Barbour steals),2,1047.0,steal
+6650061,2nd Half,27,17:22,Harvard,UChicago,UChicago,Phillip Lawrence,"Phillip Lawrence, steal",43-20,player_event,29,Tey Barbour turnover (bad pass) (Phillip Lawrence steals),2,1042.0,steal
+6650061,2nd Half,32,16:53,Harvard,UChicago,UChicago,Arhan Lapsiwala,"Arhan Lapsiwala, steal",43-23,player_event,34,Luca Ace-Nasteski turnover (bad pass) (Arhan Lapsiwala steals),2,1013.0,steal
+6650061,2nd Half,53,13:40,Harvard,UChicago,UChicago,DJ Harvey,"DJ Harvey, steal",45-27,player_event,57,Ben Eisendrath turnover (lost ball) (DJ Harvey steals),2,820.0,steal
+6650061,2nd Half,105,07:40,Harvard,UChicago,Harvard,Tey Barbour,"Tey Barbour, steal",53-35,player_event,117,Shane Wellman turnover (lost ball) (Tey Barbour steals),2,460.0,steal
+6650061,2nd Half,138,04:58,Harvard,UChicago,Harvard,Julian Adigun,"Julian Adigun, steal",57-37,player_event,150,DJ Harvey turnover (lost ball) (Julian Adigun steals),2,298.0,steal
+6650061,2nd Half,145,03:27,Harvard,UChicago,Harvard,Jason Singleton,"Jason Singleton, steal",57-39,player_event,158,Arhan Lapsiwala turnover (bad pass) (Jason Singleton steals),2,207.0,steal
+6650061,2nd Half,150,03:14,Harvard,UChicago,UChicago,Daniel Cochran,"Daniel Cochran, steal",57-39,player_event,163,Julian Adigun turnover (lost ball) (Daniel Cochran steals),2,194.0,steal
+6650061,2nd Half,161,02:31,Harvard,UChicago,Harvard,Julian Adigun,"Julian Adigun, steal",57-41,player_event,175,Daniel Cochran turnover (bad pass) (Julian Adigun steals),2,151.0,steal

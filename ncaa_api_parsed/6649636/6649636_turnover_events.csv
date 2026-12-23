@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649636,1st Half,2,19:42,Merrimack,App State,App State,Eren Banks,"Eren Banks, turnover badpass",0-0,player_event,2,Eren Banks turnover (bad pass),1,1182.0,turnover,player,bad_pass
+6649636,1st Half,34,15:35,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, turnover badpass",13-3,player_event,37,Eli Wilborn turnover (bad pass),1,935.0,turnover,player,bad_pass
+6649636,1st Half,58,13:06,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., turnover lostball",20-3,player_event,66,Alexander Lesburt Jr. turnover (lost ball),1,786.0,turnover,player,lost_ball
+6649636,1st Half,75,12:20,Merrimack,App State,App State,Andrin Njock,"Andrin Njock, turnover badpass",23-3,player_event,84,Andrin Njock turnover (bad pass),1,740.0,turnover,player,bad_pass
+6649636,1st Half,116,09:35,Merrimack,App State,Merrimack,Jeremiah Anderson,"Jeremiah Anderson, turnover lostball",23-7,player_event,128,Jeremiah Anderson turnover (lost ball),1,575.0,turnover,player,lost_ball
+6649636,1st Half,134,07:25,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, turnover badpass",28-9,player_event,148,Da'Mori Lytch turnover (bad pass),1,445.0,turnover,player,bad_pass
+6649636,1st Half,159,05:40,Merrimack,App State,Merrimack,Clen David Jacob Moore,"Clen David Jacob Moore, turnover badpass",32-14,player_event,171,Clen David Jacob Moore turnover (bad pass),1,340.0,turnover,player,bad_pass
+6649636,1st Half,162,05:33,Merrimack,App State,App State,Eren Banks,"Eren Banks, turnover badpass",32-14,player_event,174,Eren Banks turnover (bad pass),1,333.0,turnover,player,bad_pass
+6649636,1st Half,168,05:27,Merrimack,App State,App State,Ted Neal,"Ted Neal, turnover offensive",32-16,player_event,179,Ted Neal turnover (offensive foul),1,327.0,turnover,player,offensive
+6649636,1st Half,178,04:02,Merrimack,App State,App State,Ted Neal,"Ted Neal, turnover lostball",33-19,player_event,190,Ted Neal turnover (lost ball),1,242.0,turnover,player,lost_ball
+6649636,1st Half,186,03:29,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., turnover lostball",33-19,player_event,200,Alexander Lesburt Jr. turnover (lost ball),1,209.0,turnover,player,lost_ball
+6649636,1st Half,212,01:09,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, turnover traveling",41-21,player_event,224,Eli Wilborn turnover (traveling),1,69.0,turnover,player,travel
+6649636,2nd Half,8,19:21,Merrimack,App State,App State,Jaylen Colon,"Jaylen Colon, turnover badpass",43-23,player_event,8,Jaylen Colon turnover (bad pass),2,1161.0,turnover,player,bad_pass
+6649636,2nd Half,16,18:05,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, turnover badpass",45-28,player_event,17,Chad Moodie turnover (bad pass),2,1085.0,turnover,player,bad_pass
+6649636,2nd Half,27,16:59,Merrimack,App State,Merrimack,Denver Anglin,"Denver Anglin, turnover out of bounds",45-30,player_event,29,Denver Anglin turnover (out of bounds),2,1019.0,turnover,player,other
+6649636,2nd Half,35,15:54,Merrimack,App State,Merrimack,Ayden Johnson,"Ayden Johnson, turnover badpass",49-30,player_event,39,Ayden Johnson turnover (bad pass),2,954.0,turnover,player,bad_pass
+6649636,2nd Half,46,15:21,Merrimack,App State,App State,Eren Banks,"Eren Banks, turnover badpass",51-30,player_event,50,Eren Banks turnover (bad pass),2,921.0,turnover,player,bad_pass
+6649636,2nd Half,98,10:41,Merrimack,App State,App State,Da'Mori Lytch,"Da'Mori Lytch, turnover badpass",55-34,player_event,110,Da'Mori Lytch turnover (bad pass),2,641.0,turnover,player,bad_pass
+6649636,2nd Half,121,08:57,Merrimack,App State,App State,Mason Costello,"Mason Costello, turnover lostball",55-37,player_event,133,Mason Costello turnover (lost ball),2,537.0,turnover,player,lost_ball
+6649636,2nd Half,127,07:56,Merrimack,App State,Merrimack,John Skoric,"John Skoric, turnover lostball",55-39,player_event,140,John Skoric turnover (lost ball),2,476.0,turnover,player,lost_ball
+6649636,2nd Half,146,07:07,Merrimack,App State,Merrimack,Team,"Team, turnover offensive",58-39,player_event,158,Team turnover (offensive foul),2,427.0,turnover,team,offensive
+6649636,2nd Half,160,06:09,Merrimack,App State,App State,Mountaineers,"Mountaineers, turnover shot clock violation",59-41,player_event,172,Mountaineers turnover (shot clock violation),2,369.0,turnover,player,other
+6649636,2nd Half,163,05:13,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, turnover lostball",59-43,player_event,175,Chad Moodie turnover (lost ball),2,313.0,turnover,player,lost_ball
+6649636,2nd Half,177,03:37,Merrimack,App State,App State,Mountaineers,"Mountaineers, turnover shot clock violation",59-43,player_event,192,Mountaineers turnover (shot clock violation),2,217.0,turnover,player,other

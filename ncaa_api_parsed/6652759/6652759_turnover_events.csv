@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652759,1st Half,21,17:15,Chattanooga,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, turnover offensive",5-8,player_event,23,Thomas Allard turnover (offensive foul),1,1035.0,turnover,player,offensive
+6652759,1st Half,35,15:52,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, turnover traveling",11-11,player_event,36,Ivan Juric turnover (traveling),1,952.0,turnover,player,travel
+6652759,1st Half,45,15:15,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, turnover badpass",11-11,player_event,47,Roko Prkačin turnover (bad pass),1,915.0,turnover,player,bad_pass
+6652759,1st Half,92,12:39,Chattanooga,Penn St.,Chattanooga,Sean Cusano,"Sean Cusano, turnover badpass",13-21,player_event,96,Sean Cusano turnover (bad pass),1,759.0,turnover,player,bad_pass
+6652759,1st Half,104,12:03,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, turnover badpass",13-21,player_event,107,Ivan Juric turnover (bad pass),1,723.0,turnover,player,bad_pass
+6652759,1st Half,128,10:07,Chattanooga,Penn St.,Chattanooga,Kobe McDowell-White,"Kobe McDowell-White, turnover badpass",18-25,player_event,132,Kobe McDowell-White turnover (bad pass),1,607.0,turnover,player,bad_pass
+6652759,1st Half,130,10:03,Chattanooga,Penn St.,Penn St.,Josh Reed,"Josh Reed, turnover lostball",18-25,player_event,134,Josh Reed turnover (lost ball),1,603.0,turnover,player,lost_ball
+6652759,1st Half,134,09:18,Chattanooga,Penn St.,Chattanooga,Lenny Anigbata,"Lenny Anigbata, turnover lostball",20-27,player_event,138,Lenny Anigbata turnover (lost ball),1,558.0,turnover,player,lost_ball
+6652759,1st Half,144,08:53,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, turnover badpass",20-28,player_event,148,Roko Prkačin turnover (bad pass),1,533.0,turnover,player,bad_pass
+6652759,1st Half,146,08:47,Chattanooga,Penn St.,Chattanooga,Zach Bleshoy,"Zach Bleshoy, turnover badpass",20-28,player_event,150,Zach Bleshoy turnover (bad pass),1,527.0,turnover,player,bad_pass
+6652759,1st Half,169,06:56,Chattanooga,Penn St.,Chattanooga,Lenny Anigbata,"Lenny Anigbata, turnover offensive",22-38,player_event,172,Lenny Anigbata turnover (offensive foul),1,416.0,turnover,player,offensive
+6652759,1st Half,170,06:38,Chattanooga,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, turnover offensive",22-38,player_event,173,Thomas Allard turnover (offensive foul),1,398.0,turnover,player,offensive
+6652759,1st Half,189,05:56,Chattanooga,Penn St.,Chattanooga,Christian Matos,"Christian Matos, turnover traveling",24-40,player_event,190,Christian Matos turnover (traveling),1,356.0,turnover,player,travel
+6652759,1st Half,207,05:08,Chattanooga,Penn St.,Chattanooga,Matthew Hampton,"Matthew Hampton, turnover lostball",24-42,player_event,208,Matthew Hampton turnover (lost ball),1,308.0,turnover,player,lost_ball
+6652759,1st Half,224,03:41,Chattanooga,Penn St.,Chattanooga,Yonatan Levy,"Yonatan Levy, turnover badpass",24-46,player_event,226,Yonatan Levy turnover (bad pass),1,221.0,turnover,player,bad_pass
+6652759,1st Half,268,00:16,Chattanooga,Penn St.,Chattanooga,Mocs,"Mocs, turnover shot clock violation",31-54,player_event,271,Mocs turnover (shot clock violation),1,16.0,turnover,player,other
+6652759,2nd Half,12,19:35,Chattanooga,Penn St.,Chattanooga,Zach Bleshoy,"Zach Bleshoy, turnover badpass",33-54,player_event,11,Zach Bleshoy turnover (bad pass),2,1175.0,turnover,player,bad_pass
+6652759,2nd Half,19,18:37,Chattanooga,Penn St.,Penn St.,Brant Byers,"Brant Byers, turnover badpass",35-54,player_event,18,Brant Byers turnover (bad pass),2,1117.0,turnover,player,bad_pass
+6652759,2nd Half,48,17:02,Chattanooga,Penn St.,Penn St.,Brant Byers,"Brant Byers, turnover offensive",37-54,player_event,52,Brant Byers turnover (offensive foul),2,1022.0,turnover,player,offensive
+6652759,2nd Half,229,03:34,Chattanooga,Penn St.,Penn St.,Brant Byers,"Brant Byers, turnover badpass",74-85,player_event,232,Brant Byers turnover (bad pass),2,214.0,turnover,player,bad_pass
+6652759,2nd Half,238,03:02,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, turnover lostball",77-85,player_event,241,Roko Prkačin turnover (lost ball),2,182.0,turnover,player,lost_ball
+6652759,2nd Half,245,02:30,Chattanooga,Penn St.,Chattanooga,Kobe McDowell-White,"Kobe McDowell-White, turnover badpass",79-87,player_event,248,Kobe McDowell-White turnover (bad pass),2,150.0,turnover,player,bad_pass
+6652759,2nd Half,250,01:42,Chattanooga,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, turnover lostball",81-89,player_event,252,Thomas Allard turnover (lost ball),2,102.0,turnover,player,lost_ball
+6652759,2nd Half,260,01:11,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, turnover lostball",83-89,player_event,262,Ivan Juric turnover (lost ball),2,71.0,turnover,player,lost_ball

@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650272,1st Half,8,18:28,Central Conn. St.,Dartmouth,Dartmouth,Dan Civello,"Dan Civello, block",2-3,player_event,9,Dan Civello blocks Jayden Mott's two point layup,1,1108.0,block
+6650272,1st Half,13,17:49,Central Conn. St.,Dartmouth,Dartmouth,Dan Civello,"Dan Civello, block",2-6,player_event,13,Dan Civello blocks Jhace Johnson's two point jumpshot,1,1069.0,block
+6650272,2nd Half,124,08:45,Central Conn. St.,Dartmouth,Central Conn. St.,Jhace Johnson,"Jhace Johnson, block",52-54,player_event,132,Jhace Johnson blocks Landon Williams's two point layup,2,525.0,block
+6650272,2nd Half,228,00:00,Central Conn. St.,Dartmouth,Dartmouth,Landon Williams,"Landon Williams, block",66-66,player_event,244,Landon Williams blocks Raphel Laurent's two point layup,2,0.0,block

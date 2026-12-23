@@ -1,0 +1,97 @@
+period,source_row,clock,team,issue,detail,api_text
+1st Half,8,19:15,Allen,duplicate_missed_field_goal,,Julian McGowan misses two point layup
+1st Half,11,19:01,Wofford,duplicate_missed_field_goal,,Chris Ariasmisses three point jump shot
+1st Half,14,18:58,Allen,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Allen-Ky'Den Mays
+1st Half,16,18:32,Allen,score_change_differs_from_play,"score change (3, 1); play points (3, 0)",Christopher McKnight makes three point jump shot
+1st Half,28,17:30,Allen,duplicate_missed_field_goal,,Emon Glennmisses two point jump shot
+1st Half,31,17:14,Wofford,duplicate_missed_field_goal,,Chris Ariasmisses three point jump shot
+1st Half,36,16:39,Allen,duplicate_missed_field_goal,,Christopher McKnightmisses three point jump shot
+1st Half,46,15:36,Wofford,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Luke Flynn misses three point jump shot
+1st Half,47,15:36,Wofford,duplicate_missed_field_goal,,Luke Flynnmisses three point jump shot
+1st Half,51,15:25,Allen,invalid_or_out_of_order_clock,,Rob Dixmisses two point jump shot
+1st Half,58,15:03,Wofford,duplicate_missed_field_goal,,Jacob Danielsmisses three point jump shot
+1st Half,65,14:44,Allen,invalid_or_out_of_order_clock,,Rob Dixmisses two point jump shot
+1st Half,88,11:41,Allen,duplicate_missed_field_goal,,Tavaris Bellmisses two point jump shot
+1st Half,99,10:30,Wofford,duplicate_missed_field_goal,,Cam Lowemisses three point jump shot
+1st Half,103,09:50,Wofford,duplicate_missed_field_goal,,Mihail Kalinovmisses three point jump shot
+1st Half,106,09:47,Wofford,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Wofford-Mihail Kalinov
+1st Half,110,09:38,Allen,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Tavaris Bell misses two point layup
+1st Half,121,08:49,Allen,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Rob Dix misses three point jump shot
+1st Half,122,08:46,Wofford,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Cam Lowe defensive rebound
+1st Half,123,08:49,Allen,invalid_or_out_of_order_clock,,Rob Dixmisses three point jump shot
+1st Half,123,08:49,Allen,score_change_differs_from_play,"score change (-1, 0); play points (0, 0)",Rob Dixmisses three point jump shot
+1st Half,124,08:42,Wofford,score_change_differs_from_play,"score change (1, 2); play points (0, 2)",Jyi Dawkins makes two point layup
+1st Half,127,08:30,Allen,score_change_differs_from_play,"score change (2, 1); play points (2, 0)",Tavaris Bell makes two point jump shot
+1st Half,129,07:55,Allen,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Tavaris Bell misses three point jump shot
+1st Half,130,07:55,Allen,duplicate_missed_field_goal,,Tavaris Bellmisses three point jump shot
+1st Half,138,06:44,Allen,duplicate_missed_field_goal,,Christopher McKnightmisses three point jump shot
+1st Half,141,06:38,Allen,duplicate_missed_field_goal,,Julian McGowan misses two point layup
+1st Half,158,05:35,Wofford,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Julian McGowan shooting foul (Chris Arias draws the foul)
+1st Half,159,05:35,Wofford,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Subbing out for Wofford-Cam Lowe
+1st Half,166,04:36,Allen,duplicate_missed_field_goal,,Christopher McKnightmisses three point jump shot
+1st Half,171,04:29,Wofford,invalid_or_out_of_order_clock,,Jhett Carter misses two point layup
+1st Half,175,03:43,Wofford,duplicate_missed_field_goal,,Chris Ariasmisses three point jump shot
+1st Half,178,03:27,Allen,duplicate_missed_field_goal,,Christopher McKnightmisses two point jump shot
+1st Half,190,02:46,Wofford,duplicate_missed_field_goal,,Chris Arias misses two point layup
+1st Half,193,02:41,Wofford,duplicate_missed_field_goal,,Cutter Sisk misses two point layup
+1st Half,197,02:27,Allen,duplicate_missed_field_goal,,Tavaris Bellmisses two point jump shot
+1st Half,206,02:16,Allen,duplicate_missed_field_goal,,Tavaris Bell misses two point layup
+1st Half,211,01:23,Allen,score_change_differs_from_play,"score change (2, 1); play points (2, 0)",Christopher McKnight makes two point layup
+1st Half,214,01:21,Wofford,score_change_differs_from_play,"score change (1, 3); play points (0, 3)",Chris Arias makes three point jump shot
+1st Half,217,01:21,Allen,duplicate_missed_field_goal,,Christopher McKnight misses two point layup
+1st Half,222,01:05,Allen,duplicate_missed_field_goal,,Tavaris Bellmisses three point jump shot
+1st Half,230,00:33,Wofford,duplicate_missed_field_goal,,Chris Ariasmisses three point jump shot
+2nd Half,14,19:20,Allen,duplicate_missed_field_goal,,Ky'Den Maysmisses three point jump shot
+2nd Half,19,18:43,Allen,duplicate_missed_field_goal,,Ky'Den Maysmisses two point jump shot
+2nd Half,31,17:53,Allen,duplicate_missed_field_goal,,Christopher McKnight misses two point layup
+2nd Half,34,17:46,Wofford,duplicate_missed_field_goal,,Luke Flynnmisses three point jump shot
+2nd Half,37,17:42,Wofford,duplicate_missed_field_goal,,Luke Flynnmisses three point jump shot
+2nd Half,46,16:52,Allen,duplicate_missed_field_goal,,Ky'Den Maysmisses three point jump shot
+2nd Half,60,16:34,Wofford,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Wofford-Luke Flynn
+2nd Half,64,16:02,Wofford,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Jyi Dawkins misses three point jump shot
+2nd Half,69,16:02,Wofford,invalid_or_out_of_order_clock,,Jyi Dawkinsmisses three point jump shot
+2nd Half,79,14:49,Wofford,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Jyi Dawkins misses three point jump shot
+2nd Half,80,14:49,Wofford,duplicate_missed_field_goal,,Jyi Dawkinsmisses three point jump shot
+2nd Half,83,13:54,Allen,score_change_differs_from_play,"score change (2, 2); play points (2, 0)",Mackhi Jackson makes two point jump shot
+2nd Half,85,13:51,Wofford,duplicate_missed_field_goal,,Jhett Cartermisses three point jump shot
+2nd Half,96,13:18,Wofford,score_change_differs_from_play,"score change (3, 0); play points (0, 0)",Davis Miller misses three point jump shot
+2nd Half,97,13:18,Wofford,duplicate_missed_field_goal,,Davis Millermisses three point jump shot
+2nd Half,103,13:07,Allen,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Mackhi Jackson misses regular free throw 2 of 2
+2nd Half,108,12:24,Allen,duplicate_missed_field_goal,,Charles Winters misses two point layup
+2nd Half,111,12:18,Wofford,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Wofford-Cutter Sisk
+2nd Half,115,12:03,Allen,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Christopher McKnight turnover (bad pass)
+2nd Half,121,11:55,Allen,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Charles Winters misses regular free throw 2 of 2
+2nd Half,134,10:23,Wofford,score_change_differs_from_play,"score change (2, 2); play points (0, 2)",Davis Miller makes two point layup
+2nd Half,137,10:04,Allen,duplicate_missed_field_goal,,Christopher McKnight misses two point layup
+2nd Half,140,09:56,Wofford,duplicate_missed_field_goal,,Mihail Kalinov misses two point layup
+2nd Half,155,09:35,Wofford,duplicate_missed_field_goal,,Jyi Dawkinsmisses three point jump shot
+2nd Half,158,09:13,Allen,duplicate_missed_field_goal,,BJ Francismisses two point jump shot
+2nd Half,163,08:59,Allen,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Subbing out for Allen-Emon Glenn
+2nd Half,168,08:41,Allen,duplicate_missed_field_goal,,Tavaris Bellmisses three point jump shot
+2nd Half,171,08:35,Allen,duplicate_missed_field_goal,,Julian McGowan misses two point layup
+2nd Half,174,08:30,Wofford,duplicate_missed_field_goal,,Davis Miller misses two point layup
+2nd Half,177,08:23,Allen,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Allen-BJ Francis
+2nd Half,179,08:05,Allen,score_change_differs_from_play,"score change (2, 1); play points (2, 0)",Rob Dix makes two point layup
+2nd Half,183,07:23,Wofford,duplicate_missed_field_goal,,Mihail Kalinovmisses three point jump shot
+2nd Half,186,06:55,Allen,duplicate_missed_field_goal,,Christopher McKnightmisses three point jump shot
+2nd Half,189,06:38,Wofford,duplicate_missed_field_goal,,Jhett Cartermisses three point jump shot
+2nd Half,194,05:43,Wofford,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Subbing out for Wofford-Davis Miller
+2nd Half,200,05:43,Allen,score_change_differs_from_play,"score change (-1, 0); play points (0, 0)",Mihail Kalinov shooting foul (Rob Dix draws the foul)
+2nd Half,201,05:33,Wofford,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Hank Neace misses three point jump shot
+2nd Half,202,05:33,Wofford,duplicate_missed_field_goal,,Hank Neacemisses three point jump shot
+2nd Half,207,05:13,Allen,duplicate_missed_field_goal,,Mackhi Jacksonmisses three point jump shot
+2nd Half,212,04:51,Allen,invalid_or_out_of_order_clock,,Rob Dixmisses three point jump shot
+2nd Half,220,04:19,Allen,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Mackhi Jackson misses regular free throw 2 of 2
+2nd Half,222,04:19,Allen,score_change_differs_from_play,"score change (-1, 0); play points (0, 0)",Subbing out for Allen-Rob Dix
+2nd Half,223,04:07,Wofford,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Ky'Den Mays shooting foul (Jyi Dawkins draws the foul)
+2nd Half,224,04:07,Wofford,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Jyi Dawkins misses regular free throw 2 of 2
+2nd Half,231,03:46,Allen,duplicate_missed_field_goal,,Tavaris Bellmisses three point jump shot
+2nd Half,234,03:21,Allen,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Hank Neace personal foul (Ky'Den Mays draws the foul)
+2nd Half,235,03:13,Wofford,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Mihail Kalinov turnover (lost ball)
+2nd Half,240,02:47,Wofford,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Jyi Dawkins misses two point layup
+2nd Half,241,02:47,Wofford,duplicate_missed_field_goal,,Jyi Dawkins misses two point layup
+2nd Half,244,02:21,Wofford,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Chris Arias turnover (lost ball)
+2nd Half,248,02:00,Wofford,duplicate_missed_field_goal,,Jhett Cartermisses three point jump shot
+2nd Half,252,01:26,Wofford,duplicate_missed_field_goal,,Hank Neacemisses three point jump shot
+2nd Half,255,01:05,Allen,duplicate_missed_field_goal,,Charles Winters misses two point layup
+2nd Half,269,00:00,Wofford,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Terriers turnover (shot clock violation)

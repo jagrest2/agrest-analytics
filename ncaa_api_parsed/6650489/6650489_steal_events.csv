@@ -1,0 +1,17 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650489,1st Half,14,18:02,Canisius,Penn St.,Canisius,Nate Fouts,"Nate Fouts, steal",0-0,player_event,18,Josh Reed turnover (lost ball) (Nate Fouts steals),1,1082.0,steal
+6650489,1st Half,18,17:51,Canisius,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, steal",0-0,player_event,23,Nate Fouts turnover (bad pass) (Thomas Allard steals),1,1071.0,steal
+6650489,1st Half,90,12:25,Canisius,Penn St.,Penn St.,Roberts Blums,"Roberts Blums, steal",8-19,player_event,95,Vinny Sigona turnover (bad pass) (Roberts Blums steals),1,745.0,steal
+6650489,1st Half,156,08:02,Canisius,Penn St.,Canisius,Jerry Guerrero,"Jerry Guerrero, steal",12-25,player_event,165,Roko Prkačin turnover (bad pass) (Jerry Guerrero steals),1,482.0,steal
+6650489,1st Half,199,04:38,Canisius,Penn St.,Canisius,Michael Wilson Jr.,"Michael Wilson Jr., steal",19-35,player_event,211,Jay Rodgers turnover (lost ball) (Michael Wilson Jr. steals),1,278.0,steal
+6650489,2nd Half,10,19:44,Canisius,Penn St.,Penn St.,Brant Byers,"Brant Byers, steal",26-47,player_event,10,Vinny Sigona turnover (bad pass) (Brant Byers steals),2,1184.0,steal
+6650489,2nd Half,25,17:06,Canisius,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, steal",30-52,player_event,29,Nate Fouts turnover (lost ball) (Ivan Juric steals),2,1026.0,steal
+6650489,2nd Half,65,13:11,Canisius,Penn St.,Penn St.,Josh Reed,"Josh Reed, steal",35-64,player_event,71,Nate Fouts turnover (bad pass) (Josh Reed steals),2,791.0,steal
+6650489,2nd Half,80,11:56,Canisius,Penn St.,Penn St.,François Wibaut,"François Wibaut, steal",35-68,player_event,88,Preist Ryan turnover (bad pass) (François Wibaut steals),2,716.0,steal
+6650489,2nd Half,108,10:17,Canisius,Penn St.,Canisius,Alex Mack,"Alex Mack, steal",38-70,player_event,115,Jay Rodgers turnover (bad pass) (Alex Mack steals),2,617.0,steal
+6650489,2nd Half,156,07:00,Canisius,Penn St.,Penn St.,Brant Byers,"Brant Byers, steal",44-79,player_event,163,Jerry Guerrero turnover (bad pass) (Brant Byers steals),2,420.0,steal
+6650489,2nd Half,173,04:53,Canisius,Penn St.,Canisius,Michael Wilson Jr.,"Michael Wilson Jr., steal",49-85,player_event,180,Roko Prkačin turnover (bad pass) (Michael Wilson Jr. steals),2,293.0,steal
+6650489,2nd Half,221,02:09,Canisius,Penn St.,Canisius,Jerry Guerrero,"Jerry Guerrero, steal",52-91,player_event,227,Reggie Grodin turnover (bad pass) (Jerry Guerrero steals),2,129.0,steal
+6650489,2nd Half,232,01:27,Canisius,Penn St.,Penn St.,Reggie Grodin,"Reggie Grodin, steal",54-93,player_event,237,Dorsett Mulcahy turnover (bad pass) (Reggie Grodin steals),2,87.0,steal
+6650489,2nd Half,236,01:02,Canisius,Penn St.,Penn St.,Reggie Grodin,"Reggie Grodin, steal",54-95,player_event,241,Alex Mack turnover (bad pass) (Reggie Grodin steals),2,62.0,steal
+6650489,2nd Half,251,00:04,Canisius,Penn St.,Penn St.,Aleksander Zečević,"Aleksander Zečević, steal",57-96,player_event,255,Will Fowler turnover (bad pass) (Aleksander Zečević steals),2,4.0,steal

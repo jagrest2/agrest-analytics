@@ -1,0 +1,62 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652457,1st Half,3,19:29,Niagara,West Virginia,Niagara,Bastien Rieber,"Bastien Rieber, rebound defensive",0-0,player_event,4,Bastien Rieber defensive rebound,1,1169.0,rebound,defensive,player,False
+6652457,1st Half,6,18:45,Niagara,West Virginia,Niagara,Bastien Rieber,"Bastien Rieber, rebound defensive",3-0,player_event,8,Bastien Rieber defensive rebound,1,1125.0,rebound,defensive,player,False
+6652457,1st Half,10,18:25,Niagara,West Virginia,Niagara,Team,"Team, rebound defensive",3-0,player_event,13,Team defensive rebound,1,1105.0,rebound,defensive,team,False
+6652457,1st Half,15,17:28,Niagara,West Virginia,West Virginia,Mouhamed Sylla,"Mouhamed Sylla, rebound defensive",5-3,player_event,19,Mouhamed Sylla defensive rebound,1,1048.0,rebound,defensive,player,False
+6652457,1st Half,35,16:48,Niagara,West Virginia,West Virginia,Javan Buchanan,"Javan Buchanan, rebound defensive",8-5,player_event,37,Javan Buchanan defensive rebound,1,1008.0,rebound,defensive,player,False
+6652457,1st Half,37,16:26,Niagara,West Virginia,Niagara,Ruey Ruey,"Ruey Ruey, rebound defensive",8-5,player_event,40,Ruey Ruey defensive rebound,1,986.0,rebound,defensive,player,False
+6652457,1st Half,40,16:00,Niagara,West Virginia,West Virginia,Joson Sanon,"Joson Sanon, rebound defensive",10-5,player_event,44,Joson Sanon defensive rebound,1,960.0,rebound,defensive,player,False
+6652457,1st Half,44,15:36,Niagara,West Virginia,West Virginia,Miles Sadler,"Miles Sadler, rebound defensive",10-5,player_event,49,Miles Sadler defensive rebound,1,936.0,rebound,defensive,player,False
+6652457,1st Half,46,15:27,Niagara,West Virginia,Niagara,Bastien Rieber,"Bastien Rieber, rebound defensive",10-5,player_event,52,Bastien Rieber defensive rebound,1,927.0,rebound,defensive,player,False
+6652457,1st Half,59,14:45,Niagara,West Virginia,West Virginia,Team,"Team, rebound defensive",13-5,player_event,64,Team defensive rebound,1,885.0,rebound,defensive,team,False
+6652457,1st Half,79,12:34,Niagara,West Virginia,West Virginia,Joson Sanon,"Joson Sanon, rebound defensive",16-10,player_event,83,Joson Sanon defensive rebound,1,754.0,rebound,defensive,player,False
+6652457,1st Half,89,11:49,Niagara,West Virginia,West Virginia,Mouhamed Sylla,"Mouhamed Sylla, rebound defensive",16-12,player_event,94,Mouhamed Sylla defensive rebound,1,709.0,rebound,defensive,player,False
+6652457,1st Half,109,10:00,Niagara,West Virginia,West Virginia,Mouhamed Sylla,"Mouhamed Sylla, rebound defensive",16-20,player_event,115,Mouhamed Sylla defensive rebound,1,600.0,rebound,defensive,player,False
+6652457,1st Half,122,09:44,Niagara,West Virginia,Niagara,Ruey Ruey,"Ruey Ruey, rebound defensive",16-22,player_event,127,Ruey Ruey defensive rebound,1,584.0,rebound,defensive,player,False
+6652457,1st Half,124,09:14,Niagara,West Virginia,West Virginia,Mouhamed Sylla,"Mouhamed Sylla, rebound defensive",16-22,player_event,130,Mouhamed Sylla defensive rebound,1,554.0,rebound,defensive,player,False
+6652457,1st Half,127,08:43,Niagara,West Virginia,West Virginia,Brenen Lorient,"Brenen Lorient, rebound defensive",16-24,player_event,134,Brenen Lorient defensive rebound,1,523.0,rebound,defensive,player,False
+6652457,1st Half,150,06:32,Niagara,West Virginia,Niagara,Bastien Rieber,"Bastien Rieber, rebound defensive",21-29,player_event,157,Bastien Rieber defensive rebound,1,392.0,rebound,defensive,player,False
+6652457,1st Half,154,06:17,Niagara,West Virginia,Niagara,Team,"Team, rebound defensive",21-29,player_event,160,Team defensive rebound,1,377.0,rebound,defensive,team,False
+6652457,1st Half,158,06:14,Niagara,West Virginia,West Virginia,Javan Buchanan,"Javan Buchanan, rebound defensive",21-29,player_event,164,Javan Buchanan defensive rebound,1,374.0,rebound,defensive,player,False
+6652457,1st Half,170,04:54,Niagara,West Virginia,West Virginia,Brenen Lorient,"Brenen Lorient, rebound defensive",21-35,player_event,176,Brenen Lorient defensive rebound,1,294.0,rebound,defensive,player,False
+6652457,1st Half,172,04:40,Niagara,West Virginia,Niagara,Bastien Rieber,"Bastien Rieber, rebound defensive",21-35,player_event,179,Bastien Rieber defensive rebound,1,280.0,rebound,defensive,player,False
+6652457,1st Half,175,04:06,Niagara,West Virginia,Niagara,Trenton Walters,"Trenton Walters, rebound defensive",23-35,player_event,183,Trenton Walters defensive rebound,1,246.0,rebound,defensive,player,False
+6652457,1st Half,183,03:41,Niagara,West Virginia,West Virginia,Joson Sanon,"Joson Sanon, rebound defensive",23-35,player_event,191,Joson Sanon defensive rebound,1,221.0,rebound,defensive,player,False
+6652457,1st Half,185,03:34,Niagara,West Virginia,Niagara,Ruey Ruey,"Ruey Ruey, rebound defensive",23-35,player_event,194,Ruey Ruey defensive rebound,1,214.0,rebound,defensive,player,False
+6652457,1st Half,199,02:37,Niagara,West Virginia,West Virginia,Martin Somerville,"Martin Somerville, rebound defensive",26-37,player_event,209,Martin Somerville defensive rebound,1,157.0,rebound,defensive,player,False
+6652457,1st Half,201,02:30,Niagara,West Virginia,Niagara,Daniel Emokhare,"Daniel Emokhare, rebound defensive",26-37,player_event,212,Daniel Emokhare defensive rebound,1,150.0,rebound,defensive,player,False
+6652457,1st Half,203,02:22,Niagara,West Virginia,West Virginia,Finley Bizjack,"Finley Bizjack, rebound defensive",26-37,player_event,215,Finley Bizjack defensive rebound,1,142.0,rebound,defensive,player,False
+6652457,1st Half,216,00:48,Niagara,West Virginia,West Virginia,Seydou Traore,"Seydou Traore, rebound defensive",28-43,player_event,227,Seydou Traore defensive rebound,1,48.0,rebound,defensive,player,False
+6652457,1st Half,218,00:41,Niagara,West Virginia,Niagara,Daniel Emokhare,"Daniel Emokhare, rebound defensive",28-43,player_event,230,Daniel Emokhare defensive rebound,1,41.0,rebound,defensive,player,False
+6652457,1st Half,224,00:39,Niagara,West Virginia,West Virginia,Javan Buchanan,"Javan Buchanan, rebound defensive",28-43,player_event,235,Javan Buchanan defensive rebound,1,39.0,rebound,defensive,player,False
+6652457,1st Half,229,00:08,Niagara,West Virginia,Niagara,Cole Farrell,"Cole Farrell, rebound defensive",28-43,player_event,241,Cole Farrell defensive rebound,1,8.0,rebound,defensive,player,False
+6652457,1st Half,232,00:00,Niagara,West Virginia,Niagara,Team,"Team, rebound defensive",30-43,player_event,245,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6652457,2nd Half,16,19:44,Niagara,West Virginia,Niagara,Ruey Ruey,"Ruey Ruey, rebound defensive",30-44,player_event,15,Ruey Ruey defensive rebound,2,1184.0,rebound,defensive,player,False
+6652457,2nd Half,19,18:55,Niagara,West Virginia,Niagara,Ruey Ruey,"Ruey Ruey, rebound defensive",30-44,player_event,19,Ruey Ruey defensive rebound,2,1135.0,rebound,defensive,player,False
+6652457,2nd Half,21,18:44,Niagara,West Virginia,West Virginia,Mouhamed Sylla,"Mouhamed Sylla, rebound defensive",30-44,player_event,22,Mouhamed Sylla defensive rebound,2,1124.0,rebound,defensive,player,False
+6652457,2nd Half,38,17:05,Niagara,West Virginia,Niagara,Fidel Rotta,"Fidel Rotta, rebound defensive",35-49,player_event,38,Fidel Rotta defensive rebound,2,1025.0,rebound,defensive,player,False
+6652457,2nd Half,40,16:55,Niagara,West Virginia,West Virginia,Miles Sadler,"Miles Sadler, rebound defensive",35-49,player_event,41,Miles Sadler defensive rebound,2,1015.0,rebound,defensive,player,False
+6652457,2nd Half,42,16:47,Niagara,West Virginia,Niagara,Cole Farrell,"Cole Farrell, rebound defensive",35-49,player_event,44,Cole Farrell defensive rebound,2,1007.0,rebound,defensive,player,False
+6652457,2nd Half,61,15:22,Niagara,West Virginia,West Virginia,Team,"Team, rebound defensive",39-52,player_event,61,Team defensive rebound,2,922.0,rebound,defensive,team,False
+6652457,2nd Half,63,15:22,Niagara,West Virginia,West Virginia,Team,"Team, rebound defensive",39-52,player_event,63,Team defensive rebound,2,922.0,rebound,defensive,team,False
+6652457,2nd Half,65,14:57,Niagara,West Virginia,West Virginia,Martin Somerville,"Martin Somerville, rebound defensive",39-53,player_event,66,Martin Somerville defensive rebound,2,897.0,rebound,defensive,player,False
+6652457,2nd Half,77,13:35,Niagara,West Virginia,Niagara,Team,"Team, rebound defensive",39-56,player_event,78,Team defensive rebound,2,815.0,rebound,defensive,team,False
+6652457,2nd Half,83,13:03,Niagara,West Virginia,Niagara,Team,"Team, rebound defensive",39-56,player_event,85,Team defensive rebound,2,783.0,rebound,defensive,team,False
+6652457,2nd Half,88,12:49,Niagara,West Virginia,West Virginia,Amadou Seini,"Amadou Seini, rebound defensive",39-57,player_event,89,Amadou Seini defensive rebound,2,769.0,rebound,defensive,player,False
+6652457,2nd Half,107,11:10,Niagara,West Virginia,Niagara,Trenton Walters,"Trenton Walters, rebound defensive",39-65,player_event,109,Trenton Walters defensive rebound,2,670.0,rebound,defensive,player,False
+6652457,2nd Half,113,10:02,Niagara,West Virginia,West Virginia,Joson Sanon,"Joson Sanon, rebound defensive",41-68,player_event,116,Joson Sanon defensive rebound,2,602.0,rebound,defensive,player,False
+6652457,2nd Half,127,09:22,Niagara,West Virginia,West Virginia,Joson Sanon,"Joson Sanon, rebound defensive",41-71,player_event,131,Joson Sanon defensive rebound,2,562.0,rebound,defensive,player,False
+6652457,2nd Half,138,08:22,Niagara,West Virginia,West Virginia,Mouhamed Sylla,"Mouhamed Sylla, rebound defensive",41-73,player_event,143,Mouhamed Sylla defensive rebound,2,502.0,rebound,defensive,player,False
+6652457,2nd Half,142,08:22,Niagara,West Virginia,West Virginia,Team,"Team, rebound defensive",41-73,player_event,146,Team defensive rebound,2,502.0,rebound,defensive,team,False
+6652457,2nd Half,148,08:18,Niagara,West Virginia,West Virginia,Brenen Lorient,"Brenen Lorient, rebound defensive",41-73,player_event,152,Brenen Lorient defensive rebound,2,498.0,rebound,defensive,player,False
+6652457,2nd Half,150,08:17,Niagara,West Virginia,Niagara,Logan Woods,"Logan Woods, rebound defensive",41-73,player_event,155,Logan Woods defensive rebound,2,497.0,rebound,defensive,player,False
+6652457,2nd Half,152,07:55,Niagara,West Virginia,West Virginia,Brenen Lorient,"Brenen Lorient, rebound defensive",41-73,player_event,158,Brenen Lorient defensive rebound,2,475.0,rebound,defensive,player,False
+6652457,2nd Half,166,06:50,Niagara,West Virginia,Niagara,Trenton Walters,"Trenton Walters, rebound defensive",41-78,player_event,172,Trenton Walters defensive rebound,2,410.0,rebound,defensive,player,False
+6652457,2nd Half,171,05:57,Niagara,West Virginia,West Virginia,Martin Somerville,"Martin Somerville, rebound defensive",43-80,player_event,178,Martin Somerville defensive rebound,2,357.0,rebound,defensive,player,False
+6652457,2nd Half,199,04:01,Niagara,West Virginia,West Virginia,Aliou Dioum,"Aliou Dioum, rebound defensive",46-86,player_event,205,Aliou Dioum defensive rebound,2,241.0,rebound,defensive,player,False
+6652457,2nd Half,201,03:53,Niagara,West Virginia,Niagara,Team,"Team, rebound defensive",46-86,player_event,207,Team defensive rebound,2,233.0,rebound,defensive,team,False
+6652457,2nd Half,206,02:58,Niagara,West Virginia,West Virginia,Javan Buchanan,"Javan Buchanan, rebound defensive",46-89,player_event,213,Javan Buchanan defensive rebound,2,178.0,rebound,defensive,player,False
+6652457,2nd Half,208,02:43,Niagara,West Virginia,Niagara,Samuele Miccoli,"Samuele Miccoli, rebound defensive",46-89,player_event,216,Samuele Miccoli defensive rebound,2,163.0,rebound,defensive,player,False
+6652457,2nd Half,210,02:20,Niagara,West Virginia,West Virginia,Javan Buchanan,"Javan Buchanan, rebound defensive",46-89,player_event,219,Javan Buchanan defensive rebound,2,140.0,rebound,defensive,player,False
+6652457,2nd Half,227,00:47,Niagara,West Virginia,West Virginia,Jelani McKoy,"Jelani McKoy, rebound defensive",46-91,player_event,237,Jelani McKoy defensive rebound,2,47.0,rebound,defensive,player,False
+6652457,2nd Half,230,00:33,Niagara,West Virginia,West Virginia,Aliou Dioum,"Aliou Dioum, rebound defensive",46-91,player_event,241,Aliou Dioum defensive rebound,2,33.0,rebound,defensive,player,False

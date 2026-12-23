@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650807,1st Half,9,18:46,Buffalo,Marshall,Marshall,Colt Langdon,"Colt Langdon, turnover lostball",2-3,player_event,11,Colt Langdon turnover (lost ball),1,1126.0,turnover,player,lost_ball
+6650807,1st Half,37,15:17,Buffalo,Marshall,Buffalo,Jalen Pitre,"Jalen Pitre, turnover offensive",8-10,player_event,46,Jalen Pitre turnover (offensive foul),1,917.0,turnover,player,offensive
+6650807,1st Half,99,11:56,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, turnover traveling",10-17,player_event,106,Dylan Ducommun turnover (traveling),1,716.0,turnover,player,travel
+6650807,1st Half,111,10:59,Buffalo,Marshall,Marshall,Boubacar Djigo,"Boubacar Djigo, turnover lostball",11-20,player_event,117,Boubacar Djigo turnover (lost ball),1,659.0,turnover,player,lost_ball
+6650807,1st Half,167,06:29,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, turnover lostball",13-33,player_event,176,JJ Starling turnover (lost ball),1,389.0,turnover,player,lost_ball
+6650807,1st Half,169,06:24,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, turnover lostball",13-33,player_event,178,Noah Otshudi turnover (lost ball),1,384.0,turnover,player,lost_ball
+6650807,1st Half,191,05:12,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, turnover badpass",15-34,player_event,202,Noah Otshudi turnover (bad pass),1,312.0,turnover,player,bad_pass
+6650807,1st Half,252,00:57,Buffalo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, turnover lostball",23-43,player_event,265,Noah Otshudi turnover (lost ball),1,57.0,turnover,player,lost_ball
+6650807,1st Half,266,00:02,Buffalo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, turnover out of bounds",24-45,player_event,278,Fazl Oshodi turnover (out of bounds),1,2.0,turnover,player,other
+6650807,1st Half,273,00:02,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, turnover badpass",24-45,player_event,285,JJ Starling turnover (bad pass),1,2.0,turnover,player,bad_pass
+6650807,2nd Half,39,15:50,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, turnover lostball",31-55,player_event,40,Antoine Lorick III turnover (lost ball),2,950.0,turnover,player,lost_ball
+6650807,2nd Half,43,15:33,Buffalo,Marshall,Buffalo,Dylan Ducommun,"Dylan Ducommun, turnover traveling",31-58,player_event,44,Dylan Ducommun turnover (traveling),2,933.0,turnover,player,travel
+6650807,2nd Half,51,15:05,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, turnover lostball",31-61,player_event,52,JJ Starling turnover (lost ball),2,905.0,turnover,player,lost_ball
+6650807,2nd Half,85,13:08,Buffalo,Marshall,Buffalo,Mikkel Tyne,"Mikkel Tyne, turnover badpass",35-67,player_event,85,Mikkel Tyne turnover (bad pass),2,788.0,turnover,player,bad_pass
+6650807,2nd Half,104,12:00,Buffalo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, turnover badpass",39-69,player_event,105,Fazl Oshodi turnover (bad pass),2,720.0,turnover,player,bad_pass
+6650807,2nd Half,153,08:57,Buffalo,Marshall,Buffalo,JJ Starling,"JJ Starling, turnover badpass",42-71,player_event,156,JJ Starling turnover (bad pass),2,537.0,turnover,player,bad_pass
+6650807,2nd Half,189,06:19,Buffalo,Marshall,Buffalo,Antoine Lorick III,"Antoine Lorick III, turnover lostball",51-77,player_event,193,Antoine Lorick III turnover (lost ball),2,379.0,turnover,player,lost_ball
+6650807,2nd Half,213,04:31,Buffalo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, turnover badpass",54-84,player_event,218,Fazl Oshodi turnover (bad pass),2,271.0,turnover,player,bad_pass
+6650807,2nd Half,224,03:25,Buffalo,Marshall,Marshall,Thundering Herd,"Thundering Herd, turnover shot clock violation",60-84,player_event,229,Thundering Herd turnover (shot clock violation),2,205.0,turnover,player,other
+6650807,2nd Half,232,03:12,Buffalo,Marshall,Marshall,Bryce Slay,"Bryce Slay, turnover badpass",60-84,player_event,238,Bryce Slay turnover (bad pass),2,192.0,turnover,player,bad_pass
+6650807,2nd Half,256,00:09,Buffalo,Marshall,Marshall,Thundering Herd,"Thundering Herd, turnover shot clock violation",65-92,player_event,268,Thundering Herd turnover (shot clock violation),2,9.0,turnover,player,other

@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6624405,1st Half,16,18:18:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, turnover lostball",4-3,player_event,1,1098.0,turnover,player,lost_ball
+6624405,1st Half,22,17:27:00,Northern Ky.,UTEP,UTEP,Leif Moeller,"Leif Moeller, turnover badpass",7-5,player_event,1,1047.0,turnover,player,bad_pass
+6624405,1st Half,39,16:29:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, turnover badpass",9-5,player_event,1,989.0,turnover,player,bad_pass
+6624405,1st Half,49,16:06:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, turnover lostball",9-5,player_event,1,966.0,turnover,player,lost_ball
+6624405,1st Half,54,15:39:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, turnover dribbling",9-5,player_event,1,939.0,turnover,player,dribbling
+6624405,1st Half,100,12:13:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, turnover badpass",17-14,player_event,1,733.0,turnover,player,bad_pass
+6624405,1st Half,163,07:29:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, turnover outofbounds",25-24,player_event,1,449.0,turnover,player,other
+6624405,1st Half,189,05:30:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, turnover lostball",30-31,player_event,1,330.0,turnover,player,lost_ball
+6624405,1st Half,196,04:42:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, turnover badpass",32-33,player_event,1,282.0,turnover,player,bad_pass
+6624405,1st Half,203,04:09:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, turnover badpass",32-33,player_event,1,249.0,turnover,player,bad_pass
+6624405,1st Half,212,03:36:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, turnover badpass",32-33,player_event,1,216.0,turnover,player,bad_pass
+6624405,1st Half,237,02:27:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, turnover offensive",34-35,player_event,1,147.0,turnover,player,offensive
+6624405,1st Half,239,01:57:00,Northern Ky.,UTEP,Northern Ky.,Team,"Team, turnover shotclock team;",34-35,player_event,1,117.0,turnover,team,other
+6624405,2nd Half,36,17:09:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, turnover badpass",46-43,player_event,2,1029.0,turnover,player,bad_pass
+6624405,2nd Half,83,14:20:00,Northern Ky.,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, turnover outofbounds",55-48,player_event,2,860.0,turnover,player,other
+6624405,2nd Half,120,12:12:00,Northern Ky.,UTEP,UTEP,Isaiah Ward,"Isaiah Ward, turnover outofbounds",59-52,player_event,2,732.0,turnover,player,other
+6624405,2nd Half,124,11:59:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, turnover badpass",59-52,player_event,2,719.0,turnover,player,bad_pass
+6624405,2nd Half,127,11:33:00,Northern Ky.,UTEP,Northern Ky.,Donovan Rakotonanahary,"Donovan Rakotonanahary, turnover offensive",59-52,player_event,2,693.0,turnover,player,offensive
+6624405,2nd Half,149,10:18:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, turnover lostball",59-54,player_event,2,618.0,turnover,player,lost_ball
+6624405,2nd Half,203,06:24:00,Northern Ky.,UTEP,UTEP,Reese Miller,"Reese Miller, turnover lostball",65-62,player_event,2,384.0,turnover,player,lost_ball
+6624405,2nd Half,206,06:07:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, turnover badpass",65-62,player_event,2,367.0,turnover,player,bad_pass

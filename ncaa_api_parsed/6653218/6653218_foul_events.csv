@@ -1,0 +1,47 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653218,1st Half,2,19:47,Delaware,Wisconsin,Delaware,Steven Solano,"Steven Solano, foul personal",0-0,player_event,2,Steven Solano personal foul (Victory Onuetu draws the foul),1,1187.0,foul_committed,personal
+6653218,1st Half,3,19:47,Delaware,Wisconsin,Wisconsin,Victory Onuetu,"Victory Onuetu, foulon",0-0,player_event,2,Steven Solano personal foul (Victory Onuetu draws the foul),1,1187.0,foul_drawn,
+6653218,1st Half,73,12:54,Delaware,Wisconsin,Wisconsin,Will Garlock,"Will Garlock, foul personal",10-14,player_event,87,Will Garlock personal foul (Steven Solano draws the foul),1,774.0,foul_committed,personal
+6653218,1st Half,74,12:54,Delaware,Wisconsin,Delaware,Steven Solano,"Steven Solano, foulon",10-14,player_event,87,Will Garlock personal foul (Steven Solano draws the foul),1,774.0,foul_drawn,
+6653218,1st Half,100,10:48,Delaware,Wisconsin,Delaware,Steven Solano,"Steven Solano, foul shooting",13-14,player_event,118,Steven Solano shooting foul (Owen Foxwell draws the foul),1,648.0,foul_committed,shooting
+6653218,1st Half,101,10:48,Delaware,Wisconsin,Wisconsin,Owen Foxwell,"Owen Foxwell, foulon",13-14,player_event,118,Steven Solano shooting foul (Owen Foxwell draws the foul),1,648.0,foul_drawn,
+6653218,1st Half,109,10:11,Delaware,Wisconsin,Delaware,Alex Kazanecki,"Alex Kazanecki, foul shooting",13-15,player_event,127,Alex Kazanecki shooting foul (Nolan Winter draws the foul),1,611.0,foul_committed,shooting
+6653218,1st Half,110,10:11,Delaware,Wisconsin,Wisconsin,Nolan Winter,"Nolan Winter, foulon",13-15,player_event,127,Alex Kazanecki shooting foul (Nolan Winter draws the foul),1,611.0,foul_drawn,
+6653218,1st Half,130,09:16,Delaware,Wisconsin,Delaware,Jameel Brown,"Jameel Brown, foul personal",16-16,player_event,150,Jameel Brown personal foul (Austin Rapp draws the foul),1,556.0,foul_committed,personal
+6653218,1st Half,131,09:16,Delaware,Wisconsin,Wisconsin,Austin Rapp,"Austin Rapp, foulon",16-16,player_event,150,Jameel Brown personal foul (Austin Rapp draws the foul),1,556.0,foul_drawn,
+6653218,1st Half,147,07:05,Delaware,Wisconsin,Wisconsin,Nolan Winter,"Nolan Winter, foul personal",16-21,player_event,170,Nolan Winter personal foul (Kachi Nzeh draws the foul),1,425.0,foul_committed,personal
+6653218,1st Half,148,07:05,Delaware,Wisconsin,Delaware,Kachi Nzeh,"Kachi Nzeh, foulon",16-21,player_event,170,Nolan Winter personal foul (Kachi Nzeh draws the foul),1,425.0,foul_drawn,
+6653218,1st Half,190,02:50,Delaware,Wisconsin,Delaware,Kachi Nzeh,"Kachi Nzeh, foul shooting",26-27,player_event,218,Kachi Nzeh shooting foul (Victory Onuetu draws the foul),1,170.0,foul_committed,shooting
+6653218,1st Half,191,02:50,Delaware,Wisconsin,Wisconsin,Victory Onuetu,"Victory Onuetu, foulon",26-27,player_event,218,Kachi Nzeh shooting foul (Victory Onuetu draws the foul),1,170.0,foul_drawn,
+6653218,2nd Half,18,18:47,Delaware,Wisconsin,Wisconsin,Owen Foxwell,"Owen Foxwell, foul shooting",30-35,player_event,22,Owen Foxwell shooting foul (Chuck Bailey III draws the foul),2,1127.0,foul_committed,shooting
+6653218,2nd Half,19,18:47,Delaware,Wisconsin,Delaware,Chuck Bailey III,"Chuck Bailey III, foulon",30-35,player_event,22,Owen Foxwell shooting foul (Chuck Bailey III draws the foul),2,1127.0,foul_drawn,
+6653218,2nd Half,24,18:12,Delaware,Wisconsin,Delaware,Kachi Nzeh,"Kachi Nzeh, foul personal",35-35,player_event,28,Kachi Nzeh personal foul (Eian Elmer draws the foul),2,1092.0,foul_committed,personal
+6653218,2nd Half,25,18:12,Delaware,Wisconsin,Wisconsin,Eian Elmer,"Eian Elmer, foulon",35-35,player_event,28,Kachi Nzeh personal foul (Eian Elmer draws the foul),2,1092.0,foul_drawn,
+6653218,2nd Half,37,17:01,Delaware,Wisconsin,Delaware,Chuck Bailey III,"Chuck Bailey III, foul personal",37-38,player_event,43,Chuck Bailey III personal foul (Owen Foxwell draws the foul),2,1021.0,foul_committed,personal
+6653218,2nd Half,38,17:01,Delaware,Wisconsin,Wisconsin,Owen Foxwell,"Owen Foxwell, foulon",37-38,player_event,43,Chuck Bailey III personal foul (Owen Foxwell draws the foul),2,1021.0,foul_drawn,
+6653218,2nd Half,46,16:24,Delaware,Wisconsin,Delaware,Jameel Brown,"Jameel Brown, foul shooting",37-40,player_event,52,Jameel Brown shooting foul (Owen Foxwell draws the foul),2,984.0,foul_committed,shooting
+6653218,2nd Half,47,16:24,Delaware,Wisconsin,Wisconsin,Owen Foxwell,"Owen Foxwell, foulon",37-40,player_event,52,Jameel Brown shooting foul (Owen Foxwell draws the foul),2,984.0,foul_drawn,
+6653218,2nd Half,60,14:52,Delaware,Wisconsin,Wisconsin,Braeden Carrington,"Braeden Carrington, foul personal",37-45,player_event,65,Braeden Carrington personal foul (DeShawn Harris-Smith draws the foul),2,892.0,foul_committed,personal
+6653218,2nd Half,61,14:52,Delaware,Wisconsin,Delaware,DeShawn Harris-Smith,"DeShawn Harris-Smith, foulon",37-45,player_event,65,Braeden Carrington personal foul (DeShawn Harris-Smith draws the foul),2,892.0,foul_drawn,
+6653218,2nd Half,62,14:34,Delaware,Wisconsin,Wisconsin,Austin Rapp,"Austin Rapp, foul shooting",37-45,player_event,66,Austin Rapp shooting foul (Jameel Brown draws the foul),2,874.0,foul_committed,shooting
+6653218,2nd Half,63,14:34,Delaware,Wisconsin,Delaware,Jameel Brown,"Jameel Brown, foulon",37-45,player_event,66,Austin Rapp shooting foul (Jameel Brown draws the foul),2,874.0,foul_drawn,
+6653218,2nd Half,103,11:22,Delaware,Wisconsin,Wisconsin,Nolan Winter,"Nolan Winter, foul personal",41-50,player_event,112,Nolan Winter personal foul (Alex Kazanecki draws the foul),2,682.0,foul_committed,personal
+6653218,2nd Half,104,11:22,Delaware,Wisconsin,Delaware,Alex Kazanecki,"Alex Kazanecki, foulon",41-50,player_event,112,Nolan Winter personal foul (Alex Kazanecki draws the foul),2,682.0,foul_drawn,
+6653218,2nd Half,113,10:20,Delaware,Wisconsin,Wisconsin,Eian Elmer,"Eian Elmer, foul shooting",41-53,player_event,122,Eian Elmer shooting foul (Chuck Bailey III draws the foul),2,620.0,foul_committed,shooting
+6653218,2nd Half,114,10:20,Delaware,Wisconsin,Delaware,Chuck Bailey III,"Chuck Bailey III, foulon",41-53,player_event,122,Eian Elmer shooting foul (Chuck Bailey III draws the foul),2,620.0,foul_drawn,
+6653218,2nd Half,128,09:15,Delaware,Wisconsin,Delaware,Kachi Nzeh,"Kachi Nzeh, foul personal",46-55,player_event,136,Kachi Nzeh personal foul (Victory Onuetu draws the foul),2,555.0,foul_committed,personal
+6653218,2nd Half,129,09:15,Delaware,Wisconsin,Wisconsin,Victory Onuetu,"Victory Onuetu, foulon",46-55,player_event,136,Kachi Nzeh personal foul (Victory Onuetu draws the foul),2,555.0,foul_drawn,
+6653218,2nd Half,153,06:17,Delaware,Wisconsin,Delaware,Chuck Bailey III,"Chuck Bailey III, foul shooting",49-63,player_event,164,Chuck Bailey III shooting foul (Owen Foxwell draws the foul),2,377.0,foul_committed,shooting
+6653218,2nd Half,154,06:17,Delaware,Wisconsin,Wisconsin,Owen Foxwell,"Owen Foxwell, foulon",49-63,player_event,164,Chuck Bailey III shooting foul (Owen Foxwell draws the foul),2,377.0,foul_drawn,
+6653218,2nd Half,161,05:36,Delaware,Wisconsin,Delaware,Nick Petronio,"Nick Petronio, foul shooting",49-65,player_event,172,Nick Petronio shooting foul (Owen Foxwell draws the foul),2,336.0,foul_committed,shooting
+6653218,2nd Half,162,05:36,Delaware,Wisconsin,Wisconsin,Owen Foxwell,"Owen Foxwell, foulon",49-65,player_event,172,Nick Petronio shooting foul (Owen Foxwell draws the foul),2,336.0,foul_drawn,
+6653218,2nd Half,177,04:18,Delaware,Wisconsin,Delaware,Favour Egbuna,"Favour Egbuna, foul personal",52-69,player_event,189,Favour Egbuna personal foul (Eian Elmer draws the foul),2,258.0,foul_committed,personal
+6653218,2nd Half,178,04:18,Delaware,Wisconsin,Wisconsin,Eian Elmer,"Eian Elmer, foulon",52-69,player_event,189,Favour Egbuna personal foul (Eian Elmer draws the foul),2,258.0,foul_drawn,
+6653218,2nd Half,193,02:56,Delaware,Wisconsin,Delaware,Favour Egbuna,"Favour Egbuna, foul shooting",55-71,player_event,205,Favour Egbuna shooting foul (Nolan Winter draws the foul),2,176.0,foul_committed,shooting
+6653218,2nd Half,194,02:56,Delaware,Wisconsin,Wisconsin,Nolan Winter,"Nolan Winter, foulon",55-71,player_event,205,Favour Egbuna shooting foul (Nolan Winter draws the foul),2,176.0,foul_drawn,
+6653218,2nd Half,209,01:52,Delaware,Wisconsin,Wisconsin,Eian Elmer,"Eian Elmer, foul shooting",55-72,player_event,222,Eian Elmer shooting foul (Favour Egbuna draws the foul),2,112.0,foul_committed,shooting
+6653218,2nd Half,210,01:52,Delaware,Wisconsin,Delaware,Favour Egbuna,"Favour Egbuna, foulon",55-72,player_event,222,Eian Elmer shooting foul (Favour Egbuna draws the foul),2,112.0,foul_drawn,
+6653218,2nd Half,216,01:16,Delaware,Wisconsin,Wisconsin,Hayden Jones,"Hayden Jones, foul personal",56-72,player_event,228,Hayden Jones personal foul (Jayden Taylor draws the foul),2,76.0,foul_committed,personal
+6653218,2nd Half,217,01:16,Delaware,Wisconsin,Delaware,Jayden Taylor,"Jayden Taylor, foulon",56-72,player_event,228,Hayden Jones personal foul (Jayden Taylor draws the foul),2,76.0,foul_drawn,
+6653218,2nd Half,223,00:27,Delaware,Wisconsin,Delaware,Jafet Valencia,"Jafet Valencia, foul shooting",61-72,player_event,236,Jafet Valencia shooting foul (Zach Kinziger draws the foul),2,27.0,foul_committed,shooting
+6653218,2nd Half,224,00:27,Delaware,Wisconsin,Wisconsin,Zach Kinziger,"Zach Kinziger, foulon",61-72,player_event,236,Jafet Valencia shooting foul (Zach Kinziger draws the foul),2,27.0,foul_drawn,

@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6626536,1st Half,96,12:04:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Braelon Green,"Braelon Green, turnover badpass",13-14,player_event,1,724.0,turnover,player,bad_pass
+6626536,1st Half,129,09:17:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Tristan Thompson,"Tristan Thompson, turnover badpass",18-22,player_event,1,557.0,turnover,player,bad_pass
+6626536,1st Half,143,08:29:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kilian Brockhoff,"Kilian Brockhoff, turnover badpass",20-24,player_event,1,509.0,turnover,player,bad_pass
+6626536,1st Half,169,06:35:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jaylen Cross,"Jaylen Cross, turnover travel",22-26,player_event,1,395.0,turnover,player,travel
+6626536,1st Half,174,06:19:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kaden Johnson,"Kaden Johnson, turnover offensive",22-26,player_event,1,379.0,turnover,player,offensive
+6626536,1st Half,186,05:05:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, turnover outofbounds",25-28,player_event,1,305.0,turnover,player,other
+6626536,1st Half,190,04:12:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, turnover lostball",28-30,player_event,1,252.0,turnover,player,lost_ball
+6626536,1st Half,230,01:25:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, turnover offensive",33-32,player_event,1,85.0,turnover,player,offensive
+6626536,1st Half,233,01:20:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, turnover offensive",33-32,player_event,1,80.0,turnover,player,offensive
+6626536,2nd Half,9,19:59:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jordan Buzzard,"Jordan Buzzard, turnover lostball",34-37,player_event,2,1199.0,turnover,player,lost_ball
+6626536,2nd Half,21,18:50:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Team,"Team, turnover 5sec team;",36-37,player_event,2,1130.0,turnover,team,other
+6626536,2nd Half,47,17:44:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, turnover badpass",36-38,player_event,2,1064.0,turnover,player,bad_pass
+6626536,2nd Half,57,17:04:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Tristan Thompson,"Tristan Thompson, turnover lostball",38-38,player_event,2,1024.0,turnover,player,lost_ball
+6626536,2nd Half,83,14:57:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Darius Washington III,"Darius Washington III, turnover badpass",41-40,player_event,2,897.0,turnover,player,bad_pass
+6626536,2nd Half,94,13:51:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, turnover badpass",41-43,player_event,2,831.0,turnover,player,bad_pass
+6626536,2nd Half,103,12:58:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jaylen Cross,"Jaylen Cross, turnover lostball",41-43,player_event,2,778.0,turnover,player,lost_ball
+6626536,2nd Half,182,07:07:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Caleb Middleton,"Caleb Middleton, turnover offensive",56-55,player_event,2,427.0,turnover,player,offensive
+6626536,2nd Half,186,07:04:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, turnover offensive",56-55,player_event,2,424.0,turnover,player,offensive
+6626536,2nd Half,227,04:10:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jaylen Cross,"Jaylen Cross, turnover badpass",58-59,player_event,2,250.0,turnover,player,bad_pass
+6626536,2nd Half,282,00:09:40,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, turnover lostball",67-65,player_event,2,9.4,turnover,player,lost_ball

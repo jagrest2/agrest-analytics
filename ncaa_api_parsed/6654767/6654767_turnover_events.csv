@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654767,1st Half,22,18:17,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, turnover lostball",3-4,player_event,22,Anthony Finkley turnover (lost ball),1,1097.0,turnover,player,lost_ball
+6654767,1st Half,107,12:09,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, turnover badpass",18-13,player_event,118,Vasean Allette turnover (bad pass),1,729.0,turnover,player,bad_pass
+6654767,1st Half,121,11:50,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, turnover lostball",18-14,player_event,131,Vasean Allette turnover (lost ball),1,710.0,turnover,player,lost_ball
+6654767,1st Half,123,11:46,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, turnover badpass",18-14,player_event,133,Rob Dockery turnover (bad pass),1,706.0,turnover,player,bad_pass
+6654767,1st Half,131,11:09,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, turnover lostball",18-16,player_event,143,Ryan Bewley turnover (lost ball),1,669.0,turnover,player,lost_ball
+6654767,1st Half,146,10:31,LIU,La Salle,LIU,Josh Pickett,"Josh Pickett, turnover lostball",18-16,player_event,158,Josh Pickett turnover (lost ball),1,631.0,turnover,player,lost_ball
+6654767,1st Half,151,10:20,LIU,La Salle,La Salle,Devin Booker,"Devin Booker, turnover lostball",18-16,player_event,163,Devin Booker turnover (lost ball),1,620.0,turnover,player,lost_ball
+6654767,1st Half,163,09:52,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, turnover lostball",18-16,player_event,175,Tyrell Bowles turnover (lost ball),1,592.0,turnover,player,lost_ball
+6654767,1st Half,178,08:21,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, turnover badpass",23-19,player_event,193,Kam Burton turnover (bad pass),1,501.0,turnover,player,bad_pass
+6654767,1st Half,184,07:34,LIU,La Salle,LIU,Josh Pickett,"Josh Pickett, turnover lostball",23-22,player_event,200,Josh Pickett turnover (lost ball),1,454.0,turnover,player,lost_ball
+6654767,1st Half,197,06:53,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, turnover badpass",23-25,player_event,213,Vasean Allette turnover (bad pass),1,413.0,turnover,player,bad_pass
+6654767,1st Half,230,03:40,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, turnover badpass",27-33,player_event,250,Daquan Davis turnover (bad pass),1,220.0,turnover,player,bad_pass
+6654767,1st Half,232,03:37,LIU,La Salle,La Salle,RJ Smith,"RJ Smith, turnover lostball",27-33,player_event,252,RJ Smith turnover (lost ball),1,217.0,turnover,player,lost_ball
+6654767,1st Half,236,03:24,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, turnover out of bounds",27-33,player_event,257,Joshua Skinner turnover (out of bounds),1,204.0,turnover,player,other
+6654767,1st Half,275,01:07,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, turnover traveling",34-35,player_event,294,Anthony Finkley turnover (traveling),1,67.0,turnover,player,travel
+6654767,2nd Half,18,19:22,LIU,La Salle,LIU,Justin Johnson,"Justin Johnson, turnover badpass",37-41,player_event,18,Justin Johnson turnover (bad pass),2,1162.0,turnover,player,bad_pass
+6654767,2nd Half,37,16:59,LIU,La Salle,La Salle,Noah Collier,"Noah Collier, turnover offensive",39-46,player_event,38,Noah Collier turnover (offensive foul),2,1019.0,turnover,player,offensive
+6654767,2nd Half,66,14:40,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, turnover badpass",44-51,player_event,68,Rob Dockery turnover (bad pass),2,880.0,turnover,player,bad_pass
+6654767,2nd Half,79,13:55,LIU,La Salle,La Salle,RJ Smith,"RJ Smith, turnover badpass",47-51,player_event,81,RJ Smith turnover (bad pass),2,835.0,turnover,player,bad_pass
+6654767,2nd Half,97,12:59,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, turnover badpass",50-51,player_event,100,Daquan Davis turnover (bad pass),2,779.0,turnover,player,bad_pass
+6654767,2nd Half,103,12:40,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, turnover badpass",50-53,player_event,105,Vasean Allette turnover (bad pass),2,760.0,turnover,player,bad_pass
+6654767,2nd Half,144,10:05,LIU,La Salle,LIU,Xinyi Li,"Xinyi Li, turnover badpass",57-60,player_event,151,Xinyi Li turnover (bad pass),2,605.0,turnover,player,bad_pass
+6654767,2nd Half,164,07:25,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, turnover badpass",61-70,player_event,171,Vasean Allette turnover (bad pass),2,445.0,turnover,player,bad_pass
+6654767,2nd Half,166,07:18,LIU,La Salle,La Salle,Jaden Johnson,"Jaden Johnson, turnover badpass",61-70,player_event,173,Jaden Johnson turnover (bad pass),2,438.0,turnover,player,bad_pass
+6654767,2nd Half,168,06:58,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, turnover lostball",61-70,player_event,175,Tyrell Bowles turnover (lost ball),2,418.0,turnover,player,lost_ball
+6654767,2nd Half,170,06:55,LIU,La Salle,La Salle,Vice Zanki,"Vice Zanki, turnover badpass",61-70,player_event,177,Vice Zanki turnover (bad pass),2,415.0,turnover,player,bad_pass
+6654767,2nd Half,205,03:25,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, turnover lostball",69-77,player_event,214,Rob Dockery turnover (lost ball),2,205.0,turnover,player,lost_ball
+6654767,2nd Half,209,03:16,LIU,La Salle,LIU,Vasean Allette,"Vasean Allette, turnover lostball",69-77,player_event,219,Vasean Allette turnover (lost ball),2,196.0,turnover,player,lost_ball
+6654767,2nd Half,256,00:16,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, turnover badpass",80-88,player_event,263,Daquan Davis turnover (bad pass),2,16.0,turnover,player,bad_pass

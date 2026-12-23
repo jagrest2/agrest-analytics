@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653971,1st Half,3,19:40,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",0-0,player_event,4,Demetrius Lilley defensive rebound,1,1180.0,rebound,defensive,player,False
+6653971,1st Half,9,19:31,Rider,Binghamton,Binghamton,Team,"Team, rebound defensive",0-0,player_event,9,Team defensive rebound,1,1171.0,rebound,defensive,team,False
+6653971,1st Half,14,18:40,Rider,Binghamton,Rider,Ty Bevins,"Ty Bevins, rebound defensive",0-1,player_event,14,Ty Bevins defensive rebound,1,1120.0,rebound,defensive,player,False
+6653971,1st Half,16,18:26,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, rebound defensive",0-1,player_event,17,Jeremiah Quigley defensive rebound,1,1106.0,rebound,defensive,player,False
+6653971,1st Half,21,17:40,Rider,Binghamton,Rider,Bryce Baker,"Bryce Baker, rebound defensive",2-3,player_event,23,Bryce Baker defensive rebound,1,1060.0,rebound,defensive,player,False
+6653971,1st Half,29,16:26,Rider,Binghamton,Rider,Team,"Team, rebound defensive",5-5,player_event,32,Team defensive rebound,1,986.0,rebound,defensive,team,False
+6653971,1st Half,35,16:13,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",7-5,player_event,37,Demetrius Lilley defensive rebound,1,973.0,rebound,defensive,player,False
+6653971,1st Half,38,15:29,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, rebound defensive",7-7,player_event,41,Jeremiah Quigley defensive rebound,1,929.0,rebound,defensive,player,False
+6653971,1st Half,42,15:02,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, rebound defensive",7-10,player_event,46,Jeremiah Quigley defensive rebound,1,902.0,rebound,defensive,player,False
+6653971,1st Half,48,14:38,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",7-12,player_event,53,Demetrius Lilley defensive rebound,1,878.0,rebound,defensive,player,False
+6653971,1st Half,54,14:07,Rider,Binghamton,Rider,Rich Brisco,"Rich Brisco, rebound defensive",7-15,player_event,60,Rich Brisco defensive rebound,1,847.0,rebound,defensive,player,False
+6653971,1st Half,58,13:49,Rider,Binghamton,Binghamton,Team,"Team, rebound defensive",7-15,player_event,65,Team defensive rebound,1,829.0,rebound,defensive,team,False
+6653971,1st Half,64,12:49,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, rebound defensive",9-17,player_event,72,Dylan Godfrey defensive rebound,1,769.0,rebound,defensive,player,False
+6653971,1st Half,66,12:29,Rider,Binghamton,Rider,Bryce Baker,"Bryce Baker, rebound defensive",9-17,player_event,75,Bryce Baker defensive rebound,1,749.0,rebound,defensive,player,False
+6653971,1st Half,75,11:00,Rider,Binghamton,Rider,Team,"Team, rebound defensive",13-22,player_event,85,Team defensive rebound,1,660.0,rebound,defensive,team,False
+6653971,1st Half,82,10:36,Rider,Binghamton,Binghamton,Jayden Kelsey,"Jayden Kelsey, rebound defensive",13-22,player_event,93,Jayden Kelsey defensive rebound,1,636.0,rebound,defensive,player,False
+6653971,1st Half,84,10:11,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",13-22,player_event,96,Demetrius Lilley defensive rebound,1,611.0,rebound,defensive,player,False
+6653971,1st Half,89,09:15,Rider,Binghamton,Rider,Team,"Team, rebound defensive",16-24,player_event,102,Team defensive rebound,1,555.0,rebound,defensive,team,False
+6653971,1st Half,111,08:06,Rider,Binghamton,Rider,JJ Washington,"JJ Washington, rebound defensive",19-28,player_event,123,JJ Washington defensive rebound,1,486.0,rebound,defensive,player,False
+6653971,1st Half,113,07:49,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",19-28,player_event,126,Demetrius Lilley defensive rebound,1,469.0,rebound,defensive,player,False
+6653971,1st Half,127,07:33,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, rebound defensive",19-30,player_event,140,Dylan Godfrey defensive rebound,1,453.0,rebound,defensive,player,False
+6653971,1st Half,130,06:40,Rider,Binghamton,Rider,Mark Butler,"Mark Butler, rebound defensive",19-32,player_event,144,Mark Butler defensive rebound,1,400.0,rebound,defensive,player,False
+6653971,1st Half,132,06:30,Rider,Binghamton,Rider,Team,"Team, rebound defensive",19-32,player_event,147,Team defensive rebound,1,390.0,rebound,defensive,team,False
+6653971,1st Half,138,06:16,Rider,Binghamton,Rider,Team,"Team, rebound defensive",19-32,player_event,154,Team defensive rebound,1,376.0,rebound,defensive,team,False
+6653971,1st Half,146,05:55,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, rebound defensive",19-32,player_event,162,Jeremiah Quigley defensive rebound,1,355.0,rebound,defensive,player,False
+6653971,1st Half,148,05:45,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",19-32,player_event,165,Demetrius Lilley defensive rebound,1,345.0,rebound,defensive,player,False
+6653971,1st Half,153,04:46,Rider,Binghamton,Rider,Bryce Baker,"Bryce Baker, rebound defensive",21-32,player_event,171,Bryce Baker defensive rebound,1,286.0,rebound,defensive,player,False
+6653971,1st Half,156,04:01,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",23-32,player_event,175,Demetrius Lilley defensive rebound,1,241.0,rebound,defensive,player,False
+6653971,1st Half,165,03:56,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",23-32,player_event,184,Demetrius Lilley defensive rebound,1,236.0,rebound,defensive,player,False
+6653971,1st Half,169,03:06,Rider,Binghamton,Rider,Rich Brisco,"Rich Brisco, rebound defensive",23-32,player_event,189,Rich Brisco defensive rebound,1,186.0,rebound,defensive,player,False
+6653971,1st Half,174,02:36,Rider,Binghamton,Rider,Ty Bevins,"Ty Bevins, rebound defensive",25-35,player_event,195,Ty Bevins defensive rebound,1,156.0,rebound,defensive,player,False
+6653971,1st Half,176,02:30,Rider,Binghamton,Rider,Horace Simmons Jr.,"Horace Simmons Jr., rebound defensive",25-35,player_event,198,Horace Simmons Jr. defensive rebound,1,150.0,rebound,defensive,player,False
+6653971,1st Half,183,01:50,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",28-38,player_event,205,Demetrius Lilley defensive rebound,1,110.0,rebound,defensive,player,False
+6653971,1st Half,185,01:36,Rider,Binghamton,Binghamton,Team,"Team, rebound defensive",28-38,player_event,208,Team defensive rebound,1,96.0,rebound,defensive,team,False
+6653971,1st Half,191,01:18,Rider,Binghamton,Rider,Rich Brisco,"Rich Brisco, rebound defensive",28-38,player_event,215,Rich Brisco defensive rebound,1,78.0,rebound,defensive,player,False
+6653971,2nd Half,10,19:29,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",32-42,player_event,11,Demetrius Lilley defensive rebound,2,1169.0,rebound,defensive,player,False
+6653971,2nd Half,15,18:44,Rider,Binghamton,Rider,Rich Brisco,"Rich Brisco, rebound defensive",34-44,player_event,17,Rich Brisco defensive rebound,2,1124.0,rebound,defensive,player,False
+6653971,2nd Half,17,18:23,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",34-44,player_event,20,Demetrius Lilley defensive rebound,2,1103.0,rebound,defensive,player,False
+6653971,2nd Half,19,17:58,Rider,Binghamton,Rider,Bryce Baker,"Bryce Baker, rebound defensive",34-44,player_event,23,Bryce Baker defensive rebound,2,1078.0,rebound,defensive,player,False
+6653971,2nd Half,21,17:48,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, rebound defensive",34-44,player_event,26,Jeremiah Quigley defensive rebound,2,1068.0,rebound,defensive,player,False
+6653971,2nd Half,23,17:31,Rider,Binghamton,Rider,Khalil Farmer,"Khalil Farmer, rebound defensive",34-44,player_event,29,Khalil Farmer defensive rebound,2,1051.0,rebound,defensive,player,False
+6653971,2nd Half,30,16:33,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, rebound defensive",36-47,player_event,37,Jeremiah Quigley defensive rebound,2,993.0,rebound,defensive,player,False
+6653971,2nd Half,34,15:48,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, rebound defensive",36-49,player_event,42,Jeremiah Quigley defensive rebound,2,948.0,rebound,defensive,player,False
+6653971,2nd Half,43,15:46,Rider,Binghamton,Rider,Kam Wylie,"Kam Wylie, rebound defensive",36-50,player_event,50,Kam Wylie defensive rebound,2,946.0,rebound,defensive,player,False
+6653971,2nd Half,45,15:20,Rider,Binghamton,Rider,Kam Wylie,"Kam Wylie, rebound defensive",36-50,player_event,53,Kam Wylie defensive rebound,2,920.0,rebound,defensive,player,False
+6653971,2nd Half,49,14:59,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, rebound defensive",36-50,player_event,57,Jeremiah Quigley defensive rebound,2,899.0,rebound,defensive,player,False
+6653971,2nd Half,53,14:32,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, rebound defensive",36-52,player_event,62,Dylan Godfrey defensive rebound,2,872.0,rebound,defensive,player,False
+6653971,2nd Half,65,13:49,Rider,Binghamton,Rider,Ty Bevins,"Ty Bevins, rebound defensive",38-54,player_event,74,Ty Bevins defensive rebound,2,829.0,rebound,defensive,player,False
+6653971,2nd Half,67,13:39,Rider,Binghamton,Rider,Mark Butler,"Mark Butler, rebound defensive",38-54,player_event,77,Mark Butler defensive rebound,2,819.0,rebound,defensive,player,False
+6653971,2nd Half,71,13:39,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",39-54,player_event,80,Demetrius Lilley defensive rebound,2,819.0,rebound,defensive,player,False
+6653971,2nd Half,73,13:20,Rider,Binghamton,Rider,Khalil Farmer,"Khalil Farmer, rebound defensive",39-54,player_event,83,Khalil Farmer defensive rebound,2,800.0,rebound,defensive,player,False
+6653971,2nd Half,75,13:06,Rider,Binghamton,Binghamton,Kofi Peyton,"Kofi Peyton, rebound defensive",39-54,player_event,86,Kofi Peyton defensive rebound,2,786.0,rebound,defensive,player,False
+6653971,2nd Half,135,07:53,Rider,Binghamton,Binghamton,Jayden Lemond,"Jayden Lemond, rebound defensive",47-63,player_event,140,Jayden Lemond defensive rebound,2,473.0,rebound,defensive,player,False
+6653971,2nd Half,137,07:48,Rider,Binghamton,Rider,Mark Butler,"Mark Butler, rebound defensive",47-63,player_event,143,Mark Butler defensive rebound,2,468.0,rebound,defensive,player,False
+6653971,2nd Half,139,07:44,Rider,Binghamton,Rider,Segun Ezekiel Obe,"Segun Ezekiel Obe, rebound defensive",47-63,player_event,146,Segun Ezekiel Obe defensive rebound,2,464.0,rebound,defensive,player,False
+6653971,2nd Half,147,06:21,Rider,Binghamton,Rider,Horace Simmons Jr.,"Horace Simmons Jr., rebound defensive",50-65,player_event,155,Horace Simmons Jr. defensive rebound,2,381.0,rebound,defensive,player,False
+6653971,2nd Half,157,04:56,Rider,Binghamton,Binghamton,Kofi Peyton,"Kofi Peyton, rebound defensive",52-67,player_event,165,Kofi Peyton defensive rebound,2,296.0,rebound,defensive,player,False
+6653971,2nd Half,163,04:29,Rider,Binghamton,Rider,Segun Ezekiel Obe,"Segun Ezekiel Obe, rebound defensive",52-67,player_event,172,Segun Ezekiel Obe defensive rebound,2,269.0,rebound,defensive,player,False
+6653971,2nd Half,165,04:18,Rider,Binghamton,Rider,Kam Wylie,"Kam Wylie, rebound defensive",52-67,player_event,175,Kam Wylie defensive rebound,2,258.0,rebound,defensive,player,False
+6653971,2nd Half,171,03:52,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, rebound defensive",54-67,player_event,181,Dylan Godfrey defensive rebound,2,232.0,rebound,defensive,player,False
+6653971,2nd Half,175,03:36,Rider,Binghamton,Rider,Segun Ezekiel Obe,"Segun Ezekiel Obe, rebound defensive",54-67,player_event,186,Segun Ezekiel Obe defensive rebound,2,216.0,rebound,defensive,player,False
+6653971,2nd Half,182,02:55,Rider,Binghamton,Binghamton,Team,"Team, rebound defensive",56-67,player_event,192,Team defensive rebound,2,175.0,rebound,defensive,team,False
+6653971,2nd Half,192,01:19,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",60-70,player_event,202,Demetrius Lilley defensive rebound,2,79.0,rebound,defensive,player,False
+6653971,2nd Half,197,01:00,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, rebound defensive",60-73,player_event,207,Demetrius Lilley defensive rebound,2,60.0,rebound,defensive,player,False

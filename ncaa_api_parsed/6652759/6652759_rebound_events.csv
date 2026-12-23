@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652759,1st Half,3,19:38,Chattanooga,Penn St.,Chattanooga,Lenny Anigbata,"Lenny Anigbata, rebound defensive",0-0,player_event,4,Lenny Anigbata defensive rebound,1,1178.0,rebound,defensive,player,False
+6652759,1st Half,5,19:12,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",0-0,player_event,7,Ivan Juric defensive rebound,1,1152.0,rebound,defensive,player,False
+6652759,1st Half,12,17:47,Chattanooga,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",2-6,player_event,15,Dasonte Bowen defensive rebound,1,1067.0,rebound,defensive,player,False
+6652759,1st Half,42,15:27,Chattanooga,Penn St.,Chattanooga,Lenny Anigbata,"Lenny Anigbata, rebound defensive",11-11,player_event,43,Lenny Anigbata defensive rebound,1,927.0,rebound,defensive,player,False
+6652759,1st Half,44,15:27,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",11-11,player_event,46,Roko Prkačin defensive rebound,1,927.0,rebound,defensive,player,False
+6652759,1st Half,48,15:02,Chattanooga,Penn St.,Penn St.,François Wibaut,"François Wibaut, rebound defensive",11-11,player_event,51,François Wibaut defensive rebound,1,902.0,rebound,defensive,player,False
+6652759,1st Half,50,14:31,Chattanooga,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",11-11,player_event,54,Thomas Allard defensive rebound,1,871.0,rebound,defensive,player,False
+6652759,1st Half,64,14:19,Chattanooga,Penn St.,Chattanooga,Team,"Team, rebound defensive",11-14,player_event,66,Team defensive rebound,1,859.0,rebound,defensive,team,False
+6652759,1st Half,70,14:17,Chattanooga,Penn St.,Penn St.,Brant Byers,"Brant Byers, rebound defensive",11-14,player_event,72,Brant Byers defensive rebound,1,857.0,rebound,defensive,player,False
+6652759,1st Half,78,13:11,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",13-19,player_event,81,Roko Prkačin defensive rebound,1,791.0,rebound,defensive,player,False
+6652759,1st Half,80,13:05,Chattanooga,Penn St.,Penn St.,Team,"Team, rebound defensive",13-19,player_event,84,Team defensive rebound,1,785.0,rebound,defensive,team,False
+6652759,1st Half,90,12:54,Chattanooga,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",13-19,player_event,94,Josh Reed defensive rebound,1,774.0,rebound,defensive,player,False
+6652759,1st Half,97,12:15,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",13-21,player_event,102,Ivan Juric defensive rebound,1,735.0,rebound,defensive,player,False
+6652759,1st Half,111,10:59,Chattanooga,Penn St.,Chattanooga,Sean Cusano,"Sean Cusano, rebound defensive",18-23,player_event,115,Sean Cusano defensive rebound,1,659.0,rebound,defensive,player,False
+6652759,1st Half,113,10:50,Chattanooga,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",18-23,player_event,118,Dasonte Bowen defensive rebound,1,650.0,rebound,defensive,player,False
+6652759,1st Half,122,10:22,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",18-23,player_event,127,Roko Prkačin defensive rebound,1,622.0,rebound,defensive,player,False
+6652759,1st Half,139,09:14,Chattanooga,Penn St.,Penn St.,Team,"Team, rebound defensive",20-27,player_event,142,Team defensive rebound,1,554.0,rebound,defensive,team,False
+6652759,1st Half,143,08:58,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",20-28,player_event,147,Roko Prkačin defensive rebound,1,538.0,rebound,defensive,player,False
+6652759,1st Half,157,07:47,Chattanooga,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",22-33,player_event,161,Dasonte Bowen defensive rebound,1,467.0,rebound,defensive,player,False
+6652759,1st Half,161,07:37,Chattanooga,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",22-33,player_event,165,Dasonte Bowen defensive rebound,1,457.0,rebound,defensive,player,False
+6652759,1st Half,165,07:09,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",22-35,player_event,169,Roko Prkačin defensive rebound,1,429.0,rebound,defensive,player,False
+6652759,1st Half,191,05:54,Chattanooga,Penn St.,Chattanooga,Sean Cusano,"Sean Cusano, rebound defensive",24-40,player_event,192,Sean Cusano defensive rebound,1,354.0,rebound,defensive,player,False
+6652759,1st Half,193,05:35,Chattanooga,Penn St.,Chattanooga,John Fleeman,"John Fleeman, rebound defensive",24-40,player_event,195,John Fleeman defensive rebound,1,335.0,rebound,defensive,player,False
+6652759,1st Half,206,05:15,Chattanooga,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",24-42,player_event,207,Josh Reed defensive rebound,1,315.0,rebound,defensive,player,False
+6652759,1st Half,220,04:17,Chattanooga,Penn St.,Penn St.,Team,"Team, rebound defensive",24-44,player_event,221,Team defensive rebound,1,257.0,rebound,defensive,team,False
+6652759,1st Half,222,04:02,Chattanooga,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",24-44,player_event,224,Josh Reed defensive rebound,1,242.0,rebound,defensive,player,False
+6652759,1st Half,227,03:31,Chattanooga,Penn St.,Chattanooga,Yonatan Levy,"Yonatan Levy, rebound defensive",24-46,player_event,230,Yonatan Levy defensive rebound,1,211.0,rebound,defensive,player,False
+6652759,1st Half,234,03:26,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",25-46,player_event,236,Ivan Juric defensive rebound,1,206.0,rebound,defensive,player,False
+6652759,1st Half,236,03:10,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",25-46,player_event,239,Ivan Juric defensive rebound,1,190.0,rebound,defensive,player,False
+6652759,1st Half,242,02:30,Chattanooga,Penn St.,Chattanooga,Zach Bleshoy,"Zach Bleshoy, rebound defensive",28-48,player_event,245,Zach Bleshoy defensive rebound,1,150.0,rebound,defensive,player,False
+6652759,1st Half,244,02:09,Chattanooga,Penn St.,Chattanooga,Zach Bleshoy,"Zach Bleshoy, rebound defensive",28-48,player_event,248,Zach Bleshoy defensive rebound,1,129.0,rebound,defensive,player,False
+6652759,1st Half,248,02:09,Chattanooga,Penn St.,Chattanooga,Team,"Team, rebound defensive",28-48,player_event,251,Team defensive rebound,1,129.0,rebound,defensive,team,False
+6652759,1st Half,258,01:37,Chattanooga,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",29-50,player_event,261,Josh Reed defensive rebound,1,97.0,rebound,defensive,player,False
+6652759,1st Half,262,01:04,Chattanooga,Penn St.,Chattanooga,Lenny Anigbata,"Lenny Anigbata, rebound defensive",29-52,player_event,265,Lenny Anigbata defensive rebound,1,64.0,rebound,defensive,player,False
+6652759,1st Half,267,00:36,Chattanooga,Penn St.,Chattanooga,Yonatan Levy,"Yonatan Levy, rebound defensive",31-54,player_event,270,Yonatan Levy defensive rebound,1,36.0,rebound,defensive,player,False
+6652759,1st Half,272,00:00,Chattanooga,Penn St.,Penn St.,Team,"Team, rebound defensive",31-54,player_event,276,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6652759,2nd Half,11,19:43,Chattanooga,Penn St.,Chattanooga,Zach Bleshoy,"Zach Bleshoy, rebound defensive",33-54,player_event,10,Zach Bleshoy defensive rebound,2,1183.0,rebound,defensive,player,False
+6652759,2nd Half,16,19:02,Chattanooga,Penn St.,Chattanooga,Zach Bleshoy,"Zach Bleshoy, rebound defensive",33-54,player_event,15,Zach Bleshoy defensive rebound,2,1142.0,rebound,defensive,player,False
+6652759,2nd Half,22,18:28,Chattanooga,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",35-54,player_event,22,Thomas Allard defensive rebound,2,1108.0,rebound,defensive,player,False
+6652759,2nd Half,24,18:21,Chattanooga,Penn St.,Chattanooga,Matthew Hampton,"Matthew Hampton, rebound defensive",35-54,player_event,25,Matthew Hampton defensive rebound,2,1101.0,rebound,defensive,player,False
+6652759,2nd Half,30,17:57,Chattanooga,Penn St.,Chattanooga,Team,"Team, rebound defensive",35-54,player_event,31,Team defensive rebound,2,1077.0,rebound,defensive,team,False
+6652759,2nd Half,32,17:38,Chattanooga,Penn St.,Chattanooga,Yonatan Levy,"Yonatan Levy, rebound defensive",35-54,player_event,34,Yonatan Levy defensive rebound,2,1058.0,rebound,defensive,player,False
+6652759,2nd Half,34,17:36,Chattanooga,Penn St.,Chattanooga,Matthew Hampton,"Matthew Hampton, rebound defensive",35-54,player_event,37,Matthew Hampton defensive rebound,2,1056.0,rebound,defensive,player,False
+6652759,2nd Half,40,17:36,Chattanooga,Penn St.,Penn St.,François Wibaut,"François Wibaut, rebound defensive",37-54,player_event,42,François Wibaut defensive rebound,2,1056.0,rebound,defensive,player,False
+6652759,2nd Half,43,17:20,Chattanooga,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",37-54,player_event,46,Dasonte Bowen defensive rebound,2,1040.0,rebound,defensive,player,False
+6652759,2nd Half,45,17:04,Chattanooga,Penn St.,Penn St.,Team,"Team, rebound defensive",37-54,player_event,49,Team defensive rebound,2,1024.0,rebound,defensive,team,False
+6652759,2nd Half,52,16:46,Chattanooga,Penn St.,Chattanooga,Team,"Team, rebound defensive",37-54,player_event,57,Team defensive rebound,2,1006.0,rebound,defensive,team,False
+6652759,2nd Half,66,16:41,Chattanooga,Penn St.,Penn St.,François Wibaut,"François Wibaut, rebound defensive",39-54,player_event,70,François Wibaut defensive rebound,2,1001.0,rebound,defensive,player,False
+6652759,2nd Half,93,14:53,Chattanooga,Penn St.,Chattanooga,Yonatan Levy,"Yonatan Levy, rebound defensive",45-61,player_event,95,Yonatan Levy defensive rebound,2,893.0,rebound,defensive,player,False
+6652759,2nd Half,105,13:46,Chattanooga,Penn St.,Chattanooga,Zach Bleshoy,"Zach Bleshoy, rebound defensive",51-63,player_event,107,Zach Bleshoy defensive rebound,2,826.0,rebound,defensive,player,False
+6652759,2nd Half,113,13:44,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",52-63,player_event,114,Ivan Juric defensive rebound,2,824.0,rebound,defensive,player,False
+6652759,2nd Half,121,12:56,Chattanooga,Penn St.,Penn St.,Team,"Team, rebound defensive",54-65,player_event,121,Team defensive rebound,2,776.0,rebound,defensive,team,False
+6652759,2nd Half,125,12:41,Chattanooga,Penn St.,Chattanooga,Team,"Team, rebound defensive",54-65,player_event,125,Team defensive rebound,2,761.0,rebound,defensive,team,False
+6652759,2nd Half,127,12:25,Chattanooga,Penn St.,Penn St.,Team,"Team, rebound defensive",54-65,player_event,128,Team defensive rebound,2,745.0,rebound,defensive,team,False
+6652759,2nd Half,133,12:12,Chattanooga,Penn St.,Chattanooga,Zach Bleshoy,"Zach Bleshoy, rebound defensive",54-66,player_event,133,Zach Bleshoy defensive rebound,2,732.0,rebound,defensive,player,False
+6652759,2nd Half,140,11:41,Chattanooga,Penn St.,Chattanooga,John Fleeman,"John Fleeman, rebound defensive",56-66,player_event,140,John Fleeman defensive rebound,2,701.0,rebound,defensive,player,False
+6652759,2nd Half,142,11:19,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",56-66,player_event,143,Ivan Juric defensive rebound,2,679.0,rebound,defensive,player,False
+6652759,2nd Half,153,09:49,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",58-70,player_event,154,Ivan Juric defensive rebound,2,589.0,rebound,defensive,player,False
+6652759,2nd Half,159,09:47,Chattanooga,Penn St.,Chattanooga,Matthew Hampton,"Matthew Hampton, rebound defensive",58-71,player_event,159,Matthew Hampton defensive rebound,2,587.0,rebound,defensive,player,False
+6652759,2nd Half,191,06:57,Chattanooga,Penn St.,Chattanooga,Matthew Hampton,"Matthew Hampton, rebound defensive",68-78,player_event,191,Matthew Hampton defensive rebound,2,417.0,rebound,defensive,player,False
+6652759,2nd Half,193,06:39,Chattanooga,Penn St.,Chattanooga,John Fleeman,"John Fleeman, rebound defensive",68-78,player_event,194,John Fleeman defensive rebound,2,399.0,rebound,defensive,player,False
+6652759,2nd Half,195,06:38,Chattanooga,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",68-78,player_event,197,Josh Reed defensive rebound,2,398.0,rebound,defensive,player,False
+6652759,2nd Half,197,06:21,Chattanooga,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",68-78,player_event,200,Dasonte Bowen defensive rebound,2,381.0,rebound,defensive,player,False
+6652759,2nd Half,199,06:20,Chattanooga,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",68-78,player_event,203,Roko Prkačin defensive rebound,2,380.0,rebound,defensive,player,False
+6652759,2nd Half,207,06:16,Chattanooga,Penn St.,Chattanooga,Lenny Anigbata,"Lenny Anigbata, rebound defensive",68-79,player_event,210,Lenny Anigbata defensive rebound,2,376.0,rebound,defensive,player,False
+6652759,2nd Half,222,04:22,Chattanooga,Penn St.,Penn St.,Dasonte Bowen,"Dasonte Bowen, rebound defensive",72-83,player_event,226,Dasonte Bowen defensive rebound,2,262.0,rebound,defensive,player,False
+6652759,2nd Half,259,01:13,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",83-89,player_event,261,Ivan Juric defensive rebound,2,73.0,rebound,defensive,player,False
+6652759,2nd Half,268,00:49,Chattanooga,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",83-89,player_event,271,Ivan Juric defensive rebound,2,49.0,rebound,defensive,player,False
+6652759,2nd Half,280,00:21,Chattanooga,Penn St.,Chattanooga,Team,"Team, rebound defensive",87-93,player_event,281,Team defensive rebound,2,21.0,rebound,defensive,team,False
+6652759,2nd Half,292,00:06,Chattanooga,Penn St.,Penn St.,Team,"Team, rebound defensive",90-95,player_event,290,Team defensive rebound,2,6.0,rebound,defensive,team,False
+6652759,2nd Half,302,00:00,Chattanooga,Penn St.,Chattanooga,Houston Holland,"Houston Holland, rebound defensive",93-97,player_event,299,Houston Holland defensive rebound,2,0.0,rebound,defensive,player,False

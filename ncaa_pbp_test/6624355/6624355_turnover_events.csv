@@ -1,0 +1,18 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6624355,1st Half,130,09:51:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, turnover lostball",26-18,player_event,1,591.0,turnover,player,lost_ball
+6624355,1st Half,132,09:47:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, turnover lostball",26-18,player_event,1,587.0,turnover,player,lost_ball
+6624355,1st Half,138,09:27:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, turnover badpass",26-18,player_event,1,567.0,turnover,player,bad_pass
+6624355,1st Half,152,08:08:00,Grambling,NIU,Grambling,Antonio Shannon,"Antonio Shannon, turnover badpass",26-24,player_event,1,488.0,turnover,player,bad_pass
+6624355,1st Half,153,08:00:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., turnover lostball",26-24,player_event,1,480.0,turnover,player,lost_ball
+6624355,1st Half,170,07:16:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, turnover lostball",26-24,player_event,1,436.0,turnover,player,lost_ball
+6624355,1st Half,192,05:03:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, turnover badpass",35-27,player_event,1,303.0,turnover,player,bad_pass
+6624355,1st Half,207,03:59:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, turnover lostball",35-27,player_event,1,239.0,turnover,player,lost_ball
+6624355,1st Half,229,02:28:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, turnover badpass",37-31,player_event,1,148.0,turnover,player,bad_pass
+6624355,1st Half,268,00:03:60,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, turnover dribbling",43-36,player_event,1,3.6,turnover,player,dribbling
+6624355,2nd Half,72,14:48:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, turnover lostball",54-50,player_event,2,888.0,turnover,player,lost_ball
+6624355,2nd Half,82,13:56:00,Grambling,NIU,Grambling,Hassan Washington,"Hassan Washington, turnover badpass",56-50,player_event,2,836.0,turnover,player,bad_pass
+6624355,2nd Half,130,11:00:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, turnover outofbounds",63-53,player_event,2,660.0,turnover,player,other
+6624355,2nd Half,150,09:00:00,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, turnover badpass",65-55,player_event,2,540.0,turnover,player,bad_pass
+6624355,2nd Half,169,07:23:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, turnover lostball",67-62,player_event,2,443.0,turnover,player,lost_ball
+6624355,2nd Half,181,06:21:00,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, turnover offensive",70-65,player_event,2,381.0,turnover,player,offensive
+6624355,2nd Half,228,01:21:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, turnover badpass",85-82,player_event,2,81.0,turnover,player,bad_pass

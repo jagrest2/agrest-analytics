@@ -1,0 +1,82 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652609,1st Half,7,19:06,La Salle,Houston,Houston,Joseph Tugler,"Joseph Tugler, rebound defensive",0-3,player_event,8,Joseph Tugler defensive rebound,1,1146.0,rebound,defensive,player,False
+6652609,1st Half,15,18:28,La Salle,Houston,La Salle,Jaden Johnson,"Jaden Johnson, rebound defensive",0-6,player_event,15,Jaden Johnson defensive rebound,1,1108.0,rebound,defensive,player,False
+6652609,1st Half,22,17:19,La Salle,Houston,Houston,Chase McCarty,"Chase McCarty, rebound defensive",3-6,player_event,23,Chase McCarty defensive rebound,1,1039.0,rebound,defensive,player,False
+6652609,1st Half,30,16:55,La Salle,Houston,Houston,Chase McCarty,"Chase McCarty, rebound defensive",3-6,player_event,31,Chase McCarty defensive rebound,1,1015.0,rebound,defensive,player,False
+6652609,1st Half,32,16:36,La Salle,Houston,Houston,Joseph Tugler,"Joseph Tugler, rebound defensive",3-6,player_event,34,Joseph Tugler defensive rebound,1,996.0,rebound,defensive,player,False
+6652609,1st Half,40,16:10,La Salle,Houston,Houston,Joseph Tugler,"Joseph Tugler, rebound defensive",3-8,player_event,43,Joseph Tugler defensive rebound,1,970.0,rebound,defensive,player,False
+6652609,1st Half,44,16:00,La Salle,Houston,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",3-8,player_event,48,Bowyn Beatty defensive rebound,1,960.0,rebound,defensive,player,False
+6652609,1st Half,54,14:44,La Salle,Houston,Houston,Chase McCarty,"Chase McCarty, rebound defensive",3-10,player_event,59,Chase McCarty defensive rebound,1,884.0,rebound,defensive,player,False
+6652609,1st Half,76,14:20,La Salle,Houston,La Salle,Devin Booker,"Devin Booker, rebound defensive",3-11,player_event,78,Devin Booker defensive rebound,1,860.0,rebound,defensive,player,False
+6652609,1st Half,78,14:05,La Salle,Houston,Houston,Mercy Miller,"Mercy Miller, rebound defensive",3-11,player_event,81,Mercy Miller defensive rebound,1,845.0,rebound,defensive,player,False
+6652609,1st Half,82,13:23,La Salle,Houston,Houston,Delrecco Gillespie,"Delrecco Gillespie, rebound defensive",3-13,player_event,86,Delrecco Gillespie defensive rebound,1,803.0,rebound,defensive,player,False
+6652609,1st Half,113,11:01,La Salle,Houston,Houston,Joseph Tugler,"Joseph Tugler, rebound defensive",3-18,player_event,117,Joseph Tugler defensive rebound,1,661.0,rebound,defensive,player,False
+6652609,1st Half,125,10:15,La Salle,Houston,Houston,Braden East,"Braden East, rebound defensive",6-20,player_event,129,Braden East defensive rebound,1,615.0,rebound,defensive,player,False
+6652609,1st Half,143,08:49,La Salle,Houston,Houston,Chase McCarty,"Chase McCarty, rebound defensive",11-23,player_event,147,Chase McCarty defensive rebound,1,529.0,rebound,defensive,player,False
+6652609,1st Half,145,08:42,La Salle,Houston,La Salle,Team,"Team, rebound defensive",11-23,player_event,150,Team defensive rebound,1,522.0,rebound,defensive,team,False
+6652609,1st Half,149,08:28,La Salle,Houston,Houston,Dedan Thomas Jr.,"Dedan Thomas Jr., rebound defensive",11-23,player_event,154,Dedan Thomas Jr. defensive rebound,1,508.0,rebound,defensive,player,False
+6652609,1st Half,158,08:02,La Salle,Houston,Houston,Team,"Team, rebound defensive",11-23,player_event,164,Team defensive rebound,1,482.0,rebound,defensive,team,False
+6652609,1st Half,162,07:32,La Salle,Houston,La Salle,RJ Smith,"RJ Smith, rebound defensive",11-25,player_event,169,RJ Smith defensive rebound,1,452.0,rebound,defensive,player,False
+6652609,1st Half,170,07:05,La Salle,Houston,Houston,Team,"Team, rebound defensive",14-27,player_event,176,Team defensive rebound,1,425.0,rebound,defensive,team,False
+6652609,1st Half,174,06:44,La Salle,Houston,La Salle,Team,"Team, rebound defensive",14-28,player_event,181,Team defensive rebound,1,404.0,rebound,defensive,team,False
+6652609,1st Half,191,05:37,La Salle,Houston,Houston,Team,"Team, rebound defensive",16-30,player_event,196,Team defensive rebound,1,337.0,rebound,defensive,team,False
+6652609,1st Half,193,05:24,La Salle,Houston,Houston,Delrecco Gillespie,"Delrecco Gillespie, rebound defensive",16-30,player_event,199,Delrecco Gillespie defensive rebound,1,324.0,rebound,defensive,player,False
+6652609,1st Half,200,05:16,La Salle,Houston,La Salle,Rob Dockery,"Rob Dockery, rebound defensive",16-31,player_event,206,Rob Dockery defensive rebound,1,316.0,rebound,defensive,player,False
+6652609,1st Half,202,05:07,La Salle,Houston,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",16-31,player_event,209,Bowyn Beatty defensive rebound,1,307.0,rebound,defensive,player,False
+6652609,1st Half,205,04:43,La Salle,Houston,La Salle,Rob Dockery,"Rob Dockery, rebound defensive",18-31,player_event,213,Rob Dockery defensive rebound,1,283.0,rebound,defensive,player,False
+6652609,1st Half,222,04:22,La Salle,Houston,La Salle,Team,"Team, rebound defensive",18-33,player_event,229,Team defensive rebound,1,262.0,rebound,defensive,team,False
+6652609,1st Half,230,04:00,La Salle,Houston,Houston,Delrecco Gillespie,"Delrecco Gillespie, rebound defensive",19-33,player_event,238,Delrecco Gillespie defensive rebound,1,240.0,rebound,defensive,player,False
+6652609,1st Half,232,03:40,La Salle,Houston,La Salle,Team,"Team, rebound defensive",19-33,player_event,241,Team defensive rebound,1,220.0,rebound,defensive,team,False
+6652609,1st Half,241,02:48,La Salle,Houston,Houston,Chase McCarty,"Chase McCarty, rebound defensive",19-35,player_event,251,Chase McCarty defensive rebound,1,168.0,rebound,defensive,player,False
+6652609,1st Half,251,01:48,La Salle,Houston,Houston,Delrecco Gillespie,"Delrecco Gillespie, rebound defensive",21-37,player_event,262,Delrecco Gillespie defensive rebound,1,108.0,rebound,defensive,player,False
+6652609,1st Half,253,01:48,La Salle,Houston,Houston,Braden East,"Braden East, rebound defensive",21-37,player_event,265,Braden East defensive rebound,1,108.0,rebound,defensive,player,False
+6652609,1st Half,265,00:59,La Salle,Houston,Houston,Dedan Thomas Jr.,"Dedan Thomas Jr., rebound defensive",23-42,player_event,277,Dedan Thomas Jr. defensive rebound,1,59.0,rebound,defensive,player,False
+6652609,1st Half,269,00:39,La Salle,Houston,Houston,Chase McCarty,"Chase McCarty, rebound defensive",23-42,player_event,282,Chase McCarty defensive rebound,1,39.0,rebound,defensive,player,False
+6652609,1st Half,271,00:39,La Salle,Houston,Houston,Team,"Team, rebound defensive",23-43,player_event,284,Team defensive rebound,1,39.0,rebound,defensive,team,False
+6652609,1st Half,277,00:22,La Salle,Houston,La Salle,Team,"Team, rebound defensive",23-43,player_event,291,Team defensive rebound,1,22.0,rebound,defensive,team,False
+6652609,1st Half,279,00:00,La Salle,Houston,Houston,Mercy Miller,"Mercy Miller, rebound defensive",23-43,player_event,294,Mercy Miller defensive rebound,1,0.0,rebound,defensive,player,False
+6652609,2nd Half,17,19:19,La Salle,Houston,La Salle,Kam Burton,"Kam Burton, rebound defensive",23-44,player_event,16,Kam Burton defensive rebound,2,1159.0,rebound,defensive,player,False
+6652609,2nd Half,28,18:27,La Salle,Houston,La Salle,Team,"Team, rebound defensive",24-46,player_event,25,Team defensive rebound,2,1107.0,rebound,defensive,team,False
+6652609,2nd Half,32,18:21,La Salle,Houston,Houston,Delrecco Gillespie,"Delrecco Gillespie, rebound defensive",24-46,player_event,29,Delrecco Gillespie defensive rebound,2,1101.0,rebound,defensive,player,False
+6652609,2nd Half,46,17:30,La Salle,Houston,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",27-49,player_event,41,Bowyn Beatty defensive rebound,2,1050.0,rebound,defensive,player,False
+6652609,2nd Half,48,17:03,La Salle,Houston,Houston,Mercy Miller,"Mercy Miller, rebound defensive",27-49,player_event,44,Mercy Miller defensive rebound,2,1023.0,rebound,defensive,player,False
+6652609,2nd Half,55,16:21,La Salle,Houston,Houston,Arafan Diane,"Arafan Diane, rebound defensive",27-51,player_event,51,Arafan Diane defensive rebound,2,981.0,rebound,defensive,player,False
+6652609,2nd Half,62,15:58,La Salle,Houston,Houston,Joseph Tugler,"Joseph Tugler, rebound defensive",27-53,player_event,59,Joseph Tugler defensive rebound,2,958.0,rebound,defensive,player,False
+6652609,2nd Half,64,15:42,La Salle,Houston,La Salle,Team,"Team, rebound defensive",27-53,player_event,62,Team defensive rebound,2,942.0,rebound,defensive,team,False
+6652609,2nd Half,76,14:46,La Salle,Houston,Houston,Mercy Miller,"Mercy Miller, rebound defensive",33-57,player_event,74,Mercy Miller defensive rebound,2,886.0,rebound,defensive,player,False
+6652609,2nd Half,82,14:12,La Salle,Houston,La Salle,Trey Moss,"Trey Moss, rebound defensive",35-59,player_event,81,Trey Moss defensive rebound,2,852.0,rebound,defensive,player,False
+6652609,2nd Half,84,14:03,La Salle,Houston,Houston,Mercy Miller,"Mercy Miller, rebound defensive",35-59,player_event,84,Mercy Miller defensive rebound,2,843.0,rebound,defensive,player,False
+6652609,2nd Half,86,13:42,La Salle,Houston,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",35-59,player_event,87,Bowyn Beatty defensive rebound,2,822.0,rebound,defensive,player,False
+6652609,2nd Half,88,13:22,La Salle,Houston,Houston,Dedan Thomas Jr.,"Dedan Thomas Jr., rebound defensive",35-59,player_event,90,Dedan Thomas Jr. defensive rebound,2,802.0,rebound,defensive,player,False
+6652609,2nd Half,92,13:18,La Salle,Houston,Houston,Team,"Team, rebound defensive",35-59,player_event,93,Team defensive rebound,2,798.0,rebound,defensive,team,False
+6652609,2nd Half,108,13:05,La Salle,Houston,Houston,Team,"Team, rebound defensive",35-60,player_event,110,Team defensive rebound,2,785.0,rebound,defensive,team,False
+6652609,2nd Half,112,12:58,La Salle,Houston,La Salle,Noah Collier,"Noah Collier, rebound defensive",35-61,player_event,113,Noah Collier defensive rebound,2,778.0,rebound,defensive,player,False
+6652609,2nd Half,120,12:49,La Salle,Houston,La Salle,Noah Collier,"Noah Collier, rebound defensive",36-61,player_event,119,Noah Collier defensive rebound,2,769.0,rebound,defensive,player,False
+6652609,2nd Half,124,12:45,La Salle,Houston,La Salle,Team,"Team, rebound defensive",36-61,player_event,122,Team defensive rebound,2,765.0,rebound,defensive,team,False
+6652609,2nd Half,130,12:18,La Salle,Houston,La Salle,Rob Dockery,"Rob Dockery, rebound defensive",37-61,player_event,127,Rob Dockery defensive rebound,2,738.0,rebound,defensive,player,False
+6652609,2nd Half,138,12:16,La Salle,Houston,Houston,Kordel Jefferson,"Kordel Jefferson, rebound defensive",40-61,player_event,134,Kordel Jefferson defensive rebound,2,736.0,rebound,defensive,player,False
+6652609,2nd Half,149,11:13,La Salle,Houston,Houston,Delrecco Gillespie,"Delrecco Gillespie, rebound defensive",40-65,player_event,146,Delrecco Gillespie defensive rebound,2,673.0,rebound,defensive,player,False
+6652609,2nd Half,154,10:33,La Salle,Houston,Houston,Delrecco Gillespie,"Delrecco Gillespie, rebound defensive",40-67,player_event,152,Delrecco Gillespie defensive rebound,2,633.0,rebound,defensive,player,False
+6652609,2nd Half,156,10:15,La Salle,Houston,La Salle,Team,"Team, rebound defensive",40-67,player_event,155,Team defensive rebound,2,615.0,rebound,defensive,team,False
+6652609,2nd Half,166,09:44,La Salle,Houston,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",42-67,player_event,165,Bowyn Beatty defensive rebound,2,584.0,rebound,defensive,player,False
+6652609,2nd Half,178,09:16,La Salle,Houston,Houston,Braden East,"Braden East, rebound defensive",42-69,player_event,177,Braden East defensive rebound,2,556.0,rebound,defensive,player,False
+6652609,2nd Half,189,08:22,La Salle,Houston,Houston,Mercy Miller,"Mercy Miller, rebound defensive",45-73,player_event,187,Mercy Miller defensive rebound,2,502.0,rebound,defensive,player,False
+6652609,2nd Half,196,07:58,La Salle,Houston,Houston,Arafan Diane,"Arafan Diane, rebound defensive",47-75,player_event,194,Arafan Diane defensive rebound,2,478.0,rebound,defensive,player,False
+6652609,2nd Half,199,07:27,La Salle,Houston,Houston,Braden East,"Braden East, rebound defensive",47-77,player_event,198,Braden East defensive rebound,2,447.0,rebound,defensive,player,False
+6652609,2nd Half,203,06:48,La Salle,Houston,Houston,Mercy Miller,"Mercy Miller, rebound defensive",47-79,player_event,203,Mercy Miller defensive rebound,2,408.0,rebound,defensive,player,False
+6652609,2nd Half,209,06:17,La Salle,Houston,Houston,Braden East,"Braden East, rebound defensive",49-79,player_event,210,Braden East defensive rebound,2,377.0,rebound,defensive,player,False
+6652609,2nd Half,225,06:06,La Salle,Houston,Houston,Team,"Team, rebound defensive",49-81,player_event,225,Team defensive rebound,2,366.0,rebound,defensive,team,False
+6652609,2nd Half,229,05:44,La Salle,Houston,Houston,Corey Hadnot II,"Corey Hadnot II, rebound defensive",49-82,player_event,230,Corey Hadnot II defensive rebound,2,344.0,rebound,defensive,player,False
+6652609,2nd Half,239,04:50,La Salle,Houston,Houston,Team,"Team, rebound defensive",49-88,player_event,241,Team defensive rebound,2,290.0,rebound,defensive,team,False
+6652609,2nd Half,250,04:19,La Salle,Houston,Houston,Team,"Team, rebound defensive",49-90,player_event,253,Team defensive rebound,2,259.0,rebound,defensive,team,False
+6652609,2nd Half,252,03:53,La Salle,Houston,Houston,Arafan Diane,"Arafan Diane, rebound defensive",49-90,player_event,256,Arafan Diane defensive rebound,2,233.0,rebound,defensive,player,False
+6652609,2nd Half,258,03:13,La Salle,Houston,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",49-92,player_event,263,Bowyn Beatty defensive rebound,2,193.0,rebound,defensive,player,False
+6652609,2nd Half,268,02:51,La Salle,Houston,La Salle,Team,"Team, rebound defensive",51-92,player_event,273,Team defensive rebound,2,171.0,rebound,defensive,team,False
+6652609,2nd Half,272,02:51,La Salle,Houston,La Salle,Team,"Team, rebound defensive",51-92,player_event,276,Team defensive rebound,2,171.0,rebound,defensive,team,False
+6652609,2nd Half,282,02:22,La Salle,Houston,La Salle,Francois Nkoy-Eale,"Francois Nkoy-Eale, rebound defensive",52-94,player_event,287,Francois Nkoy-Eale defensive rebound,2,142.0,rebound,defensive,player,False
+6652609,2nd Half,284,02:19,La Salle,Houston,La Salle,Francois Nkoy-Eale,"Francois Nkoy-Eale, rebound defensive",52-94,player_event,290,Francois Nkoy-Eale defensive rebound,2,139.0,rebound,defensive,player,False
+6652609,2nd Half,288,02:19,La Salle,Houston,La Salle,Team,"Team, rebound defensive",52-94,player_event,293,Team defensive rebound,2,139.0,rebound,defensive,team,False
+6652609,2nd Half,294,01:51,La Salle,Houston,La Salle,RJ Smith,"RJ Smith, rebound defensive",53-94,player_event,300,RJ Smith defensive rebound,2,111.0,rebound,defensive,player,False
+6652609,2nd Half,297,01:15,La Salle,Houston,La Salle,Vice Zanki,"Vice Zanki, rebound defensive",53-94,player_event,304,Vice Zanki defensive rebound,2,75.0,rebound,defensive,player,False
+6652609,2nd Half,299,00:47,La Salle,Houston,Houston,Bryce Jackson,"Bryce Jackson, rebound defensive",53-94,player_event,307,Bryce Jackson defensive rebound,2,47.0,rebound,defensive,player,False
+6652609,2nd Half,301,00:32,La Salle,Houston,La Salle,Breylon Webb,"Breylon Webb, rebound defensive",53-94,player_event,310,Breylon Webb defensive rebound,2,32.0,rebound,defensive,player,False

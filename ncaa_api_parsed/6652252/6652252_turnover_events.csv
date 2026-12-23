@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652252,1st Half,49,16:18,Troy,Florida St.,Troy,Cauã Pacheco,"Cauã Pacheco, turnover badpass",2-11,player_event,48,Cauã Pacheco turnover (bad pass),1,978.0,turnover,player,bad_pass
+6652252,1st Half,90,13:29,Troy,Florida St.,Florida St.,Martay Barnes,"Martay Barnes, turnover badpass",5-14,player_event,90,Martay Barnes turnover (bad pass),1,809.0,turnover,player,bad_pass
+6652252,1st Half,92,13:24,Troy,Florida St.,Troy,Donovan Oday,"Donovan Oday, turnover lostball",5-14,player_event,92,Donovan Oday turnover (lost ball),1,804.0,turnover,player,lost_ball
+6652252,1st Half,97,12:56,Troy,Florida St.,Troy,Kerrington Kiel,"Kerrington Kiel, turnover offensive",5-14,player_event,98,Kerrington Kiel turnover (offensive foul),1,776.0,turnover,player,offensive
+6652252,1st Half,104,12:15,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, turnover lostball",8-17,player_event,105,Marcis Ponder turnover (lost ball),1,735.0,turnover,player,lost_ball
+6652252,1st Half,114,11:28,Troy,Florida St.,Florida St.,Brandon Bass Jr.,"Brandon Bass Jr., turnover badpass",10-17,player_event,116,Brandon Bass Jr. turnover (bad pass),1,688.0,turnover,player,bad_pass
+6652252,1st Half,116,10:55,Troy,Florida St.,Florida St.,Anthony Robinson II,"Anthony Robinson II, turnover badpass",12-17,player_event,118,Anthony Robinson II turnover (bad pass),1,655.0,turnover,player,bad_pass
+6652252,1st Half,179,06:06,Troy,Florida St.,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, turnover badpass",17-23,player_event,188,Jacoi Hutchinson turnover (bad pass),1,366.0,turnover,player,bad_pass
+6652252,1st Half,190,05:40,Troy,Florida St.,Florida St.,Sebastian Rancik,"Sebastian Rancik, turnover badpass",19-25,player_event,199,Sebastian Rancik turnover (bad pass),1,340.0,turnover,player,bad_pass
+6652252,1st Half,216,04:19,Troy,Florida St.,Florida St.,Brandon Bass Jr.,"Brandon Bass Jr., turnover lostball",19-27,player_event,230,Brandon Bass Jr. turnover (lost ball),1,259.0,turnover,player,lost_ball
+6652252,1st Half,225,02:57,Troy,Florida St.,Troy,Cauã Pacheco,"Cauã Pacheco, turnover offensive",23-32,player_event,238,Cauã Pacheco turnover (offensive foul),1,177.0,turnover,player,offensive
+6652252,1st Half,229,02:45,Troy,Florida St.,Florida St.,Anthony Robinson II,"Anthony Robinson II, turnover badpass",23-32,player_event,242,Anthony Robinson II turnover (bad pass),1,165.0,turnover,player,bad_pass
+6652252,1st Half,231,02:16,Troy,Florida St.,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, turnover lostball",23-32,player_event,244,Mobi Ikegwuruka turnover (lost ball),1,136.0,turnover,player,lost_ball
+6652252,1st Half,242,01:40,Troy,Florida St.,Troy,Cauã Pacheco,"Cauã Pacheco, turnover offensive",23-34,player_event,254,Cauã Pacheco turnover (offensive foul),1,100.0,turnover,player,offensive
+6652252,1st Half,255,00:40,Troy,Florida St.,Florida St.,Martay Barnes,"Martay Barnes, turnover out of bounds",23-37,player_event,268,Martay Barnes turnover (out of bounds),1,40.0,turnover,player,other
+6652252,1st Half,260,00:06,Troy,Florida St.,Florida St.,Elisee Assui,"Elisee Assui, turnover badpass",23-37,player_event,274,Elisee Assui turnover (bad pass),1,6.0,turnover,player,bad_pass
+6652252,2nd Half,57,15:32,Troy,Florida St.,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, turnover traveling",33-45,player_event,63,Jacoi Hutchinson turnover (traveling),2,932.0,turnover,player,travel
+6652252,2nd Half,81,13:45,Troy,Florida St.,Florida St.,Martay Barnes,"Martay Barnes, turnover badpass",38-50,player_event,87,Martay Barnes turnover (bad pass),2,825.0,turnover,player,bad_pass
+6652252,2nd Half,132,10:34,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, turnover lostball",45-60,player_event,135,Marcis Ponder turnover (lost ball),2,634.0,turnover,player,lost_ball
+6652252,2nd Half,188,05:20,Troy,Florida St.,Troy,Caden Diggs,"Caden Diggs, turnover badpass",59-77,player_event,190,Caden Diggs turnover (bad pass),2,320.0,turnover,player,bad_pass
+6652252,2nd Half,202,04:48,Troy,Florida St.,Florida St.,Shon Abaev,"Shon Abaev, turnover lostball",59-79,player_event,204,Shon Abaev turnover (lost ball),2,288.0,turnover,player,lost_ball
+6652252,2nd Half,223,03:20,Troy,Florida St.,Troy,Kerrington Kiel,"Kerrington Kiel, turnover lostball",64-83,player_event,225,Kerrington Kiel turnover (lost ball),2,200.0,turnover,player,lost_ball
+6652252,2nd Half,231,03:00,Troy,Florida St.,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, turnover lostball",64-85,player_event,232,Jacoi Hutchinson turnover (lost ball),2,180.0,turnover,player,lost_ball

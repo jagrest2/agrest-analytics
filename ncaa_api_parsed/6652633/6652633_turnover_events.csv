@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652633,1st Half,6,19:24,Towson,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, turnover traveling",2-0,player_event,7,Chris Tadjo turnover (traveling),1,1164.0,turnover,player,travel
+6652633,1st Half,39,16:54,Towson,Santa Clara,Santa Clara,Francis Chukwudebelu,"Francis Chukwudebelu, turnover offensive",6-9,player_event,43,Francis Chukwudebelu turnover (offensive foul),1,1014.0,turnover,player,offensive
+6652633,1st Half,40,16:33,Towson,Santa Clara,Towson,Alex Atkinson,"Alex Atkinson, turnover traveling",6-9,player_event,44,Alex Atkinson turnover (traveling),1,993.0,turnover,player,travel
+6652633,1st Half,44,15:56,Towson,Santa Clara,Santa Clara,Brad Longcor III,"Brad Longcor III, turnover badpass",6-11,player_event,49,Brad Longcor III turnover (bad pass),1,956.0,turnover,player,bad_pass
+6652633,1st Half,59,13:53,Towson,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, turnover lostball",11-17,player_event,65,Elijah Mahi turnover (lost ball),1,833.0,turnover,player,lost_ball
+6652633,1st Half,61,13:49,Towson,Santa Clara,Towson,Zion Stanford,"Zion Stanford, turnover badpass",11-17,player_event,67,Zion Stanford turnover (bad pass),1,829.0,turnover,player,bad_pass
+6652633,1st Half,69,13:00,Towson,Santa Clara,Santa Clara,Francis Chukwudebelu,"Francis Chukwudebelu, turnover badpass",11-17,player_event,77,Francis Chukwudebelu turnover (bad pass),1,780.0,turnover,player,bad_pass
+6652633,1st Half,145,08:38,Towson,Santa Clara,Santa Clara,Sidi Gueye,"Sidi Gueye, turnover traveling",21-26,player_event,152,Sidi Gueye turnover (traveling),1,518.0,turnover,player,travel
+6652633,1st Half,150,08:13,Towson,Santa Clara,Towson,Zion Stanford,"Zion Stanford, turnover badpass",21-26,player_event,158,Zion Stanford turnover (bad pass),1,493.0,turnover,player,bad_pass
+6652633,1st Half,177,05:45,Towson,Santa Clara,Towson,Tigers,"Tigers, turnover shot clock violation",26-29,player_event,189,Tigers turnover (shot clock violation),1,345.0,turnover,player,other
+6652633,1st Half,193,04:52,Towson,Santa Clara,Towson,Jaquan Womack,"Jaquan Womack, turnover badpass",26-33,player_event,205,Jaquan Womack turnover (bad pass),1,292.0,turnover,player,bad_pass
+6652633,1st Half,205,04:30,Towson,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, turnover lostball",26-33,player_event,218,Elijah Mahi turnover (lost ball),1,270.0,turnover,player,lost_ball
+6652633,1st Half,207,04:25,Towson,Santa Clara,Towson,Jonathan Barton,"Jonathan Barton, turnover badpass",26-33,player_event,220,Jonathan Barton turnover (bad pass),1,265.0,turnover,player,bad_pass
+6652633,1st Half,212,04:01,Towson,Santa Clara,Towson,Zion Stanford,"Zion Stanford, turnover lostball",26-33,player_event,226,Zion Stanford turnover (lost ball),1,241.0,turnover,player,lost_ball
+6652633,1st Half,220,03:31,Towson,Santa Clara,Towson,Zion Stanford,"Zion Stanford, turnover lostball",26-36,player_event,234,Zion Stanford turnover (lost ball),1,211.0,turnover,player,lost_ball
+6652633,1st Half,243,02:05,Towson,Santa Clara,Santa Clara,David Castillo,"David Castillo, turnover traveling",29-39,player_event,258,David Castillo turnover (traveling),1,125.0,turnover,player,travel
+6652633,1st Half,254,01:32,Towson,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, turnover badpass",30-39,player_event,270,Jake Ensminger turnover (bad pass),1,92.0,turnover,player,bad_pass
+6652633,1st Half,260,01:14,Towson,Santa Clara,Towson,Jaquan Womack,"Jaquan Womack, turnover lostball",30-39,player_event,277,Jaquan Womack turnover (lost ball),1,74.0,turnover,player,lost_ball
+6652633,2nd Half,19,19:24,Towson,Santa Clara,Towson,Jaquan Womack,"Jaquan Womack, turnover badpass",35-43,player_event,20,Jaquan Womack turnover (bad pass),2,1164.0,turnover,player,bad_pass
+6652633,2nd Half,29,18:18,Towson,Santa Clara,Santa Clara,Sash Gavalyugov,"Sash Gavalyugov, turnover badpass",40-45,player_event,30,Sash Gavalyugov turnover (bad pass),2,1098.0,turnover,player,bad_pass
+6652633,2nd Half,44,17:22,Towson,Santa Clara,Towson,Jonathan Barton,"Jonathan Barton, turnover traveling",40-48,player_event,45,Jonathan Barton turnover (traveling),2,1042.0,turnover,player,travel
+6652633,2nd Half,84,13:56,Towson,Santa Clara,Santa Clara,Sash Gavalyugov,"Sash Gavalyugov, turnover lostball",43-53,player_event,89,Sash Gavalyugov turnover (lost ball),2,836.0,turnover,player,lost_ball
+6652633,2nd Half,96,13:35,Towson,Santa Clara,Santa Clara,Sash Gavalyugov,"Sash Gavalyugov, turnover lostball",43-53,player_event,101,Sash Gavalyugov turnover (lost ball),2,815.0,turnover,player,lost_ball
+6652633,2nd Half,112,12:37,Towson,Santa Clara,Towson,Ben Roseborough,"Ben Roseborough, turnover badpass",45-56,player_event,118,Ben Roseborough turnover (bad pass),2,757.0,turnover,player,bad_pass
+6652633,2nd Half,311,00:58,Towson,Santa Clara,Santa Clara,Eli Jolin,"Eli Jolin, turnover traveling",70-86,player_event,321,Eli Jolin turnover (traveling),2,58.0,turnover,player,travel
+6652633,2nd Half,314,00:48,Towson,Santa Clara,Towson,Stephon Ashley,"Stephon Ashley, turnover badpass",70-86,player_event,324,Stephon Ashley turnover (bad pass),2,48.0,turnover,player,bad_pass
+6652633,2nd Half,318,00:29,Towson,Santa Clara,Towson,Stephon Ashley,"Stephon Ashley, turnover badpass",70-88,player_event,328,Stephon Ashley turnover (bad pass),2,29.0,turnover,player,bad_pass

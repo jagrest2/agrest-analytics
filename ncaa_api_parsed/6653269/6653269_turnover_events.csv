@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653269,1st Half,27,15:53,Colgate,Washington,Colgate,Sam Wright,"Sam Wright, turnover lostball",9-12,player_event,30,Sam Wright turnover (lost ball),1,953.0,turnover,player,lost_ball
+6653269,1st Half,90,11:21,Colgate,Washington,Colgate,Ayomi Odetoyinbo,"Ayomi Odetoyinbo, turnover lostball",19-17,player_event,95,Ayomi Odetoyinbo turnover (lost ball),1,681.0,turnover,player,lost_ball
+6653269,1st Half,100,10:32,Colgate,Washington,Colgate,Andrew Alekseyenko,"Andrew Alekseyenko, turnover offensive",19-17,player_event,107,Andrew Alekseyenko turnover (offensive foul),1,632.0,turnover,player,offensive
+6653269,1st Half,103,10:22,Colgate,Washington,Washington,Jasir Rencher,"Jasir Rencher, turnover offensive",19-17,player_event,110,Jasir Rencher turnover (offensive foul),1,622.0,turnover,player,offensive
+6653269,1st Half,119,08:52,Colgate,Washington,Washington,Steele Venters,"Steele Venters, turnover badpass",23-20,player_event,127,Steele Venters turnover (bad pass),1,532.0,turnover,player,bad_pass
+6653269,1st Half,139,07:07,Colgate,Washington,Washington,LeJuan Watts,"LeJuan Watts, turnover lostball",23-21,player_event,150,LeJuan Watts turnover (lost ball),1,427.0,turnover,player,lost_ball
+6653269,1st Half,171,05:33,Colgate,Washington,Colgate,Andrew Alekseyenko,"Andrew Alekseyenko, turnover lostball",26-25,player_event,181,Andrew Alekseyenko turnover (lost ball),1,333.0,turnover,player,lost_ball
+6653269,1st Half,173,05:26,Colgate,Washington,Washington,Ryan Beasley,"Ryan Beasley, turnover traveling",26-25,player_event,183,Ryan Beasley turnover (traveling),1,326.0,turnover,player,travel
+6653269,1st Half,227,01:27,Colgate,Washington,Colgate,Parker Jones,"Parker Jones, turnover lostball",35-36,player_event,239,Parker Jones turnover (lost ball),1,87.0,turnover,player,lost_ball
+6653269,2nd Half,7,20:00,Colgate,Washington,Colgate,Andrew Alekseyenko,"Andrew Alekseyenko, turnover badpass",38-43,player_event,7,Andrew Alekseyenko turnover (bad pass),2,1200.0,turnover,player,bad_pass
+6653269,2nd Half,35,17:34,Colgate,Washington,Washington,Lathan Sommerville,"Lathan Sommerville, turnover badpass",42-48,player_event,34,Lathan Sommerville turnover (bad pass),2,1054.0,turnover,player,bad_pass
+6653269,2nd Half,55,15:03,Colgate,Washington,Colgate,Andrew Alekseyenko,"Andrew Alekseyenko, turnover traveling",50-55,player_event,53,Andrew Alekseyenko turnover (traveling),2,903.0,turnover,player,travel
+6653269,2nd Half,67,14:19,Colgate,Washington,Washington,Tayshawn Comer,"Tayshawn Comer, turnover badpass",50-57,player_event,66,Tayshawn Comer turnover (bad pass),2,859.0,turnover,player,bad_pass
+6653269,2nd Half,73,14:10,Colgate,Washington,Colgate,Josh Ahayere,"Josh Ahayere, turnover offensive",50-57,player_event,72,Josh Ahayere turnover (offensive foul),2,850.0,turnover,player,offensive
+6653269,2nd Half,109,11:20,Colgate,Washington,Washington,Huskies,"Huskies, turnover shot clock violation",51-62,player_event,108,Huskies turnover (shot clock violation),2,680.0,turnover,player,other
+6653269,2nd Half,118,09:49,Colgate,Washington,Colgate,Isaiah Skinn,"Isaiah Skinn, turnover lostball",53-66,player_event,119,Isaiah Skinn turnover (lost ball),2,589.0,turnover,player,lost_ball
+6653269,2nd Half,123,09:38,Colgate,Washington,Washington,Wesley Yates III,"Wesley Yates III, turnover lostball",53-66,player_event,124,Wesley Yates III turnover (lost ball),2,578.0,turnover,player,lost_ball
+6653269,2nd Half,153,08:14,Colgate,Washington,Washington,Lathan Sommerville,"Lathan Sommerville, turnover offensive",57-72,player_event,154,Lathan Sommerville turnover (offensive foul),2,494.0,turnover,player,offensive
+6653269,2nd Half,213,02:13,Colgate,Washington,Colgate,Andrew Alekseyenko,"Andrew Alekseyenko, turnover badpass",70-82,player_event,212,Andrew Alekseyenko turnover (bad pass),2,133.0,turnover,player,bad_pass
+6653269,2nd Half,215,02:10,Colgate,Washington,Washington,Nikola Dzepina,"Nikola Dzepina, turnover badpass",70-82,player_event,214,Nikola Dzepina turnover (bad pass),2,130.0,turnover,player,bad_pass

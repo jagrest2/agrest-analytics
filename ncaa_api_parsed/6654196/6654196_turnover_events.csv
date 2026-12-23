@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654196,1st Half,6,19:26,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover lostball",0-3,player_event,5,Mathieu Grujicic turnover (lost ball),1,1166.0,turnover,player,lost_ball
+6654196,1st Half,13,18:02,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, turnover badpass",0-5,player_event,13,Ja'Corey Robinson turnover (bad pass),1,1082.0,turnover,player,bad_pass
+6654196,1st Half,68,13:00,Radford,San Francisco,Radford,Cameron Jackson,"Cameron Jackson, turnover offensive",12-16,player_event,71,Cameron Jackson turnover (offensive foul),1,780.0,turnover,player,offensive
+6654196,1st Half,85,12:30,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, turnover out of bounds",12-16,player_event,88,Ja'Corey Robinson turnover (out of bounds),1,750.0,turnover,player,other
+6654196,1st Half,103,11:29,Radford,San Francisco,Radford,Team,"Team, turnover offensive",14-18,player_event,105,Team turnover (offensive foul),1,689.0,turnover,team,offensive
+6654196,1st Half,108,10:29,Radford,San Francisco,Radford,Jordyn Kee,"Jordyn Kee, turnover badpass",14-22,player_event,111,Jordyn Kee turnover (bad pass),1,629.0,turnover,player,bad_pass
+6654196,1st Half,123,09:36,Radford,San Francisco,San Francisco,Yoav Vitlem,"Yoav Vitlem, turnover badpass",14-25,player_event,126,Yoav Vitlem turnover (bad pass),1,576.0,turnover,player,bad_pass
+6654196,1st Half,149,08:20,Radford,San Francisco,San Francisco,Jaroslavs Pihtovs,"Jaroslavs Pihtovs, turnover offensive",20-27,player_event,151,Jaroslavs Pihtovs turnover (offensive foul),1,500.0,turnover,player,offensive
+6654196,1st Half,150,08:08,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, turnover badpass",20-27,player_event,152,Ja'Corey Robinson turnover (bad pass),1,488.0,turnover,player,bad_pass
+6654196,1st Half,171,06:31,Radford,San Francisco,Radford,Zion Walker,"Zion Walker, turnover lostball",21-31,player_event,173,Zion Walker turnover (lost ball),1,391.0,turnover,player,lost_ball
+6654196,1st Half,183,05:53,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover out of bounds",21-31,player_event,185,Mathieu Grujicic turnover (out of bounds),1,353.0,turnover,player,other
+6654196,1st Half,206,04:39,Radford,San Francisco,San Francisco,Ismaila Diagne,"Ismaila Diagne, turnover traveling",23-32,player_event,209,Ismaila Diagne turnover (traveling),1,279.0,turnover,player,travel
+6654196,1st Half,218,03:43,Radford,San Francisco,San Francisco,Yoav Vitlem,"Yoav Vitlem, turnover lostball",25-33,player_event,221,Yoav Vitlem turnover (lost ball),1,223.0,turnover,player,lost_ball
+6654196,1st Half,230,02:49,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover traveling",25-33,player_event,235,Mathieu Grujicic turnover (traveling),1,169.0,turnover,player,travel
+6654196,2nd Half,12,19:19,Radford,San Francisco,San Francisco,Dylan Bordon,"Dylan Bordon, turnover traveling",32-37,player_event,11,Dylan Bordon turnover (traveling),2,1159.0,turnover,player,travel
+6654196,2nd Half,39,16:20,Radford,San Francisco,San Francisco,Dons,"Dons, turnover shot clock violation",40-43,player_event,37,Dons turnover (shot clock violation),2,980.0,turnover,player,other
+6654196,2nd Half,45,15:53,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, turnover badpass",42-43,player_event,42,Ja'Corey Robinson turnover (bad pass),2,953.0,turnover,player,bad_pass
+6654196,2nd Half,54,15:08,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, turnover badpass",42-45,player_event,50,Ja'Corey Robinson turnover (bad pass),2,908.0,turnover,player,bad_pass
+6654196,2nd Half,99,12:03,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover lostball",47-52,player_event,100,Mathieu Grujicic turnover (lost ball),2,723.0,turnover,player,lost_ball
+6654196,2nd Half,108,11:46,Radford,San Francisco,Radford,Gabriel Ferreira,"Gabriel Ferreira, turnover badpass",47-52,player_event,108,Gabriel Ferreira turnover (bad pass),2,706.0,turnover,player,bad_pass
+6654196,2nd Half,139,09:31,Radford,San Francisco,San Francisco,Jaylen Hunter-Coleman,"Jaylen Hunter-Coleman, turnover lostball",54-58,player_event,139,Jaylen Hunter-Coleman turnover (lost ball),2,571.0,turnover,player,lost_ball
+6654196,2nd Half,160,08:24,Radford,San Francisco,San Francisco,Gustav Knudsen,"Gustav Knudsen, turnover lostball",54-61,player_event,161,Gustav Knudsen turnover (lost ball),2,504.0,turnover,player,lost_ball
+6654196,2nd Half,163,07:51,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover lostball",54-61,player_event,165,Mathieu Grujicic turnover (lost ball),2,471.0,turnover,player,lost_ball
+6654196,2nd Half,180,06:31,Radford,San Francisco,San Francisco,Ben Oosterbaan,"Ben Oosterbaan, turnover offensive",56-63,player_event,182,Ben Oosterbaan turnover (offensive foul),2,391.0,turnover,player,offensive
+6654196,2nd Half,181,06:15,Radford,San Francisco,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, turnover badpass",56-63,player_event,183,Ja'Corey Robinson turnover (bad pass),2,375.0,turnover,player,bad_pass
+6654196,2nd Half,195,05:31,Radford,San Francisco,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover lostball",56-65,player_event,198,Mathieu Grujicic turnover (lost ball),2,331.0,turnover,player,lost_ball
+6654196,2nd Half,205,05:03,Radford,San Francisco,Radford,Frederik Erichsen,"Frederik Erichsen, turnover lostball",56-65,player_event,210,Frederik Erichsen turnover (lost ball),2,303.0,turnover,player,lost_ball
+6654196,2nd Half,231,03:18,Radford,San Francisco,Radford,Parby Kabamba,"Parby Kabamba, turnover offensive",58-69,player_event,236,Parby Kabamba turnover (offensive foul),2,198.0,turnover,player,offensive

@@ -1,0 +1,15 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654615,1st Half,10,19:00,Davidson,Washington St.,Washington St.,Lazerek Houston,"Lazerek Houston, steal",2-1,player_event,9,Nick Janowski turnover (lost ball) (Lazerek Houston steals),1,1140.0,steal
+6654615,1st Half,32,16:21,Davidson,Washington St.,Washington St.,Jamari Phillips,"Jamari Phillips, steal",7-1,player_event,35,Sam Brown turnover (bad pass) (Jamari Phillips steals),1,981.0,steal
+6654615,1st Half,127,07:27,Davidson,Washington St.,Davidson,Eetu Heinonen,"Eetu Heinonen, steal",19-13,player_event,140,RJ Jones turnover (bad pass) (Eetu Heinonen steals),1,447.0,steal
+6654615,1st Half,165,04:36,Davidson,Washington St.,Washington St.,Jaylen Harrell,"Jaylen Harrell, steal",28-17,player_event,181,Eetu Heinonen turnover (lost ball) (Jaylen Harrell steals),1,276.0,steal
+6654615,1st Half,167,04:24,Davidson,Washington St.,Davidson,Ian Platteeuw,"Ian Platteeuw, steal",28-17,player_event,183,Jaylen Harrell turnover (bad pass) (Ian Platteeuw steals),1,264.0,steal
+6654615,1st Half,184,02:45,Davidson,Washington St.,Davidson,Sam Brown,"Sam Brown, steal",30-20,player_event,204,Ladji Dembele turnover (lost ball) (Sam Brown steals),1,165.0,steal
+6654615,1st Half,204,01:51,Davidson,Washington St.,Davidson,Jackson Keith,"Jackson Keith, steal",31-20,player_event,226,Tyler Kropp turnover (lost ball) (Jackson Keith steals),1,111.0,steal
+6654615,2nd Half,54,15:21,Davidson,Washington St.,Davidson,"JaQualon ""JQ"" Roberts","JaQualon ""JQ"" Roberts, steal",47-28,player_event,54,"Jamari Phillips turnover (bad pass) (JaQualon ""JQ"" Roberts steals)",2,921.0,steal
+6654615,2nd Half,56,15:14,Davidson,Washington St.,Washington St.,Jamari Phillips,"Jamari Phillips, steal",47-28,player_event,56,"JaQualon ""JQ"" Roberts turnover (bad pass) (Jamari Phillips steals)",2,914.0,steal
+6654615,2nd Half,85,13:19,Davidson,Washington St.,Davidson,John Carter,"John Carter, steal",47-33,player_event,86,RJ Jones turnover (lost ball) (John Carter steals),2,799.0,steal
+6654615,2nd Half,132,09:29,Davidson,Washington St.,Washington St.,Jaylen Harrell,"Jaylen Harrell, steal",53-40,player_event,133,Sam Brown turnover (lost ball) (Jaylen Harrell steals),2,569.0,steal
+6654615,2nd Half,177,05:27,Davidson,Washington St.,Washington St.,Jamari Phillips,"Jamari Phillips, steal",65-51,player_event,179,Ian Platteeuw turnover (bad pass) (Jamari Phillips steals),2,327.0,steal
+6654615,2nd Half,195,04:07,Davidson,Washington St.,Washington St.,Casey Jones,"Casey Jones, steal",65-53,player_event,202,Sam Brown turnover (bad pass) (Casey Jones steals),2,247.0,steal
+6654615,2nd Half,203,03:02,Davidson,Washington St.,Davidson,Sam Brown,"Sam Brown, steal",69-57,player_event,209,RJ Jones turnover (bad pass) (Sam Brown steals),2,182.0,steal

@@ -1,0 +1,45 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654339,1st Half,6,19:47:00,Central Conn. St.,Temple,Central Conn. St.,Raphel Laurent,"Raphel Laurent, foul personal",0-0,player_event,1,1187.0,foul_committed,personal
+6654339,1st Half,7,19:47:00,Central Conn. St.,Temple,Temple,Jordan Marsh,"Jordan Marsh, foulon",0-0,player_event,1,1187.0,foul_drawn,
+6654339,1st Half,18,18:06:00,Central Conn. St.,Temple,Temple,Cam Scott,"Cam Scott, foul personal",0-6,player_event,1,1086.0,foul_committed,personal
+6654339,1st Half,20,18:06:00,Central Conn. St.,Temple,Central Conn. St.,Jayden Mott,"Jayden Mott, foulon",0-6,player_event,1,1086.0,foul_drawn,
+6654339,1st Half,47,16:21:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, foulon",0-14,player_event,1,981.0,foul_drawn,
+6654339,1st Half,50,16:21:00,Central Conn. St.,Temple,Temple,Dez White,"Dez White, foul personal",0-14,player_event,1,981.0,foul_committed,personal
+6654339,1st Half,65,15:20:00,Central Conn. St.,Temple,Central Conn. St.,Brayden Jackson,"Brayden Jackson, foulon",0-17,player_event,1,920.0,foul_drawn,
+6654339,1st Half,67,15:20:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, foul personal shooting;2freethrow;",0-17,player_event,1,920.0,foul_committed,shooting
+6654339,1st Half,87,13:38:00,Central Conn. St.,Temple,Temple,Cam Scott,"Cam Scott, foul personal shooting;2freethrow;",5-17,player_event,1,818.0,foul_committed,shooting
+6654339,1st Half,102,13:38:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, foulon",5-17,player_event,1,818.0,foul_drawn,
+6654339,1st Half,133,11:17:00,Central Conn. St.,Temple,Central Conn. St.,James Jones,"James Jones, foulon",9-19,player_event,1,677.0,foul_drawn,
+6654339,1st Half,136,11:17:00,Central Conn. St.,Temple,Temple,Cam Wallace,"Cam Wallace, foul personal shooting;2freethrow;",9-19,player_event,1,677.0,foul_committed,shooting
+6654339,1st Half,174,06:55:00,Central Conn. St.,Temple,Central Conn. St.,Brayden Jackson,"Brayden Jackson, foul personal shooting;2freethrow;",14-27,player_event,1,415.0,foul_committed,shooting
+6654339,1st Half,180,06:55:00,Central Conn. St.,Temple,Temple,Deuce Drake,"Deuce Drake, foulon",14-27,player_event,1,415.0,foul_drawn,
+6654339,1st Half,198,03:50:00,Central Conn. St.,Temple,Central Conn. St.,Jhace Johnson,"Jhace Johnson, foul personal",16-33,player_event,1,230.0,foul_committed,personal
+6654339,1st Half,204,03:50:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, foulon",16-33,player_event,1,230.0,foul_drawn,
+6654339,1st Half,236,02:00:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, foulon",16-33,player_event,1,120.0,foul_drawn,
+6654339,1st Half,238,02:00:00,Central Conn. St.,Temple,Central Conn. St.,Brayden Jackson,"Brayden Jackson, foul personal shooting;2freethrow;",16-33,player_event,1,120.0,foul_committed,shooting
+6654339,2nd Half,25,18:06:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, foulon",18-36,player_event,2,1086.0,foul_drawn,
+6654339,2nd Half,27,18:06:00,Central Conn. St.,Temple,Temple,Christian Beam,"Christian Beam, foul personal shooting;2freethrow;",18-36,player_event,2,1086.0,foul_committed,shooting
+6654339,2nd Half,37,17:20:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, foulon",20-36,player_event,2,1040.0,foul_drawn,
+6654339,2nd Half,38,17:20:00,Central Conn. St.,Temple,Temple,Jordan Marsh,"Jordan Marsh, foul personal shooting;2freethrow;",20-36,player_event,2,1040.0,foul_committed,shooting
+6654339,2nd Half,50,17:02:00,Central Conn. St.,Temple,Central Conn. St.,James Jones,"James Jones, foul personal",20-36,player_event,2,1022.0,foul_committed,personal
+6654339,2nd Half,51,17:02:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, foulon",20-36,player_event,2,1022.0,foul_drawn,
+6654339,2nd Half,58,16:26:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, foul personal",20-36,player_event,2,986.0,foul_committed,personal
+6654339,2nd Half,59,16:26:00,Central Conn. St.,Temple,Central Conn. St.,Jhace Johnson,"Jhace Johnson, foulon",20-36,player_event,2,986.0,foul_drawn,
+6654339,2nd Half,72,15:18:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, foulon",20-41,player_event,2,918.0,foul_drawn,
+6654339,2nd Half,74,15:18:00,Central Conn. St.,Temple,Central Conn. St.,Brayden Jackson,"Brayden Jackson, foul personal",20-41,player_event,2,918.0,foul_committed,personal
+6654339,2nd Half,107,11:19:00,Central Conn. St.,Temple,Central Conn. St.,Rashawn Tibby,"Rashawn Tibby, foulon",26-49,player_event,2,679.0,foul_drawn,
+6654339,2nd Half,108,11:19:00,Central Conn. St.,Temple,Temple,Baboucarr Njie,"Baboucarr Njie, foul personal shooting;2freethrow;",26-49,player_event,2,679.0,foul_committed,shooting
+6654339,2nd Half,158,07:04:00,Central Conn. St.,Temple,Central Conn. St.,James Jones,"James Jones, foulon",37-56,player_event,2,424.0,foul_drawn,
+6654339,2nd Half,161,07:04:00,Central Conn. St.,Temple,Temple,Baboucarr Njie,"Baboucarr Njie, foul personal",37-56,player_event,2,424.0,foul_committed,personal
+6654339,2nd Half,166,06:56:00,Central Conn. St.,Temple,Temple,Cam Scott,"Cam Scott, foul personal shooting;1freethrow;",40-56,player_event,2,416.0,foul_committed,shooting
+6654339,2nd Half,167,06:56:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, foulon",40-56,player_event,2,416.0,foul_drawn,
+6654339,2nd Half,168,06:44:00,Central Conn. St.,Temple,Temple,Baboucarr Njie,"Baboucarr Njie, foulon",41-56,player_event,2,404.0,foul_drawn,
+6654339,2nd Half,169,06:44:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, foul personal shooting;2freethrow;",41-56,player_event,2,404.0,foul_committed,shooting
+6654339,2nd Half,205,02:57:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, foul personal shooting;2freethrow;",48-61,player_event,2,177.0,foul_committed,shooting
+6654339,2nd Half,206,02:57:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, foulon",48-61,player_event,2,177.0,foul_drawn,
+6654339,2nd Half,224,00:45:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, foulon",53-64,player_event,2,45.0,foul_drawn,
+6654339,2nd Half,225,00:45:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, foul personal",53-64,player_event,2,45.0,foul_committed,personal
+6654339,2nd Half,238,00:06:40,Central Conn. St.,Temple,Temple,Dez White,"Dez White, foulon",56-66,player_event,2,6.4,foul_drawn,
+6654339,2nd Half,239,00:06:40,Central Conn. St.,Temple,Central Conn. St.,Jhace Johnson,"Jhace Johnson, foul personal",56-66,player_event,2,6.4,foul_committed,personal
+6654339,2nd Half,240,00:06:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, foulon",56-66,player_event,2,6.0,foul_drawn,
+6654339,2nd Half,241,00:06:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, foul personal oneandone;",56-66,player_event,2,6.0,foul_committed,personal

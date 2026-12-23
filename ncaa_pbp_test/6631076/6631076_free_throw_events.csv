@@ -1,0 +1,39 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6631076,1st Half,103,11:32:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 2of2   missed",16-19,player_event,1,692.0,free_throw,2,2,missed,False,False,False
+6631076,1st Half,106,11:32:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 1of2   made",16-19,player_event,1,692.0,free_throw,1,2,made,False,False,False
+6631076,1st Half,134,08:36:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, freethrow 2of2   made",21-19,player_event,1,516.0,free_throw,2,2,made,False,False,False
+6631076,1st Half,136,08:36:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, freethrow 1of2   missed",20-19,player_event,1,516.0,free_throw,1,2,missed,False,False,False
+6631076,1st Half,179,05:29:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 1of2   made",26-21,player_event,1,329.0,free_throw,1,2,made,False,False,False
+6631076,1st Half,181,05:29:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 2of2   missed",26-21,player_event,1,329.0,free_throw,2,2,missed,False,False,False
+6631076,1st Half,196,03:37:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, freethrow 1of1   missed",28-28,player_event,1,217.0,free_throw,1,1,missed,False,False,False
+6631076,2nd Half,12,19:10:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 2of2 fromturnover;  missed",34-34,player_event,2,1150.0,free_throw,2,2,missed,False,False,True
+6631076,2nd Half,17,19:10:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 1of2 fromturnover;  missed",34-34,player_event,2,1150.0,free_throw,1,2,missed,False,False,True
+6631076,2nd Half,68,14:18:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 1of1 fastbreak;  missed",50-38,player_event,2,858.0,free_throw,1,1,missed,True,False,False
+6631076,2nd Half,108,10:52:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, freethrow 2of2 fromturnover;  missed",56-44,player_event,2,652.0,free_throw,2,2,missed,False,False,True
+6631076,2nd Half,111,10:52:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, freethrow 1of2 fromturnover;  missed",56-44,player_event,2,652.0,free_throw,1,2,missed,False,False,True
+6631076,2nd Half,135,08:57:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 1of2 2ndchance;  made",64-46,player_event,2,537.0,free_throw,1,2,made,False,True,False
+6631076,2nd Half,140,08:57:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 2of2 2ndchance;  made",65-46,player_event,2,537.0,free_throw,2,2,made,False,True,False
+6631076,2nd Half,171,05:32:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 1of2   made",66-55,player_event,2,332.0,free_throw,1,2,made,False,False,False
+6631076,2nd Half,174,05:32:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 2of2   missed",66-55,player_event,2,332.0,free_throw,2,2,missed,False,False,False
+6631076,2nd Half,180,04:37:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, freethrow 1of3 fromturnover;  missed",66-57,player_event,2,277.0,free_throw,1,3,missed,False,False,True
+6631076,2nd Half,181,04:37:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, freethrow 3of3 fromturnover;  made",66-59,player_event,2,277.0,free_throw,3,3,made,False,False,True
+6631076,2nd Half,184,04:37:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, freethrow 2of3 fromturnover;  made",66-58,player_event,2,277.0,free_throw,2,3,made,False,False,True
+6631076,2nd Half,186,04:29:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 1of2   made",67-59,player_event,2,269.0,free_throw,1,2,made,False,False,False
+6631076,2nd Half,188,04:29:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 2of2   made",68-59,player_event,2,269.0,free_throw,2,2,made,False,False,False
+6631076,2nd Half,201,03:04:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, freethrow 1of2   missed",70-64,player_event,2,184.0,free_throw,1,2,missed,False,False,False
+6631076,2nd Half,203,03:04:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, freethrow 2of2   made",70-65,player_event,2,184.0,free_throw,2,2,made,False,False,False
+6631076,2nd Half,207,02:51:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, freethrow 1of1   missed",70-65,player_event,2,171.0,free_throw,1,1,missed,False,False,False
+6631076,2nd Half,216,01:21:00,Bowling Green,Georgia St.,Bowling Green,Preston Squire,"Preston Squire, freethrow 1of2   missed",70-65,player_event,2,81.0,free_throw,1,2,missed,False,False,False
+6631076,2nd Half,217,01:21:00,Bowling Green,Georgia St.,Bowling Green,Preston Squire,"Preston Squire, freethrow 2of2   made",71-65,player_event,2,81.0,free_throw,2,2,made,False,False,False
+6631076,2nd Half,224,01:02:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 2of2   missed",71-66,player_event,2,62.0,free_throw,2,2,missed,False,False,False
+6631076,2nd Half,229,01:02:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, freethrow 1of2   made",71-66,player_event,2,62.0,free_throw,1,2,made,False,False,False
+6631076,2nd Half,230,01:02:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, freethrow 2of2   missed",71-66,player_event,2,62.0,free_throw,2,2,missed,False,False,False
+6631076,2nd Half,234,01:02:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 1of2   missed",71-66,player_event,2,62.0,free_throw,1,2,missed,False,False,False
+6631076,2nd Half,238,00:31:10,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 2of2   made",72-68,player_event,2,31.1,free_throw,2,2,made,False,False,False
+6631076,2nd Half,240,00:31:10,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, freethrow 1of2   missed",71-68,player_event,2,31.1,free_throw,1,2,missed,False,False,False
+6631076,2nd Half,242,00:13:50,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, freethrow 2of2   made",74-71,player_event,2,13.5,free_throw,2,2,made,False,False,False
+6631076,2nd Half,243,00:13:50,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, freethrow 1of2   made",73-71,player_event,2,13.5,free_throw,1,2,made,False,False,False
+6631076,2nd Half,251,00:09:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, freethrow 1of2   made",74-72,player_event,2,9.0,free_throw,1,2,made,False,False,False
+6631076,2nd Half,259,00:09:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, freethrow 2of2   made",74-73,player_event,2,9.0,free_throw,2,2,made,False,False,False
+6631076,2nd Half,265,00:08:90,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, freethrow 1of2   made",75-73,player_event,2,8.9,free_throw,1,2,made,False,False,False
+6631076,2nd Half,268,00:08:90,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, freethrow 2of2   made",76-73,player_event,2,8.9,free_throw,2,2,made,False,False,False

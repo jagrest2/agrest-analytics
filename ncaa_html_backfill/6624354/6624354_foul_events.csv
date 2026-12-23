@@ -1,0 +1,61 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6624354,1st Half,15,18:49:00,Liberty,High Point,High Point,Curtis Williams Jr.,"Curtis Williams Jr., foul personal shooting;2freethrow;",0-4,player_event,1,1129.0,foul_committed,shooting
+6624354,1st Half,16,18:49:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, foulon",0-4,player_event,1,1129.0,foul_drawn,
+6624354,1st Half,24,17:27:00,Liberty,High Point,Liberty,Cooper Campbell,"Cooper Campbell, foul personal",4-6,player_event,1,1047.0,foul_committed,personal
+6624354,1st Half,25,17:27:00,Liberty,High Point,High Point,CJ Brown,"CJ Brown, foulon",4-6,player_event,1,1047.0,foul_drawn,
+6624354,1st Half,33,16:24:00,Liberty,High Point,Liberty,Osmar Garcia-Araujo,"Osmar Garcia-Araujo, foul personal",8-6,player_event,1,984.0,foul_committed,personal
+6624354,1st Half,36,16:24:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, foulon",8-6,player_event,1,984.0,foul_drawn,
+6624354,1st Half,55,15:18:00,Liberty,High Point,Liberty,Cooper Campbell,"Cooper Campbell, foulon",8-10,player_event,1,918.0,foul_drawn,
+6624354,1st Half,56,15:18:00,Liberty,High Point,High Point,Isaac Garrett,"Isaac Garrett, foul personal",8-10,player_event,1,918.0,foul_committed,personal
+6624354,1st Half,77,13:22:00,Liberty,High Point,High Point,Filip Brankovic,"Filip Brankovic, foul offensive",8-14,player_event,1,802.0,foul_committed,offensive
+6624354,1st Half,78,13:22:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, foulon",8-14,player_event,1,802.0,foul_drawn,
+6624354,1st Half,105,11:02:00,Liberty,High Point,High Point,Curtis Williams Jr.,"Curtis Williams Jr., foul personal shooting;2freethrow;",15-20,player_event,1,662.0,foul_committed,shooting
+6624354,1st Half,107,11:02:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, foulon",15-20,player_event,1,662.0,foul_drawn,
+6624354,1st Half,121,09:40:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, foulon",20-20,player_event,1,580.0,foul_drawn,
+6624354,1st Half,123,09:40:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, foul personal shooting;2freethrow;",20-20,player_event,1,580.0,foul_committed,shooting
+6624354,1st Half,130,09:19:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, foulon",20-21,player_event,1,559.0,foul_drawn,
+6624354,1st Half,132,09:19:00,Liberty,High Point,Liberty,Osmar Garcia-Araujo,"Osmar Garcia-Araujo, foul personal",20-21,player_event,1,559.0,foul_committed,personal
+6624354,1st Half,144,08:51:00,Liberty,High Point,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., foul personal shooting;2freethrow;",20-23,player_event,1,531.0,foul_committed,shooting
+6624354,1st Half,145,08:51:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, foulon",20-23,player_event,1,531.0,foul_drawn,
+6624354,1st Half,149,08:01:00,Liberty,High Point,High Point,CJ Brown,"CJ Brown, foul offensive",22-25,player_event,1,481.0,foul_committed,offensive
+6624354,1st Half,151,08:01:00,Liberty,High Point,Liberty,Cooper Campbell,"Cooper Campbell, foulon",22-25,player_event,1,481.0,foul_drawn,
+6624354,1st Half,159,07:08:00,Liberty,High Point,Liberty,Cooper Campbell,"Cooper Campbell, foulon",22-25,player_event,1,428.0,foul_drawn,
+6624354,1st Half,160,07:08:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, foul personal shooting;2freethrow;",22-25,player_event,1,428.0,foul_committed,shooting
+6624354,1st Half,172,06:30:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, foulon",23-25,player_event,1,390.0,foul_drawn,
+6624354,1st Half,173,06:30:00,Liberty,High Point,High Point,CJ Brown,"CJ Brown, foul personal shooting;2freethrow;",23-25,player_event,1,390.0,foul_committed,shooting
+6624354,1st Half,181,06:05:00,Liberty,High Point,High Point,Filip Brankovic,"Filip Brankovic, foulon",23-25,player_event,1,365.0,foul_drawn,
+6624354,1st Half,183,06:05:00,Liberty,High Point,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., foul personal",23-25,player_event,1,365.0,foul_committed,personal
+6624354,1st Half,193,05:08:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, foulon",25-25,player_event,1,308.0,foul_drawn,
+6624354,1st Half,194,05:08:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, foul personal shooting;2freethrow;",25-25,player_event,1,308.0,foul_committed,shooting
+6624354,1st Half,212,02:55:00,Liberty,High Point,High Point,Trey Pearson,"Trey Pearson, foulon",27-31,player_event,1,175.0,foul_drawn,
+6624354,1st Half,213,02:55:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, foul personal oneandone;",27-31,player_event,1,175.0,foul_committed,personal
+6624354,1st Half,228,02:16:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, foul offensive",30-32,player_event,1,136.0,foul_committed,offensive
+6624354,1st Half,231,02:16:00,Liberty,High Point,Liberty,Matthew Shelton,"Matthew Shelton, foulon",30-32,player_event,1,136.0,foul_drawn,
+6624354,1st Half,238,01:16:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, foulon",32-34,player_event,1,76.0,foul_drawn,
+6624354,1st Half,239,01:16:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, foul personal oneandone;",32-34,player_event,1,76.0,foul_committed,personal
+6624354,2nd Half,43,16:10:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, foulon",37-40,player_event,2,970.0,foul_drawn,
+6624354,2nd Half,44,16:10:00,Liberty,High Point,High Point,Braden Hausen,"Braden Hausen, foul personal",37-40,player_event,2,970.0,foul_committed,personal
+6624354,2nd Half,83,12:57:00,Liberty,High Point,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., foul personal shooting;2freethrow;",42-49,player_event,2,777.0,foul_committed,shooting
+6624354,2nd Half,85,12:57:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, foulon",42-49,player_event,2,777.0,foul_drawn,
+6624354,2nd Half,98,12:49:00,Liberty,High Point,High Point,Trey Pearson,"Trey Pearson, foul personal",42-51,player_event,2,769.0,foul_committed,personal
+6624354,2nd Half,99,12:49:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, foulon",42-51,player_event,2,769.0,foul_drawn,
+6624354,2nd Half,132,09:56:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, foulon",46-53,player_event,2,596.0,foul_drawn,
+6624354,2nd Half,133,09:56:00,Liberty,High Point,Liberty,Dillon Claussen,"Dillon Claussen, foul personal",46-53,player_event,2,596.0,foul_committed,personal
+6624354,2nd Half,139,09:26:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, foulon",46-55,player_event,2,566.0,foul_drawn,
+6624354,2nd Half,140,09:26:00,Liberty,High Point,High Point,Trey Pearson,"Trey Pearson, foul personal",46-55,player_event,2,566.0,foul_committed,personal
+6624354,2nd Half,172,06:49:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, foul personal shooting;2freethrow;",48-62,player_event,2,409.0,foul_committed,shooting
+6624354,2nd Half,173,06:49:00,Liberty,High Point,High Point,CJ Brown,"CJ Brown, foulon",48-62,player_event,2,409.0,foul_drawn,
+6624354,2nd Half,176,06:29:00,Liberty,High Point,High Point,CJ Brown,"CJ Brown, foul personal shooting;2freethrow;",48-64,player_event,2,389.0,foul_committed,shooting
+6624354,2nd Half,177,06:29:00,Liberty,High Point,Liberty,Osmar Garcia-Araujo,"Osmar Garcia-Araujo, foulon",48-64,player_event,2,389.0,foul_drawn,
+6624354,2nd Half,194,05:20:00,Liberty,High Point,High Point,Isaac Garrett,"Isaac Garrett, foul personal",50-67,player_event,2,320.0,foul_committed,personal
+6624354,2nd Half,195,05:20:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, foulon",50-67,player_event,2,320.0,foul_drawn,
+6624354,2nd Half,203,04:34:00,Liberty,High Point,High Point,Isaac Garrett,"Isaac Garrett, foul personal",52-70,player_event,2,274.0,foul_committed,personal
+6624354,2nd Half,204,04:34:00,Liberty,High Point,Liberty,Dillon Claussen,"Dillon Claussen, foulon",52-70,player_event,2,274.0,foul_drawn,
+6624354,2nd Half,209,04:05:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, foulon",52-70,player_event,2,245.0,foul_drawn,
+6624354,2nd Half,212,04:05:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, foul personal oneandone;",52-70,player_event,2,245.0,foul_committed,personal
+6624354,2nd Half,223,03:12:00,Liberty,High Point,High Point,Isaac Garrett,"Isaac Garrett, foul personal oneandone;",53-70,player_event,2,192.0,foul_committed,personal
+6624354,2nd Half,224,03:12:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, foulon",53-70,player_event,2,192.0,foul_drawn,
+6624354,2nd Half,241,01:57:00,Liberty,High Point,High Point,CJ Brown,"CJ Brown, foulon",55-70,player_event,2,117.0,foul_drawn,
+6624354,2nd Half,242,01:57:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, foul personal",55-70,player_event,2,117.0,foul_committed,personal
+6624354,2nd Half,259,00:47:40,Liberty,High Point,High Point,CJ Brown,"CJ Brown, foulon",57-72,player_event,2,47.4,foul_drawn,
+6624354,2nd Half,260,00:47:40,Liberty,High Point,Liberty,Matthew Shelton,"Matthew Shelton, foul personal",57-72,player_event,2,47.4,foul_committed,personal

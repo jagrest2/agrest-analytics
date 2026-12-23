@@ -1,0 +1,15 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649736,1st Half,6,19:09,James Madison,Kentucky,Kentucky,Malachi Moreno,"Malachi Moreno, turnover badpass",3-2,player_event,7,Malachi Moreno turnover (bad pass),1,1149.0,turnover,player,bad_pass
+6649736,1st Half,39,15:32,James Madison,Kentucky,Kentucky,Wildcats,"Wildcats, turnover shot clock violation",8-10,player_event,43,Wildcats turnover (shot clock violation),1,932.0,turnover,player,other
+6649736,1st Half,60,14:07,James Madison,Kentucky,Kentucky,Justin McBride,"Justin McBride, turnover badpass",8-10,player_event,68,Justin McBride turnover (bad pass),1,847.0,turnover,player,bad_pass
+6649736,1st Half,68,13:44,James Madison,Kentucky,James Madison,Ace Meeks,"Ace Meeks, turnover badpass",8-13,player_event,76,Ace Meeks turnover (bad pass),1,824.0,turnover,player,bad_pass
+6649736,1st Half,223,00:45,James Madison,Kentucky,Kentucky,Milan Momcilovic,"Milan Momcilovic, turnover lostball",36-37,player_event,251,Milan Momcilovic turnover (lost ball),1,45.0,turnover,player,lost_ball
+6649736,2nd Half,12,19:03,James Madison,Kentucky,James Madison,K.J. Windham,"K.J. Windham, turnover badpass",39-41,player_event,13,K.J. Windham turnover (bad pass),2,1143.0,turnover,player,bad_pass
+6649736,2nd Half,14,18:59,James Madison,Kentucky,Kentucky,Malachi Moreno,"Malachi Moreno, turnover lostball",39-41,player_event,15,Malachi Moreno turnover (lost ball),2,1139.0,turnover,player,lost_ball
+6649736,2nd Half,87,12:22,James Madison,Kentucky,James Madison,Gage Lattimore,"Gage Lattimore, turnover badpass",56-59,player_event,90,Gage Lattimore turnover (bad pass),2,742.0,turnover,player,bad_pass
+6649736,2nd Half,134,09:11,James Madison,Kentucky,James Madison,K.J. Windham,"K.J. Windham, turnover lostball",61-69,player_event,137,K.J. Windham turnover (lost ball),2,551.0,turnover,player,lost_ball
+6649736,2nd Half,156,07:26,James Madison,Kentucky,Kentucky,Malachi Moreno,"Malachi Moreno, turnover lostball",65-73,player_event,160,Malachi Moreno turnover (lost ball),2,446.0,turnover,player,lost_ball
+6649736,2nd Half,167,06:35,James Madison,Kentucky,James Madison,Ace Meeks,"Ace Meeks, turnover lostball",68-76,player_event,171,Ace Meeks turnover (lost ball),2,395.0,turnover,player,lost_ball
+6649736,2nd Half,198,04:28,James Madison,Kentucky,James Madison,Gage Lattimore,"Gage Lattimore, turnover traveling",71-83,player_event,198,Gage Lattimore turnover (traveling),2,268.0,turnover,player,travel
+6649736,2nd Half,205,03:50,James Madison,Kentucky,James Madison,Adrian Myers,"Adrian Myers, turnover lostball",71-83,player_event,207,Adrian Myers turnover (lost ball),2,230.0,turnover,player,lost_ball
+6649736,2nd Half,223,02:14,James Madison,Kentucky,Kentucky,Justin McBride,"Justin McBride, turnover badpass",74-85,player_event,226,Justin McBride turnover (bad pass),2,134.0,turnover,player,bad_pass

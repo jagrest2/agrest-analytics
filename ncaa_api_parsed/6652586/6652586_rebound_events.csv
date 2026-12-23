@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652586,1st Half,12,18:32,New Hampshire,Brown,Brown,Brady Loughlin,"Brady Loughlin, rebound defensive",2-6,player_event,12,Brady Loughlin defensive rebound,1,1112.0,rebound,defensive,player,False
+6652586,1st Half,15,17:34,New Hampshire,Brown,New Hampshire,Team,"Team, rebound defensive",2-8,player_event,16,Team defensive rebound,1,1054.0,rebound,defensive,team,False
+6652586,1st Half,18,17:19,New Hampshire,Brown,New Hampshire,Ryan Zan,"Ryan Zan, rebound defensive",2-8,player_event,20,Ryan Zan defensive rebound,1,1039.0,rebound,defensive,player,False
+6652586,1st Half,20,17:04,New Hampshire,Brown,Brown,Timothy Bollin,"Timothy Bollin, rebound defensive",2-8,player_event,23,Timothy Bollin defensive rebound,1,1024.0,rebound,defensive,player,False
+6652586,1st Half,23,16:20,New Hampshire,Brown,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, rebound defensive",2-10,player_event,27,Jeremiah Jenkins defensive rebound,1,980.0,rebound,defensive,player,False
+6652586,1st Half,25,16:10,New Hampshire,Brown,New Hampshire,Myles Blackley,"Myles Blackley, rebound defensive",2-10,player_event,30,Myles Blackley defensive rebound,1,970.0,rebound,defensive,player,False
+6652586,1st Half,41,15:24,New Hampshire,Brown,Brown,Ray Cuevas,"Ray Cuevas, rebound defensive",5-12,player_event,46,Ray Cuevas defensive rebound,1,924.0,rebound,defensive,player,False
+6652586,1st Half,46,14:54,New Hampshire,Brown,Brown,Team,"Team, rebound defensive",5-12,player_event,52,Team defensive rebound,1,894.0,rebound,defensive,team,False
+6652586,1st Half,51,14:20,New Hampshire,Brown,New Hampshire,Giannos Xanthopoulos,"Giannos Xanthopoulos, rebound defensive",5-12,player_event,58,Giannos Xanthopoulos defensive rebound,1,860.0,rebound,defensive,player,False
+6652586,1st Half,63,13:39,New Hampshire,Brown,Brown,Brady Loughlin,"Brady Loughlin, rebound defensive",7-15,player_event,70,Brady Loughlin defensive rebound,1,819.0,rebound,defensive,player,False
+6652586,1st Half,65,13:30,New Hampshire,Brown,New Hampshire,Myles Blackley,"Myles Blackley, rebound defensive",7-15,player_event,73,Myles Blackley defensive rebound,1,810.0,rebound,defensive,player,False
+6652586,1st Half,69,13:16,New Hampshire,Brown,New Hampshire,Team,"Team, rebound defensive",7-15,player_event,76,Team defensive rebound,1,796.0,rebound,defensive,team,False
+6652586,1st Half,75,13:14,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",7-15,player_event,82,N'famara Dabo defensive rebound,1,794.0,rebound,defensive,player,False
+6652586,1st Half,77,12:48,New Hampshire,Brown,New Hampshire,Josiah Coleman,"Josiah Coleman, rebound defensive",7-15,player_event,85,Josiah Coleman defensive rebound,1,768.0,rebound,defensive,player,False
+6652586,1st Half,81,12:22,New Hampshire,Brown,New Hampshire,Myles Blackley,"Myles Blackley, rebound defensive",7-15,player_event,90,Myles Blackley defensive rebound,1,742.0,rebound,defensive,player,False
+6652586,1st Half,85,11:55,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",10-15,player_event,95,N'famara Dabo defensive rebound,1,715.0,rebound,defensive,player,False
+6652586,1st Half,99,11:06,New Hampshire,Brown,New Hampshire,Drew McKenna,"Drew McKenna, rebound defensive",10-15,player_event,109,Drew McKenna defensive rebound,1,666.0,rebound,defensive,player,False
+6652586,1st Half,102,10:26,New Hampshire,Brown,Brown,Jerrell Barron Jr.,"Jerrell Barron Jr., rebound defensive",10-15,player_event,113,Jerrell Barron Jr. defensive rebound,1,626.0,rebound,defensive,player,False
+6652586,1st Half,109,09:55,New Hampshire,Brown,New Hampshire,John Squire,"John Squire, rebound defensive",10-15,player_event,121,John Squire defensive rebound,1,595.0,rebound,defensive,player,False
+6652586,1st Half,111,09:49,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",10-15,player_event,124,N'famara Dabo defensive rebound,1,589.0,rebound,defensive,player,False
+6652586,1st Half,116,09:19,New Hampshire,Brown,Brown,Timothy Bollin,"Timothy Bollin, rebound defensive",10-15,player_event,130,Timothy Bollin defensive rebound,1,559.0,rebound,defensive,player,False
+6652586,1st Half,118,09:05,New Hampshire,Brown,New Hampshire,Myles Blackley,"Myles Blackley, rebound defensive",10-15,player_event,133,Myles Blackley defensive rebound,1,545.0,rebound,defensive,player,False
+6652586,1st Half,129,08:22,New Hampshire,Brown,Brown,Timothy Bollin,"Timothy Bollin, rebound defensive",10-15,player_event,145,Timothy Bollin defensive rebound,1,502.0,rebound,defensive,player,False
+6652586,1st Half,131,08:11,New Hampshire,Brown,New Hampshire,Ryan Zan,"Ryan Zan, rebound defensive",10-15,player_event,148,Ryan Zan defensive rebound,1,491.0,rebound,defensive,player,False
+6652586,1st Half,146,07:05,New Hampshire,Brown,Brown,Jerrell Barron Jr.,"Jerrell Barron Jr., rebound defensive",12-18,player_event,162,Jerrell Barron Jr. defensive rebound,1,425.0,rebound,defensive,player,False
+6652586,1st Half,148,06:48,New Hampshire,Brown,New Hampshire,Drew McKenna,"Drew McKenna, rebound defensive",12-18,player_event,165,Drew McKenna defensive rebound,1,408.0,rebound,defensive,player,False
+6652586,1st Half,150,06:27,New Hampshire,Brown,Brown,Brady Loughlin,"Brady Loughlin, rebound defensive",12-18,player_event,168,Brady Loughlin defensive rebound,1,387.0,rebound,defensive,player,False
+6652586,1st Half,152,06:12,New Hampshire,Brown,New Hampshire,Drew McKenna,"Drew McKenna, rebound defensive",12-18,player_event,171,Drew McKenna defensive rebound,1,372.0,rebound,defensive,player,False
+6652586,1st Half,166,05:47,New Hampshire,Brown,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, rebound defensive",12-18,player_event,185,Jeremiah Jenkins defensive rebound,1,347.0,rebound,defensive,player,False
+6652586,1st Half,179,04:09,New Hampshire,Brown,New Hampshire,Team,"Team, rebound defensive",12-20,player_event,197,Team defensive rebound,1,249.0,rebound,defensive,team,False
+6652586,1st Half,183,03:38,New Hampshire,Brown,Brown,David Rochester,"David Rochester, rebound defensive",13-20,player_event,202,David Rochester defensive rebound,1,218.0,rebound,defensive,player,False
+6652586,1st Half,187,02:57,New Hampshire,Brown,New Hampshire,John Squire,"John Squire, rebound defensive",13-23,player_event,207,John Squire defensive rebound,1,177.0,rebound,defensive,player,False
+6652586,1st Half,208,01:45,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",17-25,player_event,228,N'famara Dabo defensive rebound,1,105.0,rebound,defensive,player,False
+6652586,1st Half,222,00:08,New Hampshire,Brown,Brown,Timothy Bollin,"Timothy Bollin, rebound defensive",20-27,player_event,243,Timothy Bollin defensive rebound,1,8.0,rebound,defensive,player,False
+6652586,1st Half,224,00:05,New Hampshire,Brown,New Hampshire,Drew McKenna,"Drew McKenna, rebound defensive",20-27,player_event,246,Drew McKenna defensive rebound,1,5.0,rebound,defensive,player,False
+6652586,1st Half,229,00:01,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",20-27,player_event,252,N'famara Dabo defensive rebound,1,1.0,rebound,defensive,player,False
+6652586,2nd Half,6,19:31,New Hampshire,Brown,Brown,Team,"Team, rebound defensive",20-27,player_event,7,Team defensive rebound,2,1171.0,rebound,defensive,team,False
+6652586,2nd Half,13,18:57,New Hampshire,Brown,New Hampshire,Ryan Zan,"Ryan Zan, rebound defensive",20-27,player_event,14,Ryan Zan defensive rebound,2,1137.0,rebound,defensive,player,False
+6652586,2nd Half,15,18:53,New Hampshire,Brown,Brown,Timothy Bollin,"Timothy Bollin, rebound defensive",20-27,player_event,17,Timothy Bollin defensive rebound,2,1133.0,rebound,defensive,player,False
+6652586,2nd Half,17,18:42,New Hampshire,Brown,New Hampshire,John Squire,"John Squire, rebound defensive",20-27,player_event,20,John Squire defensive rebound,2,1122.0,rebound,defensive,player,False
+6652586,2nd Half,24,17:32,New Hampshire,Brown,Brown,Timothy Bollin,"Timothy Bollin, rebound defensive",23-29,player_event,28,Timothy Bollin defensive rebound,2,1052.0,rebound,defensive,player,False
+6652586,2nd Half,26,17:14,New Hampshire,Brown,New Hampshire,Tyler Bike,"Tyler Bike, rebound defensive",23-29,player_event,31,Tyler Bike defensive rebound,2,1034.0,rebound,defensive,player,False
+6652586,2nd Half,34,16:57,New Hampshire,Brown,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, rebound defensive",23-29,player_event,39,Jeremiah Jenkins defensive rebound,2,1017.0,rebound,defensive,player,False
+6652586,2nd Half,51,15:43,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",26-29,player_event,54,N'famara Dabo defensive rebound,2,943.0,rebound,defensive,player,False
+6652586,2nd Half,62,14:59,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",26-29,player_event,64,N'famara Dabo defensive rebound,2,899.0,rebound,defensive,player,False
+6652586,2nd Half,67,14:25,New Hampshire,Brown,Brown,Ray Cuevas,"Ray Cuevas, rebound defensive",26-29,player_event,70,Ray Cuevas defensive rebound,2,865.0,rebound,defensive,player,False
+6652586,2nd Half,76,13:24,New Hampshire,Brown,New Hampshire,Josiah Coleman,"Josiah Coleman, rebound defensive",26-31,player_event,79,Josiah Coleman defensive rebound,2,804.0,rebound,defensive,player,False
+6652586,2nd Half,82,12:11,New Hampshire,Brown,Brown,Brady Loughlin,"Brady Loughlin, rebound defensive",28-34,player_event,86,Brady Loughlin defensive rebound,2,731.0,rebound,defensive,player,False
+6652586,2nd Half,95,11:50,New Hampshire,Brown,Brown,David Rochester,"David Rochester, rebound defensive",28-34,player_event,99,David Rochester defensive rebound,2,710.0,rebound,defensive,player,False
+6652586,2nd Half,99,11:47,New Hampshire,Brown,Brown,Team,"Team, rebound defensive",28-34,player_event,102,Team defensive rebound,2,707.0,rebound,defensive,team,False
+6652586,2nd Half,105,10:11,New Hampshire,Brown,New Hampshire,Myles Blackley,"Myles Blackley, rebound defensive",33-35,player_event,109,Myles Blackley defensive rebound,2,611.0,rebound,defensive,player,False
+6652586,2nd Half,125,09:14,New Hampshire,Brown,New Hampshire,Erik Oliver-Bush,"Erik Oliver-Bush, rebound defensive",35-39,player_event,127,Erik Oliver-Bush defensive rebound,2,554.0,rebound,defensive,player,False
+6652586,2nd Half,150,06:36,New Hampshire,Brown,New Hampshire,Giannos Xanthopoulos,"Giannos Xanthopoulos, rebound defensive",42-41,player_event,152,Giannos Xanthopoulos defensive rebound,2,396.0,rebound,defensive,player,False
+6652586,2nd Half,160,06:34,New Hampshire,Brown,Brown,Ray Cuevas,"Ray Cuevas, rebound defensive",42-41,player_event,161,Ray Cuevas defensive rebound,2,394.0,rebound,defensive,player,False
+6652586,2nd Half,162,06:18,New Hampshire,Brown,New Hampshire,Myles Blackley,"Myles Blackley, rebound defensive",42-41,player_event,164,Myles Blackley defensive rebound,2,378.0,rebound,defensive,player,False
+6652586,2nd Half,172,05:35,New Hampshire,Brown,New Hampshire,John Squire,"John Squire, rebound defensive",46-41,player_event,174,John Squire defensive rebound,2,335.0,rebound,defensive,player,False
+6652586,2nd Half,176,05:34,New Hampshire,Brown,Brown,Brady Loughlin,"Brady Loughlin, rebound defensive",47-41,player_event,177,Brady Loughlin defensive rebound,2,334.0,rebound,defensive,player,False
+6652586,2nd Half,182,05:22,New Hampshire,Brown,New Hampshire,Ryan Zan,"Ryan Zan, rebound defensive",47-41,player_event,182,Ryan Zan defensive rebound,2,322.0,rebound,defensive,player,False
+6652586,2nd Half,184,04:49,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",47-41,player_event,185,N'famara Dabo defensive rebound,2,289.0,rebound,defensive,player,False
+6652586,2nd Half,186,04:33,New Hampshire,Brown,New Hampshire,Myles Blackley,"Myles Blackley, rebound defensive",47-41,player_event,188,Myles Blackley defensive rebound,2,273.0,rebound,defensive,player,False
+6652586,2nd Half,196,03:46,New Hampshire,Brown,New Hampshire,John Squire,"John Squire, rebound defensive",50-41,player_event,198,John Squire defensive rebound,2,226.0,rebound,defensive,player,False
+6652586,2nd Half,202,03:04,New Hampshire,Brown,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, rebound defensive",52-43,player_event,203,Jeremiah Jenkins defensive rebound,2,184.0,rebound,defensive,player,False
+6652586,2nd Half,208,02:57,New Hampshire,Brown,New Hampshire,Ryan Zan,"Ryan Zan, rebound defensive",52-44,player_event,208,Ryan Zan defensive rebound,2,177.0,rebound,defensive,player,False
+6652586,2nd Half,212,02:44,New Hampshire,Brown,New Hampshire,Team,"Team, rebound defensive",52-44,player_event,211,Team defensive rebound,2,164.0,rebound,defensive,team,False
+6652586,2nd Half,218,02:27,New Hampshire,Brown,Brown,Team,"Team, rebound defensive",53-44,player_event,216,Team defensive rebound,2,147.0,rebound,defensive,team,False
+6652586,2nd Half,222,02:26,New Hampshire,Brown,New Hampshire,Ryan Zan,"Ryan Zan, rebound defensive",53-44,player_event,220,Ryan Zan defensive rebound,2,146.0,rebound,defensive,player,False
+6652586,2nd Half,229,01:19,New Hampshire,Brown,Brown,Timothy Bollin,"Timothy Bollin, rebound defensive",53-47,player_event,228,Timothy Bollin defensive rebound,2,79.0,rebound,defensive,player,False
+6652586,2nd Half,236,00:45,New Hampshire,Brown,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, rebound defensive",53-50,player_event,236,Jeremiah Jenkins defensive rebound,2,45.0,rebound,defensive,player,False
+6652586,2nd Half,238,00:36,New Hampshire,Brown,New Hampshire,John Squire,"John Squire, rebound defensive",53-50,player_event,239,John Squire defensive rebound,2,36.0,rebound,defensive,player,False
+6652586,2nd Half,244,00:36,New Hampshire,Brown,Brown,N'famara Dabo,"N'famara Dabo, rebound defensive",54-50,player_event,244,N'famara Dabo defensive rebound,2,36.0,rebound,defensive,player,False
+6652586,2nd Half,257,00:05,New Hampshire,Brown,New Hampshire,Team,"Team, rebound defensive",56-54,player_event,255,Team defensive rebound,2,5.0,rebound,defensive,team,False
+6652586,2nd Half,267,00:01,New Hampshire,Brown,New Hampshire,Team,"Team, rebound defensive",57-55,player_event,264,Team defensive rebound,2,1.0,rebound,defensive,team,False

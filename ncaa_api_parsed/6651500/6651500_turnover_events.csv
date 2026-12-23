@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651500,1st Half,2,19:41,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, turnover lostball",0-0,player_event,2,Motiejus Krivas turnover (lost ball),1,1181.0,turnover,player,lost_ball
+6651500,1st Half,68,14:41,UCLA,Arizona,UCLA,Sergej Macura,"Sergej Macura, turnover lostball",10-6,player_event,72,Sergej Macura turnover (lost ball),1,881.0,turnover,player,lost_ball
+6651500,1st Half,111,12:12,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, turnover lostball",13-13,player_event,114,Ivan Kharchenkov turnover (lost ball),1,732.0,turnover,player,lost_ball
+6651500,1st Half,137,10:31,UCLA,Arizona,Arizona,Derek Dixon,"Derek Dixon, turnover out of bounds",24-13,player_event,142,Derek Dixon turnover (out of bounds),1,631.0,turnover,player,other
+6651500,1st Half,153,09:27,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, turnover offensive",27-14,player_event,158,Motiejus Krivas turnover (offensive foul),1,567.0,turnover,player,offensive
+6651500,1st Half,156,09:09,UCLA,Arizona,UCLA,Xavier Booker,"Xavier Booker, turnover badpass",27-14,player_event,161,Xavier Booker turnover (bad pass),1,549.0,turnover,player,bad_pass
+6651500,1st Half,193,06:24,UCLA,Arizona,Arizona,Derek Dixon,"Derek Dixon, turnover lostball",31-21,player_event,201,Derek Dixon turnover (lost ball),1,384.0,turnover,player,lost_ball
+6651500,1st Half,254,00:53,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, turnover lostball",39-28,player_event,269,Ivan Kharchenkov turnover (lost ball),1,53.0,turnover,player,lost_ball
+6651500,2nd Half,9,19:47,UCLA,Arizona,UCLA,Team,"Team, turnover offensive",43-29,player_event,9,Team turnover (offensive foul),2,1187.0,turnover,team,offensive
+6651500,2nd Half,12,19:26,UCLA,Arizona,Arizona,Wildcats,"Wildcats, turnover shot clock violation",43-29,player_event,13,Wildcats turnover (shot clock violation),2,1166.0,turnover,player,other
+6651500,2nd Half,27,17:41,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, turnover offensive",48-33,player_event,27,Motiejus Krivas turnover (offensive foul),2,1061.0,turnover,player,offensive
+6651500,2nd Half,84,12:26,UCLA,Arizona,UCLA,Joe Philon III,"Joe Philon III, turnover out of bounds",55-48,player_event,88,Joe Philon III turnover (out of bounds),2,746.0,turnover,player,other
+6651500,2nd Half,110,10:39,UCLA,Arizona,Arizona,Ivan Kharchenkov,"Ivan Kharchenkov, turnover lostball",59-48,player_event,112,Ivan Kharchenkov turnover (lost ball),2,639.0,turnover,player,lost_ball
+6651500,2nd Half,112,10:32,UCLA,Arizona,UCLA,Jaylen Petty,"Jaylen Petty, turnover offensive",59-48,player_event,114,Jaylen Petty turnover (offensive foul),2,632.0,turnover,player,offensive
+6651500,2nd Half,174,04:10,UCLA,Arizona,UCLA,Jaylen Petty,"Jaylen Petty, turnover badpass",71-63,player_event,182,Jaylen Petty turnover (bad pass),2,250.0,turnover,player,bad_pass
+6651500,2nd Half,220,00:54,UCLA,Arizona,UCLA,Team,"Team, turnover offensive",78-75,player_event,231,Team turnover (offensive foul),2,54.0,turnover,team,offensive
+6651500,2nd Half,223,00:42,UCLA,Arizona,Arizona,Motiejus Krivas,"Motiejus Krivas, turnover badpass",78-75,player_event,234,Motiejus Krivas turnover (bad pass),2,42.0,turnover,player,bad_pass
+6651500,2nd Half,245,00:14,UCLA,Arizona,Arizona,Derek Dixon,"Derek Dixon, turnover lostball",84-75,player_event,255,Derek Dixon turnover (lost ball),2,14.0,turnover,player,lost_ball

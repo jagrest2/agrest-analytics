@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649926,1st Half,2,19:42,Central Mich.,ULM,ULM,Phillip Tillman,"Phillip Tillman, turnover badpass",0-0,player_event,2,Phillip Tillman turnover (bad pass),1,1182.0,turnover,player,bad_pass
+6649926,1st Half,60,14:09,Central Mich.,ULM,ULM,Jean Lafleur,"Jean Lafleur, turnover offensive",7-12,player_event,68,Jean Lafleur turnover (offensive foul),1,849.0,turnover,player,offensive
+6649926,1st Half,63,14:00,Central Mich.,ULM,Central Mich.,Jayson Petty,"Jayson Petty, turnover badpass",7-12,player_event,71,Jayson Petty turnover (bad pass),1,840.0,turnover,player,bad_pass
+6649926,1st Half,81,12:44,Central Mich.,ULM,ULM,Lance Carr,"Lance Carr, turnover lostball",12-13,player_event,89,Lance Carr turnover (lost ball),1,764.0,turnover,player,lost_ball
+6649926,1st Half,87,12:14,Central Mich.,ULM,ULM,Jean Lafleur,"Jean Lafleur, turnover lostball",12-13,player_event,96,Jean Lafleur turnover (lost ball),1,734.0,turnover,player,lost_ball
+6649926,1st Half,112,10:49,Central Mich.,ULM,ULM,Ziyade Ndancky,"Ziyade Ndancky, turnover badpass",16-16,player_event,121,Ziyade Ndancky turnover (bad pass),1,649.0,turnover,player,bad_pass
+6649926,1st Half,134,09:16,Central Mich.,ULM,Central Mich.,Jayson Petty,"Jayson Petty, turnover badpass",20-18,player_event,143,Jayson Petty turnover (bad pass),1,556.0,turnover,player,bad_pass
+6649926,1st Half,153,08:29,Central Mich.,ULM,Central Mich.,Uchenna Amene,"Uchenna Amene, turnover lostball",21-20,player_event,162,Uchenna Amene turnover (lost ball),1,509.0,turnover,player,lost_ball
+6649926,1st Half,157,08:15,Central Mich.,ULM,ULM,Dayjaun Anderson,"Dayjaun Anderson, turnover badpass",21-20,player_event,166,Dayjaun Anderson turnover (bad pass),1,495.0,turnover,player,bad_pass
+6649926,1st Half,159,07:54,Central Mich.,ULM,Central Mich.,Conrad Luczynski,"Conrad Luczynski, turnover badpass",21-20,player_event,168,Conrad Luczynski turnover (bad pass),1,474.0,turnover,player,bad_pass
+6649926,1st Half,211,04:42,Central Mich.,ULM,Central Mich.,Jalen Kampen,"Jalen Kampen, turnover lostball",26-27,player_event,226,Jalen Kampen turnover (lost ball),1,282.0,turnover,player,lost_ball
+6649926,1st Half,221,04:25,Central Mich.,ULM,Central Mich.,Jalen Kampen,"Jalen Kampen, turnover lostball",26-28,player_event,235,Jalen Kampen turnover (lost ball),1,265.0,turnover,player,lost_ball
+6649926,1st Half,242,02:56,Central Mich.,ULM,Central Mich.,Keenan Garner,"Keenan Garner, turnover badpass",30-32,player_event,255,Keenan Garner turnover (bad pass),1,176.0,turnover,player,bad_pass
+6649926,1st Half,280,01:01,Central Mich.,ULM,Central Mich.,Jayden Hackett,"Jayden Hackett, turnover badpass",30-36,player_event,295,Jayden Hackett turnover (bad pass),1,61.0,turnover,player,bad_pass
+6649926,1st Half,296,00:14,Central Mich.,ULM,Central Mich.,Keenan Garner,"Keenan Garner, turnover lostball",32-41,player_event,310,Keenan Garner turnover (lost ball),1,14.0,turnover,player,lost_ball
+6649926,2nd Half,9,19:50,Central Mich.,ULM,Central Mich.,Jaxson Whitaker,"Jaxson Whitaker, turnover offensive",32-43,player_event,9,Jaxson Whitaker turnover (offensive foul),2,1190.0,turnover,player,offensive
+6649926,2nd Half,11,19:26,Central Mich.,ULM,Central Mich.,Jaxson Whitaker,"Jaxson Whitaker, turnover lostball",32-46,player_event,11,Jaxson Whitaker turnover (lost ball),2,1166.0,turnover,player,lost_ball
+6649926,2nd Half,29,17:29,Central Mich.,ULM,ULM,Dayjaun Anderson,"Dayjaun Anderson, turnover badpass",37-49,player_event,32,Dayjaun Anderson turnover (bad pass),2,1049.0,turnover,player,bad_pass
+6649926,2nd Half,31,17:25,Central Mich.,ULM,Central Mich.,Keenan Garner,"Keenan Garner, turnover lostball",37-49,player_event,34,Keenan Garner turnover (lost ball),2,1045.0,turnover,player,lost_ball
+6649926,2nd Half,35,17:15,Central Mich.,ULM,ULM,Quaran McPherson,"Quaran McPherson, turnover badpass",37-49,player_event,38,Quaran McPherson turnover (bad pass),2,1035.0,turnover,player,bad_pass
+6649926,2nd Half,58,15:42,Central Mich.,ULM,ULM,Dayjaun Anderson,"Dayjaun Anderson, turnover lostball",44-53,player_event,61,Dayjaun Anderson turnover (lost ball),2,942.0,turnover,player,lost_ball
+6649926,2nd Half,90,13:57,Central Mich.,ULM,ULM,Lance Carr,"Lance Carr, turnover lostball",48-53,player_event,91,Lance Carr turnover (lost ball),2,837.0,turnover,player,lost_ball
+6649926,2nd Half,179,06:40,Central Mich.,ULM,ULM,Quaran McPherson,"Quaran McPherson, turnover lostball",65-71,player_event,190,Quaran McPherson turnover (lost ball),2,400.0,turnover,player,lost_ball
+6649926,2nd Half,180,06:34,Central Mich.,ULM,Central Mich.,Phat Phat Brooks,"Phat Phat Brooks, turnover badpass",65-71,player_event,191,Phat Phat Brooks turnover (bad pass),2,394.0,turnover,player,bad_pass
+6649926,2nd Half,204,04:51,Central Mich.,ULM,Central Mich.,Uchenna Amene,"Uchenna Amene, turnover lostball",71-72,player_event,216,Uchenna Amene turnover (lost ball),2,291.0,turnover,player,lost_ball
+6649926,2nd Half,228,03:03,Central Mich.,ULM,ULM,Mike White,"Mike White, turnover offensive",76-76,player_event,239,Mike White turnover (offensive foul),2,183.0,turnover,player,offensive
+6649926,2nd Half,236,01:53,Central Mich.,ULM,Central Mich.,Phat Phat Brooks,"Phat Phat Brooks, turnover badpass",79-76,player_event,248,Phat Phat Brooks turnover (bad pass),2,113.0,turnover,player,bad_pass
+6649926,2nd Half,243,01:22,Central Mich.,ULM,Central Mich.,Phat Phat Brooks,"Phat Phat Brooks, turnover badpass",79-78,player_event,255,Phat Phat Brooks turnover (bad pass),2,82.0,turnover,player,bad_pass

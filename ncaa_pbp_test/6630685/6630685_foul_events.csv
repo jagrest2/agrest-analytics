@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6630685,1st Half,10,19:10:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foulon",0-0,player_event,1,1150.0,foul_drawn,
+6630685,1st Half,12,19:10:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, foul offensive",0-0,player_event,1,1150.0,foul_committed,offensive
+6630685,1st Half,16,18:37:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foul personal",0-2,player_event,1,1117.0,foul_committed,personal
+6630685,1st Half,17,18:37:00,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, foulon",0-2,player_event,1,1117.0,foul_drawn,
+6630685,1st Half,59,15:08:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, foul personal double;",11-13,player_event,1,908.0,foul_committed,personal
+6630685,1st Half,60,15:08:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, foulon",11-13,player_event,1,908.0,foul_drawn,
+6630685,1st Half,61,15:08:00,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, foul personal double;",11-13,player_event,1,908.0,foul_committed,personal
+6630685,1st Half,63,15:08:00,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, foulon",11-13,player_event,1,908.0,foul_drawn,
+6630685,1st Half,79,13:25:00,Notre Dame,Villanova,Notre Dame,Yoro Diallo,"Yoro Diallo, foul personal",16-13,player_event,1,805.0,foul_committed,personal
+6630685,1st Half,80,13:25:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., foulon",16-13,player_event,1,805.0,foul_drawn,
+6630685,1st Half,93,12:38:00,Notre Dame,Villanova,Notre Dame,Jonathan Sanderson,"Jonathan Sanderson, foul technical classa;2freethrow;",16-18,player_event,1,758.0,foul_committed,technical
+6630685,1st Half,132,10:22:00,Notre Dame,Villanova,Villanova,Luigi Suigo,"Luigi Suigo, foul personal shooting;2freethrow;",18-25,player_event,1,622.0,foul_committed,shooting
+6630685,1st Half,137,10:22:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, foulon",18-25,player_event,1,622.0,foul_drawn,
+6630685,1st Half,142,09:17:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foulon",18-25,player_event,1,557.0,foul_drawn,
+6630685,1st Half,143,09:17:00,Notre Dame,Villanova,Notre Dame,Braeden Shrewsberry,"Braeden Shrewsberry, foul personal",18-25,player_event,1,557.0,foul_committed,personal
+6630685,1st Half,147,09:07:00,Notre Dame,Villanova,Villanova,Luigi Suigo,"Luigi Suigo, foul personal looseball;",18-25,player_event,1,547.0,foul_committed,personal
+6630685,1st Half,148,09:07:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, foulon",18-25,player_event,1,547.0,foul_drawn,
+6630685,1st Half,169,07:18:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, foulon",22-27,player_event,1,438.0,foul_drawn,
+6630685,1st Half,170,07:18:00,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, foul personal",22-27,player_event,1,438.0,foul_committed,personal
+6630685,1st Half,183,06:41:00,Notre Dame,Villanova,Villanova,Jake Fiegen,"Jake Fiegen, foul personal shooting;2freethrow;",22-27,player_event,1,401.0,foul_committed,shooting
+6630685,1st Half,185,06:41:00,Notre Dame,Villanova,Notre Dame,Ethan Roberts,"Ethan Roberts, foulon",22-27,player_event,1,401.0,foul_drawn,
+6630685,1st Half,193,06:05:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, foulon",24-27,player_event,1,365.0,foul_drawn,
+6630685,1st Half,194,06:05:00,Notre Dame,Villanova,Notre Dame,Devin Brown,"Devin Brown, foul personal looseball;oneandone;",24-27,player_event,1,365.0,foul_committed,personal
+6630685,1st Half,209,04:50:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, foul personal shooting;2freethrow;",26-29,player_event,1,290.0,foul_committed,shooting
+6630685,1st Half,210,04:50:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., foulon",26-29,player_event,1,290.0,foul_drawn,
+6630685,1st Half,240,03:34:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, foulon",26-33,player_event,1,214.0,foul_drawn,
+6630685,1st Half,241,03:34:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, foul personal shooting;2freethrow;",26-33,player_event,1,214.0,foul_committed,shooting
+6630685,1st Half,262,01:58:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, foul personal oneandone;",27-33,player_event,1,118.0,foul_committed,personal
+6630685,1st Half,263,01:58:00,Notre Dame,Villanova,Notre Dame,Braeden Shrewsberry,"Braeden Shrewsberry, foulon",27-33,player_event,1,118.0,foul_drawn,
+6630685,1st Half,269,01:55:00,Notre Dame,Villanova,Villanova,Jake Fiegen,"Jake Fiegen, foulon",27-33,player_event,1,115.0,foul_drawn,
+6630685,1st Half,270,01:55:00,Notre Dame,Villanova,Notre Dame,Logan Imes,"Logan Imes, foul personal looseball;oneandone;",27-33,player_event,1,115.0,foul_committed,personal
+6630685,1st Half,281,01:10:00,Notre Dame,Villanova,Villanova,Adam Oumiddoch,"Adam Oumiddoch, foul personal oneandone;",27-33,player_event,1,70.0,foul_committed,personal
+6630685,1st Half,282,01:10:00,Notre Dame,Villanova,Notre Dame,Ethan Roberts,"Ethan Roberts, foulon",27-33,player_event,1,70.0,foul_drawn,
+6630685,2nd Half,11,19:45:00,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, foul personal looseball;",31-35,player_event,2,1185.0,foul_committed,personal
+6630685,2nd Half,12,19:45:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, foulon",31-35,player_event,2,1185.0,foul_drawn,
+6630685,2nd Half,20,18:35:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, foul offensive",33-38,player_event,2,1115.0,foul_committed,offensive
+6630685,2nd Half,22,18:35:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foulon",33-38,player_event,2,1115.0,foul_drawn,
+6630685,2nd Half,31,17:03:00,Notre Dame,Villanova,Notre Dame,Braeden Shrewsberry,"Braeden Shrewsberry, foul personal",35-44,player_event,2,1023.0,foul_committed,personal
+6630685,2nd Half,32,17:03:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foulon",35-44,player_event,2,1023.0,foul_drawn,
+6630685,2nd Half,36,16:35:00,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, foulon",35-44,player_event,2,995.0,foul_drawn,
+6630685,2nd Half,42,16:35:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, foul personal shooting;2freethrow;",35-44,player_event,2,995.0,foul_committed,shooting
+6630685,2nd Half,51,15:33:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, foul personal flagrant1;2freethrow;",38-46,player_event,2,933.0,foul_committed,flagrant
+6630685,2nd Half,52,15:33:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, foulon",38-46,player_event,2,933.0,foul_drawn,
+6630685,2nd Half,68,14:28:00,Notre Dame,Villanova,Notre Dame,Yoro Diallo,"Yoro Diallo, foul personal shooting;2freethrow;",40-46,player_event,2,868.0,foul_committed,shooting
+6630685,2nd Half,70,14:28:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., foulon",40-46,player_event,2,868.0,foul_drawn,
+6630685,2nd Half,106,11:38:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, foulon",45-54,player_event,2,698.0,foul_drawn,
+6630685,2nd Half,107,11:38:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foul personal",45-54,player_event,2,698.0,foul_committed,personal
+6630685,2nd Half,118,11:05:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, foul personal",47-54,player_event,2,665.0,foul_committed,personal
+6630685,2nd Half,119,11:05:00,Notre Dame,Villanova,Villanova,Darryl Simmons II,"Darryl Simmons II, foulon",47-54,player_event,2,665.0,foul_drawn,
+6630685,2nd Half,157,09:01:00,Notre Dame,Villanova,Notre Dame,Jonathan Sanderson,"Jonathan Sanderson, foul personal shooting;2freethrow;",53-60,player_event,2,541.0,foul_committed,shooting
+6630685,2nd Half,158,09:01:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foulon",53-60,player_event,2,541.0,foul_drawn,
+6630685,2nd Half,162,08:38:00,Notre Dame,Villanova,Notre Dame,Tommy Ahneman,"Tommy Ahneman, foulon",53-61,player_event,2,518.0,foul_drawn,
+6630685,2nd Half,164,08:38:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foul personal shooting;2freethrow;",53-61,player_event,2,518.0,foul_committed,shooting
+6630685,2nd Half,171,08:25:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, foulon",55-61,player_event,2,505.0,foul_drawn,
+6630685,2nd Half,172,08:25:00,Notre Dame,Villanova,Notre Dame,Ethan Roberts,"Ethan Roberts, foul personal shooting;2freethrow;",55-61,player_event,2,505.0,foul_committed,shooting
+6630685,2nd Half,183,07:59:00,Notre Dame,Villanova,Notre Dame,Logan Imes,"Logan Imes, foul personal oneandone;",55-62,player_event,2,479.0,foul_committed,personal
+6630685,2nd Half,184,07:59:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foulon",55-62,player_event,2,479.0,foul_drawn,
+6630685,2nd Half,208,04:57:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foul personal shooting;2freethrow;",58-62,player_event,2,297.0,foul_committed,shooting
+6630685,2nd Half,209,04:57:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, foulon",58-62,player_event,2,297.0,foul_drawn,
+6630685,2nd Half,218,03:37:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, foul personal shooting;3freethrow;",60-66,player_event,2,217.0,foul_committed,shooting
+6630685,2nd Half,220,03:37:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, foulon",60-66,player_event,2,217.0,foul_drawn,
+6630685,2nd Half,236,02:33:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, foul personal shooting;2freethrow;",65-66,player_event,2,153.0,foul_committed,shooting
+6630685,2nd Half,237,02:33:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, foulon",65-66,player_event,2,153.0,foul_drawn,
+6630685,2nd Half,258,00:24:80,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., foul personal oneandone;",70-68,player_event,2,24.8,foul_committed,personal
+6630685,2nd Half,259,00:24:80,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, foulon",70-68,player_event,2,24.8,foul_drawn,
+6630685,2nd Half,269,00:19:10,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, foul personal 2freethrow;",72-68,player_event,2,19.1,foul_committed,personal
+6630685,2nd Half,270,00:19:10,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, foulon",72-68,player_event,2,19.1,foul_drawn,
+6630685,2nd Half,276,00:16:30,Notre Dame,Villanova,Notre Dame,Braeden Shrewsberry,"Braeden Shrewsberry, foulon",72-70,player_event,2,16.3,foul_drawn,
+6630685,2nd Half,277,00:16:30,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, foul personal oneandone;",72-70,player_event,2,16.3,foul_committed,personal
+6630685,2nd Half,286,00:04:10,Notre Dame,Villanova,Villanova,Adam Oumiddoch,"Adam Oumiddoch, foul personal oneandone;",72-70,player_event,2,4.1,foul_committed,personal
+6630685,2nd Half,289,00:04:10,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, foulon",72-70,player_event,2,4.1,foul_drawn,

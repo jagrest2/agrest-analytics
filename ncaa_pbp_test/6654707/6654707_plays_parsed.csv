@@ -1,0 +1,597 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,analytical_seconds_left,analytical_score_margin,trailing_team,trailing_ppp,trailing_est_possessions_left,trailing_projected_points,analytically_final
+6654707,1st Half,1,20:00:00,FDU,Illinois,,,game start,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6654707,1st Half,2,20:00:00,FDU,Illinois,,,jumpball startperiod,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6654707,1st Half,3,20:00:00,FDU,Illinois,,,period start,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6654707,1st Half,4,19:58:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, jumpball won",0-0,player_event,1,1198.0,jump_ball,2398.0,0,,,,,False
+6654707,1st Half,5,19:58:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, jumpball lost",0-0,player_event,1,1198.0,jump_ball,2398.0,0,,,,,False
+6654707,1st Half,6,19:38:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 3pt jumpshot   missed",0-0,player_event,1,1178.0,three_point_shot,2378.0,0,,,,,False
+6654707,1st Half,7,19:35:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",0-0,player_event,1,1175.0,rebound,2375.0,0,,,,,False
+6654707,1st Half,8,19:22:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 2pt jumpshot blocked;  missed",0-0,player_event,1,1162.0,two_point_shot,2362.0,0,,,,,False
+6654707,1st Half,9,19:22:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, block",0-0,player_event,1,1162.0,block,2362.0,0,,,,,False
+6654707,1st Half,10,19:18:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",0-0,player_event,1,1158.0,rebound,2358.0,0,,,,,False
+6654707,1st Half,11,19:17:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, assist",0-2,player_event,1,1157.0,assist,2357.0,0,,,,,False
+6654707,1st Half,12,19:17:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 2pt layup pointsinthepaint;fastbreak;  made",0-2,player_event,1,1157.0,two_point_shot,2357.0,2,FDU,,,,False
+6654707,1st Half,13,19:00:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, turnover badpass",0-2,player_event,1,1140.0,turnover,2340.0,2,FDU,,,,False
+6654707,1st Half,14,19:00:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, steal",0-2,player_event,1,1140.0,steal,2340.0,2,FDU,,,,False
+6654707,1st Half,15,18:58:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",0-4,player_event,1,1138.0,two_point_shot,2338.0,4,FDU,,,,False
+6654707,1st Half,16,18:58:00,FDU,Illinois,FDU,Team,"Team, timeout full",0-4,player_event,1,1138.0,timeout,2338.0,4,FDU,,,,False
+6654707,1st Half,17,18:54:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, substitution in",0-4,player_event,1,1134.0,substitution,2334.0,4,FDU,,,,False
+6654707,1st Half,18,18:54:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, substitution out",0-4,player_event,1,1134.0,substitution,2334.0,4,FDU,,,,False
+6654707,1st Half,19,18:38:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, 3pt jumpshot   missed",0-4,player_event,1,1118.0,three_point_shot,2318.0,4,FDU,,,,False
+6654707,1st Half,20,18:35:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",0-4,player_event,1,1115.0,rebound,2315.0,4,FDU,,,,False
+6654707,1st Half,21,18:24:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 3pt jumpshot   made",0-7,player_event,1,1104.0,three_point_shot,2304.0,7,FDU,,,,False
+6654707,1st Half,22,18:24:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, assist",0-7,player_event,1,1104.0,assist,2304.0,7,FDU,,,,False
+6654707,1st Half,23,18:05:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foul personal",0-7,player_event,1,1085.0,foul_committed,2285.0,7,FDU,,,,False
+6654707,1st Half,24,18:05:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, foulon",0-7,player_event,1,1085.0,foul_drawn,2285.0,7,FDU,,,,False
+6654707,1st Half,25,17:56:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 3pt jumpshot   missed",0-7,player_event,1,1076.0,three_point_shot,2276.0,7,FDU,,,,False
+6654707,1st Half,26,17:53:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",0-7,player_event,1,1073.0,rebound,2273.0,7,FDU,,,,False
+6654707,1st Half,27,17:46:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 3pt jumpshot   missed",0-7,player_event,1,1066.0,three_point_shot,2266.0,7,FDU,,,,False
+6654707,1st Half,28,17:43:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, foul personal shooting;2freethrow;",0-7,player_event,1,1063.0,foul_committed,2263.0,7,FDU,,,,False
+6654707,1st Half,29,17:43:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, freethrow 1of2 2ndchance;  made",0-8,player_event,1,1063.0,free_throw,2263.0,8,FDU,,,,False
+6654707,1st Half,30,17:43:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, rebound offensive",0-7,player_event,1,1063.0,rebound,2263.0,8,FDU,,,,False
+6654707,1st Half,31,17:43:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, foulon",0-7,player_event,1,1063.0,foul_drawn,2263.0,8,FDU,,,,False
+6654707,1st Half,32,17:43:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, freethrow 2of2 2ndchance;  made",0-9,player_event,1,1063.0,free_throw,2263.0,9,FDU,,,,False
+6654707,1st Half,33,17:43:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution in",0-8,player_event,1,1063.0,substitution,2263.0,9,FDU,,,,False
+6654707,1st Half,34,17:43:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution out",0-8,player_event,1,1063.0,substitution,2263.0,9,FDU,,,,False
+6654707,1st Half,35,17:26:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 3pt jumpshot   missed",0-9,player_event,1,1046.0,three_point_shot,2246.0,9,FDU,,,,False
+6654707,1st Half,36,17:24:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",0-9,player_event,1,1044.0,rebound,2244.0,9,FDU,,,,False
+6654707,1st Half,37,17:15:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 2pt jumpshot pointsinthepaint;  made",0-11,player_event,1,1035.0,two_point_shot,2235.0,11,FDU,,,,False
+6654707,1st Half,38,16:58:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, substitution out",0-11,player_event,1,1018.0,substitution,2218.0,11,FDU,,,,False
+6654707,1st Half,39,16:58:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, foulon",0-11,player_event,1,1018.0,foul_drawn,2218.0,11,FDU,,,,False
+6654707,1st Half,40,16:58:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution in",0-11,player_event,1,1018.0,substitution,2218.0,11,FDU,,,,False
+6654707,1st Half,41,16:58:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution in",0-11,player_event,1,1018.0,substitution,2218.0,11,FDU,,,,False
+6654707,1st Half,42,16:58:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution in",0-11,player_event,1,1018.0,substitution,2218.0,11,FDU,,,,False
+6654707,1st Half,43,16:58:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",0-11,player_event,1,1018.0,substitution,2218.0,11,FDU,,,,False
+6654707,1st Half,44,16:58:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foul personal",0-11,player_event,1,1018.0,foul_committed,2218.0,11,FDU,,,,False
+6654707,1st Half,45,16:58:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution out",0-11,player_event,1,1018.0,substitution,2218.0,11,FDU,,,,False
+6654707,1st Half,46,16:58:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, substitution in",0-11,player_event,1,1018.0,substitution,2218.0,11,FDU,,,,False
+6654707,1st Half,47,16:58:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, substitution out",0-11,player_event,1,1018.0,substitution,2218.0,11,FDU,,,,False
+6654707,1st Half,48,16:50:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, 2pt jumpshot pointsinthepaint;  made",2-11,player_event,1,1010.0,two_point_shot,2210.0,9,FDU,,,,False
+6654707,1st Half,49,16:33:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 3pt jumpshot   missed",2-11,player_event,1,993.0,three_point_shot,2193.0,9,FDU,,,,False
+6654707,1st Half,50,16:29:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound offensive",2-11,player_event,1,989.0,rebound,2189.0,9,FDU,,,,False
+6654707,1st Half,51,16:23:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, assist",2-14,player_event,1,983.0,assist,2183.0,9,FDU,,,,False
+6654707,1st Half,52,16:23:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 3pt jumpshot 2ndchance;  made",2-14,player_event,1,983.0,three_point_shot,2183.0,12,FDU,,,,False
+6654707,1st Half,53,15:56:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, turnover lostball",2-14,player_event,1,956.0,turnover,2156.0,12,FDU,,,,False
+6654707,1st Half,54,15:56:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, steal",2-14,player_event,1,956.0,steal,2156.0,12,FDU,,,,False
+6654707,1st Half,55,15:52:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",2-16,player_event,1,952.0,two_point_shot,2152.0,14,FDU,,,,False
+6654707,1st Half,56,15:42:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 3pt jumpshot   missed",2-16,player_event,1,942.0,three_point_shot,2142.0,14,FDU,,,,False
+6654707,1st Half,57,15:39:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound defensive",2-16,player_event,1,939.0,rebound,2139.0,14,FDU,,,,False
+6654707,1st Half,58,15:29:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 3pt jumpshot   made",2-19,player_event,1,929.0,three_point_shot,2129.0,17,FDU,,,,False
+6654707,1st Half,59,15:29:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, assist",2-19,player_event,1,929.0,assist,2129.0,17,FDU,,,,False
+6654707,1st Half,60,15:14:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 3pt jumpshot   missed",2-19,player_event,1,914.0,three_point_shot,2114.0,17,FDU,,,,False
+6654707,1st Half,61,15:10:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",2-19,player_event,1,910.0,rebound,2110.0,17,FDU,,,,False
+6654707,1st Half,62,14:56:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot   missed",2-19,player_event,1,896.0,three_point_shot,2096.0,17,FDU,,,,False
+6654707,1st Half,63,14:53:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",2-19,player_event,1,893.0,rebound,2093.0,17,FDU,,,,False
+6654707,1st Half,64,14:44:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, 3pt jumpshot   missed",2-19,player_event,1,884.0,three_point_shot,2084.0,17,FDU,,,,False
+6654707,1st Half,65,14:42:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, substitution out",2-19,player_event,1,882.0,substitution,2082.0,17,FDU,,,,False
+6654707,1st Half,66,14:42:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, substitution in",2-19,player_event,1,882.0,substitution,2082.0,17,FDU,,,,False
+6654707,1st Half,67,14:42:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, substitution out",2-19,player_event,1,882.0,substitution,2082.0,17,FDU,,,,False
+6654707,1st Half,68,14:42:00,FDU,Illinois,,,timeout commercial,,game_marker,1,882.0,game_marker,2082.0,17,FDU,,,,False
+6654707,1st Half,69,14:42:00,FDU,Illinois,Illinois,Team,"Team, rebound defensive team;",2-19,player_event,1,882.0,rebound,2082.0,17,FDU,,,,False
+6654707,1st Half,70,14:42:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, substitution in",2-19,player_event,1,882.0,substitution,2082.0,17,FDU,,,,False
+6654707,1st Half,71,14:34:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, foul personal",2-19,player_event,1,874.0,foul_committed,2074.0,17,FDU,,,,False
+6654707,1st Half,72,14:34:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foulon",2-19,player_event,1,874.0,foul_drawn,2074.0,17,FDU,,,,False
+6654707,1st Half,73,14:26:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot   missed",2-19,player_event,1,866.0,three_point_shot,2066.0,17,FDU,,,,False
+6654707,1st Half,74,14:20:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, rebound defensive",2-19,player_event,1,860.0,rebound,2060.0,17,FDU,,,,False
+6654707,1st Half,75,14:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 3pt jumpshot   missed",2-19,player_event,1,856.0,three_point_shot,2056.0,17,FDU,,,,False
+6654707,1st Half,76,14:13:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",2-19,player_event,1,853.0,rebound,2053.0,17,FDU,,,,False
+6654707,1st Half,77,14:06:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, assist",2-21,player_event,1,846.0,assist,2046.0,17,FDU,,,,False
+6654707,1st Half,78,14:06:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 2pt layup pointsinthepaint;  made",2-21,player_event,1,846.0,two_point_shot,2046.0,19,FDU,,,,False
+6654707,1st Half,79,13:42:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 2pt layup pointsinthepaint;  made",4-21,player_event,1,822.0,two_point_shot,2022.0,17,FDU,,,,False
+6654707,1st Half,80,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, assist",4-21,player_event,1,822.0,assist,2022.0,17,FDU,,,,False
+6654707,1st Half,81,13:38:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution in",4-21,player_event,1,818.0,substitution,2018.0,17,FDU,,,,False
+6654707,1st Half,82,13:38:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution out",4-21,player_event,1,818.0,substitution,2018.0,17,FDU,,,,False
+6654707,1st Half,83,13:38:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution in",4-21,player_event,1,818.0,substitution,2018.0,17,FDU,,,,False
+6654707,1st Half,84,13:38:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, substitution in",4-21,player_event,1,818.0,substitution,2018.0,17,FDU,,,,False
+6654707,1st Half,85,13:38:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution out",4-21,player_event,1,818.0,substitution,2018.0,17,FDU,,,,False
+6654707,1st Half,86,13:38:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution out",4-21,player_event,1,818.0,substitution,2018.0,17,FDU,,,,False
+6654707,1st Half,87,13:38:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution out",4-21,player_event,1,818.0,substitution,2018.0,17,FDU,,,,False
+6654707,1st Half,88,13:38:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution in",4-21,player_event,1,818.0,substitution,2018.0,17,FDU,,,,False
+6654707,1st Half,89,13:31:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 3pt jumpshot   made",4-24,player_event,1,811.0,three_point_shot,2011.0,20,FDU,,,,False
+6654707,1st Half,90,13:31:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, assist",4-24,player_event,1,811.0,assist,2011.0,20,FDU,,,,False
+6654707,1st Half,91,13:09:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, foulon",6-24,player_event,1,789.0,foul_drawn,1989.0,20,FDU,,,,False
+6654707,1st Half,92,13:09:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, foul personal shooting;1freethrow;",6-24,player_event,1,789.0,foul_committed,1989.0,20,FDU,,,,False
+6654707,1st Half,93,13:09:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 2pt layup pointsinthepaint;  made",6-24,player_event,1,789.0,two_point_shot,1989.0,18,FDU,,,,False
+6654707,1st Half,94,13:09:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, freethrow 1of1   missed",6-24,player_event,1,789.0,free_throw,1989.0,18,FDU,,,,False
+6654707,1st Half,95,13:08:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",6-24,player_event,1,788.0,rebound,1988.0,18,FDU,,,,False
+6654707,1st Half,96,12:46:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 3pt jumpshot   missed",6-24,player_event,1,766.0,three_point_shot,1966.0,18,FDU,,,,False
+6654707,1st Half,97,12:42:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, rebound offensive",6-24,player_event,1,762.0,rebound,1962.0,18,FDU,,,,False
+6654707,1st Half,98,12:38:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 3pt jumpshot 2ndchance;  made",6-27,player_event,1,758.0,three_point_shot,1958.0,21,FDU,,,,False
+6654707,1st Half,99,12:38:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, assist",6-27,player_event,1,758.0,assist,1958.0,21,FDU,,,,False
+6654707,1st Half,100,12:24:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, 2pt jumpshot   missed",6-27,player_event,1,744.0,two_point_shot,1944.0,21,FDU,,,,False
+6654707,1st Half,101,12:20:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, rebound defensive",6-27,player_event,1,740.0,rebound,1940.0,21,FDU,,,,False
+6654707,1st Half,102,12:16:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, substitution in",6-27,player_event,1,736.0,substitution,1936.0,21,FDU,,,,False
+6654707,1st Half,103,12:16:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, substitution out",6-27,player_event,1,736.0,substitution,1936.0,21,FDU,,,,False
+6654707,1st Half,104,12:16:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, substitution out",6-27,player_event,1,736.0,substitution,1936.0,21,FDU,,,,False
+6654707,1st Half,105,12:16:00,FDU,Illinois,FDU,Austin Ratliff,"Austin Ratliff, substitution in",6-27,player_event,1,736.0,substitution,1936.0,21,FDU,,,,False
+6654707,1st Half,106,12:16:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",6-27,player_event,1,736.0,foul_drawn,1936.0,21,FDU,,,,False
+6654707,1st Half,107,12:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foul personal",6-27,player_event,1,736.0,foul_committed,1936.0,21,FDU,,,,False
+6654707,1st Half,108,12:13:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 3pt jumpshot   missed",6-27,player_event,1,733.0,three_point_shot,1933.0,21,FDU,,,,False
+6654707,1st Half,109,12:08:00,FDU,Illinois,FDU,Team,"Team, rebound defensive team;",6-27,player_event,1,728.0,rebound,1928.0,21,FDU,,,,False
+6654707,1st Half,110,12:08:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution out",6-27,player_event,1,728.0,substitution,1928.0,21,FDU,,,,False
+6654707,1st Half,111,12:08:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution in",6-27,player_event,1,728.0,substitution,1928.0,21,FDU,,,,False
+6654707,1st Half,112,11:43:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 2pt layup pointsinthepaint;  made",8-27,player_event,1,703.0,two_point_shot,1903.0,19,FDU,,,,False
+6654707,1st Half,113,11:31:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, 2pt layup pointsinthepaint;blocked;  missed",8-27,player_event,1,691.0,two_point_shot,1891.0,19,FDU,,,,False
+6654707,1st Half,114,11:31:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, block",8-27,player_event,1,691.0,block,1891.0,19,FDU,,,,False
+6654707,1st Half,115,11:21:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, 2pt layup 2ndchance;pointsinthepaint;  made",8-29,player_event,1,681.0,two_point_shot,1881.0,21,FDU,,,,False
+6654707,1st Half,116,11:21:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound offensive",8-27,player_event,1,681.0,rebound,1881.0,21,FDU,,,,False
+6654707,1st Half,117,11:08:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, block",8-29,player_event,1,668.0,block,1868.0,21,FDU,,,,False
+6654707,1st Half,118,11:08:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 2pt layup pointsinthepaint;blocked;  missed",8-29,player_event,1,668.0,two_point_shot,1868.0,21,FDU,,,,False
+6654707,1st Half,119,11:05:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, substitution in",8-29,player_event,1,665.0,substitution,1865.0,21,FDU,,,,False
+6654707,1st Half,120,11:05:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound defensive",8-29,player_event,1,665.0,rebound,1865.0,21,FDU,,,,False
+6654707,1st Half,121,11:05:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, substitution out",8-29,player_event,1,665.0,substitution,1865.0,21,FDU,,,,False
+6654707,1st Half,122,11:05:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, substitution in",8-29,player_event,1,665.0,substitution,1865.0,21,FDU,,,,False
+6654707,1st Half,123,11:05:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution in",8-29,player_event,1,665.0,substitution,1865.0,21,FDU,,,,False
+6654707,1st Half,124,11:05:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, substitution out",8-29,player_event,1,665.0,substitution,1865.0,21,FDU,,,,False
+6654707,1st Half,125,11:05:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, substitution out",8-29,player_event,1,665.0,substitution,1865.0,21,FDU,,,,False
+6654707,1st Half,126,11:05:00,FDU,Illinois,,,timeout commercial,,game_marker,1,665.0,game_marker,1865.0,21,FDU,,,,False
+6654707,1st Half,127,10:54:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot   missed",8-29,player_event,1,654.0,three_point_shot,1854.0,21,FDU,,,,False
+6654707,1st Half,128,10:51:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, rebound defensive",8-29,player_event,1,651.0,rebound,1851.0,21,FDU,,,,False
+6654707,1st Half,129,10:40:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, turnover badpass",8-29,player_event,1,640.0,turnover,1840.0,21,FDU,,,,False
+6654707,1st Half,130,10:40:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, steal",8-29,player_event,1,640.0,steal,1840.0,21,FDU,,,,False
+6654707,1st Half,131,10:32:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 3pt jumpshot fromturnover;  missed",8-29,player_event,1,632.0,three_point_shot,1832.0,21,FDU,,,,False
+6654707,1st Half,132,10:30:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound offensive",8-29,player_event,1,630.0,rebound,1830.0,21,FDU,,,,False
+6654707,1st Half,133,10:25:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 3pt jumpshot 2ndchance;fromturnover;  missed",8-29,player_event,1,625.0,three_point_shot,1825.0,21,FDU,,,,False
+6654707,1st Half,134,10:22:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, rebound defensive",8-29,player_event,1,622.0,rebound,1822.0,21,FDU,,,,False
+6654707,1st Half,135,10:20:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, turnover lostball",8-29,player_event,1,620.0,turnover,1820.0,21,FDU,,,,False
+6654707,1st Half,136,10:20:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, steal",8-29,player_event,1,620.0,steal,1820.0,21,FDU,,,,False
+6654707,1st Half,137,10:17:00,FDU,Illinois,FDU,Team,"Team, timeout short",8-31,player_event,1,617.0,timeout,1817.0,21,FDU,,,,False
+6654707,1st Half,138,10:17:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 2pt layup fromturnover;pointsinthepaint;  made",8-31,player_event,1,617.0,two_point_shot,1817.0,23,FDU,,,,False
+6654707,1st Half,139,09:55:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, 2pt hookshot pointsinthepaint;  made",10-31,player_event,1,595.0,two_point_shot,1795.0,21,FDU,,,,False
+6654707,1st Half,140,09:48:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 2pt layup pointsinthepaint;fastbreak;  made",10-33,player_event,1,588.0,two_point_shot,1788.0,23,FDU,,,,False
+6654707,1st Half,141,09:34:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 2pt layup pointsinthepaint;  made",12-33,player_event,1,574.0,two_point_shot,1774.0,21,FDU,,,,False
+6654707,1st Half,142,09:30:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",12-33,player_event,1,570.0,substitution,1770.0,21,FDU,,,,False
+6654707,1st Half,143,09:30:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, substitution out",12-33,player_event,1,570.0,substitution,1770.0,21,FDU,,,,False
+6654707,1st Half,144,09:30:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, substitution out",12-33,player_event,1,570.0,substitution,1770.0,21,FDU,,,,False
+6654707,1st Half,145,09:30:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, substitution in",12-33,player_event,1,570.0,substitution,1770.0,21,FDU,,,,False
+6654707,1st Half,146,09:30:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution in",12-33,player_event,1,570.0,substitution,1770.0,21,FDU,,,,False
+6654707,1st Half,147,09:30:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, substitution in",12-33,player_event,1,570.0,substitution,1770.0,21,FDU,,,,False
+6654707,1st Half,148,09:30:00,FDU,Illinois,FDU,Austin Ratliff,"Austin Ratliff, substitution out",12-33,player_event,1,570.0,substitution,1770.0,21,FDU,,,,False
+6654707,1st Half,149,09:30:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution in",12-33,player_event,1,570.0,substitution,1770.0,21,FDU,,,,False
+6654707,1st Half,150,09:23:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot   missed",12-33,player_event,1,563.0,three_point_shot,1763.0,21,FDU,,,,False
+6654707,1st Half,151,09:22:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",12-33,player_event,1,562.0,rebound,1762.0,21,FDU,,,,False
+6654707,1st Half,152,09:14:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution out",12-33,player_event,1,554.0,substitution,1754.0,21,FDU,,,,False
+6654707,1st Half,153,09:14:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foulon",12-33,player_event,1,554.0,foul_drawn,1754.0,21,FDU,,,,False
+6654707,1st Half,154,09:14:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal",12-33,player_event,1,554.0,foul_committed,1754.0,21,FDU,,,,False
+6654707,1st Half,155,09:14:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution in",12-33,player_event,1,554.0,substitution,1754.0,21,FDU,,,,False
+6654707,1st Half,156,09:14:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution out",12-33,player_event,1,554.0,substitution,1754.0,21,FDU,,,,False
+6654707,1st Half,157,09:14:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution in",12-33,player_event,1,554.0,substitution,1754.0,21,FDU,,,,False
+6654707,1st Half,158,09:06:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, 3pt jumpshot   missed",12-33,player_event,1,546.0,three_point_shot,1746.0,21,FDU,,,,False
+6654707,1st Half,159,09:05:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",12-33,player_event,1,545.0,rebound,1745.0,21,FDU,,,,False
+6654707,1st Half,160,08:58:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, assist",12-36,player_event,1,538.0,assist,1738.0,21,FDU,,,,False
+6654707,1st Half,161,08:58:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 3pt jumpshot   made",12-36,player_event,1,538.0,three_point_shot,1738.0,24,FDU,,,,False
+6654707,1st Half,162,08:38:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, 3pt jumpshot   missed",12-36,player_event,1,518.0,three_point_shot,1718.0,24,FDU,,,,False
+6654707,1st Half,163,08:37:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",12-36,player_event,1,517.0,rebound,1717.0,24,FDU,,,,False
+6654707,1st Half,164,08:31:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, assist",12-38,player_event,1,511.0,assist,1711.0,24,FDU,,,,False
+6654707,1st Half,165,08:31:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 2pt dunk pointsinthepaint;fastbreak;  made",12-38,player_event,1,511.0,two_point_shot,1711.0,26,FDU,,,,False
+6654707,1st Half,166,08:26:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution out",12-38,player_event,1,506.0,substitution,1706.0,26,FDU,,,,False
+6654707,1st Half,167,08:26:00,FDU,Illinois,FDU,Team,"Team, timeout full",12-38,player_event,1,506.0,timeout,1706.0,26,FDU,,,,False
+6654707,1st Half,168,08:26:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, substitution in",12-38,player_event,1,506.0,substitution,1706.0,26,FDU,,,,False
+6654707,1st Half,169,08:26:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution out",12-38,player_event,1,506.0,substitution,1706.0,26,FDU,,,,False
+6654707,1st Half,170,08:26:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, substitution in",12-38,player_event,1,506.0,substitution,1706.0,26,FDU,,,,False
+6654707,1st Half,171,08:26:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",12-38,player_event,1,506.0,substitution,1706.0,26,FDU,,,,False
+6654707,1st Half,172,08:26:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution in",12-38,player_event,1,506.0,substitution,1706.0,26,FDU,,,,False
+6654707,1st Half,173,08:09:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 2pt layup pointsinthepaint;blocked;  missed",12-38,player_event,1,489.0,two_point_shot,1689.0,26,FDU,,,,False
+6654707,1st Half,174,08:09:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, block",12-38,player_event,1,489.0,block,1689.0,26,FDU,,,,False
+6654707,1st Half,175,08:05:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound defensive",12-38,player_event,1,485.0,rebound,1685.0,26,FDU,,,,False
+6654707,1st Half,176,07:56:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 3pt jumpshot   missed",12-38,player_event,1,476.0,three_point_shot,1676.0,26,FDU,,,,False
+6654707,1st Half,177,07:53:00,FDU,Illinois,FDU,Team,"Team, rebound defensivedeadball",12-38,player_event,1,473.0,rebound,1673.0,26,FDU,,,,False
+6654707,1st Half,178,07:53:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal",12-38,player_event,1,473.0,foul_committed,1673.0,26,FDU,,,,False
+6654707,1st Half,179,07:53:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foulon",12-38,player_event,1,473.0,foul_drawn,1673.0,26,FDU,,,,False
+6654707,1st Half,180,07:53:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution in",12-38,player_event,1,473.0,substitution,1673.0,26,FDU,,,,False
+6654707,1st Half,181,07:53:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution out",12-38,player_event,1,473.0,substitution,1673.0,26,FDU,,,,False
+6654707,1st Half,182,07:38:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, foul personal shooting;1freethrow;",15-38,player_event,1,458.0,foul_committed,1658.0,26,FDU,,,,False
+6654707,1st Half,183,07:38:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 3pt jumpshot   made",15-38,player_event,1,458.0,three_point_shot,1658.0,23,FDU,,,,False
+6654707,1st Half,184,07:38:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, freethrow 1of1   missed",15-38,player_event,1,458.0,free_throw,1658.0,23,FDU,,,,False
+6654707,1st Half,185,07:38:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, assist",15-38,player_event,1,458.0,assist,1658.0,23,FDU,,,,False
+6654707,1st Half,186,07:38:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foulon",15-38,player_event,1,458.0,foul_drawn,1658.0,23,FDU,,,,False
+6654707,1st Half,187,07:36:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",15-38,player_event,1,456.0,rebound,1656.0,23,FDU,,,,False
+6654707,1st Half,188,07:29:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, foul personal",15-38,player_event,1,449.0,foul_committed,1649.0,23,FDU,,,,False
+6654707,1st Half,189,07:29:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foulon",15-38,player_event,1,449.0,foul_drawn,1649.0,23,FDU,,,,False
+6654707,1st Half,190,07:22:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 3pt jumpshot   missed",15-38,player_event,1,442.0,three_point_shot,1642.0,23,FDU,,,,False
+6654707,1st Half,191,07:18:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, rebound offensive",15-38,player_event,1,438.0,rebound,1638.0,23,FDU,,,,False
+6654707,1st Half,192,07:16:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, 3pt jumpshot 2ndchance;  missed",15-38,player_event,1,436.0,three_point_shot,1636.0,23,FDU,,,,False
+6654707,1st Half,193,07:13:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",15-38,player_event,1,433.0,rebound,1633.0,23,FDU,,,,False
+6654707,1st Half,194,07:07:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 2pt layup pointsinthepaint;  made",17-38,player_event,1,427.0,two_point_shot,1627.0,21,FDU,,,,False
+6654707,1st Half,195,06:59:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot   missed",17-38,player_event,1,419.0,three_point_shot,1619.0,21,FDU,,,,False
+6654707,1st Half,196,06:55:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound offensive",17-38,player_event,1,415.0,rebound,1615.0,21,FDU,,,,False
+6654707,1st Half,197,06:45:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 3pt jumpshot 2ndchance;  made",17-41,player_event,1,405.0,three_point_shot,1605.0,24,FDU,,,,False
+6654707,1st Half,198,06:45:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, assist",17-41,player_event,1,405.0,assist,1605.0,24,FDU,,,,False
+6654707,1st Half,199,06:30:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, substitution out",17-41,player_event,1,390.0,substitution,1590.0,24,FDU,,,,False
+6654707,1st Half,200,06:30:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution in",17-41,player_event,1,390.0,substitution,1590.0,24,FDU,,,,False
+6654707,1st Half,201,06:30:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution out",17-41,player_event,1,390.0,substitution,1590.0,24,FDU,,,,False
+6654707,1st Half,202,06:30:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, turnover badpass",17-41,player_event,1,390.0,turnover,1590.0,24,FDU,,,,False
+6654707,1st Half,203,06:30:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution in",17-41,player_event,1,390.0,substitution,1590.0,24,FDU,,,,False
+6654707,1st Half,204,06:30:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, substitution in",17-41,player_event,1,390.0,substitution,1590.0,24,FDU,,,,False
+6654707,1st Half,205,06:30:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution out",17-41,player_event,1,390.0,substitution,1590.0,24,FDU,,,,False
+6654707,1st Half,206,06:11:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of1 fromturnover;  made",17-44,player_event,1,371.0,free_throw,1571.0,25,FDU,,,,False
+6654707,1st Half,207,06:11:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 2pt layup fromturnover;pointsinthepaint;  made",17-43,player_event,1,371.0,two_point_shot,1571.0,27,FDU,,,,False
+6654707,1st Half,208,06:11:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, foul personal shooting;1freethrow;",17-43,player_event,1,371.0,foul_committed,1571.0,27,FDU,,,,False
+6654707,1st Half,209,06:11:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",17-43,player_event,1,371.0,foul_drawn,1571.0,27,FDU,,,,False
+6654707,1st Half,210,06:11:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution in",17-43,player_event,1,371.0,substitution,1571.0,27,FDU,,,,False
+6654707,1st Half,211,06:11:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution out",17-43,player_event,1,371.0,substitution,1571.0,27,FDU,,,,False
+6654707,1st Half,212,05:54:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, 3pt jumpshot   missed",17-44,player_event,1,354.0,three_point_shot,1554.0,27,FDU,,,,False
+6654707,1st Half,213,05:51:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",17-44,player_event,1,351.0,rebound,1551.0,27,FDU,,,,False
+6654707,1st Half,214,05:44:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 3pt jumpshot   missed",17-44,player_event,1,344.0,three_point_shot,1544.0,27,FDU,,,,False
+6654707,1st Half,215,05:41:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, rebound offensive",17-44,player_event,1,341.0,rebound,1541.0,27,FDU,,,,False
+6654707,1st Half,216,05:34:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 3pt jumpshot 2ndchance;  missed",17-44,player_event,1,334.0,three_point_shot,1534.0,27,FDU,,,,False
+6654707,1st Half,217,05:29:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound offensive",17-44,player_event,1,329.0,rebound,1529.0,27,FDU,,,,False
+6654707,1st Half,218,05:26:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, assist",17-47,player_event,1,326.0,assist,1526.0,27,FDU,,,,False
+6654707,1st Half,219,05:26:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 3pt jumpshot 2ndchance;  made",17-47,player_event,1,326.0,three_point_shot,1526.0,30,FDU,,,,False
+6654707,1st Half,220,05:10:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 3pt jumpshot   missed",17-47,player_event,1,310.0,three_point_shot,1510.0,30,FDU,,,,False
+6654707,1st Half,221,05:08:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",17-47,player_event,1,308.0,rebound,1508.0,30,FDU,,,,False
+6654707,1st Half,222,04:57:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, assist",17-50,player_event,1,297.0,assist,1497.0,30,FDU,0.5872193436960276,47.99352159468439,42.27408637873754,False
+6654707,1st Half,223,04:57:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 3pt jumpshot   made",17-50,player_event,1,297.0,three_point_shot,1497.0,33,FDU,0.5872193436960276,47.99352159468439,42.27408637873754,False
+6654707,1st Half,224,04:38:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, substitution out",17-50,player_event,1,278.0,substitution,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,225,04:38:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, foul personal oneandone;",17-50,player_event,1,278.0,foul_committed,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,226,04:38:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution in",17-50,player_event,1,278.0,substitution,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,227,04:38:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution out",17-50,player_event,1,278.0,substitution,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,228,04:38:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution in",17-50,player_event,1,278.0,substitution,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,229,04:38:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution in",17-50,player_event,1,278.0,substitution,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,230,04:38:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",17-50,player_event,1,278.0,substitution,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,231,04:38:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, substitution in",17-50,player_event,1,278.0,substitution,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,232,04:38:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, foulon",17-50,player_event,1,278.0,foul_drawn,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,233,04:38:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, substitution out",17-50,player_event,1,278.0,substitution,1478.0,33,FDU,0.5872193436960276,46.407917570498924,40.877440347071584,False
+6654707,1st Half,234,04:35:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, freethrow 1of1   missed",17-50,player_event,1,275.0,free_throw,1475.0,33,FDU,0.5777400169923533,46.92094594594595,40.66216216216216,False
+6654707,1st Half,235,04:31:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",17-50,player_event,1,271.0,rebound,1471.0,33,FDU,0.5777400169923533,46.59222282023682,40.3772874058127,False
+6654707,1st Half,236,04:30:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, assist",17-52,player_event,1,270.0,assist,1470.0,33,FDU,0.5777400169923533,46.51048387096775,40.306451612903224,False
+6654707,1st Half,237,04:30:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 2pt layup pointsinthepaint;fastbreak;  made",17-52,player_event,1,270.0,two_point_shot,1470.0,35,FDU,0.5777400169923533,46.51048387096775,40.306451612903224,False
+6654707,1st Half,238,04:24:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, 3pt jumpshot   missed",17-52,player_event,1,264.0,three_point_shot,1464.0,35,FDU,0.5587510271158586,47.58782051282052,39.88461538461539,False
+6654707,1st Half,239,04:23:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",17-52,player_event,1,263.0,rebound,1463.0,35,FDU,0.5587510271158586,47.50456243329777,39.81483457844184,False
+6654707,1st Half,240,04:11:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, turnover badpass",17-52,player_event,1,251.0,turnover,1451.0,35,FDU,0.5587510271158586,46.51915173867229,38.98893572181243,False
+6654707,1st Half,241,04:07:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, substitution out",17-52,player_event,1,247.0,substitution,1447.0,35,FDU,0.5587510271158586,46.19619622245541,38.71825813221406,False
+6654707,1st Half,242,04:07:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, substitution in",17-52,player_event,1,247.0,substitution,1447.0,35,FDU,0.5587510271158586,46.19619622245541,38.71825813221406,False
+6654707,1st Half,243,03:50:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, 2pt layup fromturnover;pointsinthepaint;  missed",17-52,player_event,1,230.0,two_point_shot,1430.0,35,FDU,0.5409705648369132,46.32757731958764,37.59278350515464,False
+6654707,1st Half,244,03:48:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",17-52,player_event,1,228.0,rebound,1428.0,35,FDU,0.5409705648369132,46.1675925925926,37.46296296296296,False
+6654707,1st Half,245,03:44:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot   missed",17-52,player_event,1,224.0,three_point_shot,1424.0,35,FDU,0.5409705648369132,45.84959016393443,37.20491803278688,False
+6654707,1st Half,246,03:40:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound offensive",17-52,player_event,1,220.0,rebound,1420.0,35,FDU,0.5409705648369132,45.53418367346939,36.94897959183673,False
+6654707,1st Half,247,03:39:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 2pt layup 2ndchance;pointsinthepaint;  made",17-54,player_event,1,219.0,two_point_shot,1419.0,37,FDU,0.5409705648369132,45.45573394495413,36.88532110091743,True
+6654707,1st Half,248,03:25:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 3pt jumpshot   missed",17-54,player_event,1,205.0,three_point_shot,1405.0,37,FDU,0.5242868157286044,45.786055276381916,36.00753768844221,True
+6654707,1st Half,249,03:21:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",17-54,player_event,1,201.0,rebound,1401.0,37,FDU,0.5242868157286044,45.4728978978979,35.76126126126126,True
+6654707,1st Half,250,03:02:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, assist",17-57,player_event,1,182.0,assist,1382.0,37,FDU,0.5242868157286044,44.019007858546175,34.617878192534384,True
+6654707,1st Half,251,03:02:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 3pt jumpshot   made",17-57,player_event,1,182.0,three_point_shot,1382.0,40,FDU,0.5242868157286044,44.019007858546175,34.617878192534384,True
+6654707,1st Half,252,02:47:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, 2pt jumpshot pointsinthepaint;  missed",17-57,player_event,1,167.0,two_point_shot,1367.0,40,FDU,0.5086013462976813,44.23230880929333,33.74491771539206,True
+6654707,1st Half,253,02:44:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",17-57,player_event,1,164.0,rebound,1364.0,40,FDU,0.5086013462976813,44.00743243243244,33.57335907335907,True
+6654707,1st Half,254,02:39:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 2pt layup pointsinthepaint;  made",17-59,player_event,1,159.0,two_point_shot,1359.0,42,FDU,0.5086013462976813,43.635518731988476,33.289625360230545,True
+6654707,1st Half,255,02:17:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, 3pt jumpshot   missed",17-59,player_event,1,137.0,three_point_shot,1337.0,42,FDU,0.4938271604938271,43.298424270931335,32.07290686735654,True
+6654707,1st Half,256,02:14:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",17-59,player_event,1,134.0,rebound,1334.0,42,FDU,0.4938271604938271,43.0796904315197,31.910881801125697,True
+6654707,1st Half,257,02:04:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 3pt jumpshot   missed",17-59,player_event,1,124.0,three_point_shot,1324.0,42,FDU,0.4938271604938271,42.35938661710038,31.377323420074347,True
+6654707,1st Half,258,02:00:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, rebound defensive",17-59,player_event,1,120.0,rebound,1320.0,42,FDU,0.4938271604938271,42.07500000000001,31.166666666666668,True
+6654707,1st Half,259,01:51:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, 3pt jumpshot   missed",17-59,player_event,1,111.0,three_point_shot,1311.0,42,FDU,0.47988708539167246,42.64662534435262,30.69834710743801,True
+6654707,1st Half,260,01:48:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",17-59,player_event,1,108.0,rebound,1308.0,42,FDU,0.47988708539167246,42.432142857142864,30.54395604395604,True
+6654707,1st Half,261,01:39:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, assist",17-62,player_event,1,99.0,assist,1299.0,42,FDU,0.47988708539167246,41.79570844686649,30.085831062670298,True
+6654707,1st Half,262,01:39:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 3pt jumpshot   made",17-62,player_event,1,99.0,three_point_shot,1299.0,45,FDU,0.47988708539167246,41.79570844686649,30.085831062670298,True
+6654707,1st Half,263,01:36:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution out",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,264,01:36:00,FDU,Illinois,FDU,Team,"Team, timeout full",17-62,player_event,1,96.0,timeout,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,265,01:36:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution out",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,266,01:36:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, substitution in",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,267,01:36:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution out",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,268,01:36:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution out",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,269,01:36:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, substitution out",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,270,01:36:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution in",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,271,01:36:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution out",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,272,01:36:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, substitution in",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,273,01:36:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution in",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,274,01:36:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, substitution in",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,275,01:36:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, substitution out",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,276,01:36:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, substitution in",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,277,01:36:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, substitution out",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,278,01:36:00,FDU,Illinois,FDU,Austin Ratliff,"Austin Ratliff, substitution in",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,279,01:36:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, substitution in",17-62,player_event,1,96.0,substitution,1296.0,45,FDU,0.47988708539167246,41.58586956521739,29.934782608695645,True
+6654707,1st Half,280,01:15:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 2pt jumpshot   made",19-62,player_event,1,75.0,two_point_shot,1275.0,43,FDU,0.5216197666437885,41.28166666666667,32.3,True
+6654707,1st Half,281,00:55:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, turnover badpass",19-62,player_event,1,55.0,turnover,1255.0,43,FDU,0.5216197666437885,39.92434497816595,31.23799126637555,True
+6654707,1st Half,282,00:55:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, steal",19-62,player_event,1,55.0,steal,1255.0,43,FDU,0.5216197666437885,39.92434497816595,31.23799126637555,True
+6654707,1st Half,283,00:43:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, 3pt jumpshot fromturnover;  missed",19-62,player_event,1,43.0,three_point_shot,1243.0,43,FDU,0.5076820307281229,40.206806395851345,30.618409680207435,True
+6654707,1st Half,284,00:39:70,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",19-62,player_event,1,39.7,rebound,1239.7,43,FDU,0.5076820307281229,39.986014392829446,30.450271481513404,True
+6654707,1st Half,285,00:36:60,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, assist",19-64,player_event,1,36.6,assist,1236.6,43,FDU,0.5076820307281229,39.779744713769986,30.293192367199588,True
+6654707,1st Half,286,00:36:60,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, 2pt layup pointsinthepaint;fastbreak;  made",19-64,player_event,1,36.6,two_point_shot,1236.6,45,FDU,0.5076820307281229,39.779744713769986,30.293192367199588,True
+6654707,1st Half,287,00:26:60,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, foulon",19-64,player_event,1,26.6,foul_drawn,1226.6,45,FDU,0.5076820307281229,39.1217871143685,29.792142491903867,True
+6654707,1st Half,288,00:26:60,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, foul personal oneandone;",19-64,player_event,1,26.6,foul_committed,1226.6,45,FDU,0.5076820307281229,39.1217871143685,29.792142491903867,True
+6654707,1st Half,289,00:26:60,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution in",20-64,player_event,1,26.6,substitution,1226.6,45,FDU,0.5076820307281229,39.1217871143685,29.792142491903867,True
+6654707,1st Half,290,00:26:60,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",20-64,player_event,1,26.6,substitution,1226.6,45,FDU,0.5076820307281229,39.1217871143685,29.792142491903867,True
+6654707,1st Half,291,00:26:60,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, freethrow 1of2   made",20-64,player_event,1,26.6,free_throw,1226.6,44,FDU,0.5277044854881265,39.6183228225669,31.36014999147775,True
+6654707,1st Half,292,00:26:20,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, freethrow 2of2   missed",20-64,player_event,1,26.2,free_throw,1226.2,44,FDU,0.521172638436482,40.08811126256604,31.33924007497019,True
+6654707,1st Half,293,00:24:70,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, rebound defensive",20-64,player_event,1,24.7,rebound,1224.7,44,FDU,0.521172638436482,39.98797115630053,31.260954649876634,True
+6654707,1st Half,294,00:02:90,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, assist",20-67,player_event,1,2.9,assist,1202.9,44,FDU,0.521172638436482,38.560928493860175,30.14535126555844,True
+6654707,1st Half,295,00:02:90,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, 3pt jumpshot   made",20-67,player_event,1,2.9,three_point_shot,1202.9,47,FDU,0.521172638436482,38.560928493860175,30.14535126555844,True
+6654707,1st Half,296,00:00:00,FDU,Illinois,,,period end confirmed;,,game_marker,1,0.0,game_marker,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,1,20:00:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, substitution out",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,2,20:00:00,FDU,Illinois,,,period start,,game_marker,2,1200.0,game_marker,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,3,20:00:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, substitution in",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,4,20:00:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, substitution out",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,5,20:00:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, substitution out",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,6,20:00:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution in",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,7,20:00:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution in",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,8,20:00:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, substitution out",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,9,20:00:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution in",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,10,20:00:00,FDU,Illinois,FDU,Austin Ratliff,"Austin Ratliff, substitution out",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,11,20:00:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, substitution out",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,12,20:00:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, substitution out",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,13,20:00:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, substitution in",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,14,20:00:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, substitution in",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,15,20:00:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution in",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,16,20:00:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, substitution in",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,17,20:00:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution out",20-67,player_event,2,1200.0,substitution,1200.0,47,FDU,0.521172638436482,38.37500000000001,30.000000000000004,True
+6654707,2nd Half,18,19:42:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, turnover badpass",20-67,player_event,2,1182.0,turnover,1182.0,47,FDU,0.5079365079365078,38.21120689655173,29.113300492610833,True
+6654707,2nd Half,19,19:42:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, steal",20-67,player_event,2,1182.0,steal,1182.0,47,FDU,0.5079365079365078,38.21120689655173,29.113300492610833,True
+6654707,2nd Half,20,19:38:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 2pt layup fromturnover;pointsinthepaint;blocked;  missed",20-67,player_event,2,1178.0,two_point_shot,1178.0,47,FDU,0.5079365079365078,37.957242225859254,28.91980360065466,True
+6654707,2nd Half,21,19:38:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, block",20-67,player_event,2,1178.0,block,1178.0,47,FDU,0.5079365079365078,37.957242225859254,28.91980360065466,True
+6654707,2nd Half,22,19:33:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound offensive",20-67,player_event,2,1173.0,rebound,1173.0,47,FDU,0.5079365079365078,37.642114914425434,28.679706601466986,True
+6654707,2nd Half,23,19:32:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 2pt layup 2ndchance;fromturnover;pointsinthepaint;  made",20-69,player_event,2,1172.0,two_point_shot,1172.0,49,FDU,0.5079365079365078,37.57939739413681,28.63192182410423,True
+6654707,2nd Half,24,19:32:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, assist",20-69,player_event,2,1172.0,assist,1172.0,49,FDU,0.5079365079365078,37.57939739413681,28.63192182410423,True
+6654707,2nd Half,25,19:24:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, turnover offensive",20-69,player_event,2,1164.0,turnover,1164.0,49,FDU,0.4953560371517027,38.02305825242719,28.25242718446602,True
+6654707,2nd Half,26,19:24:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foulon",20-69,player_event,2,1164.0,foul_drawn,1164.0,49,FDU,0.4953560371517027,38.02305825242719,28.25242718446602,True
+6654707,2nd Half,27,19:24:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, foul offensive",20-69,player_event,2,1164.0,foul_committed,1164.0,49,FDU,0.4953560371517027,38.02305825242719,28.25242718446602,True
+6654707,2nd Half,28,19:17:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot fromturnover;  made",20-72,player_event,2,1157.0,three_point_shot,1157.0,52,FDU,0.4953560371517027,37.58155671761867,27.9243765084473,True
+6654707,2nd Half,29,19:17:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, assist",20-72,player_event,2,1157.0,assist,1157.0,52,FDU,0.4953560371517027,37.58155671761867,27.9243765084473,True
+6654707,2nd Half,30,18:53:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, 2pt jumpshot pointsinthepaint;blocked;  missed",20-72,player_event,2,1133.0,two_point_shot,1133.0,52,FDU,0.48338368580060415,36.99911207576954,26.82715074980268,True
+6654707,2nd Half,31,18:53:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, block",20-72,player_event,2,1133.0,block,1133.0,52,FDU,0.48338368580060415,36.99911207576954,26.82715074980268,True
+6654707,2nd Half,32,18:49:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",20-72,player_event,2,1129.0,rebound,1129.0,52,FDU,0.48338368580060415,36.75245869394178,26.648308418568053,True
+6654707,2nd Half,33,18:46:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, foul personal",20-72,player_event,2,1126.0,foul_committed,1126.0,52,FDU,0.48338368580060415,36.568485086342235,26.5149136577708,True
+6654707,2nd Half,34,18:46:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foulon",20-72,player_event,2,1126.0,foul_drawn,1126.0,52,FDU,0.48338368580060415,36.568485086342235,26.5149136577708,True
+6654707,2nd Half,35,18:46:00,FDU,Illinois,FDU,Austin Ratliff,"Austin Ratliff, substitution in",20-72,player_event,2,1126.0,substitution,1126.0,52,FDU,0.48338368580060415,36.568485086342235,26.5149136577708,True
+6654707,2nd Half,36,18:46:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution out",20-72,player_event,2,1126.0,substitution,1126.0,52,FDU,0.48338368580060415,36.568485086342235,26.5149136577708,True
+6654707,2nd Half,37,18:42:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, assist",20-75,player_event,2,1122.0,assist,1122.0,52,FDU,0.48338368580060415,36.32453051643193,26.33802816901408,True
+6654707,2nd Half,38,18:42:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot   made",20-75,player_event,2,1122.0,three_point_shot,1122.0,55,FDU,0.48338368580060415,36.32453051643193,26.33802816901408,True
+6654707,2nd Half,39,18:15:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 3pt jumpshot   made",23-75,player_event,2,1095.0,three_point_shot,1095.0,52,FDU,0.542772861356932,35.556034482758626,28.948275862068964,True
+6654707,2nd Half,40,18:15:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, assist",23-75,player_event,2,1095.0,assist,1095.0,52,FDU,0.542772861356932,35.556034482758626,28.948275862068964,True
+6654707,2nd Half,41,17:59:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 3pt jumpshot   missed",23-75,player_event,2,1079.0,three_point_shot,1079.0,52,FDU,0.542772861356932,34.61213096139289,28.17978803936412,True
+6654707,2nd Half,42,17:54:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, rebound offensive",23-75,player_event,2,1074.0,rebound,1074.0,52,FDU,0.542772861356932,34.321832579185525,27.943438914027148,True
+6654707,2nd Half,43,17:39:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot 2ndchance;  missed",23-75,player_event,2,1059.0,three_point_shot,1059.0,52,FDU,0.542772861356932,33.46392617449665,27.244966442953018,True
+6654707,2nd Half,44,17:35:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound offensive",23-75,player_event,2,1055.0,rebound,1055.0,52,FDU,0.542772861356932,33.238382899628256,27.061338289962823,True
+6654707,2nd Half,45,17:33:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 2pt layup 2ndchance;pointsinthepaint;  missed",23-75,player_event,2,1053.0,two_point_shot,1053.0,52,FDU,0.542772861356932,33.12611358574611,26.969933184855236,True
+6654707,2nd Half,46,17:30:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound offensive",23-75,player_event,2,1050.0,rebound,1050.0,52,FDU,0.542772861356932,32.958333333333336,26.83333333333333,True
+6654707,2nd Half,47,17:27:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, steal",23-75,player_event,2,1047.0,steal,1047.0,52,FDU,0.542772861356932,32.791297117516635,26.697339246119732,True
+6654707,2nd Half,48,17:27:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, turnover lostball",23-75,player_event,2,1047.0,turnover,1047.0,52,FDU,0.542772861356932,32.791297117516635,26.697339246119732,True
+6654707,2nd Half,49,17:22:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, 2pt layup fromturnover;pointsinthepaint;  missed",23-75,player_event,2,1042.0,two_point_shot,1042.0,52,FDU,0.5302593659942362,33.28184830633285,26.472017673048597,True
+6654707,2nd Half,50,17:18:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",23-75,player_event,2,1038.0,rebound,1038.0,52,FDU,0.5302593659942362,33.05671806167401,26.292951541850215,True
+6654707,2nd Half,51,17:16:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 2pt layup pointsinthepaint;fastbreak;  made",23-77,player_event,2,1036.0,two_point_shot,1036.0,54,FDU,0.5302593659942362,32.94464809384165,26.203812316715542,True
+6654707,2nd Half,52,17:16:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, assist",23-77,player_event,2,1036.0,assist,1036.0,54,FDU,0.5302593659942362,32.94464809384165,26.203812316715542,True
+6654707,2nd Half,53,16:57:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, turnover badpass",23-77,player_event,2,1017.0,turnover,1017.0,54,FDU,0.5183098591549294,32.63150759219089,25.36984815618221,True
+6654707,2nd Half,54,16:57:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, steal",23-77,player_event,2,1017.0,steal,1017.0,54,FDU,0.5183098591549294,32.63150759219089,25.36984815618221,True
+6654707,2nd Half,55,16:53:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 2pt dunk fromturnover;pointsinthepaint;fastbreak;  made",23-79,player_event,2,1013.0,two_point_shot,1013.0,56,FDU,0.5183098591549294,32.40942682047585,25.197188175919248,True
+6654707,2nd Half,56,16:40:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 3pt jumpshot   missed",23-79,player_event,2,1000.0,three_point_shot,1000.0,56,FDU,0.5068870523415977,32.41071428571429,24.642857142857146,True
+6654707,2nd Half,57,16:37:00,FDU,Illinois,Illinois,Team,"Team, rebound defensivedeadball",23-79,player_event,2,997.0,rebound,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,58,16:37:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, substitution in",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,59,16:37:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, substitution in",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,60,16:37:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, substitution out",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,61,16:37:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, substitution in",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,62,16:37:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution in",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,63,16:37:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, substitution out",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,64,16:37:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution in",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,65,16:37:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution out",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,66,16:37:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foul personal",23-79,player_event,2,997.0,foul_committed,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,67,16:37:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,68,16:37:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, foulon",23-79,player_event,2,997.0,foul_drawn,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,69,16:37:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, substitution out",23-79,player_event,2,997.0,substitution,997.0,56,FDU,0.5068870523415977,32.24438702779758,24.51639344262295,True
+6654707,2nd Half,70,16:19:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 1of2   made",23-80,player_event,2,979.0,free_throw,979.0,57,FDU,0.5068870523415977,31.26117171006334,23.768824771287825,True
+6654707,2nd Half,71,16:19:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, foul personal shooting;2freethrow;",23-79,player_event,2,979.0,foul_committed,979.0,57,FDU,0.5068870523415977,31.26117171006334,23.768824771287825,True
+6654707,2nd Half,72,16:19:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, freethrow 2of2   missed",23-80,player_event,2,979.0,free_throw,979.0,57,FDU,0.5068870523415977,31.26117171006334,23.768824771287825,True
+6654707,2nd Half,73,16:19:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foulon",23-79,player_event,2,979.0,foul_drawn,979.0,57,FDU,0.5068870523415977,31.26117171006334,23.768824771287825,True
+6654707,2nd Half,74,16:18:00,FDU,Illinois,FDU,Team,"Team, rebound defensive team;",23-80,player_event,2,978.0,rebound,978.0,57,FDU,0.5068870523415977,31.207278481012665,23.727848101265824,True
+6654707,2nd Half,75,16:09:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, 2pt jumpshot   missed",23-80,player_event,2,969.0,two_point_shot,969.0,57,FDU,0.4959568733153638,31.402777777777782,23.361635220125784,True
+6654707,2nd Half,76,16:06:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound offensive",23-80,player_event,2,966.0,rebound,966.0,57,FDU,0.5068870523415977,30.566422594142264,23.240585774058577,True
+6654707,2nd Half,77,16:04:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 3pt jumpshot 2ndchance;  made",26-80,player_event,2,964.0,three_point_shot,964.0,54,FDU,0.5606469002695417,31.13196378830084,26.181058495821723,True
+6654707,2nd Half,78,16:04:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, assist",26-80,player_event,2,964.0,assist,964.0,54,FDU,0.5606469002695417,31.13196378830084,26.181058495821723,True
+6654707,2nd Half,79,15:54:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, assist",26-82,player_event,2,954.0,assist,954.0,54,FDU,0.5606469002695417,30.595954356846477,25.730290456431533,True
+6654707,2nd Half,80,15:54:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 2pt layup pointsinthepaint;  made",26-82,player_event,2,954.0,two_point_shot,954.0,56,FDU,0.5606469002695417,30.595954356846477,25.730290456431533,True
+6654707,2nd Half,81,15:43:00,FDU,Illinois,FDU,Austin Ratliff,"Austin Ratliff, turnover lostball",26-82,player_event,2,943.0,turnover,943.0,56,FDU,0.5488126649076517,30.66206245710364,25.24159231297186,True
+6654707,2nd Half,82,15:40:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, substitution in",26-84,player_event,2,940.0,substitution,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,83,15:40:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution in",26-84,player_event,2,940.0,substitution,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,84,15:40:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of1 fastbreak;fromturnover;  missed",26-84,player_event,2,940.0,free_throw,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,85,15:40:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution in",26-84,player_event,2,940.0,substitution,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,86,15:40:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution out",26-84,player_event,2,940.0,substitution,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,87,15:40:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, substitution out",26-84,player_event,2,940.0,substitution,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,88,15:40:00,FDU,Illinois,FDU,Austin Ratliff,"Austin Ratliff, substitution out",26-84,player_event,2,940.0,substitution,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,89,15:40:00,FDU,Illinois,,,timeout commercial,,game_marker,2,940.0,game_marker,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,90,15:40:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, foul personal shooting;1freethrow;",26-84,player_event,2,940.0,foul_committed,940.0,56,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,91,15:40:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",26-84,player_event,2,940.0,two_point_shot,940.0,58,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,92,15:40:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",26-84,player_event,2,940.0,foul_drawn,940.0,58,FDU,0.5488126649076517,30.501712328767127,25.10958904109589,True
+6654707,2nd Half,93,15:38:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, rebound defensive",26-84,player_event,2,938.0,rebound,938.0,58,FDU,0.5488126649076517,30.395177838577297,25.021887824897405,True
+6654707,2nd Half,94,15:23:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, turnover badpass",26-84,player_event,2,923.0,turnover,923.0,58,FDU,0.5374677002583979,30.230280974949228,24.371699390656737,True
+6654707,2nd Half,95,15:09:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, 3pt jumpshot fromturnover;  missed",26-84,player_event,2,909.0,three_point_shot,909.0,58,FDU,0.5374677002583979,29.4922032193159,23.77665995975855,True
+6654707,2nd Half,96,15:03:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",26-84,player_event,2,903.0,rebound,903.0,58,FDU,0.5374677002583979,29.180110220440888,23.525050100200403,True
+6654707,2nd Half,97,15:00:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution in",26-84,player_event,2,900.0,substitution,900.0,58,FDU,0.5374677002583979,29.025000000000006,23.400000000000002,True
+6654707,2nd Half,98,15:00:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution out",26-84,player_event,2,900.0,substitution,900.0,58,FDU,0.5374677002583979,29.025000000000006,23.400000000000002,True
+6654707,2nd Half,99,14:44:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, 3pt jumpshot   missed",26-84,player_event,2,884.0,three_point_shot,884.0,58,FDU,0.5265822784810126,28.791226912928764,22.741424802110817,True
+6654707,2nd Half,100,14:39:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",26-84,player_event,2,879.0,rebound,879.0,58,FDU,0.5265822784810126,28.53427021696253,22.53846153846154,True
+6654707,2nd Half,101,14:28:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, foulon",26-84,player_event,2,868.0,foul_drawn,868.0,58,FDU,0.5265822784810126,27.97486945169713,22.096605744125327,True
+6654707,2nd Half,102,14:28:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foul offensive",26-84,player_event,2,868.0,foul_committed,868.0,58,FDU,0.5265822784810126,27.97486945169713,22.096605744125327,True
+6654707,2nd Half,103,14:28:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, turnover offensive",26-84,player_event,2,868.0,turnover,868.0,58,FDU,0.5265822784810126,27.97486945169713,22.096605744125327,True
+6654707,2nd Half,104,14:07:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, 2pt jumpshot fromturnover;pointsinthepaint;  made",28-84,player_event,2,847.0,two_point_shot,847.0,56,FDU,0.5558312655086848,27.474323889246623,22.90663232453316,True
+6654707,2nd Half,105,14:07:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, assist",28-84,player_event,2,847.0,assist,847.0,56,FDU,0.5558312655086848,27.474323889246623,22.90663232453316,True
+6654707,2nd Half,106,13:57:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, 3pt jumpshot   made",28-87,player_event,2,837.0,three_point_shot,837.0,59,FDU,0.5558312655086848,26.97624760076776,22.49136276391555,True
+6654707,2nd Half,107,13:57:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, assist",28-87,player_event,2,837.0,assist,837.0,59,FDU,0.5558312655086848,26.97624760076776,22.49136276391555,True
+6654707,2nd Half,108,13:44:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 2pt layup pointsinthepaint;  missed",28-87,player_event,2,824.0,two_point_shot,824.0,59,FDU,0.5450121654501215,26.86104060913706,21.95939086294416,True
+6654707,2nd Half,109,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, foulon",28-87,player_event,2,822.0,foul_drawn,822.0,59,FDU,0.5450121654501215,26.76188212927757,21.878326996197718,True
+6654707,2nd Half,110,13:42:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",29-87,player_event,2,822.0,substitution,822.0,59,FDU,0.5450121654501215,26.76188212927757,21.878326996197718,True
+6654707,2nd Half,111,13:42:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution in",29-87,player_event,2,822.0,substitution,822.0,59,FDU,0.5450121654501215,26.76188212927757,21.878326996197718,True
+6654707,2nd Half,112,13:42:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, substitution in",29-87,player_event,2,822.0,substitution,822.0,59,FDU,0.5450121654501215,26.76188212927757,21.878326996197718,True
+6654707,2nd Half,113,13:42:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, substitution out",29-87,player_event,2,822.0,substitution,822.0,59,FDU,0.5450121654501215,26.76188212927757,21.878326996197718,True
+6654707,2nd Half,114,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, freethrow 1of2 2ndchance;  made",29-87,player_event,2,822.0,free_throw,822.0,58,FDU,0.5593056894889102,27.009315589353616,22.659695817490494,True
+6654707,2nd Half,115,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, freethrow 2of2 2ndchance;  made",30-87,player_event,2,822.0,free_throw,822.0,57,FDU,0.5733397037744863,27.256749049429665,23.44106463878327,True
+6654707,2nd Half,116,13:42:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, foul personal shooting;2freethrow;",28-87,player_event,2,822.0,foul_committed,822.0,57,FDU,0.5733397037744863,27.256749049429665,23.44106463878327,True
+6654707,2nd Half,117,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, rebound offensive",28-87,player_event,2,822.0,rebound,822.0,57,FDU,0.5845104724792984,26.735836501901147,23.44106463878327,True
+6654707,2nd Half,118,13:36:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 3pt jumpshot   missed",30-87,player_event,2,816.0,three_point_shot,816.0,57,FDU,0.5845104724792984,26.440151515151523,23.181818181818183,True
+6654707,2nd Half,119,13:31:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, rebound defensive",30-87,player_event,2,811.0,rebound,811.0,57,FDU,0.5845104724792984,26.195453115166778,22.967275015733165,True
+6654707,2nd Half,120,13:20:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, substitution in",30-87,player_event,2,800.0,substitution,800.0,57,FDU,0.5845104724792984,25.662500000000005,22.5,True
+6654707,2nd Half,121,13:20:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution in",30-87,player_event,2,800.0,substitution,800.0,57,FDU,0.5845104724792984,25.662500000000005,22.5,True
+6654707,2nd Half,122,13:20:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution out",30-87,player_event,2,800.0,substitution,800.0,57,FDU,0.5845104724792984,25.662500000000005,22.5,True
+6654707,2nd Half,123,13:20:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, substitution out",30-87,player_event,2,800.0,substitution,800.0,57,FDU,0.5845104724792984,25.662500000000005,22.5,True
+6654707,2nd Half,124,13:20:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, turnover lostball",30-87,player_event,2,800.0,turnover,800.0,57,FDU,0.5733397037744863,26.162500000000005,22.5,True
+6654707,2nd Half,125,13:07:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, assist",30-90,player_event,2,787.0,assist,787.0,57,FDU,0.5733397037744863,25.529928704277747,21.955982641041537,True
+6654707,2nd Half,126,13:07:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, 3pt jumpshot fromturnover;  made",30-90,player_event,2,787.0,three_point_shot,787.0,60,FDU,0.5733397037744863,25.529928704277747,21.955982641041537,True
+6654707,2nd Half,127,12:56:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, 2pt jumpshot pointsinthepaint;  missed",30-90,player_event,2,776.0,two_point_shot,776.0,60,FDU,0.5625879043600561,25.480418719211826,21.50246305418719,True
+6654707,2nd Half,128,12:53:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",30-90,player_event,2,773.0,rebound,773.0,60,FDU,0.5625879043600561,25.335110633066996,21.379840196681005,True
+6654707,2nd Half,129,12:46:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 2pt layup pointsinthepaint;blocked;  missed",30-90,player_event,2,766.0,two_point_shot,766.0,60,FDU,0.5625879043600561,24.998133414932685,21.095471236230107,True
+6654707,2nd Half,130,12:46:00,FDU,Illinois,Illinois,Team,"Team, rebound offensive team;",30-90,player_event,2,766.0,rebound,766.0,60,FDU,0.5625879043600561,24.998133414932685,21.095471236230107,True
+6654707,2nd Half,131,12:46:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, block",30-90,player_event,2,766.0,block,766.0,60,FDU,0.5625879043600561,24.998133414932685,21.095471236230107,True
+6654707,2nd Half,132,12:38:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, assist",30-92,player_event,2,758.0,assist,758.0,60,FDU,0.5625879043600561,24.616534713763706,20.773447015834346,True
+6654707,2nd Half,133,12:38:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 2pt layup 2ndchance;pointsinthepaint;  made",30-92,player_event,2,758.0,two_point_shot,758.0,62,FDU,0.5625879043600561,24.616534713763706,20.773447015834346,True
+6654707,2nd Half,134,12:16:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, 2pt jumpshot pointsinthepaint;  missed",30-92,player_event,2,736.0,two_point_shot,736.0,62,FDU,0.5522319374137137,24.028365384615388,19.903846153846153,True
+6654707,2nd Half,135,12:13:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution out",30-92,player_event,2,733.0,substitution,733.0,62,FDU,0.5522319374137137,23.887357528494306,19.787042591481704,True
+6654707,2nd Half,136,12:13:00,FDU,Illinois,FDU,Team,"Team, rebound offensivedeadball",30-92,player_event,2,733.0,rebound,733.0,62,FDU,0.5522319374137137,23.887357528494306,19.787042591481704,True
+6654707,2nd Half,137,12:13:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, foul personal",30-92,player_event,2,733.0,foul_committed,733.0,62,FDU,0.5522319374137137,23.887357528494306,19.787042591481704,True
+6654707,2nd Half,138,12:13:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, foulon",30-92,player_event,2,733.0,foul_drawn,733.0,62,FDU,0.5522319374137137,23.887357528494306,19.787042591481704,True
+6654707,2nd Half,139,12:13:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution in",30-92,player_event,2,733.0,substitution,733.0,62,FDU,0.5522319374137137,23.887357528494306,19.787042591481704,True
+6654707,2nd Half,140,11:57:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, 3pt jumpshot 2ndchance;  missed",30-92,player_event,2,717.0,three_point_shot,717.0,62,FDU,0.5422503389064617,23.569830659536546,19.171122994652404,True
+6654707,2nd Half,141,11:53:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",30-92,player_event,2,713.0,rebound,713.0,62,FDU,0.5422503389064617,23.382765263781863,19.018968583283932,True
+6654707,2nd Half,142,11:47:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, 3pt jumpshot   missed",30-92,player_event,2,707.0,three_point_shot,707.0,62,FDU,0.5422503389064617,23.1038245717661,18.792085056113407,True
+6654707,2nd Half,143,11:42:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, rebound defensive",30-92,player_event,2,702.0,rebound,702.0,62,FDU,0.5422503389064617,22.87287985865725,18.604240282685513,True
+6654707,2nd Half,144,11:27:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, 3pt jumpshot   missed",30-92,player_event,2,687.0,three_point_shot,687.0,62,FDU,0.5326231691078561,22.589185639229427,18.047285464098074,True
+6654707,2nd Half,145,11:24:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",30-92,player_event,2,684.0,rebound,684.0,62,FDU,0.5326231691078561,22.45122377622378,17.937062937062937,True
+6654707,2nd Half,146,11:19:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 2pt layup pointsinthepaint;fastbreak;  made",30-94,player_event,2,679.0,two_point_shot,679.0,64,FDU,0.5326231691078561,22.222356188262644,17.75421266705404,True
+6654707,2nd Half,147,11:19:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, assist",30-94,player_event,2,679.0,assist,679.0,64,FDU,0.5326231691078561,22.222356188262644,17.75421266705404,True
+6654707,2nd Half,148,11:05:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, 3pt jumpshot   missed",30-94,player_event,2,665.0,three_point_shot,665.0,64,FDU,0.5233318796336676,21.97182997118156,17.2478386167147,True
+6654707,2nd Half,149,11:02:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",30-94,player_event,2,662.0,rebound,662.0,64,FDU,0.5233318796336676,21.83495397008056,17.140391254315308,True
+6654707,2nd Half,150,10:53:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 3pt jumpshot   missed",30-94,player_event,2,653.0,three_point_shot,653.0,64,FDU,0.5233318796336676,21.42714653692044,16.820263308528908,True
+6654707,2nd Half,151,10:49:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, rebound offensive",30-94,player_event,2,649.0,rebound,649.0,64,FDU,0.5233318796336676,21.247244431753284,16.679040548258136,True
+6654707,2nd Half,152,10:48:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, 2pt layup 2ndchance;pointsinthepaint;  made",30-96,player_event,2,648.0,two_point_shot,648.0,66,FDU,0.5233318796336676,21.202397260273976,16.643835616438356,True
+6654707,2nd Half,153,10:16:00,FDU,Illinois,,,timeout commercial,,game_marker,2,616.0,game_marker,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,154,10:16:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foul personal shooting;2freethrow;",30-96,player_event,2,616.0,foul_committed,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,155,10:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, foulon",30-96,player_event,2,616.0,foul_drawn,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,156,10:16:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, substitution out",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,157,10:16:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution in",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,158,10:16:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution out",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,159,10:16:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, substitution out",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,160,10:16:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,161,10:16:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, substitution in",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,162,10:16:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, substitution out",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,163,10:16:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, substitution in",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,164,10:16:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, substitution in",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,165,10:16:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, substitution out",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,166,10:16:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, substitution in",30-96,player_event,2,616.0,substitution,616.0,66,FDU,0.5233318796336676,19.79383408071749,15.538116591928251,True
+6654707,2nd Half,167,10:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, freethrow 2of2   made",31-96,player_event,2,616.0,free_throw,616.0,65,FDU,0.5363321799307957,19.957847533632293,16.056053811659194,True
+6654707,2nd Half,168,10:16:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, substitution in",30-96,player_event,2,616.0,substitution,616.0,65,FDU,0.5363321799307957,19.957847533632293,16.056053811659194,True
+6654707,2nd Half,169,10:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, freethrow 1of2   missed",30-96,player_event,2,616.0,free_throw,616.0,65,FDU,0.5319605319605318,20.12186098654709,16.056053811659194,True
+6654707,2nd Half,170,10:16:00,FDU,Illinois,FDU,Team,"Team, rebound offensivedeadball",30-96,player_event,2,616.0,rebound,616.0,65,FDU,0.5319605319605318,20.12186098654709,16.056053811659194,True
+6654707,2nd Half,171,10:16:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, substitution out",31-96,player_event,2,616.0,substitution,616.0,65,FDU,0.5319605319605318,20.12186098654709,16.056053811659194,True
+6654707,2nd Half,172,10:16:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, substitution in",31-96,player_event,2,616.0,substitution,616.0,65,FDU,0.5319605319605318,20.12186098654709,16.056053811659194,True
+6654707,2nd Half,173,10:01:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, assist",31-98,player_event,2,601.0,assist,601.0,65,FDU,0.5319605319605318,19.468190661478605,15.534463590883826,True
+6654707,2nd Half,174,10:01:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, 2pt dunk pointsinthepaint;  made",31-98,player_event,2,601.0,two_point_shot,601.0,67,FDU,0.5319605319605318,19.468190661478605,15.534463590883826,True
+6654707,2nd Half,175,09:27:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, 3pt jumpshot   missed",31-98,player_event,2,567.0,three_point_shot,567.0,67,FDU,0.5229860818220159,18.335474631751232,14.38379705400982,True
+6654707,2nd Half,176,09:24:00,FDU,Illinois,Illinois,Team,"Team, rebound defensive team;",31-98,player_event,2,564.0,rebound,564.0,67,FDU,0.5229860818220159,18.208660130718958,14.284313725490195,True
+6654707,2nd Half,177,09:13:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, 3pt jumpshot   made",31-101,player_event,2,553.0,three_point_shot,553.0,70,FDU,0.5229860818220159,17.747198159177046,13.922306442880345,True
+6654707,2nd Half,178,09:13:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, assist",31-101,player_event,2,553.0,assist,553.0,70,FDU,0.5229860818220159,17.747198159177046,13.922306442880345,True
+6654707,2nd Half,179,08:52:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 2pt dunk pointsinthepaint;  made",33-101,player_event,2,532.0,two_point_shot,532.0,68,FDU,0.5474906677727083,17.16611349036403,14.097430406852247,True
+6654707,2nd Half,180,08:52:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, assist",33-101,player_event,2,532.0,assist,532.0,68,FDU,0.5474906677727083,17.16611349036403,14.097430406852247,True
+6654707,2nd Half,181,08:37:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, 3pt jumpshot   made",33-104,player_event,2,517.0,three_point_shot,517.0,71,FDU,0.5474906677727083,16.549216675517794,13.590812533191714,True
+6654707,2nd Half,182,08:37:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, assist",33-104,player_event,2,517.0,assist,517.0,71,FDU,0.5474906677727083,16.549216675517794,13.590812533191714,True
+6654707,2nd Half,183,08:19:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 3pt jumpshot   missed",33-104,player_event,2,499.0,three_point_shot,499.0,71,FDU,0.5385556915544675,16.084284587059447,12.993424513413993,True
+6654707,2nd Half,184,08:16:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",33-104,player_event,2,496.0,rebound,496.0,71,FDU,0.5385556915544675,15.962394957983197,12.894957983193278,True
+6654707,2nd Half,185,08:06:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 1of2   missed",33-104,player_event,2,486.0,free_throw,486.0,71,FDU,0.5385556915544675,15.558855799373044,12.568965517241379,True
+6654707,2nd Half,186,08:06:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, substitution out",33-104,player_event,2,486.0,substitution,486.0,71,FDU,0.5385556915544675,15.558855799373044,12.568965517241379,True
+6654707,2nd Half,187,08:06:00,FDU,Illinois,Illinois,Team,"Team, rebound offensivedeadball",33-104,player_event,2,486.0,rebound,486.0,71,FDU,0.5385556915544675,15.558855799373044,12.568965517241379,True
+6654707,2nd Half,188,08:06:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, substitution in",33-104,player_event,2,486.0,substitution,486.0,71,FDU,0.5385556915544675,15.558855799373044,12.568965517241379,True
+6654707,2nd Half,189,08:06:00,FDU,Illinois,FDU,Raysean Johnson,"Raysean Johnson, foul personal shooting;2freethrow;",33-104,player_event,2,486.0,foul_committed,486.0,71,FDU,0.5385556915544675,15.558855799373044,12.568965517241379,True
+6654707,2nd Half,190,08:06:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",33-104,player_event,2,486.0,foul_drawn,486.0,71,FDU,0.5385556915544675,15.558855799373044,12.568965517241379,True
+6654707,2nd Half,191,08:06:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, freethrow 2of2   missed",33-104,player_event,2,486.0,free_throw,486.0,71,FDU,0.5385556915544675,15.558855799373044,12.568965517241379,True
+6654707,2nd Half,192,08:04:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, rebound defensive",33-104,player_event,2,484.0,rebound,484.0,71,FDU,0.5385556915544675,15.478653444676413,12.504175365344468,True
+6654707,2nd Half,193,07:43:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, 3pt jumpshot   made",36-104,player_event,2,463.0,three_point_shot,463.0,68,FDU,0.5780810919309513,14.885557563242129,12.90758905524006,True
+6654707,2nd Half,194,07:43:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, assist",36-104,player_event,2,463.0,assist,463.0,68,FDU,0.5780810919309513,14.885557563242129,12.90758905524006,True
+6654707,2nd Half,195,07:27:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, 3pt jumpshot   missed",36-104,player_event,2,447.0,three_point_shot,447.0,68,FDU,0.5780810919309513,14.253417818740402,12.359447004608294,True
+6654707,2nd Half,196,07:25:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, foul personal oneandone;",36-104,player_event,2,445.0,foul_committed,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,197,07:25:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, freethrow 2of2 2ndchance;  missed",36-105,player_event,2,445.0,free_throw,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,198,07:25:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution in",36-105,player_event,2,445.0,substitution,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,199,07:25:00,FDU,Illinois,Illinois,Team,"Team, rebound offensivedeadball",36-104,player_event,2,445.0,rebound,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,200,07:25:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, foulon",36-104,player_event,2,445.0,foul_drawn,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,201,07:25:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, substitution out",36-104,player_event,2,445.0,substitution,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,202,07:25:00,FDU,Illinois,,,timeout commercial,,game_marker,2,445.0,game_marker,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,203,07:25:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, substitution out",36-104,player_event,2,445.0,substitution,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,204,07:25:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, substitution out",36-104,player_event,2,445.0,substitution,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,205,07:25:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, substitution in",36-104,player_event,2,445.0,substitution,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,206,07:25:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, substitution out",36-105,player_event,2,445.0,substitution,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,207,07:25:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution in",36-104,player_event,2,445.0,substitution,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,208,07:25:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, substitution in",36-104,player_event,2,445.0,substitution,445.0,68,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,209,07:25:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, freethrow 1of2 2ndchance;  made",36-105,player_event,2,445.0,free_throw,445.0,69,FDU,0.5780810919309513,14.175127877237856,12.291560102301789,True
+6654707,2nd Half,210,07:23:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, rebound defensive",36-105,player_event,2,443.0,rebound,443.0,69,FDU,0.5780810919309513,14.096997956055189,12.223811957077157,True
+6654707,2nd Half,211,07:07:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, 2pt hookshot   missed",36-105,player_event,2,427.0,two_point_shot,427.0,69,FDU,0.5689450809956538,13.694082615306643,11.686771414090218,True
+6654707,2nd Half,212,07:04:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",36-105,player_event,2,424.0,rebound,424.0,69,FDU,0.5689450809956538,13.577226720647776,11.587044534412955,True
+6654707,2nd Half,213,06:52:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, 3pt jumpshot   missed",36-105,player_event,2,412.0,three_point_shot,412.0,69,FDU,0.5689450809956538,13.113329979879278,11.191146881287727,True
+6654707,2nd Half,214,06:49:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound offensive",36-105,player_event,2,409.0,rebound,409.0,69,FDU,0.5689450809956538,12.998229532898044,11.092918131592166,True
+6654707,2nd Half,215,06:42:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, foul personal oneandone;",36-105,player_event,2,402.0,foul_committed,402.0,69,FDU,0.5689450809956538,12.731006006006009,10.864864864864865,True
+6654707,2nd Half,216,06:42:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, foulon",36-105,player_event,2,402.0,foul_drawn,402.0,69,FDU,0.5689450809956538,12.731006006006009,10.864864864864865,True
+6654707,2nd Half,217,06:42:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, freethrow 1of2 2ndchance;  made",36-106,player_event,2,402.0,free_throw,402.0,70,FDU,0.5689450809956538,12.731006006006009,10.864864864864865,True
+6654707,2nd Half,218,06:42:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, freethrow 2of2 2ndchance;  made",36-107,player_event,2,402.0,free_throw,402.0,71,FDU,0.5689450809956538,12.731006006006009,10.864864864864865,True
+6654707,2nd Half,219,06:27:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, 3pt jumpshot   made",39-107,player_event,2,387.0,three_point_shot,387.0,68,FDU,0.6067677946324387,12.356892697466469,11.246646795827123,True
+6654707,2nd Half,220,06:27:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, assist",39-107,player_event,2,387.0,assist,387.0,68,FDU,0.6067677946324387,12.356892697466469,11.246646795827123,True
+6654707,2nd Half,221,06:17:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, foul personal oneandone;",39-107,player_event,2,377.0,foul_committed,377.0,68,FDU,0.6067677946324387,11.978089471082551,10.90187839841819,True
+6654707,2nd Half,222,06:17:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, freethrow 2of2   made",39-109,player_event,2,377.0,free_throw,377.0,69,FDU,0.6067677946324387,11.978089471082551,10.90187839841819,True
+6654707,2nd Half,223,06:17:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, freethrow 1of2   made",39-108,player_event,2,377.0,free_throw,377.0,70,FDU,0.6067677946324387,11.978089471082551,10.90187839841819,True
+6654707,2nd Half,224,06:17:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, foulon",39-107,player_event,2,377.0,foul_drawn,377.0,70,FDU,0.6067677946324387,11.978089471082551,10.90187839841819,True
+6654707,2nd Half,225,05:57:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, 2pt jumpshot pointsinthepaint;  made",41-109,player_event,2,357.0,two_point_shot,357.0,68,FDU,0.6281118345461508,11.40635095447871,10.746696035242291,True
+6654707,2nd Half,226,05:50:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, substitution out",41-109,player_event,2,350.0,substitution,350.0,68,FDU,0.6281118345461508,11.144512195121953,10.5,True
+6654707,2nd Half,227,05:50:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, turnover outofbounds",41-109,player_event,2,350.0,turnover,350.0,68,FDU,0.6281118345461508,11.144512195121953,10.5,True
+6654707,2nd Half,228,05:50:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, substitution in",41-109,player_event,2,350.0,substitution,350.0,68,FDU,0.6281118345461508,11.144512195121953,10.5,True
+6654707,2nd Half,229,05:50:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, substitution out",41-109,player_event,2,350.0,substitution,350.0,68,FDU,0.6281118345461508,11.144512195121953,10.5,True
+6654707,2nd Half,230,05:50:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, substitution in",41-109,player_event,2,350.0,substitution,350.0,68,FDU,0.6281118345461508,11.144512195121953,10.5,True
+6654707,2nd Half,231,05:37:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, 3pt jumpshot fromturnover;  missed",41-109,player_event,2,337.0,three_point_shot,337.0,68,FDU,0.6186344775556394,10.826308773630636,10.046291808046535,True
+6654707,2nd Half,232,05:34:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound defensive",41-109,player_event,2,334.0,rebound,334.0,68,FDU,0.6186344775556394,10.714351403678608,9.942400774443371,True
+6654707,2nd Half,233,05:30:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, block",41-109,player_event,2,330.0,block,330.0,68,FDU,0.6186344775556394,10.56557971014493,9.804347826086959,True
+6654707,2nd Half,234,05:30:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 2pt layup pointsinthepaint;blocked;  missed",41-109,player_event,2,330.0,two_point_shot,330.0,68,FDU,0.6186344775556394,10.56557971014493,9.804347826086959,True
+6654707,2nd Half,235,05:26:00,FDU,Illinois,FDU,Diing Maiwen,"Diing Maiwen, substitution out",41-109,player_event,2,326.0,substitution,326.0,68,FDU,0.6186344775556394,10.4173818707811,9.666827386692383,True
+6654707,2nd Half,236,05:26:00,FDU,Illinois,Illinois,Team,"Team, jumpball heldball",41-109,player_event,2,326.0,jump_ball,326.0,68,FDU,0.6186344775556394,10.4173818707811,9.666827386692383,True
+6654707,2nd Half,237,05:26:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, substitution in",41-109,player_event,2,326.0,substitution,326.0,68,FDU,0.6186344775556394,10.4173818707811,9.666827386692383,True
+6654707,2nd Half,238,05:26:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, substitution out",41-109,player_event,2,326.0,substitution,326.0,68,FDU,0.6186344775556394,10.4173818707811,9.666827386692383,True
+6654707,2nd Half,239,05:26:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, substitution in",41-109,player_event,2,326.0,substitution,326.0,68,FDU,0.6186344775556394,10.4173818707811,9.666827386692383,True
+6654707,2nd Half,240,05:26:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, rebound offensive",41-109,player_event,2,326.0,rebound,326.0,68,FDU,0.6186344775556394,10.4173818707811,9.666827386692383,True
+6654707,2nd Half,241,05:13:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, 2pt layup 2ndchance;pointsinthepaint;  made",41-111,player_event,2,313.0,two_point_shot,313.0,70,FDU,0.6186344775556394,9.939662194537615,9.223526593195976,True
+6654707,2nd Half,242,05:00:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, foul personal shooting;2freethrow;",41-111,player_event,2,300.0,foul_committed,300.0,70,FDU,0.6186344775556394,9.467857142857143,8.785714285714286,True
+6654707,2nd Half,243,05:00:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, freethrow 1of2   made",42-111,player_event,2,300.0,free_throw,300.0,69,FDU,0.6292134831460674,9.535714285714286,9.0,True
+6654707,2nd Half,244,05:00:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, foulon",41-111,player_event,2,300.0,foul_drawn,300.0,69,FDU,0.6292134831460674,9.535714285714286,9.0,True
+6654707,2nd Half,245,05:00:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, freethrow 2of2   made",43-111,player_event,2,300.0,free_throw,300.0,68,FDU,0.6396429899590926,9.603571428571428,9.214285714285714,True
+6654707,2nd Half,246,04:46:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, 3pt jumpshot   missed",43-111,player_event,2,286.0,three_point_shot,286.0,68,FDU,0.6396429899590926,9.094772942289499,8.726111636707664,True
+6654707,2nd Half,247,04:42:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound offensive",43-111,player_event,2,282.0,rebound,282.0,68,FDU,0.6396429899590926,8.950637393767703,8.58781869688385,True
+6654707,2nd Half,248,04:34:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, 3pt jumpshot 2ndchance;  missed",43-111,player_event,2,274.0,three_point_shot,274.0,68,FDU,0.6396429899590926,8.663993414863592,8.312793979303855,True
+6654707,2nd Half,249,04:31:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, rebound offensive",43-111,player_event,2,271.0,rebound,271.0,68,FDU,0.6396429899590926,8.557057303898544,8.210192578675434,True
+6654707,2nd Half,250,04:28:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, steal",43-111,player_event,2,268.0,steal,268.0,68,FDU,0.6396429899590926,8.450422138836773,8.107879924953096,True
+6654707,2nd Half,251,04:28:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, turnover badpass",43-111,player_event,2,268.0,turnover,268.0,68,FDU,0.6396429899590926,8.450422138836773,8.107879924953096,True
+6654707,2nd Half,252,04:22:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, 3pt jumpshot fromturnover;  missed",43-111,player_event,2,262.0,three_point_shot,262.0,68,FDU,0.6302674972517406,8.36059401309635,7.9041159962581835,True
+6654707,2nd Half,253,04:19:00,FDU,Illinois,Illinois,Team,"Team, rebound defensive team;",43-111,player_event,2,259.0,rebound,259.0,68,FDU,0.6302674972517406,8.253281177020083,7.802662307333022,True
+6654707,2nd Half,254,04:18:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, substitution in",43-111,player_event,2,258.0,substitution,258.0,68,FDU,0.6302674972517406,8.217577030812324,7.768907563025209,True
+6654707,2nd Half,255,04:18:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, substitution out",43-111,player_event,2,258.0,substitution,258.0,68,FDU,0.6302674972517406,8.217577030812324,7.768907563025209,True
+6654707,2nd Half,256,04:06:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, 3pt jumpshot   missed",43-111,player_event,2,246.0,three_point_shot,246.0,68,FDU,0.6302674972517406,7.791713091922005,7.366295264623955,True
+6654707,2nd Half,257,04:02:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, rebound offensive",43-111,player_event,2,242.0,rebound,242.0,68,FDU,0.6302674972517406,7.650810936051899,7.233086190917516,True
+6654707,2nd Half,258,04:01:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 3pt jumpshot 2ndchance;  missed",43-111,player_event,2,241.0,three_point_shot,241.0,68,FDU,0.6302674972517406,7.615666975451597,7.199861046780916,True
+6654707,2nd Half,259,03:56:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, rebound offensive",43-111,player_event,2,236.0,rebound,236.0,68,FDU,0.6302674972517406,7.440434380776339,7.034195933456561,True
+6654707,2nd Half,260,03:41:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, 2pt layup 2ndchance;pointsinthepaint;  made",43-113,player_event,2,221.0,two_point_shot,221.0,70,FDU,0.6302674972517406,6.9195617255621835,6.541762276273519,True
+6654707,2nd Half,261,03:26:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, 2pt layup pointsinthepaint;  missed",43-113,player_event,2,206.0,two_point_shot,206.0,70,FDU,0.6211628746840014,6.499703737465815,6.05606198723792,True
+6654707,2nd Half,262,03:23:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",43-113,player_event,2,203.0,rebound,203.0,70,FDU,0.6211628746840014,6.396301775147928,5.9597177969959025,True
+6654707,2nd Half,263,03:01:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, 2pt layup pointsinthepaint;  made",43-115,player_event,2,181.0,two_point_shot,181.0,72,FDU,0.6211628746840014,5.646563767462821,5.261153672825597,True
+6654707,2nd Half,264,02:44:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 2pt jumpshot   missed",43-115,player_event,2,164.0,two_point_shot,164.0,72,FDU,0.6123175507297971,5.15067084078712,4.730769230769231,True
+6654707,2nd Half,265,02:41:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, rebound defensive",43-115,player_event,2,161.0,rebound,161.0,72,FDU,0.6123175507297971,5.0496761947297895,4.63800803930326,True
+6654707,2nd Half,266,02:30:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, turnover lostball",43-115,player_event,2,150.0,turnover,150.0,72,FDU,0.6123175507297971,4.681666666666667,4.3,True
+6654707,2nd Half,267,02:30:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, steal",43-115,player_event,2,150.0,steal,150.0,72,FDU,0.6123175507297971,4.681666666666667,4.3,True
+6654707,2nd Half,268,02:26:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",45-115,player_event,2,146.0,two_point_shot,146.0,70,FDU,0.6318006318006318,4.613509316770186,4.3722271517302564,True
+6654707,2nd Half,269,02:11:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, 3pt jumpshot   missed",45-115,player_event,2,131.0,three_point_shot,131.0,70,FDU,0.6318006318006318,4.112152930806522,3.8970912296165703,True
+6654707,2nd Half,270,02:07:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, rebound defensive",45-115,player_event,2,127.0,rebound,127.0,70,FDU,0.6318006318006318,3.979575450945886,3.7714474263088427,True
+6654707,2nd Half,271,01:55:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, 3pt jumpshot   missed",45-115,player_event,2,115.0,three_point_shot,115.0,70,FDU,0.6230529595015577,3.634956236323851,3.3971553610503284,True
+6654707,2nd Half,272,01:51:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, rebound defensive",45-115,player_event,2,111.0,rebound,111.0,70,FDU,0.6230529595015577,3.502391874180865,3.273263433813893,True
+6654707,2nd Half,273,01:41:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, substitution out",45-115,player_event,2,101.0,substitution,101.0,70,FDU,0.6230529595015577,3.172999130056546,2.9654197477163984,True
+6654707,2nd Half,274,01:41:00,FDU,Illinois,Illinois,Quentin McCoy,"Quentin McCoy, substitution in",45-115,player_event,2,101.0,substitution,101.0,70,FDU,0.6230529595015577,3.172999130056546,2.9654197477163984,True
+6654707,2nd Half,275,01:41:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, substitution out",45-115,player_event,2,101.0,substitution,101.0,70,FDU,0.6230529595015577,3.172999130056546,2.9654197477163984,True
+6654707,2nd Half,276,01:41:00,FDU,Illinois,,,timeout commercial,,game_marker,2,101.0,game_marker,101.0,70,FDU,0.6230529595015577,3.172999130056546,2.9654197477163984,True
+6654707,2nd Half,277,01:41:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, substitution out",45-115,player_event,2,101.0,substitution,101.0,70,FDU,0.6230529595015577,3.172999130056546,2.9654197477163984,True
+6654707,2nd Half,278,01:41:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, substitution in",45-115,player_event,2,101.0,substitution,101.0,70,FDU,0.6230529595015577,3.172999130056546,2.9654197477163984,True
+6654707,2nd Half,279,01:41:00,FDU,Illinois,FDU,Austin Ratliff,"Austin Ratliff, substitution in",45-115,player_event,2,101.0,substitution,101.0,70,FDU,0.6230529595015577,3.172999130056546,2.9654197477163984,True
+6654707,2nd Half,280,01:37:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, 3pt jumpshot   made",45-118,player_event,2,97.0,three_point_shot,97.0,73,FDU,0.6230529595015577,3.042042987407729,2.843030829353018,True
+6654707,2nd Half,281,01:37:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, assist",45-118,player_event,2,97.0,assist,97.0,73,FDU,0.6230529595015577,3.042042987407729,2.843030829353018,True
+6654707,2nd Half,282,01:15:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, steal",45-118,player_event,2,75.0,steal,75.0,73,FDU,0.6230529595015577,2.3298387096774196,2.17741935483871,True
+6654707,2nd Half,283,01:15:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, turnover lostball",45-118,player_event,2,75.0,turnover,75.0,73,FDU,0.6145442130419939,2.3620967741935486,2.1774193548387104,True
+6654707,2nd Half,284,01:08:00,FDU,Illinois,Illinois,Team,"Team, rebound offensivedeadball",45-118,player_event,2,68.0,rebound,68.0,73,FDU,0.6145442130419939,2.135205831903945,1.9682675814751287,True
+6654707,2nd Half,285,01:08:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, foulon",45-118,player_event,2,68.0,foul_drawn,68.0,73,FDU,0.6145442130419939,2.135205831903945,1.9682675814751287,True
+6654707,2nd Half,286,01:08:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, foul personal 2freethrow;",45-118,player_event,2,68.0,foul_committed,68.0,73,FDU,0.6145442130419939,2.135205831903945,1.9682675814751287,True
+6654707,2nd Half,287,01:08:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, freethrow 1of2 fastbreak;fromturnover;  missed",45-118,player_event,2,68.0,free_throw,68.0,73,FDU,0.6145442130419939,2.135205831903945,1.9682675814751287,True
+6654707,2nd Half,288,01:08:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, freethrow 2of2 fastbreak;fromturnover;  missed",45-118,player_event,2,68.0,free_throw,68.0,73,FDU,0.6145442130419939,2.135205831903945,1.9682675814751287,True
+6654707,2nd Half,289,01:07:00,FDU,Illinois,FDU,Team,"Team, rebound defensive team;",45-118,player_event,2,67.0,rebound,67.0,73,FDU,0.6145442130419939,2.1029039862837546,1.938491213030433,True
+6654707,2nd Half,290,00:58:60,FDU,Illinois,FDU,Devin Wright,"Devin Wright, 3pt jumpshot   missed",45-118,player_event,2,58.6,three_point_shot,58.6,73,FDU,0.6062647356012125,1.8576855727342616,1.6893738788758863,True
+6654707,2nd Half,291,00:54:10,FDU,Illinois,FDU,Bol Agu,"Bol Agu, rebound offensive",45-118,player_event,2,54.1,rebound,54.1,73,FDU,0.6145442130419939,1.6886791849609957,1.5566520312033763,True
+6654707,2nd Half,292,00:52:20,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, 3pt jumpshot 2ndchance;  missed",45-118,player_event,2,52.2,three_point_shot,52.2,73,FDU,0.6062647356012125,1.65028750319448,1.5007666751852797,True
+6654707,2nd Half,293,00:48:50,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",45-118,player_event,2,48.5,rebound,48.5,73,FDU,0.6062647356012125,1.5309004890495428,1.392196470338082,True
+6654707,2nd Half,294,00:35:40,FDU,Illinois,Illinois,Quentin McCoy,"Quentin McCoy, 2pt layup pointsinthepaint;  made",45-120,player_event,2,35.4,two_point_shot,35.4,75,FDU,0.6062647356012125,1.1112090839888351,1.010530322253235,True
+6654707,2nd Half,295,00:23:40,FDU,Illinois,FDU,Bol Agu,"Bol Agu, foulon",45-120,player_event,2,23.4,foul_drawn,23.4,75,FDU,0.6062647356012125,0.7308192375662711,0.6646048977530926,True
+6654707,2nd Half,296,00:23:40,FDU,Illinois,Illinois,Quentin McCoy,"Quentin McCoy, foul personal",45-120,player_event,2,23.4,foul_committed,23.4,75,FDU,0.6062647356012125,0.7308192375662711,0.6646048977530926,True
+6654707,2nd Half,297,00:16:70,FDU,Illinois,FDU,Bol Agu,"Bol Agu, 2pt jumpshot   missed",45-120,player_event,2,16.7,two_point_shot,16.7,75,FDU,0.5982053838484547,0.5271084210967985,0.4729786430579448,True
+6654707,2nd Half,298,00:13:40,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, rebound defensive",45-120,player_event,2,13.4,rebound,13.4,75,FDU,0.5982053838484547,0.4223644515209922,0.3789910332690858,True
+6654707,2nd Half,299,00:00:00,FDU,Illinois,,,game end confirmed;,,game_marker,2,0.0,game_marker,0.0,75,FDU,0.5982053838484547,0.0,0.0,True
+6654707,2nd Half,300,00:00:00,FDU,Illinois,,,period end confirmed;,,game_marker,2,0.0,game_marker,0.0,75,FDU,0.5982053838484547,0.0,0.0,True

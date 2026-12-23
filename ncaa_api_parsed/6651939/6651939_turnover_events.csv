@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651939,1st Half,2,19:40,South Dakota St.,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, turnover lostball",0-0,player_event,2,Isaiah Abraham turnover (lost ball),1,1180.0,turnover,player,lost_ball
+6651939,1st Half,102,10:39,South Dakota St.,Kansas St.,South Dakota St.,Blake Ellwein,"Blake Ellwein, turnover offensive",16-12,player_event,114,Blake Ellwein turnover (offensive foul),1,639.0,turnover,player,offensive
+6651939,1st Half,128,07:47,South Dakota St.,Kansas St.,Kansas St.,Wildcats,"Wildcats, turnover shot clock violation",23-14,player_event,139,Wildcats turnover (shot clock violation),1,467.0,turnover,player,other
+6651939,1st Half,161,04:57,South Dakota St.,Kansas St.,South Dakota St.,Jon Mekonnen,"Jon Mekonnen, turnover offensive",27-19,player_event,177,Jon Mekonnen turnover (offensive foul),1,297.0,turnover,player,offensive
+6651939,1st Half,168,04:06,South Dakota St.,Kansas St.,Kansas St.,Dezdrick Lindsay,"Dezdrick Lindsay, turnover traveling",27-21,player_event,185,Dezdrick Lindsay turnover (traveling),1,246.0,turnover,player,travel
+6651939,1st Half,169,03:49,South Dakota St.,Kansas St.,South Dakota St.,Kalen Garry,"Kalen Garry, turnover badpass",27-21,player_event,186,Kalen Garry turnover (bad pass),1,229.0,turnover,player,bad_pass
+6651939,1st Half,197,01:01,South Dakota St.,Kansas St.,South Dakota St.,Kalen Garry,"Kalen Garry, turnover badpass",30-26,player_event,217,Kalen Garry turnover (bad pass),1,61.0,turnover,player,bad_pass
+6651939,1st Half,199,00:57,South Dakota St.,Kansas St.,Kansas St.,Brock Vice,"Brock Vice, turnover lostball",30-26,player_event,219,Brock Vice turnover (lost ball),1,57.0,turnover,player,lost_ball
+6651939,2nd Half,22,17:45,South Dakota St.,Kansas St.,Kansas St.,Pape N'Diaye,"Pape N'Diaye, turnover lostball",36-34,player_event,23,Pape N'Diaye turnover (lost ball),2,1065.0,turnover,player,lost_ball
+6651939,2nd Half,49,15:35,South Dakota St.,Kansas St.,South Dakota St.,Kalen Garry,"Kalen Garry, turnover badpass",38-42,player_event,54,Kalen Garry turnover (bad pass),2,935.0,turnover,player,bad_pass
+6651939,2nd Half,61,14:43,South Dakota St.,Kansas St.,Kansas St.,Jaylen Alexander,"Jaylen Alexander, turnover lostball",39-44,player_event,65,Jaylen Alexander turnover (lost ball),2,883.0,turnover,player,lost_ball
+6651939,2nd Half,115,11:12,South Dakota St.,Kansas St.,South Dakota St.,Joe Sayler,"Joe Sayler, turnover badpass",43-50,player_event,122,Joe Sayler turnover (bad pass),2,672.0,turnover,player,bad_pass
+6651939,2nd Half,116,10:50,South Dakota St.,Kansas St.,Kansas St.,Brock Vice,"Brock Vice, turnover lostball",43-50,player_event,123,Brock Vice turnover (lost ball),2,650.0,turnover,player,lost_ball
+6651939,2nd Half,128,10:18,South Dakota St.,Kansas St.,Kansas St.,Brock Vice,"Brock Vice, turnover lostball",45-50,player_event,135,Brock Vice turnover (lost ball),2,618.0,turnover,player,lost_ball
+6651939,2nd Half,138,09:02,South Dakota St.,Kansas St.,Kansas St.,Team,"Team, turnover offensive",49-52,player_event,144,Team turnover (offensive foul),2,542.0,turnover,team,offensive
+6651939,2nd Half,139,08:44,South Dakota St.,Kansas St.,South Dakota St.,Semaj Stampley,"Semaj Stampley, turnover lostball",49-52,player_event,145,Semaj Stampley turnover (lost ball),2,524.0,turnover,player,lost_ball
+6651939,2nd Half,153,07:59,South Dakota St.,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, turnover lostball",50-54,player_event,159,Isaiah Abraham turnover (lost ball),2,479.0,turnover,player,lost_ball
+6651939,2nd Half,155,07:55,South Dakota St.,Kansas St.,South Dakota St.,Joe Sayler,"Joe Sayler, turnover lostball",50-54,player_event,161,Joe Sayler turnover (lost ball),2,475.0,turnover,player,lost_ball
+6651939,2nd Half,175,05:22,South Dakota St.,Kansas St.,Kansas St.,Jaylen Alexander,"Jaylen Alexander, turnover badpass",58-54,player_event,186,Jaylen Alexander turnover (bad pass),2,322.0,turnover,player,bad_pass
+6651939,2nd Half,187,04:22,South Dakota St.,Kansas St.,South Dakota St.,Joe Sayler,"Joe Sayler, turnover badpass",58-56,player_event,198,Joe Sayler turnover (bad pass),2,262.0,turnover,player,bad_pass
+6651939,2nd Half,203,02:43,South Dakota St.,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, turnover badpass",62-60,player_event,213,Isaiah Abraham turnover (bad pass),2,163.0,turnover,player,bad_pass
+6651939,2nd Half,227,00:25,South Dakota St.,Kansas St.,South Dakota St.,Joe Sayler,"Joe Sayler, turnover badpass",68-66,player_event,238,Joe Sayler turnover (bad pass),2,25.0,turnover,player,bad_pass

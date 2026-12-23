@@ -1,0 +1,36 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6659140,1st Half,14,19:07:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 1of2   made",3-1,player_event,1,1147.0,free_throw,1,2,made,False,False,False
+6659140,1st Half,15,19:07:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 2of2   made",3-2,player_event,1,1147.0,free_throw,2,2,made,False,False,False
+6659140,1st Half,73,14:28:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, freethrow 1of2 2ndchance;fromturnover;  made",9-12,player_event,1,868.0,free_throw,1,2,made,False,True,True
+6659140,1st Half,74,14:28:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, freethrow 2of2 2ndchance;fromturnover;  made",9-13,player_event,1,868.0,free_throw,2,2,made,False,True,True
+6659140,1st Half,92,13:20:00,UTSA,San Jose St.,UTSA,Isaiah Coleman,"Isaiah Coleman, freethrow 2of2 fromturnover;  missed",12-16,player_event,1,800.0,free_throw,2,2,missed,False,False,True
+6659140,1st Half,94,13:20:00,UTSA,San Jose St.,UTSA,Isaiah Coleman,"Isaiah Coleman, freethrow 1of2 fromturnover;  missed",12-16,player_event,1,800.0,free_throw,1,2,missed,False,False,True
+6659140,1st Half,114,11:49:00,UTSA,San Jose St.,UTSA,Josiah LeGree,"Josiah LeGree, freethrow 2of2   made",16-19,player_event,1,709.0,free_throw,2,2,made,False,False,False
+6659140,1st Half,121,11:49:00,UTSA,San Jose St.,UTSA,Josiah LeGree,"Josiah LeGree, freethrow 1of2   made",15-19,player_event,1,709.0,free_throw,1,2,made,False,False,False
+6659140,1st Half,151,09:18:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 1of2 fromturnover;  made",19-25,player_event,1,558.0,free_throw,1,2,made,False,False,True
+6659140,1st Half,152,09:18:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 2of2 fromturnover;  made",19-26,player_event,1,558.0,free_throw,2,2,made,False,False,True
+6659140,1st Half,169,07:13:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, freethrow 1of2 fromturnover;  made",22-28,player_event,1,433.0,free_throw,1,2,made,False,False,True
+6659140,1st Half,170,07:13:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, freethrow 2of2 fromturnover;  missed",22-28,player_event,1,433.0,free_throw,2,2,missed,False,False,True
+6659140,1st Half,264,00:25:30,UTSA,San Jose St.,UTSA,Isaiah Watts,"Isaiah Watts, freethrow 1of1   missed",27-45,player_event,1,25.3,free_throw,1,1,missed,False,False,False
+6659140,2nd Half,11,19:15:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, freethrow 1of2   made",29-46,player_event,2,1155.0,free_throw,1,2,made,False,False,False
+6659140,2nd Half,12,19:15:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, freethrow 2of2   missed",29-46,player_event,2,1155.0,free_throw,2,2,missed,False,False,False
+6659140,2nd Half,76,14:25:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, freethrow 1of2 fastbreak;fromturnover;  made",39-57,player_event,2,865.0,free_throw,1,2,made,True,False,True
+6659140,2nd Half,77,14:25:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, freethrow 2of2 fastbreak;fromturnover;  made",40-57,player_event,2,865.0,free_throw,2,2,made,True,False,True
+6659140,2nd Half,133,10:19:00,UTSA,San Jose St.,San Jose St.,Oliver Kullamäe,"Oliver Kullamäe, freethrow 2of2   missed",49-70,player_event,2,619.0,free_throw,2,2,missed,False,False,False
+6659140,2nd Half,140,10:19:00,UTSA,San Jose St.,San Jose St.,Oliver Kullamäe,"Oliver Kullamäe, freethrow 1of2   made",49-70,player_event,2,619.0,free_throw,1,2,made,False,False,False
+6659140,2nd Half,171,07:40:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 2of2 fastbreak;  made",56-72,player_event,2,460.0,free_throw,2,2,made,True,False,False
+6659140,2nd Half,179,07:40:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 1of2 fastbreak;  made",56-71,player_event,2,460.0,free_throw,1,2,made,True,False,False
+6659140,2nd Half,193,06:53:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 2of2 fastbreak;  made",58-74,player_event,2,413.0,free_throw,2,2,made,True,False,False
+6659140,2nd Half,195,06:53:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 1of2 fastbreak;  made",58-73,player_event,2,413.0,free_throw,1,2,made,True,False,False
+6659140,2nd Half,205,05:23:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 1of2   made",62-77,player_event,2,323.0,free_throw,1,2,made,False,False,False
+6659140,2nd Half,212,05:23:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 2of2   made",62-78,player_event,2,323.0,free_throw,2,2,made,False,False,False
+6659140,2nd Half,221,05:02:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, freethrow 1of2   missed",62-78,player_event,2,302.0,free_throw,1,2,missed,False,False,False
+6659140,2nd Half,223,05:02:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, freethrow 2of2   made",63-78,player_event,2,302.0,free_throw,2,2,made,False,False,False
+6659140,2nd Half,233,03:39:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 1of2 fastbreak;  made",65-81,player_event,2,219.0,free_throw,1,2,made,True,False,False
+6659140,2nd Half,238,03:39:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, freethrow 2of2 fastbreak;  made",65-82,player_event,2,219.0,free_throw,2,2,made,True,False,False
+6659140,2nd Half,246,02:48:00,UTSA,San Jose St.,UTSA,Jayson Peterson,"Jayson Peterson, freethrow 2of2 fastbreak;  made",69-84,player_event,2,168.0,free_throw,2,2,made,True,False,False
+6659140,2nd Half,249,02:48:00,UTSA,San Jose St.,UTSA,Jayson Peterson,"Jayson Peterson, freethrow 1of2 fastbreak;  made",68-84,player_event,2,168.0,free_throw,1,2,made,True,False,False
+6659140,2nd Half,252,02:39:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, freethrow 1of2   made",69-85,player_event,2,159.0,free_throw,1,2,made,False,False,False
+6659140,2nd Half,255,02:38:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, freethrow 2of2   missed",69-85,player_event,2,158.0,free_throw,2,2,missed,False,False,False
+6659140,2nd Half,269,00:42:10,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, freethrow 1of2   made",74-94,player_event,2,42.1,free_throw,1,2,made,False,False,False
+6659140,2nd Half,270,00:42:10,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, freethrow 2of2   made",74-95,player_event,2,42.1,free_throw,2,2,made,False,False,False

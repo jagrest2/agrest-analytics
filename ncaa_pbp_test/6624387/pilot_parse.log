@@ -1,0 +1,39 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6624387\6624387_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+           team  points  est_possessions  off_eff  def_eff
+Army West Point      50             70.3     71.1    119.4
+           Duke      84             70.3    119.4     71.1
+
+TEAM MINUTES VALIDATION
+           team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Army West Point        12000.0       10             12000            0.0          200.0       PASS
+           Duke        12000.0       12             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 17:30:00 (18-41)
+Sustained analytically final: 2nd Half 10:02:00 (37-55)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 17:30:00 (18-41) — Dame Sarr, 2pt drivinglayup 2ndchance;pointsinthepaint;  made
+Left analytically final: 2nd Half 15:24:00 (24-44) — Kevin McCarthy, 3pt pullupjumpshot   made
+Entered analytically final: 2nd Half 14:07:00 (24-44) — Dillon Watt, 2pt drivinglayup fromturnover;pointsinthepaint;  missed
+Left analytically final: 2nd Half 13:56:00 (27-44) — Dylan Benner, 3pt jumpshot 2ndchance;fromturnover;  made
+Entered analytically final: 2nd Half 10:02:00 (37-55) — Patrick Ngongba, freethrow 1of2 2ndchance;  made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+           team  points est_possessions  off_eff  def_eff
+Army West Point      28          47.900     58.5    107.2
+           Duke      53          49.450    107.2     58.5
+Game ID: 6624387
+Total records: 544
+Periods found: 2

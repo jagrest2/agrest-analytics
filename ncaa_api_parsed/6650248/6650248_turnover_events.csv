@@ -1,0 +1,27 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650248,1st Half,26,15:57,Wagner,Miami (FL),Miami (FL),Shelton Henderson,"Shelton Henderson, turnover badpass",8-8,player_event,29,Shelton Henderson turnover (bad pass),1,957.0,turnover,player,bad_pass
+6650248,1st Half,62,12:48,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, turnover badpass",12-15,player_event,71,AJ Rodriguez turnover (bad pass),1,768.0,turnover,player,bad_pass
+6650248,1st Half,71,11:12,Wagner,Miami (FL),Wagner,William Patterson,"William Patterson, turnover traveling",12-19,player_event,83,William Patterson turnover (traveling),1,672.0,turnover,player,travel
+6650248,1st Half,101,09:38,Wagner,Miami (FL),Wagner,Cam Estevez,"Cam Estevez, turnover traveling",12-22,player_event,115,Cam Estevez turnover (traveling),1,578.0,turnover,player,travel
+6650248,1st Half,110,09:04,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, turnover badpass",12-22,player_event,124,Malik Reneau turnover (bad pass),1,544.0,turnover,player,bad_pass
+6650248,1st Half,138,06:33,Wagner,Miami (FL),Miami (FL),Nick Dorn,"Nick Dorn, turnover badpass",14-25,player_event,157,Nick Dorn turnover (bad pass),1,393.0,turnover,player,bad_pass
+6650248,1st Half,147,06:04,Wagner,Miami (FL),Miami (FL),Egor Ryzhov,"Egor Ryzhov, turnover offensive",14-26,player_event,166,Egor Ryzhov turnover (offensive foul),1,364.0,turnover,player,offensive
+6650248,1st Half,162,04:37,Wagner,Miami (FL),Wagner,William Patterson,"William Patterson, turnover badpass",14-28,player_event,185,William Patterson turnover (bad pass),1,277.0,turnover,player,bad_pass
+6650248,1st Half,186,03:22,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, turnover badpass",16-30,player_event,210,Caleb Gaskins turnover (bad pass),1,202.0,turnover,player,bad_pass
+6650248,2nd Half,11,19:15,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, turnover badpass",21-34,player_event,12,Malik Reneau turnover (bad pass),2,1155.0,turnover,player,bad_pass
+6650248,2nd Half,16,18:43,Wagner,Miami (FL),Wagner,Seahawks,"Seahawks, turnover shot clock violation",21-34,player_event,18,Seahawks turnover (shot clock violation),2,1123.0,turnover,player,other
+6650248,2nd Half,18,18:00,Wagner,Miami (FL),Wagner,Seahawks,"Seahawks, turnover shot clock violation",21-36,player_event,20,Seahawks turnover (shot clock violation),2,1080.0,turnover,player,other
+6650248,2nd Half,23,17:34,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, turnover badpass",21-36,player_event,26,Tajae Jones turnover (bad pass),2,1054.0,turnover,player,bad_pass
+6650248,2nd Half,27,17:20,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, turnover badpass",21-36,player_event,29,Malik Reneau turnover (bad pass),2,1040.0,turnover,player,bad_pass
+6650248,2nd Half,43,16:23,Wagner,Miami (FL),Miami (FL),Somto Cyril,"Somto Cyril, turnover lostball",23-38,player_event,43,Somto Cyril turnover (lost ball),2,983.0,turnover,player,lost_ball
+6650248,2nd Half,45,16:05,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, turnover badpass",23-38,player_event,45,Tajae Jones turnover (bad pass),2,965.0,turnover,player,bad_pass
+6650248,2nd Half,49,15:34,Wagner,Miami (FL),Wagner,Taj Bryant,"Taj Bryant, turnover lostball",23-40,player_event,49,Taj Bryant turnover (lost ball),2,934.0,turnover,player,lost_ball
+6650248,2nd Half,52,15:06,Wagner,Miami (FL),Wagner,William Patterson,"William Patterson, turnover lostball",23-42,player_event,52,William Patterson turnover (lost ball),2,906.0,turnover,player,lost_ball
+6650248,2nd Half,56,14:37,Wagner,Miami (FL),Wagner,William Patterson,"William Patterson, turnover badpass",23-44,player_event,56,William Patterson turnover (bad pass),2,877.0,turnover,player,bad_pass
+6650248,2nd Half,72,13:56,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, turnover lostball",25-46,player_event,72,Dante Allen turnover (lost ball),2,836.0,turnover,player,lost_ball
+6650248,2nd Half,83,13:03,Wagner,Miami (FL),Wagner,Ryan Pettis,"Ryan Pettis, turnover lostball",28-46,player_event,82,Ryan Pettis turnover (lost ball),2,783.0,turnover,player,lost_ball
+6650248,2nd Half,119,10:09,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, turnover lostball",31-55,player_event,118,Tajae Jones turnover (lost ball),2,609.0,turnover,player,lost_ball
+6650248,2nd Half,161,06:42,Wagner,Miami (FL),Wagner,Taj Bryant,"Taj Bryant, turnover lostball",40-67,player_event,160,Taj Bryant turnover (lost ball),2,402.0,turnover,player,lost_ball
+6650248,2nd Half,178,04:51,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, turnover lostball",44-73,player_event,177,AJ Rodriguez turnover (lost ball),2,291.0,turnover,player,lost_ball
+6650248,2nd Half,234,00:44,Wagner,Miami (FL),Miami (FL),Nick Dorn,"Nick Dorn, turnover badpass",51-83,player_event,241,Nick Dorn turnover (bad pass),2,44.0,turnover,player,bad_pass
+6650248,2nd Half,237,00:35,Wagner,Miami (FL),Miami (FL),Chris Birden Jr,"Chris Birden Jr, turnover lostball",53-83,player_event,244,Chris Birden Jr turnover (lost ball),2,35.0,turnover,player,lost_ball

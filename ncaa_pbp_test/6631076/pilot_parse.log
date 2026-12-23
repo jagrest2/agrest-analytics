@@ -1,0 +1,37 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6631076\6631076_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+         team  points  est_possessions  off_eff  def_eff
+Bowling Green      76             69.3    109.6    100.4
+  Georgia St.      73             72.7    100.4    109.6
+
+TEAM MINUTES VALIDATION
+         team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Bowling Green        12000.0       11             12000            0.0          200.0       PASS
+  Georgia St.        12000.0        8             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 08:28:00 (65-46)
+Sustained analytically final: 2nd Half 01:46:00 (70-65)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 08:28:00 (65-46) — Josiah Shackelford, 3pt jumpshot fromturnover;  missed
+Left analytically final: 2nd Half 08:06:00 (65-49) — Jaden Jackson, 3pt jumpshot   made
+Entered analytically final: 2nd Half 01:46:00 (70-65) — Jaden Jackson, 3pt jumpshot   missed
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+         team  points est_possessions  off_eff  def_eff
+Bowling Green      70          64.600    108.4     92.8
+  Georgia St.      62          66.800     92.8    108.4
+Game ID: 6631076
+Total records: 513
+Periods found: 2

@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651674,1st Half,11,19:20,Jessup,Sacramento St.,Sacramento St.,Team,"Team, rebound defensive",0-2,player_event,10,Team defensive rebound,1,1160.0,rebound,defensive,team,False
+6651674,1st Half,13,19:02,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, rebound defensive",0-3,player_event,13,Amarlie Wilkinson defensive rebound,1,1142.0,rebound,defensive,player,False
+6651674,1st Half,15,18:56,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, rebound defensive",0-3,player_event,16,Amarlie Wilkinson defensive rebound,1,1136.0,rebound,defensive,player,False
+6651674,1st Half,17,18:43,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, rebound defensive",0-3,player_event,19,Osiris Grady defensive rebound,1,1123.0,rebound,defensive,player,False
+6651674,1st Half,22,18:19,Jessup,Sacramento St.,Sacramento St.,Marcus Wilson,"Marcus Wilson, rebound defensive",0-3,player_event,24,Marcus Wilson defensive rebound,1,1099.0,rebound,defensive,player,False
+6651674,1st Half,32,17:26,Jessup,Sacramento St.,Jessup,Team,"Team, rebound defensive",2-5,player_event,35,Team defensive rebound,1,1046.0,rebound,defensive,team,False
+6651674,1st Half,40,16:55,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, rebound defensive",4-5,player_event,44,Osiris Grady defensive rebound,1,1015.0,rebound,defensive,player,False
+6651674,1st Half,45,16:26,Jessup,Sacramento St.,Jessup,Cayden McDaniel,"Cayden McDaniel, rebound defensive",6-5,player_event,50,Cayden McDaniel defensive rebound,1,986.0,rebound,defensive,player,False
+6651674,1st Half,49,16:18,Jessup,Sacramento St.,Jessup,Team,"Team, rebound defensive",6-5,player_event,53,Team defensive rebound,1,978.0,rebound,defensive,team,False
+6651674,1st Half,58,15:41,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",7-5,player_event,63,Mikey Williams defensive rebound,1,941.0,rebound,defensive,player,False
+6651674,1st Half,71,14:32,Jessup,Sacramento St.,Sacramento St.,Marcus Wilson,"Marcus Wilson, rebound defensive",7-10,player_event,75,Marcus Wilson defensive rebound,1,872.0,rebound,defensive,player,False
+6651674,1st Half,73,14:15,Jessup,Sacramento St.,Jessup,Curro Segura,"Curro Segura, rebound defensive",7-10,player_event,78,Curro Segura defensive rebound,1,855.0,rebound,defensive,player,False
+6651674,1st Half,84,13:19,Jessup,Sacramento St.,Jessup,Kendall Connor,"Kendall Connor, rebound defensive",12-10,player_event,90,Kendall Connor defensive rebound,1,799.0,rebound,defensive,player,False
+6651674,1st Half,110,11:45,Jessup,Sacramento St.,Jessup,Team,"Team, rebound defensive",14-15,player_event,116,Team defensive rebound,1,705.0,rebound,defensive,team,False
+6651674,1st Half,120,11:02,Jessup,Sacramento St.,Jessup,Aleksandar Mitrovic,"Aleksandar Mitrovic, rebound defensive",16-15,player_event,126,Aleksandar Mitrovic defensive rebound,1,662.0,rebound,defensive,player,False
+6651674,1st Half,135,10:14,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, rebound defensive",16-18,player_event,141,Amarlie Wilkinson defensive rebound,1,614.0,rebound,defensive,player,False
+6651674,1st Half,164,08:04,Jessup,Sacramento St.,Jessup,Tom Parsons,"Tom Parsons, rebound defensive",23-27,player_event,167,Tom Parsons defensive rebound,1,484.0,rebound,defensive,player,False
+6651674,1st Half,170,07:38,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, rebound defensive",23-27,player_event,174,Osiris Grady defensive rebound,1,458.0,rebound,defensive,player,False
+6651674,1st Half,178,06:56,Jessup,Sacramento St.,Jessup,Michael Brown,"Michael Brown, rebound defensive",26-29,player_event,181,Michael Brown defensive rebound,1,416.0,rebound,defensive,player,False
+6651674,1st Half,184,06:32,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, rebound defensive",27-29,player_event,186,Osiris Grady defensive rebound,1,392.0,rebound,defensive,player,False
+6651674,1st Half,186,06:18,Jessup,Sacramento St.,Sacramento St.,Taj Glover,"Taj Glover, rebound defensive",27-29,player_event,189,Taj Glover defensive rebound,1,378.0,rebound,defensive,player,False
+6651674,1st Half,190,06:12,Jessup,Sacramento St.,Sacramento St.,Team,"Team, rebound defensive",27-29,player_event,192,Team defensive rebound,1,372.0,rebound,defensive,team,False
+6651674,1st Half,206,04:56,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",31-32,player_event,209,Mikey Williams defensive rebound,1,296.0,rebound,defensive,player,False
+6651674,1st Half,218,04:32,Jessup,Sacramento St.,Sacramento St.,Team,"Team, rebound defensive",31-34,player_event,219,Team defensive rebound,1,272.0,rebound,defensive,team,False
+6651674,1st Half,228,03:22,Jessup,Sacramento St.,Jessup,Team,"Team, rebound defensive",33-37,player_event,227,Team defensive rebound,1,202.0,rebound,defensive,team,False
+6651674,1st Half,230,03:20,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",33-37,player_event,229,Mikey Williams defensive rebound,1,200.0,rebound,defensive,player,False
+6651674,1st Half,238,03:08,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",33-39,player_event,237,Mikey Williams defensive rebound,1,188.0,rebound,defensive,player,False
+6651674,1st Half,241,02:49,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",33-39,player_event,241,Mikey Williams defensive rebound,1,169.0,rebound,defensive,player,False
+6651674,1st Half,251,02:35,Jessup,Sacramento St.,Jessup,Michael Brown,"Michael Brown, rebound defensive",33-42,player_event,250,Michael Brown defensive rebound,1,155.0,rebound,defensive,player,False
+6651674,1st Half,257,01:58,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, rebound defensive",35-42,player_event,256,Amarlie Wilkinson defensive rebound,1,118.0,rebound,defensive,player,False
+6651674,1st Half,272,00:44,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, rebound defensive",39-47,player_event,271,Osiris Grady defensive rebound,1,44.0,rebound,defensive,player,False
+6651674,1st Half,274,00:36,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, rebound defensive",39-47,player_event,274,Amarlie Wilkinson defensive rebound,1,36.0,rebound,defensive,player,False
+6651674,2nd Half,10,19:46,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, rebound defensive",42-50,player_event,11,Osiris Grady defensive rebound,2,1186.0,rebound,defensive,player,False
+6651674,2nd Half,21,19:00,Jessup,Sacramento St.,Sacramento St.,Larry Hughes II,"Larry Hughes II, rebound defensive",44-50,player_event,21,Larry Hughes II defensive rebound,2,1140.0,rebound,defensive,player,False
+6651674,2nd Half,33,17:53,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",46-52,player_event,32,Mikey Williams defensive rebound,2,1073.0,rebound,defensive,player,False
+6651674,2nd Half,35,17:41,Jessup,Sacramento St.,Jessup,Cayden McDaniel,"Cayden McDaniel, rebound defensive",46-52,player_event,35,Cayden McDaniel defensive rebound,2,1061.0,rebound,defensive,player,False
+6651674,2nd Half,37,17:22,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",46-52,player_event,38,Mikey Williams defensive rebound,2,1042.0,rebound,defensive,player,False
+6651674,2nd Half,40,16:54,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, rebound defensive",46-54,player_event,42,Amarlie Wilkinson defensive rebound,2,1014.0,rebound,defensive,player,False
+6651674,2nd Half,51,15:56,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, rebound defensive",48-58,player_event,53,Osiris Grady defensive rebound,2,956.0,rebound,defensive,player,False
+6651674,2nd Half,53,15:44,Jessup,Sacramento St.,Jessup,Tom Parsons,"Tom Parsons, rebound defensive",48-58,player_event,56,Tom Parsons defensive rebound,2,944.0,rebound,defensive,player,False
+6651674,2nd Half,68,14:38,Jessup,Sacramento St.,Jessup,Kendall Connor,"Kendall Connor, rebound defensive",50-60,player_event,72,Kendall Connor defensive rebound,2,878.0,rebound,defensive,player,False
+6651674,2nd Half,84,13:55,Jessup,Sacramento St.,Sacramento St.,Arman Madi,"Arman Madi, rebound defensive",53-63,player_event,85,Arman Madi defensive rebound,2,835.0,rebound,defensive,player,False
+6651674,2nd Half,86,13:44,Jessup,Sacramento St.,Sacramento St.,Taj Glover,"Taj Glover, rebound defensive",53-63,player_event,88,Taj Glover defensive rebound,2,824.0,rebound,defensive,player,False
+6651674,2nd Half,94,13:08,Jessup,Sacramento St.,Jessup,Kendall Connor,"Kendall Connor, rebound defensive",55-66,player_event,96,Kendall Connor defensive rebound,2,788.0,rebound,defensive,player,False
+6651674,2nd Half,106,12:02,Jessup,Sacramento St.,Jessup,Kendall Connor,"Kendall Connor, rebound defensive",60-66,player_event,108,Kendall Connor defensive rebound,2,722.0,rebound,defensive,player,False
+6651674,2nd Half,108,11:32,Jessup,Sacramento St.,Jessup,Michael Brown,"Michael Brown, rebound defensive",60-66,player_event,111,Michael Brown defensive rebound,2,692.0,rebound,defensive,player,False
+6651674,2nd Half,110,11:32,Jessup,Sacramento St.,Jessup,Curro Segura,"Curro Segura, rebound defensive",60-66,player_event,114,Curro Segura defensive rebound,2,692.0,rebound,defensive,player,False
+6651674,2nd Half,114,11:15,Jessup,Sacramento St.,Jessup,Kendall Connor,"Kendall Connor, rebound defensive",60-66,player_event,119,Kendall Connor defensive rebound,2,675.0,rebound,defensive,player,False
+6651674,2nd Half,116,11:09,Jessup,Sacramento St.,Sacramento St.,Arman Madi,"Arman Madi, rebound defensive",60-66,player_event,122,Arman Madi defensive rebound,2,669.0,rebound,defensive,player,False
+6651674,2nd Half,118,10:47,Jessup,Sacramento St.,Jessup,Kendall Connor,"Kendall Connor, rebound defensive",60-66,player_event,125,Kendall Connor defensive rebound,2,647.0,rebound,defensive,player,False
+6651674,2nd Half,129,10:27,Jessup,Sacramento St.,Sacramento St.,Team,"Team, rebound defensive",60-66,player_event,135,Team defensive rebound,2,627.0,rebound,defensive,team,False
+6651674,2nd Half,137,09:32,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",61-67,player_event,142,Mikey Williams defensive rebound,2,572.0,rebound,defensive,player,False
+6651674,2nd Half,143,09:32,Jessup,Sacramento St.,Jessup,Tom Parsons,"Tom Parsons, rebound defensive",61-67,player_event,147,Tom Parsons defensive rebound,2,572.0,rebound,defensive,player,False
+6651674,2nd Half,148,09:29,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",61-67,player_event,152,Mikey Williams defensive rebound,2,569.0,rebound,defensive,player,False
+6651674,2nd Half,160,08:25,Jessup,Sacramento St.,Sacramento St.,Ridvan Tutic,"Ridvan Tutic, rebound defensive",63-69,player_event,164,Ridvan Tutic defensive rebound,2,505.0,rebound,defensive,player,False
+6651674,2nd Half,169,07:51,Jessup,Sacramento St.,Sacramento St.,Giannis Asimakopoulos,"Giannis Asimakopoulos, rebound defensive",64-74,player_event,171,Giannis Asimakopoulos defensive rebound,2,471.0,rebound,defensive,player,False
+6651674,2nd Half,186,06:39,Jessup,Sacramento St.,Jessup,Michael Brown,"Michael Brown, rebound defensive",66-79,player_event,186,Michael Brown defensive rebound,2,399.0,rebound,defensive,player,False
+6651674,2nd Half,209,05:25,Jessup,Sacramento St.,Sacramento St.,Team,"Team, rebound defensive",68-81,player_event,206,Team defensive rebound,2,325.0,rebound,defensive,team,False
+6651674,2nd Half,211,04:56,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, rebound defensive",68-82,player_event,209,Mikey Williams defensive rebound,2,296.0,rebound,defensive,player,False
+6651674,2nd Half,217,04:32,Jessup,Sacramento St.,Sacramento St.,Marcus Wilson,"Marcus Wilson, rebound defensive",68-84,player_event,215,Marcus Wilson defensive rebound,2,272.0,rebound,defensive,player,False
+6651674,2nd Half,221,04:22,Jessup,Sacramento St.,Sacramento St.,Marcus Wilson,"Marcus Wilson, rebound defensive",68-84,player_event,220,Marcus Wilson defensive rebound,2,262.0,rebound,defensive,player,False
+6651674,2nd Half,225,04:13,Jessup,Sacramento St.,Sacramento St.,Team,"Team, rebound defensive",68-84,player_event,223,Team defensive rebound,2,253.0,rebound,defensive,team,False
+6651674,2nd Half,231,03:42,Jessup,Sacramento St.,Jessup,Cayden McDaniel,"Cayden McDaniel, rebound defensive",68-85,player_event,230,Cayden McDaniel defensive rebound,2,222.0,rebound,defensive,player,False
+6651674,2nd Half,246,03:05,Jessup,Sacramento St.,Jessup,Aleksandar Mitrovic,"Aleksandar Mitrovic, rebound defensive",71-87,player_event,245,Aleksandar Mitrovic defensive rebound,2,185.0,rebound,defensive,player,False
+6651674,2nd Half,248,03:03,Jessup,Sacramento St.,Sacramento St.,Chidi Nwigwe,"Chidi Nwigwe, rebound defensive",71-87,player_event,248,Chidi Nwigwe defensive rebound,2,183.0,rebound,defensive,player,False
+6651674,2nd Half,250,02:45,Jessup,Sacramento St.,Jessup,Tom Parsons,"Tom Parsons, rebound defensive",71-87,player_event,251,Tom Parsons defensive rebound,2,165.0,rebound,defensive,player,False
+6651674,2nd Half,252,02:33,Jessup,Sacramento St.,Sacramento St.,Ashton Pierce,"Ashton Pierce, rebound defensive",71-87,player_event,254,Ashton Pierce defensive rebound,2,153.0,rebound,defensive,player,False
+6651674,2nd Half,272,02:10,Jessup,Sacramento St.,Jessup,Murphy Rodgers,"Murphy Rodgers, rebound defensive",71-90,player_event,272,Murphy Rodgers defensive rebound,2,130.0,rebound,defensive,player,False
+6651674,2nd Half,276,01:57,Jessup,Sacramento St.,Jessup,Team,"Team, rebound defensive",71-90,player_event,275,Team defensive rebound,2,117.0,rebound,defensive,team,False
+6651674,2nd Half,278,01:32,Jessup,Sacramento St.,Jessup,Kenechi Onuaguluchi,"Kenechi Onuaguluchi, rebound defensive",72-90,player_event,278,Kenechi Onuaguluchi defensive rebound,2,92.0,rebound,defensive,player,False
+6651674,2nd Half,280,01:07,Jessup,Sacramento St.,Sacramento St.,Taj Glover,"Taj Glover, rebound defensive",72-90,player_event,281,Taj Glover defensive rebound,2,67.0,rebound,defensive,player,False
+6651674,2nd Half,286,00:34,Jessup,Sacramento St.,Jessup,Tyler Lopez,"Tyler Lopez, rebound defensive",74-90,player_event,288,Tyler Lopez defensive rebound,2,34.0,rebound,defensive,player,False

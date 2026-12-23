@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649109,1st Half,4,19:08,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",2-0,player_event,5,Team defensive rebound,1,1148.0,rebound,defensive,team,False
+6649109,1st Half,7,18:33,Saint Peter's,NJIT,NJIT,David Bolden,"David Bolden, rebound defensive",2-0,player_event,9,David Bolden defensive rebound,1,1113.0,rebound,defensive,player,False
+6649109,1st Half,9,18:19,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",2-0,player_event,12,Trey Patterson defensive rebound,1,1099.0,rebound,defensive,player,False
+6649109,1st Half,15,17:19,Saint Peter's,NJIT,Saint Peter's,Jonathan Noudjihidi,"Jonathan Noudjihidi, rebound defensive",2-3,player_event,19,Jonathan Noudjihidi defensive rebound,1,1039.0,rebound,defensive,player,False
+6649109,1st Half,17,17:12,Saint Peter's,NJIT,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",2-3,player_event,22,Victor Vanderstraeten defensive rebound,1,1032.0,rebound,defensive,player,False
+6649109,1st Half,23,16:24,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",2-3,player_event,28,Matheo Coffi defensive rebound,1,984.0,rebound,defensive,player,False
+6649109,1st Half,29,15:57,Saint Peter's,NJIT,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",2-5,player_event,34,Victor Vanderstraeten defensive rebound,1,957.0,rebound,defensive,player,False
+6649109,1st Half,39,15:21,Saint Peter's,NJIT,Saint Peter's,Xavier Thomas,"Xavier Thomas, rebound defensive",2-5,player_event,45,Xavier Thomas defensive rebound,1,921.0,rebound,defensive,player,False
+6649109,1st Half,41,15:16,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",2-5,player_event,48,Matheo Coffi defensive rebound,1,916.0,rebound,defensive,player,False
+6649109,1st Half,45,14:59,Saint Peter's,NJIT,Saint Peter's,Shaedon Simpson,"Shaedon Simpson, rebound defensive",2-6,player_event,51,Shaedon Simpson defensive rebound,1,899.0,rebound,defensive,player,False
+6649109,1st Half,50,14:24,Saint Peter's,NJIT,Saint Peter's,Team,"Team, rebound defensive",2-6,player_event,57,Team defensive rebound,1,864.0,rebound,defensive,team,False
+6649109,1st Half,58,14:14,Saint Peter's,NJIT,NJIT,David Bolden,"David Bolden, rebound defensive",2-6,player_event,66,David Bolden defensive rebound,1,854.0,rebound,defensive,player,False
+6649109,1st Half,60,13:48,Saint Peter's,NJIT,NJIT,Rocco Awad,"Rocco Awad, rebound defensive",2-6,player_event,69,Rocco Awad defensive rebound,1,828.0,rebound,defensive,player,False
+6649109,1st Half,64,13:29,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",2-6,player_event,74,Trey Patterson defensive rebound,1,809.0,rebound,defensive,player,False
+6649109,1st Half,66,13:18,Saint Peter's,NJIT,NJIT,Quentin Duncan,"Quentin Duncan, rebound defensive",2-6,player_event,77,Quentin Duncan defensive rebound,1,798.0,rebound,defensive,player,False
+6649109,1st Half,82,11:56,Saint Peter's,NJIT,Saint Peter's,Team,"Team, rebound defensive",2-8,player_event,93,Team defensive rebound,1,716.0,rebound,defensive,team,False
+6649109,1st Half,97,11:44,Saint Peter's,NJIT,Saint Peter's,Bryson Wilson,"Bryson Wilson, rebound defensive",2-8,player_event,109,Bryson Wilson defensive rebound,1,704.0,rebound,defensive,player,False
+6649109,1st Half,100,11:11,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",4-8,player_event,113,Team defensive rebound,1,671.0,rebound,defensive,team,False
+6649109,1st Half,108,11:03,Saint Peter's,NJIT,Saint Peter's,Team,"Team, rebound defensive",4-8,player_event,121,Team defensive rebound,1,663.0,rebound,defensive,team,False
+6649109,1st Half,110,10:48,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",4-8,player_event,124,Trey Patterson defensive rebound,1,648.0,rebound,defensive,player,False
+6649109,1st Half,114,10:46,Saint Peter's,NJIT,Saint Peter's,Team,"Team, rebound defensive",4-8,player_event,127,Team defensive rebound,1,646.0,rebound,defensive,team,False
+6649109,1st Half,120,10:19,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",5-8,player_event,134,Trey Patterson defensive rebound,1,619.0,rebound,defensive,player,False
+6649109,1st Half,125,09:43,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",7-8,player_event,138,Team defensive rebound,1,583.0,rebound,defensive,team,False
+6649109,1st Half,135,08:50,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",7-11,player_event,148,Trey Patterson defensive rebound,1,530.0,rebound,defensive,player,False
+6649109,1st Half,147,08:32,Saint Peter's,NJIT,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., rebound defensive",7-11,player_event,160,Brandon Stores Jr. defensive rebound,1,512.0,rebound,defensive,player,False
+6649109,1st Half,164,07:12,Saint Peter's,NJIT,NJIT,Quentin Duncan,"Quentin Duncan, rebound defensive",12-11,player_event,177,Quentin Duncan defensive rebound,1,432.0,rebound,defensive,player,False
+6649109,1st Half,166,06:57,Saint Peter's,NJIT,Saint Peter's,Mason Santiago,"Mason Santiago, rebound defensive",12-11,player_event,180,Mason Santiago defensive rebound,1,417.0,rebound,defensive,player,False
+6649109,1st Half,171,05:59,Saint Peter's,NJIT,NJIT,Rocco Awad,"Rocco Awad, rebound defensive",12-14,player_event,186,Rocco Awad defensive rebound,1,359.0,rebound,defensive,player,False
+6649109,1st Half,185,04:30,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",14-19,player_event,199,Team defensive rebound,1,270.0,rebound,defensive,team,False
+6649109,1st Half,193,04:04,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",14-20,player_event,208,Trey Patterson defensive rebound,1,244.0,rebound,defensive,player,False
+6649109,1st Half,205,03:29,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",14-20,player_event,220,Trey Patterson defensive rebound,1,209.0,rebound,defensive,player,False
+6649109,1st Half,225,02:26,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",18-20,player_event,236,Trey Patterson defensive rebound,1,146.0,rebound,defensive,player,False
+6649109,1st Half,227,01:59,Saint Peter's,NJIT,NJIT,David Bolden,"David Bolden, rebound defensive",18-20,player_event,239,David Bolden defensive rebound,1,119.0,rebound,defensive,player,False
+6649109,1st Half,229,01:52,Saint Peter's,NJIT,NJIT,David Bolden,"David Bolden, rebound defensive",18-20,player_event,242,David Bolden defensive rebound,1,112.0,rebound,defensive,player,False
+6649109,1st Half,242,00:43,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",18-22,player_event,255,Matheo Coffi defensive rebound,1,43.0,rebound,defensive,player,False
+6649109,1st Half,250,00:33,Saint Peter's,NJIT,Saint Peter's,Team,"Team, rebound defensive",18-22,player_event,262,Team defensive rebound,1,33.0,rebound,defensive,team,False
+6649109,1st Half,254,00:32,Saint Peter's,NJIT,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., rebound defensive",18-22,player_event,266,Brandon Stores Jr. defensive rebound,1,32.0,rebound,defensive,player,False
+6649109,1st Half,263,00:00,Saint Peter's,NJIT,Saint Peter's,Team,"Team, rebound defensive",18-25,player_event,276,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6649109,2nd Half,14,19:16,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",18-28,player_event,14,Matheo Coffi defensive rebound,2,1156.0,rebound,defensive,player,False
+6649109,2nd Half,27,16:53,Saint Peter's,NJIT,Saint Peter's,Xavier Thomas,"Xavier Thomas, rebound defensive",24-35,player_event,28,Xavier Thomas defensive rebound,2,1013.0,rebound,defensive,player,False
+6649109,2nd Half,34,16:18,Saint Peter's,NJIT,Saint Peter's,Jonathan Noudjihidi,"Jonathan Noudjihidi, rebound defensive",26-35,player_event,35,Jonathan Noudjihidi defensive rebound,2,978.0,rebound,defensive,player,False
+6649109,2nd Half,45,15:38,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",28-35,player_event,43,Team defensive rebound,2,938.0,rebound,defensive,team,False
+6649109,2nd Half,47,15:08,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",28-36,player_event,46,Team defensive rebound,2,908.0,rebound,defensive,team,False
+6649109,2nd Half,62,14:20,Saint Peter's,NJIT,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",28-36,player_event,59,Victor Vanderstraeten defensive rebound,2,860.0,rebound,defensive,player,False
+6649109,2nd Half,64,13:58,Saint Peter's,NJIT,Saint Peter's,Xavier Thomas,"Xavier Thomas, rebound defensive",28-36,player_event,62,Xavier Thomas defensive rebound,2,838.0,rebound,defensive,player,False
+6649109,2nd Half,70,13:39,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",28-36,player_event,68,Matheo Coffi defensive rebound,2,819.0,rebound,defensive,player,False
+6649109,2nd Half,85,12:37,Saint Peter's,NJIT,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",31-39,player_event,81,Jordan Mathews defensive rebound,2,757.0,rebound,defensive,player,False
+6649109,2nd Half,87,12:07,Saint Peter's,NJIT,NJIT,Quentin Duncan,"Quentin Duncan, rebound defensive",31-39,player_event,84,Quentin Duncan defensive rebound,2,727.0,rebound,defensive,player,False
+6649109,2nd Half,107,10:09,Saint Peter's,NJIT,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",38-41,player_event,104,Jordan Mathews defensive rebound,2,609.0,rebound,defensive,player,False
+6649109,2nd Half,113,09:42,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",38-41,player_event,110,Trey Patterson defensive rebound,2,582.0,rebound,defensive,player,False
+6649109,2nd Half,115,09:38,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",38-41,player_event,113,Trey Patterson defensive rebound,2,578.0,rebound,defensive,player,False
+6649109,2nd Half,117,09:20,Saint Peter's,NJIT,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",38-41,player_event,116,Jordan Mathews defensive rebound,2,560.0,rebound,defensive,player,False
+6649109,2nd Half,119,08:57,Saint Peter's,NJIT,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., rebound defensive",38-41,player_event,119,Brandon Stores Jr. defensive rebound,2,537.0,rebound,defensive,player,False
+6649109,2nd Half,121,08:42,Saint Peter's,NJIT,Saint Peter's,Team,"Team, rebound defensive",38-41,player_event,122,Team defensive rebound,2,522.0,rebound,defensive,team,False
+6649109,2nd Half,123,08:09,Saint Peter's,NJIT,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",38-41,player_event,125,Jordan Mathews defensive rebound,2,489.0,rebound,defensive,player,False
+6649109,2nd Half,137,07:09,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, rebound defensive",40-44,player_event,139,Bryce Eaton defensive rebound,2,429.0,rebound,defensive,player,False
+6649109,2nd Half,141,06:47,Saint Peter's,NJIT,Saint Peter's,Team,"Team, rebound defensive",40-44,player_event,142,Team defensive rebound,2,407.0,rebound,defensive,team,False
+6649109,2nd Half,149,06:24,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",41-44,player_event,149,Team defensive rebound,2,384.0,rebound,defensive,team,False
+6649109,2nd Half,165,05:06,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",44-45,player_event,166,Trey Patterson defensive rebound,2,306.0,rebound,defensive,player,False
+6649109,2nd Half,171,04:32,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",44-45,player_event,171,Team defensive rebound,2,272.0,rebound,defensive,team,False
+6649109,2nd Half,175,03:58,Saint Peter's,NJIT,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",44-46,player_event,176,Jordan Mathews defensive rebound,2,238.0,rebound,defensive,player,False
+6649109,2nd Half,177,03:51,Saint Peter's,NJIT,Saint Peter's,Elijah Perkins,"Elijah Perkins, rebound defensive",44-46,player_event,179,Elijah Perkins defensive rebound,2,231.0,rebound,defensive,player,False
+6649109,2nd Half,189,02:27,Saint Peter's,NJIT,Saint Peter's,Elijah Perkins,"Elijah Perkins, rebound defensive",50-48,player_event,192,Elijah Perkins defensive rebound,2,147.0,rebound,defensive,player,False
+6649109,2nd Half,191,02:22,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, rebound defensive",50-48,player_event,194,Bryce Eaton defensive rebound,2,142.0,rebound,defensive,player,False
+6649109,2nd Half,195,02:16,Saint Peter's,NJIT,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, rebound defensive",50-48,player_event,199,Victor Vanderstraeten defensive rebound,2,136.0,rebound,defensive,player,False
+6649109,2nd Half,206,00:51,Saint Peter's,NJIT,NJIT,Team,"Team, rebound defensive",52-50,player_event,208,Team defensive rebound,2,51.0,rebound,defensive,team,False
+6649109,2nd Half,213,00:17,Saint Peter's,NJIT,Saint Peter's,Jordan Mathews,"Jordan Mathews, rebound defensive",52-51,player_event,216,Jordan Mathews defensive rebound,2,17.0,rebound,defensive,player,False
+6649109,2nd Half,215,00:16,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, rebound defensive",52-51,player_event,219,Matheo Coffi defensive rebound,2,16.0,rebound,defensive,player,False
+6649109,2nd Half,217,00:05,Saint Peter's,NJIT,Saint Peter's,Trey Patterson,"Trey Patterson, rebound defensive",52-51,player_event,222,Trey Patterson defensive rebound,2,5.0,rebound,defensive,player,False
+6649109,2nd Half,227,00:00,Saint Peter's,NJIT,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., rebound defensive",52-54,player_event,231,Brandon Stores Jr. defensive rebound,2,0.0,rebound,defensive,player,False

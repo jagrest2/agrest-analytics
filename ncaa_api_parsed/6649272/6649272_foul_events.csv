@@ -1,0 +1,51 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649272,1st Half,7,18:57,FDU,Butler,Butler,Drayton Jones,"Drayton Jones, foul shooting",2-3,player_event,8,Drayton Jones shooting foul (Raysean Johnson draws the foul),1,1137.0,foul_committed,shooting
+6649272,1st Half,8,18:57,FDU,Butler,FDU,Raysean Johnson,"Raysean Johnson, foulon",2-3,player_event,8,Drayton Jones shooting foul (Raysean Johnson draws the foul),1,1137.0,foul_drawn,
+6649272,1st Half,82,11:42,FDU,Butler,Butler,Jalen Jackson,"Jalen Jackson, foul shooting",12-23,player_event,96,Jalen Jackson shooting foul (Vophcy Prophete draws the foul),1,702.0,foul_committed,shooting
+6649272,1st Half,83,11:42,FDU,Butler,FDU,Vophcy Prophete,"Vophcy Prophete, foulon",12-23,player_event,96,Jalen Jackson shooting foul (Vophcy Prophete draws the foul),1,702.0,foul_drawn,
+6649272,1st Half,155,05:54,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, foul shooting",19-31,player_event,180,Jordan Ellerbee shooting foul (Raysean Johnson draws the foul),1,354.0,foul_committed,shooting
+6649272,1st Half,156,05:54,FDU,Butler,FDU,Raysean Johnson,"Raysean Johnson, foulon",19-31,player_event,180,Jordan Ellerbee shooting foul (Raysean Johnson draws the foul),1,354.0,foul_drawn,
+6649272,1st Half,159,05:44,FDU,Butler,FDU,Raysean Johnson,"Raysean Johnson, foul personal",21-31,player_event,183,Raysean Johnson personal foul (Jalen Jackson draws the foul),1,344.0,foul_committed,personal
+6649272,1st Half,160,05:44,FDU,Butler,Butler,Jalen Jackson,"Jalen Jackson, foulon",21-31,player_event,183,Raysean Johnson personal foul (Jalen Jackson draws the foul),1,344.0,foul_drawn,
+6649272,1st Half,161,05:38,FDU,Butler,FDU,Travis Torain,"Travis Torain, foul personal",21-31,player_event,184,Travis Torain personal foul (Samu Adler draws the foul),1,338.0,foul_committed,personal
+6649272,1st Half,162,05:38,FDU,Butler,Butler,Samu Adler,"Samu Adler, foulon",21-31,player_event,184,Travis Torain personal foul (Samu Adler draws the foul),1,338.0,foul_drawn,
+6649272,1st Half,171,05:24,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, foul shooting",21-34,player_event,193,JR Jacobs shooting foul (Asim Djulovic draws the foul),1,324.0,foul_committed,shooting
+6649272,1st Half,172,05:24,FDU,Butler,Butler,Asim Djulovic,"Asim Djulovic, foulon",21-34,player_event,193,JR Jacobs shooting foul (Asim Djulovic draws the foul),1,324.0,foul_drawn,
+6649272,1st Half,178,04:32,FDU,Butler,FDU,Raysean Johnson,"Raysean Johnson, foul personal",23-37,player_event,199,Raysean Johnson personal foul (Samu Adler draws the foul),1,272.0,foul_committed,personal
+6649272,1st Half,179,04:32,FDU,Butler,Butler,Samu Adler,"Samu Adler, foulon",23-37,player_event,199,Raysean Johnson personal foul (Samu Adler draws the foul),1,272.0,foul_drawn,
+6649272,1st Half,184,03:42,FDU,Butler,Butler,Drayton Jones,"Drayton Jones, foul shooting",23-41,player_event,205,Drayton Jones shooting foul (Pavle Stosic draws the foul),1,222.0,foul_committed,shooting
+6649272,1st Half,185,03:42,FDU,Butler,FDU,Pavle Stosic,"Pavle Stosic, foulon",23-41,player_event,205,Drayton Jones shooting foul (Pavle Stosic draws the foul),1,222.0,foul_drawn,
+6649272,1st Half,210,01:30,FDU,Butler,Butler,Treyson Anderson,"Treyson Anderson, foul personal",27-47,player_event,231,Treyson Anderson personal foul (Pavle Stosic draws the foul),1,90.0,foul_committed,personal
+6649272,1st Half,211,01:30,FDU,Butler,FDU,Pavle Stosic,"Pavle Stosic, foulon",27-47,player_event,231,Treyson Anderson personal foul (Pavle Stosic draws the foul),1,90.0,foul_drawn,
+6649272,2nd Half,9,19:51,FDU,Butler,Butler,Asim Djulovic,"Asim Djulovic, foul personal",29-52,player_event,9,Asim Djulovic personal foul (David Jevtic draws the foul),2,1191.0,foul_committed,personal
+6649272,2nd Half,10,19:51,FDU,Butler,FDU,David Jevtic,"David Jevtic, foulon",29-52,player_event,9,Asim Djulovic personal foul (David Jevtic draws the foul),2,1191.0,foul_drawn,
+6649272,2nd Half,47,16:07,FDU,Butler,FDU,David Jevtic,"David Jevtic, foul shooting",40-62,player_event,48,David Jevtic shooting foul (Samu Adler draws the foul),2,967.0,foul_committed,shooting
+6649272,2nd Half,48,16:07,FDU,Butler,Butler,Samu Adler,"Samu Adler, foulon",40-62,player_event,48,David Jevtic shooting foul (Samu Adler draws the foul),2,967.0,foul_drawn,
+6649272,2nd Half,79,14:20,FDU,Butler,Butler,Samis Calderon,"Samis Calderon, foul personal",43-64,player_event,83,Samis Calderon personal foul (Travis Torain draws the foul),2,860.0,foul_committed,personal
+6649272,2nd Half,80,14:20,FDU,Butler,FDU,Travis Torain,"Travis Torain, foulon",43-64,player_event,83,Samis Calderon personal foul (Travis Torain draws the foul),2,860.0,foul_drawn,
+6649272,2nd Half,84,13:53,FDU,Butler,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, foul shooting",45-64,player_event,88,Ras Elijah Godbolt shooting foul (Jordan Ellerbee draws the foul),2,833.0,foul_committed,shooting
+6649272,2nd Half,85,13:53,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, foulon",45-64,player_event,88,Ras Elijah Godbolt shooting foul (Jordan Ellerbee draws the foul),2,833.0,foul_drawn,
+6649272,2nd Half,102,12:31,FDU,Butler,FDU,Travis Torain,"Travis Torain, foul personal",48-67,player_event,107,Travis Torain personal foul (Jordan Ellerbee draws the foul),2,751.0,foul_committed,personal
+6649272,2nd Half,103,12:31,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, foulon",48-67,player_event,107,Travis Torain personal foul (Jordan Ellerbee draws the foul),2,751.0,foul_drawn,
+6649272,2nd Half,132,09:58,FDU,Butler,Butler,Drayton Jones,"Drayton Jones, foul shooting",50-76,player_event,141,Drayton Jones shooting foul (JR Jacobs draws the foul),2,598.0,foul_committed,shooting
+6649272,2nd Half,133,09:58,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, foulon",50-76,player_event,141,Drayton Jones shooting foul (JR Jacobs draws the foul),2,598.0,foul_drawn,
+6649272,2nd Half,149,09:24,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, foul personal",52-76,player_event,158,JR Jacobs personal foul (Jalen Jackson draws the foul),2,564.0,foul_committed,personal
+6649272,2nd Half,150,09:24,FDU,Butler,Butler,Jalen Jackson,"Jalen Jackson, foulon",52-76,player_event,158,JR Jacobs personal foul (Jalen Jackson draws the foul),2,564.0,foul_drawn,
+6649272,2nd Half,173,06:20,FDU,Butler,Butler,Treyson Anderson,"Treyson Anderson, foul personal",54-87,player_event,184,Treyson Anderson personal foul (Austin Ratliff draws the foul),2,380.0,foul_committed,personal
+6649272,2nd Half,174,06:20,FDU,Butler,FDU,Austin Ratliff,"Austin Ratliff, foulon",54-87,player_event,184,Treyson Anderson personal foul (Austin Ratliff draws the foul),2,380.0,foul_drawn,
+6649272,2nd Half,184,06:14,FDU,Butler,FDU,Vophcy Prophete,"Vophcy Prophete, foul personal",54-87,player_event,194,Vophcy Prophete personal foul (Samu Adler draws the foul),2,374.0,foul_committed,personal
+6649272,2nd Half,185,06:14,FDU,Butler,Butler,Samu Adler,"Samu Adler, foulon",54-87,player_event,194,Vophcy Prophete personal foul (Samu Adler draws the foul),2,374.0,foul_drawn,
+6649272,2nd Half,190,05:47,FDU,Butler,Butler,Samis Calderon,"Samis Calderon, foul personal",54-89,player_event,199,Samis Calderon personal foul (Pavle Stosic draws the foul),2,347.0,foul_committed,personal
+6649272,2nd Half,191,05:47,FDU,Butler,FDU,Pavle Stosic,"Pavle Stosic, foulon",54-89,player_event,199,Samis Calderon personal foul (Pavle Stosic draws the foul),2,347.0,foul_drawn,
+6649272,2nd Half,199,05:15,FDU,Butler,FDU,David Jevtic,"David Jevtic, foul personal",58-91,player_event,208,David Jevtic personal foul (Asim Djulovic draws the foul),2,315.0,foul_committed,personal
+6649272,2nd Half,200,05:15,FDU,Butler,Butler,Asim Djulovic,"Asim Djulovic, foulon",58-91,player_event,208,David Jevtic personal foul (Asim Djulovic draws the foul),2,315.0,foul_drawn,
+6649272,2nd Half,213,04:21,FDU,Butler,Butler,Samu Adler,"Samu Adler, foul personal",60-91,player_event,223,Samu Adler personal foul (Pavle Stosic draws the foul),2,261.0,foul_committed,personal
+6649272,2nd Half,214,04:21,FDU,Butler,FDU,Pavle Stosic,"Pavle Stosic, foulon",60-91,player_event,223,Samu Adler personal foul (Pavle Stosic draws the foul),2,261.0,foul_drawn,
+6649272,2nd Half,228,03:27,FDU,Butler,FDU,Travis Torain,"Travis Torain, foul personal",61-93,player_event,240,Travis Torain personal foul (Jordan Ellerbee draws the foul),2,207.0,foul_committed,personal
+6649272,2nd Half,229,03:27,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, foulon",61-93,player_event,240,Travis Torain personal foul (Jordan Ellerbee draws the foul),2,207.0,foul_drawn,
+6649272,2nd Half,270,00:54,FDU,Butler,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, foul personal",65-99,player_event,286,Ras Elijah Godbolt personal foul (Baron Walker draws the foul),2,54.0,foul_committed,personal
+6649272,2nd Half,271,00:54,FDU,Butler,Butler,Baron Walker,"Baron Walker, foulon",65-99,player_event,286,Ras Elijah Godbolt personal foul (Baron Walker draws the foul),2,54.0,foul_drawn,
+6649272,2nd Half,274,00:52,FDU,Butler,Butler,Christian Moore,"Christian Moore, foul personal",65-99,player_event,289,Christian Moore personal foul (Devin Wright draws the foul),2,52.0,foul_committed,personal
+6649272,2nd Half,275,00:52,FDU,Butler,FDU,Devin Wright,"Devin Wright, foulon",65-99,player_event,289,Christian Moore personal foul (Devin Wright draws the foul),2,52.0,foul_drawn,
+6649272,2nd Half,280,00:24,FDU,Butler,FDU,Devin Wright,"Devin Wright, foul shooting",65-99,player_event,294,Devin Wright shooting foul (Jordan Ellerbee draws the foul),2,24.0,foul_committed,shooting
+6649272,2nd Half,281,00:24,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, foulon",65-99,player_event,294,Devin Wright shooting foul (Jordan Ellerbee draws the foul),2,24.0,foul_drawn,

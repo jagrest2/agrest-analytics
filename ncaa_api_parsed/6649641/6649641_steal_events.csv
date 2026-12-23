@@ -1,0 +1,16 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6649641,1st Half,44,15:30,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, steal",11-4,player_event,51,Justyn Fernandez turnover (bad pass) (Corey Chest steals),1,930.0,steal
+6649641,1st Half,52,14:54,McNeese,UAB,UAB,Salim London,"Salim London, steal",11-6,player_event,58,Corey Chest turnover (bad pass) (Salim London steals),1,894.0,steal
+6649641,1st Half,99,11:16,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, steal",15-11,player_event,111,T.J. Caldwell turnover (lost ball) (Dellquan Warren steals),1,676.0,steal
+6649641,1st Half,114,10:49,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, steal",15-13,player_event,126,Elijah Duval turnover (bad pass) (Jaylon Dean-Vines steals),1,649.0,steal
+6649641,1st Half,148,08:41,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, steal",16-21,player_event,159,Korie Corbett turnover (lost ball) (Jaylon Dean-Vines steals),1,521.0,steal
+6649641,1st Half,151,08:05,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, steal",16-23,player_event,162,Antallah Sandlin-El turnover (lost ball) (Larry Johnson steals),1,485.0,steal
+6649641,1st Half,161,07:44,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, steal",16-23,player_event,172,Korie Corbett turnover (bad pass) (Elijah Moore steals),1,464.0,steal
+6649641,1st Half,242,01:06,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, steal",33-42,player_event,256,Jerrell Colbert turnover (bad pass) (Elijah Duval steals),1,66.0,steal
+6649641,1st Half,244,00:59,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, steal",33-42,player_event,258,Deuce Jones turnover (lost ball) (Dellquan Warren steals),1,59.0,steal
+6649641,1st Half,263,00:03,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, steal",35-44,player_event,275,Deuce Jones turnover (bad pass) (Larry Johnson steals),1,3.0,steal
+6649641,2nd Half,10,19:17,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, steal",37-44,player_event,10,Larry Johnson turnover (bad pass) (Justyn Fernandez steals),2,1157.0,steal
+6649641,2nd Half,31,17:54,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, steal",41-48,player_event,28,Larry Johnson turnover (bad pass) (Jeremy Elyzee steals),2,1074.0,steal
+6649641,2nd Half,55,15:59,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, steal",45-55,player_event,54,Elijah Duval turnover (lost ball) (Dellquan Warren steals),2,959.0,steal
+6649641,2nd Half,75,14:16,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, steal",48-57,player_event,74,Larry Johnson turnover (bad pass) (Jeremy Elyzee steals),2,856.0,steal
+6649641,2nd Half,92,12:30,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, steal",52-63,player_event,92,Jeremy Elyzee turnover (lost ball) (Jerrell Colbert steals),2,750.0,steal

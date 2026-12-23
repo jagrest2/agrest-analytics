@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6656678,1st Half,8,19:41:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, freethrow 1of2   made",1-0,player_event,1,1181.0,free_throw,1,2,made,False,False,False
+6656678,1st Half,9,19:41:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, freethrow 2of2   made",2-0,player_event,1,1181.0,free_throw,2,2,made,False,False,False
+6656678,1st Half,102,11:47:00,North American,Nicholls,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, freethrow 1of1 fastbreak;  made",11-22,player_event,1,707.0,free_throw,1,1,made,True,False,False
+6656678,1st Half,116,10:30:00,North American,Nicholls,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, freethrow 1of2   made",15-25,player_event,1,630.0,free_throw,1,2,made,False,False,False
+6656678,1st Half,117,10:30:00,North American,Nicholls,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, freethrow 2of2   missed",15-25,player_event,1,630.0,free_throw,2,2,missed,False,False,False
+6656678,1st Half,177,05:56:00,North American,Nicholls,North American,Donovan Fears,"Donovan Fears, freethrow 1of2 2ndchance;  made",27-41,player_event,1,356.0,free_throw,1,2,made,False,True,False
+6656678,1st Half,179,05:56:00,North American,Nicholls,North American,Donovan Fears,"Donovan Fears, freethrow 2of2 2ndchance;  made",28-41,player_event,1,356.0,free_throw,2,2,made,False,True,False
+6656678,1st Half,202,04:19:00,North American,Nicholls,Nicholls,Sheridan Sharp,"Sheridan Sharp, freethrow 1of1 fastbreak;fromturnover;  made",28-46,player_event,1,259.0,free_throw,1,1,made,True,False,True
+6656678,2nd Half,59,15:18:00,North American,Nicholls,Nicholls,AJ Dent,"AJ Dent, freethrow 2of2 2ndchance;fromturnover;  made",42-65,player_event,2,918.0,free_throw,2,2,made,False,True,True
+6656678,2nd Half,65,15:18:00,North American,Nicholls,Nicholls,AJ Dent,"AJ Dent, freethrow 1of2 2ndchance;fromturnover;  made",42-64,player_event,2,918.0,free_throw,1,2,made,False,True,True
+6656678,2nd Half,78,14:34:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, freethrow 1of2 fromturnover;  missed",42-65,player_event,2,874.0,free_throw,1,2,missed,False,False,True
+6656678,2nd Half,81,14:34:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, freethrow 2of2 fromturnover;  missed",42-65,player_event,2,874.0,free_throw,2,2,missed,False,False,True
+6656678,2nd Half,86,14:20:00,North American,Nicholls,Nicholls,Hunter Carter,"Hunter Carter, freethrow 2of2 fastbreak;fromturnover;  made",42-67,player_event,2,860.0,free_throw,2,2,made,True,False,True
+6656678,2nd Half,91,14:20:00,North American,Nicholls,Nicholls,Hunter Carter,"Hunter Carter, freethrow 1of2 fastbreak;fromturnover;  made",42-66,player_event,2,860.0,free_throw,1,2,made,True,False,True
+6656678,2nd Half,109,12:58:00,North American,Nicholls,North American,Des'Raymond McKey,"Des'Raymond McKey, freethrow 2of2 fastbreak;  made",45-71,player_event,2,778.0,free_throw,2,2,made,True,False,False
+6656678,2nd Half,116,12:58:00,North American,Nicholls,North American,Des'Raymond McKey,"Des'Raymond McKey, freethrow 1of2 fastbreak;  missed",44-71,player_event,2,778.0,free_throw,1,2,missed,True,False,False
+6656678,2nd Half,153,10:57:00,North American,Nicholls,Nicholls,AJ McPeters,"AJ McPeters, freethrow 1of2 2ndchance;  made",45-76,player_event,2,657.0,free_throw,1,2,made,False,True,False
+6656678,2nd Half,159,10:57:00,North American,Nicholls,Nicholls,AJ McPeters,"AJ McPeters, freethrow 2of2 2ndchance;  made",45-77,player_event,2,657.0,free_throw,2,2,made,False,True,False
+6656678,2nd Half,170,09:45:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, freethrow 1of2   missed",47-82,player_event,2,585.0,free_throw,1,2,missed,False,False,False
+6656678,2nd Half,171,09:45:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, freethrow 2of2   missed",47-82,player_event,2,585.0,free_throw,2,2,missed,False,False,False
+6656678,2nd Half,215,06:19:00,North American,Nicholls,Nicholls,Sheridan Sharp,"Sheridan Sharp, freethrow 1of2   made",51-93,player_event,2,379.0,free_throw,1,2,made,False,False,False
+6656678,2nd Half,216,06:19:00,North American,Nicholls,Nicholls,Sheridan Sharp,"Sheridan Sharp, freethrow 2of2   made",51-94,player_event,2,379.0,free_throw,2,2,made,False,False,False

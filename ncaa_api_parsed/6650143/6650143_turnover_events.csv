@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650143,1st Half,10,18:07,Idaho St.,Wyoming,Wyoming,Khaden Bennett,"Khaden Bennett, turnover lostball",0-4,player_event,13,Khaden Bennett turnover (lost ball),1,1087.0,turnover,player,lost_ball
+6650143,1st Half,13,17:46,Idaho St.,Wyoming,Wyoming,Gavin Gores,"Gavin Gores, turnover offensive",2-4,player_event,16,Gavin Gores turnover (offensive foul),1,1066.0,turnover,player,offensive
+6650143,1st Half,16,17:28,Idaho St.,Wyoming,Idaho St.,Malachi Johnson,"Malachi Johnson, turnover lostball",2-4,player_event,19,Malachi Johnson turnover (lost ball),1,1048.0,turnover,player,lost_ball
+6650143,1st Half,41,16:17,Idaho St.,Wyoming,Wyoming,Madden Smiley,"Madden Smiley, turnover lostball",4-6,player_event,46,Madden Smiley turnover (lost ball),1,977.0,turnover,player,lost_ball
+6650143,1st Half,43,16:17,Idaho St.,Wyoming,Idaho St.,Elijah Garner,"Elijah Garner, turnover lostball",4-6,player_event,48,Elijah Garner turnover (lost ball),1,977.0,turnover,player,lost_ball
+6650143,1st Half,60,15:47,Idaho St.,Wyoming,Wyoming,Linus Ruf,"Linus Ruf, turnover traveling",4-6,player_event,64,Linus Ruf turnover (traveling),1,947.0,turnover,player,travel
+6650143,1st Half,78,14:26,Idaho St.,Wyoming,Wyoming,Gavin Gores,"Gavin Gores, turnover lostball",4-8,player_event,84,Gavin Gores turnover (lost ball),1,866.0,turnover,player,lost_ball
+6650143,1st Half,101,13:04,Idaho St.,Wyoming,Wyoming,Khaden Bennett,"Khaden Bennett, turnover offensive",4-10,player_event,109,Khaden Bennett turnover (offensive foul),1,784.0,turnover,player,offensive
+6650143,1st Half,108,12:41,Idaho St.,Wyoming,Idaho St.,Eyal Harel,"Eyal Harel, turnover badpass",4-10,player_event,116,Eyal Harel turnover (bad pass),1,761.0,turnover,player,bad_pass
+6650143,1st Half,111,12:17,Idaho St.,Wyoming,Idaho St.,Kenyon DeMuynck,"Kenyon DeMuynck, turnover lostball",4-12,player_event,119,Kenyon DeMuynck turnover (lost ball),1,737.0,turnover,player,lost_ball
+6650143,1st Half,115,12:10,Idaho St.,Wyoming,Wyoming,Michael Mora,"Michael Mora, turnover lostball",4-12,player_event,123,Michael Mora turnover (lost ball),1,730.0,turnover,player,lost_ball
+6650143,1st Half,116,11:56,Idaho St.,Wyoming,Idaho St.,Eyal Harel,"Eyal Harel, turnover lostball",4-12,player_event,124,Eyal Harel turnover (lost ball),1,716.0,turnover,player,lost_ball
+6650143,1st Half,122,11:36,Idaho St.,Wyoming,Idaho St.,Kenyon DeMuynck,"Kenyon DeMuynck, turnover badpass",4-12,player_event,132,Kenyon DeMuynck turnover (bad pass),1,696.0,turnover,player,bad_pass
+6650143,1st Half,180,08:26,Idaho St.,Wyoming,Wyoming,Linus Ruf,"Linus Ruf, turnover offensive",7-18,player_event,192,Linus Ruf turnover (offensive foul),1,506.0,turnover,player,offensive
+6650143,1st Half,187,07:59,Idaho St.,Wyoming,Wyoming,Nasir Meyer,"Nasir Meyer, turnover badpass",7-18,player_event,200,Nasir Meyer turnover (bad pass),1,479.0,turnover,player,bad_pass
+6650143,1st Half,197,07:11,Idaho St.,Wyoming,Wyoming,Michael Mora,"Michael Mora, turnover offensive",7-18,player_event,212,Michael Mora turnover (offensive foul),1,431.0,turnover,player,offensive
+6650143,1st Half,200,06:07,Idaho St.,Wyoming,Idaho St.,Elijah Garner,"Elijah Garner, turnover lostball",9-20,player_event,215,Elijah Garner turnover (lost ball),1,367.0,turnover,player,lost_ball
+6650143,1st Half,267,01:54,Idaho St.,Wyoming,Idaho St.,Kenyon DeMuynck,"Kenyon DeMuynck, turnover lostball",16-39,player_event,282,Kenyon DeMuynck turnover (lost ball),1,114.0,turnover,player,lost_ball
+6650143,1st Half,280,01:38,Idaho St.,Wyoming,Idaho St.,Team,"Team, turnover offensive",16-41,player_event,295,Team turnover (offensive foul),1,98.0,turnover,team,offensive
+6650143,1st Half,296,00:32,Idaho St.,Wyoming,Wyoming,Parker Gerrits,"Parker Gerrits, turnover out of bounds",18-44,player_event,312,Parker Gerrits turnover (out of bounds),1,32.0,turnover,player,other
+6650143,2nd Half,15,19:40,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, turnover badpass",20-44,player_event,15,Macarhy Morris turnover (bad pass),2,1180.0,turnover,player,bad_pass
+6650143,2nd Half,28,18:30,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, turnover badpass",20-49,player_event,28,Macarhy Morris turnover (bad pass),2,1110.0,turnover,player,bad_pass
+6650143,2nd Half,37,18:15,Idaho St.,Wyoming,Idaho St.,Macarhy Morris,"Macarhy Morris, turnover badpass",20-51,player_event,36,Macarhy Morris turnover (bad pass),2,1095.0,turnover,player,bad_pass
+6650143,2nd Half,47,17:10,Idaho St.,Wyoming,Wyoming,Khaden Bennett,"Khaden Bennett, turnover badpass",22-53,player_event,48,Khaden Bennett turnover (bad pass),2,1030.0,turnover,player,bad_pass
+6650143,2nd Half,84,16:03,Idaho St.,Wyoming,Idaho St.,Elijah Garner,"Elijah Garner, turnover badpass",24-55,player_event,84,Elijah Garner turnover (bad pass),2,963.0,turnover,player,bad_pass
+6650143,2nd Half,187,08:47,Idaho St.,Wyoming,Wyoming,Cowboys,"Cowboys, turnover shot clock violation",40-73,player_event,188,Cowboys turnover (shot clock violation),2,527.0,turnover,player,other
+6650143,2nd Half,221,06:56,Idaho St.,Wyoming,Wyoming,Khaden Bennett,"Khaden Bennett, turnover badpass",45-75,player_event,224,Khaden Bennett turnover (bad pass),2,416.0,turnover,player,bad_pass
+6650143,2nd Half,308,00:42,Idaho St.,Wyoming,Idaho St.,Landen Birley,"Landen Birley, turnover traveling",59-91,player_event,308,Landen Birley turnover (traveling),2,42.0,turnover,player,travel

@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650203,1st Half,3,19:09,Purdue,Gonzaga,Gonzaga,Davis Fogle,"Davis Fogle, turnover lostball",2-0,player_event,3,Davis Fogle turnover (lost ball),1,1149.0,turnover,player,lost_ball
+6650203,1st Half,5,18:58,Purdue,Gonzaga,Purdue,C.J. Cox,"C.J. Cox, turnover badpass",2-0,player_event,5,C.J. Cox turnover (bad pass),1,1138.0,turnover,player,bad_pass
+6650203,1st Half,21,17:34,Purdue,Gonzaga,Purdue,C.J. Cox,"C.J. Cox, turnover lostball",4-5,player_event,23,C.J. Cox turnover (lost ball),1,1054.0,turnover,player,lost_ball
+6650203,1st Half,23,17:14,Purdue,Gonzaga,Gonzaga,Isiah Harwell,"Isiah Harwell, turnover badpass",4-5,player_event,25,Isiah Harwell turnover (bad pass),1,1034.0,turnover,player,bad_pass
+6650203,1st Half,51,14:55,Purdue,Gonzaga,Gonzaga,Xaivian Lee,"Xaivian Lee, turnover offensive",6-10,player_event,56,Xaivian Lee turnover (offensive foul),1,895.0,turnover,player,offensive
+6650203,1st Half,73,12:45,Purdue,Gonzaga,Purdue,Enzo Shahrvin,"Enzo Shahrvin, turnover lostball",12-12,player_event,80,Enzo Shahrvin turnover (lost ball),1,765.0,turnover,player,lost_ball
+6650203,1st Half,101,09:37,Purdue,Gonzaga,Purdue,Caden Pierce,"Caden Pierce, turnover out of bounds",17-21,player_event,110,Caden Pierce turnover (out of bounds),1,577.0,turnover,player,other
+6650203,1st Half,117,08:03,Purdue,Gonzaga,Gonzaga,Massamba Diop,"Massamba Diop, turnover offensive",23-26,player_event,126,Massamba Diop turnover (offensive foul),1,483.0,turnover,player,offensive
+6650203,1st Half,132,06:04,Purdue,Gonzaga,Gonzaga,Nathan De Sousa,"Nathan De Sousa, turnover badpass",28-28,player_event,145,Nathan De Sousa turnover (bad pass),1,364.0,turnover,player,bad_pass
+6650203,1st Half,144,04:55,Purdue,Gonzaga,Gonzaga,Massamba Diop,"Massamba Diop, turnover offensive",30-31,player_event,158,Massamba Diop turnover (offensive foul),1,295.0,turnover,player,offensive
+6650203,1st Half,179,01:46,Purdue,Gonzaga,Purdue,Enzo Shahrvin,"Enzo Shahrvin, turnover offensive",33-34,player_event,197,Enzo Shahrvin turnover (offensive foul),1,106.0,turnover,player,offensive
+6650203,1st Half,188,00:53,Purdue,Gonzaga,Purdue,Enzo Shahrvin,"Enzo Shahrvin, turnover offensive",33-34,player_event,206,Enzo Shahrvin turnover (offensive foul),1,53.0,turnover,player,offensive
+6650203,2nd Half,17,19:14,Purdue,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, turnover lostball",34-38,player_event,16,Braden Huff turnover (lost ball),2,1154.0,turnover,player,lost_ball
+6650203,2nd Half,24,17:56,Purdue,Gonzaga,Gonzaga,Isiah Harwell,"Isiah Harwell, turnover badpass",38-40,player_event,24,Isiah Harwell turnover (bad pass),2,1076.0,turnover,player,bad_pass
+6650203,2nd Half,26,17:51,Purdue,Gonzaga,Purdue,Gicarri Harris,"Gicarri Harris, turnover out of bounds",38-40,player_event,26,Gicarri Harris turnover (out of bounds),2,1071.0,turnover,player,other
+6650203,2nd Half,47,16:12,Purdue,Gonzaga,Purdue,Enzo Shahrvin,"Enzo Shahrvin, turnover traveling",40-44,player_event,45,Enzo Shahrvin turnover (traveling),2,972.0,turnover,player,travel
+6650203,2nd Half,94,11:57,Purdue,Gonzaga,Purdue,Antione West,"Antione West, turnover lostball",48-56,player_event,90,Antione West turnover (lost ball),2,717.0,turnover,player,lost_ball
+6650203,2nd Half,96,11:48,Purdue,Gonzaga,Gonzaga,Izan Almansa,"Izan Almansa, turnover lostball",48-56,player_event,92,Izan Almansa turnover (lost ball),2,708.0,turnover,player,lost_ball
+6650203,2nd Half,125,09:52,Purdue,Gonzaga,Purdue,Antione West,"Antione West, turnover badpass",52-57,player_event,122,Antione West turnover (bad pass),2,592.0,turnover,player,bad_pass
+6650203,2nd Half,153,07:26,Purdue,Gonzaga,Gonzaga,Bulldogs,"Bulldogs, turnover shot clock violation",54-63,player_event,148,Bulldogs turnover (shot clock violation),2,446.0,turnover,player,other

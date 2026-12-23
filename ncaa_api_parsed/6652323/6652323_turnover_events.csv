@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652323,1st Half,39,16:27,Eastern Ill.,Iowa,Eastern Ill.,Gavin Welch,"Gavin Welch, turnover lostball",6-14,player_event,40,Gavin Welch turnover (lost ball),1,987.0,turnover,player,lost_ball
+6652323,1st Half,45,15:53,Eastern Ill.,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, turnover badpass",6-14,player_event,48,Trevin Jirak turnover (bad pass),1,953.0,turnover,player,bad_pass
+6652323,1st Half,80,12:56,Eastern Ill.,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, turnover badpass",10-20,player_event,87,Trevin Jirak turnover (bad pass),1,776.0,turnover,player,bad_pass
+6652323,1st Half,108,10:32,Eastern Ill.,Iowa,Eastern Ill.,Jaden Miller,"Jaden Miller, turnover badpass",14-22,player_event,117,Jaden Miller turnover (bad pass),1,632.0,turnover,player,bad_pass
+6652323,1st Half,124,09:12,Eastern Ill.,Iowa,Iowa,Joey Matteoni,"Joey Matteoni, turnover badpass",14-24,player_event,133,Joey Matteoni turnover (bad pass),1,552.0,turnover,player,bad_pass
+6652323,1st Half,132,08:01,Eastern Ill.,Iowa,Iowa,Tate Sage,"Tate Sage, turnover out of bounds",16-24,player_event,143,Tate Sage turnover (out of bounds),1,481.0,turnover,player,other
+6652323,1st Half,137,07:56,Eastern Ill.,Iowa,Eastern Ill.,Jaden Miller,"Jaden Miller, turnover badpass",16-24,player_event,148,Jaden Miller turnover (bad pass),1,476.0,turnover,player,bad_pass
+6652323,1st Half,142,06:57,Eastern Ill.,Iowa,Eastern Ill.,JT Elder,"JT Elder, turnover badpass",16-27,player_event,152,JT Elder turnover (bad pass),1,417.0,turnover,player,bad_pass
+6652323,1st Half,144,06:48,Eastern Ill.,Iowa,Iowa,Joey Matteoni,"Joey Matteoni, turnover offensive",16-27,player_event,154,Joey Matteoni turnover (offensive foul),1,408.0,turnover,player,offensive
+6652323,1st Half,149,06:25,Eastern Ill.,Iowa,Eastern Ill.,Jayden Wright,"Jayden Wright, turnover lostball",16-27,player_event,159,Jayden Wright turnover (lost ball),1,385.0,turnover,player,lost_ball
+6652323,1st Half,170,04:00,Eastern Ill.,Iowa,Iowa,Tate Sage,"Tate Sage, turnover badpass",16-34,player_event,183,Tate Sage turnover (bad pass),1,240.0,turnover,player,bad_pass
+6652323,1st Half,185,03:50,Eastern Ill.,Iowa,Eastern Ill.,Andrew Austin,"Andrew Austin, turnover lostball",16-34,player_event,199,Andrew Austin turnover (lost ball),1,230.0,turnover,player,lost_ball
+6652323,1st Half,187,03:29,Eastern Ill.,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, turnover traveling",16-34,player_event,201,Trevin Jirak turnover (traveling),1,209.0,turnover,player,travel
+6652323,1st Half,188,03:10,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, turnover badpass",16-34,player_event,202,Tanner Vogel turnover (bad pass),1,190.0,turnover,player,bad_pass
+6652323,1st Half,209,00:01,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, turnover lostball",20-41,player_event,225,Ty'Reek Coleman turnover (lost ball),1,1.0,turnover,player,lost_ball
+6652323,2nd Half,33,18:00,Eastern Ill.,Iowa,Iowa,Tate Sage,"Tate Sage, turnover badpass",20-42,player_event,34,Tate Sage turnover (bad pass),2,1080.0,turnover,player,bad_pass
+6652323,2nd Half,34,17:43,Eastern Ill.,Iowa,Eastern Ill.,Gavin Welch,"Gavin Welch, turnover lostball",20-42,player_event,35,Gavin Welch turnover (lost ball),2,1063.0,turnover,player,lost_ball
+6652323,2nd Half,44,17:01,Eastern Ill.,Iowa,Iowa,Kael Combs,"Kael Combs, turnover badpass",20-43,player_event,44,Kael Combs turnover (bad pass),2,1021.0,turnover,player,bad_pass
+6652323,2nd Half,86,14:21,Eastern Ill.,Iowa,Iowa,Isaia Howard,"Isaia Howard, turnover lostball",27-51,player_event,84,Isaia Howard turnover (lost ball),2,861.0,turnover,player,lost_ball
+6652323,2nd Half,111,12:16,Eastern Ill.,Iowa,Eastern Ill.,Shia Francis,"Shia Francis, turnover lostball",30-56,player_event,108,Shia Francis turnover (lost ball),2,736.0,turnover,player,lost_ball
+6652323,2nd Half,123,11:35,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, turnover badpass",30-59,player_event,119,Ty'Reek Coleman turnover (bad pass),2,695.0,turnover,player,bad_pass
+6652323,2nd Half,202,05:19,Eastern Ill.,Iowa,Eastern Ill.,Jaden Miller,"Jaden Miller, turnover badpass",39-78,player_event,201,Jaden Miller turnover (bad pass),2,319.0,turnover,player,bad_pass
+6652323,2nd Half,204,05:14,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, turnover out of bounds",39-78,player_event,203,Ty'Reek Coleman turnover (out of bounds),2,314.0,turnover,player,other
+6652323,2nd Half,211,04:27,Eastern Ill.,Iowa,Eastern Ill.,JT Elder,"JT Elder, turnover badpass",40-81,player_event,209,JT Elder turnover (bad pass),2,267.0,turnover,player,bad_pass
+6652323,2nd Half,244,02:06,Eastern Ill.,Iowa,Iowa,Ethan Harris,"Ethan Harris, turnover lostball",44-84,player_event,244,Ethan Harris turnover (lost ball),2,126.0,turnover,player,lost_ball
+6652323,2nd Half,248,01:36,Eastern Ill.,Iowa,Iowa,Ethan Harris,"Ethan Harris, turnover badpass",44-84,player_event,249,Ethan Harris turnover (bad pass),2,96.0,turnover,player,bad_pass
+6652323,2nd Half,250,01:31,Eastern Ill.,Iowa,Eastern Ill.,Demar Burton,"Demar Burton, turnover badpass",44-84,player_event,251,Demar Burton turnover (bad pass),2,91.0,turnover,player,bad_pass
+6652323,2nd Half,268,00:52,Eastern Ill.,Iowa,Eastern Ill.,Jayden Wright,"Jayden Wright, turnover badpass",47-88,player_event,268,Jayden Wright turnover (bad pass),2,52.0,turnover,player,bad_pass

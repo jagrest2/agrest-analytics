@@ -1,0 +1,35 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6658734\6658734_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points  est_possessions  off_eff  def_eff
+Bellarmine      47             69.2     67.9    133.1
+Vanderbilt      93             69.9    133.1     67.9
+
+TEAM MINUTES VALIDATION
+      team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Bellarmine        12000.0       12             12000            0.0          200.0       PASS
+Vanderbilt        12000.0       14             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 1st Half 00:11:70 (17-44)
+Sustained analytically final: 1st Half 00:11:70 (17-44)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 1st Half 00:11:70 (17-44) — Tyler Tanner, freethrow 2of2   made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points est_possessions  off_eff  def_eff
+Bellarmine      17          29.375     57.9    136.8
+Vanderbilt      44          32.175    136.8     57.9
+Game ID: 6658734
+Total records: 542
+Periods found: 2

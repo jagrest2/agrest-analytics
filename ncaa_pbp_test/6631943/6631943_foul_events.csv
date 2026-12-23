@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6631943,1st Half,8,19:22:00,Monmouth,St. John's (NY),Monmouth,Lureon Walker,"Lureon Walker, foul personal shooting;1freethrow;",2-2,player_event,1,1162.0,foul_committed,shooting
+6631943,1st Half,10,19:22:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, foulon",2-2,player_event,1,1162.0,foul_drawn,
+6631943,1st Half,18,18:46:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, foulon",2-7,player_event,1,1126.0,foul_drawn,
+6631943,1st Half,19,18:46:00,Monmouth,St. John's (NY),Monmouth,Stephen Osei,"Stephen Osei, foul offensive",2-7,player_event,1,1126.0,foul_committed,offensive
+6631943,1st Half,40,16:45:00,Monmouth,St. John's (NY),St. John's (NY),Ian Jackson,"Ian Jackson, foul personal",4-11,player_event,1,1005.0,foul_committed,personal
+6631943,1st Half,41,16:45:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, foulon",4-11,player_event,1,1005.0,foul_drawn,
+6631943,1st Half,74,15:41:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, foulon",4-16,player_event,1,941.0,foul_drawn,
+6631943,1st Half,75,15:41:00,Monmouth,St. John's (NY),Monmouth,Ashton Walker,"Ashton Walker, foul personal shooting;2freethrow;",4-16,player_event,1,941.0,foul_committed,shooting
+6631943,1st Half,98,13:38:00,Monmouth,St. John's (NY),Monmouth,Ashton Walker,"Ashton Walker, foul personal shooting;2freethrow;",6-18,player_event,1,818.0,foul_committed,shooting
+6631943,1st Half,99,13:38:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, foulon",6-18,player_event,1,818.0,foul_drawn,
+6631943,1st Half,115,12:49:00,Monmouth,St. John's (NY),St. John's (NY),Babacar Sane,"Babacar Sane, foulon",6-19,player_event,1,769.0,foul_drawn,
+6631943,1st Half,117,12:49:00,Monmouth,St. John's (NY),Monmouth,Stefan Marjanovic,"Stefan Marjanovic, foul personal shooting;2freethrow;",6-19,player_event,1,769.0,foul_committed,shooting
+6631943,1st Half,121,12:44:00,Monmouth,St. John's (NY),St. John's (NY),Babacar Sane,"Babacar Sane, foulon",6-20,player_event,1,764.0,foul_drawn,
+6631943,1st Half,123,12:44:00,Monmouth,St. John's (NY),Monmouth,Jack Collins,"Jack Collins, foul personal",6-20,player_event,1,764.0,foul_committed,personal
+6631943,1st Half,134,11:33:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, foul personal shooting;1freethrow;",8-24,player_event,1,693.0,foul_committed,shooting
+6631943,1st Half,143,11:33:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, foulon",8-24,player_event,1,693.0,foul_drawn,
+6631943,1st Half,144,11:19:00,Monmouth,St. John's (NY),Monmouth,Lureon Walker,"Lureon Walker, foul personal shooting;2freethrow;",9-24,player_event,1,679.0,foul_committed,shooting
+6631943,1st Half,145,11:19:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, foulon",9-24,player_event,1,679.0,foul_drawn,
+6631943,1st Half,182,08:20:00,Monmouth,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, foulon",16-31,player_event,1,500.0,foul_drawn,
+6631943,1st Half,183,08:20:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, foul personal shooting;2freethrow;",16-31,player_event,1,500.0,foul_committed,shooting
+6631943,1st Half,184,08:17:00,Monmouth,St. John's (NY),St. John's (NY),Ian Jackson,"Ian Jackson, foul personal",16-33,player_event,1,497.0,foul_committed,personal
+6631943,1st Half,185,08:17:00,Monmouth,St. John's (NY),Monmouth,O'Marion Harvey,"O'Marion Harvey, foulon",16-33,player_event,1,497.0,foul_drawn,
+6631943,1st Half,190,07:47:00,Monmouth,St. John's (NY),Monmouth,O'Marion Harvey,"O'Marion Harvey, foul personal shooting;2freethrow;",19-33,player_event,1,467.0,foul_committed,shooting
+6631943,1st Half,191,07:47:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, foulon",19-33,player_event,1,467.0,foul_drawn,
+6631943,1st Half,209,06:43:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, foulon",22-35,player_event,1,403.0,foul_drawn,
+6631943,1st Half,212,06:43:00,Monmouth,St. John's (NY),St. John's (NY),Lefteris Liotopoulos,"Lefteris Liotopoulos, foul personal",22-35,player_event,1,403.0,foul_committed,personal
+6631943,1st Half,231,04:40:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, foul personal shooting;2freethrow;",26-37,player_event,1,280.0,foul_committed,shooting
+6631943,1st Half,232,04:40:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, foulon",26-37,player_event,1,280.0,foul_drawn,
+6631943,1st Half,253,03:41:00,Monmouth,St. John's (NY),Monmouth,Ashton Walker,"Ashton Walker, foul personal 2freethrow;",26-41,player_event,1,221.0,foul_committed,personal
+6631943,1st Half,254,03:41:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, foulon",26-41,player_event,1,221.0,foul_drawn,
+6631943,1st Half,265,02:24:00,Monmouth,St. John's (NY),Monmouth,Stephen Osei,"Stephen Osei, foulon",26-43,player_event,1,144.0,foul_drawn,
+6631943,1st Half,266,02:24:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, foul personal shooting;2freethrow;",26-43,player_event,1,144.0,foul_committed,shooting
+6631943,1st Half,281,00:33:30,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, foul personal shooting;2freethrow;",28-45,player_event,1,33.3,foul_committed,shooting
+6631943,1st Half,282,00:33:30,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, foulon",28-45,player_event,1,33.3,foul_drawn,
+6631943,2nd Half,14,19:48:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, foul personal shooting;2freethrow;",29-45,player_event,2,1188.0,foul_committed,shooting
+6631943,2nd Half,15,19:48:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, foulon",29-45,player_event,2,1188.0,foul_drawn,
+6631943,2nd Half,39,16:36:00,Monmouth,St. John's (NY),Monmouth,Lureon Walker,"Lureon Walker, foul personal",37-52,player_event,2,996.0,foul_committed,personal
+6631943,2nd Half,40,16:36:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, foulon",37-52,player_event,2,996.0,foul_drawn,
+6631943,2nd Half,43,16:23:00,Monmouth,St. John's (NY),Monmouth,Ashton Walker,"Ashton Walker, foulon",37-55,player_event,2,983.0,foul_drawn,
+6631943,2nd Half,44,16:23:00,Monmouth,St. John's (NY),St. John's (NY),Zsombor Maronka,"Zsombor Maronka, foul personal",37-55,player_event,2,983.0,foul_committed,personal
+6631943,2nd Half,50,15:56:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, foul offensive",37-55,player_event,2,956.0,foul_committed,offensive
+6631943,2nd Half,52,15:56:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, foulon",37-55,player_event,2,956.0,foul_drawn,
+6631943,2nd Half,55,15:23:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, foul personal",37-55,player_event,2,923.0,foul_committed,personal
+6631943,2nd Half,56,15:23:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, foulon",37-55,player_event,2,923.0,foul_drawn,
+6631943,2nd Half,80,13:10:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, foulon",40-57,player_event,2,790.0,foul_drawn,
+6631943,2nd Half,81,13:10:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, foul personal shooting;1freethrow;",40-57,player_event,2,790.0,foul_committed,shooting
+6631943,2nd Half,82,13:04:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, foulon",42-58,player_event,2,784.0,foul_drawn,
+6631943,2nd Half,84,13:04:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, foul personal shooting;1freethrow;",42-58,player_event,2,784.0,foul_committed,shooting
+6631943,2nd Half,111,09:33:00,Monmouth,St. John's (NY),Monmouth,Jinup Dobuol,"Jinup Dobuol, foul personal shooting;2freethrow;",45-58,player_event,2,573.0,foul_committed,shooting
+6631943,2nd Half,112,09:33:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, foulon",45-58,player_event,2,573.0,foul_drawn,
+6631943,2nd Half,118,09:05:00,Monmouth,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, foulon",47-59,player_event,2,545.0,foul_drawn,
+6631943,2nd Half,119,09:05:00,Monmouth,St. John's (NY),Monmouth,Jack Collins,"Jack Collins, foul personal",47-59,player_event,2,545.0,foul_committed,personal
+6631943,2nd Half,127,08:32:00,Monmouth,St. John's (NY),Monmouth,Stefanos Spartalis,"Stefanos Spartalis, foul personal oneandone;",47-59,player_event,2,512.0,foul_committed,personal
+6631943,2nd Half,129,08:32:00,Monmouth,St. John's (NY),St. John's (NY),Keyshawn Hall,"Keyshawn Hall, foulon",47-59,player_event,2,512.0,foul_drawn,
+6631943,2nd Half,135,08:07:00,Monmouth,St. John's (NY),St. John's (NY),Tounde Yessoufou,"Tounde Yessoufou, foul personal",47-61,player_event,2,487.0,foul_committed,personal
+6631943,2nd Half,136,08:07:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, foulon",47-61,player_event,2,487.0,foul_drawn,
+6631943,2nd Half,140,07:52:00,Monmouth,St. John's (NY),St. John's (NY),Ian Jackson,"Ian Jackson, foul personal shooting;2freethrow;",47-61,player_event,2,472.0,foul_committed,shooting
+6631943,2nd Half,141,07:52:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, foulon",47-61,player_event,2,472.0,foul_drawn,
+6631943,2nd Half,168,05:19:00,Monmouth,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, foul personal",50-67,player_event,2,319.0,foul_committed,personal
+6631943,2nd Half,170,05:19:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, foulon",50-67,player_event,2,319.0,foul_drawn,
+6631943,2nd Half,176,05:08:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, foulon",50-67,player_event,2,308.0,foul_drawn,
+6631943,2nd Half,177,05:08:00,Monmouth,St. John's (NY),St. John's (NY),Ian Jackson,"Ian Jackson, foul personal shooting;2freethrow;",50-67,player_event,2,308.0,foul_committed,shooting
+6631943,2nd Half,182,04:30:00,Monmouth,St. John's (NY),St. John's (NY),Reed Bailey,"Reed Bailey, foul personal shooting;2freethrow;",51-67,player_event,2,270.0,foul_committed,shooting
+6631943,2nd Half,183,04:30:00,Monmouth,St. John's (NY),Monmouth,Jakai Sanders,"Jakai Sanders, foulon",51-67,player_event,2,270.0,foul_drawn,
+6631943,2nd Half,201,03:28:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, foulon",52-69,player_event,2,208.0,foul_drawn,
+6631943,2nd Half,203,03:28:00,Monmouth,St. John's (NY),St. John's (NY),Ian Jackson,"Ian Jackson, foul personal oneandone;",52-69,player_event,2,208.0,foul_committed,personal
+6631943,2nd Half,222,01:37:00,Monmouth,St. John's (NY),St. John's (NY),Zsombor Maronka,"Zsombor Maronka, foul offensive",56-74,player_event,2,97.0,foul_committed,offensive
+6631943,2nd Half,224,01:37:00,Monmouth,St. John's (NY),Monmouth,Jack Collins,"Jack Collins, foulon",56-74,player_event,2,97.0,foul_drawn,
+6631943,2nd Half,230,01:22:00,Monmouth,St. John's (NY),St. John's (NY),Zsombor Maronka,"Zsombor Maronka, foulon",56-74,player_event,2,82.0,foul_drawn,
+6631943,2nd Half,231,01:22:00,Monmouth,St. John's (NY),Monmouth,Madison Durr,"Madison Durr, foul personal oneandone;",56-74,player_event,2,82.0,foul_committed,personal

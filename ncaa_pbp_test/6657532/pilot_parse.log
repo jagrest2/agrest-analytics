@@ -1,0 +1,27 @@
+Could not load game 6657532: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=158.0.8127.37); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	(No symbol) [0x7ff6eacd0f05]
+	(No symbol) [0x7ff6eabd1db0]
+	(No symbol) [0x7ff6eaa53433]
+	(No symbol) [0x7ff6eaa47d7f]
+	(No symbol) [0x7ff6eaa59a4d]
+	(No symbol) [0x7ff6eaa81546]
+	(No symbol) [0x7ff6eaa8583f]
+	(No symbol) [0x7ff6eaa6bea1]
+	(No symbol) [0x7ff6eaa6d1d3]
+	(No symbol) [0x7ff6eb170f4f]
+	(No symbol) [0x7ff6eb197678]
+	(No symbol) [0x7ff6eb18af68]
+	(No symbol) [0x7ff6eadee62e]
+	(No symbol) [0x7ff6eabe16f3]
+	(No symbol) [0x7ff6eabdc304]
+	(No symbol) [0x7ff6eabdc494]
+	(No symbol) [0x7ff6eabc509c]
+	(No symbol) [0x7ffe4bd4dda7]
+	(No symbol) [0x7ffe4cb59c5c]
+
+You can pass manually saved NCAA HTML with --input.
+Downloading NCAA game 6657532 from https://stats.ncaa.org/contests/6657532/play_by_play

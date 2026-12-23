@@ -1,0 +1,33 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6624357,1st Half,16,18:05:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, freethrow 1of2 2ndchance;  made",3-0,player_event,1,1085.0,free_throw,1,2,made,False,True,False
+6624357,1st Half,18,18:05:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, freethrow 2of2 2ndchance;  missed",3-0,player_event,1,1085.0,free_throw,2,2,missed,False,True,False
+6624357,1st Half,22,18:04:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, freethrow 2of2 2ndchance;  made",5-0,player_event,1,1084.0,free_throw,2,2,made,False,True,False
+6624357,1st Half,23,18:04:00,Merrimack,App State,App State,Ted Neal,"Ted Neal, freethrow 1of2 2ndchance;  made",4-0,player_event,1,1084.0,free_throw,1,2,made,False,True,False
+6624357,1st Half,34,16:52:00,Merrimack,App State,Merrimack,Denver Anglin,"Denver Anglin, freethrow 2of2   missed",8-1,player_event,1,1012.0,free_throw,2,2,missed,False,False,False
+6624357,1st Half,35,16:52:00,Merrimack,App State,Merrimack,Denver Anglin,"Denver Anglin, freethrow 1of2   made",8-1,player_event,1,1012.0,free_throw,1,2,made,False,False,False
+6624357,1st Half,109,09:38:00,Merrimack,App State,Merrimack,John Skoric,"John Skoric, freethrow 2of2   missed",23-7,player_event,1,578.0,free_throw,2,2,missed,False,False,False
+6624357,1st Half,116,09:38:00,Merrimack,App State,Merrimack,John Skoric,"John Skoric, freethrow 1of2   missed",23-7,player_event,1,578.0,free_throw,1,2,missed,False,False,False
+6624357,1st Half,150,07:00:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, freethrow 1of2   made",29-12,player_event,1,420.0,free_throw,1,2,made,False,False,False
+6624357,1st Half,152,07:00:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, freethrow 2of2   made",30-12,player_event,1,420.0,free_throw,2,2,made,False,False,False
+6624357,1st Half,177,05:27:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., freethrow 1of2 fastbreak;fromturnover;  made",32-15,player_event,1,327.0,free_throw,1,2,made,True,False,True
+6624357,1st Half,181,05:27:00,Merrimack,App State,Merrimack,Alexander Lesburt Jr.,"Alexander Lesburt Jr., freethrow 2of2 fastbreak;fromturnover;  made",32-16,player_event,1,327.0,free_throw,2,2,made,True,False,True
+6624357,1st Half,185,04:35:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, freethrow 1of2 2ndchance;  made",33-19,player_event,1,275.0,free_throw,1,2,made,False,True,False
+6624357,1st Half,189,04:35:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, freethrow 2of2 2ndchance;  missed",33-19,player_event,1,275.0,free_throw,2,2,missed,False,True,False
+6624357,1st Half,217,02:16:00,Merrimack,App State,App State,Ben Kopetzki,"Ben Kopetzki, freethrow 1of1   made",38-19,player_event,1,136.0,free_throw,1,1,made,False,False,False
+6624357,1st Half,225,01:55:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, freethrow 2of2   made",38-21,player_event,1,115.0,free_throw,2,2,made,False,False,False
+6624357,1st Half,226,01:55:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, freethrow 1of2   made",38-20,player_event,1,115.0,free_throw,1,2,made,False,False,False
+6624357,1st Half,235,00:51:40,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, freethrow 2of2 2ndchance;fromturnover;  made",43-21,player_event,1,51.4,free_throw,2,2,made,False,True,True
+6624357,1st Half,236,00:51:40,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, freethrow 1of2 2ndchance;fromturnover;  made",42-21,player_event,1,51.4,free_throw,1,2,made,False,True,True
+6624357,2nd Half,41,15:51:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, freethrow 2of2 fastbreak;fromturnover;  made",51-30,player_event,2,951.0,free_throw,2,2,made,True,False,True
+6624357,2nd Half,42,15:51:00,Merrimack,App State,App State,Eren Banks,"Eren Banks, freethrow 1of2 fastbreak;fromturnover;  made",50-30,player_event,2,951.0,free_throw,1,2,made,True,False,True
+6624357,2nd Half,56,14:41:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, freethrow 1of2   made",52-32,player_event,2,881.0,free_throw,1,2,made,False,False,False
+6624357,2nd Half,57,14:41:00,Merrimack,App State,App State,Rrezon Elezaj,"Rrezon Elezaj, freethrow 2of2   missed",52-32,player_event,2,881.0,free_throw,2,2,missed,False,False,False
+6624357,2nd Half,81,12:39:00,Merrimack,App State,App State,Hermann Koffi,"Hermann Koffi, freethrow 1of3   missed",55-32,player_event,2,759.0,free_throw,1,3,missed,False,False,False
+6624357,2nd Half,83,12:39:00,Merrimack,App State,App State,Hermann Koffi,"Hermann Koffi, freethrow 2of3   missed",55-32,player_event,2,759.0,free_throw,2,3,missed,False,False,False
+6624357,2nd Half,87,12:39:00,Merrimack,App State,App State,Hermann Koffi,"Hermann Koffi, freethrow 3of3   missed",55-32,player_event,2,759.0,free_throw,3,3,missed,False,False,False
+6624357,2nd Half,115,10:35:00,Merrimack,App State,Merrimack,Ayden Johnson,"Ayden Johnson, freethrow 1of2 fastbreak;fromturnover;  missed",55-34,player_event,2,635.0,free_throw,1,2,missed,True,False,True
+6624357,2nd Half,116,10:35:00,Merrimack,App State,Merrimack,Ayden Johnson,"Ayden Johnson, freethrow 2of2 fastbreak;fromturnover;  missed",55-34,player_event,2,635.0,free_throw,2,2,missed,True,False,True
+6624357,2nd Half,155,07:00:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, freethrow 2of2 fastbreak;fromturnover;  made",59-39,player_event,2,420.0,free_throw,2,2,made,True,False,True
+6624357,2nd Half,157,07:00:00,Merrimack,App State,App State,Chad Moodie,"Chad Moodie, freethrow 1of2 fastbreak;fromturnover;  missed",58-39,player_event,2,420.0,free_throw,1,2,missed,True,False,True
+6624357,2nd Half,188,03:15:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, freethrow 1of2 2ndchance;fromturnover;  made",59-44,player_event,2,195.0,free_throw,1,2,made,False,True,True
+6624357,2nd Half,190,03:15:00,Merrimack,App State,Merrimack,Eli Wilborn,"Eli Wilborn, freethrow 2of2 2ndchance;fromturnover;  missed",59-44,player_event,2,195.0,free_throw,2,2,missed,False,True,True

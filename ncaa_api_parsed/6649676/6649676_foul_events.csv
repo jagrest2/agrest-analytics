@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649676,1st Half,9,18:32,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, foul shooting",4-2,player_event,9,Gasper Kocevar shooting foul (Jordan Brathwaite draws the foul),1,1112.0,foul_committed,shooting
+6649676,1st Half,10,18:32,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, foulon",4-2,player_event,9,Gasper Kocevar shooting foul (Jordan Brathwaite draws the foul),1,1112.0,foul_drawn,
+6649676,1st Half,26,16:10,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, foul shooting",9-6,player_event,28,Jack Sullivan shooting foul (Alex Cotton draws the foul),1,970.0,foul_committed,shooting
+6649676,1st Half,27,16:10,Howard,Yale,Howard,Alex Cotton,"Alex Cotton, foulon",9-6,player_event,28,Jack Sullivan shooting foul (Alex Cotton draws the foul),1,970.0,foul_drawn,
+6649676,1st Half,65,13:01,Howard,Yale,Howard,Isaiah Brown,"Isaiah Brown, foul personal",10-11,player_event,71,Isaiah Brown personal foul (Trevor Mullin draws the foul),1,781.0,foul_committed,personal
+6649676,1st Half,66,13:01,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, foulon",10-11,player_event,71,Isaiah Brown personal foul (Trevor Mullin draws the foul),1,781.0,foul_drawn,
+6649676,1st Half,68,12:40,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, foul personal",10-13,player_event,73,Courtney Wallace personal foul (Josiah Lawson draws the foul),1,760.0,foul_committed,personal
+6649676,1st Half,69,12:40,Howard,Yale,Howard,Josiah Lawson,"Josiah Lawson, foulon",10-13,player_event,73,Courtney Wallace personal foul (Josiah Lawson draws the foul),1,760.0,foul_drawn,
+6649676,1st Half,112,08:52,Howard,Yale,Yale,Connor May,"Connor May, foul personal",15-23,player_event,123,Connor May personal foul (James Brown draws the foul),1,532.0,foul_committed,personal
+6649676,1st Half,113,08:52,Howard,Yale,Howard,James Brown,"James Brown, foulon",15-23,player_event,123,Connor May personal foul (James Brown draws the foul),1,532.0,foul_drawn,
+6649676,1st Half,127,07:48,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, foul personal",17-25,player_event,139,Jordan Brathwaite personal foul (Josiah Lawson draws the foul),1,468.0,foul_committed,personal
+6649676,1st Half,128,07:48,Howard,Yale,Howard,Josiah Lawson,"Josiah Lawson, foulon",17-25,player_event,139,Jordan Brathwaite personal foul (Josiah Lawson draws the foul),1,468.0,foul_drawn,
+6649676,1st Half,136,07:11,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, foul personal",17-25,player_event,148,Cam Gillus personal foul (Jordan Brathwaite draws the foul),1,431.0,foul_committed,personal
+6649676,1st Half,137,07:11,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, foulon",17-25,player_event,148,Cam Gillus personal foul (Jordan Brathwaite draws the foul),1,431.0,foul_drawn,
+6649676,1st Half,155,05:36,Howard,Yale,Howard,Alex Cotton,"Alex Cotton, foul shooting",20-27,player_event,172,Alex Cotton shooting foul (Riley Fox draws the foul),1,336.0,foul_committed,shooting
+6649676,1st Half,156,05:36,Howard,Yale,Yale,Riley Fox,"Riley Fox, foulon",20-27,player_event,172,Alex Cotton shooting foul (Riley Fox draws the foul),1,336.0,foul_drawn,
+6649676,1st Half,163,05:08,Howard,Yale,Howard,James Brown,"James Brown, foul shooting",20-28,player_event,179,James Brown shooting foul (Riley Fox draws the foul),1,308.0,foul_committed,shooting
+6649676,1st Half,164,05:08,Howard,Yale,Yale,Riley Fox,"Riley Fox, foulon",20-28,player_event,179,James Brown shooting foul (Riley Fox draws the foul),1,308.0,foul_drawn,
+6649676,2nd Half,9,19:25,Howard,Yale,Yale,Riley Fox,"Riley Fox, foul shooting",28-40,player_event,9,Riley Fox shooting foul (Cedric Taylor III draws the foul),2,1165.0,foul_committed,shooting
+6649676,2nd Half,10,19:25,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, foulon",28-40,player_event,9,Riley Fox shooting foul (Cedric Taylor III draws the foul),2,1165.0,foul_drawn,
+6649676,2nd Half,11,19:06,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, foul shooting",30-40,player_event,10,Gasper Kocevar shooting foul (Riley Fox draws the foul),2,1146.0,foul_committed,shooting
+6649676,2nd Half,12,19:06,Howard,Yale,Yale,Riley Fox,"Riley Fox, foulon",30-40,player_event,10,Gasper Kocevar shooting foul (Riley Fox draws the foul),2,1146.0,foul_drawn,
+6649676,2nd Half,22,17:23,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, foul personal",32-42,player_event,23,Cedric Taylor III personal foul (Riley Fox draws the foul),2,1043.0,foul_committed,personal
+6649676,2nd Half,23,17:23,Howard,Yale,Yale,Riley Fox,"Riley Fox, foulon",32-42,player_event,23,Cedric Taylor III personal foul (Riley Fox draws the foul),2,1043.0,foul_drawn,
+6649676,2nd Half,41,15:31,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, foul shooting",35-44,player_event,43,Jack Sullivan shooting foul (Gasper Kocevar draws the foul),2,931.0,foul_committed,shooting
+6649676,2nd Half,42,15:31,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, foulon",35-44,player_event,43,Jack Sullivan shooting foul (Gasper Kocevar draws the foul),2,931.0,foul_drawn,
+6649676,2nd Half,54,14:17,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, foul shooting",39-47,player_event,57,Jack Sullivan shooting foul (Calvin Robins Jr. draws the foul),2,857.0,foul_committed,shooting
+6649676,2nd Half,55,14:17,Howard,Yale,Howard,Calvin Robins Jr.,"Calvin Robins Jr., foulon",39-47,player_event,57,Jack Sullivan shooting foul (Calvin Robins Jr. draws the foul),2,857.0,foul_drawn,
+6649676,2nd Half,70,13:56,Howard,Yale,Yale,Connor May,"Connor May, foul personal",39-47,player_event,72,Connor May personal foul (Calvin Robins Jr. draws the foul),2,836.0,foul_committed,personal
+6649676,2nd Half,71,13:56,Howard,Yale,Howard,Calvin Robins Jr.,"Calvin Robins Jr., foulon",39-47,player_event,72,Connor May personal foul (Calvin Robins Jr. draws the foul),2,836.0,foul_drawn,
+6649676,2nd Half,75,13:37,Howard,Yale,Howard,Josiah Lawson,"Josiah Lawson, foul personal",39-47,player_event,76,Josiah Lawson personal foul (Connor May draws the foul),2,817.0,foul_committed,personal
+6649676,2nd Half,76,13:37,Howard,Yale,Yale,Connor May,"Connor May, foulon",39-47,player_event,76,Josiah Lawson personal foul (Connor May draws the foul),2,817.0,foul_drawn,
+6649676,2nd Half,81,13:16,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, foul personal",39-47,player_event,83,Cedric Taylor III personal foul (Courtney Wallace draws the foul),2,796.0,foul_committed,personal
+6649676,2nd Half,82,13:16,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, foulon",39-47,player_event,83,Cedric Taylor III personal foul (Courtney Wallace draws the foul),2,796.0,foul_drawn,
+6649676,2nd Half,89,12:53,Howard,Yale,Howard,James Brown,"James Brown, foul shooting",39-49,player_event,91,James Brown shooting foul (Jordan Brathwaite draws the foul),2,773.0,foul_committed,shooting
+6649676,2nd Half,90,12:53,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, foulon",39-49,player_event,91,James Brown shooting foul (Jordan Brathwaite draws the foul),2,773.0,foul_drawn,
+6649676,2nd Half,130,09:35,Howard,Yale,Yale,Connor May,"Connor May, foul personal",41-55,player_event,139,Connor May personal foul (Cam Gillus draws the foul),2,575.0,foul_committed,personal
+6649676,2nd Half,131,09:35,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, foulon",41-55,player_event,139,Connor May personal foul (Cam Gillus draws the foul),2,575.0,foul_drawn,
+6649676,2nd Half,145,08:22,Howard,Yale,Howard,Alex Cotton,"Alex Cotton, foul shooting",41-55,player_event,157,Alex Cotton shooting foul (Jeannot Basima draws the foul),2,502.0,foul_committed,shooting
+6649676,2nd Half,146,08:22,Howard,Yale,Yale,Jeannot Basima,"Jeannot Basima, foulon",41-55,player_event,157,Alex Cotton shooting foul (Jeannot Basima draws the foul),2,502.0,foul_drawn,
+6649676,2nd Half,151,08:13,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, foul personal",41-56,player_event,162,Jack Sullivan personal foul (James Brown draws the foul),2,493.0,foul_committed,personal
+6649676,2nd Half,152,08:13,Howard,Yale,Howard,James Brown,"James Brown, foulon",41-56,player_event,162,Jack Sullivan personal foul (James Brown draws the foul),2,493.0,foul_drawn,
+6649676,2nd Half,159,07:23,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, foul personal",44-56,player_event,170,Cam Gillus personal foul (Trevor Mullin draws the foul),2,443.0,foul_committed,personal
+6649676,2nd Half,160,07:23,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, foulon",44-56,player_event,170,Cam Gillus personal foul (Trevor Mullin draws the foul),2,443.0,foul_drawn,
+6649676,2nd Half,172,06:14,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, foul shooting",48-60,player_event,183,Trevor Mullin shooting foul (James Brown draws the foul),2,374.0,foul_committed,shooting
+6649676,2nd Half,173,06:14,Howard,Yale,Howard,James Brown,"James Brown, foulon",48-60,player_event,183,Trevor Mullin shooting foul (James Brown draws the foul),2,374.0,foul_drawn,
+6649676,2nd Half,190,05:07,Howard,Yale,Yale,Jonas Oware,"Jonas Oware, foul shooting",50-62,player_event,201,Jonas Oware shooting foul (Josiah Lawson draws the foul),2,307.0,foul_committed,shooting
+6649676,2nd Half,191,05:07,Howard,Yale,Howard,Josiah Lawson,"Josiah Lawson, foulon",50-62,player_event,201,Jonas Oware shooting foul (Josiah Lawson draws the foul),2,307.0,foul_drawn,
+6649676,2nd Half,216,03:45,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, foul shooting",53-64,player_event,228,Daniel Ogunyemi shooting foul (James Brown draws the foul),2,225.0,foul_committed,shooting
+6649676,2nd Half,217,03:45,Howard,Yale,Howard,James Brown,"James Brown, foulon",53-64,player_event,228,Daniel Ogunyemi shooting foul (James Brown draws the foul),2,225.0,foul_drawn,
+6649676,2nd Half,222,03:33,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, foul shooting",54-64,player_event,233,Cam Gillus shooting foul (Trevor Mullin draws the foul),2,213.0,foul_committed,shooting
+6649676,2nd Half,223,03:33,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, foulon",54-64,player_event,233,Cam Gillus shooting foul (Trevor Mullin draws the foul),2,213.0,foul_drawn,
+6649676,2nd Half,224,03:18,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, foul shooting",54-66,player_event,234,Courtney Wallace shooting foul (Cam Gillus draws the foul),2,198.0,foul_committed,shooting
+6649676,2nd Half,225,03:18,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, foulon",54-66,player_event,234,Courtney Wallace shooting foul (Cam Gillus draws the foul),2,198.0,foul_drawn,
+6649676,2nd Half,245,02:43,Howard,Yale,Yale,Riley Fox,"Riley Fox, foul shooting",56-66,player_event,255,Riley Fox shooting foul (Drew Harris draws the foul),2,163.0,foul_committed,shooting
+6649676,2nd Half,246,02:43,Howard,Yale,Howard,Drew Harris,"Drew Harris, foulon",56-66,player_event,255,Riley Fox shooting foul (Drew Harris draws the foul),2,163.0,foul_drawn,
+6649676,2nd Half,273,01:44,Howard,Yale,Howard,Jeremiah Johnson,"Jeremiah Johnson, foul personal",58-66,player_event,285,Jeremiah Johnson personal foul (Trevor Mullin draws the foul),2,104.0,foul_committed,personal
+6649676,2nd Half,274,01:44,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, foulon",58-66,player_event,285,Jeremiah Johnson personal foul (Trevor Mullin draws the foul),2,104.0,foul_drawn,
+6649676,2nd Half,281,01:24,Howard,Yale,Howard,Josiah Lawson,"Josiah Lawson, foul personal",58-68,player_event,293,Josiah Lawson personal foul (Jordan Brathwaite draws the foul),2,84.0,foul_committed,personal
+6649676,2nd Half,282,01:24,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, foulon",58-68,player_event,293,Josiah Lawson personal foul (Jordan Brathwaite draws the foul),2,84.0,foul_drawn,
+6649676,2nd Half,299,00:32,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, foul personal",60-69,player_event,311,Cam Gillus personal foul (Jordan Brathwaite draws the foul),2,32.0,foul_committed,personal
+6649676,2nd Half,300,00:32,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, foulon",60-69,player_event,311,Cam Gillus personal foul (Jordan Brathwaite draws the foul),2,32.0,foul_drawn,
+6649676,2nd Half,313,00:15,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, foul personal",62-71,player_event,325,Cam Gillus personal foul (Trevor Mullin draws the foul),2,15.0,foul_committed,personal
+6649676,2nd Half,314,00:15,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, foulon",62-71,player_event,325,Cam Gillus personal foul (Trevor Mullin draws the foul),2,15.0,foul_drawn,

@@ -1,0 +1,77 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650551,1st Half,3,19:32,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",0-0,player_event,4,Team defensive rebound,1,1172.0,rebound,defensive,team,False
+6650551,1st Half,7,19:06,Air Force,Wright St.,Wright St.,CJ O'Hara,"CJ O'Hara, rebound defensive",0-3,player_event,9,CJ O'Hara defensive rebound,1,1146.0,rebound,defensive,player,False
+6650551,1st Half,9,18:59,Air Force,Wright St.,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",0-3,player_event,12,Lucas Hobin defensive rebound,1,1139.0,rebound,defensive,player,False
+6650551,1st Half,11,18:31,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",0-3,player_event,15,Andrea Holden defensive rebound,1,1111.0,rebound,defensive,player,False
+6650551,1st Half,14,17:50,Air Force,Wright St.,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",0-5,player_event,19,Caleb Walker defensive rebound,1,1070.0,rebound,defensive,player,False
+6650551,1st Half,19,17:04,Air Force,Wright St.,Wright St.,Dominic Pangonis,"Dominic Pangonis, rebound defensive",2-7,player_event,25,Dominic Pangonis defensive rebound,1,1024.0,rebound,defensive,player,False
+6650551,1st Half,21,16:55,Air Force,Wright St.,Air Force,Kam Sanders,"Kam Sanders, rebound defensive",2-7,player_event,28,Kam Sanders defensive rebound,1,1015.0,rebound,defensive,player,False
+6650551,1st Half,23,16:44,Air Force,Wright St.,Wright St.,Dominic Pangonis,"Dominic Pangonis, rebound defensive",2-7,player_event,31,Dominic Pangonis defensive rebound,1,1004.0,rebound,defensive,player,False
+6650551,1st Half,36,16:10,Air Force,Wright St.,Wright St.,Dominic Pangonis,"Dominic Pangonis, rebound defensive",2-9,player_event,44,Dominic Pangonis defensive rebound,1,970.0,rebound,defensive,player,False
+6650551,1st Half,50,15:12,Air Force,Wright St.,Air Force,Justin Hinds,"Justin Hinds, rebound defensive",2-13,player_event,58,Justin Hinds defensive rebound,1,912.0,rebound,defensive,player,False
+6650551,1st Half,65,13:51,Air Force,Wright St.,Air Force,Grant Best,"Grant Best, rebound defensive",6-16,player_event,73,Grant Best defensive rebound,1,831.0,rebound,defensive,player,False
+6650551,1st Half,67,13:44,Air Force,Wright St.,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",6-16,player_event,76,Caleb Walker defensive rebound,1,824.0,rebound,defensive,player,False
+6650551,1st Half,69,13:39,Air Force,Wright St.,Air Force,Eli Robinson,"Eli Robinson, rebound defensive",6-16,player_event,79,Eli Robinson defensive rebound,1,819.0,rebound,defensive,player,False
+6650551,1st Half,84,12:54,Air Force,Wright St.,Wright St.,Kellen Pickett,"Kellen Pickett, rebound defensive",6-18,player_event,94,Kellen Pickett defensive rebound,1,774.0,rebound,defensive,player,False
+6650551,1st Half,86,12:32,Air Force,Wright St.,Wright St.,Noah Lewis,"Noah Lewis, rebound defensive",6-18,player_event,97,Noah Lewis defensive rebound,1,752.0,rebound,defensive,player,False
+6650551,1st Half,92,11:45,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",8-22,player_event,104,Team defensive rebound,1,705.0,rebound,defensive,team,False
+6650551,1st Half,107,10:50,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",8-25,player_event,120,Andrea Holden defensive rebound,1,650.0,rebound,defensive,player,False
+6650551,1st Half,110,10:28,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",8-27,player_event,124,Andrea Holden defensive rebound,1,628.0,rebound,defensive,player,False
+6650551,1st Half,122,10:16,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",8-29,player_event,134,Team defensive rebound,1,616.0,rebound,defensive,team,False
+6650551,1st Half,129,09:30,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",11-31,player_event,141,Andrea Holden defensive rebound,1,570.0,rebound,defensive,player,False
+6650551,1st Half,153,07:00,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",19-37,player_event,165,Team defensive rebound,1,420.0,rebound,defensive,team,False
+6650551,1st Half,174,05:41,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",23-40,player_event,186,Andrea Holden defensive rebound,1,341.0,rebound,defensive,player,False
+6650551,1st Half,177,05:30,Air Force,Wright St.,Wright St.,Ilija Milijasevic,"Ilija Milijasevic, rebound defensive",23-42,player_event,190,Ilija Milijasevic defensive rebound,1,330.0,rebound,defensive,player,False
+6650551,1st Half,181,05:27,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",23-42,player_event,193,Team defensive rebound,1,327.0,rebound,defensive,team,False
+6650551,1st Half,197,04:39,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",26-43,player_event,208,Team defensive rebound,1,279.0,rebound,defensive,team,False
+6650551,1st Half,206,04:19,Air Force,Wright St.,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",26-44,player_event,218,Lucas Hobin defensive rebound,1,259.0,rebound,defensive,player,False
+6650551,1st Half,208,04:08,Air Force,Wright St.,Wright St.,Kellen Pickett,"Kellen Pickett, rebound defensive",26-44,player_event,221,Kellen Pickett defensive rebound,1,248.0,rebound,defensive,player,False
+6650551,1st Half,225,03:02,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",28-49,player_event,237,Team defensive rebound,1,182.0,rebound,defensive,team,False
+6650551,1st Half,227,03:00,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",28-49,player_event,239,Andrea Holden defensive rebound,1,180.0,rebound,defensive,player,False
+6650551,1st Half,236,02:45,Air Force,Wright St.,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",28-49,player_event,247,Caleb Walker defensive rebound,1,165.0,rebound,defensive,player,False
+6650551,1st Half,238,02:33,Air Force,Wright St.,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",28-49,player_event,250,Caleb Walker defensive rebound,1,153.0,rebound,defensive,player,False
+6650551,1st Half,240,02:18,Air Force,Wright St.,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",28-49,player_event,253,Caleb Walker defensive rebound,1,138.0,rebound,defensive,player,False
+6650551,1st Half,244,02:17,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",28-49,player_event,256,Team defensive rebound,1,137.0,rebound,defensive,team,False
+6650551,1st Half,253,01:50,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",29-51,player_event,264,Team defensive rebound,1,110.0,rebound,defensive,team,False
+6650551,1st Half,265,01:24,Air Force,Wright St.,Wright St.,CJ O'Hara,"CJ O'Hara, rebound defensive",31-53,player_event,275,CJ O'Hara defensive rebound,1,84.0,rebound,defensive,player,False
+6650551,1st Half,272,00:37,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",31-56,player_event,283,Team defensive rebound,1,37.0,rebound,defensive,team,False
+6650551,1st Half,274,00:07,Air Force,Wright St.,Wright St.,Noah Lewis,"Noah Lewis, rebound defensive",31-56,player_event,286,Noah Lewis defensive rebound,1,7.0,rebound,defensive,player,False
+6650551,1st Half,281,00:00,Air Force,Wright St.,Wright St.,Noah Lewis,"Noah Lewis, rebound defensive",31-60,player_event,293,Noah Lewis defensive rebound,1,0.0,rebound,defensive,player,False
+6650551,2nd Half,9,19:35,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",31-60,player_event,10,Andrea Holden defensive rebound,2,1175.0,rebound,defensive,player,False
+6650551,2nd Half,21,18:54,Air Force,Wright St.,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",33-65,player_event,21,Caleb Walker defensive rebound,2,1134.0,rebound,defensive,player,False
+6650551,2nd Half,25,18:30,Air Force,Wright St.,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",35-65,player_event,25,Lucas Hobin defensive rebound,2,1110.0,rebound,defensive,player,False
+6650551,2nd Half,38,17:28,Air Force,Wright St.,Wright St.,Noah Lewis,"Noah Lewis, rebound defensive",37-67,player_event,38,Noah Lewis defensive rebound,2,1048.0,rebound,defensive,player,False
+6650551,2nd Half,40,17:22,Air Force,Wright St.,Air Force,Kam Sanders,"Kam Sanders, rebound defensive",37-67,player_event,41,Kam Sanders defensive rebound,2,1042.0,rebound,defensive,player,False
+6650551,2nd Half,57,16:37,Air Force,Wright St.,Air Force,Brendan Martin,"Brendan Martin, rebound defensive",39-67,player_event,57,Brendan Martin defensive rebound,2,997.0,rebound,defensive,player,False
+6650551,2nd Half,80,15:19,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",44-71,player_event,78,Team defensive rebound,2,919.0,rebound,defensive,team,False
+6650551,2nd Half,84,15:18,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",44-71,player_event,82,Andrea Holden defensive rebound,2,918.0,rebound,defensive,player,False
+6650551,2nd Half,91,14:48,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",44-71,player_event,90,Team defensive rebound,2,888.0,rebound,defensive,team,False
+6650551,2nd Half,101,14:46,Air Force,Wright St.,Wright St.,Noah Lewis,"Noah Lewis, rebound defensive",44-71,player_event,99,Noah Lewis defensive rebound,2,886.0,rebound,defensive,player,False
+6650551,2nd Half,105,14:10,Air Force,Wright St.,Air Force,Kam Sanders,"Kam Sanders, rebound defensive",44-73,player_event,104,Kam Sanders defensive rebound,2,850.0,rebound,defensive,player,False
+6650551,2nd Half,107,14:08,Air Force,Wright St.,Air Force,Lucas Hobin,"Lucas Hobin, rebound defensive",44-73,player_event,107,Lucas Hobin defensive rebound,2,848.0,rebound,defensive,player,False
+6650551,2nd Half,109,14:06,Air Force,Wright St.,Air Force,Wesley Celichowski,"Wesley Celichowski, rebound defensive",44-73,player_event,110,Wesley Celichowski defensive rebound,2,846.0,rebound,defensive,player,False
+6650551,2nd Half,118,13:42,Air Force,Wright St.,Air Force,Kam Sanders,"Kam Sanders, rebound defensive",47-73,player_event,119,Kam Sanders defensive rebound,2,822.0,rebound,defensive,player,False
+6650551,2nd Half,134,12:20,Air Force,Wright St.,Wright St.,Isaiah Williams,"Isaiah Williams, rebound defensive",49-75,player_event,136,Isaiah Williams defensive rebound,2,740.0,rebound,defensive,player,False
+6650551,2nd Half,142,11:48,Air Force,Wright St.,Wright St.,Chadlyn Traylor,"Chadlyn Traylor, rebound defensive",49-77,player_event,145,Chadlyn Traylor defensive rebound,2,708.0,rebound,defensive,player,False
+6650551,2nd Half,149,11:36,Air Force,Wright St.,Wright St.,Kellen Pickett,"Kellen Pickett, rebound defensive",49-77,player_event,152,Kellen Pickett defensive rebound,2,696.0,rebound,defensive,player,False
+6650551,2nd Half,165,10:22,Air Force,Wright St.,Air Force,Justin Hinds,"Justin Hinds, rebound defensive",51-82,player_event,166,Justin Hinds defensive rebound,2,622.0,rebound,defensive,player,False
+6650551,2nd Half,175,09:39,Air Force,Wright St.,Air Force,Caleb Walker,"Caleb Walker, rebound defensive",53-82,player_event,176,Caleb Walker defensive rebound,2,579.0,rebound,defensive,player,False
+6650551,2nd Half,177,09:38,Air Force,Wright St.,Wright St.,Isaiah Williams,"Isaiah Williams, rebound defensive",53-82,player_event,179,Isaiah Williams defensive rebound,2,578.0,rebound,defensive,player,False
+6650551,2nd Half,190,08:50,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",56-82,player_event,193,Team defensive rebound,2,530.0,rebound,defensive,team,False
+6650551,2nd Half,194,08:41,Air Force,Wright St.,Wright St.,Dominic Pangonis,"Dominic Pangonis, rebound defensive",56-82,player_event,198,Dominic Pangonis defensive rebound,2,521.0,rebound,defensive,player,False
+6650551,2nd Half,198,08:41,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",56-82,player_event,201,Team defensive rebound,2,521.0,rebound,defensive,team,False
+6650551,2nd Half,205,08:05,Air Force,Wright St.,Wright St.,Team,"Team, rebound defensive",58-83,player_event,207,Team defensive rebound,2,485.0,rebound,defensive,team,False
+6650551,2nd Half,213,07:44,Air Force,Wright St.,Wright St.,Isaiah Williams,"Isaiah Williams, rebound defensive",58-84,player_event,216,Isaiah Williams defensive rebound,2,464.0,rebound,defensive,player,False
+6650551,2nd Half,219,07:28,Air Force,Wright St.,Air Force,Grant Best,"Grant Best, rebound defensive",58-84,player_event,223,Grant Best defensive rebound,2,448.0,rebound,defensive,player,False
+6650551,2nd Half,221,07:19,Air Force,Wright St.,Wright St.,Noah Lewis,"Noah Lewis, rebound defensive",58-84,player_event,226,Noah Lewis defensive rebound,2,439.0,rebound,defensive,player,False
+6650551,2nd Half,232,06:48,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",58-86,player_event,236,Team defensive rebound,2,408.0,rebound,defensive,team,False
+6650551,2nd Half,234,06:48,Air Force,Wright St.,Air Force,Eli Robinson,"Eli Robinson, rebound defensive",58-86,player_event,238,Eli Robinson defensive rebound,2,408.0,rebound,defensive,player,False
+6650551,2nd Half,238,06:46,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",58-86,player_event,243,Team defensive rebound,2,406.0,rebound,defensive,team,False
+6650551,2nd Half,244,06:30,Air Force,Wright St.,Wright St.,Kellen Pickett,"Kellen Pickett, rebound defensive",58-86,player_event,250,Kellen Pickett defensive rebound,2,390.0,rebound,defensive,player,False
+6650551,2nd Half,246,06:04,Air Force,Wright St.,Air Force,AJ Patterson,"AJ Patterson, rebound defensive",58-86,player_event,253,AJ Patterson defensive rebound,2,364.0,rebound,defensive,player,False
+6650551,2nd Half,252,05:48,Air Force,Wright St.,Air Force,Eli Robinson,"Eli Robinson, rebound defensive",59-86,player_event,258,Eli Robinson defensive rebound,2,348.0,rebound,defensive,player,False
+6650551,2nd Half,254,05:41,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",59-86,player_event,261,Andrea Holden defensive rebound,2,341.0,rebound,defensive,player,False
+6650551,2nd Half,264,04:37,Air Force,Wright St.,Air Force,Kam Sanders,"Kam Sanders, rebound defensive",61-89,player_event,270,Kam Sanders defensive rebound,2,277.0,rebound,defensive,player,False
+6650551,2nd Half,268,03:52,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",63-89,player_event,275,Andrea Holden defensive rebound,2,232.0,rebound,defensive,player,False
+6650551,2nd Half,290,01:44,Air Force,Wright St.,Air Force,Team,"Team, rebound defensive",71-98,player_event,297,Team defensive rebound,2,104.0,rebound,defensive,team,False
+6650551,2nd Half,298,01:33,Air Force,Wright St.,Wright St.,Andrea Holden,"Andrea Holden, rebound defensive",71-98,player_event,306,Andrea Holden defensive rebound,2,93.0,rebound,defensive,player,False

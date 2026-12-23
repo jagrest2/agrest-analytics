@@ -1,0 +1,67 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651001,1st Half,8,19:12,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, rebound defensive",0-3,player_event,9,Chris Arias defensive rebound,1,1152.0,rebound,defensive,player,False
+6651001,1st Half,10,18:58,Allen,Wofford,Wofford,Evan Ramsey,"Evan Ramsey, rebound defensive",0-3,player_event,12,Evan Ramsey defensive rebound,1,1138.0,rebound,defensive,player,False
+6651001,1st Half,28,17:27,Allen,Wofford,Wofford,Evan Ramsey,"Evan Ramsey, rebound defensive",3-9,player_event,29,Evan Ramsey defensive rebound,1,1047.0,rebound,defensive,player,False
+6651001,1st Half,30,17:10,Allen,Wofford,Wofford,Jacob Daniels,"Jacob Daniels, rebound defensive",3-9,player_event,32,Jacob Daniels defensive rebound,1,1030.0,rebound,defensive,player,False
+6651001,1st Half,34,16:36,Allen,Wofford,Wofford,Evan Ramsey,"Evan Ramsey, rebound defensive",3-11,player_event,37,Evan Ramsey defensive rebound,1,996.0,rebound,defensive,player,False
+6651001,1st Half,45,15:32,Allen,Wofford,Allen,Rob Dix,"Rob Dix, rebound defensive",5-11,player_event,48,Rob Dix defensive rebound,1,932.0,rebound,defensive,player,False
+6651001,1st Half,47,15:21,Allen,Wofford,Wofford,Jacob Daniels,"Jacob Daniels, rebound defensive",5-11,player_event,50,Jacob Daniels defensive rebound,1,921.0,rebound,defensive,player,False
+6651001,1st Half,56,14:58,Allen,Wofford,Wofford,Team,"Team, rebound defensive",5-11,player_event,59,Team defensive rebound,1,898.0,rebound,defensive,team,False
+6651001,1st Half,62,14:39,Allen,Wofford,Wofford,Luke Flynn,"Luke Flynn, rebound defensive",5-14,player_event,64,Luke Flynn defensive rebound,1,879.0,rebound,defensive,player,False
+6651001,1st Half,88,11:38,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",9-18,player_event,89,Jyi Dawkins defensive rebound,1,698.0,rebound,defensive,player,False
+6651001,1st Half,99,10:25,Allen,Wofford,Allen,Emon Glenn,"Emon Glenn, rebound defensive",9-21,player_event,100,Emon Glenn defensive rebound,1,625.0,rebound,defensive,player,False
+6651001,1st Half,102,09:47,Allen,Wofford,Wofford,Cam Lowe,"Cam Lowe, rebound defensive",11-21,player_event,104,Cam Lowe defensive rebound,1,587.0,rebound,defensive,player,False
+6651001,1st Half,114,09:09,Allen,Wofford,Allen,Team,"Team, rebound defensive",11-23,player_event,114,Team defensive rebound,1,549.0,rebound,defensive,team,False
+6651001,1st Half,123,08:46,Allen,Wofford,Wofford,Cam Lowe,"Cam Lowe, rebound defensive",12-26,player_event,122,Cam Lowe defensive rebound,1,526.0,rebound,defensive,player,False
+6651001,1st Half,133,07:51,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, rebound defensive",14-31,player_event,131,Chris Arias defensive rebound,1,471.0,rebound,defensive,player,False
+6651001,1st Half,140,06:39,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, rebound defensive",14-36,player_event,139,Julian McGowan defensive rebound,1,399.0,rebound,defensive,player,False
+6651001,1st Half,142,06:35,Allen,Wofford,Wofford,Evan Ramsey,"Evan Ramsey, rebound defensive",14-36,player_event,142,Evan Ramsey defensive rebound,1,395.0,rebound,defensive,player,False
+6651001,1st Half,168,04:33,Allen,Wofford,Wofford,Luke Flynn,"Luke Flynn, rebound defensive",19-44,player_event,167,Luke Flynn defensive rebound,1,273.0,rebound,defensive,player,False
+6651001,1st Half,173,04:22,Allen,Wofford,Allen,Collin Albert,"Collin Albert, rebound defensive",19-44,player_event,172,Collin Albert defensive rebound,1,262.0,rebound,defensive,player,False
+6651001,1st Half,176,03:39,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, rebound defensive",19-44,player_event,176,Julian McGowan defensive rebound,1,219.0,rebound,defensive,player,False
+6651001,1st Half,178,03:23,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, rebound defensive",19-44,player_event,179,Chris Arias defensive rebound,1,203.0,rebound,defensive,player,False
+6651001,1st Half,189,02:41,Allen,Wofford,Wofford,Cutter Sisk,"Cutter Sisk, rebound defensive",19-44,player_event,191,Cutter Sisk defensive rebound,1,161.0,rebound,defensive,player,False
+6651001,1st Half,191,02:39,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",19-44,player_event,194,Jyi Dawkins defensive rebound,1,159.0,rebound,defensive,player,False
+6651001,1st Half,194,02:25,Allen,Wofford,Allen,Team,"Team, rebound defensive",19-46,player_event,198,Team defensive rebound,1,145.0,rebound,defensive,team,False
+6651001,1st Half,203,02:10,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",19-46,player_event,207,Jyi Dawkins defensive rebound,1,130.0,rebound,defensive,player,False
+6651001,1st Half,207,01:44,Allen,Wofford,Wofford,Team,"Team, rebound defensive",19-46,player_event,210,Team defensive rebound,1,104.0,rebound,defensive,team,False
+6651001,1st Half,215,01:21,Allen,Wofford,Wofford,Jhett Carter,"Jhett Carter, rebound defensive",22-50,player_event,218,Jhett Carter defensive rebound,1,81.0,rebound,defensive,player,False
+6651001,1st Half,219,01:00,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, rebound defensive",22-52,player_event,223,Chris Arias defensive rebound,1,60.0,rebound,defensive,player,False
+6651001,1st Half,225,00:33,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, rebound defensive",22-55,player_event,228,Chris Arias defensive rebound,1,33.0,rebound,defensive,player,False
+6651001,1st Half,227,00:33,Allen,Wofford,Allen,Collin Albert,"Collin Albert, rebound defensive",22-55,player_event,231,Collin Albert defensive rebound,1,33.0,rebound,defensive,player,False
+6651001,1st Half,228,00:00,Allen,Wofford,Wofford,Team,"Team, rebound defensive",22-55,player_event,232,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6651001,2nd Half,14,19:16,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, rebound defensive",22-58,player_event,15,Chris Arias defensive rebound,2,1156.0,rebound,defensive,player,False
+6651001,2nd Half,18,18:39,Allen,Wofford,Wofford,Evan Ramsey,"Evan Ramsey, rebound defensive",22-60,player_event,20,Evan Ramsey defensive rebound,2,1119.0,rebound,defensive,player,False
+6651001,2nd Half,29,17:49,Allen,Wofford,Wofford,Cam Lowe,"Cam Lowe, rebound defensive",24-65,player_event,32,Cam Lowe defensive rebound,2,1069.0,rebound,defensive,player,False
+6651001,2nd Half,31,17:43,Allen,Wofford,Wofford,Cam Lowe,"Cam Lowe, rebound defensive",24-65,player_event,35,Cam Lowe defensive rebound,2,1063.0,rebound,defensive,player,False
+6651001,2nd Half,33,17:40,Allen,Wofford,Wofford,Cam Lowe,"Cam Lowe, rebound defensive",24-65,player_event,38,Cam Lowe defensive rebound,2,1060.0,rebound,defensive,player,False
+6651001,2nd Half,41,16:47,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, rebound defensive",24-70,player_event,47,Chris Arias defensive rebound,2,1007.0,rebound,defensive,player,False
+6651001,2nd Half,66,15:54,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, rebound defensive",27-73,player_event,70,Julian McGowan defensive rebound,2,954.0,rebound,defensive,player,False
+6651001,2nd Half,77,14:46,Allen,Wofford,Wofford,Team,"Team, rebound defensive",34-76,player_event,81,Team defensive rebound,2,886.0,rebound,defensive,team,False
+6651001,2nd Half,82,13:51,Allen,Wofford,Allen,Christopher McKnight,"Christopher McKnight, rebound defensive",36-78,player_event,86,Christopher McKnight defensive rebound,2,831.0,rebound,defensive,player,False
+6651001,2nd Half,94,13:15,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",39-78,player_event,98,Jyi Dawkins defensive rebound,2,795.0,rebound,defensive,player,False
+6651001,2nd Half,102,13:07,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",40-78,player_event,104,Jyi Dawkins defensive rebound,2,787.0,rebound,defensive,player,False
+6651001,2nd Half,106,12:21,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",40-81,player_event,109,Jyi Dawkins defensive rebound,2,741.0,rebound,defensive,player,False
+6651001,2nd Half,121,11:55,Allen,Wofford,Wofford,Jhett Carter,"Jhett Carter, rebound defensive",41-83,player_event,122,Jhett Carter defensive rebound,2,715.0,rebound,defensive,player,False
+6651001,2nd Half,137,10:01,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",45-87,player_event,138,Jyi Dawkins defensive rebound,2,601.0,rebound,defensive,player,False
+6651001,2nd Half,139,09:52,Allen,Wofford,Wofford,Davis Miller,"Davis Miller, rebound defensive",45-87,player_event,141,Davis Miller defensive rebound,2,592.0,rebound,defensive,player,False
+6651001,2nd Half,153,09:32,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, rebound defensive",45-87,player_event,156,Julian McGowan defensive rebound,2,572.0,rebound,defensive,player,False
+6651001,2nd Half,155,09:13,Allen,Wofford,Wofford,Team,"Team, rebound defensive",45-87,player_event,159,Team defensive rebound,2,553.0,rebound,defensive,team,False
+6651001,2nd Half,165,08:35,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, rebound defensive",47-87,player_event,169,Julian McGowan defensive rebound,2,515.0,rebound,defensive,player,False
+6651001,2nd Half,167,08:34,Allen,Wofford,Wofford,Jhett Carter,"Jhett Carter, rebound defensive",47-87,player_event,172,Jhett Carter defensive rebound,2,514.0,rebound,defensive,player,False
+6651001,2nd Half,169,08:26,Allen,Wofford,Wofford,Hank Neace,"Hank Neace, rebound defensive",47-87,player_event,175,Hank Neace defensive rebound,2,506.0,rebound,defensive,player,False
+6651001,2nd Half,179,07:20,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, rebound defensive",49-89,player_event,184,Julian McGowan defensive rebound,2,440.0,rebound,defensive,player,False
+6651001,2nd Half,181,06:51,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",49-89,player_event,187,Jyi Dawkins defensive rebound,2,411.0,rebound,defensive,player,False
+6651001,2nd Half,183,06:35,Allen,Wofford,Allen,Christopher McKnight,"Christopher McKnight, rebound defensive",49-89,player_event,190,Christopher McKnight defensive rebound,2,395.0,rebound,defensive,player,False
+6651001,2nd Half,196,05:29,Allen,Wofford,Wofford,Hank Neace,"Hank Neace, rebound defensive",53-89,player_event,203,Hank Neace defensive rebound,2,329.0,rebound,defensive,player,False
+6651001,2nd Half,200,05:09,Allen,Wofford,Wofford,Mihail Kalinov,"Mihail Kalinov, rebound defensive",53-89,player_event,208,Mihail Kalinov defensive rebound,2,309.0,rebound,defensive,player,False
+6651001,2nd Half,203,04:48,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, rebound defensive",53-91,player_event,211,Chris Arias defensive rebound,2,288.0,rebound,defensive,player,False
+6651001,2nd Half,214,04:19,Allen,Wofford,Wofford,Jhett Carter,"Jhett Carter, rebound defensive",54-93,player_event,221,Jhett Carter defensive rebound,2,259.0,rebound,defensive,player,False
+6651001,2nd Half,219,04:07,Allen,Wofford,Allen,Charles Winters,"Charles Winters, rebound defensive",54-94,player_event,225,Charles Winters defensive rebound,2,247.0,rebound,defensive,player,False
+6651001,2nd Half,225,03:44,Allen,Wofford,Wofford,Jhett Carter,"Jhett Carter, rebound defensive",54-94,player_event,232,Jhett Carter defensive rebound,2,224.0,rebound,defensive,player,False
+6651001,2nd Half,237,02:45,Allen,Wofford,Allen,Ky'Den Mays,"Ky'Den Mays, rebound defensive",58-96,player_event,242,Ky'Den Mays defensive rebound,2,165.0,rebound,defensive,player,False
+6651001,2nd Half,244,01:55,Allen,Wofford,Allen,Team,"Team, rebound defensive",62-96,player_event,249,Team defensive rebound,2,115.0,rebound,defensive,team,False
+6651001,2nd Half,247,01:23,Allen,Wofford,Allen,Charles Winters,"Charles Winters, rebound defensive",64-96,player_event,253,Charles Winters defensive rebound,2,83.0,rebound,defensive,player,False
+6651001,2nd Half,249,00:58,Allen,Wofford,Allen,Ky'Den Mays,"Ky'Den Mays, rebound defensive",64-96,player_event,256,Ky'Den Mays defensive rebound,2,58.0,rebound,defensive,player,False
+6651001,2nd Half,258,00:56,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, rebound defensive",66-98,player_event,264,Jyi Dawkins defensive rebound,2,56.0,rebound,defensive,player,False
+6651001,2nd Half,263,00:33,Allen,Wofford,Allen,Team,"Team, rebound defensive",66-100,player_event,268,Team defensive rebound,2,33.0,rebound,defensive,team,False

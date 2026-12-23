@@ -1,0 +1,61 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652006,1st Half,5,18:40,Stony Brook,Northwestern,Northwestern,LA Pratt,"LA Pratt, rebound defensive",0-2,player_event,6,LA Pratt defensive rebound,1,1120.0,rebound,defensive,player,False
+6652006,1st Half,24,16:17,Stony Brook,Northwestern,Northwestern,Okku Federiko,"Okku Federiko, rebound defensive",2-12,player_event,25,Okku Federiko defensive rebound,1,977.0,rebound,defensive,player,False
+6652006,1st Half,32,15:23,Stony Brook,Northwestern,Stony Brook,Jaden Daughtry,"Jaden Daughtry, rebound defensive",2-15,player_event,34,Jaden Daughtry defensive rebound,1,923.0,rebound,defensive,player,False
+6652006,1st Half,40,14:16,Stony Brook,Northwestern,Northwestern,Phoenix Gill,"Phoenix Gill, rebound defensive",4-15,player_event,43,Phoenix Gill defensive rebound,1,856.0,rebound,defensive,player,False
+6652006,1st Half,50,13:50,Stony Brook,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, rebound defensive",5-15,player_event,52,Angelo Ciaravino defensive rebound,1,830.0,rebound,defensive,player,False
+6652006,1st Half,52,13:19,Stony Brook,Northwestern,Stony Brook,Ozgur Cengiz,"Ozgur Cengiz, rebound defensive",5-15,player_event,55,Ozgur Cengiz defensive rebound,1,799.0,rebound,defensive,player,False
+6652006,1st Half,54,13:12,Stony Brook,Northwestern,Northwestern,Ryan Soulis,"Ryan Soulis, rebound defensive",5-15,player_event,58,Ryan Soulis defensive rebound,1,792.0,rebound,defensive,player,False
+6652006,1st Half,62,12:40,Stony Brook,Northwestern,Northwestern,Ryan Soulis,"Ryan Soulis, rebound defensive",5-17,player_event,66,Ryan Soulis defensive rebound,1,760.0,rebound,defensive,player,False
+6652006,1st Half,74,11:37,Stony Brook,Northwestern,Stony Brook,Ethan Simmon,"Ethan Simmon, rebound defensive",8-19,player_event,79,Ethan Simmon defensive rebound,1,697.0,rebound,defensive,player,False
+6652006,1st Half,78,10:50,Stony Brook,Northwestern,Stony Brook,Ozgur Cengiz,"Ozgur Cengiz, rebound defensive",11-19,player_event,84,Ozgur Cengiz defensive rebound,1,650.0,rebound,defensive,player,False
+6652006,1st Half,80,10:41,Stony Brook,Northwestern,Northwestern,Ryan Soulis,"Ryan Soulis, rebound defensive",11-19,player_event,87,Ryan Soulis defensive rebound,1,641.0,rebound,defensive,player,False
+6652006,1st Half,89,09:56,Stony Brook,Northwestern,Northwestern,Colin Smith,"Colin Smith, rebound defensive",11-19,player_event,97,Colin Smith defensive rebound,1,596.0,rebound,defensive,player,False
+6652006,1st Half,92,09:18,Stony Brook,Northwestern,Stony Brook,Morris Ugusuk,"Morris Ugusuk, rebound defensive",11-22,player_event,101,Morris Ugusuk defensive rebound,1,558.0,rebound,defensive,player,False
+6652006,1st Half,94,09:11,Stony Brook,Northwestern,Northwestern,Okku Federiko,"Okku Federiko, rebound defensive",11-22,player_event,104,Okku Federiko defensive rebound,1,551.0,rebound,defensive,player,False
+6652006,1st Half,96,08:48,Stony Brook,Northwestern,Stony Brook,Ozgur Cengiz,"Ozgur Cengiz, rebound defensive",11-22,player_event,107,Ozgur Cengiz defensive rebound,1,528.0,rebound,defensive,player,False
+6652006,1st Half,98,08:43,Stony Brook,Northwestern,Northwestern,Team,"Team, rebound defensive",11-22,player_event,110,Team defensive rebound,1,523.0,rebound,defensive,team,False
+6652006,1st Half,106,08:26,Stony Brook,Northwestern,Stony Brook,Jaden Daughtry,"Jaden Daughtry, rebound defensive",11-22,player_event,119,Jaden Daughtry defensive rebound,1,506.0,rebound,defensive,player,False
+6652006,1st Half,110,08:08,Stony Brook,Northwestern,Stony Brook,Team,"Team, rebound defensive",11-22,player_event,122,Team defensive rebound,1,488.0,rebound,defensive,team,False
+6652006,1st Half,117,07:31,Stony Brook,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, rebound defensive",12-22,player_event,129,Angelo Ciaravino defensive rebound,1,451.0,rebound,defensive,player,False
+6652006,1st Half,131,06:39,Stony Brook,Northwestern,Stony Brook,Bryan Ndjonga,"Bryan Ndjonga, rebound defensive",13-25,player_event,142,Bryan Ndjonga defensive rebound,1,399.0,rebound,defensive,player,False
+6652006,1st Half,133,06:30,Stony Brook,Northwestern,Stony Brook,Tomas Valentiny,"Tomas Valentiny, rebound defensive",13-25,player_event,145,Tomas Valentiny defensive rebound,1,390.0,rebound,defensive,player,False
+6652006,1st Half,136,06:11,Stony Brook,Northwestern,Northwestern,Ryan Soulis,"Ryan Soulis, rebound defensive",15-25,player_event,149,Ryan Soulis defensive rebound,1,371.0,rebound,defensive,player,False
+6652006,1st Half,142,05:53,Stony Brook,Northwestern,Northwestern,Ryan Soulis,"Ryan Soulis, rebound defensive",15-27,player_event,155,Ryan Soulis defensive rebound,1,353.0,rebound,defensive,player,False
+6652006,1st Half,151,05:03,Stony Brook,Northwestern,Stony Brook,Quin Gorman,"Quin Gorman, rebound defensive",17-30,player_event,164,Quin Gorman defensive rebound,1,303.0,rebound,defensive,player,False
+6652006,1st Half,156,05:03,Stony Brook,Northwestern,Northwestern,LA Pratt,"LA Pratt, rebound defensive",19-30,player_event,168,LA Pratt defensive rebound,1,303.0,rebound,defensive,player,False
+6652006,1st Half,162,04:05,Stony Brook,Northwestern,Stony Brook,Jaden Daughtry,"Jaden Daughtry, rebound defensive",22-33,player_event,175,Jaden Daughtry defensive rebound,1,245.0,rebound,defensive,player,False
+6652006,1st Half,172,03:07,Stony Brook,Northwestern,Stony Brook,Quin Gorman,"Quin Gorman, rebound defensive",24-35,player_event,185,Quin Gorman defensive rebound,1,187.0,rebound,defensive,player,False
+6652006,1st Half,176,02:57,Stony Brook,Northwestern,Stony Brook,Jonah Butler,"Jonah Butler, rebound defensive",25-35,player_event,188,Jonah Butler defensive rebound,1,177.0,rebound,defensive,player,False
+6652006,1st Half,179,02:36,Stony Brook,Northwestern,Stony Brook,Jonah Butler,"Jonah Butler, rebound defensive",25-35,player_event,192,Jonah Butler defensive rebound,1,156.0,rebound,defensive,player,False
+6652006,1st Half,181,02:36,Stony Brook,Northwestern,Stony Brook,Team,"Team, rebound defensive",25-35,player_event,195,Team defensive rebound,1,156.0,rebound,defensive,team,False
+6652006,1st Half,186,01:47,Stony Brook,Northwestern,Stony Brook,Jonah Butler,"Jonah Butler, rebound defensive",25-38,player_event,201,Jonah Butler defensive rebound,1,107.0,rebound,defensive,player,False
+6652006,1st Half,194,00:11,Stony Brook,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, rebound defensive",30-44,player_event,210,Angelo Ciaravino defensive rebound,1,11.0,rebound,defensive,player,False
+6652006,2nd Half,16,19:20,Stony Brook,Northwestern,Stony Brook,Jaden Daughtry,"Jaden Daughtry, rebound defensive",33-44,player_event,16,Jaden Daughtry defensive rebound,2,1160.0,rebound,defensive,player,False
+6652006,2nd Half,20,19:20,Stony Brook,Northwestern,Stony Brook,Team,"Team, rebound defensive",33-44,player_event,19,Team defensive rebound,2,1160.0,rebound,defensive,team,False
+6652006,2nd Half,22,19:02,Stony Brook,Northwestern,Stony Brook,Morris Ugusuk,"Morris Ugusuk, rebound defensive",34-44,player_event,22,Morris Ugusuk defensive rebound,2,1142.0,rebound,defensive,player,False
+6652006,2nd Half,35,17:33,Stony Brook,Northwestern,Stony Brook,Jaden Daughtry,"Jaden Daughtry, rebound defensive",36-49,player_event,33,Jaden Daughtry defensive rebound,2,1053.0,rebound,defensive,player,False
+6652006,2nd Half,38,16:46,Stony Brook,Northwestern,Stony Brook,Jaden Daughtry,"Jaden Daughtry, rebound defensive",38-49,player_event,36,Jaden Daughtry defensive rebound,2,1006.0,rebound,defensive,player,False
+6652006,2nd Half,40,16:40,Stony Brook,Northwestern,Northwestern,Jake West,"Jake West, rebound defensive",38-49,player_event,39,Jake West defensive rebound,2,1000.0,rebound,defensive,player,False
+6652006,2nd Half,48,16:32,Stony Brook,Northwestern,Northwestern,Team,"Team, rebound defensive",38-50,player_event,46,Team defensive rebound,2,992.0,rebound,defensive,team,False
+6652006,2nd Half,66,15:06,Stony Brook,Northwestern,Stony Brook,Morris Ugusuk,"Morris Ugusuk, rebound defensive",40-52,player_event,62,Morris Ugusuk defensive rebound,2,906.0,rebound,defensive,player,False
+6652006,2nd Half,73,13:56,Stony Brook,Northwestern,Northwestern,Ryan Soulis,"Ryan Soulis, rebound defensive",42-52,player_event,69,Ryan Soulis defensive rebound,2,836.0,rebound,defensive,player,False
+6652006,2nd Half,75,13:48,Stony Brook,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, rebound defensive",42-52,player_event,72,Angelo Ciaravino defensive rebound,2,828.0,rebound,defensive,player,False
+6652006,2nd Half,77,13:47,Stony Brook,Northwestern,Northwestern,Phoenix Gill,"Phoenix Gill, rebound defensive",42-52,player_event,75,Phoenix Gill defensive rebound,2,827.0,rebound,defensive,player,False
+6652006,2nd Half,80,13:26,Stony Brook,Northwestern,Stony Brook,Morris Ugusuk,"Morris Ugusuk, rebound defensive",42-54,player_event,79,Morris Ugusuk defensive rebound,2,806.0,rebound,defensive,player,False
+6652006,2nd Half,82,13:18,Stony Brook,Northwestern,Northwestern,Colin Smith,"Colin Smith, rebound defensive",42-54,player_event,82,Colin Smith defensive rebound,2,798.0,rebound,defensive,player,False
+6652006,2nd Half,84,12:58,Stony Brook,Northwestern,Stony Brook,Quin Gorman,"Quin Gorman, rebound defensive",42-54,player_event,85,Quin Gorman defensive rebound,2,778.0,rebound,defensive,player,False
+6652006,2nd Half,105,11:06,Stony Brook,Northwestern,Stony Brook,Collin O'Connor,"Collin O'Connor, rebound defensive",46-58,player_event,105,Collin O'Connor defensive rebound,2,666.0,rebound,defensive,player,False
+6652006,2nd Half,109,10:35,Stony Brook,Northwestern,Northwestern,Jake West,"Jake West, rebound defensive",49-58,player_event,110,Jake West defensive rebound,2,635.0,rebound,defensive,player,False
+6652006,2nd Half,118,09:13,Stony Brook,Northwestern,Northwestern,Team,"Team, rebound defensive",49-60,player_event,119,Team defensive rebound,2,553.0,rebound,defensive,team,False
+6652006,2nd Half,142,06:33,Stony Brook,Northwestern,Northwestern,Team,"Team, rebound defensive",56-65,player_event,143,Team defensive rebound,2,393.0,rebound,defensive,team,False
+6652006,2nd Half,146,06:32,Stony Brook,Northwestern,Stony Brook,Bryan Ndjonga,"Bryan Ndjonga, rebound defensive",56-66,player_event,146,Bryan Ndjonga defensive rebound,2,392.0,rebound,defensive,player,False
+6652006,2nd Half,148,06:14,Stony Brook,Northwestern,Northwestern,LA Pratt,"LA Pratt, rebound defensive",56-66,player_event,149,LA Pratt defensive rebound,2,374.0,rebound,defensive,player,False
+6652006,2nd Half,158,05:52,Stony Brook,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, rebound defensive",56-68,player_event,157,Angelo Ciaravino defensive rebound,2,352.0,rebound,defensive,player,False
+6652006,2nd Half,160,05:30,Stony Brook,Northwestern,Northwestern,Team,"Team, rebound defensive",56-68,player_event,160,Team defensive rebound,2,330.0,rebound,defensive,team,False
+6652006,2nd Half,170,03:51,Stony Brook,Northwestern,Northwestern,LA Pratt,"LA Pratt, rebound defensive",60-74,player_event,169,LA Pratt defensive rebound,2,231.0,rebound,defensive,player,False
+6652006,2nd Half,175,02:54,Stony Brook,Northwestern,Northwestern,Phoenix Gill,"Phoenix Gill, rebound defensive",60-76,player_event,175,Phoenix Gill defensive rebound,2,174.0,rebound,defensive,player,False
+6652006,2nd Half,177,02:31,Stony Brook,Northwestern,Stony Brook,Team,"Team, rebound defensive",60-76,player_event,178,Team defensive rebound,2,151.0,rebound,defensive,team,False
+6652006,2nd Half,186,01:46,Stony Brook,Northwestern,Northwestern,Team,"Team, rebound defensive",62-76,player_event,188,Team defensive rebound,2,106.0,rebound,defensive,team,False
+6652006,2nd Half,195,01:03,Stony Brook,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, rebound defensive",62-76,player_event,198,Angelo Ciaravino defensive rebound,2,63.0,rebound,defensive,player,False
+6652006,2nd Half,208,00:17,Stony Brook,Northwestern,Northwestern,Okku Federiko,"Okku Federiko, rebound defensive",65-78,player_event,212,Okku Federiko defensive rebound,2,17.0,rebound,defensive,player,False

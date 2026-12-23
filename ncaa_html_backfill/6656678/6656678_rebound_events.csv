@@ -1,0 +1,82 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6656678,1st Half,13,19:13:00,North American,Nicholls,Nicholls,Junior Sileu,"Junior Sileu, rebound defensive",2-0,player_event,1,1153.0,rebound,defensive,player,False
+6656678,1st Half,15,19:02:00,North American,Nicholls,North American,Sherlock Padmore,"Sherlock Padmore, rebound defensive",2-0,player_event,1,1142.0,rebound,defensive,player,False
+6656678,1st Half,18,18:28:00,North American,Nicholls,North American,Sherlock Padmore,"Sherlock Padmore, rebound defensive",4-0,player_event,1,1108.0,rebound,defensive,player,False
+6656678,1st Half,27,17:43:00,North American,Nicholls,Nicholls,Junior Sileu,"Junior Sileu, rebound defensive",4-5,player_event,1,1063.0,rebound,defensive,player,False
+6656678,1st Half,29,17:34:00,North American,Nicholls,North American,Jordan Hill,"Jordan Hill, rebound defensive",4-5,player_event,1,1054.0,rebound,defensive,player,False
+6656678,1st Half,39,16:08:00,North American,Nicholls,Nicholls,Sheridan Sharp,"Sheridan Sharp, rebound defensive",6-8,player_event,1,968.0,rebound,defensive,player,False
+6656678,1st Half,45,15:27:00,North American,Nicholls,North American,Sherlock Padmore,"Sherlock Padmore, rebound defensive",9-11,player_event,1,927.0,rebound,defensive,player,False
+6656678,1st Half,66,14:18:00,North American,Nicholls,Nicholls,AJ Dent,"AJ Dent, rebound defensive",9-16,player_event,1,858.0,rebound,defensive,player,False
+6656678,1st Half,75,13:26:00,North American,Nicholls,Nicholls,AJ Dent,"AJ Dent, rebound defensive",9-18,player_event,1,806.0,rebound,defensive,player,False
+6656678,1st Half,77,13:14:00,North American,Nicholls,North American,Nikola Panic,"Nikola Panic, rebound defensive",9-18,player_event,1,794.0,rebound,defensive,player,False
+6656678,1st Half,92,12:54:00,North American,Nicholls,North American,Caleb Barajas,"Caleb Barajas, rebound defensive",11-18,player_event,1,774.0,rebound,defensive,player,False
+6656678,1st Half,94,12:21:00,North American,Nicholls,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, rebound defensive",11-18,player_event,1,741.0,rebound,defensive,player,False
+6656678,1st Half,97,11:51:00,North American,Nicholls,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, rebound defensive",11-18,player_event,1,711.0,rebound,defensive,player,False
+6656678,1st Half,112,11:05:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, rebound offensive",13-22,player_event,1,665.0,rebound,offensive,player,False
+6656678,1st Half,118,10:28:00,North American,Nicholls,North American,Caleb Barajas,"Caleb Barajas, rebound defensive",15-25,player_event,1,628.0,rebound,defensive,player,False
+6656678,1st Half,119,10:25:00,North American,Nicholls,Nicholls,Hunter Carter,"Hunter Carter, rebound defensive",15-25,player_event,1,625.0,rebound,defensive,player,False
+6656678,1st Half,134,08:41:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, rebound defensive",20-33,player_event,1,521.0,rebound,defensive,player,False
+6656678,1st Half,156,07:34:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, rebound defensive",22-38,player_event,1,454.0,rebound,defensive,player,False
+6656678,1st Half,158,07:27:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, rebound offensive",22-38,player_event,1,447.0,rebound,offensive,player,False
+6656678,1st Half,163,06:52:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, rebound defensive",24-38,player_event,1,412.0,rebound,defensive,player,False
+6656678,1st Half,165,06:50:00,North American,Nicholls,North American,Team,"Team, rebound offensive team;",24-38,player_event,1,410.0,rebound,offensive,team,False
+6656678,1st Half,178,05:56:00,North American,Nicholls,North American,Donovan Fears,"Donovan Fears, rebound offensive",26-41,player_event,1,356.0,rebound,offensive,player,False
+6656678,1st Half,182,05:31:00,North American,Nicholls,North American,Team,"Team, rebound offensive team;",28-43,player_event,1,331.0,rebound,offensive,team,False
+6656678,1st Half,185,05:27:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, rebound offensive",28-43,player_event,1,327.0,rebound,offensive,player,False
+6656678,1st Half,187,05:18:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",28-43,player_event,1,318.0,rebound,defensive,player,False
+6656678,1st Half,191,05:03:00,North American,Nicholls,Nicholls,Team,"Team, rebound offensive team;",28-43,player_event,1,303.0,rebound,offensive,team,False
+6656678,1st Half,197,04:25:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, rebound offensive",28-43,player_event,1,265.0,rebound,offensive,player,False
+6656678,1st Half,208,03:00:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, rebound offensive",30-48,player_event,1,180.0,rebound,offensive,player,False
+6656678,1st Half,211,02:41:00,North American,Nicholls,North American,James Parker,"James Parker, rebound defensive",32-48,player_event,1,161.0,rebound,defensive,player,False
+6656678,1st Half,216,01:49:00,North American,Nicholls,Nicholls,AJ Dent,"AJ Dent, rebound defensive",34-50,player_event,1,109.0,rebound,defensive,player,False
+6656678,1st Half,221,01:48:00,North American,Nicholls,Nicholls,Team,"Team, rebound offensive team;",34-50,player_event,1,108.0,rebound,offensive,team,False
+6656678,1st Half,234,01:30:00,North American,Nicholls,North American,Donovan Fears,"Donovan Fears, rebound defensive",34-50,player_event,1,90.0,rebound,defensive,player,False
+6656678,1st Half,238,00:50:90,North American,Nicholls,Nicholls,Junior Sileu,"Junior Sileu, rebound offensive",37-50,player_event,1,50.9,rebound,offensive,player,False
+6656678,1st Half,244,00:20:80,North American,Nicholls,North American,James Parker,"James Parker, rebound defensive",37-53,player_event,1,20.8,rebound,defensive,player,False
+6656678,1st Half,245,00:01:90,North American,Nicholls,Nicholls,Team,"Team, rebound defensivedeadball",37-53,player_event,1,1.9,rebound,defensive,team,True
+6656678,2nd Half,19,19:22:00,North American,Nicholls,North American,James Parker,"James Parker, rebound defensive",37-55,player_event,2,1162.0,rebound,defensive,player,False
+6656678,2nd Half,21,19:12:00,North American,Nicholls,Nicholls,AJ Dent,"AJ Dent, rebound defensive",37-55,player_event,2,1152.0,rebound,defensive,player,False
+6656678,2nd Half,30,17:46:00,North American,Nicholls,Nicholls,Sheridan Sharp,"Sheridan Sharp, rebound defensive",40-60,player_event,2,1066.0,rebound,defensive,player,False
+6656678,2nd Half,32,17:32:00,North American,Nicholls,North American,James Parker,"James Parker, rebound defensive",40-60,player_event,2,1052.0,rebound,defensive,player,False
+6656678,2nd Half,38,16:58:00,North American,Nicholls,Nicholls,Team,"Team, rebound defensive team;",42-63,player_event,2,1018.0,rebound,defensive,team,False
+6656678,2nd Half,53,15:54:00,North American,Nicholls,North American,Team,"Team, rebound offensive team;",42-63,player_event,2,954.0,rebound,offensive,team,False
+6656678,2nd Half,62,15:18:00,North American,Nicholls,Nicholls,AJ Dent,"AJ Dent, rebound offensive",42-63,player_event,2,918.0,rebound,offensive,player,False
+6656678,2nd Half,69,14:42:00,North American,Nicholls,North American,Ehiosasu Ogbomo,"Ehiosasu Ogbomo, rebound defensive",42-65,player_event,2,882.0,rebound,defensive,player,False
+6656678,2nd Half,76,14:34:00,North American,Nicholls,Nicholls,Team,"Team, rebound offensivedeadball",42-65,player_event,2,874.0,rebound,offensive,team,True
+6656678,2nd Half,83,14:33:00,North American,Nicholls,North American,James Parker,"James Parker, rebound defensive",42-65,player_event,2,873.0,rebound,defensive,player,False
+6656678,2nd Half,103,13:13:00,North American,Nicholls,North American,Team,"Team, rebound offensive team;",44-71,player_event,2,793.0,rebound,offensive,team,False
+6656678,2nd Half,115,12:58:00,North American,Nicholls,North American,Team,"Team, rebound offensivedeadball",44-71,player_event,2,778.0,rebound,offensive,team,True
+6656678,2nd Half,120,12:57:00,North American,Nicholls,North American,Ozmandias Savage,"Ozmandias Savage, rebound defensive",45-71,player_event,2,777.0,rebound,defensive,player,False
+6656678,2nd Half,126,12:38:00,North American,Nicholls,Nicholls,Doyel Cockrill III,"Doyel Cockrill III, rebound defensive",45-71,player_event,2,758.0,rebound,defensive,player,False
+6656678,2nd Half,129,12:22:00,North American,Nicholls,North American,Jayvion Mitchell,"Jayvion Mitchell, rebound offensive",45-73,player_event,2,742.0,rebound,offensive,player,False
+6656678,2nd Half,132,12:10:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, rebound defensive",45-73,player_event,2,730.0,rebound,defensive,player,False
+6656678,2nd Half,134,12:03:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, rebound offensive",45-73,player_event,2,723.0,rebound,offensive,player,False
+6656678,2nd Half,142,11:29:00,North American,Nicholls,Nicholls,Jared Taylor,"Jared Taylor, rebound defensive",45-75,player_event,2,689.0,rebound,defensive,player,False
+6656678,2nd Half,158,10:57:00,North American,Nicholls,Nicholls,AJ McPeters,"AJ McPeters, rebound offensive",45-75,player_event,2,657.0,rebound,offensive,player,False
+6656678,2nd Half,172,09:45:00,North American,Nicholls,North American,Antone McNair,"Antone McNair, rebound offensive",47-82,player_event,2,585.0,rebound,offensive,player,False
+6656678,2nd Half,177,09:45:00,North American,Nicholls,North American,Team,"Team, rebound offensivedeadball",47-82,player_event,2,585.0,rebound,offensive,team,True
+6656678,2nd Half,181,09:24:00,North American,Nicholls,Nicholls,AJ McPeters,"AJ McPeters, rebound defensive",47-82,player_event,2,564.0,rebound,defensive,player,False
+6656678,2nd Half,191,09:03:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",47-84,player_event,2,543.0,rebound,defensive,player,False
+6656678,2nd Half,195,08:15:00,North American,Nicholls,North American,Gabe James,"Gabe James, rebound defensive",49-86,player_event,2,495.0,rebound,defensive,player,False
+6656678,2nd Half,197,07:57:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",49-86,player_event,2,477.0,rebound,defensive,player,False
+6656678,2nd Half,201,07:21:00,North American,Nicholls,Nicholls,Sheridan Sharp,"Sheridan Sharp, rebound defensive",49-88,player_event,2,441.0,rebound,defensive,player,False
+6656678,2nd Half,205,06:58:00,North American,Nicholls,Nicholls,Jah-Mel Bruce,"Jah-Mel Bruce, rebound defensive",49-90,player_event,2,418.0,rebound,defensive,player,False
+6656678,2nd Half,229,06:01:00,North American,Nicholls,Nicholls,Junior Sileu,"Junior Sileu, rebound defensive",51-94,player_event,2,361.0,rebound,defensive,player,False
+6656678,2nd Half,233,05:50:00,North American,Nicholls,North American,Team,"Team, rebound defensive team;",51-94,player_event,2,350.0,rebound,defensive,team,False
+6656678,2nd Half,235,05:36:00,North American,Nicholls,Nicholls,Jah-Mel Bruce,"Jah-Mel Bruce, rebound defensive",51-94,player_event,2,336.0,rebound,defensive,player,False
+6656678,2nd Half,243,04:43:00,North American,Nicholls,Nicholls,Jah-Mel Bruce,"Jah-Mel Bruce, rebound defensive",54-98,player_event,2,283.0,rebound,defensive,player,False
+6656678,2nd Half,247,04:24:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",54-100,player_event,2,264.0,rebound,defensive,player,False
+6656678,2nd Half,249,04:16:00,North American,Nicholls,North American,Tyvon Taylor,"Tyvon Taylor, rebound defensive",54-100,player_event,2,256.0,rebound,defensive,player,False
+6656678,2nd Half,251,04:10:00,North American,Nicholls,Nicholls,Team,"Team, rebound defensive team;",54-100,player_event,2,250.0,rebound,defensive,team,False
+6656678,2nd Half,255,03:40:00,North American,Nicholls,North American,Jylon Nobles,"Jylon Nobles, rebound defensive",54-100,player_event,2,220.0,rebound,defensive,player,False
+6656678,2nd Half,260,03:25:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",54-100,player_event,2,205.0,rebound,defensive,player,False
+6656678,2nd Half,264,03:19:00,North American,Nicholls,North American,Team,"Team, rebound defensive team;",54-100,player_event,2,199.0,rebound,defensive,team,False
+6656678,2nd Half,267,03:02:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",54-100,player_event,2,182.0,rebound,defensive,player,False
+6656678,2nd Half,269,02:47:00,North American,Nicholls,North American,Sherlock Padmore,"Sherlock Padmore, rebound defensive",54-100,player_event,2,167.0,rebound,defensive,player,False
+6656678,2nd Half,276,02:23:00,North American,Nicholls,North American,Sherlock Padmore,"Sherlock Padmore, rebound defensive",54-100,player_event,2,143.0,rebound,defensive,player,False
+6656678,2nd Half,284,01:30:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",56-104,player_event,2,90.0,rebound,defensive,player,False
+6656678,2nd Half,290,01:17:00,North American,Nicholls,North American,Ehiosasu Ogbomo,"Ehiosasu Ogbomo, rebound defensive",56-104,player_event,2,77.0,rebound,defensive,player,False
+6656678,2nd Half,292,01:07:00,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",56-104,player_event,2,67.0,rebound,defensive,player,False
+6656678,2nd Half,294,00:50:20,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound offensive",56-104,player_event,2,50.2,rebound,offensive,player,False
+6656678,2nd Half,297,00:42:20,North American,Nicholls,Nicholls,Jordan Matthews,"Jordan Matthews, rebound defensive",56-106,player_event,2,42.2,rebound,defensive,player,False
+6656678,2nd Half,302,00:03:80,North American,Nicholls,Nicholls,Arop Arop,"Arop Arop, rebound defensive",56-110,player_event,2,3.8,rebound,defensive,player,False

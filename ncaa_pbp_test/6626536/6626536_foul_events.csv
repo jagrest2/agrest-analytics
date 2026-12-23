@@ -1,0 +1,85 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6626536,1st Half,12,18:43:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jaylen Cross,"Jaylen Cross, foul personal",0-5,player_event,1,1123.0,foul_committed,personal
+6626536,1st Half,13,18:43:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Aviv Aronov,"Aviv Aronov, foulon",0-5,player_event,1,1123.0,foul_drawn,
+6626536,1st Half,14,18:33:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kilian Brockhoff,"Kilian Brockhoff, foulon",0-5,player_event,1,1113.0,foul_drawn,
+6626536,1st Half,15,18:33:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jordan Buzzard,"Jordan Buzzard, foul personal",0-5,player_event,1,1113.0,foul_committed,personal
+6626536,1st Half,49,15:38:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Caleb Middleton,"Caleb Middleton, foul personal",4-9,player_event,1,938.0,foul_committed,personal
+6626536,1st Half,51,15:38:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kaden Johnson,"Kaden Johnson, foulon",4-9,player_event,1,938.0,foul_drawn,
+6626536,1st Half,60,14:42:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Gregory Lawson,"Gregory Lawson, foul personal shooting;2freethrow;",6-9,player_event,1,882.0,foul_committed,shooting
+6626536,1st Half,65,14:42:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Darius Washington III,"Darius Washington III, foulon",6-9,player_event,1,882.0,foul_drawn,
+6626536,1st Half,67,14:18:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Derrick Green,"Derrick Green, foul personal shooting;2freethrow;",6-10,player_event,1,858.0,foul_committed,shooting
+6626536,1st Half,70,14:18:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",6-10,player_event,1,858.0,foul_drawn,
+6626536,1st Half,104,11:18:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Drew Fuquay,"Drew Fuquay, foulon",13-16,player_event,1,678.0,foul_drawn,
+6626536,1st Half,105,11:18:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foul personal",13-16,player_event,1,678.0,foul_committed,personal
+6626536,1st Half,119,10:00:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Tristan Thompson,"Tristan Thompson, foulon",16-19,player_event,1,600.0,foul_drawn,
+6626536,1st Half,120,10:00:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jaiden Martin,"Jaiden Martin, foul personal",16-19,player_event,1,600.0,foul_committed,personal
+6626536,1st Half,140,08:38:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, foul personal",20-24,player_event,1,518.0,foul_committed,personal
+6626536,1st Half,141,08:38:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, foulon",20-24,player_event,1,518.0,foul_drawn,
+6626536,1st Half,149,07:34:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",20-26,player_event,1,454.0,foul_drawn,
+6626536,1st Half,158,07:34:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Caleb Middleton,"Caleb Middleton, foul personal shooting;2freethrow;",20-26,player_event,1,454.0,foul_committed,shooting
+6626536,1st Half,170,06:19:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kaden Johnson,"Kaden Johnson, foul offensive",22-26,player_event,1,379.0,foul_committed,offensive
+6626536,1st Half,173,06:19:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Darius Washington III,"Darius Washington III, foulon",22-26,player_event,1,379.0,foul_drawn,
+6626536,1st Half,182,05:36:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Derrick Green,"Derrick Green, foul personal shooting;1freethrow;",24-28,player_event,1,336.0,foul_committed,shooting
+6626536,1st Half,183,05:36:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",24-28,player_event,1,336.0,foul_drawn,
+6626536,1st Half,207,02:41:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Ashton Hardaway,"Ashton Hardaway, foul personal shooting;2freethrow;",30-32,player_event,1,161.0,foul_committed,shooting
+6626536,1st Half,208,02:41:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",30-32,player_event,1,161.0,foul_drawn,
+6626536,1st Half,218,01:43:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Ashton Hardaway,"Ashton Hardaway, foul personal oneandone;",32-32,player_event,1,103.0,foul_committed,personal
+6626536,1st Half,221,01:43:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Braelon Green,"Braelon Green, foulon",32-32,player_event,1,103.0,foul_drawn,
+6626536,1st Half,227,01:25:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, foul offensive",33-32,player_event,1,85.0,foul_committed,offensive
+6626536,1st Half,231,01:25:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Braelon Green,"Braelon Green, foulon",33-32,player_event,1,85.0,foul_drawn,
+6626536,1st Half,232,01:20:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, foul offensive",33-32,player_event,1,80.0,foul_committed,offensive
+6626536,1st Half,234,01:20:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jaylen Cross,"Jaylen Cross, foulon",33-32,player_event,1,80.0,foul_drawn,
+6626536,1st Half,238,00:44:90,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",33-34,player_event,1,44.9,foul_drawn,
+6626536,1st Half,239,00:44:90,Eastern Mich.,Coastal Carolina,Coastal Carolina,Drew Fuquay,"Drew Fuquay, foul personal shooting;2freethrow;",33-34,player_event,1,44.9,foul_committed,shooting
+6626536,1st Half,261,00:01:70,Eastern Mich.,Coastal Carolina,Coastal Carolina,DaJohn Craig,"DaJohn Craig, foulon",34-34,player_event,1,1.7,foul_drawn,
+6626536,1st Half,262,00:01:70,Eastern Mich.,Coastal Carolina,Eastern Mich.,Braelon Green,"Braelon Green, foul personal shooting;3freethrow;",34-34,player_event,1,1.7,foul_committed,shooting
+6626536,2nd Half,10,19:38:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jordan Buzzard,"Jordan Buzzard, foul personal",34-37,player_event,2,1178.0,foul_committed,personal
+6626536,2nd Half,11,19:38:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",34-37,player_event,2,1178.0,foul_drawn,
+6626536,2nd Half,14,19:05:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, foulon",36-37,player_event,2,1145.0,foul_drawn,
+6626536,2nd Half,15,19:05:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Braelon Green,"Braelon Green, foul personal",36-37,player_event,2,1145.0,foul_committed,personal
+6626536,2nd Half,22,18:50:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Braelon Green,"Braelon Green, foul personal",36-37,player_event,2,1130.0,foul_committed,personal
+6626536,2nd Half,23,18:50:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Tristan Thompson,"Tristan Thompson, foulon",36-37,player_event,2,1130.0,foul_drawn,
+6626536,2nd Half,29,18:31:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Tristan Thompson,"Tristan Thompson, foulon",36-37,player_event,2,1111.0,foul_drawn,
+6626536,2nd Half,32,18:31:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jaiden Martin,"Jaiden Martin, foul personal shooting;2freethrow;",36-37,player_event,2,1111.0,foul_committed,shooting
+6626536,2nd Half,35,18:14:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",36-38,player_event,2,1094.0,foul_drawn,
+6626536,2nd Half,36,18:14:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Caleb Middleton,"Caleb Middleton, foul personal",36-38,player_event,2,1094.0,foul_committed,personal
+6626536,2nd Half,40,17:49:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kilian Brockhoff,"Kilian Brockhoff, foul personal",36-38,player_event,2,1069.0,foul_committed,personal
+6626536,2nd Half,44,17:49:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Derrick Green,"Derrick Green, foulon",36-38,player_event,2,1069.0,foul_drawn,
+6626536,2nd Half,45,17:44:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, foulon",36-38,player_event,2,1064.0,foul_drawn,
+6626536,2nd Half,46,17:44:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, foul personal",36-38,player_event,2,1064.0,foul_committed,personal
+6626536,2nd Half,58,16:46:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",38-38,player_event,2,1006.0,foul_drawn,
+6626536,2nd Half,59,16:46:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Derrick Green,"Derrick Green, foul personal shooting;2freethrow;",38-38,player_event,2,1006.0,foul_committed,shooting
+6626536,2nd Half,77,15:37:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jaiden Martin,"Jaiden Martin, foulon",41-40,player_event,2,937.0,foul_drawn,
+6626536,2nd Half,78,15:37:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, foul personal",41-40,player_event,2,937.0,foul_committed,personal
+6626536,2nd Half,98,13:20:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jaylen Cross,"Jaylen Cross, foul personal",41-43,player_event,2,800.0,foul_committed,personal
+6626536,2nd Half,99,13:20:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",41-43,player_event,2,800.0,foul_drawn,
+6626536,2nd Half,124,11:29:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Braelon Green,"Braelon Green, foul personal shooting;1freethrow;",45-47,player_event,2,689.0,foul_committed,shooting
+6626536,2nd Half,126,11:29:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Darius Washington III,"Darius Washington III, foulon",45-47,player_event,2,689.0,foul_drawn,
+6626536,2nd Half,133,11:18:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",45-48,player_event,2,678.0,foul_drawn,
+6626536,2nd Half,134,11:18:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Derrick Green,"Derrick Green, foul personal shooting;2freethrow;",45-48,player_event,2,678.0,foul_committed,shooting
+6626536,2nd Half,142,10:42:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Caleb Middleton,"Caleb Middleton, foulon",47-48,player_event,2,642.0,foul_drawn,
+6626536,2nd Half,143,10:42:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foul personal oneandone;",47-48,player_event,2,642.0,foul_committed,personal
+6626536,2nd Half,149,10:23:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Tristan Thompson,"Tristan Thompson, foul personal oneandone;",47-49,player_event,2,623.0,foul_committed,personal
+6626536,2nd Half,150,10:23:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",47-49,player_event,2,623.0,foul_drawn,
+6626536,2nd Half,167,09:07:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, foulon",49-49,player_event,2,547.0,foul_drawn,
+6626536,2nd Half,168,09:07:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Gregory Lawson,"Gregory Lawson, foul personal shooting;2freethrow;",49-49,player_event,2,547.0,foul_committed,shooting
+6626536,2nd Half,173,08:13:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jaylen Cross,"Jaylen Cross, foul personal shooting;2freethrow;",52-53,player_event,2,493.0,foul_committed,shooting
+6626536,2nd Half,174,08:13:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",52-53,player_event,2,493.0,foul_drawn,
+6626536,2nd Half,183,07:07:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kaden Johnson,"Kaden Johnson, foulon",56-55,player_event,2,427.0,foul_drawn,
+6626536,2nd Half,184,07:07:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Caleb Middleton,"Caleb Middleton, foul offensive oneandone;",56-55,player_event,2,427.0,foul_committed,offensive
+6626536,2nd Half,187,07:04:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,DaJohn Craig,"DaJohn Craig, foulon",56-55,player_event,2,424.0,foul_drawn,
+6626536,2nd Half,188,07:04:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, foul offensive",56-55,player_event,2,424.0,foul_committed,offensive
+6626536,2nd Half,216,05:01:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Caleb Middleton,"Caleb Middleton, foulon",58-58,player_event,2,301.0,foul_drawn,
+6626536,2nd Half,217,05:01:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kaden Johnson,"Kaden Johnson, foul personal 2freethrow;",58-58,player_event,2,301.0,foul_committed,personal
+6626536,2nd Half,245,01:54:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Trey Perry,"Trey Perry, foul personal 2freethrow;",63-62,player_event,2,114.0,foul_committed,personal
+6626536,2nd Half,246,01:54:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Kaden Johnson,"Kaden Johnson, foulon",63-62,player_event,2,114.0,foul_drawn,
+6626536,2nd Half,256,01:09:00,Eastern Mich.,Coastal Carolina,Eastern Mich.,Gregory Lawson,"Gregory Lawson, foul personal 2freethrow;",63-62,player_event,2,69.0,foul_committed,personal
+6626536,2nd Half,258,01:09:00,Eastern Mich.,Coastal Carolina,Coastal Carolina,Darius Washington III,"Darius Washington III, foulon",63-62,player_event,2,69.0,foul_drawn,
+6626536,2nd Half,264,00:54:70,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",63-63,player_event,2,54.7,foul_drawn,
+6626536,2nd Half,266,00:54:70,Eastern Mich.,Coastal Carolina,Coastal Carolina,Tristan Thompson,"Tristan Thompson, foul personal 2freethrow;",63-63,player_event,2,54.7,foul_committed,personal
+6626536,2nd Half,268,00:23:60,Eastern Mich.,Coastal Carolina,Coastal Carolina,Derrick Green,"Derrick Green, foul personal shooting;2freethrow;",65-65,player_event,2,23.6,foul_committed,shooting
+6626536,2nd Half,272,00:23:60,Eastern Mich.,Coastal Carolina,Eastern Mich.,Mohammad Habhab,"Mohammad Habhab, foulon",65-65,player_event,2,23.6,foul_drawn,
+6626536,2nd Half,287,00:08:30,Eastern Mich.,Coastal Carolina,Coastal Carolina,Darius Washington III,"Darius Washington III, foul personal 2freethrow;",67-65,player_event,2,8.3,foul_committed,personal
+6626536,2nd Half,289,00:08:30,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jabri Fitzpatrick,"Jabri Fitzpatrick, foulon",67-65,player_event,2,8.3,foul_drawn,
+6626536,2nd Half,295,00:01:80,Eastern Mich.,Coastal Carolina,Coastal Carolina,Jaylen Cross,"Jaylen Cross, foul personal 2freethrow;",69-67,player_event,2,1.8,foul_committed,personal
+6626536,2nd Half,296,00:01:80,Eastern Mich.,Coastal Carolina,Eastern Mich.,Jaiden Martin,"Jaiden Martin, foulon",69-67,player_event,2,1.8,foul_drawn,

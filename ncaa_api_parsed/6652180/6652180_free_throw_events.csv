@@ -1,0 +1,6 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6652180,1st Half,225,01:48,Drexel,Virginia,Virginia,Elijah Gertrude,"Elijah Gertrude, freethrow 2of2 missed",22-49,player_event,235,Elijah Gertrude misses regular free throw 2 of 2,1,108.0,free_throw,2,2,missed,False,False,False
+6652180,2nd Half,122,10:17,Drexel,Virginia,Virginia,Martin Carrere,"Martin Carrere, freethrow 2of2 missed",42-61,player_event,129,Martin Carrere misses regular free throw 2 of 2,2,617.0,free_throw,2,2,missed,False,False,False
+6652180,2nd Half,181,05:43,Drexel,Virginia,Drexel,BJ Brown,"BJ Brown, freethrow 2of2 missed",49-73,player_event,196,BJ Brown misses regular free throw 2 of 2,2,343.0,free_throw,2,2,missed,False,False,False
+6652180,2nd Half,197,04:32,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, freethrow 2of2 missed",49-78,player_event,211,Johann Grünloh misses regular free throw 2 of 2,2,272.0,free_throw,2,2,missed,False,False,False
+6652180,2nd Half,238,01:54,Drexel,Virginia,Virginia,Favour Ibe,"Favour Ibe, freethrow 2of2 missed",51-86,player_event,256,Favour Ibe misses regular free throw 2 of 2,2,114.0,free_throw,2,2,missed,False,False,False

@@ -1,0 +1,36 @@
+Reading ncaa_pbp_test\6645019_raw.html
+'1st Half'
+'2nd Half'
+'1st OT'
+'2nd OT'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+     team  points  est_possessions  off_eff  def_eff
+   Tulane     100             85.8    116.5    115.7
+UT Martin      98             84.7    115.7    116.5
+
+TEAM MINUTES VALIDATION
+     team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+   Tulane        15000.0       10             15000  -1.818989e-12          250.0       PASS
+UT Martin        15000.0       10             15000   0.000000e+00          250.0       PASS
+
+LINEUP VALIDATION
+FAIL
+
+LINEUP ERRORS
+  team  period  clock                                        error
+Tulane       3    6.2   TJ Nadeau subbed in but was already active
+Tulane       3    6.2 Joah Chappelle subbed out but was not active
+
+Analytically final: no qualifying play
+
+ANALYTICALLY FINAL TRANSITIONS
+No changes in status.
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+     team  points est_possessions  off_eff  def_eff
+   Tulane     100          85.850    116.5    115.7
+UT Martin      98          84.725    115.7    116.5
+Game ID: 6645019
+Total records: 735
+Periods found: 4

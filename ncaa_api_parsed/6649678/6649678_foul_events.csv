@@ -1,0 +1,63 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6649678,1st Half,5,19:18,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul shooting",2-0,player_event,6,Isaiah Malone shooting foul (Riley Fox draws the foul),1,1158.0,foul_committed,shooting
+6649678,1st Half,6,19:18,Yale,UCF,Yale,Riley Fox,"Riley Fox, foulon",2-0,player_event,6,Isaiah Malone shooting foul (Riley Fox draws the foul),1,1158.0,foul_drawn,
+6649678,1st Half,8,19:03,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, foul shooting",3-0,player_event,8,Daniel Ogunyemi shooting foul (Isaiah Malone draws the foul),1,1143.0,foul_committed,shooting
+6649678,1st Half,9,19:03,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, foulon",3-0,player_event,8,Daniel Ogunyemi shooting foul (Isaiah Malone draws the foul),1,1143.0,foul_drawn,
+6649678,1st Half,34,15:53,Yale,UCF,Yale,Riley Fox,"Riley Fox, foul shooting",8-3,player_event,40,Riley Fox shooting foul (Riley Kugel draws the foul),1,953.0,foul_committed,shooting
+6649678,1st Half,35,15:53,Yale,UCF,UCF,Riley Kugel,"Riley Kugel, foulon",8-3,player_event,40,Riley Fox shooting foul (Riley Kugel draws the foul),1,953.0,foul_drawn,
+6649678,1st Half,57,13:25,Yale,UCF,Yale,Courtney Wallace,"Courtney Wallace, foul personal",14-8,player_event,65,Courtney Wallace personal foul (Arturo Dean draws the foul),1,805.0,foul_committed,personal
+6649678,1st Half,58,13:25,Yale,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",14-8,player_event,65,Courtney Wallace personal foul (Arturo Dean draws the foul),1,805.0,foul_drawn,
+6649678,1st Half,66,13:19,Yale,UCF,Yale,Jordan Brathwaite,"Jordan Brathwaite, foul shooting",14-10,player_event,73,Jordan Brathwaite shooting foul (Dior Johnson draws the foul),1,799.0,foul_committed,shooting
+6649678,1st Half,67,13:19,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",14-10,player_event,73,Jordan Brathwaite shooting foul (Dior Johnson draws the foul),1,799.0,foul_drawn,
+6649678,1st Half,68,13:02,Yale,UCF,UCF,Riley Kugel,"Riley Kugel, foul personal",14-11,player_event,74,Riley Kugel personal foul (Jack Sullivan draws the foul),1,782.0,foul_committed,personal
+6649678,1st Half,69,13:02,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, foulon",14-11,player_event,74,Riley Kugel personal foul (Jack Sullivan draws the foul),1,782.0,foul_drawn,
+6649678,1st Half,78,11:54,Yale,UCF,Yale,Jordan Brathwaite,"Jordan Brathwaite, foul personal",16-11,player_event,84,Jordan Brathwaite personal foul (Dior Johnson draws the foul),1,714.0,foul_committed,personal
+6649678,1st Half,79,11:54,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",16-11,player_event,84,Jordan Brathwaite personal foul (Dior Johnson draws the foul),1,714.0,foul_drawn,
+6649678,1st Half,96,10:28,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul personal",18-11,player_event,105,Isaiah Malone personal foul (Daniel Ogunyemi draws the foul),1,628.0,foul_committed,personal
+6649678,1st Half,97,10:28,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, foulon",18-11,player_event,105,Isaiah Malone personal foul (Daniel Ogunyemi draws the foul),1,628.0,foul_drawn,
+6649678,1st Half,106,08:38,Yale,UCF,Yale,Connor May,"Connor May, foul personal",27-16,player_event,114,Connor May personal foul (Lewis Walker draws the foul),1,518.0,foul_committed,personal
+6649678,1st Half,107,08:38,Yale,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",27-16,player_event,114,Connor May personal foul (Lewis Walker draws the foul),1,518.0,foul_drawn,
+6649678,1st Half,122,08:11,Yale,UCF,UCF,Riley Kugel,"Riley Kugel, foul personal",27-18,player_event,131,Riley Kugel personal foul (Jordan Brathwaite draws the foul),1,491.0,foul_committed,personal
+6649678,1st Half,123,08:11,Yale,UCF,Yale,Jordan Brathwaite,"Jordan Brathwaite, foulon",27-18,player_event,131,Riley Kugel personal foul (Jordan Brathwaite draws the foul),1,491.0,foul_drawn,
+6649678,1st Half,163,04:14,Yale,UCF,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, foul shooting",35-22,player_event,179,Daniel Ogunyemi shooting foul (Jason Asemota draws the foul),1,254.0,foul_committed,shooting
+6649678,1st Half,164,04:14,Yale,UCF,UCF,Jason Asemota,"Jason Asemota, foulon",35-22,player_event,179,Daniel Ogunyemi shooting foul (Jason Asemota draws the foul),1,254.0,foul_drawn,
+6649678,1st Half,171,03:56,Yale,UCF,Yale,Riley Fox,"Riley Fox, foul personal",35-24,player_event,186,Riley Fox personal foul (Dior Johnson draws the foul),1,236.0,foul_committed,personal
+6649678,1st Half,172,03:56,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",35-24,player_event,186,Riley Fox personal foul (Dior Johnson draws the foul),1,236.0,foul_drawn,
+6649678,1st Half,174,03:51,Yale,UCF,UCF,Cayden Vasko,"Cayden Vasko, foul personal",35-26,player_event,188,Cayden Vasko personal foul (Trevor Mullin draws the foul),1,231.0,foul_committed,personal
+6649678,1st Half,175,03:51,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foulon",35-26,player_event,188,Cayden Vasko personal foul (Trevor Mullin draws the foul),1,231.0,foul_drawn,
+6649678,1st Half,183,02:34,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, foul personal",37-26,player_event,199,Jack Sullivan personal foul (Dior Johnson draws the foul),1,154.0,foul_committed,personal
+6649678,1st Half,184,02:34,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",37-26,player_event,199,Jack Sullivan personal foul (Dior Johnson draws the foul),1,154.0,foul_drawn,
+6649678,1st Half,194,01:52,Yale,UCF,UCF,Carmelo Pacheco,"Carmelo Pacheco, foul personal",37-30,player_event,209,Carmelo Pacheco personal foul (Trevor Mullin draws the foul),1,112.0,foul_committed,personal
+6649678,1st Half,195,01:52,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foulon",37-30,player_event,209,Carmelo Pacheco personal foul (Trevor Mullin draws the foul),1,112.0,foul_drawn,
+6649678,1st Half,203,01:14,Yale,UCF,Yale,Courtney Wallace,"Courtney Wallace, foul shooting",42-36,player_event,217,Courtney Wallace shooting foul (Dior Johnson draws the foul),1,74.0,foul_committed,shooting
+6649678,1st Half,204,01:14,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",42-36,player_event,217,Courtney Wallace shooting foul (Dior Johnson draws the foul),1,74.0,foul_drawn,
+6649678,2nd Half,14,19:27,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foul shooting",42-39,player_event,14,Trevor Mullin shooting foul (Arturo Dean draws the foul),2,1167.0,foul_committed,shooting
+6649678,2nd Half,15,19:27,Yale,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",42-39,player_event,14,Trevor Mullin shooting foul (Arturo Dean draws the foul),2,1167.0,foul_drawn,
+6649678,2nd Half,35,17:04,Yale,UCF,Yale,Jack Sullivan,"Jack Sullivan, foul personal",44-45,player_event,38,Jack Sullivan personal foul (Dior Johnson draws the foul),2,1024.0,foul_committed,personal
+6649678,2nd Half,36,17:04,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",44-45,player_event,38,Jack Sullivan personal foul (Dior Johnson draws the foul),2,1024.0,foul_drawn,
+6649678,2nd Half,39,16:49,Yale,UCF,UCF,Arturo Dean,"Arturo Dean, foul personal",44-47,player_event,41,Arturo Dean personal foul (Trevor Mullin draws the foul),2,1009.0,foul_committed,personal
+6649678,2nd Half,40,16:49,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foulon",44-47,player_event,41,Arturo Dean personal foul (Trevor Mullin draws the foul),2,1009.0,foul_drawn,
+6649678,2nd Half,59,15:00,Yale,UCF,UCF,Riley Kugel,"Riley Kugel, foul shooting",46-49,player_event,62,Riley Kugel shooting foul (Jordan Brathwaite draws the foul),2,900.0,foul_committed,shooting
+6649678,2nd Half,60,15:00,Yale,UCF,Yale,Jordan Brathwaite,"Jordan Brathwaite, foulon",46-49,player_event,62,Riley Kugel shooting foul (Jordan Brathwaite draws the foul),2,900.0,foul_drawn,
+6649678,2nd Half,71,13:25,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foul shooting",49-51,player_event,76,Elijah Hulsewe shooting foul (Jordan Brathwaite draws the foul),2,805.0,foul_committed,shooting
+6649678,2nd Half,72,13:25,Yale,UCF,Yale,Jordan Brathwaite,"Jordan Brathwaite, foulon",49-51,player_event,76,Elijah Hulsewe shooting foul (Jordan Brathwaite draws the foul),2,805.0,foul_drawn,
+6649678,2nd Half,81,13:07,Yale,UCF,Yale,Connor May,"Connor May, foul shooting",50-51,player_event,85,Connor May shooting foul (Lewis Walker draws the foul),2,787.0,foul_committed,shooting
+6649678,2nd Half,82,13:07,Yale,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",50-51,player_event,85,Connor May shooting foul (Lewis Walker draws the foul),2,787.0,foul_drawn,
+6649678,2nd Half,95,11:37,Yale,UCF,Yale,Jordan Brathwaite,"Jordan Brathwaite, foul personal",56-54,player_event,100,Jordan Brathwaite personal foul (Dior Johnson draws the foul),2,697.0,foul_committed,personal
+6649678,2nd Half,96,11:37,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",56-54,player_event,100,Jordan Brathwaite personal foul (Dior Johnson draws the foul),2,697.0,foul_drawn,
+6649678,2nd Half,115,10:12,Yale,UCF,Yale,Jonas Oware,"Jonas Oware, foul shooting",59-60,player_event,120,Jonas Oware shooting foul (Riley Kugel draws the foul),2,612.0,foul_committed,shooting
+6649678,2nd Half,116,10:12,Yale,UCF,UCF,Riley Kugel,"Riley Kugel, foulon",59-60,player_event,120,Jonas Oware shooting foul (Riley Kugel draws the foul),2,612.0,foul_drawn,
+6649678,2nd Half,135,09:01,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foul personal",61-63,player_event,141,Trevor Mullin personal foul (Dior Johnson draws the foul),2,541.0,foul_committed,personal
+6649678,2nd Half,136,09:01,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",61-63,player_event,141,Trevor Mullin personal foul (Dior Johnson draws the foul),2,541.0,foul_drawn,
+6649678,2nd Half,152,08:14,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foul shooting",61-70,player_event,157,Trevor Mullin shooting foul (Arturo Dean draws the foul),2,494.0,foul_committed,shooting
+6649678,2nd Half,153,08:14,Yale,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",61-70,player_event,157,Trevor Mullin shooting foul (Arturo Dean draws the foul),2,494.0,foul_drawn,
+6649678,2nd Half,198,02:56,Yale,UCF,UCF,Arturo Dean,"Arturo Dean, foul shooting",69-82,player_event,213,Arturo Dean shooting foul (Riley Fox draws the foul),2,176.0,foul_committed,shooting
+6649678,2nd Half,199,02:56,Yale,UCF,Yale,Riley Fox,"Riley Fox, foulon",69-82,player_event,213,Arturo Dean shooting foul (Riley Fox draws the foul),2,176.0,foul_drawn,
+6649678,2nd Half,203,02:35,Yale,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foul personal",70-82,player_event,218,Elijah Hulsewe personal foul (Riley Fox draws the foul),2,155.0,foul_committed,personal
+6649678,2nd Half,204,02:35,Yale,UCF,Yale,Riley Fox,"Riley Fox, foulon",70-82,player_event,218,Elijah Hulsewe personal foul (Riley Fox draws the foul),2,155.0,foul_drawn,
+6649678,2nd Half,211,01:40,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foul shooting",70-82,player_event,227,Trevor Mullin shooting foul (Arturo Dean draws the foul),2,100.0,foul_committed,shooting
+6649678,2nd Half,212,01:40,Yale,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",70-82,player_event,227,Trevor Mullin shooting foul (Arturo Dean draws the foul),2,100.0,foul_drawn,
+6649678,2nd Half,220,01:24,Yale,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul shooting",72-85,player_event,235,Isaiah Malone shooting foul (Trevor Mullin draws the foul),2,84.0,foul_committed,shooting
+6649678,2nd Half,221,01:24,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foulon",72-85,player_event,235,Isaiah Malone shooting foul (Trevor Mullin draws the foul),2,84.0,foul_drawn,
+6649678,2nd Half,224,00:48,Yale,UCF,UCF,Dior Johnson,"Dior Johnson, foul personal",73-87,player_event,238,Dior Johnson personal foul (Trevor Mullin draws the foul),2,48.0,foul_committed,personal
+6649678,2nd Half,225,00:48,Yale,UCF,Yale,Trevor Mullin,"Trevor Mullin, foulon",73-87,player_event,238,Dior Johnson personal foul (Trevor Mullin draws the foul),2,48.0,foul_drawn,

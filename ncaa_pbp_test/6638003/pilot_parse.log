@@ -1,0 +1,38 @@
+Downloading NCAA game 6638003 from https://stats.ncaa.org/contests/6638003/play_by_play
+'1st Half'
+'2nd Half'
+Raw HTML saved to C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6638003\6638003_raw.html
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+            team  points  est_possessions  off_eff  def_eff
+         IU Indy     113             88.8    127.3     87.4
+Miami-Middletown      76             87.0     87.4    127.3
+
+TEAM MINUTES VALIDATION
+            team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+         IU Indy        12000.0       13             12000            0.0          200.0       PASS
+Miami-Middletown        12000.0       12             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 12:45:00 (45-77)
+Sustained analytically final: 2nd Half 12:20:00 (47-79)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 12:45:00 (45-77) — Ramy Ahmed, substitution in
+Left analytically final: 2nd Half 12:45:00 (46-77) — Tayvon Smith, freethrow 1of2 2ndchance;  made
+Entered analytically final: 2nd Half 12:20:00 (47-79) — Manasseh Stackhouse, block
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+            team  points est_possessions  off_eff  def_eff
+         IU Indy      79          63.025    125.3     79.5
+Miami-Middletown      46          57.875     79.5    125.3
+Game ID: 6638003
+Total records: 739
+Periods found: 2

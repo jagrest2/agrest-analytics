@@ -1,0 +1,17 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653361,1st Half,30,16:27,Andrew (GA),Georgia St.,Andrew (GA),J'mari Greene,"J'mari Greene, turnover out of bounds",9-14,player_event,32,J'mari Greene turnover (out of bounds),1,987.0,turnover,player,other
+6653361,1st Half,71,13:34,Andrew (GA),Georgia St.,Georgia St.,Mason Nicholson,"Mason Nicholson, turnover out of bounds",12-22,player_event,73,Mason Nicholson turnover (out of bounds),1,814.0,turnover,player,other
+6653361,1st Half,151,07:35,Andrew (GA),Georgia St.,Andrew (GA),K'Shawn Scott,"K'Shawn Scott, turnover badpass",21-34,player_event,158,K'Shawn Scott turnover (bad pass),1,455.0,turnover,player,bad_pass
+6653361,1st Half,183,05:17,Andrew (GA),Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, turnover lostball",24-38,player_event,190,Jacob Meyer turnover (lost ball),1,317.0,turnover,player,lost_ball
+6653361,1st Half,189,04:39,Andrew (GA),Georgia St.,Andrew (GA),J'mari Greene,"J'mari Greene, turnover badpass",26-40,player_event,196,J'mari Greene turnover (bad pass),1,279.0,turnover,player,bad_pass
+6653361,1st Half,230,01:39,Andrew (GA),Georgia St.,Georgia St.,David Thomas,"David Thomas, turnover lostball",32-44,player_event,237,David Thomas turnover (lost ball),1,99.0,turnover,player,lost_ball
+6653361,2nd Half,23,19:21,Andrew (GA),Georgia St.,Andrew (GA),Amir Rosa,"Amir Rosa, turnover lostball",32-50,player_event,23,Amir Rosa turnover (lost ball),2,1161.0,turnover,player,lost_ball
+6653361,2nd Half,32,18:17,Andrew (GA),Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, turnover badpass",34-52,player_event,33,Jacob Meyer turnover (bad pass),2,1097.0,turnover,player,bad_pass
+6653361,2nd Half,51,16:45,Andrew (GA),Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, turnover lostball",36-55,player_event,51,Jacob Meyer turnover (lost ball),2,1005.0,turnover,player,lost_ball
+6653361,2nd Half,66,15:36,Andrew (GA),Georgia St.,Georgia St.,Orion Wilson,"Orion Wilson, turnover offensive",38-58,player_event,65,Orion Wilson turnover (offensive foul),2,936.0,turnover,player,offensive
+6653361,2nd Half,85,14:58,Andrew (GA),Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, turnover lostball",38-61,player_event,83,Christopher Jones turnover (lost ball),2,898.0,turnover,player,lost_ball
+6653361,2nd Half,120,11:58,Andrew (GA),Georgia St.,Andrew (GA),Lavaris Morgan,"Lavaris Morgan, turnover badpass",43-73,player_event,116,Lavaris Morgan turnover (bad pass),2,718.0,turnover,player,bad_pass
+6653361,2nd Half,181,07:34,Andrew (GA),Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, turnover badpass",51-91,player_event,177,Jacob Meyer turnover (bad pass),2,454.0,turnover,player,bad_pass
+6653361,2nd Half,220,05:11,Andrew (GA),Georgia St.,Andrew (GA),James Raymond,"James Raymond, turnover badpass",54-97,player_event,218,James Raymond turnover (bad pass),2,311.0,turnover,player,bad_pass
+6653361,2nd Half,231,04:20,Andrew (GA),Georgia St.,Georgia St.,Owen Augunas,"Owen Augunas, turnover lostball",54-99,player_event,230,Owen Augunas turnover (lost ball),2,260.0,turnover,player,lost_ball
+6653361,2nd Half,270,00:40,Andrew (GA),Georgia St.,Andrew (GA),Kendall Heard,"Kendall Heard, turnover lostball",59-111,player_event,270,Kendall Heard turnover (lost ball),2,40.0,turnover,player,lost_ball

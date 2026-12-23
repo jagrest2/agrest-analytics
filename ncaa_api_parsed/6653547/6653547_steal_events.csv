@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653547,1st Half,24,17:56,Ottawa (KS),Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, steal",1-4,player_event,29,Jackson Harding turnover (lost ball) (Jaylen Lawal steals),1,1076.0,steal
+6653547,1st Half,32,16:35,Ottawa (KS),Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, steal",1-7,player_event,39,Aries Hull turnover (bad pass) (Jaylen Lawal steals),1,995.0,steal
+6653547,1st Half,58,14:55,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, steal",1-9,player_event,67,Jayven Price turnover (bad pass) (Myles Rigsby steals),1,895.0,steal
+6653547,1st Half,80,13:28,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, steal",1-9,player_event,95,Aleksa Dimitrijevic turnover (lost ball) (Aiden Olmestead steals),1,808.0,steal
+6653547,1st Half,89,12:25,Ottawa (KS),Tulsa,Tulsa,Mike Williams III,"Mike Williams III, steal",1-9,player_event,106,Jayven Price turnover (lost ball) (Mike Williams III steals),1,745.0,steal
+6653547,1st Half,98,12:01,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, steal",1-11,player_event,115,Aiden Olmestead turnover (bad pass) (Denton Forsythe steals),1,721.0,steal
+6653547,1st Half,112,11:15,Ottawa (KS),Tulsa,Tulsa,Derelle Desire,"Derelle Desire, steal",1-16,player_event,130,Micah Willis turnover (lost ball) (Derelle Desire steals),1,675.0,steal
+6653547,1st Half,146,08:18,Ottawa (KS),Tulsa,Tulsa,Macon Emory,"Macon Emory, steal",6-22,player_event,168,Aiden Olmestead turnover (lost ball) (Macon Emory steals),1,498.0,steal
+6653547,1st Half,158,06:36,Ottawa (KS),Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, steal",6-31,player_event,180,Seb Khan turnover (lost ball) (Jaylen Lawal steals),1,396.0,steal
+6653547,1st Half,177,04:51,Ottawa (KS),Tulsa,Tulsa,Brent Moss,"Brent Moss, steal",7-33,player_event,202,Jackson Harding turnover (bad pass) (Brent Moss steals),1,291.0,steal
+6653547,1st Half,216,02:37,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, steal",10-36,player_event,241,Mike Williams III turnover (bad pass) (Aiden Olmestead steals),1,157.0,steal
+6653547,1st Half,232,01:23,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, steal",12-39,player_event,256,Mike Williams III turnover (lost ball) (Jackson Harding steals),1,83.0,steal
+6653547,1st Half,233,01:07,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, steal",12-39,player_event,257,Seb Khan turnover (bad pass) (Denton Forsythe steals),1,67.0,steal
+6653547,2nd Half,25,17:42,Ottawa (KS),Tulsa,Tulsa,Chris Loofe,"Chris Loofe, steal",15-51,player_event,26,Seb Khan turnover (lost ball) (Chris Loofe steals),2,1062.0,steal
+6653547,2nd Half,66,14:53,Ottawa (KS),Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, steal",23-61,player_event,64,Jayven Price turnover (lost ball) (Jaylen Lawal steals),2,893.0,steal
+6653547,2nd Half,94,12:52,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, steal",28-61,player_event,92,Aleksa Dimitrijevic turnover (bad pass) (Jayven Price steals),2,772.0,steal
+6653547,2nd Half,96,12:46,Ottawa (KS),Tulsa,Tulsa,Mike Williams III,"Mike Williams III, steal",28-61,player_event,94,Jayven Price turnover (bad pass) (Mike Williams III steals),2,766.0,steal
+6653547,2nd Half,145,08:02,Ottawa (KS),Tulsa,Tulsa,Mike Williams III,"Mike Williams III, steal",35-75,player_event,147,Josiah Pattinson turnover (bad pass) (Mike Williams III steals),2,482.0,steal
+6653547,2nd Half,149,07:48,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, steal",35-77,player_event,151,Aiden Olmestead turnover (lost ball) (Denton Forsythe steals),2,468.0,steal
+6653547,2nd Half,158,07:36,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, steal",35-77,player_event,160,Kobi Williams turnover (bad pass) (Aiden Olmestead steals),2,456.0,steal
+6653547,2nd Half,182,05:24,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, steal",43-81,player_event,184,Deng Luwal turnover (lost ball) (Myles Rigsby steals),2,324.0,steal
+6653547,2nd Half,197,04:36,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, steal",43-84,player_event,200,Josiah Pattinson turnover (bad pass) (Denton Forsythe steals),2,276.0,steal
+6653547,2nd Half,205,04:21,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, steal",43-86,player_event,207,Alex Russell turnover (bad pass) (Denton Forsythe steals),2,261.0,steal
+6653547,2nd Half,222,03:17,Ottawa (KS),Tulsa,Tulsa,Carter Benton,"Carter Benton, steal",43-89,player_event,223,Heustin Stroops turnover (bad pass) (Carter Benton steals),2,197.0,steal
+6653547,2nd Half,231,02:07,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, steal",45-94,player_event,233,Carlos Arocho turnover (lost ball) (Denton Forsythe steals),2,127.0,steal

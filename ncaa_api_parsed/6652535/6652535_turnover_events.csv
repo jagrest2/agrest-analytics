@@ -1,0 +1,37 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652535,1st Half,23,17:29,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, turnover offensive",5-3,player_event,25,Jaxson Provost turnover (offensive foul),1,1049.0,turnover,player,offensive
+6652535,1st Half,31,16:19,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, turnover lostball",5-7,player_event,34,Jaxson Provost turnover (lost ball),1,979.0,turnover,player,lost_ball
+6652535,1st Half,37,16:04,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, turnover badpass",5-9,player_event,39,Jaxson Provost turnover (bad pass),1,964.0,turnover,player,bad_pass
+6652535,1st Half,65,14:01,Eureka,SIUE,Eureka,Nolan Kerr,"Nolan Kerr, turnover badpass",5-16,player_event,70,Nolan Kerr turnover (bad pass),1,841.0,turnover,player,bad_pass
+6652535,1st Half,76,13:37,Eureka,SIUE,SIUE,Belal Sohaib,"Belal Sohaib, turnover traveling",5-17,player_event,82,Belal Sohaib turnover (traveling),1,817.0,turnover,player,travel
+6652535,1st Half,90,11:18,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, turnover lostball",7-21,player_event,96,Jaxson Provost turnover (lost ball),1,678.0,turnover,player,lost_ball
+6652535,1st Half,108,09:52,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, turnover badpass",7-24,player_event,115,Jaxson Provost turnover (bad pass),1,592.0,turnover,player,bad_pass
+6652535,1st Half,120,09:36,Eureka,SIUE,Eureka,Brady Doss,"Brady Doss, turnover lostball",7-24,player_event,128,Brady Doss turnover (lost ball),1,576.0,turnover,player,lost_ball
+6652535,1st Half,153,06:53,Eureka,SIUE,Eureka,Keon Talgo,"Keon Talgo, turnover badpass",10-30,player_event,167,Keon Talgo turnover (bad pass),1,413.0,turnover,player,bad_pass
+6652535,1st Half,176,04:37,Eureka,SIUE,SIUE,Dehrio McCaskill,"Dehrio McCaskill, turnover out of bounds",12-32,player_event,193,Dehrio McCaskill turnover (out of bounds),1,277.0,turnover,player,other
+6652535,1st Half,182,03:54,Eureka,SIUE,SIUE,Gianni Cobb,"Gianni Cobb, turnover badpass",15-32,player_event,201,Gianni Cobb turnover (bad pass),1,234.0,turnover,player,bad_pass
+6652535,1st Half,197,02:10,Eureka,SIUE,Eureka,Aleix Grano,"Aleix Grano, turnover lostball",17-34,player_event,218,Aleix Grano turnover (lost ball),1,130.0,turnover,player,lost_ball
+6652535,1st Half,210,01:07,Eureka,SIUE,Eureka,Larry Olivier,"Larry Olivier, turnover lostball",17-38,player_event,231,Larry Olivier turnover (lost ball),1,67.0,turnover,player,lost_ball
+6652535,2nd Half,16,18:36,Eureka,SIUE,Eureka,Santino Ruma,"Santino Ruma, turnover traveling",19-41,player_event,17,Santino Ruma turnover (traveling),2,1116.0,turnover,player,travel
+6652535,2nd Half,30,17:16,Eureka,SIUE,Eureka,Red Devils,"Red Devils, turnover shot clock violation",21-46,player_event,29,Red Devils turnover (shot clock violation),2,1036.0,turnover,player,other
+6652535,2nd Half,83,12:29,Eureka,SIUE,Eureka,Aleix Grano,"Aleix Grano, turnover lostball",33-54,player_event,88,Aleix Grano turnover (lost ball),2,749.0,turnover,player,lost_ball
+6652535,2nd Half,86,12:09,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, turnover lostball",33-56,player_event,91,Jaxson Provost turnover (lost ball),2,729.0,turnover,player,lost_ball
+6652535,2nd Half,88,12:04,Eureka,SIUE,SIUE,Jordan Pickett,"Jordan Pickett, turnover badpass",33-56,player_event,93,Jordan Pickett turnover (bad pass),2,724.0,turnover,player,bad_pass
+6652535,2nd Half,107,10:33,Eureka,SIUE,Eureka,Caden Latta,"Caden Latta, turnover badpass",33-60,player_event,112,Caden Latta turnover (bad pass),2,633.0,turnover,player,bad_pass
+6652535,2nd Half,113,10:18,Eureka,SIUE,Eureka,Brady Doss,"Brady Doss, turnover lostball",33-60,player_event,120,Brady Doss turnover (lost ball),2,618.0,turnover,player,lost_ball
+6652535,2nd Half,117,09:49,Eureka,SIUE,Eureka,Brady Doss,"Brady Doss, turnover lostball",33-62,player_event,124,Brady Doss turnover (lost ball),2,589.0,turnover,player,lost_ball
+6652535,2nd Half,126,08:58,Eureka,SIUE,Eureka,Aleix Grano,"Aleix Grano, turnover badpass",33-64,player_event,133,Aleix Grano turnover (bad pass),2,538.0,turnover,player,bad_pass
+6652535,2nd Half,132,08:02,Eureka,SIUE,SIUE,Brennan Miller,"Brennan Miller, turnover lostball",33-66,player_event,140,Brennan Miller turnover (lost ball),2,482.0,turnover,player,lost_ball
+6652535,2nd Half,134,07:57,Eureka,SIUE,Eureka,Aleix Grano,"Aleix Grano, turnover badpass",33-66,player_event,142,Aleix Grano turnover (bad pass),2,477.0,turnover,player,bad_pass
+6652535,2nd Half,139,07:30,Eureka,SIUE,Eureka,Undrell Alexander,"Undrell Alexander, turnover badpass",33-68,player_event,148,Undrell Alexander turnover (bad pass),2,450.0,turnover,player,bad_pass
+6652535,2nd Half,143,06:47,Eureka,SIUE,Eureka,Red Devils,"Red Devils, turnover shot clock violation",33-70,player_event,152,Red Devils turnover (shot clock violation),2,407.0,turnover,player,other
+6652535,2nd Half,159,05:53,Eureka,SIUE,SIUE,Gestin Liberis,"Gestin Liberis, turnover offensive",35-72,player_event,169,Gestin Liberis turnover (offensive foul),2,353.0,turnover,player,offensive
+6652535,2nd Half,160,05:37,Eureka,SIUE,Eureka,Brady Doss,"Brady Doss, turnover badpass",35-72,player_event,170,Brady Doss turnover (bad pass),2,337.0,turnover,player,bad_pass
+6652535,2nd Half,170,04:35,Eureka,SIUE,Eureka,Red Devils,"Red Devils, turnover shot clock violation",35-74,player_event,179,Red Devils turnover (shot clock violation),2,275.0,turnover,player,other
+6652535,2nd Half,177,03:37,Eureka,SIUE,Eureka,Larry Olivier,"Larry Olivier, turnover lostball",38-79,player_event,186,Larry Olivier turnover (lost ball),2,217.0,turnover,player,lost_ball
+6652535,2nd Half,191,03:02,Eureka,SIUE,Eureka,Travis Corey,"Travis Corey, turnover lostball",38-82,player_event,199,Travis Corey turnover (lost ball),2,182.0,turnover,player,lost_ball
+6652535,2nd Half,200,02:51,Eureka,SIUE,SIUE,Iwo Baganc,"Iwo Baganc, turnover offensive",38-82,player_event,207,Iwo Baganc turnover (offensive foul),2,171.0,turnover,player,offensive
+6652535,2nd Half,201,02:34,Eureka,SIUE,Eureka,Kaden Nauman,"Kaden Nauman, turnover out of bounds",38-82,player_event,208,Kaden Nauman turnover (out of bounds),2,154.0,turnover,player,other
+6652535,2nd Half,210,01:22,Eureka,SIUE,Eureka,Myles Aukes,"Myles Aukes, turnover lostball",38-87,player_event,218,Myles Aukes turnover (lost ball),2,82.0,turnover,player,lost_ball
+6652535,2nd Half,215,00:53,Eureka,SIUE,SIUE,Iwo Baganc,"Iwo Baganc, turnover lostball",38-89,player_event,224,Iwo Baganc turnover (lost ball),2,53.0,turnover,player,lost_ball
+6652535,2nd Half,217,00:50,Eureka,SIUE,Eureka,Travis Corey,"Travis Corey, turnover badpass",38-89,player_event,226,Travis Corey turnover (bad pass),2,50.0,turnover,player,bad_pass

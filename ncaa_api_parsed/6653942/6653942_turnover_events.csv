@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653942,1st Half,8,19:02,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, turnover out of bounds",0-2,player_event,10,Ousseynou Sambe turnover (out of bounds),1,1142.0,turnover,player,other
+6653942,1st Half,56,14:50,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover badpass",5-6,player_event,67,Krystian Lewis turnover (bad pass),1,890.0,turnover,player,bad_pass
+6653942,1st Half,63,13:48,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, turnover lostball",5-6,player_event,76,Davi Remagen turnover (lost ball),1,828.0,turnover,player,lost_ball
+6653942,1st Half,65,13:34,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, turnover lostball",5-6,player_event,78,KJ Greene turnover (lost ball),1,814.0,turnover,player,lost_ball
+6653942,1st Half,129,10:23,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, turnover lostball",14-15,player_event,136,Filip Petkovski turnover (lost ball),1,623.0,turnover,player,lost_ball
+6653942,1st Half,144,09:06,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover badpass",17-15,player_event,152,Tyler Ringgold turnover (bad pass),1,546.0,turnover,player,bad_pass
+6653942,1st Half,157,08:15,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, turnover badpass",20-15,player_event,164,KJ Greene turnover (bad pass),1,495.0,turnover,player,bad_pass
+6653942,1st Half,186,06:29,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, turnover badpass",23-23,player_event,191,Vladimir Khryapa turnover (bad pass),1,389.0,turnover,player,bad_pass
+6653942,1st Half,248,01:19,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover lostball",31-32,player_event,258,Krystian Lewis turnover (lost ball),1,79.0,turnover,player,lost_ball
+6653942,2nd Half,5,19:51,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",37-35,player_event,5,Kaan Onat turnover (lost ball),2,1191.0,turnover,player,lost_ball
+6653942,2nd Half,7,19:28,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, turnover offensive",37-37,player_event,7,Ousseynou Sambe turnover (offensive foul),2,1168.0,turnover,player,offensive
+6653942,2nd Half,17,18:18,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, turnover badpass",38-42,player_event,16,Vladimir Khryapa turnover (bad pass),2,1098.0,turnover,player,bad_pass
+6653942,2nd Half,90,11:50,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, turnover lostball",57-55,player_event,91,Nikas Stuknys turnover (lost ball),2,710.0,turnover,player,lost_ball
+6653942,2nd Half,146,07:44,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",66-61,player_event,149,Kaan Onat turnover (lost ball),2,464.0,turnover,player,lost_ball
+6653942,2nd Half,158,06:44,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",66-65,player_event,160,Kaan Onat turnover (lost ball),2,404.0,turnover,player,lost_ball
+6653942,2nd Half,160,06:32,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover lostball",66-65,player_event,162,Tyler Ringgold turnover (lost ball),2,392.0,turnover,player,lost_ball
+6653942,2nd Half,174,05:27,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, turnover lostball",69-70,player_event,175,Davi Remagen turnover (lost ball),2,327.0,turnover,player,lost_ball
+6653942,2nd Half,178,05:14,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, turnover lostball",69-70,player_event,179,KJ Greene turnover (lost ball),2,314.0,turnover,player,lost_ball
+6653942,2nd Half,184,04:55,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",69-70,player_event,185,Kaan Onat turnover (lost ball),2,295.0,turnover,player,lost_ball
+6653942,1 OT,63,00:14,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover lostball",90-91,player_event,60,Krystian Lewis turnover (lost ball),3,14.0,turnover,player,lost_ball
+6653942,2 OT,4,04:44,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",91-91,player_event,4,Kaan Onat turnover (lost ball),4,284.0,turnover,player,lost_ball
+6653942,2 OT,42,02:04,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",96-98,player_event,42,Kaan Onat turnover (lost ball),4,124.0,turnover,player,lost_ball
+6653942,2 OT,54,01:26,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, turnover lostball",97-98,player_event,55,Sasha Savkov turnover (lost ball),4,86.0,turnover,player,lost_ball
+6653942,2 OT,66,00:18,UT Martin,Tulane,Tulane,Green Wave,"Green Wave, turnover shot clock violation",97-98,player_event,69,Green Wave turnover (shot clock violation),4,18.0,turnover,player,other
+6653942,2 OT,84,00:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, turnover badpass",98-100,player_event,85,Nikas Stuknys turnover (bad pass),4,0.0,turnover,player,bad_pass

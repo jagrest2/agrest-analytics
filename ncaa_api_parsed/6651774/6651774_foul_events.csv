@@ -1,0 +1,53 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651774,1st Half,9,18:56,Ripon,Milwaukee,Ripon,Jackson Flowers,"Jackson Flowers, foul shooting",0-2,player_event,12,Jackson Flowers shooting foul (Tre Norman draws the foul),1,1136.0,foul_committed,shooting
+6651774,1st Half,10,18:56,Ripon,Milwaukee,Milwaukee,Tre Norman,"Tre Norman, foulon",0-2,player_event,12,Jackson Flowers shooting foul (Tre Norman draws the foul),1,1136.0,foul_drawn,
+6651774,1st Half,57,15:40,Ripon,Milwaukee,Ripon,Michael Asman,"Michael Asman, foul personal",6-10,player_event,66,Michael Asman personal foul (Ben Akoro draws the foul),1,940.0,foul_committed,personal
+6651774,1st Half,58,15:40,Ripon,Milwaukee,Milwaukee,Ben Akoro,"Ben Akoro, foulon",6-10,player_event,66,Michael Asman personal foul (Ben Akoro draws the foul),1,940.0,foul_drawn,
+6651774,1st Half,65,14:50,Ripon,Milwaukee,Milwaukee,Chandler Jackson,"Chandler Jackson, foul personal",6-12,player_event,73,Chandler Jackson personal foul (Sam Leoni draws the foul),1,890.0,foul_committed,personal
+6651774,1st Half,66,14:50,Ripon,Milwaukee,Ripon,Sam Leoni,"Sam Leoni, foulon",6-12,player_event,73,Chandler Jackson personal foul (Sam Leoni draws the foul),1,890.0,foul_drawn,
+6651774,1st Half,73,14:17,Ripon,Milwaukee,Milwaukee,Jake Hansen,"Jake Hansen, foul personal",9-14,player_event,80,Jake Hansen personal foul (Landon Lee draws the foul),1,857.0,foul_committed,personal
+6651774,1st Half,74,14:17,Ripon,Milwaukee,Ripon,Landon Lee,"Landon Lee, foulon",9-14,player_event,80,Jake Hansen personal foul (Landon Lee draws the foul),1,857.0,foul_drawn,
+6651774,1st Half,82,13:38,Ripon,Milwaukee,Ripon,Jack Field,"Jack Field, foul shooting",9-18,player_event,89,Jack Field shooting foul (Nate Malosa draws the foul),1,818.0,foul_committed,shooting
+6651774,1st Half,83,13:38,Ripon,Milwaukee,Milwaukee,Nate Malosa,"Nate Malosa, foulon",9-18,player_event,89,Jack Field shooting foul (Nate Malosa draws the foul),1,818.0,foul_drawn,
+6651774,1st Half,121,11:08,Ripon,Milwaukee,Milwaukee,Jake Hansen,"Jake Hansen, foul shooting",13-21,player_event,132,Jake Hansen shooting foul (Jackson Flowers draws the foul),1,668.0,foul_committed,shooting
+6651774,1st Half,122,11:08,Ripon,Milwaukee,Ripon,Jackson Flowers,"Jackson Flowers, foulon",13-21,player_event,132,Jake Hansen shooting foul (Jackson Flowers draws the foul),1,668.0,foul_drawn,
+6651774,1st Half,169,06:56,Ripon,Milwaukee,Milwaukee,Al Amadou,"Al Amadou, foul personal",16-32,player_event,187,Al Amadou personal foul (Michael Asman draws the foul),1,416.0,foul_committed,personal
+6651774,1st Half,170,06:56,Ripon,Milwaukee,Ripon,Michael Asman,"Michael Asman, foulon",16-32,player_event,187,Al Amadou personal foul (Michael Asman draws the foul),1,416.0,foul_drawn,
+6651774,1st Half,196,05:47,Ripon,Milwaukee,Milwaukee,Ben Akoro,"Ben Akoro, foul personal",16-34,player_event,215,Ben Akoro personal foul (Landon Lee draws the foul),1,347.0,foul_committed,personal
+6651774,1st Half,197,05:47,Ripon,Milwaukee,Ripon,Landon Lee,"Landon Lee, foulon",16-34,player_event,215,Ben Akoro personal foul (Landon Lee draws the foul),1,347.0,foul_drawn,
+6651774,1st Half,204,05:13,Ripon,Milwaukee,Ripon,Jose Gonzales,"Jose Gonzales, foul shooting",19-36,player_event,223,Jose Gonzales shooting foul (Chandler Jackson draws the foul),1,313.0,foul_committed,shooting
+6651774,1st Half,205,05:13,Ripon,Milwaukee,Milwaukee,Chandler Jackson,"Chandler Jackson, foulon",19-36,player_event,223,Jose Gonzales shooting foul (Chandler Jackson draws the foul),1,313.0,foul_drawn,
+6651774,1st Half,213,04:31,Ripon,Milwaukee,Milwaukee,Dylan Omweno,"Dylan Omweno, foul personal",22-39,player_event,232,Dylan Omweno personal foul (Christian Wilson draws the foul),1,271.0,foul_committed,personal
+6651774,1st Half,214,04:31,Ripon,Milwaukee,Ripon,Christian Wilson,"Christian Wilson, foulon",22-39,player_event,232,Dylan Omweno personal foul (Christian Wilson draws the foul),1,271.0,foul_drawn,
+6651774,1st Half,227,03:06,Ripon,Milwaukee,Ripon,Dominic Rasberry,"Dominic Rasberry, foul personal",27-41,player_event,246,Dominic Rasberry personal foul (Nate Malosa draws the foul),1,186.0,foul_committed,personal
+6651774,1st Half,228,03:06,Ripon,Milwaukee,Milwaukee,Nate Malosa,"Nate Malosa, foulon",27-41,player_event,246,Dominic Rasberry personal foul (Nate Malosa draws the foul),1,186.0,foul_drawn,
+6651774,1st Half,238,03:02,Ripon,Milwaukee,Ripon,Keenan Rahn,"Keenan Rahn, foul shooting",27-41,player_event,256,Keenan Rahn shooting foul (Tre Norman draws the foul),1,182.0,foul_committed,shooting
+6651774,1st Half,239,03:02,Ripon,Milwaukee,Milwaukee,Tre Norman,"Tre Norman, foulon",27-41,player_event,256,Keenan Rahn shooting foul (Tre Norman draws the foul),1,182.0,foul_drawn,
+6651774,2nd Half,11,19:41,Ripon,Milwaukee,Ripon,Jackson Flowers,"Jackson Flowers, foul shooting",29-47,player_event,11,Jackson Flowers shooting foul (Aaron Womack III draws the foul),2,1181.0,foul_committed,shooting
+6651774,2nd Half,12,19:41,Ripon,Milwaukee,Milwaukee,Aaron Womack III,"Aaron Womack III, foulon",29-47,player_event,11,Jackson Flowers shooting foul (Aaron Womack III draws the foul),2,1181.0,foul_drawn,
+6651774,2nd Half,15,19:22,Ripon,Milwaukee,Milwaukee,Tre Norman,"Tre Norman, foul shooting",29-49,player_event,15,Tre Norman shooting foul (Jose Gonzales draws the foul),2,1162.0,foul_committed,shooting
+6651774,2nd Half,16,19:22,Ripon,Milwaukee,Ripon,Jose Gonzales,"Jose Gonzales, foulon",29-49,player_event,15,Tre Norman shooting foul (Jose Gonzales draws the foul),2,1162.0,foul_drawn,
+6651774,2nd Half,21,18:56,Ripon,Milwaukee,Milwaukee,Amare Hereford,"Amare Hereford, foul shooting",30-49,player_event,21,Amare Hereford shooting foul (Jose Gonzales draws the foul),2,1136.0,foul_committed,shooting
+6651774,2nd Half,22,18:56,Ripon,Milwaukee,Ripon,Jose Gonzales,"Jose Gonzales, foulon",30-49,player_event,21,Amare Hereford shooting foul (Jose Gonzales draws the foul),2,1136.0,foul_drawn,
+6651774,2nd Half,31,18:14,Ripon,Milwaukee,Milwaukee,Amare Hereford,"Amare Hereford, foul personal",31-49,player_event,32,Amare Hereford personal foul (Jose Gonzales draws the foul),2,1094.0,foul_committed,personal
+6651774,2nd Half,32,18:14,Ripon,Milwaukee,Ripon,Jose Gonzales,"Jose Gonzales, foulon",31-49,player_event,32,Amare Hereford personal foul (Jose Gonzales draws the foul),2,1094.0,foul_drawn,
+6651774,2nd Half,39,17:09,Ripon,Milwaukee,Ripon,Jose Gonzales,"Jose Gonzales, foul shooting",31-51,player_event,41,Jose Gonzales shooting foul (Tre Norman draws the foul),2,1029.0,foul_committed,shooting
+6651774,2nd Half,40,17:09,Ripon,Milwaukee,Milwaukee,Tre Norman,"Tre Norman, foulon",31-51,player_event,41,Jose Gonzales shooting foul (Tre Norman draws the foul),2,1029.0,foul_drawn,
+6651774,2nd Half,52,16:41,Ripon,Milwaukee,Ripon,Landon Lee,"Landon Lee, foul shooting",31-53,player_event,53,Landon Lee shooting foul (Jake Hansen draws the foul),2,1001.0,foul_committed,shooting
+6651774,2nd Half,53,16:41,Ripon,Milwaukee,Milwaukee,Jake Hansen,"Jake Hansen, foulon",31-53,player_event,53,Landon Lee shooting foul (Jake Hansen draws the foul),2,1001.0,foul_drawn,
+6651774,2nd Half,78,14:54,Ripon,Milwaukee,Milwaukee,Tre Norman,"Tre Norman, foul personal",33-55,player_event,81,Tre Norman personal foul (Sam Leoni draws the foul),2,894.0,foul_committed,personal
+6651774,2nd Half,79,14:54,Ripon,Milwaukee,Ripon,Sam Leoni,"Sam Leoni, foulon",33-55,player_event,81,Tre Norman personal foul (Sam Leoni draws the foul),2,894.0,foul_drawn,
+6651774,2nd Half,82,14:35,Ripon,Milwaukee,Ripon,Dominic Rasberry,"Dominic Rasberry, foul shooting",33-55,player_event,85,Dominic Rasberry shooting foul (Amare Hereford draws the foul),2,875.0,foul_committed,shooting
+6651774,2nd Half,83,14:35,Ripon,Milwaukee,Milwaukee,Amare Hereford,"Amare Hereford, foulon",33-55,player_event,85,Dominic Rasberry shooting foul (Amare Hereford draws the foul),2,875.0,foul_drawn,
+6651774,2nd Half,106,12:16,Ripon,Milwaukee,Ripon,Dominic Rasberry,"Dominic Rasberry, foul personal",39-65,player_event,108,Dominic Rasberry personal foul (Nate Malosa draws the foul),2,736.0,foul_committed,personal
+6651774,2nd Half,107,12:16,Ripon,Milwaukee,Milwaukee,Nate Malosa,"Nate Malosa, foulon",39-65,player_event,108,Dominic Rasberry personal foul (Nate Malosa draws the foul),2,736.0,foul_drawn,
+6651774,2nd Half,165,07:48,Ripon,Milwaukee,Milwaukee,Al Amadou,"Al Amadou, foul shooting",41-75,player_event,176,Al Amadou shooting foul (Dominic Rasberry draws the foul),2,468.0,foul_committed,shooting
+6651774,2nd Half,166,07:48,Ripon,Milwaukee,Ripon,Dominic Rasberry,"Dominic Rasberry, foulon",41-75,player_event,176,Al Amadou shooting foul (Dominic Rasberry draws the foul),2,468.0,foul_drawn,
+6651774,2nd Half,179,06:28,Ripon,Milwaukee,Ripon,Christian Wilson,"Christian Wilson, foul shooting",44-77,player_event,191,Christian Wilson shooting foul (Ben Akoro draws the foul),2,388.0,foul_committed,shooting
+6651774,2nd Half,180,06:28,Ripon,Milwaukee,Milwaukee,Ben Akoro,"Ben Akoro, foulon",44-77,player_event,191,Christian Wilson shooting foul (Ben Akoro draws the foul),2,388.0,foul_drawn,
+6651774,2nd Half,206,04:34,Ripon,Milwaukee,Ripon,Tylan Lister,"Tylan Lister, foul shooting",46-86,player_event,219,Tylan Lister shooting foul (Amare Hereford draws the foul),2,274.0,foul_committed,shooting
+6651774,2nd Half,207,04:34,Ripon,Milwaukee,Milwaukee,Amare Hereford,"Amare Hereford, foulon",46-86,player_event,219,Tylan Lister shooting foul (Amare Hereford draws the foul),2,274.0,foul_drawn,
+6651774,2nd Half,218,04:29,Ripon,Milwaukee,Milwaukee,Nate Malosa,"Nate Malosa, foul personal",46-86,player_event,232,Nate Malosa personal foul (Jaren Ward draws the foul),2,269.0,foul_committed,personal
+6651774,2nd Half,219,04:29,Ripon,Milwaukee,Ripon,Jaren Ward,"Jaren Ward, foulon",46-86,player_event,232,Nate Malosa personal foul (Jaren Ward draws the foul),2,269.0,foul_drawn,
+6651774,2nd Half,227,03:44,Ripon,Milwaukee,Milwaukee,Amare Hereford,"Amare Hereford, foul personal",46-89,player_event,241,Amare Hereford personal foul (Tylan Lister draws the foul),2,224.0,foul_committed,personal
+6651774,2nd Half,228,03:44,Ripon,Milwaukee,Ripon,Tylan Lister,"Tylan Lister, foulon",46-89,player_event,241,Amare Hereford personal foul (Tylan Lister draws the foul),2,224.0,foul_drawn,

@@ -1,0 +1,82 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6661787,1st Half,7,19:43:00,Reinhardt,Mercer,Reinhardt,Joseph Raines,"Joseph Raines, rebound defensive",0-0,player_event,1,1183.0,rebound,defensive,player,False
+6661787,1st Half,15,18:45:00,Reinhardt,Mercer,Reinhardt,Chance Wilson,"Chance Wilson, rebound defensive",3-0,player_event,1,1125.0,rebound,defensive,player,False
+6661787,1st Half,17,18:34:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, rebound defensive",3-0,player_event,1,1114.0,rebound,defensive,player,False
+6661787,1st Half,22,18:25:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, rebound defensive",3-2,player_event,1,1105.0,rebound,defensive,player,False
+6661787,1st Half,26,17:52:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound offensive",6-2,player_event,1,1072.0,rebound,offensive,player,False
+6661787,1st Half,29,17:20:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, rebound defensive",6-4,player_event,1,1040.0,rebound,defensive,player,False
+6661787,1st Half,34,16:57:00,Reinhardt,Mercer,Reinhardt,Arael Jones,"Arael Jones, rebound defensive",6-6,player_event,1,1017.0,rebound,defensive,player,False
+6661787,1st Half,36,16:26:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, rebound defensive",6-6,player_event,1,986.0,rebound,defensive,player,False
+6661787,1st Half,45,15:56:00,Reinhardt,Mercer,Mercer,Team,"Team, rebound offensive team;",6-6,player_event,1,956.0,rebound,offensive,team,False
+6661787,1st Half,47,15:51:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, rebound defensive",6-6,player_event,1,951.0,rebound,defensive,player,False
+6661787,1st Half,49,15:33:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",6-6,player_event,1,933.0,rebound,defensive,player,False
+6661787,1st Half,53,15:10:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, rebound offensive",6-6,player_event,1,910.0,rebound,offensive,player,False
+6661787,1st Half,55,15:06:00,Reinhardt,Mercer,Reinhardt,Joseph Raines,"Joseph Raines, rebound defensive",6-6,player_event,1,906.0,rebound,defensive,player,False
+6661787,1st Half,57,14:38:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, rebound offensive",6-6,player_event,1,878.0,rebound,offensive,player,False
+6661787,1st Half,67,13:53:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",9-6,player_event,1,833.0,rebound,defensive,player,False
+6661787,1st Half,76,12:51:00,Reinhardt,Mercer,Reinhardt,Team,"Team, rebound defensive team;",11-9,player_event,1,771.0,rebound,defensive,team,False
+6661787,1st Half,80,12:33:00,Reinhardt,Mercer,Mercer,Karon Boyd,"Karon Boyd, rebound defensive",11-9,player_event,1,753.0,rebound,defensive,player,False
+6661787,1st Half,92,11:56:00,Reinhardt,Mercer,Reinhardt,Team,"Team, rebound offensivedeadball",11-9,player_event,1,716.0,rebound,offensive,team,True
+6661787,1st Half,97,11:31:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, rebound offensive",11-9,player_event,1,691.0,rebound,offensive,player,False
+6661787,1st Half,106,10:41:00,Reinhardt,Mercer,Mercer,Karon Boyd,"Karon Boyd, rebound defensive",11-11,player_event,1,641.0,rebound,defensive,player,False
+6661787,1st Half,113,10:17:00,Reinhardt,Mercer,Reinhardt,Daniel Den Maboir,"Daniel Den Maboir, rebound offensive",11-14,player_event,1,617.0,rebound,offensive,player,False
+6661787,1st Half,119,09:58:00,Reinhardt,Mercer,Mercer,Karon Boyd,"Karon Boyd, rebound offensive",13-14,player_event,1,598.0,rebound,offensive,player,False
+6661787,1st Half,132,09:10:00,Reinhardt,Mercer,Reinhardt,Solo Mustafa-Reid,"Solo Mustafa-Reid, rebound defensive",13-16,player_event,1,550.0,rebound,defensive,player,False
+6661787,1st Half,147,08:41:00,Reinhardt,Mercer,Reinhardt,Team,"Team, rebound defensive team;",15-16,player_event,1,521.0,rebound,defensive,team,False
+6661787,1st Half,164,07:33:00,Reinhardt,Mercer,Mercer,Team,"Team, rebound offensivedeadball",17-20,player_event,1,453.0,rebound,offensive,team,True
+6661787,1st Half,170,07:12:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, rebound defensive",17-21,player_event,1,432.0,rebound,defensive,player,False
+6661787,1st Half,185,06:24:00,Reinhardt,Mercer,Mercer,Petras Padegimas,"Petras Padegimas, rebound defensive",17-25,player_event,1,384.0,rebound,defensive,player,False
+6661787,1st Half,191,05:44:00,Reinhardt,Mercer,Mercer,Petras Padegimas,"Petras Padegimas, rebound defensive",17-25,player_event,1,344.0,rebound,defensive,player,False
+6661787,1st Half,195,05:25:00,Reinhardt,Mercer,Mercer,Team,"Team, rebound offensive team;",17-25,player_event,1,325.0,rebound,offensive,team,False
+6661787,1st Half,199,05:18:00,Reinhardt,Mercer,Mercer,Team,"Team, rebound offensive team;",17-25,player_event,1,318.0,rebound,offensive,team,False
+6661787,1st Half,207,04:41:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",17-27,player_event,1,281.0,rebound,defensive,player,False
+6661787,1st Half,218,03:48:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, rebound offensive",19-30,player_event,1,228.0,rebound,offensive,player,False
+6661787,1st Half,219,03:47:00,Reinhardt,Mercer,Reinhardt,Ben Abernathy,"Ben Abernathy, rebound defensive",19-30,player_event,1,227.0,rebound,defensive,player,False
+6661787,1st Half,221,03:33:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",19-30,player_event,1,213.0,rebound,defensive,player,False
+6661787,1st Half,235,03:21:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, rebound defensive",19-30,player_event,1,201.0,rebound,defensive,player,False
+6661787,1st Half,238,03:01:00,Reinhardt,Mercer,Mercer,Ryder Cate,"Ryder Cate, rebound offensive",19-30,player_event,1,181.0,rebound,offensive,player,False
+6661787,1st Half,246,01:43:00,Reinhardt,Mercer,Reinhardt,Blake Seitz,"Blake Seitz, rebound offensive",19-34,player_event,1,103.0,rebound,offensive,player,False
+6661787,1st Half,256,00:45:60,Reinhardt,Mercer,Reinhardt,Blake Seitz,"Blake Seitz, rebound defensive",21-36,player_event,1,45.6,rebound,defensive,player,False
+6661787,1st Half,258,00:36:90,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, rebound defensive",21-36,player_event,1,36.9,rebound,defensive,player,False
+6661787,1st Half,264,00:33:60,Reinhardt,Mercer,Mercer,Team,"Team, rebound offensivedeadball",21-36,player_event,1,33.6,rebound,offensive,team,True
+6661787,1st Half,267,00:01:80,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, rebound defensive",21-37,player_event,1,1.8,rebound,defensive,player,False
+6661787,1st Half,269,00:00:20,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, rebound offensive",21-37,player_event,1,0.2,rebound,offensive,player,False
+6661787,2nd Half,17,19:37:00,Reinhardt,Mercer,Reinhardt,Team,"Team, rebound defensive team;",21-39,player_event,2,1177.0,rebound,defensive,team,False
+6661787,2nd Half,19,19:16:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",21-39,player_event,2,1156.0,rebound,defensive,player,False
+6661787,2nd Half,21,19:01:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound offensive",21-39,player_event,2,1141.0,rebound,offensive,player,False
+6661787,2nd Half,28,18:13:00,Reinhardt,Mercer,Mercer,Derek Goodman,"Derek Goodman, rebound offensive",21-42,player_event,2,1093.0,rebound,offensive,player,False
+6661787,2nd Half,38,16:31:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",25-46,player_event,2,991.0,rebound,defensive,player,False
+6661787,2nd Half,40,16:15:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, rebound defensive",25-46,player_event,2,975.0,rebound,defensive,player,False
+6661787,2nd Half,42,16:10:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",25-46,player_event,2,970.0,rebound,defensive,player,False
+6661787,2nd Half,47,15:20:00,Reinhardt,Mercer,Reinhardt,Joseph Raines,"Joseph Raines, rebound defensive",27-48,player_event,2,920.0,rebound,defensive,player,False
+6661787,2nd Half,59,14:57:00,Reinhardt,Mercer,Mercer,Team,"Team, rebound offensivedeadball",29-48,player_event,2,897.0,rebound,offensive,team,True
+6661787,2nd Half,65,14:28:00,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, rebound offensive",31-49,player_event,2,868.0,rebound,offensive,player,False
+6661787,2nd Half,69,14:25:00,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, rebound offensive",31-49,player_event,2,865.0,rebound,offensive,player,False
+6661787,2nd Half,71,14:09:00,Reinhardt,Mercer,Reinhardt,Ben Abernathy,"Ben Abernathy, rebound offensive",31-49,player_event,2,849.0,rebound,offensive,player,False
+6661787,2nd Half,73,14:02:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",31-49,player_event,2,842.0,rebound,defensive,player,False
+6661787,2nd Half,78,13:30:00,Reinhardt,Mercer,Mercer,KJ LaMonte,"KJ LaMonte, rebound defensive",31-52,player_event,2,810.0,rebound,defensive,player,False
+6661787,2nd Half,91,12:43:00,Reinhardt,Mercer,Reinhardt,Jabarai Hall,"Jabarai Hall, rebound defensive",33-55,player_event,2,763.0,rebound,defensive,player,False
+6661787,2nd Half,100,11:59:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, rebound defensive",33-57,player_event,2,719.0,rebound,defensive,player,False
+6661787,2nd Half,112,11:23:00,Reinhardt,Mercer,Mercer,Team,"Team, rebound offensive team;",35-59,player_event,2,683.0,rebound,offensive,team,False
+6661787,2nd Half,118,10:36:00,Reinhardt,Mercer,Mercer,Petras Padegimas,"Petras Padegimas, rebound offensive",37-62,player_event,2,636.0,rebound,offensive,player,False
+6661787,2nd Half,129,09:43:00,Reinhardt,Mercer,Reinhardt,Jackson Sousa,"Jackson Sousa, rebound offensive",37-68,player_event,2,583.0,rebound,offensive,player,False
+6661787,2nd Half,133,08:54:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, rebound defensive",39-70,player_event,2,534.0,rebound,defensive,player,False
+6661787,2nd Half,141,08:23:00,Reinhardt,Mercer,Mercer,Team,"Team, rebound defensive team;",39-72,player_event,2,503.0,rebound,defensive,team,False
+6661787,2nd Half,143,07:56:00,Reinhardt,Mercer,Reinhardt,AJ Shaw,"AJ Shaw, rebound defensive",39-72,player_event,2,476.0,rebound,defensive,player,False
+6661787,2nd Half,158,06:24:00,Reinhardt,Mercer,Mercer,Makoi Mabor Makoi,"Makoi Mabor Makoi, rebound defensive",39-74,player_event,2,384.0,rebound,defensive,player,False
+6661787,2nd Half,162,06:00:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, rebound offensive",39-76,player_event,2,360.0,rebound,offensive,player,False
+6661787,2nd Half,188,04:37:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",46-79,player_event,2,277.0,rebound,defensive,player,False
+6661787,2nd Half,190,04:25:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound offensive",46-79,player_event,2,265.0,rebound,offensive,player,False
+6661787,2nd Half,195,04:24:00,Reinhardt,Mercer,Mercer,Team,"Team, rebound offensivedeadball",46-79,player_event,2,264.0,rebound,offensive,team,True
+6661787,2nd Half,197,03:58:00,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, rebound defensive",46-80,player_event,2,238.0,rebound,defensive,player,False
+6661787,2nd Half,201,03:26:00,Reinhardt,Mercer,Mercer,Brady Shoulders,"Brady Shoulders, rebound defensive",46-83,player_event,2,206.0,rebound,defensive,player,False
+6661787,2nd Half,203,03:21:00,Reinhardt,Mercer,Reinhardt,Travis Hamilton,"Travis Hamilton, rebound defensive",46-83,player_event,2,201.0,rebound,defensive,player,False
+6661787,2nd Half,220,02:41:00,Reinhardt,Mercer,Reinhardt,AJ Shaw,"AJ Shaw, rebound defensive",48-83,player_event,2,161.0,rebound,defensive,player,False
+6661787,2nd Half,246,01:19:00,Reinhardt,Mercer,Mercer,Shane Cherry,"Shane Cherry, rebound defensive",51-88,player_event,2,79.0,rebound,defensive,player,False
+6661787,2nd Half,248,01:19:00,Reinhardt,Mercer,Reinhardt,Team,"Team, rebound offensivedeadball",51-88,player_event,2,79.0,rebound,offensive,team,True
+6661787,2nd Half,249,01:19:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, rebound defensive",51-88,player_event,2,79.0,rebound,defensive,player,False
+6661787,2nd Half,254,01:07:00,Reinhardt,Mercer,Reinhardt,Blake Seitz,"Blake Seitz, rebound defensive",51-88,player_event,2,67.0,rebound,defensive,player,False
+6661787,2nd Half,256,01:01:00,Reinhardt,Mercer,Mercer,Keelan Steele,"Keelan Steele, rebound defensive",51-88,player_event,2,61.0,rebound,defensive,player,False
+6661787,2nd Half,260,00:38:00,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, rebound offensive",51-88,player_event,2,38.0,rebound,offensive,player,False
+6661787,2nd Half,262,00:27:00,Reinhardt,Mercer,Reinhardt,AJ Shaw,"AJ Shaw, rebound defensive",51-88,player_event,2,27.0,rebound,defensive,player,False
+6661787,2nd Half,264,00:20:70,Reinhardt,Mercer,Mercer,Dawson Barr,"Dawson Barr, rebound defensive",51-88,player_event,2,20.7,rebound,defensive,player,False

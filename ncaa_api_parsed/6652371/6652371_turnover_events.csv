@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652371,1st Half,12,18:12,Stonehill,Fordham,Stonehill,Ewan Steele,"Ewan Steele, turnover lostball",4-2,player_event,13,Ewan Steele turnover (lost ball),1,1092.0,turnover,player,lost_ball
+6652371,1st Half,19,17:26,Stonehill,Fordham,Fordham,Abass Bodija,"Abass Bodija, turnover offensive",6-4,player_event,21,Abass Bodija turnover (offensive foul),1,1046.0,turnover,player,offensive
+6652371,1st Half,22,17:12,Stonehill,Fordham,Stonehill,Felipe Patino,"Felipe Patino, turnover lostball",6-4,player_event,24,Felipe Patino turnover (lost ball),1,1032.0,turnover,player,lost_ball
+6652371,1st Half,24,17:08,Stonehill,Fordham,Fordham,Amir Lindsey,"Amir Lindsey, turnover badpass",6-4,player_event,26,Amir Lindsey turnover (bad pass),1,1028.0,turnover,player,bad_pass
+6652371,1st Half,29,16:36,Stonehill,Fordham,Stonehill,Eli Greenberg,"Eli Greenberg, turnover lostball",6-4,player_event,31,Eli Greenberg turnover (lost ball),1,996.0,turnover,player,lost_ball
+6652371,1st Half,33,16:17,Stonehill,Fordham,Stonehill,Pearse McGuinn,"Pearse McGuinn, turnover lostball",6-7,player_event,35,Pearse McGuinn turnover (lost ball),1,977.0,turnover,player,lost_ball
+6652371,1st Half,43,15:16,Stonehill,Fordham,Stonehill,Eli Greenberg,"Eli Greenberg, turnover lostball",9-7,player_event,47,Eli Greenberg turnover (lost ball),1,916.0,turnover,player,lost_ball
+6652371,1st Half,64,14:37,Stonehill,Fordham,Fordham,Kelvin Odih,"Kelvin Odih, turnover lostball",9-7,player_event,69,Kelvin Odih turnover (lost ball),1,877.0,turnover,player,lost_ball
+6652371,1st Half,66,14:30,Stonehill,Fordham,Stonehill,Ewan Steele,"Ewan Steele, turnover lostball",9-7,player_event,71,Ewan Steele turnover (lost ball),1,870.0,turnover,player,lost_ball
+6652371,1st Half,89,12:05,Stonehill,Fordham,Fordham,Jack Whitbourn,"Jack Whitbourn, turnover badpass",13-9,player_event,99,Jack Whitbourn turnover (bad pass),1,725.0,turnover,player,bad_pass
+6652371,1st Half,109,10:14,Stonehill,Fordham,Stonehill,Skyhawks,"Skyhawks, turnover shot clock violation",15-13,player_event,118,Skyhawks turnover (shot clock violation),1,614.0,turnover,player,other
+6652371,1st Half,153,07:28,Stonehill,Fordham,Fordham,Jack Whitbourn,"Jack Whitbourn, turnover offensive",15-20,player_event,165,Jack Whitbourn turnover (offensive foul),1,448.0,turnover,player,offensive
+6652371,1st Half,205,04:00,Stonehill,Fordham,Fordham,Jack Whitbourn,"Jack Whitbourn, turnover offensive",21-25,player_event,218,Jack Whitbourn turnover (offensive foul),1,240.0,turnover,player,offensive
+6652371,1st Half,221,01:34,Stonehill,Fordham,Stonehill,Felipe Patino,"Felipe Patino, turnover badpass",25-28,player_event,236,Felipe Patino turnover (bad pass),1,94.0,turnover,player,bad_pass
+6652371,2nd Half,12,19:12,Stonehill,Fordham,Stonehill,Eli Greenberg,"Eli Greenberg, turnover badpass",30-32,player_event,13,Eli Greenberg turnover (bad pass),2,1152.0,turnover,player,bad_pass
+6652371,2nd Half,30,17:19,Stonehill,Fordham,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., turnover traveling",33-40,player_event,30,Anquan Boldin Jr. turnover (traveling),2,1039.0,turnover,player,travel
+6652371,2nd Half,36,16:07,Stonehill,Fordham,Stonehill,Jack Medalie,"Jack Medalie, turnover badpass",33-42,player_event,38,Jack Medalie turnover (bad pass),2,967.0,turnover,player,bad_pass
+6652371,2nd Half,49,15:12,Stonehill,Fordham,Stonehill,Jack Medalie,"Jack Medalie, turnover badpass",35-48,player_event,51,Jack Medalie turnover (bad pass),2,912.0,turnover,player,bad_pass
+6652371,2nd Half,78,11:52,Stonehill,Fordham,Fordham,Amir Lindsey,"Amir Lindsey, turnover out of bounds",42-58,player_event,82,Amir Lindsey turnover (out of bounds),2,712.0,turnover,player,other
+6652371,2nd Half,152,07:19,Stonehill,Fordham,Fordham,Abass Bodija,"Abass Bodija, turnover traveling",54-67,player_event,157,Abass Bodija turnover (traveling),2,439.0,turnover,player,travel
+6652371,2nd Half,155,06:42,Stonehill,Fordham,Fordham,Amir Lindsey,"Amir Lindsey, turnover badpass",54-67,player_event,161,Amir Lindsey turnover (bad pass),2,402.0,turnover,player,bad_pass
+6652371,2nd Half,165,06:24,Stonehill,Fordham,Fordham,Akira Jacobs,"Akira Jacobs, turnover traveling",55-67,player_event,170,Akira Jacobs turnover (traveling),2,384.0,turnover,player,travel
+6652371,2nd Half,166,06:06,Stonehill,Fordham,Stonehill,Ewan Steele,"Ewan Steele, turnover lostball",55-67,player_event,171,Ewan Steele turnover (lost ball),2,366.0,turnover,player,lost_ball
+6652371,2nd Half,174,05:37,Stonehill,Fordham,Stonehill,Trenton Ruth,"Trenton Ruth, turnover lostball",55-69,player_event,177,Trenton Ruth turnover (lost ball),2,337.0,turnover,player,lost_ball
+6652371,2nd Half,182,04:49,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, turnover badpass",55-71,player_event,183,Rikus Schulte turnover (bad pass),2,289.0,turnover,player,bad_pass
+6652371,2nd Half,187,03:57,Stonehill,Fordham,Stonehill,Ewan Steele,"Ewan Steele, turnover lostball",55-73,player_event,189,Ewan Steele turnover (lost ball),2,237.0,turnover,player,lost_ball
+6652371,2nd Half,213,02:08,Stonehill,Fordham,Stonehill,Skyhawks,"Skyhawks, turnover shot clock violation",57-79,player_event,216,Skyhawks turnover (shot clock violation),2,128.0,turnover,player,other
+6652371,2nd Half,214,01:51,Stonehill,Fordham,Fordham,Hassan Koureissi,"Hassan Koureissi, turnover badpass",57-79,player_event,217,Hassan Koureissi turnover (bad pass),2,111.0,turnover,player,bad_pass

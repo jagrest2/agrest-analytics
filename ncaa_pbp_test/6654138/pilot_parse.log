@@ -1,0 +1,35 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6654138\6654138_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+    team  points  est_possessions  off_eff  def_eff
+Iowa St.      76             70.2    108.3    111.6
+ Memphis      80             71.7    111.6    108.3
+
+TEAM MINUTES VALIDATION
+    team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Iowa St.        12000.0        9             12000            0.0          200.0       PASS
+ Memphis        12000.0       10             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 01:10:00 (75-71)
+Sustained analytically final: 2nd Half 01:10:00 (75-71)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 01:10:00 (75-71) — Jayden Reid, 2pt layup fromturnover;pointsinthepaint;  made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+    team  points est_possessions  off_eff  def_eff
+Iowa St.      71          67.300    105.5    109.1
+ Memphis      75          68.775    109.1    105.5
+Game ID: 6654138
+Total records: 643
+Periods found: 2

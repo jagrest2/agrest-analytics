@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651233,1st Half,3,19:29,NIU,Dayton,NIU,Trevor Polite,"Trevor Polite, rebound defensive",0-0,player_event,4,Trevor Polite defensive rebound,1,1169.0,rebound,defensive,player,False
+6651233,1st Half,9,18:29,NIU,Dayton,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, rebound defensive",2-0,player_event,10,Mykolaus Ivanauskas defensive rebound,1,1109.0,rebound,defensive,player,False
+6651233,1st Half,13,18:19,NIU,Dayton,NIU,Team,"Team, rebound defensive",3-0,player_event,13,Team defensive rebound,1,1099.0,rebound,defensive,team,False
+6651233,1st Half,20,17:10,NIU,Dayton,NIU,Nino Carter-Smith,"Nino Carter-Smith, rebound defensive",6-2,player_event,21,Nino Carter-Smith defensive rebound,1,1030.0,rebound,defensive,player,False
+6651233,1st Half,24,17:06,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",7-2,player_event,24,Aiden Derkack defensive rebound,1,1026.0,rebound,defensive,player,False
+6651233,1st Half,28,16:34,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",7-2,player_event,29,Aiden Derkack defensive rebound,1,994.0,rebound,defensive,player,False
+6651233,1st Half,60,14:24,NIU,Dayton,Dayton,Malcolm Thomas,"Malcolm Thomas, rebound defensive",10-4,player_event,58,Malcolm Thomas defensive rebound,1,864.0,rebound,defensive,player,False
+6651233,1st Half,62,14:17,NIU,Dayton,NIU,Brayden Gross,"Brayden Gross, rebound defensive",10-4,player_event,61,Brayden Gross defensive rebound,1,857.0,rebound,defensive,player,False
+6651233,1st Half,74,12:45,NIU,Dayton,NIU,Keller Hanson,"Keller Hanson, rebound defensive",13-8,player_event,72,Keller Hanson defensive rebound,1,765.0,rebound,defensive,player,False
+6651233,1st Half,77,12:21,NIU,Dayton,NIU,Team,"Team, rebound defensive",15-8,player_event,76,Team defensive rebound,1,741.0,rebound,defensive,team,False
+6651233,1st Half,81,12:04,NIU,Dayton,Dayton,Jaiun Simon,"Jaiun Simon, rebound defensive",15-8,player_event,80,Jaiun Simon defensive rebound,1,724.0,rebound,defensive,player,False
+6651233,1st Half,102,10:33,NIU,Dayton,NIU,Trevor Polite,"Trevor Polite, rebound defensive",20-10,player_event,102,Trevor Polite defensive rebound,1,633.0,rebound,defensive,player,False
+6651233,1st Half,112,09:50,NIU,Dayton,Dayton,Landen Joseph,"Landen Joseph, rebound defensive",22-10,player_event,112,Landen Joseph defensive rebound,1,590.0,rebound,defensive,player,False
+6651233,1st Half,116,09:50,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., rebound defensive",22-11,player_event,115,David Douglas Jr. defensive rebound,1,590.0,rebound,defensive,player,False
+6651233,1st Half,118,09:17,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, rebound defensive",22-11,player_event,118,Amael L'Etang defensive rebound,1,557.0,rebound,defensive,player,False
+6651233,1st Half,122,09:09,NIU,Dayton,NIU,Trevor Polite,"Trevor Polite, rebound defensive",22-11,player_event,121,Trevor Polite defensive rebound,1,549.0,rebound,defensive,player,False
+6651233,1st Half,130,08:46,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",22-12,player_event,128,Max Weisbrod defensive rebound,1,526.0,rebound,defensive,player,False
+6651233,1st Half,158,07:06,NIU,Dayton,NIU,Keller Hanson,"Keller Hanson, rebound defensive",27-17,player_event,152,Keller Hanson defensive rebound,1,426.0,rebound,defensive,player,False
+6651233,1st Half,162,06:44,NIU,Dayton,NIU,Jack Daugherty,"Jack Daugherty, rebound defensive",27-17,player_event,157,Jack Daugherty defensive rebound,1,404.0,rebound,defensive,player,False
+6651233,1st Half,164,06:28,NIU,Dayton,Dayton,Team,"Team, rebound defensive",27-17,player_event,160,Team defensive rebound,1,388.0,rebound,defensive,team,False
+6651233,1st Half,166,06:15,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, rebound defensive",27-17,player_event,163,Bennett Basich defensive rebound,1,375.0,rebound,defensive,player,False
+6651233,1st Half,175,05:21,NIU,Dayton,NIU,Keller Hanson,"Keller Hanson, rebound defensive",29-17,player_event,172,Keller Hanson defensive rebound,1,321.0,rebound,defensive,player,False
+6651233,1st Half,177,05:17,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",29-17,player_event,175,Aiden Derkack defensive rebound,1,317.0,rebound,defensive,player,False
+6651233,1st Half,181,05:12,NIU,Dayton,NIU,Keller Hanson,"Keller Hanson, rebound defensive",29-18,player_event,178,Keller Hanson defensive rebound,1,312.0,rebound,defensive,player,False
+6651233,1st Half,183,04:49,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",29-18,player_event,181,Aiden Derkack defensive rebound,1,289.0,rebound,defensive,player,False
+6651233,1st Half,185,04:41,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, rebound defensive",29-18,player_event,184,Bennett Basich defensive rebound,1,281.0,rebound,defensive,player,False
+6651233,1st Half,187,04:33,NIU,Dayton,NIU,Brayden Gross,"Brayden Gross, rebound defensive",29-18,player_event,187,Brayden Gross defensive rebound,1,273.0,rebound,defensive,player,False
+6651233,1st Half,205,04:03,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",32-18,player_event,206,Max Weisbrod defensive rebound,1,243.0,rebound,defensive,player,False
+6651233,1st Half,213,03:01,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",35-21,player_event,215,Aiden Derkack defensive rebound,1,181.0,rebound,defensive,player,False
+6651233,1st Half,231,01:36,NIU,Dayton,Dayton,Team,"Team, rebound defensive",38-24,player_event,232,Team defensive rebound,1,96.0,rebound,defensive,team,False
+6651233,1st Half,243,00:06,NIU,Dayton,NIU,Team,"Team, rebound defensive",40-29,player_event,244,Team defensive rebound,1,6.0,rebound,defensive,team,False
+6651233,2nd Half,15,19:07,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., rebound defensive",40-29,player_event,15,David Douglas Jr. defensive rebound,2,1147.0,rebound,defensive,player,False
+6651233,2nd Half,17,18:36,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, rebound defensive",40-29,player_event,18,Amael L'Etang defensive rebound,2,1116.0,rebound,defensive,player,False
+6651233,2nd Half,27,17:46,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, rebound defensive",40-31,player_event,27,Amael L'Etang defensive rebound,2,1066.0,rebound,defensive,player,False
+6651233,2nd Half,29,17:39,NIU,Dayton,NIU,Team,"Team, rebound defensive",40-31,player_event,30,Team defensive rebound,2,1059.0,rebound,defensive,team,False
+6651233,2nd Half,44,16:25,NIU,Dayton,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, rebound defensive",40-33,player_event,46,Mykolaus Ivanauskas defensive rebound,2,985.0,rebound,defensive,player,False
+6651233,2nd Half,48,16:05,NIU,Dayton,Dayton,Grant Randall,"Grant Randall, rebound defensive",40-34,player_event,49,Grant Randall defensive rebound,2,965.0,rebound,defensive,player,False
+6651233,2nd Half,50,15:56,NIU,Dayton,NIU,Uzziah Buntyn,"Uzziah Buntyn, rebound defensive",40-34,player_event,52,Uzziah Buntyn defensive rebound,2,956.0,rebound,defensive,player,False
+6651233,2nd Half,52,15:27,NIU,Dayton,Dayton,Landen Joseph,"Landen Joseph, rebound defensive",40-34,player_event,55,Landen Joseph defensive rebound,2,927.0,rebound,defensive,player,False
+6651233,2nd Half,54,15:04,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",40-34,player_event,58,Max Weisbrod defensive rebound,2,904.0,rebound,defensive,player,False
+6651233,2nd Half,73,14:35,NIU,Dayton,Dayton,Team,"Team, rebound defensive",40-34,player_event,78,Team defensive rebound,2,875.0,rebound,defensive,team,False
+6651233,2nd Half,77,14:10,NIU,Dayton,NIU,Team,"Team, rebound defensive",40-35,player_event,81,Team defensive rebound,2,850.0,rebound,defensive,team,False
+6651233,2nd Half,79,13:48,NIU,Dayton,Dayton,Jalen Haynes,"Jalen Haynes, rebound defensive",40-35,player_event,84,Jalen Haynes defensive rebound,2,828.0,rebound,defensive,player,False
+6651233,2nd Half,84,13:13,NIU,Dayton,Dayton,Grant Randall,"Grant Randall, rebound defensive",40-37,player_event,89,Grant Randall defensive rebound,2,793.0,rebound,defensive,player,False
+6651233,2nd Half,101,12:31,NIU,Dayton,Dayton,Grant Randall,"Grant Randall, rebound defensive",40-39,player_event,106,Grant Randall defensive rebound,2,751.0,rebound,defensive,player,False
+6651233,2nd Half,110,11:51,NIU,Dayton,Dayton,Team,"Team, rebound defensive",43-39,player_event,115,Team defensive rebound,2,711.0,rebound,defensive,team,False
+6651233,2nd Half,120,11:18,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",43-42,player_event,125,Max Weisbrod defensive rebound,2,678.0,rebound,defensive,player,False
+6651233,2nd Half,122,11:05,NIU,Dayton,NIU,Trevor Polite,"Trevor Polite, rebound defensive",43-42,player_event,128,Trevor Polite defensive rebound,2,665.0,rebound,defensive,player,False
+6651233,2nd Half,136,09:27,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., rebound defensive",47-46,player_event,142,David Douglas Jr. defensive rebound,2,567.0,rebound,defensive,player,False
+6651233,2nd Half,141,08:27,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., rebound defensive",50-46,player_event,148,David Douglas Jr. defensive rebound,2,507.0,rebound,defensive,player,False
+6651233,2nd Half,150,08:03,NIU,Dayton,NIU,Brayden Gross,"Brayden Gross, rebound defensive",50-46,player_event,158,Brayden Gross defensive rebound,2,483.0,rebound,defensive,player,False
+6651233,2nd Half,165,07:28,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, rebound defensive",54-48,player_event,170,Amael L'Etang defensive rebound,2,448.0,rebound,defensive,player,False
+6651233,2nd Half,167,07:06,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, rebound defensive",54-48,player_event,173,Amael L'Etang defensive rebound,2,426.0,rebound,defensive,player,False
+6651233,2nd Half,169,07:03,NIU,Dayton,Dayton,Grant Randall,"Grant Randall, rebound defensive",54-48,player_event,176,Grant Randall defensive rebound,2,423.0,rebound,defensive,player,False
+6651233,2nd Half,182,06:17,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",56-53,player_event,187,Aiden Derkack defensive rebound,2,377.0,rebound,defensive,player,False
+6651233,2nd Half,189,05:48,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",56-55,player_event,193,Aiden Derkack defensive rebound,2,348.0,rebound,defensive,player,False
+6651233,2nd Half,192,05:03,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",56-57,player_event,197,Aiden Derkack defensive rebound,2,303.0,rebound,defensive,player,False
+6651233,2nd Half,206,04:19,NIU,Dayton,Dayton,Grant Randall,"Grant Randall, rebound defensive",56-59,player_event,211,Grant Randall defensive rebound,2,259.0,rebound,defensive,player,False
+6651233,2nd Half,219,03:20,NIU,Dayton,Dayton,Team,"Team, rebound defensive",59-61,player_event,223,Team defensive rebound,2,200.0,rebound,defensive,team,False
+6651233,2nd Half,230,02:06,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",61-62,player_event,235,Max Weisbrod defensive rebound,2,126.0,rebound,defensive,player,False
+6651233,2nd Half,238,01:28,NIU,Dayton,NIU,Brayden Gross,"Brayden Gross, rebound defensive",64-63,player_event,242,Brayden Gross defensive rebound,2,88.0,rebound,defensive,player,False
+6651233,2nd Half,242,01:09,NIU,Dayton,NIU,Team,"Team, rebound defensive",64-63,player_event,245,Team defensive rebound,2,69.0,rebound,defensive,team,False
+6651233,2nd Half,248,01:07,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, rebound defensive",64-63,player_event,251,Amael L'Etang defensive rebound,2,67.0,rebound,defensive,player,False
+6651233,2nd Half,251,00:25,NIU,Dayton,Dayton,Team,"Team, rebound defensive",64-65,player_event,255,Team defensive rebound,2,25.0,rebound,defensive,team,False
+6651233,2nd Half,265,00:00,NIU,Dayton,NIU,Team,"Team, rebound defensive",67-67,player_event,269,Team defensive rebound,2,0.0,rebound,defensive,team,False
+6651233,1 OT,11,02:31,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, rebound defensive",72-71,player_event,11,Bennett Basich defensive rebound,3,151.0,rebound,defensive,player,False
+6651233,1 OT,13,02:12,NIU,Dayton,NIU,Brayden Gross,"Brayden Gross, rebound defensive",72-71,player_event,14,Brayden Gross defensive rebound,3,132.0,rebound,defensive,player,False
+6651233,1 OT,15,02:12,NIU,Dayton,NIU,Colin Hardrick,"Colin Hardrick, rebound defensive",72-71,player_event,17,Colin Hardrick defensive rebound,3,132.0,rebound,defensive,player,False
+6651233,1 OT,23,01:26,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, rebound defensive",76-74,player_event,23,Max Weisbrod defensive rebound,3,86.0,rebound,defensive,player,False
+6651233,1 OT,27,00:48,NIU,Dayton,NIU,Colin Hardrick,"Colin Hardrick, rebound defensive",76-74,player_event,28,Colin Hardrick defensive rebound,3,48.0,rebound,defensive,player,False
+6651233,1 OT,38,00:00,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, rebound defensive",81-76,player_event,39,Aiden Derkack defensive rebound,3,0.0,rebound,defensive,player,False

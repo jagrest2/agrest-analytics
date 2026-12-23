@@ -1,0 +1,85 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6634473,1st Half,19,17:42:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 1of2   made",7-3,player_event,1,1062.0,free_throw,1,2,made,False,False,False
+6634473,1st Half,20,17:42:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 2of2   made",7-4,player_event,1,1062.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,27,17:04:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 1of2   made",7-5,player_event,1,1024.0,free_throw,1,2,made,False,False,False
+6634473,1st Half,30,17:04:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 2of2   made",7-6,player_event,1,1024.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,53,15:26:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, freethrow 1of1   missed",11-10,player_event,1,926.0,free_throw,1,1,missed,False,False,False
+6634473,1st Half,59,15:15:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 2of2 2ndchance;  made",13-10,player_event,1,915.0,free_throw,2,2,made,False,True,False
+6634473,1st Half,64,15:15:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 1of2 2ndchance;  made",12-10,player_event,1,915.0,free_throw,1,2,made,False,True,False
+6634473,1st Half,73,14:32:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, freethrow 2of2 fromturnover;  made",13-12,player_event,1,872.0,free_throw,2,2,made,False,False,True
+6634473,1st Half,74,14:32:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, freethrow 1of2 fromturnover;  made",13-11,player_event,1,872.0,free_throw,1,2,made,False,False,True
+6634473,1st Half,105,12:26:00,Mississippi St.,UCF,Mississippi St.,Kendyl Sanders,"Kendyl Sanders, freethrow 1of2   made",16-14,player_event,1,746.0,free_throw,1,2,made,False,False,False
+6634473,1st Half,106,12:26:00,Mississippi St.,UCF,Mississippi St.,Kendyl Sanders,"Kendyl Sanders, freethrow 2of2   made",17-14,player_event,1,746.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,112,11:59:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 1of2   missed",17-14,player_event,1,719.0,free_throw,1,2,missed,False,False,False
+6634473,1st Half,114,11:59:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 2of2   made",17-15,player_event,1,719.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,132,10:53:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, freethrow 2of2   made",19-17,player_event,1,653.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,134,10:53:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, freethrow 1of2   made",19-16,player_event,1,653.0,free_throw,1,2,made,False,False,False
+6634473,1st Half,138,10:37:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, freethrow 2of2   missed",20-17,player_event,1,637.0,free_throw,2,2,missed,False,False,False
+6634473,1st Half,142,10:37:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, freethrow 1of2   made",20-17,player_event,1,637.0,free_throw,1,2,made,False,False,False
+6634473,1st Half,170,08:42:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 1of2   made",22-18,player_event,1,522.0,free_throw,1,2,made,False,False,False
+6634473,1st Half,171,08:42:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 2of2   made",22-19,player_event,1,522.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,184,07:34:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, freethrow 1of2 fromturnover;  made",22-22,player_event,1,454.0,free_throw,1,2,made,False,False,True
+6634473,1st Half,185,07:34:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, freethrow 2of2 fromturnover;  made",22-23,player_event,1,454.0,free_throw,2,2,made,False,False,True
+6634473,1st Half,188,07:09:00,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, freethrow 1of2   made",23-23,player_event,1,429.0,free_throw,1,2,made,False,False,False
+6634473,1st Half,191,07:09:00,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, freethrow 2of2   made",24-23,player_event,1,429.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,199,06:27:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 1of2 fastbreak;  made",24-24,player_event,1,387.0,free_throw,1,2,made,True,False,False
+6634473,1st Half,201,06:27:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 2of2 fastbreak;  made",24-25,player_event,1,387.0,free_throw,2,2,made,True,False,False
+6634473,1st Half,214,05:02:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, freethrow 1of2 fastbreak;  made",27-27,player_event,1,302.0,free_throw,1,2,made,True,False,False
+6634473,1st Half,219,05:02:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, freethrow 2of2 fastbreak;  made",28-27,player_event,1,302.0,free_throw,2,2,made,True,False,False
+6634473,1st Half,236,03:20:00,Mississippi St.,UCF,Mississippi St.,Jalyn Collingwood,"Jalyn Collingwood, freethrow 2of2 2ndchance;  made",29-30,player_event,1,200.0,free_throw,2,2,made,False,True,False
+6634473,1st Half,239,03:20:00,Mississippi St.,UCF,Mississippi St.,Jalyn Collingwood,"Jalyn Collingwood, freethrow 1of2 2ndchance;  missed",28-30,player_event,1,200.0,free_throw,1,2,missed,False,True,False
+6634473,1st Half,246,02:47:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 2of2   made",31-33,player_event,1,167.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,250,02:47:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 1of2   made",30-33,player_event,1,167.0,free_throw,1,2,made,False,False,False
+6634473,1st Half,257,01:39:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, freethrow 2of2 fastbreak;  made",35-36,player_event,1,99.0,free_throw,2,2,made,True,False,False
+6634473,1st Half,259,01:39:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, freethrow 1of2 fastbreak;  missed",35-35,player_event,1,99.0,free_throw,1,2,missed,True,False,False
+6634473,1st Half,267,01:11:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 2of2   made",37-38,player_event,1,71.0,free_throw,2,2,made,False,False,False
+6634473,1st Half,268,01:11:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 1of2   made",36-38,player_event,1,71.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,18,18:04:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 1of2   made",44-45,player_event,2,1084.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,21,18:04:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 2of2   made",44-46,player_event,2,1084.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,29,17:34:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, freethrow 2of2 2ndchance;  missed",44-46,player_event,2,1054.0,free_throw,2,2,missed,False,True,False
+6634473,2nd Half,34,17:34:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, freethrow 1of2 2ndchance;  missed",44-46,player_event,2,1054.0,free_throw,1,2,missed,False,True,False
+6634473,2nd Half,37,17:20:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, freethrow 3of3 fromturnover;  made",44-48,player_event,2,1040.0,free_throw,3,3,made,False,False,True
+6634473,2nd Half,40,17:20:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, freethrow 2of3 fromturnover;  made",44-47,player_event,2,1040.0,free_throw,2,3,made,False,False,True
+6634473,2nd Half,42,17:20:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, freethrow 1of3 fromturnover;  missed",44-46,player_event,2,1040.0,free_throw,1,3,missed,False,False,True
+6634473,2nd Half,46,17:03:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 2of2   made",46-48,player_event,2,1023.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,47,17:03:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 1of2   made",45-48,player_event,2,1023.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,51,16:29:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, freethrow 2of2   made",48-48,player_event,2,989.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,54,16:29:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, freethrow 1of2   made",47-48,player_event,2,989.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,83,14:43:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, freethrow 2of2 2ndchance;  made",55-51,player_event,2,883.0,free_throw,2,2,made,False,True,False
+6634473,2nd Half,84,14:43:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, freethrow 1of2 2ndchance;  made",54-51,player_event,2,883.0,free_throw,1,2,made,False,True,False
+6634473,2nd Half,100,13:48:00,Mississippi St.,UCF,UCF,Carmelo Pacheco,"Carmelo Pacheco, freethrow 1of2   missed",57-51,player_event,2,828.0,free_throw,1,2,missed,False,False,False
+6634473,2nd Half,103,13:48:00,Mississippi St.,UCF,UCF,Carmelo Pacheco,"Carmelo Pacheco, freethrow 2of2   made",57-52,player_event,2,828.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,105,13:31:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 1of2   made",58-52,player_event,2,811.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,109,13:31:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 2of2   made",59-52,player_event,2,811.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,114,13:17:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 1of2   made",59-53,player_event,2,797.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,117,13:17:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 2of2   made",59-54,player_event,2,797.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,128,12:08:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, freethrow 2of2 fastbreak;fromturnover;  missed",63-54,player_event,2,728.0,free_throw,2,2,missed,True,False,True
+6634473,2nd Half,129,12:08:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, freethrow 1of2 fastbreak;fromturnover;  missed",63-54,player_event,2,728.0,free_throw,1,2,missed,True,False,True
+6634473,2nd Half,152,10:41:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, freethrow 2of2 2ndchance;  missed",64-58,player_event,2,641.0,free_throw,2,2,missed,False,True,False
+6634473,2nd Half,155,10:41:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, freethrow 1of2 2ndchance;  made",64-58,player_event,2,641.0,free_throw,1,2,made,False,True,False
+6634473,2nd Half,194,07:57:00,Mississippi St.,UCF,UCF,Jahda Swann,"Jahda Swann, freethrow 1of2   made",69-65,player_event,2,477.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,195,07:57:00,Mississippi St.,UCF,UCF,Jahda Swann,"Jahda Swann, freethrow 2of2   missed",69-65,player_event,2,477.0,free_throw,2,2,missed,False,False,False
+6634473,2nd Half,199,07:27:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 1of2   made",70-65,player_event,2,447.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,200,07:27:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 2of2   made",71-65,player_event,2,447.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,210,06:42:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, freethrow 2of2 fastbreak;fromturnover;  made",71-69,player_event,2,402.0,free_throw,2,2,made,True,False,True
+6634473,2nd Half,212,06:42:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, freethrow 1of2 fastbreak;fromturnover;  made",71-68,player_event,2,402.0,free_throw,1,2,made,True,False,True
+6634473,2nd Half,216,06:29:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, freethrow 2of2 fastbreak;  made",72-69,player_event,2,389.0,free_throw,2,2,made,True,False,False
+6634473,2nd Half,219,06:29:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, freethrow 1of2 fastbreak;  missed",71-69,player_event,2,389.0,free_throw,1,2,missed,True,False,False
+6634473,2nd Half,228,05:31:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 1of2   made",74-72,player_event,2,331.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,229,05:31:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 2of2   made",74-73,player_event,2,331.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,243,04:23:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, freethrow 1of2 2ndchance;  missed",77-73,player_event,2,263.0,free_throw,1,2,missed,False,True,False
+6634473,2nd Half,247,04:23:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, freethrow 2of2 2ndchance;  made",77-74,player_event,2,263.0,free_throw,2,2,made,False,True,False
+6634473,2nd Half,258,03:36:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 1of2   made",80-75,player_event,2,216.0,free_throw,1,2,made,False,False,False
+6634473,2nd Half,259,03:36:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 2of2   made",80-76,player_event,2,216.0,free_throw,2,2,made,False,False,False
+6634473,2nd Half,274,02:20:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, freethrow 2of2 2ndchance;  missed",82-77,player_event,2,140.0,free_throw,2,2,missed,False,True,False
+6634473,2nd Half,275,02:20:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, freethrow 1of2 2ndchance;  made",82-77,player_event,2,140.0,free_throw,1,2,made,False,True,False
+6634473,2nd Half,290,00:43:20,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 1of2 fromturnover;  made",82-80,player_event,2,43.2,free_throw,1,2,made,False,False,True
+6634473,2nd Half,291,00:43:20,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 2of2 fromturnover;  made",82-81,player_event,2,43.2,free_throw,2,2,made,False,False,True
+6634473,2nd Half,295,00:12:10,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, freethrow 1of2   missed",82-81,player_event,2,12.1,free_throw,1,2,missed,False,False,False
+6634473,2nd Half,296,00:12:10,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, freethrow 2of2   missed",82-81,player_event,2,12.1,free_throw,2,2,missed,False,False,False
+6634473,2nd Half,317,00:08:20,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 1of2 2ndchance;  made",83-81,player_event,2,8.2,free_throw,1,2,made,False,True,False
+6634473,2nd Half,320,00:08:20,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, freethrow 2of2 2ndchance;  made",84-81,player_event,2,8.2,free_throw,2,2,made,False,True,False
+6634473,2nd Half,322,00:06:70,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 1of2 fastbreak;  made",84-82,player_event,2,6.7,free_throw,1,2,made,True,False,False
+6634473,2nd Half,326,00:06:70,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 2of2 fastbreak;  made",84-83,player_event,2,6.7,free_throw,2,2,made,True,False,False
+6634473,2nd Half,329,00:05:40,Mississippi St.,UCF,Mississippi St.,Tajuan Simpkins,"Tajuan Simpkins, freethrow 1of2 fastbreak;  made",85-83,player_event,2,5.4,free_throw,1,2,made,True,False,False
+6634473,2nd Half,332,00:05:40,Mississippi St.,UCF,Mississippi St.,Tajuan Simpkins,"Tajuan Simpkins, freethrow 2of2 fastbreak;  made",86-83,player_event,2,5.4,free_throw,2,2,made,True,False,False

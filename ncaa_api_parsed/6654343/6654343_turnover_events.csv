@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654343,1st Half,4,19:17,Bellarmine,Miami (OH),Miami (OH),Antwone Woolfolk,"Antwone Woolfolk, turnover badpass",0-0,player_event,5,Antwone Woolfolk turnover (bad pass),1,1157.0,turnover,player,bad_pass
+6654343,1st Half,9,18:13,Bellarmine,Miami (OH),Bellarmine,Knights,"Knights, turnover shot clock violation",2-2,player_event,9,Knights turnover (shot clock violation),1,1093.0,turnover,player,other
+6654343,1st Half,12,17:47,Bellarmine,Miami (OH),Bellarmine,Jacob Wassler,"Jacob Wassler, turnover badpass",2-2,player_event,13,Jacob Wassler turnover (bad pass),1,1067.0,turnover,player,bad_pass
+6654343,1st Half,20,16:36,Bellarmine,Miami (OH),Bellarmine,Grant Whitaker,"Grant Whitaker, turnover offensive",4-7,player_event,19,Grant Whitaker turnover (offensive foul),1,996.0,turnover,player,offensive
+6654343,1st Half,78,12:20,Bellarmine,Miami (OH),Miami (OH),Antwone Woolfolk,"Antwone Woolfolk, turnover badpass",14-12,player_event,82,Antwone Woolfolk turnover (bad pass),1,740.0,turnover,player,bad_pass
+6654343,1st Half,103,09:51,Bellarmine,Miami (OH),Bellarmine,Sam Donald,"Sam Donald, turnover badpass",14-17,player_event,109,Sam Donald turnover (bad pass),1,591.0,turnover,player,bad_pass
+6654343,1st Half,119,09:28,Bellarmine,Miami (OH),Bellarmine,Evan Harrell,"Evan Harrell, turnover lostball",14-17,player_event,125,Evan Harrell turnover (lost ball),1,568.0,turnover,player,lost_ball
+6654343,1st Half,161,07:02,Bellarmine,Miami (OH),Miami (OH),Justin Kirby,"Justin Kirby, turnover badpass",17-23,player_event,171,Justin Kirby turnover (bad pass),1,422.0,turnover,player,bad_pass
+6654343,1st Half,181,04:05,Bellarmine,Miami (OH),Bellarmine,DeMarcus Surratt,"DeMarcus Surratt, turnover lostball",19-31,player_event,196,DeMarcus Surratt turnover (lost ball),1,245.0,turnover,player,lost_ball
+6654343,1st Half,210,01:37,Bellarmine,Miami (OH),Miami (OH),Leshawn Stowers,"Leshawn Stowers, turnover badpass",23-33,player_event,230,Leshawn Stowers turnover (bad pass),1,97.0,turnover,player,bad_pass
+6654343,2nd Half,63,14:45,Bellarmine,Miami (OH),Miami (OH),Tyler Robbins,"Tyler Robbins, turnover badpass",44-49,player_event,63,Tyler Robbins turnover (bad pass),2,885.0,turnover,player,bad_pass
+6654343,2nd Half,97,12:34,Bellarmine,Miami (OH),Bellarmine,Evan Harrell,"Evan Harrell, turnover lostball",47-54,player_event,102,Evan Harrell turnover (lost ball),2,754.0,turnover,player,lost_ball
+6654343,2nd Half,115,10:51,Bellarmine,Miami (OH),Bellarmine,Evan Harrell,"Evan Harrell, turnover lostball",51-57,player_event,121,Evan Harrell turnover (lost ball),2,651.0,turnover,player,lost_ball
+6654343,2nd Half,136,09:47,Bellarmine,Miami (OH),Miami (OH),Almar Atlason,"Almar Atlason, turnover offensive",53-61,player_event,143,Almar Atlason turnover (offensive foul),2,587.0,turnover,player,offensive
+6654343,2nd Half,137,09:31,Bellarmine,Miami (OH),Bellarmine,Tyler Doyle,"Tyler Doyle, turnover traveling",53-61,player_event,144,Tyler Doyle turnover (traveling),2,571.0,turnover,player,travel
+6654343,2nd Half,145,08:36,Bellarmine,Miami (OH),Miami (OH),Almar Atlason,"Almar Atlason, turnover badpass",53-63,player_event,154,Almar Atlason turnover (bad pass),2,516.0,turnover,player,bad_pass
+6654343,2nd Half,171,06:01,Bellarmine,Miami (OH),Miami (OH),Evan Ipsaro,"Evan Ipsaro, turnover badpass",60-66,player_event,181,Evan Ipsaro turnover (bad pass),2,361.0,turnover,player,bad_pass
+6654343,2nd Half,173,05:50,Bellarmine,Miami (OH),Bellarmine,Kenyon Goodin,"Kenyon Goodin, turnover badpass",60-66,player_event,183,Kenyon Goodin turnover (bad pass),2,350.0,turnover,player,bad_pass
+6654343,2nd Half,230,00:29,Bellarmine,Miami (OH),Miami (OH),Kyle Waltz,"Kyle Waltz, turnover lostball",71-78,player_event,241,Kyle Waltz turnover (lost ball),2,29.0,turnover,player,lost_ball
+6654343,2nd Half,250,00:10,Bellarmine,Miami (OH),Miami (OH),Antwone Woolfolk,"Antwone Woolfolk, turnover badpass",73-80,player_event,261,Antwone Woolfolk turnover (bad pass),2,10.0,turnover,player,bad_pass

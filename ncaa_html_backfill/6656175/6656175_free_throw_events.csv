@@ -1,0 +1,45 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6656175,1st Half,12,18:51:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 1of2   made",0-3,player_event,1,1131.0,free_throw,1,2,made,False,False,False
+6656175,1st Half,15,18:50:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 2of2   missed",0-3,player_event,1,1130.0,free_throw,2,2,missed,False,False,False
+6656175,1st Half,17,18:42:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 2of2 2ndchance;  made",0-5,player_event,1,1122.0,free_throw,2,2,made,False,True,False
+6656175,1st Half,20,18:42:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 1of2 2ndchance;  made",0-4,player_event,1,1122.0,free_throw,1,2,made,False,True,False
+6656175,1st Half,84,12:51:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 2of2 2ndchance;fromturnover;  made",6-20,player_event,1,771.0,free_throw,2,2,made,False,True,True
+6656175,1st Half,86,12:51:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 1of2 2ndchance;fromturnover;  made",6-19,player_event,1,771.0,free_throw,1,2,made,False,True,True
+6656175,1st Half,163,07:32:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, freethrow 1of2 2ndchance;  made",12-30,player_event,1,452.0,free_throw,1,2,made,False,True,False
+6656175,1st Half,168,07:31:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, freethrow 2of2 2ndchance;  missed",12-30,player_event,1,451.0,free_throw,2,2,missed,False,True,False
+6656175,1st Half,184,05:34:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, freethrow 1of2 2ndchance;  made",19-34,player_event,1,334.0,free_throw,1,2,made,False,True,False
+6656175,1st Half,188,05:34:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, freethrow 2of2 2ndchance;  made",20-34,player_event,1,334.0,free_throw,2,2,made,False,True,False
+6656175,1st Half,203,03:38:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, freethrow 2of3   made",26-36,player_event,1,218.0,free_throw,2,3,made,False,False,False
+6656175,1st Half,205,03:38:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, freethrow 3of3   made",27-36,player_event,1,218.0,free_throw,3,3,made,False,False,False
+6656175,1st Half,207,03:38:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, freethrow 1of3   made",25-36,player_event,1,218.0,free_throw,1,3,made,False,False,False
+6656175,1st Half,209,03:21:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 1of2   made",27-37,player_event,1,201.0,free_throw,1,2,made,False,False,False
+6656175,1st Half,212,03:20:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 2of2   missed",27-37,player_event,1,200.0,free_throw,2,2,missed,False,False,False
+6656175,1st Half,215,02:51:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, freethrow 1of2   made",29-38,player_event,1,171.0,free_throw,1,2,made,False,False,False
+6656175,1st Half,218,02:51:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, freethrow 2of2   made",29-39,player_event,1,171.0,free_throw,2,2,made,False,False,False
+6656175,1st Half,221,02:34:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, freethrow 2of2 fromturnover;  made",29-41,player_event,1,154.0,free_throw,2,2,made,False,False,True
+6656175,1st Half,224,02:34:00,St. Francis (IL),UIC,UIC,Benny Gealer,"Benny Gealer, freethrow 1of2 fromturnover;  made",29-40,player_event,1,154.0,free_throw,1,2,made,False,False,True
+6656175,1st Half,238,01:19:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, freethrow 1of2   made",30-45,player_event,1,79.0,free_throw,1,2,made,False,False,False
+6656175,1st Half,245,01:19:00,St. Francis (IL),UIC,St. Francis (IL),Bryce Tillery,"Bryce Tillery, freethrow 2of2   made",31-45,player_event,1,79.0,free_throw,2,2,made,False,False,False
+6656175,1st Half,255,00:18:10,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 2of2   made",31-49,player_event,1,18.1,free_throw,2,2,made,False,False,False
+6656175,1st Half,259,00:18:10,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 1of2   missed",31-48,player_event,1,18.1,free_throw,1,2,missed,False,False,False
+6656175,2nd Half,13,18:44:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 2of2   made",34-55,player_event,2,1124.0,free_throw,2,2,made,False,False,False
+6656175,2nd Half,14,18:44:00,St. Francis (IL),UIC,UIC,Rashund Washington Jr,"Rashund Washington Jr, freethrow 1of2   made",34-54,player_event,2,1124.0,free_throw,1,2,made,False,False,False
+6656175,2nd Half,30,17:58:00,St. Francis (IL),UIC,UIC,Mekhi Lowery,"Mekhi Lowery, freethrow 1of1   missed",34-57,player_event,2,1078.0,free_throw,1,1,missed,False,False,False
+6656175,2nd Half,127,09:50:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, freethrow 1of2   made",39-74,player_event,2,590.0,free_throw,1,2,made,False,False,False
+6656175,2nd Half,138,09:50:00,St. Francis (IL),UIC,St. Francis (IL),Tavariyuan Williams,"Tavariyuan Williams, freethrow 2of2   made",40-74,player_event,2,590.0,free_throw,2,2,made,False,False,False
+6656175,2nd Half,178,06:38:00,St. Francis (IL),UIC,UIC,Gabe Cupps,"Gabe Cupps, freethrow 1of1 fastbreak;  made",42-80,player_event,2,398.0,free_throw,1,1,made,True,False,False
+6656175,2nd Half,181,06:19:00,St. Francis (IL),UIC,St. Francis (IL),Brady Cooper,"Brady Cooper, freethrow 1of1   missed",42-80,player_event,2,379.0,free_throw,1,1,missed,False,False,False
+6656175,2nd Half,207,04:57:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, freethrow 2of2 2ndchance;fromturnover;  made",42-85,player_event,2,297.0,free_throw,2,2,made,False,True,True
+6656175,2nd Half,210,04:57:00,St. Francis (IL),UIC,UIC,Jayce Nathaniel,"Jayce Nathaniel, freethrow 1of2 2ndchance;fromturnover;  made",42-84,player_event,2,297.0,free_throw,1,2,made,False,True,True
+6656175,2nd Half,231,03:55:00,St. Francis (IL),UIC,UIC,Nano Barrantes,"Nano Barrantes, freethrow 1of1 fastbreak;fromturnover;  missed",42-87,player_event,2,235.0,free_throw,1,1,missed,True,False,True
+6656175,2nd Half,232,03:54:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, freethrow 2of2 2ndchance;fromturnover;  made",42-88,player_event,2,234.0,free_throw,2,2,made,False,True,True
+6656175,2nd Half,236,03:54:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, freethrow 1of2 2ndchance;fromturnover;  missed",42-87,player_event,2,234.0,free_throw,1,2,missed,False,True,True
+6656175,2nd Half,252,02:18:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, freethrow 2of2   made",44-91,player_event,2,138.0,free_throw,2,2,made,False,False,False
+6656175,2nd Half,254,02:18:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, freethrow 1of2   missed",44-90,player_event,2,138.0,free_throw,1,2,missed,False,False,False
+6656175,2nd Half,259,02:05:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, freethrow 1of2 fromturnover;  missed",44-91,player_event,2,125.0,free_throw,1,2,missed,False,False,True
+6656175,2nd Half,263,02:05:00,St. Francis (IL),UIC,UIC,Lucas Scroggins,"Lucas Scroggins, freethrow 2of2 fromturnover;  made",44-92,player_event,2,125.0,free_throw,2,2,made,False,False,True
+6656175,2nd Half,269,01:29:00,St. Francis (IL),UIC,St. Francis (IL),Jaden Reyes,"Jaden Reyes, freethrow 1of1   missed",44-94,player_event,2,89.0,free_throw,1,1,missed,False,False,False
+6656175,2nd Half,274,00:43:20,St. Francis (IL),UIC,St. Francis (IL),Prayoga Putra,"Prayoga Putra, freethrow 1of2 2ndchance;  made",45-96,player_event,2,43.2,free_throw,1,2,made,False,True,False
+6656175,2nd Half,277,00:43:20,St. Francis (IL),UIC,St. Francis (IL),Prayoga Putra,"Prayoga Putra, freethrow 2of2 2ndchance;  made",46-96,player_event,2,43.2,free_throw,2,2,made,False,True,False
+6656175,2nd Half,283,00:14:10,St. Francis (IL),UIC,St. Francis (IL),Ibrahim Mobayed,"Ibrahim Mobayed, freethrow 1of2 fromturnover;  made",47-96,player_event,2,14.1,free_throw,1,2,made,False,False,True
+6656175,2nd Half,285,00:13:50,St. Francis (IL),UIC,St. Francis (IL),Ibrahim Mobayed,"Ibrahim Mobayed, freethrow 2of2 fromturnover;  missed",47-96,player_event,2,13.5,free_throw,2,2,missed,False,False,True

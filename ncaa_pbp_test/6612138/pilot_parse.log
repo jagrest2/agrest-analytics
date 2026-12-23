@@ -1,0 +1,35 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6612138\6612138_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+           team  points  est_possessions  off_eff  def_eff
+     Georgetown      80             69.1    115.8     87.9
+Loyola Maryland      58             66.0     87.9    115.8
+
+TEAM MINUTES VALIDATION
+           team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+     Georgetown        12000.0       14             12000            0.0          200.0       PASS
+Loyola Maryland        12000.0       13             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 07:42:00 (45-62)
+Sustained analytically final: 2nd Half 07:42:00 (45-62)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 07:42:00 (45-62) — Abdullah Amzil, substitution in
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+           team  points est_possessions  off_eff  def_eff
+     Georgetown      62          53.375    116.2     88.3
+Loyola Maryland      45          50.950     88.3    116.2
+Game ID: 6612138
+Total records: 555
+Periods found: 2

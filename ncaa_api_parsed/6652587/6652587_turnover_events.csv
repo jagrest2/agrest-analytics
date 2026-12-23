@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652587,1st Half,6,19:01,Boston U.,Brown,Brown,N'famara Dabo,"N'famara Dabo, turnover lostball",0-3,player_event,7,N'famara Dabo turnover (lost ball),1,1141.0,turnover,player,lost_ball
+6652587,1st Half,13,17:44,Boston U.,Brown,Brown,Bears,"Bears, turnover shot clock violation",0-3,player_event,17,Bears turnover (shot clock violation),1,1064.0,turnover,player,other
+6652587,1st Half,52,13:50,Boston U.,Brown,Boston U.,Kyrone Alexander,"Kyrone Alexander, turnover badpass",10-11,player_event,55,Kyrone Alexander turnover (bad pass),1,830.0,turnover,player,bad_pass
+6652587,1st Half,65,12:30,Boston U.,Brown,Boston U.,Alex Zakheim,"Alex Zakheim, turnover badpass",12-13,player_event,68,Alex Zakheim turnover (bad pass),1,750.0,turnover,player,bad_pass
+6652587,1st Half,70,11:50,Boston U.,Brown,Brown,Ray Cuevas,"Ray Cuevas, turnover lostball",14-15,player_event,73,Ray Cuevas turnover (lost ball),1,710.0,turnover,player,lost_ball
+6652587,1st Half,128,07:24,Boston U.,Brown,Brown,Rykan Woo,"Rykan Woo, turnover lostball",22-24,player_event,130,Rykan Woo turnover (lost ball),1,444.0,turnover,player,lost_ball
+6652587,1st Half,129,07:07,Boston U.,Brown,Boston U.,Alex Zakheim,"Alex Zakheim, turnover badpass",22-24,player_event,131,Alex Zakheim turnover (bad pass),1,427.0,turnover,player,bad_pass
+6652587,1st Half,152,05:08,Boston U.,Brown,Boston U.,Michelangelo Oberti,"Michelangelo Oberti, turnover lostball",25-29,player_event,155,Michelangelo Oberti turnover (lost ball),1,308.0,turnover,player,lost_ball
+6652587,1st Half,154,05:04,Boston U.,Brown,Brown,Rykan Woo,"Rykan Woo, turnover traveling",25-29,player_event,157,Rykan Woo turnover (traveling),1,304.0,turnover,player,travel
+6652587,1st Half,157,04:51,Boston U.,Brown,Boston U.,Azmar Abdullah,"Azmar Abdullah, turnover badpass",25-29,player_event,160,Azmar Abdullah turnover (bad pass),1,291.0,turnover,player,bad_pass
+6652587,1st Half,169,04:33,Boston U.,Brown,Brown,David Rochester,"David Rochester, turnover badpass",25-29,player_event,171,David Rochester turnover (bad pass),1,273.0,turnover,player,bad_pass
+6652587,1st Half,170,04:15,Boston U.,Brown,Boston U.,Kyrone Alexander,"Kyrone Alexander, turnover badpass",25-29,player_event,172,Kyrone Alexander turnover (bad pass),1,255.0,turnover,player,bad_pass
+6652587,1st Half,199,03:22,Boston U.,Brown,Brown,Ray Cuevas,"Ray Cuevas, turnover lostball",27-29,player_event,201,Ray Cuevas turnover (lost ball),1,202.0,turnover,player,lost_ball
+6652587,2nd Half,12,19:20,Boston U.,Brown,Boston U.,Sam Hughes,"Sam Hughes, turnover badpass",33-39,player_event,12,Sam Hughes turnover (bad pass),2,1160.0,turnover,player,bad_pass
+6652587,2nd Half,26,18:08,Boston U.,Brown,Boston U.,Terriers,"Terriers, turnover shot clock violation",33-41,player_event,28,Terriers turnover (shot clock violation),2,1088.0,turnover,player,other
+6652587,2nd Half,36,16:37,Boston U.,Brown,Brown,Timothy Bollin,"Timothy Bollin, turnover badpass",38-41,player_event,39,Timothy Bollin turnover (bad pass),2,997.0,turnover,player,bad_pass
+6652587,2nd Half,38,16:33,Boston U.,Brown,Boston U.,Azmar Abdullah,"Azmar Abdullah, turnover lostball",38-41,player_event,41,Azmar Abdullah turnover (lost ball),2,993.0,turnover,player,lost_ball
+6652587,2nd Half,59,15:27,Boston U.,Brown,Boston U.,EJ Vernon,"EJ Vernon, turnover traveling",38-47,player_event,62,EJ Vernon turnover (traveling),2,927.0,turnover,player,travel
+6652587,2nd Half,66,15:07,Boston U.,Brown,Boston U.,Azmar Abdullah,"Azmar Abdullah, turnover out of bounds",38-49,player_event,69,Azmar Abdullah turnover (out of bounds),2,907.0,turnover,player,other
+6652587,2nd Half,85,14:25,Boston U.,Brown,Brown,David Rochester,"David Rochester, turnover badpass",38-49,player_event,88,David Rochester turnover (bad pass),2,865.0,turnover,player,bad_pass
+6652587,2nd Half,87,14:02,Boston U.,Brown,Boston U.,EJ Vernon,"EJ Vernon, turnover badpass",38-49,player_event,90,EJ Vernon turnover (bad pass),2,842.0,turnover,player,bad_pass
+6652587,2nd Half,144,10:13,Boston U.,Brown,Boston U.,Sam Hughes,"Sam Hughes, turnover offensive",47-58,player_event,147,Sam Hughes turnover (offensive foul),2,613.0,turnover,player,offensive
+6652587,2nd Half,145,09:51,Boston U.,Brown,Brown,David Rochester,"David Rochester, turnover badpass",47-58,player_event,148,David Rochester turnover (bad pass),2,591.0,turnover,player,bad_pass
+6652587,2nd Half,148,09:24,Boston U.,Brown,Brown,Isaiah Langham,"Isaiah Langham, turnover out of bounds",49-58,player_event,151,Isaiah Langham turnover (out of bounds),2,564.0,turnover,player,other
+6652587,2nd Half,163,08:22,Boston U.,Brown,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, turnover badpass",51-58,player_event,168,Jeremiah Jenkins turnover (bad pass),2,502.0,turnover,player,bad_pass
+6652587,2nd Half,166,08:03,Boston U.,Brown,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, turnover offensive",53-58,player_event,171,Jeremiah Jenkins turnover (offensive foul),2,483.0,turnover,player,offensive
+6652587,2nd Half,168,07:35,Boston U.,Brown,Brown,Brady Loughlin,"Brady Loughlin, turnover badpass",55-58,player_event,173,Brady Loughlin turnover (bad pass),2,455.0,turnover,player,bad_pass
+6652587,2nd Half,177,06:54,Boston U.,Brown,Brown,Bears,"Bears, turnover shot clock violation",55-58,player_event,182,Bears turnover (shot clock violation),2,414.0,turnover,player,other
+6652587,2nd Half,270,00:45,Boston U.,Brown,Boston U.,Azmar Abdullah,"Azmar Abdullah, turnover badpass",67-64,player_event,283,Azmar Abdullah turnover (bad pass),2,45.0,turnover,player,bad_pass

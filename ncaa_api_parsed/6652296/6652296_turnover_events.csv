@@ -1,0 +1,40 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652296,1st Half,29,17:50,Cornell College,UNI,UNI,Tate McCubbin,"Tate McCubbin, turnover offensive",4-4,player_event,34,Tate McCubbin turnover (offensive foul),1,1070.0,turnover,player,offensive
+6652296,1st Half,48,16:40,Cornell College,UNI,Cornell College,Nick Hanson,"Nick Hanson, turnover lostball",6-6,player_event,54,Nick Hanson turnover (lost ball),1,1000.0,turnover,player,lost_ball
+6652296,1st Half,76,14:50,Cornell College,UNI,Cornell College,Nick Hanson,"Nick Hanson, turnover badpass",8-13,player_event,84,Nick Hanson turnover (bad pass),1,890.0,turnover,player,bad_pass
+6652296,1st Half,80,14:16,Cornell College,UNI,Cornell College,Evan Falcon,"Evan Falcon, turnover lostball",8-15,player_event,88,Evan Falcon turnover (lost ball),1,856.0,turnover,player,lost_ball
+6652296,1st Half,101,13:06,Cornell College,UNI,Cornell College,Wayne Jurica,"Wayne Jurica, turnover lostball",8-17,player_event,110,Wayne Jurica turnover (lost ball),1,786.0,turnover,player,lost_ball
+6652296,1st Half,116,12:25,Cornell College,UNI,Cornell College,Cristian Acevedo,"Cristian Acevedo, turnover traveling",8-17,player_event,125,Cristian Acevedo turnover (traveling),1,745.0,turnover,player,travel
+6652296,1st Half,145,10:43,Cornell College,UNI,UNI,Ian Smikle,"Ian Smikle, turnover offensive",11-18,player_event,157,Ian Smikle turnover (offensive foul),1,643.0,turnover,player,offensive
+6652296,1st Half,163,09:47,Cornell College,UNI,UNI,Carson Vis,"Carson Vis, turnover out of bounds",13-20,player_event,174,Carson Vis turnover (out of bounds),1,587.0,turnover,player,other
+6652296,1st Half,176,09:09,Cornell College,UNI,Cornell College,Lucas Brown,"Lucas Brown, turnover lostball",13-22,player_event,187,Lucas Brown turnover (lost ball),1,549.0,turnover,player,lost_ball
+6652296,1st Half,184,08:26,Cornell College,UNI,Cornell College,Cameron Sanford,"Cameron Sanford, turnover badpass",13-22,player_event,197,Cameron Sanford turnover (bad pass),1,506.0,turnover,player,bad_pass
+6652296,1st Half,186,08:14,Cornell College,UNI,UNI,Isaiah Johnson-Arigu,"Isaiah Johnson-Arigu, turnover lostball",13-22,player_event,199,Isaiah Johnson-Arigu turnover (lost ball),1,494.0,turnover,player,lost_ball
+6652296,1st Half,207,07:56,Cornell College,UNI,Cornell College,Hudson Yakubik,"Hudson Yakubik, turnover badpass",13-22,player_event,222,Hudson Yakubik turnover (bad pass),1,476.0,turnover,player,bad_pass
+6652296,1st Half,220,07:17,Cornell College,UNI,Cornell College,Nick Hanson,"Nick Hanson, turnover badpass",15-24,player_event,234,Nick Hanson turnover (bad pass),1,437.0,turnover,player,bad_pass
+6652296,1st Half,248,06:11,Cornell College,UNI,Cornell College,Kylen Bonner,"Kylen Bonner, turnover badpass",20-28,player_event,258,Kylen Bonner turnover (bad pass),1,371.0,turnover,player,bad_pass
+6652296,1st Half,252,05:57,Cornell College,UNI,Cornell College,Hudson Yakubik,"Hudson Yakubik, turnover lostball",20-28,player_event,262,Hudson Yakubik turnover (lost ball),1,357.0,turnover,player,lost_ball
+6652296,1st Half,254,05:53,Cornell College,UNI,UNI,Jules Isebaert,"Jules Isebaert, turnover lostball",20-28,player_event,264,Jules Isebaert turnover (lost ball),1,353.0,turnover,player,lost_ball
+6652296,1st Half,265,05:39,Cornell College,UNI,UNI,Carson Vis,"Carson Vis, turnover badpass",20-28,player_event,274,Carson Vis turnover (bad pass),1,339.0,turnover,player,bad_pass
+6652296,1st Half,320,02:18,Cornell College,UNI,Cornell College,Nick Hanson,"Nick Hanson, turnover offensive",32-37,player_event,332,Nick Hanson turnover (offensive foul),1,138.0,turnover,player,offensive
+6652296,2nd Half,22,19:21,Cornell College,UNI,UNI,Greyson Uelmen,"Greyson Uelmen, turnover lostball",42-47,player_event,22,Greyson Uelmen turnover (lost ball),2,1161.0,turnover,player,lost_ball
+6652296,2nd Half,24,19:14,Cornell College,UNI,Cornell College,Kylen Bonner,"Kylen Bonner, turnover badpass",42-47,player_event,24,Kylen Bonner turnover (bad pass),2,1154.0,turnover,player,bad_pass
+6652296,2nd Half,76,17:08,Cornell College,UNI,Cornell College,Wayne Jurica,"Wayne Jurica, turnover badpass",45-55,player_event,77,Wayne Jurica turnover (bad pass),2,1028.0,turnover,player,bad_pass
+6652296,2nd Half,77,16:59,Cornell College,UNI,UNI,Jalen Wilson,"Jalen Wilson, turnover offensive",45-55,player_event,78,Jalen Wilson turnover (offensive foul),2,1019.0,turnover,player,offensive
+6652296,2nd Half,93,15:49,Cornell College,UNI,Cornell College,Noah Williams,"Noah Williams, turnover lostball",47-55,player_event,96,Noah Williams turnover (lost ball),2,949.0,turnover,player,lost_ball
+6652296,2nd Half,96,15:31,Cornell College,UNI,Cornell College,Wayne Jurica,"Wayne Jurica, turnover lostball",47-57,player_event,99,Wayne Jurica turnover (lost ball),2,931.0,turnover,player,lost_ball
+6652296,2nd Half,114,14:35,Cornell College,UNI,Cornell College,Nick Hanson,"Nick Hanson, turnover badpass",47-59,player_event,118,Nick Hanson turnover (bad pass),2,875.0,turnover,player,bad_pass
+6652296,2nd Half,147,12:17,Cornell College,UNI,Cornell College,Arnav Jain,"Arnav Jain, turnover badpass",57-67,player_event,149,Arnav Jain turnover (bad pass),2,737.0,turnover,player,bad_pass
+6652296,2nd Half,162,10:27,Cornell College,UNI,Cornell College,Cameron Sanford,"Cameron Sanford, turnover badpass",59-77,player_event,167,Cameron Sanford turnover (bad pass),2,627.0,turnover,player,bad_pass
+6652296,2nd Half,170,10:13,Cornell College,UNI,UNI,Will Gerdes,"Will Gerdes, turnover lostball",59-77,player_event,175,Will Gerdes turnover (lost ball),2,613.0,turnover,player,lost_ball
+6652296,2nd Half,172,09:56,Cornell College,UNI,Cornell College,Lucas Brown,"Lucas Brown, turnover badpass",59-77,player_event,177,Lucas Brown turnover (bad pass),2,596.0,turnover,player,bad_pass
+6652296,2nd Half,210,07:43,Cornell College,UNI,Cornell College,Nick Hanson,"Nick Hanson, turnover badpass",62-82,player_event,220,Nick Hanson turnover (bad pass),2,463.0,turnover,player,bad_pass
+6652296,2nd Half,222,07:22,Cornell College,UNI,Cornell College,Jarrod Harmon,"Jarrod Harmon, turnover badpass",62-84,player_event,231,Jarrod Harmon turnover (bad pass),2,442.0,turnover,player,bad_pass
+6652296,2nd Half,232,06:27,Cornell College,UNI,Cornell College,Jarrod Harmon,"Jarrod Harmon, turnover lostball",64-87,player_event,240,Jarrod Harmon turnover (lost ball),2,387.0,turnover,player,lost_ball
+6652296,2nd Half,242,06:10,Cornell College,UNI,Cornell College,Arnav Jain,"Arnav Jain, turnover lostball",64-89,player_event,249,Arnav Jain turnover (lost ball),2,370.0,turnover,player,lost_ball
+6652296,2nd Half,250,05:30,Cornell College,UNI,Cornell College,Nick Hanson,"Nick Hanson, turnover lostball",64-93,player_event,256,Nick Hanson turnover (lost ball),2,330.0,turnover,player,lost_ball
+6652296,2nd Half,257,05:07,Cornell College,UNI,Cornell College,Cameron Sanford,"Cameron Sanford, turnover out of bounds",64-94,player_event,262,Cameron Sanford turnover (out of bounds),2,307.0,turnover,player,other
+6652296,2nd Half,294,03:02,Cornell College,UNI,Cornell College,Noah Billows,"Noah Billows, turnover badpass",66-98,player_event,303,Noah Billows turnover (bad pass),2,182.0,turnover,player,bad_pass
+6652296,2nd Half,304,02:03,Cornell College,UNI,UNI,Redek Born,"Redek Born, turnover out of bounds",66-101,player_event,316,Redek Born turnover (out of bounds),2,123.0,turnover,player,other
+6652296,2nd Half,309,01:33,Cornell College,UNI,Cornell College,Nick Hanson,"Nick Hanson, turnover lostball",66-101,player_event,322,Nick Hanson turnover (lost ball),2,93.0,turnover,player,lost_ball
+6652296,2nd Half,318,01:04,Cornell College,UNI,Cornell College,Team,"Team, turnover offensive",66-104,player_event,332,Team turnover (offensive foul),2,64.0,turnover,team,offensive

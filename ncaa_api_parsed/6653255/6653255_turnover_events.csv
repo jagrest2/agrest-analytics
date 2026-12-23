@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653255,1st Half,3,19:19,Charlotte,Indiana St.,Indiana St.,Alessio Calamita,"Alessio Calamita, turnover badpass",2-0,player_event,3,Alessio Calamita turnover (bad pass),1,1159.0,turnover,player,bad_pass
+6653255,1st Half,8,18:35,Charlotte,Indiana St.,Indiana St.,Jackson Cooper,"Jackson Cooper, turnover lostball",2-0,player_event,10,Jackson Cooper turnover (lost ball),1,1115.0,turnover,player,lost_ball
+6653255,1st Half,17,16:53,Charlotte,Indiana St.,Charlotte,Dylan Grant,"Dylan Grant, turnover lostball",4-2,player_event,21,Dylan Grant turnover (lost ball),1,1013.0,turnover,player,lost_ball
+6653255,1st Half,23,16:17,Charlotte,Indiana St.,Charlotte,Dorian Finister,"Dorian Finister, turnover lostball",4-2,player_event,29,Dorian Finister turnover (lost ball),1,977.0,turnover,player,lost_ball
+6653255,1st Half,46,15:04,Charlotte,Indiana St.,Charlotte,Tyler McKinley,"Tyler McKinley, turnover badpass",4-4,player_event,54,Tyler McKinley turnover (bad pass),1,904.0,turnover,player,bad_pass
+6653255,1st Half,54,14:22,Charlotte,Indiana St.,Charlotte,Chaze Harris,"Chaze Harris, turnover lostball",4-4,player_event,63,Chaze Harris turnover (lost ball),1,862.0,turnover,player,lost_ball
+6653255,1st Half,118,09:35,Charlotte,Indiana St.,Charlotte,Dorian Finister,"Dorian Finister, turnover badpass",11-10,player_event,133,Dorian Finister turnover (bad pass),1,575.0,turnover,player,bad_pass
+6653255,1st Half,128,08:01,Charlotte,Indiana St.,Charlotte,Keyshuan Tillery,"Keyshuan Tillery, turnover lostball",11-10,player_event,142,Keyshuan Tillery turnover (lost ball),1,481.0,turnover,player,lost_ball
+6653255,1st Half,138,07:05,Charlotte,Indiana St.,Charlotte,Keyshuan Tillery,"Keyshuan Tillery, turnover badpass",13-12,player_event,152,Keyshuan Tillery turnover (bad pass),1,425.0,turnover,player,bad_pass
+6653255,1st Half,152,05:37,Charlotte,Indiana St.,Charlotte,49ers,"49ers, turnover shot clock violation",16-14,player_event,166,49ers turnover (shot clock violation),1,337.0,turnover,player,other
+6653255,1st Half,164,04:08,Charlotte,Indiana St.,Indiana St.,Karmani Gregory,"Karmani Gregory, turnover badpass",21-18,player_event,178,Karmani Gregory turnover (bad pass),1,248.0,turnover,player,bad_pass
+6653255,1st Half,166,04:05,Charlotte,Indiana St.,Charlotte,Jordi Rodriguez-Stegemeijer,"Jordi Rodriguez-Stegemeijer, turnover badpass",21-18,player_event,180,Jordi Rodriguez-Stegemeijer turnover (bad pass),1,245.0,turnover,player,bad_pass
+6653255,1st Half,173,03:17,Charlotte,Indiana St.,Indiana St.,Duce Paschal,"Duce Paschal, turnover badpass",23-20,player_event,188,Duce Paschal turnover (bad pass),1,197.0,turnover,player,bad_pass
+6653255,1st Half,203,01:50,Charlotte,Indiana St.,Charlotte,Chaze Harris,"Chaze Harris, turnover lostball",24-22,player_event,220,Chaze Harris turnover (lost ball),1,110.0,turnover,player,lost_ball
+6653255,1st Half,212,00:36,Charlotte,Indiana St.,Charlotte,Keyshuan Tillery,"Keyshuan Tillery, turnover lostball",24-27,player_event,231,Keyshuan Tillery turnover (lost ball),1,36.0,turnover,player,lost_ball
+6653255,2nd Half,11,19:44,Charlotte,Indiana St.,Charlotte,Keyshuan Tillery,"Keyshuan Tillery, turnover lostball",27-30,player_event,11,Keyshuan Tillery turnover (lost ball),2,1184.0,turnover,player,lost_ball
+6653255,2nd Half,22,18:06,Charlotte,Indiana St.,Indiana St.,Karmani Gregory,"Karmani Gregory, turnover lostball",29-32,player_event,22,Karmani Gregory turnover (lost ball),2,1086.0,turnover,player,lost_ball
+6653255,2nd Half,51,15:39,Charlotte,Indiana St.,Charlotte,Keyshuan Tillery,"Keyshuan Tillery, turnover badpass",37-34,player_event,51,Keyshuan Tillery turnover (bad pass),2,939.0,turnover,player,bad_pass
+6653255,2nd Half,90,12:48,Charlotte,Indiana St.,Indiana St.,Alessio Calamita,"Alessio Calamita, turnover offensive",47-43,player_event,91,Alessio Calamita turnover (offensive foul),2,768.0,turnover,player,offensive
+6653255,2nd Half,112,11:08,Charlotte,Indiana St.,Charlotte,Peyton Marshall,"Peyton Marshall, turnover offensive",52-46,player_event,114,Peyton Marshall turnover (offensive foul),2,668.0,turnover,player,offensive
+6653255,2nd Half,113,10:49,Charlotte,Indiana St.,Indiana St.,Alessio Calamita,"Alessio Calamita, turnover offensive",52-46,player_event,115,Alessio Calamita turnover (offensive foul),2,649.0,turnover,player,offensive
+6653255,2nd Half,118,10:11,Charlotte,Indiana St.,Charlotte,Chaze Harris,"Chaze Harris, turnover traveling",52-48,player_event,121,Chaze Harris turnover (traveling),2,611.0,turnover,player,travel
+6653255,2nd Half,151,06:49,Charlotte,Indiana St.,Charlotte,Keyshuan Tillery,"Keyshuan Tillery, turnover lostball",56-55,player_event,154,Keyshuan Tillery turnover (lost ball),2,409.0,turnover,player,lost_ball

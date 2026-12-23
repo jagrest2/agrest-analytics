@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652696,1st Half,2,19:52,Norfolk St.,William & Mary,William & Mary,Ethan Connery,"Ethan Connery, turnover offensive",0-0,player_event,2,Ethan Connery turnover (offensive foul),1,1192.0,turnover,player,offensive
+6652696,1st Half,125,10:52,Norfolk St.,William & Mary,Norfolk St.,Keon Mitchell,"Keon Mitchell, turnover lostball",16-25,player_event,129,Keon Mitchell turnover (lost ball),1,652.0,turnover,player,lost_ball
+6652696,1st Half,130,10:48,Norfolk St.,William & Mary,William & Mary,ZZ Clark,"ZZ Clark, turnover badpass",16-25,player_event,134,ZZ Clark turnover (bad pass),1,648.0,turnover,player,bad_pass
+6652696,1st Half,132,10:42,Norfolk St.,William & Mary,Norfolk St.,Chris Walker,"Chris Walker, turnover lostball",16-25,player_event,136,Chris Walker turnover (lost ball),1,642.0,turnover,player,lost_ball
+6652696,1st Half,154,09:02,Norfolk St.,William & Mary,Norfolk St.,Bahsil Laster,"Bahsil Laster, turnover lostball",20-29,player_event,158,Bahsil Laster turnover (lost ball),1,542.0,turnover,player,lost_ball
+6652696,1st Half,164,08:53,Norfolk St.,William & Mary,William & Mary,Brian Carter Jr.,"Brian Carter Jr., turnover traveling",20-29,player_event,167,Brian Carter Jr. turnover (traveling),1,533.0,turnover,player,travel
+6652696,1st Half,165,08:33,Norfolk St.,William & Mary,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., turnover offensive",20-29,player_event,168,J.C. Riley Jr. turnover (offensive foul),1,513.0,turnover,player,offensive
+6652696,1st Half,196,06:45,Norfolk St.,William & Mary,William & Mary,Tre Blassingame,"Tre Blassingame, turnover lostball",25-34,player_event,201,Tre Blassingame turnover (lost ball),1,405.0,turnover,player,lost_ball
+6652696,1st Half,259,02:02,Norfolk St.,William & Mary,William & Mary,ZZ Clark,"ZZ Clark, turnover lostball",35-52,player_event,264,ZZ Clark turnover (lost ball),1,122.0,turnover,player,lost_ball
+6652696,1st Half,265,01:08,Norfolk St.,William & Mary,Norfolk St.,Jordan Skyers,"Jordan Skyers, turnover badpass",35-52,player_event,271,Jordan Skyers turnover (bad pass),1,68.0,turnover,player,bad_pass
+6652696,1st Half,267,01:03,Norfolk St.,William & Mary,William & Mary,Brian Carter Jr.,"Brian Carter Jr., turnover traveling",35-52,player_event,273,Brian Carter Jr. turnover (traveling),1,63.0,turnover,player,travel
+6652696,2nd Half,71,15:40,Norfolk St.,William & Mary,William & Mary,ZZ Clark,"ZZ Clark, turnover badpass",43-63,player_event,72,ZZ Clark turnover (bad pass),2,940.0,turnover,player,bad_pass
+6652696,2nd Half,121,12:50,Norfolk St.,William & Mary,William & Mary,Jesse Mcintosh,"Jesse Mcintosh, turnover badpass",45-68,player_event,122,Jesse Mcintosh turnover (bad pass),2,770.0,turnover,player,bad_pass
+6652696,2nd Half,123,12:45,Norfolk St.,William & Mary,Norfolk St.,Ahmad Torrence,"Ahmad Torrence, turnover lostball",45-68,player_event,124,Ahmad Torrence turnover (lost ball),2,765.0,turnover,player,lost_ball
+6652696,2nd Half,136,12:07,Norfolk St.,William & Mary,William & Mary,Ethan Connery,"Ethan Connery, turnover badpass",48-70,player_event,138,Ethan Connery turnover (bad pass),2,727.0,turnover,player,bad_pass
+6652696,2nd Half,151,11:18,Norfolk St.,William & Mary,William & Mary,John Roland,"John Roland, turnover lostball",52-73,player_event,153,John Roland turnover (lost ball),2,678.0,turnover,player,lost_ball
+6652696,2nd Half,179,09:08,Norfolk St.,William & Mary,Norfolk St.,Spartans,"Spartans, turnover shot clock violation",54-80,player_event,183,Spartans turnover (shot clock violation),2,548.0,turnover,player,other
+6652696,2nd Half,211,06:51,Norfolk St.,William & Mary,William & Mary,ZZ Clark,"ZZ Clark, turnover badpass",59-87,player_event,212,ZZ Clark turnover (bad pass),2,411.0,turnover,player,bad_pass
+6652696,2nd Half,230,04:43,Norfolk St.,William & Mary,Norfolk St.,Ahmad Torrence,"Ahmad Torrence, turnover badpass",67-93,player_event,231,Ahmad Torrence turnover (bad pass),2,283.0,turnover,player,bad_pass
+6652696,2nd Half,273,01:55,Norfolk St.,William & Mary,William & Mary,Jayden Forsythe,"Jayden Forsythe, turnover badpass",71-100,player_event,274,Jayden Forsythe turnover (bad pass),2,115.0,turnover,player,bad_pass

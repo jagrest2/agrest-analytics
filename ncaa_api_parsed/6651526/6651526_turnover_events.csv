@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651526,1st Half,20,17:29,UMES,Wake Forest,UMES,Alvin Cole,"Alvin Cole, turnover lostball",2-4,player_event,23,Alvin Cole turnover (lost ball),1,1049.0,turnover,player,lost_ball
+6651526,1st Half,25,17:18,UMES,Wake Forest,UMES,Bobby Gardner,"Bobby Gardner, turnover badpass",2-7,player_event,27,Bobby Gardner turnover (bad pass),1,1038.0,turnover,player,bad_pass
+6651526,1st Half,29,17:06,UMES,Wake Forest,UMES,Saadiq Moore,"Saadiq Moore, turnover traveling",2-9,player_event,30,Saadiq Moore turnover (traveling),1,1026.0,turnover,player,travel
+6651526,1st Half,72,14:05,UMES,Wake Forest,UMES,Ebenezer Ogoh,"Ebenezer Ogoh, turnover traveling",10-14,player_event,76,Ebenezer Ogoh turnover (traveling),1,845.0,turnover,player,travel
+6651526,1st Half,91,11:59,UMES,Wake Forest,UMES,Isaiah Griffin,"Isaiah Griffin, turnover badpass",12-21,player_event,96,Isaiah Griffin turnover (bad pass),1,719.0,turnover,player,bad_pass
+6651526,1st Half,107,11:13,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, turnover badpass",12-23,player_event,112,Gavin Placide turnover (bad pass),1,673.0,turnover,player,bad_pass
+6651526,1st Half,119,09:40,UMES,Wake Forest,Wake Forest,Justin Ray,"Justin Ray, turnover lostball",14-23,player_event,126,Justin Ray turnover (lost ball),1,580.0,turnover,player,lost_ball
+6651526,1st Half,134,08:51,UMES,Wake Forest,Wake Forest,Ring Nyeri,"Ring Nyeri, turnover offensive",14-23,player_event,142,Ring Nyeri turnover (offensive foul),1,531.0,turnover,player,offensive
+6651526,1st Half,137,08:33,UMES,Wake Forest,UMES,Saadiq Moore,"Saadiq Moore, turnover offensive",14-23,player_event,145,Saadiq Moore turnover (offensive foul),1,513.0,turnover,player,offensive
+6651526,1st Half,146,07:18,UMES,Wake Forest,Wake Forest,Ring Nyeri,"Ring Nyeri, turnover lostball",14-26,player_event,156,Ring Nyeri turnover (lost ball),1,438.0,turnover,player,lost_ball
+6651526,1st Half,157,06:13,UMES,Wake Forest,UMES,Souleymane Sylla,"Souleymane Sylla, turnover badpass",16-28,player_event,167,Souleymane Sylla turnover (bad pass),1,373.0,turnover,player,bad_pass
+6651526,1st Half,204,01:44,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, turnover lostball",28-40,player_event,213,Kevair Kennedy turnover (lost ball),1,104.0,turnover,player,lost_ball
+6651526,2nd Half,18,17:52,UMES,Wake Forest,UMES,Bobby Gardner,"Bobby Gardner, turnover badpass",36-42,player_event,19,Bobby Gardner turnover (bad pass),2,1072.0,turnover,player,bad_pass
+6651526,2nd Half,21,17:37,UMES,Wake Forest,UMES,Alvin Cole,"Alvin Cole, turnover offensive",36-44,player_event,22,Alvin Cole turnover (offensive foul),2,1057.0,turnover,player,offensive
+6651526,2nd Half,24,17:10,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, turnover lostball",36-44,player_event,26,Lucius Gibson-Savadel turnover (lost ball),2,1030.0,turnover,player,lost_ball
+6651526,2nd Half,44,15:43,UMES,Wake Forest,UMES,Team,"Team, turnover offensive",41-50,player_event,46,Team turnover (offensive foul),2,943.0,turnover,team,offensive
+6651526,2nd Half,54,14:50,UMES,Wake Forest,Wake Forest,Isaac Carr,"Isaac Carr, turnover badpass",43-52,player_event,54,Isaac Carr turnover (bad pass),2,890.0,turnover,player,bad_pass
+6651526,2nd Half,110,11:23,UMES,Wake Forest,Wake Forest,Antonio Dorn,"Antonio Dorn, turnover badpass",46-56,player_event,110,Antonio Dorn turnover (bad pass),2,683.0,turnover,player,bad_pass
+6651526,2nd Half,127,09:54,UMES,Wake Forest,UMES,Bobby Gardner,"Bobby Gardner, turnover lostball",51-59,player_event,126,Bobby Gardner turnover (lost ball),2,594.0,turnover,player,lost_ball
+6651526,2nd Half,134,09:40,UMES,Wake Forest,UMES,Saadiq Moore,"Saadiq Moore, turnover lostball",51-62,player_event,132,Saadiq Moore turnover (lost ball),2,580.0,turnover,player,lost_ball
+6651526,2nd Half,138,09:06,UMES,Wake Forest,UMES,Isaiah Griffin,"Isaiah Griffin, turnover badpass",51-64,player_event,136,Isaiah Griffin turnover (bad pass),2,546.0,turnover,player,bad_pass
+6651526,2nd Half,144,08:06,UMES,Wake Forest,UMES,Isaiah Griffin,"Isaiah Griffin, turnover lostball",51-66,player_event,143,Isaiah Griffin turnover (lost ball),2,486.0,turnover,player,lost_ball
+6651526,2nd Half,146,08:03,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, turnover lostball",51-66,player_event,145,Kevair Kennedy turnover (lost ball),2,483.0,turnover,player,lost_ball
+6651526,2nd Half,177,06:15,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, turnover badpass",51-69,player_event,179,Kevair Kennedy turnover (bad pass),2,375.0,turnover,player,bad_pass
+6651526,2nd Half,180,05:41,UMES,Wake Forest,UMES,Hawks,"Hawks, turnover shot clock violation",51-69,player_event,183,Hawks turnover (shot clock violation),2,341.0,turnover,player,other
+6651526,2nd Half,205,04:03,UMES,Wake Forest,UMES,Bobby Gardner,"Bobby Gardner, turnover out of bounds",51-76,player_event,210,Bobby Gardner turnover (out of bounds),2,243.0,turnover,player,other
+6651526,2nd Half,211,03:03,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, turnover lostball",53-78,player_event,217,Gavin Placide turnover (lost ball),2,183.0,turnover,player,lost_ball
+6651526,2nd Half,252,01:08,UMES,Wake Forest,UMES,Emmanuel Johnson III,"Emmanuel Johnson III, turnover lostball",57-83,player_event,256,Emmanuel Johnson III turnover (lost ball),2,68.0,turnover,player,lost_ball
+6651526,2nd Half,271,00:00,UMES,Wake Forest,Wake Forest,Justin Abson,"Justin Abson, turnover badpass",62-83,player_event,277,Justin Abson turnover (bad pass),2,0.0,turnover,player,bad_pass

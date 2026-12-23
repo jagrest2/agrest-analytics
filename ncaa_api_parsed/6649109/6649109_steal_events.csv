@@ -1,0 +1,14 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6649109,1st Half,11,17:56,Saint Peter's,NJIT,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., steal",2-0,player_event,14,"Trey Patterson turnover (lost ball) (Mario Tatum, Jr. steals)",1,1076.0,steal
+6649109,1st Half,48,14:31,Saint Peter's,NJIT,Saint Peter's,Xavier Thomas,"Xavier Thomas, steal",2-6,player_event,54,Victor Vanderstraeten turnover (lost ball) (Xavier Thomas steals),1,871.0,steal
+6649109,1st Half,71,13:00,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, steal",2-6,player_event,82,Quentin Duncan turnover (lost ball) (Bryce Eaton steals),1,780.0,steal
+6649109,1st Half,131,09:19,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, steal",7-9,player_event,144,Bryce Eaton turnover (bad pass) (Matheo Coffi steals),1,559.0,steal
+6649109,1st Half,152,07:55,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, steal",9-11,player_event,165,AJ Altobelli turnover (lost ball) (Bryce Eaton steals),1,475.0,steal
+6649109,1st Half,155,07:37,Saint Peter's,NJIT,Saint Peter's,Xavier Thomas,"Xavier Thomas, steal",12-11,player_event,168,AJ Altobelli turnover (lost ball) (Xavier Thomas steals),1,457.0,steal
+6649109,1st Half,179,05:15,Saint Peter's,NJIT,NJIT,Rocco Awad,"Rocco Awad, steal",12-17,player_event,194,Shaedon Simpson turnover (bad pass) (Rocco Awad steals),1,315.0,steal
+6649109,1st Half,213,02:43,Saint Peter's,NJIT,Saint Peter's,Elijah Perkins,"Elijah Perkins, steal",16-20,player_event,226,John Kelly turnover (lost ball) (Elijah Perkins steals),1,163.0,steal
+6649109,1st Half,244,00:43,Saint Peter's,NJIT,Saint Peter's,Shaedon Simpson,"Shaedon Simpson, steal",18-22,player_event,257,Matheo Coffi turnover (lost ball) (Shaedon Simpson steals),1,43.0,steal
+6649109,2nd Half,17,18:52,Saint Peter's,NJIT,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., steal",18-28,player_event,17,"Trey Patterson turnover (bad pass) (Mario Tatum, Jr. steals)",2,1132.0,steal
+6649109,2nd Half,92,11:11,Saint Peter's,NJIT,Saint Peter's,Bryce Eaton,"Bryce Eaton, steal",33-39,player_event,89,"Mario Tatum, Jr. turnover (bad pass) (Bryce Eaton steals)",2,671.0,steal
+6649109,2nd Half,125,08:09,Saint Peter's,NJIT,NJIT,Matheo Coffi,"Matheo Coffi, steal",38-41,player_event,127,Jordan Mathews turnover (bad pass) (Matheo Coffi steals),2,489.0,steal
+6649109,2nd Half,154,05:54,Saint Peter's,NJIT,Saint Peter's,Xavier Thomas,"Xavier Thomas, steal",41-45,player_event,154,David Bolden turnover (lost ball) (Xavier Thomas steals),2,354.0,steal

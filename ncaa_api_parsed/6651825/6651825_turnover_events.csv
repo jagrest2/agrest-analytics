@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651825,1st Half,7,18:54,Buffalo,Pittsburgh,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, turnover offensive",3-2,player_event,8,A'lahn Sumler turnover (offensive foul),1,1134.0,turnover,player,offensive
+6651825,1st Half,8,18:38,Buffalo,Pittsburgh,Buffalo,Mikkel Tyne,"Mikkel Tyne, turnover badpass",3-2,player_event,9,Mikkel Tyne turnover (bad pass),1,1118.0,turnover,player,bad_pass
+6651825,1st Half,25,17:06,Buffalo,Pittsburgh,Buffalo,Antoine Lorick III,"Antoine Lorick III, turnover offensive",3-7,player_event,27,Antoine Lorick III turnover (offensive foul),1,1026.0,turnover,player,offensive
+6651825,1st Half,35,16:06,Buffalo,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, turnover badpass",5-10,player_event,36,Baye Ndongo turnover (bad pass),1,966.0,turnover,player,bad_pass
+6651825,1st Half,70,13:40,Buffalo,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, turnover lostball",8-11,player_event,74,Jonathan Powell turnover (lost ball),1,820.0,turnover,player,lost_ball
+6651825,1st Half,111,10:18,Buffalo,Pittsburgh,Buffalo,Dylan Ducommun,"Dylan Ducommun, turnover badpass",18-18,player_event,114,Dylan Ducommun turnover (bad pass),1,618.0,turnover,player,bad_pass
+6651825,1st Half,136,09:09,Buffalo,Pittsburgh,Buffalo,JJ Starling,"JJ Starling, turnover lostball",24-21,player_event,138,JJ Starling turnover (lost ball),1,549.0,turnover,player,lost_ball
+6651825,1st Half,138,08:59,Buffalo,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, turnover lostball",24-21,player_event,140,Baye Ndongo turnover (lost ball),1,539.0,turnover,player,lost_ball
+6651825,1st Half,153,07:47,Buffalo,Pittsburgh,Buffalo,Antoine Lorick III,"Antoine Lorick III, turnover offensive",29-21,player_event,156,Antoine Lorick III turnover (offensive foul),1,467.0,turnover,player,offensive
+6651825,1st Half,182,05:26,Buffalo,Pittsburgh,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, turnover out of bounds",34-26,player_event,184,A'lahn Sumler turnover (out of bounds),1,326.0,turnover,player,other
+6651825,1st Half,187,04:49,Buffalo,Pittsburgh,Pittsburgh,Jonathan Powell,"Jonathan Powell, turnover badpass",34-26,player_event,189,Jonathan Powell turnover (bad pass),1,289.0,turnover,player,bad_pass
+6651825,1st Half,208,03:34,Buffalo,Pittsburgh,Buffalo,JJ Starling,"JJ Starling, turnover lostball",39-28,player_event,210,JJ Starling turnover (lost ball),1,214.0,turnover,player,lost_ball
+6651825,1st Half,229,02:02,Buffalo,Pittsburgh,Pittsburgh,Baye Ndongo,"Baye Ndongo, turnover lostball",42-30,player_event,231,Baye Ndongo turnover (lost ball),1,122.0,turnover,player,lost_ball
+6651825,1st Half,245,01:24,Buffalo,Pittsburgh,Buffalo,Antoine Lorick III,"Antoine Lorick III, turnover lostball",43-32,player_event,246,Antoine Lorick III turnover (lost ball),1,84.0,turnover,player,lost_ball
+6651825,1st Half,255,00:38,Buffalo,Pittsburgh,Buffalo,Bulls,"Bulls, turnover shot clock violation",43-32,player_event,258,Bulls turnover (shot clock violation),1,38.0,turnover,player,other
+6651825,2nd Half,24,17:52,Buffalo,Pittsburgh,Buffalo,Jalen Pitre,"Jalen Pitre, turnover offensive",47-34,player_event,28,Jalen Pitre turnover (offensive foul),2,1072.0,turnover,player,offensive
+6651825,2nd Half,35,17:41,Buffalo,Pittsburgh,Buffalo,Team,"Team, turnover offensive",47-35,player_event,38,Team turnover (offensive foul),2,1061.0,turnover,team,offensive
+6651825,2nd Half,53,16:11,Buffalo,Pittsburgh,Buffalo,Drew Steffe,"Drew Steffe, turnover lostball",47-39,player_event,56,Drew Steffe turnover (lost ball),2,971.0,turnover,player,lost_ball
+6651825,2nd Half,81,14:42,Buffalo,Pittsburgh,Pittsburgh,Naithan George,"Naithan George, turnover badpass",47-41,player_event,86,Naithan George turnover (bad pass),2,882.0,turnover,player,bad_pass
+6651825,2nd Half,183,06:56,Buffalo,Pittsburgh,Buffalo,Dylan Ducommun,"Dylan Ducommun, turnover lostball",53-57,player_event,194,Dylan Ducommun turnover (lost ball),2,416.0,turnover,player,lost_ball
+6651825,2nd Half,188,06:53,Buffalo,Pittsburgh,Pittsburgh,A'lahn Sumler,"A'lahn Sumler, turnover badpass",53-57,player_event,199,A'lahn Sumler turnover (bad pass),2,413.0,turnover,player,bad_pass
+6651825,2nd Half,190,06:52,Buffalo,Pittsburgh,Buffalo,Jalen Pitre,"Jalen Pitre, turnover lostball",53-57,player_event,201,Jalen Pitre turnover (lost ball),2,412.0,turnover,player,lost_ball
+6651825,2nd Half,207,05:02,Buffalo,Pittsburgh,Buffalo,Team,"Team, turnover offensive",56-62,player_event,219,Team turnover (offensive foul),2,302.0,turnover,team,offensive
+6651825,2nd Half,213,04:08,Buffalo,Pittsburgh,Buffalo,JJ Starling,"JJ Starling, turnover lostball",58-65,player_event,225,JJ Starling turnover (lost ball),2,248.0,turnover,player,lost_ball
+6651825,2nd Half,230,02:55,Buffalo,Pittsburgh,Buffalo,Kyle Jones,"Kyle Jones, turnover offensive",58-70,player_event,243,Kyle Jones turnover (offensive foul),2,175.0,turnover,player,offensive
+6651825,2nd Half,265,00:53,Buffalo,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, turnover lostball",60-78,player_event,276,Chase Foster turnover (lost ball),2,53.0,turnover,player,lost_ball
+6651825,2nd Half,268,00:52,Buffalo,Pittsburgh,Buffalo,JJ Starling,"JJ Starling, turnover badpass",60-78,player_event,279,JJ Starling turnover (bad pass),2,52.0,turnover,player,bad_pass
+6651825,2nd Half,282,00:21,Buffalo,Pittsburgh,Pittsburgh,Naithan George,"Naithan George, turnover traveling",61-80,player_event,292,Naithan George turnover (traveling),2,21.0,turnover,player,travel

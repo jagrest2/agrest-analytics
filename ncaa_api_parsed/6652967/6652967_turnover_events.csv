@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652967,1st Half,4,19:35,Toledo,Marshall,Marshall,Khaman Maker,"Khaman Maker, turnover lostball",0-0,player_event,5,Khaman Maker turnover (lost ball),1,1175.0,turnover,player,lost_ball
+6652967,1st Half,16,18:02,Toledo,Marshall,Toledo,Jaylan Ouwinga,"Jaylan Ouwinga, turnover badpass",1-0,player_event,19,Jaylan Ouwinga turnover (bad pass),1,1082.0,turnover,player,bad_pass
+6652967,1st Half,30,16:54,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, turnover lostball",3-2,player_event,33,Erich Harding turnover (lost ball),1,1014.0,turnover,player,lost_ball
+6652967,1st Half,67,13:21,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, turnover lostball",9-14,player_event,71,Bryce Slay turnover (lost ball),1,801.0,turnover,player,lost_ball
+6652967,1st Half,89,12:56,Toledo,Marshall,Toledo,"Will James, Jr.","Will James, Jr., turnover lostball",9-14,player_event,92,"Will James, Jr. turnover (lost ball)",1,776.0,turnover,player,lost_ball
+6652967,1st Half,134,10:02,Toledo,Marshall,Marshall,DeMarco Johnson,"DeMarco Johnson, turnover lostball",11-21,player_event,142,DeMarco Johnson turnover (lost ball),1,602.0,turnover,player,lost_ball
+6652967,1st Half,188,07:38,Toledo,Marshall,Marshall,Fazl Oshodi,"Fazl Oshodi, turnover badpass",14-25,player_event,198,Fazl Oshodi turnover (bad pass),1,458.0,turnover,player,bad_pass
+6652967,1st Half,230,03:56,Toledo,Marshall,Marshall,Khaman Maker,"Khaman Maker, turnover lostball",20-31,player_event,245,Khaman Maker turnover (lost ball),1,236.0,turnover,player,lost_ball
+6652967,1st Half,243,03:03,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, turnover badpass",24-31,player_event,260,Noah Otshudi turnover (bad pass),1,183.0,turnover,player,bad_pass
+6652967,1st Half,286,00:27,Toledo,Marshall,Toledo,Mynor Strong,"Mynor Strong, turnover traveling",27-36,player_event,304,Mynor Strong turnover (traveling),1,27.0,turnover,player,travel
+6652967,2nd Half,13,19:11,Toledo,Marshall,Marshall,Emmanuel Manyuon,"Emmanuel Manyuon, turnover lostball",27-38,player_event,16,Emmanuel Manyuon turnover (lost ball),2,1151.0,turnover,player,lost_ball
+6652967,2nd Half,19,18:45,Toledo,Marshall,Marshall,Colt Langdon,"Colt Langdon, turnover badpass",29-38,player_event,21,Colt Langdon turnover (bad pass),2,1125.0,turnover,player,bad_pass
+6652967,2nd Half,26,17:47,Toledo,Marshall,Toledo,Jaylan Ouwinga,"Jaylan Ouwinga, turnover badpass",31-38,player_event,30,Jaylan Ouwinga turnover (bad pass),2,1067.0,turnover,player,bad_pass
+6652967,2nd Half,48,16:37,Toledo,Marshall,Toledo,"Will James, Jr.","Will James, Jr., turnover traveling",33-42,player_event,52,"Will James, Jr. turnover (traveling)",2,997.0,turnover,player,travel
+6652967,2nd Half,51,16:21,Toledo,Marshall,Marshall,Erich Harding,"Erich Harding, turnover lostball",33-42,player_event,55,Erich Harding turnover (lost ball),2,981.0,turnover,player,lost_ball
+6652967,2nd Half,74,15:05,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, turnover out of bounds",35-44,player_event,79,Bryce Slay turnover (out of bounds),2,905.0,turnover,player,other
+6652967,2nd Half,117,10:49,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, turnover lostball",52-54,player_event,126,Noah Otshudi turnover (lost ball),2,649.0,turnover,player,lost_ball
+6652967,2nd Half,201,03:45,Toledo,Marshall,Marshall,Bryce Slay,"Bryce Slay, turnover lostball",69-69,player_event,217,Bryce Slay turnover (lost ball),2,225.0,turnover,player,lost_ball
+6652967,2nd Half,208,03:21,Toledo,Marshall,Marshall,Colt Langdon,"Colt Langdon, turnover lostball",71-69,player_event,223,Colt Langdon turnover (lost ball),2,201.0,turnover,player,lost_ball
+6652967,2nd Half,212,03:05,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, turnover lostball",73-69,player_event,227,Noah Otshudi turnover (lost ball),2,185.0,turnover,player,lost_ball
+6652967,2nd Half,227,02:01,Toledo,Marshall,Marshall,Noah Otshudi,"Noah Otshudi, turnover traveling",73-71,player_event,242,Noah Otshudi turnover (traveling),2,121.0,turnover,player,travel

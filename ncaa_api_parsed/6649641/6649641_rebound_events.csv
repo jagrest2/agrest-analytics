@@ -1,0 +1,59 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649641,1st Half,3,19:43,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",0-0,player_event,4,Jeremy Elyzee defensive rebound,1,1183.0,rebound,defensive,player,False
+6649641,1st Half,7,18:56,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",3-0,player_event,9,Justyn Fernandez defensive rebound,1,1136.0,rebound,defensive,player,False
+6649641,1st Half,9,18:42,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, rebound defensive",3-0,player_event,12,Elijah Moore defensive rebound,1,1122.0,rebound,defensive,player,False
+6649641,1st Half,20,17:46,McNeese,UAB,UAB,Team,"Team, rebound defensive",6-4,player_event,22,Team defensive rebound,1,1066.0,rebound,defensive,team,False
+6649641,1st Half,22,17:27,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",7-4,player_event,25,Deuce Jones defensive rebound,1,1047.0,rebound,defensive,player,False
+6649641,1st Half,29,16:52,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",9-4,player_event,33,Matt Mbole defensive rebound,1,1012.0,rebound,defensive,player,False
+6649641,1st Half,32,16:24,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, rebound defensive",11-4,player_event,37,Dellquan Warren defensive rebound,1,984.0,rebound,defensive,player,False
+6649641,1st Half,34,16:19,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",11-4,player_event,40,Matt Mbole defensive rebound,1,979.0,rebound,defensive,player,False
+6649641,1st Half,37,15:38,McNeese,UAB,UAB,Team,"Team, rebound defensive",11-4,player_event,44,Team defensive rebound,1,938.0,rebound,defensive,team,False
+6649641,1st Half,60,14:31,McNeese,UAB,UAB,Matt Mbole,"Matt Mbole, rebound defensive",13-6,player_event,66,Matt Mbole defensive rebound,1,871.0,rebound,defensive,player,False
+6649641,1st Half,66,13:57,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",15-6,player_event,72,Deuce Jones defensive rebound,1,837.0,rebound,defensive,player,False
+6649641,1st Half,74,13:19,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",15-6,player_event,81,Christian Nitu defensive rebound,1,799.0,rebound,defensive,player,False
+6649641,1st Half,77,12:37,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",15-8,player_event,85,Christian Nitu defensive rebound,1,757.0,rebound,defensive,player,False
+6649641,1st Half,87,12:17,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, rebound defensive",15-8,player_event,95,Alier Maluk defensive rebound,1,737.0,rebound,defensive,player,False
+6649641,1st Half,91,11:57,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",15-11,player_event,100,Aleks Alston defensive rebound,1,717.0,rebound,defensive,player,False
+6649641,1st Half,93,11:51,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",15-11,player_event,103,Christian Nitu defensive rebound,1,711.0,rebound,defensive,player,False
+6649641,1st Half,95,11:34,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",15-11,player_event,106,Christian Nitu defensive rebound,1,694.0,rebound,defensive,player,False
+6649641,1st Half,97,11:29,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",15-11,player_event,109,Aleks Alston defensive rebound,1,689.0,rebound,defensive,player,False
+6649641,1st Half,101,10:56,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound defensive",15-11,player_event,114,Larry Johnson defensive rebound,1,656.0,rebound,defensive,player,False
+6649641,1st Half,118,10:17,McNeese,UAB,UAB,Antallah Sandlin-El,"Antallah Sandlin-El, rebound defensive",15-13,player_event,130,Antallah Sandlin-El defensive rebound,1,617.0,rebound,defensive,player,False
+6649641,1st Half,120,10:10,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, rebound defensive",15-13,player_event,133,Jerrell Colbert defensive rebound,1,610.0,rebound,defensive,player,False
+6649641,1st Half,123,09:19,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, rebound defensive",15-15,player_event,137,Dellquan Warren defensive rebound,1,559.0,rebound,defensive,player,False
+6649641,1st Half,136,09:01,McNeese,UAB,UAB,Team,"Team, rebound defensive",15-18,player_event,148,Team defensive rebound,1,541.0,rebound,defensive,team,False
+6649641,1st Half,169,07:03,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound defensive",18-25,player_event,180,Larry Johnson defensive rebound,1,423.0,rebound,defensive,player,False
+6649641,1st Half,172,06:34,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, rebound defensive",18-27,player_event,184,Alier Maluk defensive rebound,1,394.0,rebound,defensive,player,False
+6649641,1st Half,188,04:48,McNeese,UAB,UAB,Justyn Fernandez,"Justyn Fernandez, rebound defensive",20-32,player_event,200,Justyn Fernandez defensive rebound,1,288.0,rebound,defensive,player,False
+6649641,1st Half,192,04:12,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",23-32,player_event,205,Christian Nitu defensive rebound,1,252.0,rebound,defensive,player,False
+6649641,1st Half,201,04:08,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",23-34,player_event,213,Deuce Jones defensive rebound,1,248.0,rebound,defensive,player,False
+6649641,1st Half,203,04:03,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, rebound defensive",23-34,player_event,216,Jaylon Dean-Vines defensive rebound,1,243.0,rebound,defensive,player,False
+6649641,1st Half,210,03:29,McNeese,UAB,McNeese,Christian Nitu,"Christian Nitu, rebound defensive",23-36,player_event,224,Christian Nitu defensive rebound,1,209.0,rebound,defensive,player,False
+6649641,1st Half,225,02:42,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",25-40,player_event,238,Aleks Alston defensive rebound,1,162.0,rebound,defensive,player,False
+6649641,1st Half,238,01:27,McNeese,UAB,UAB,Deuce Jones,"Deuce Jones, rebound defensive",30-42,player_event,252,Deuce Jones defensive rebound,1,87.0,rebound,defensive,player,False
+6649641,2nd Half,33,17:44,McNeese,UAB,UAB,Aleks Alston,"Aleks Alston, rebound defensive",41-48,player_event,31,Aleks Alston defensive rebound,2,1064.0,rebound,defensive,player,False
+6649641,2nd Half,35,17:39,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound defensive",41-48,player_event,34,Larry Johnson defensive rebound,2,1059.0,rebound,defensive,player,False
+6649641,2nd Half,43,17:14,McNeese,UAB,McNeese,Dellquan Warren,"Dellquan Warren, rebound defensive",41-50,player_event,43,Dellquan Warren defensive rebound,2,1034.0,rebound,defensive,player,False
+6649641,2nd Half,61,15:28,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, rebound defensive",45-57,player_event,61,Elijah Duval defensive rebound,2,928.0,rebound,defensive,player,False
+6649641,2nd Half,69,14:53,McNeese,UAB,UAB,Team,"Team, rebound defensive",47-57,player_event,69,Team defensive rebound,2,893.0,rebound,defensive,team,False
+6649641,2nd Half,73,14:43,McNeese,UAB,UAB,Team,"Team, rebound defensive",47-57,player_event,72,Team defensive rebound,2,883.0,rebound,defensive,team,False
+6649641,2nd Half,88,12:49,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, rebound defensive",52-63,player_event,87,Jerrell Colbert defensive rebound,2,769.0,rebound,defensive,player,False
+6649641,2nd Half,90,12:42,McNeese,UAB,UAB,Elijah Duval,"Elijah Duval, rebound defensive",52-63,player_event,90,Elijah Duval defensive rebound,2,762.0,rebound,defensive,player,False
+6649641,2nd Half,103,11:47,McNeese,UAB,McNeese,Alier Maluk,"Alier Maluk, rebound defensive",52-65,player_event,103,Alier Maluk defensive rebound,2,707.0,rebound,defensive,player,False
+6649641,2nd Half,121,10:38,McNeese,UAB,McNeese,Team,"Team, rebound defensive",56-68,player_event,118,Team defensive rebound,2,638.0,rebound,defensive,team,False
+6649641,2nd Half,127,10:37,McNeese,UAB,UAB,T.J. Caldwell,"T.J. Caldwell, rebound defensive",56-68,player_event,124,T.J. Caldwell defensive rebound,2,637.0,rebound,defensive,player,False
+6649641,2nd Half,136,09:44,McNeese,UAB,McNeese,Jaylon Dean-Vines,"Jaylon Dean-Vines, rebound defensive",58-69,player_event,132,Jaylon Dean-Vines defensive rebound,2,584.0,rebound,defensive,player,False
+6649641,2nd Half,148,08:54,McNeese,UAB,UAB,Jeremy Elyzee,"Jeremy Elyzee, rebound defensive",58-74,player_event,145,Jeremy Elyzee defensive rebound,2,534.0,rebound,defensive,player,False
+6649641,2nd Half,165,07:09,McNeese,UAB,McNeese,Jerrell Colbert,"Jerrell Colbert, rebound defensive",62-82,player_event,161,Jerrell Colbert defensive rebound,2,429.0,rebound,defensive,player,False
+6649641,2nd Half,167,06:40,McNeese,UAB,McNeese,Elijah Moore,"Elijah Moore, rebound defensive",62-82,player_event,164,Elijah Moore defensive rebound,2,400.0,rebound,defensive,player,False
+6649641,2nd Half,169,06:35,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound defensive",62-82,player_event,167,Larry Johnson defensive rebound,2,395.0,rebound,defensive,player,False
+6649641,2nd Half,171,06:30,McNeese,UAB,McNeese,Larry Johnson,"Larry Johnson, rebound defensive",62-82,player_event,170,Larry Johnson defensive rebound,2,390.0,rebound,defensive,player,False
+6649641,2nd Half,174,06:14,McNeese,UAB,McNeese,Team,"Team, rebound defensive",62-84,player_event,174,Team defensive rebound,2,374.0,rebound,defensive,team,False
+6649641,2nd Half,188,05:30,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, rebound defensive",62-87,player_event,188,Corey Chest defensive rebound,2,330.0,rebound,defensive,player,False
+6649641,2nd Half,190,05:05,McNeese,UAB,UAB,Salim London,"Salim London, rebound defensive",62-87,player_event,191,Salim London defensive rebound,2,305.0,rebound,defensive,player,False
+6649641,2nd Half,200,04:04,McNeese,UAB,McNeese,Corey Chest,"Corey Chest, rebound defensive",65-90,player_event,200,Corey Chest defensive rebound,2,244.0,rebound,defensive,player,False
+6649641,2nd Half,204,03:24,McNeese,UAB,UAB,Team,"Team, rebound defensive",65-93,player_event,205,Team defensive rebound,2,204.0,rebound,defensive,team,False
+6649641,2nd Half,225,02:35,McNeese,UAB,McNeese,Nicholas Devall,"Nicholas Devall, rebound defensive",67-93,player_event,226,Nicholas Devall defensive rebound,2,155.0,rebound,defensive,player,False
+6649641,2nd Half,227,02:21,McNeese,UAB,McNeese,MJ Madison,"MJ Madison, rebound defensive",67-93,player_event,229,MJ Madison defensive rebound,2,141.0,rebound,defensive,player,False
+6649641,2nd Half,236,01:19,McNeese,UAB,UAB,Team,"Team, rebound defensive",72-97,player_event,238,Team defensive rebound,2,79.0,rebound,defensive,team,False
+6649641,2nd Half,245,00:00,McNeese,UAB,McNeese,Tyrease Hunter,"Tyrease Hunter, rebound defensive",78-97,player_event,248,Tyrease Hunter defensive rebound,2,0.0,rebound,defensive,player,False

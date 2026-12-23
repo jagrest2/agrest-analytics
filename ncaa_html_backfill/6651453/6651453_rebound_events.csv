@@ -1,0 +1,81 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651453,1st Half,9,19:24:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, rebound defensive",0-0,player_event,1,1164.0,rebound,defensive,player,False
+6651453,1st Half,18,18:14:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, rebound offensive",0-4,player_event,1,1094.0,rebound,offensive,player,False
+6651453,1st Half,24,17:28:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, rebound defensive",0-6,player_event,1,1048.0,rebound,defensive,player,False
+6651453,1st Half,29,17:23:00,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, rebound defensive",1-6,player_event,1,1043.0,rebound,defensive,player,False
+6651453,1st Half,36,16:44:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, rebound offensive",1-8,player_event,1,1004.0,rebound,offensive,player,False
+6651453,1st Half,38,16:33:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, rebound defensive",1-8,player_event,1,993.0,rebound,defensive,player,False
+6651453,1st Half,40,16:17:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, rebound defensive",1-8,player_event,1,977.0,rebound,defensive,player,False
+6651453,1st Half,53,15:45:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, rebound offensive",1-10,player_event,1,945.0,rebound,offensive,player,False
+6651453,1st Half,55,15:34:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, rebound defensive",1-10,player_event,1,934.0,rebound,defensive,player,False
+6651453,1st Half,57,15:07:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, rebound offensive",1-10,player_event,1,907.0,rebound,offensive,player,False
+6651453,1st Half,63,15:02:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, rebound offensive",1-10,player_event,1,902.0,rebound,offensive,player,False
+6651453,1st Half,65,14:52:00,Fisk,Middle Tenn.,Middle Tenn.,Luka Jovanovic,"Luka Jovanovic, rebound defensive",1-13,player_event,1,892.0,rebound,defensive,player,False
+6651453,1st Half,67,14:45:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, rebound defensive",1-13,player_event,1,885.0,rebound,defensive,player,False
+6651453,1st Half,72,13:37:00,Fisk,Middle Tenn.,Fisk,M SEAY,"M SEAY, rebound defensive",5-15,player_event,1,817.0,rebound,defensive,player,False
+6651453,1st Half,74,13:21:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, rebound defensive",5-15,player_event,1,801.0,rebound,defensive,player,False
+6651453,1st Half,87,13:08:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound offensivedeadball",5-15,player_event,1,788.0,rebound,offensive,team,True
+6651453,1st Half,90,12:38:00,Fisk,Middle Tenn.,Fisk,M SEAY,"M SEAY, rebound defensive",8-16,player_event,1,758.0,rebound,defensive,player,False
+6651453,1st Half,92,12:28:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, rebound defensive",8-16,player_event,1,748.0,rebound,defensive,player,False
+6651453,1st Half,97,11:29:00,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, rebound defensive",10-19,player_event,1,689.0,rebound,defensive,player,False
+6651453,1st Half,108,11:01:00,Fisk,Middle Tenn.,Fisk,Team,"Team, rebound offensive team;",10-19,player_event,1,661.0,rebound,offensive,team,False
+6651453,1st Half,114,10:33:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, rebound defensive",10-21,player_event,1,633.0,rebound,defensive,player,False
+6651453,1st Half,118,10:26:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, rebound offensive",10-21,player_event,1,626.0,rebound,offensive,player,False
+6651453,1st Half,121,10:13:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound offensive team;",10-21,player_event,1,613.0,rebound,offensive,team,False
+6651453,1st Half,129,10:02:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, rebound defensive",10-21,player_event,1,602.0,rebound,defensive,player,False
+6651453,1st Half,134,09:46:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, rebound defensive",10-23,player_event,1,586.0,rebound,defensive,player,False
+6651453,1st Half,145,08:13:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, rebound offensive",14-29,player_event,1,493.0,rebound,offensive,player,False
+6651453,1st Half,160,07:43:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound defensive team;",16-29,player_event,1,463.0,rebound,defensive,team,False
+6651453,1st Half,164,07:23:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, rebound defensive",16-29,player_event,1,443.0,rebound,defensive,player,False
+6651453,1st Half,170,07:01:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound offensivedeadball",16-29,player_event,1,421.0,rebound,offensive,team,True
+6651453,1st Half,179,06:45:00,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, rebound offensive",16-30,player_event,1,405.0,rebound,offensive,player,False
+6651453,1st Half,184,06:45:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound offensivedeadball",16-30,player_event,1,405.0,rebound,offensive,team,True
+6651453,1st Half,198,05:04:00,Fisk,Middle Tenn.,Middle Tenn.,Jax Howard,"Jax Howard, rebound offensive",21-35,player_event,1,304.0,rebound,offensive,player,False
+6651453,1st Half,212,04:17:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, rebound defensive",24-38,player_event,1,257.0,rebound,defensive,player,False
+6651453,1st Half,242,02:41:00,Fisk,Middle Tenn.,Fisk,L JACKSON,"L JACKSON, rebound offensive",26-44,player_event,1,161.0,rebound,offensive,player,False
+6651453,1st Half,244,02:30:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, rebound defensive",26-44,player_event,1,150.0,rebound,defensive,player,False
+6651453,1st Half,253,02:06:00,Fisk,Middle Tenn.,Fisk,EJ JOINER,"EJ JOINER, rebound offensive",26-46,player_event,1,126.0,rebound,offensive,player,False
+6651453,1st Half,257,01:34:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, rebound defensive",28-46,player_event,1,94.0,rebound,defensive,player,False
+6651453,1st Half,259,01:27:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, rebound defensive",28-46,player_event,1,87.0,rebound,defensive,player,False
+6651453,2nd Half,14,19:19:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, rebound defensive",34-52,player_event,2,1159.0,rebound,defensive,player,False
+6651453,2nd Half,26,18:49:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, rebound offensive",36-52,player_event,2,1129.0,rebound,offensive,player,False
+6651453,2nd Half,31,18:24:00,Fisk,Middle Tenn.,Fisk,Team,"Team, rebound offensive team;",36-54,player_event,2,1104.0,rebound,offensive,team,False
+6651453,2nd Half,36,17:53:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, rebound offensive",38-54,player_event,2,1073.0,rebound,offensive,player,False
+6651453,2nd Half,38,17:52:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, rebound defensive",38-54,player_event,2,1072.0,rebound,defensive,player,False
+6651453,2nd Half,41,17:46:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, rebound defensive",38-54,player_event,2,1066.0,rebound,defensive,player,False
+6651453,2nd Half,53,16:48:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound defensive team;",40-58,player_event,2,1008.0,rebound,defensive,team,False
+6651453,2nd Half,59,16:30:00,Fisk,Middle Tenn.,Fisk,Team,"Team, rebound offensive team;",40-61,player_event,2,990.0,rebound,offensive,team,False
+6651453,2nd Half,65,16:05:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, rebound offensive",43-61,player_event,2,965.0,rebound,offensive,player,False
+6651453,2nd Half,72,15:27:00,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, rebound defensive",45-63,player_event,2,927.0,rebound,defensive,player,False
+6651453,2nd Half,82,15:03:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, rebound offensive",45-63,player_event,2,903.0,rebound,offensive,player,False
+6651453,2nd Half,84,14:58:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, rebound offensive",45-63,player_event,2,898.0,rebound,offensive,player,False
+6651453,2nd Half,88,14:49:00,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, rebound defensive",45-63,player_event,2,889.0,rebound,defensive,player,False
+6651453,2nd Half,90,14:29:00,Fisk,Middle Tenn.,Fisk,Team,"Team, rebound offensive team;",45-63,player_event,2,869.0,rebound,offensive,team,False
+6651453,2nd Half,93,13:53:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound defensive team;",48-65,player_event,2,833.0,rebound,defensive,team,False
+6651453,2nd Half,106,13:27:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, rebound defensive",48-65,player_event,2,807.0,rebound,defensive,player,False
+6651453,2nd Half,108,13:01:00,Fisk,Middle Tenn.,Middle Tenn.,Landyn Colyer,"Landyn Colyer, rebound offensive",48-65,player_event,2,781.0,rebound,offensive,player,False
+6651453,2nd Half,112,12:45:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, rebound defensive",48-68,player_event,2,765.0,rebound,defensive,player,False
+6651453,2nd Half,121,12:33:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound defensive team;",48-70,player_event,2,753.0,rebound,defensive,team,False
+6651453,2nd Half,124,12:22:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, rebound offensive",48-70,player_event,2,742.0,rebound,offensive,player,False
+6651453,2nd Half,130,11:43:00,Fisk,Middle Tenn.,Middle Tenn.,Jax Howard,"Jax Howard, rebound defensive",48-74,player_event,2,703.0,rebound,defensive,player,False
+6651453,2nd Half,145,11:00:00,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, rebound offensive",51-76,player_event,2,660.0,rebound,offensive,player,False
+6651453,2nd Half,151,10:13:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, rebound defensive",54-81,player_event,2,613.0,rebound,defensive,player,False
+6651453,2nd Half,157,10:03:00,Fisk,Middle Tenn.,Middle Tenn.,Jarred Hall,"Jarred Hall, rebound offensive",54-81,player_event,2,603.0,rebound,offensive,player,False
+6651453,2nd Half,159,09:51:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, rebound defensive",54-81,player_event,2,591.0,rebound,defensive,player,False
+6651453,2nd Half,162,09:25:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, rebound defensive",56-81,player_event,2,565.0,rebound,defensive,player,False
+6651453,2nd Half,190,08:00:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound defensive team;",60-86,player_event,2,480.0,rebound,defensive,team,False
+6651453,2nd Half,201,07:39:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, rebound offensive",60-86,player_event,2,459.0,rebound,offensive,player,False
+6651453,2nd Half,203,07:38:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, rebound defensive",60-88,player_event,2,458.0,rebound,defensive,player,False
+6651453,2nd Half,209,06:41:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, rebound defensive",63-91,player_event,2,401.0,rebound,defensive,player,False
+6651453,2nd Half,211,06:32:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, rebound defensive",63-91,player_event,2,392.0,rebound,defensive,player,False
+6651453,2nd Half,228,05:21:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, rebound offensive",67-94,player_event,2,321.0,rebound,offensive,player,False
+6651453,2nd Half,257,03:49:00,Fisk,Middle Tenn.,Fisk,Team,"Team, rebound defensive team;",69-102,player_event,2,229.0,rebound,defensive,team,False
+6651453,2nd Half,266,03:19:00,Fisk,Middle Tenn.,Middle Tenn.,Aiden Bolden,"Aiden Bolden, rebound defensive",69-104,player_event,2,199.0,rebound,defensive,player,False
+6651453,2nd Half,268,03:19:00,Fisk,Middle Tenn.,Fisk,K WILLIAMS,"K WILLIAMS, rebound offensive",69-104,player_event,2,199.0,rebound,offensive,player,False
+6651453,2nd Half,281,02:48:00,Fisk,Middle Tenn.,Middle Tenn.,Jax Howard,"Jax Howard, rebound defensive",70-106,player_event,2,168.0,rebound,defensive,player,False
+6651453,2nd Half,290,02:14:00,Fisk,Middle Tenn.,Middle Tenn.,Luka Jovanovic,"Luka Jovanovic, rebound defensive",71-108,player_event,2,134.0,rebound,defensive,player,False
+6651453,2nd Half,294,02:04:00,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound offensivedeadball",71-108,player_event,2,124.0,rebound,offensive,team,True
+6651453,2nd Half,299,01:34:00,Fisk,Middle Tenn.,Middle Tenn.,Luka Jovanovic,"Luka Jovanovic, rebound offensive",71-109,player_event,2,94.0,rebound,offensive,player,False
+6651453,2nd Half,304,01:11:00,Fisk,Middle Tenn.,Fisk,K WILLIAMS,"K WILLIAMS, rebound offensive",71-112,player_event,2,71.0,rebound,offensive,player,False
+6651453,2nd Half,305,01:10:00,Fisk,Middle Tenn.,Middle Tenn.,Aiden Bolden,"Aiden Bolden, rebound defensive",71-112,player_event,2,70.0,rebound,defensive,player,False
+6651453,2nd Half,311,00:20:80,Fisk,Middle Tenn.,Middle Tenn.,Team,"Team, rebound defensive team;",73-117,player_event,2,20.8,rebound,defensive,team,False

@@ -1,0 +1,38 @@
+Downloading NCAA game 6624354 from https://stats.ncaa.org/contests/6624354/play_by_play
+'1st Half'
+'2nd Half'
+Raw HTML saved to C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6624354\6624354_raw.html
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points  est_possessions  off_eff  def_eff
+High Point      72             66.7    107.9     87.5
+   Liberty      57             65.1     87.5    107.9
+
+TEAM MINUTES VALIDATION
+      team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+High Point        12000.0       10             12000            0.0          200.0       PASS
+   Liberty        12000.0       11             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 06:49:00 (48-63)
+Sustained analytically final: 2nd Half 06:06:00 (50-64)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 06:49:00 (48-63) — CJ Brown, freethrow 1of2 2ndchance;  made
+Left analytically final: 2nd Half 06:29:00 (50-64) — Osmar Garcia-Araujo, freethrow 2of2   made
+Entered analytically final: 2nd Half 06:06:00 (50-64) — Jared Grey, 3pt jumpshot   missed
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+      team  points est_possessions  off_eff  def_eff
+High Point      63          58.225    108.2     86.8
+   Liberty      48          55.275     86.8    108.2
+Game ID: 6624354
+Total records: 512
+Periods found: 2

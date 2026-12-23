@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653326,1st Half,15,17:07,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, foul personal",2-2,player_event,20,JT Pettigrew personal foul (Caden Pierce draws the foul),1,1027.0,foul_committed,personal
+6653326,1st Half,16,17:07,Valparaiso,Purdue,Purdue,Caden Pierce,"Caden Pierce, foulon",2-2,player_event,20,JT Pettigrew personal foul (Caden Pierce draws the foul),1,1027.0,foul_drawn,
+6653326,1st Half,25,15:51,Valparaiso,Purdue,Valparaiso,Carter Hopoi,"Carter Hopoi, foul personal",2-2,player_event,32,Carter Hopoi personal foul (Daniel Jacobsen draws the foul),1,951.0,foul_committed,personal
+6653326,1st Half,26,15:51,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",2-2,player_event,32,Carter Hopoi personal foul (Daniel Jacobsen draws the foul),1,951.0,foul_drawn,
+6653326,1st Half,43,14:32,Valparaiso,Purdue,Purdue,Antione West,"Antione West, foul personal",2-4,player_event,51,Antione West personal foul (JT Pettigrew draws the foul),1,872.0,foul_committed,personal
+6653326,1st Half,44,14:32,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, foulon",2-4,player_event,51,Antione West personal foul (JT Pettigrew draws the foul),1,872.0,foul_drawn,
+6653326,1st Half,47,14:28,Valparaiso,Purdue,Purdue,Antione West,"Antione West, foul personal",2-4,player_event,54,Antione West personal foul (Rajan Roberts draws the foul),1,868.0,foul_committed,personal
+6653326,1st Half,48,14:28,Valparaiso,Purdue,Valparaiso,Rajan Roberts,"Rajan Roberts, foulon",2-4,player_event,54,Antione West personal foul (Rajan Roberts draws the foul),1,868.0,foul_drawn,
+6653326,1st Half,52,14:11,Valparaiso,Purdue,Valparaiso,Kai Yu,"Kai Yu, foul shooting",2-4,player_event,58,Kai Yu shooting foul (C.J. Cox draws the foul),1,851.0,foul_committed,shooting
+6653326,1st Half,53,14:11,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, foulon",2-4,player_event,58,Kai Yu shooting foul (C.J. Cox draws the foul),1,851.0,foul_drawn,
+6653326,1st Half,62,13:54,Valparaiso,Purdue,Valparaiso,Rajan Roberts,"Rajan Roberts, foul personal",2-5,player_event,67,Rajan Roberts personal foul (Daniel Jacobsen draws the foul),1,834.0,foul_committed,personal
+6653326,1st Half,63,13:54,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",2-5,player_event,67,Rajan Roberts personal foul (Daniel Jacobsen draws the foul),1,834.0,foul_drawn,
+6653326,1st Half,67,13:10,Valparaiso,Purdue,Purdue,Luke Ertel,"Luke Ertel, foul shooting",2-7,player_event,72,Luke Ertel shooting foul (JT Pettigrew draws the foul),1,790.0,foul_committed,shooting
+6653326,1st Half,68,13:10,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, foulon",2-7,player_event,72,Luke Ertel shooting foul (JT Pettigrew draws the foul),1,790.0,foul_drawn,
+6653326,1st Half,75,13:00,Valparaiso,Purdue,Valparaiso,Sader Servilus,"Sader Servilus, foul personal",2-7,player_event,79,Sader Servilus personal foul (Daniel Jacobsen draws the foul),1,780.0,foul_committed,personal
+6653326,1st Half,76,13:00,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",2-7,player_event,79,Sader Servilus personal foul (Daniel Jacobsen draws the foul),1,780.0,foul_drawn,
+6653326,1st Half,127,07:36,Valparaiso,Purdue,Purdue,Caden Pierce,"Caden Pierce, foul personal",4-17,player_event,140,Caden Pierce personal foul (JT Pettigrew draws the foul),1,456.0,foul_committed,personal
+6653326,1st Half,128,07:36,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, foulon",4-17,player_event,140,Caden Pierce personal foul (JT Pettigrew draws the foul),1,456.0,foul_drawn,
+6653326,1st Half,136,06:16,Valparaiso,Purdue,Valparaiso,Carter Hopoi,"Carter Hopoi, foul personal",6-19,player_event,150,Carter Hopoi personal foul (Raleigh Burgess draws the foul),1,376.0,foul_committed,personal
+6653326,1st Half,137,06:16,Valparaiso,Purdue,Purdue,Raleigh Burgess,"Raleigh Burgess, foulon",6-19,player_event,150,Carter Hopoi personal foul (Raleigh Burgess draws the foul),1,376.0,foul_drawn,
+6653326,1st Half,154,04:53,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foul shooting",8-22,player_event,171,Daniel Jacobsen shooting foul (Kai Yu draws the foul),1,293.0,foul_committed,shooting
+6653326,1st Half,155,04:53,Valparaiso,Purdue,Valparaiso,Kai Yu,"Kai Yu, foulon",8-22,player_event,171,Daniel Jacobsen shooting foul (Kai Yu draws the foul),1,293.0,foul_drawn,
+6653326,1st Half,160,04:35,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foul personal",9-22,player_event,176,Rakim Chaney personal foul (Daniel Jacobsen draws the foul),1,275.0,foul_committed,personal
+6653326,1st Half,161,04:35,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",9-22,player_event,176,Rakim Chaney personal foul (Daniel Jacobsen draws the foul),1,275.0,foul_drawn,
+6653326,1st Half,167,03:40,Valparaiso,Purdue,Valparaiso,Bruno Alocen,"Bruno Alocen, foul personal",11-23,player_event,182,Bruno Alocen personal foul (Jack Benter draws the foul),1,220.0,foul_committed,personal
+6653326,1st Half,168,03:40,Valparaiso,Purdue,Purdue,Jack Benter,"Jack Benter, foulon",11-23,player_event,182,Bruno Alocen personal foul (Jack Benter draws the foul),1,220.0,foul_drawn,
+6653326,1st Half,173,02:47,Valparaiso,Purdue,Purdue,Jack Benter,"Jack Benter, foul personal",13-27,player_event,187,Jack Benter personal foul (JT Pettigrew draws the foul),1,167.0,foul_committed,personal
+6653326,1st Half,174,02:47,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, foulon",13-27,player_event,187,Jack Benter personal foul (JT Pettigrew draws the foul),1,167.0,foul_drawn,
+6653326,1st Half,180,01:59,Valparaiso,Purdue,Valparaiso,Kai Yu,"Kai Yu, foul personal",15-27,player_event,194,Kai Yu personal foul (Daniel Jacobsen draws the foul),1,119.0,foul_committed,personal
+6653326,1st Half,181,01:59,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",15-27,player_event,194,Kai Yu personal foul (Daniel Jacobsen draws the foul),1,119.0,foul_drawn,
+6653326,2nd Half,26,17:02,Valparaiso,Purdue,Valparaiso,Carter Hopoi,"Carter Hopoi, foul shooting",24-36,player_event,28,Carter Hopoi shooting foul (Daniel Jacobsen draws the foul),2,1022.0,foul_committed,shooting
+6653326,2nd Half,27,17:02,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",24-36,player_event,28,Carter Hopoi shooting foul (Daniel Jacobsen draws the foul),2,1022.0,foul_drawn,
+6653326,2nd Half,33,16:20,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foul personal",26-37,player_event,36,Daniel Jacobsen personal foul (Rakim Chaney draws the foul),2,980.0,foul_committed,personal
+6653326,2nd Half,34,16:20,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foulon",26-37,player_event,36,Daniel Jacobsen personal foul (Rakim Chaney draws the foul),2,980.0,foul_drawn,
+6653326,2nd Half,37,16:07,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, foul shooting",26-37,player_event,39,C.J. Cox shooting foul (Rakim Chaney draws the foul),2,967.0,foul_committed,shooting
+6653326,2nd Half,38,16:07,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foulon",26-37,player_event,39,C.J. Cox shooting foul (Rakim Chaney draws the foul),2,967.0,foul_drawn,
+6653326,2nd Half,61,14:45,Valparaiso,Purdue,Purdue,Jack Benter,"Jack Benter, foul shooting",28-39,player_event,63,Jack Benter shooting foul (JT Pettigrew draws the foul),2,885.0,foul_committed,shooting
+6653326,2nd Half,62,14:45,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, foulon",28-39,player_event,63,Jack Benter shooting foul (JT Pettigrew draws the foul),2,885.0,foul_drawn,
+6653326,2nd Half,63,14:27,Valparaiso,Purdue,Valparaiso,Terron Garrett,"Terron Garrett, foul personal",30-39,player_event,64,Terron Garrett personal foul (Daniel Jacobsen draws the foul),2,867.0,foul_committed,personal
+6653326,2nd Half,64,14:27,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",30-39,player_event,64,Terron Garrett personal foul (Daniel Jacobsen draws the foul),2,867.0,foul_drawn,
+6653326,2nd Half,73,13:28,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foul personal",32-39,player_event,76,Rakim Chaney personal foul (Antione West draws the foul),2,808.0,foul_committed,personal
+6653326,2nd Half,74,13:28,Valparaiso,Purdue,Purdue,Antione West,"Antione West, foulon",32-39,player_event,76,Rakim Chaney personal foul (Antione West draws the foul),2,808.0,foul_drawn,
+6653326,2nd Half,77,13:22,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, foul shooting",32-39,player_event,79,JT Pettigrew shooting foul (Raleigh Burgess draws the foul),2,802.0,foul_committed,shooting
+6653326,2nd Half,78,13:22,Valparaiso,Purdue,Purdue,Raleigh Burgess,"Raleigh Burgess, foulon",32-39,player_event,79,JT Pettigrew shooting foul (Raleigh Burgess draws the foul),2,802.0,foul_drawn,
+6653326,2nd Half,127,08:41,Valparaiso,Purdue,Valparaiso,Bruno Alocen,"Bruno Alocen, foul shooting",40-46,player_event,133,Bruno Alocen shooting foul (Antione West draws the foul),2,521.0,foul_committed,shooting
+6653326,2nd Half,128,08:41,Valparaiso,Purdue,Purdue,Antione West,"Antione West, foulon",40-46,player_event,133,Bruno Alocen shooting foul (Antione West draws the foul),2,521.0,foul_drawn,
+6653326,2nd Half,150,07:31,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, foul personal",44-46,player_event,156,JT Pettigrew personal foul (Caden Pierce draws the foul),2,451.0,foul_committed,personal
+6653326,2nd Half,151,07:31,Valparaiso,Purdue,Purdue,Caden Pierce,"Caden Pierce, foulon",44-46,player_event,156,JT Pettigrew personal foul (Caden Pierce draws the foul),2,451.0,foul_drawn,
+6653326,2nd Half,157,06:43,Valparaiso,Purdue,Purdue,Caden Pierce,"Caden Pierce, foul personal",44-48,player_event,164,Caden Pierce personal foul (Carter Hopoi draws the foul),2,403.0,foul_committed,personal
+6653326,2nd Half,158,06:43,Valparaiso,Purdue,Valparaiso,Carter Hopoi,"Carter Hopoi, foulon",44-48,player_event,164,Caden Pierce personal foul (Carter Hopoi draws the foul),2,403.0,foul_drawn,
+6653326,2nd Half,172,05:28,Valparaiso,Purdue,Valparaiso,Kai Yu,"Kai Yu, foul personal",48-48,player_event,179,Kai Yu personal foul (Daniel Jacobsen draws the foul),2,328.0,foul_committed,personal
+6653326,2nd Half,173,05:28,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",48-48,player_event,179,Kai Yu personal foul (Daniel Jacobsen draws the foul),2,328.0,foul_drawn,
+6653326,2nd Half,176,05:12,Valparaiso,Purdue,Valparaiso,Kai Yu,"Kai Yu, foul shooting",48-48,player_event,182,Kai Yu shooting foul (Gicarri Harris draws the foul),2,312.0,foul_committed,shooting
+6653326,2nd Half,177,05:12,Valparaiso,Purdue,Purdue,Gicarri Harris,"Gicarri Harris, foulon",48-48,player_event,182,Kai Yu shooting foul (Gicarri Harris draws the foul),2,312.0,foul_drawn,
+6653326,2nd Half,201,01:16,Valparaiso,Purdue,Valparaiso,Carter Hopoi,"Carter Hopoi, foul personal",56-56,player_event,210,Carter Hopoi personal foul (Daniel Jacobsen draws the foul),2,76.0,foul_committed,personal
+6653326,2nd Half,202,01:16,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",56-56,player_event,210,Carter Hopoi personal foul (Daniel Jacobsen draws the foul),2,76.0,foul_drawn,
+6653326,1 OT,6,04:40,Valparaiso,Purdue,Valparaiso,Carter Hopoi,"Carter Hopoi, foul personal",58-58,player_event,6,Carter Hopoi personal foul (Daniel Jacobsen draws the foul),3,280.0,foul_committed,personal
+6653326,1 OT,7,04:40,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",58-58,player_event,6,Carter Hopoi personal foul (Daniel Jacobsen draws the foul),3,280.0,foul_drawn,
+6653326,1 OT,14,03:57,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foul shooting",58-60,player_event,15,Rakim Chaney shooting foul (Gicarri Harris draws the foul),3,237.0,foul_committed,shooting
+6653326,1 OT,15,03:57,Valparaiso,Purdue,Purdue,Gicarri Harris,"Gicarri Harris, foulon",58-60,player_event,15,Rakim Chaney shooting foul (Gicarri Harris draws the foul),3,237.0,foul_drawn,
+6653326,1 OT,39,01:13,Valparaiso,Purdue,Valparaiso,Kai Yu,"Kai Yu, foul personal",62-66,player_event,45,Kai Yu personal foul (Daniel Jacobsen draws the foul),3,73.0,foul_committed,personal
+6653326,1 OT,40,01:13,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, foulon",62-66,player_event,45,Kai Yu personal foul (Daniel Jacobsen draws the foul),3,73.0,foul_drawn,
+6653326,1 OT,45,00:54,Valparaiso,Purdue,Purdue,Antione West,"Antione West, foul shooting",62-68,player_event,51,Antione West shooting foul (Hudson Scroggins draws the foul),3,54.0,foul_committed,shooting
+6653326,1 OT,46,00:54,Valparaiso,Purdue,Valparaiso,Hudson Scroggins,"Hudson Scroggins, foulon",62-68,player_event,51,Antione West shooting foul (Hudson Scroggins draws the foul),3,54.0,foul_drawn,
+6653326,1 OT,53,00:44,Valparaiso,Purdue,Purdue,Gicarri Harris,"Gicarri Harris, foul shooting",67-68,player_event,58,Gicarri Harris shooting foul (Bruno Alocen draws the foul),3,44.0,foul_committed,shooting
+6653326,1 OT,54,00:44,Valparaiso,Purdue,Valparaiso,Bruno Alocen,"Bruno Alocen, foulon",67-68,player_event,58,Gicarri Harris shooting foul (Bruno Alocen draws the foul),3,44.0,foul_drawn,
+6653326,1 OT,62,00:06,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foul personal",67-68,player_event,67,Rakim Chaney personal foul (Antione West draws the foul),3,6.0,foul_committed,personal
+6653326,1 OT,63,00:06,Valparaiso,Purdue,Purdue,Antione West,"Antione West, foulon",67-68,player_event,67,Rakim Chaney personal foul (Antione West draws the foul),3,6.0,foul_drawn,
+6653326,1 OT,67,00:04,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, foul personal",67-70,player_event,71,C.J. Cox personal foul (Rakim Chaney draws the foul),3,4.0,foul_committed,personal
+6653326,1 OT,68,00:04,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foulon",67-70,player_event,71,C.J. Cox personal foul (Rakim Chaney draws the foul),3,4.0,foul_drawn,
+6653326,2 OT,6,04:41,Valparaiso,Purdue,Valparaiso,Justus McNair,"Justus McNair, foul personal",70-70,player_event,6,Justus McNair personal foul (C.J. Cox draws the foul),4,281.0,foul_committed,personal
+6653326,2 OT,7,04:41,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, foulon",70-70,player_event,6,Justus McNair personal foul (C.J. Cox draws the foul),4,281.0,foul_drawn,
+6653326,2 OT,10,04:26,Valparaiso,Purdue,Purdue,Antione West,"Antione West, foul shooting",72-72,player_event,9,Antione West shooting foul (Rakim Chaney draws the foul),4,266.0,foul_committed,shooting
+6653326,2 OT,11,04:26,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foulon",72-72,player_event,9,Antione West shooting foul (Rakim Chaney draws the foul),4,266.0,foul_drawn,
+6653326,2 OT,14,04:01,Valparaiso,Purdue,Valparaiso,Rakim Chaney,"Rakim Chaney, foul personal",73-72,player_event,13,Rakim Chaney personal foul (C.J. Cox draws the foul),4,241.0,foul_committed,personal
+6653326,2 OT,15,04:01,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, foulon",73-72,player_event,13,Rakim Chaney personal foul (C.J. Cox draws the foul),4,241.0,foul_drawn,
+6653326,2 OT,18,03:48,Valparaiso,Purdue,Purdue,Antione West,"Antione West, foul personal",73-74,player_event,16,Antione West personal foul (Justus McNair draws the foul),4,228.0,foul_committed,personal
+6653326,2 OT,19,03:48,Valparaiso,Purdue,Valparaiso,Justus McNair,"Justus McNair, foulon",73-74,player_event,16,Antione West personal foul (Justus McNair draws the foul),4,228.0,foul_drawn,
+6653326,2 OT,31,02:54,Valparaiso,Purdue,Purdue,Jack Benter,"Jack Benter, foul shooting",76-74,player_event,30,Jack Benter shooting foul (Justus McNair draws the foul),4,174.0,foul_committed,shooting
+6653326,2 OT,32,02:54,Valparaiso,Purdue,Valparaiso,Justus McNair,"Justus McNair, foulon",76-74,player_event,30,Jack Benter shooting foul (Justus McNair draws the foul),4,174.0,foul_drawn,
+6653326,2 OT,37,02:12,Valparaiso,Purdue,Valparaiso,Sader Servilus,"Sader Servilus, foul personal",77-74,player_event,37,Sader Servilus personal foul (C.J. Cox draws the foul),4,132.0,foul_committed,personal
+6653326,2 OT,38,02:12,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, foulon",77-74,player_event,37,Sader Servilus personal foul (C.J. Cox draws the foul),4,132.0,foul_drawn,

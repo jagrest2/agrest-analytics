@@ -1,0 +1,63 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6624360,1st Half,8,19:32:00,Winthrop,Queens (NC),Queens (NC),Rickey Ballard,"Rickey Ballard, foul personal shooting;2freethrow;",0-0,player_event,1,1172.0,foul_committed,shooting
+6624360,1st Half,10,19:32:00,Winthrop,Queens (NC),Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, foulon",0-0,player_event,1,1172.0,foul_drawn,
+6624360,1st Half,75,13:02:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, foul personal shooting;1freethrow;",11-18,player_event,1,782.0,foul_committed,shooting
+6624360,1st Half,79,13:02:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foulon",11-18,player_event,1,782.0,foul_drawn,
+6624360,1st Half,98,12:01:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, foulon",14-20,player_event,1,721.0,foul_drawn,
+6624360,1st Half,99,12:01:00,Winthrop,Queens (NC),Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, foul personal",14-20,player_event,1,721.0,foul_committed,personal
+6624360,1st Half,115,10:50:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, foul personal",14-24,player_event,1,650.0,foul_committed,personal
+6624360,1st Half,116,10:50:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, foulon",14-24,player_event,1,650.0,foul_drawn,
+6624360,1st Half,121,10:40:00,Winthrop,Queens (NC),Queens (NC),Rickey Ballard,"Rickey Ballard, foul personal",14-24,player_event,1,640.0,foul_committed,personal
+6624360,1st Half,123,10:40:00,Winthrop,Queens (NC),Winthrop,Spence Sims,"Spence Sims, foulon",14-24,player_event,1,640.0,foul_drawn,
+6624360,1st Half,144,08:43:00,Winthrop,Queens (NC),Winthrop,Eesher Sarai,"Eesher Sarai, foul personal shooting;2freethrow;",18-30,player_event,1,523.0,foul_committed,shooting
+6624360,1st Half,145,08:43:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, foulon",18-30,player_event,1,523.0,foul_drawn,
+6624360,1st Half,160,07:18:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, foul personal shooting;2freethrow;",23-33,player_event,1,438.0,foul_committed,shooting
+6624360,1st Half,167,07:18:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foulon",23-33,player_event,1,438.0,foul_drawn,
+6624360,1st Half,176,06:58:00,Winthrop,Queens (NC),Winthrop,Kaleb Evans,"Kaleb Evans, foul personal shooting;2freethrow;",23-33,player_event,1,418.0,foul_committed,shooting
+6624360,1st Half,177,06:58:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foulon",23-33,player_event,1,418.0,foul_drawn,
+6624360,1st Half,181,06:47:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foul personal",23-35,player_event,1,407.0,foul_committed,personal
+6624360,1st Half,182,06:47:00,Winthrop,Queens (NC),Winthrop,Spence Sims,"Spence Sims, foulon",23-35,player_event,1,407.0,foul_drawn,
+6624360,1st Half,186,06:37:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, foul personal",23-35,player_event,1,397.0,foul_committed,personal
+6624360,1st Half,187,06:37:00,Winthrop,Queens (NC),Winthrop,George Natsvlishvili,"George Natsvlishvili, foulon",23-35,player_event,1,397.0,foul_drawn,
+6624360,1st Half,200,05:52:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, foulon",25-37,player_event,1,352.0,foul_drawn,
+6624360,1st Half,203,05:52:00,Winthrop,Queens (NC),Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, foul personal shooting;1freethrow;",25-37,player_event,1,352.0,foul_committed,shooting
+6624360,1st Half,246,02:44:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, foulon",33-44,player_event,1,164.0,foul_drawn,
+6624360,1st Half,253,02:44:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, foul personal oneandone;",33-44,player_event,1,164.0,foul_committed,personal
+6624360,2nd Half,20,18:30:00,Winthrop,Queens (NC),Winthrop,Anthony Smith lll,"Anthony Smith lll, foul technical classa;",42-55,player_event,2,1110.0,foul_committed,technical
+6624360,2nd Half,21,18:25:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, foul technical classa;",42-55,player_event,2,1105.0,foul_committed,technical
+6624360,2nd Half,32,17:16:00,Winthrop,Queens (NC),Queens (NC),Rickey Ballard,"Rickey Ballard, foulon",48-59,player_event,2,1036.0,foul_drawn,
+6624360,2nd Half,33,17:16:00,Winthrop,Queens (NC),Winthrop,Spence Sims,"Spence Sims, foul personal shooting;2freethrow;",48-59,player_event,2,1036.0,foul_committed,shooting
+6624360,2nd Half,35,17:07:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, foul personal",48-59,player_event,2,1027.0,foul_committed,personal
+6624360,2nd Half,36,17:07:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, foulon",48-59,player_event,2,1027.0,foul_drawn,
+6624360,2nd Half,37,17:07:00,Winthrop,Queens (NC),Queens (NC),Nicholas McLean,"Nicholas McLean, foul personal shooting;1freethrow;",48-59,player_event,2,1027.0,foul_committed,shooting
+6624360,2nd Half,38,17:07:00,Winthrop,Queens (NC),Winthrop,Anthony Smith lll,"Anthony Smith lll, foulon",48-59,player_event,2,1027.0,foul_drawn,
+6624360,2nd Half,113,12:30:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foulon",61-76,player_event,2,750.0,foul_drawn,
+6624360,2nd Half,116,12:30:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, foul personal shooting;1freethrow;",61-76,player_event,2,750.0,foul_committed,shooting
+6624360,2nd Half,123,12:11:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, foulon",61-77,player_event,2,731.0,foul_drawn,
+6624360,2nd Half,124,12:11:00,Winthrop,Queens (NC),Queens (NC),Caleb Jones,"Caleb Jones, foul personal shooting;2freethrow;",61-77,player_event,2,731.0,foul_committed,shooting
+6624360,2nd Half,154,09:15:00,Winthrop,Queens (NC),Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, foul personal",70-79,player_event,2,555.0,foul_committed,personal
+6624360,2nd Half,155,09:15:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, foulon",70-79,player_event,2,555.0,foul_drawn,
+6624360,2nd Half,162,08:42:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, foulon",70-81,player_event,2,522.0,foul_drawn,
+6624360,2nd Half,163,08:42:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foul offensive",70-81,player_event,2,522.0,foul_committed,offensive
+6624360,2nd Half,181,06:44:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foul personal",75-87,player_event,2,404.0,foul_committed,personal
+6624360,2nd Half,183,06:44:00,Winthrop,Queens (NC),Winthrop,George Natsvlishvili,"George Natsvlishvili, foulon",75-87,player_event,2,404.0,foul_drawn,
+6624360,2nd Half,189,05:54:00,Winthrop,Queens (NC),Winthrop,George Natsvlishvili,"George Natsvlishvili, foulon",77-90,player_event,2,354.0,foul_drawn,
+6624360,2nd Half,192,05:54:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, foul personal shooting;1freethrow;",77-90,player_event,2,354.0,foul_committed,shooting
+6624360,2nd Half,214,04:39:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, foulon",80-92,player_event,2,279.0,foul_drawn,
+6624360,2nd Half,215,04:39:00,Winthrop,Queens (NC),Winthrop,Spence Sims,"Spence Sims, foul personal shooting;2freethrow;",80-92,player_event,2,279.0,foul_committed,shooting
+6624360,2nd Half,233,03:01:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, foul personal shooting;2freethrow;",86-92,player_event,2,181.0,foul_committed,shooting
+6624360,2nd Half,234,03:01:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, foulon",86-92,player_event,2,181.0,foul_drawn,
+6624360,2nd Half,243,02:56:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, foul personal oneandone;",86-93,player_event,2,176.0,foul_committed,personal
+6624360,2nd Half,244,02:56:00,Winthrop,Queens (NC),Winthrop,George Natsvlishvili,"George Natsvlishvili, foulon",86-93,player_event,2,176.0,foul_drawn,
+6624360,2nd Half,261,00:37:20,Winthrop,Queens (NC),Winthrop,Spence Sims,"Spence Sims, foul personal oneandone;",88-96,player_event,2,37.2,foul_committed,personal
+6624360,2nd Half,262,00:37:20,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foulon",88-96,player_event,2,37.2,foul_drawn,
+6624360,2nd Half,271,00:26:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, foul personal oneandone;",91-98,player_event,2,26.0,foul_committed,personal
+6624360,2nd Half,272,00:26:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, foulon",91-98,player_event,2,26.0,foul_drawn,
+6624360,2nd Half,281,00:15:00,Winthrop,Queens (NC),Queens (NC),Corbin Pack,"Corbin Pack, foulon",93-100,player_event,2,15.0,foul_drawn,
+6624360,2nd Half,282,00:15:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, foul personal oneandone;",93-100,player_event,2,15.0,foul_committed,personal
+6624360,2nd Half,285,00:09:00,Winthrop,Queens (NC),Queens (NC),Corbin Pack,"Corbin Pack, foul personal shooting;3freethrow;",93-100,player_event,2,9.0,foul_committed,shooting
+6624360,2nd Half,286,00:09:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, foulon",93-100,player_event,2,9.0,foul_drawn,
+6624360,2nd Half,292,00:08:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, foul personal 2freethrow;",96-100,player_event,2,8.0,foul_committed,personal
+6624360,2nd Half,294,00:08:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, foulon",96-100,player_event,2,8.0,foul_drawn,
+6624360,2nd Half,301,00:01:90,Winthrop,Queens (NC),Winthrop,Spence Sims,"Spence Sims, foul personal 2freethrow;",98-101,player_event,2,1.9,foul_committed,personal
+6624360,2nd Half,304,00:01:90,Winthrop,Queens (NC),Queens (NC),Corbin Pack,"Corbin Pack, foulon",98-101,player_event,2,1.9,foul_drawn,

@@ -1,0 +1,75 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652252,1st Half,5,19:17,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",0-2,player_event,6,Team defensive rebound,1,1157.0,rebound,defensive,team,False
+6652252,1st Half,24,17:55,Troy,Florida St.,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, rebound defensive",2-9,player_event,20,Mobi Ikegwuruka defensive rebound,1,1075.0,rebound,defensive,player,False
+6652252,1st Half,26,17:36,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, rebound defensive",2-9,player_event,23,Marcis Ponder defensive rebound,1,1056.0,rebound,defensive,player,False
+6652252,1st Half,28,17:27,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, rebound defensive",2-9,player_event,26,Marcis Ponder defensive rebound,1,1047.0,rebound,defensive,player,False
+6652252,1st Half,32,17:10,Troy,Florida St.,Troy,Caden Diggs,"Caden Diggs, rebound defensive",2-9,player_event,30,Caden Diggs defensive rebound,1,1030.0,rebound,defensive,player,False
+6652252,1st Half,34,16:52,Troy,Florida St.,Florida St.,Shon Abaev,"Shon Abaev, rebound defensive",2-9,player_event,33,Shon Abaev defensive rebound,1,1012.0,rebound,defensive,player,False
+6652252,1st Half,36,16:40,Troy,Florida St.,Florida St.,Kameron Taylor,"Kameron Taylor, rebound defensive",2-9,player_event,36,Kameron Taylor defensive rebound,1,1000.0,rebound,defensive,player,False
+6652252,1st Half,51,16:07,Troy,Florida St.,Troy,Kerrington Kiel,"Kerrington Kiel, rebound defensive",2-11,player_event,51,Kerrington Kiel defensive rebound,1,967.0,rebound,defensive,player,False
+6652252,1st Half,53,15:45,Troy,Florida St.,Troy,Sam Walters,"Sam Walters, rebound defensive",2-11,player_event,54,Sam Walters defensive rebound,1,945.0,rebound,defensive,player,False
+6652252,1st Half,60,15:18,Troy,Florida St.,Florida St.,Anthony Robinson II,"Anthony Robinson II, rebound defensive",2-11,player_event,61,Anthony Robinson II defensive rebound,1,918.0,rebound,defensive,player,False
+6652252,1st Half,62,15:02,Troy,Florida St.,Troy,Team,"Team, rebound defensive",2-11,player_event,64,Team defensive rebound,1,902.0,rebound,defensive,team,False
+6652252,1st Half,67,14:46,Troy,Florida St.,Florida St.,Elisee Assui,"Elisee Assui, rebound defensive",2-11,player_event,68,Elisee Assui defensive rebound,1,886.0,rebound,defensive,player,False
+6652252,1st Half,71,14:42,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",2-11,player_event,71,Team defensive rebound,1,882.0,rebound,defensive,team,False
+6652252,1st Half,89,13:47,Troy,Florida St.,Florida St.,Martay Barnes,"Martay Barnes, rebound defensive",5-14,player_event,89,Martay Barnes defensive rebound,1,827.0,rebound,defensive,player,False
+6652252,1st Half,96,13:09,Troy,Florida St.,Troy,Robert Davis Jr.,"Robert Davis Jr., rebound defensive",5-14,player_event,97,Robert Davis Jr. defensive rebound,1,789.0,rebound,defensive,player,False
+6652252,1st Half,113,11:31,Troy,Florida St.,Florida St.,Brandon Bass Jr.,"Brandon Bass Jr., rebound defensive",10-17,player_event,115,Brandon Bass Jr. defensive rebound,1,691.0,rebound,defensive,player,False
+6652252,1st Half,118,10:24,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",12-17,player_event,121,Team defensive rebound,1,624.0,rebound,defensive,team,False
+6652252,1st Half,122,10:10,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, rebound defensive",12-17,player_event,126,Marcis Ponder defensive rebound,1,610.0,rebound,defensive,player,False
+6652252,1st Half,124,10:04,Troy,Florida St.,Troy,Caden Diggs,"Caden Diggs, rebound defensive",12-17,player_event,129,Caden Diggs defensive rebound,1,604.0,rebound,defensive,player,False
+6652252,1st Half,126,09:55,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, rebound defensive",12-17,player_event,132,Marcis Ponder defensive rebound,1,595.0,rebound,defensive,player,False
+6652252,1st Half,128,09:26,Troy,Florida St.,Florida St.,Kameron Taylor,"Kameron Taylor, rebound defensive",12-17,player_event,135,Kameron Taylor defensive rebound,1,566.0,rebound,defensive,player,False
+6652252,1st Half,145,08:52,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",14-19,player_event,150,Team defensive rebound,1,532.0,rebound,defensive,team,False
+6652252,1st Half,147,08:19,Troy,Florida St.,Florida St.,Shon Abaev,"Shon Abaev, rebound defensive",14-21,player_event,153,Shon Abaev defensive rebound,1,499.0,rebound,defensive,player,False
+6652252,1st Half,157,07:52,Troy,Florida St.,Florida St.,Alex Steen,"Alex Steen, rebound defensive",14-23,player_event,163,Alex Steen defensive rebound,1,472.0,rebound,defensive,player,False
+6652252,1st Half,159,07:36,Troy,Florida St.,Florida St.,Alex Steen,"Alex Steen, rebound defensive",14-23,player_event,166,Alex Steen defensive rebound,1,456.0,rebound,defensive,player,False
+6652252,1st Half,161,07:30,Troy,Florida St.,Florida St.,Anthony Robinson II,"Anthony Robinson II, rebound defensive",14-23,player_event,169,Anthony Robinson II defensive rebound,1,450.0,rebound,defensive,player,False
+6652252,1st Half,163,07:23,Troy,Florida St.,Florida St.,Anthony Robinson II,"Anthony Robinson II, rebound defensive",14-23,player_event,172,Anthony Robinson II defensive rebound,1,443.0,rebound,defensive,player,False
+6652252,1st Half,169,06:49,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",17-23,player_event,179,Team defensive rebound,1,409.0,rebound,defensive,team,False
+6652252,1st Half,174,06:34,Troy,Florida St.,Troy,Team,"Team, rebound defensive",17-23,player_event,185,Team defensive rebound,1,394.0,rebound,defensive,team,False
+6652252,1st Half,193,05:17,Troy,Florida St.,Troy,Caden Diggs,"Caden Diggs, rebound defensive",19-25,player_event,203,Caden Diggs defensive rebound,1,317.0,rebound,defensive,player,False
+6652252,1st Half,195,05:11,Troy,Florida St.,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, rebound defensive",19-25,player_event,206,Jacoi Hutchinson defensive rebound,1,311.0,rebound,defensive,player,False
+6652252,1st Half,197,05:06,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, rebound defensive",19-25,player_event,209,Marcis Ponder defensive rebound,1,306.0,rebound,defensive,player,False
+6652252,1st Half,199,04:53,Troy,Florida St.,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, rebound defensive",19-25,player_event,212,Jacoi Hutchinson defensive rebound,1,293.0,rebound,defensive,player,False
+6652252,1st Half,201,04:47,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",19-25,player_event,215,Team defensive rebound,1,287.0,rebound,defensive,team,False
+6652252,1st Half,215,04:30,Troy,Florida St.,Florida St.,Kameron Taylor,"Kameron Taylor, rebound defensive",19-27,player_event,229,Kameron Taylor defensive rebound,1,270.0,rebound,defensive,player,False
+6652252,1st Half,246,01:05,Troy,Florida St.,Troy,Team,"Team, rebound defensive",23-37,player_event,259,Team defensive rebound,1,65.0,rebound,defensive,team,False
+6652252,1st Half,252,01:03,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",23-37,player_event,264,Team defensive rebound,1,63.0,rebound,defensive,team,False
+6652252,1st Half,254,00:42,Troy,Florida St.,Florida St.,Sebastian Rancik,"Sebastian Rancik, rebound defensive",23-37,player_event,267,Sebastian Rancik defensive rebound,1,42.0,rebound,defensive,player,False
+6652252,1st Half,259,00:08,Troy,Florida St.,Florida St.,Elisee Assui,"Elisee Assui, rebound defensive",23-37,player_event,273,Elisee Assui defensive rebound,1,8.0,rebound,defensive,player,False
+6652252,2nd Half,14,18:48,Troy,Florida St.,Florida St.,Shon Abaev,"Shon Abaev, rebound defensive",29-39,player_event,15,Shon Abaev defensive rebound,2,1128.0,rebound,defensive,player,False
+6652252,2nd Half,19,18:30,Troy,Florida St.,Troy,Kerrington Kiel,"Kerrington Kiel, rebound defensive",29-41,player_event,19,Kerrington Kiel defensive rebound,2,1110.0,rebound,defensive,player,False
+6652252,2nd Half,21,18:06,Troy,Florida St.,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, rebound defensive",29-41,player_event,22,Mobi Ikegwuruka defensive rebound,2,1086.0,rebound,defensive,player,False
+6652252,2nd Half,23,17:51,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, rebound defensive",29-41,player_event,25,Marcis Ponder defensive rebound,2,1071.0,rebound,defensive,player,False
+6652252,2nd Half,35,17:08,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",31-43,player_event,37,Team defensive rebound,2,1028.0,rebound,defensive,team,False
+6652252,2nd Half,37,16:56,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",31-43,player_event,40,Team defensive rebound,2,1016.0,rebound,defensive,team,False
+6652252,2nd Half,40,16:32,Troy,Florida St.,Florida St.,Sebastian Rancik,"Sebastian Rancik, rebound defensive",31-45,player_event,44,Sebastian Rancik defensive rebound,2,992.0,rebound,defensive,player,False
+6652252,2nd Half,42,16:24,Troy,Florida St.,Troy,Caden Diggs,"Caden Diggs, rebound defensive",31-45,player_event,47,Caden Diggs defensive rebound,2,984.0,rebound,defensive,player,False
+6652252,2nd Half,49,16:15,Troy,Florida St.,Florida St.,Elisee Assui,"Elisee Assui, rebound defensive",33-45,player_event,53,Elisee Assui defensive rebound,2,975.0,rebound,defensive,player,False
+6652252,2nd Half,54,15:43,Troy,Florida St.,Florida St.,Elisee Assui,"Elisee Assui, rebound defensive",33-45,player_event,59,Elisee Assui defensive rebound,2,943.0,rebound,defensive,player,False
+6652252,2nd Half,56,15:36,Troy,Florida St.,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, rebound defensive",33-45,player_event,62,Jacoi Hutchinson defensive rebound,2,936.0,rebound,defensive,player,False
+6652252,2nd Half,61,14:58,Troy,Florida St.,Florida St.,Shon Abaev,"Shon Abaev, rebound defensive",33-47,player_event,68,Shon Abaev defensive rebound,2,898.0,rebound,defensive,player,False
+6652252,2nd Half,71,14:19,Troy,Florida St.,Florida St.,Shon Abaev,"Shon Abaev, rebound defensive",36-47,player_event,79,Shon Abaev defensive rebound,2,859.0,rebound,defensive,player,False
+6652252,2nd Half,83,13:19,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",38-50,player_event,90,Team defensive rebound,2,799.0,rebound,defensive,team,False
+6652252,2nd Half,87,13:09,Troy,Florida St.,Troy,Donovan Oday,"Donovan Oday, rebound defensive",38-50,player_event,95,Donovan Oday defensive rebound,2,789.0,rebound,defensive,player,False
+6652252,2nd Half,98,11:33,Troy,Florida St.,Florida St.,Elisee Assui,"Elisee Assui, rebound defensive",44-55,player_event,105,Elisee Assui defensive rebound,2,693.0,rebound,defensive,player,False
+6652252,2nd Half,115,11:07,Troy,Florida St.,Troy,Team,"Team, rebound defensive",44-58,player_event,120,Team defensive rebound,2,667.0,rebound,defensive,team,False
+6652252,2nd Half,125,10:55,Troy,Florida St.,Troy,Kerrington Kiel,"Kerrington Kiel, rebound defensive",45-60,player_event,129,Kerrington Kiel defensive rebound,2,655.0,rebound,defensive,player,False
+6652252,2nd Half,129,10:34,Troy,Florida St.,Troy,Team,"Team, rebound defensive",45-60,player_event,132,Team defensive rebound,2,634.0,rebound,defensive,team,False
+6652252,2nd Half,131,10:34,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, rebound defensive",45-60,player_event,134,Marcis Ponder defensive rebound,2,634.0,rebound,defensive,player,False
+6652252,2nd Half,136,10:13,Troy,Florida St.,Florida St.,Shon Abaev,"Shon Abaev, rebound defensive",47-60,player_event,140,Shon Abaev defensive rebound,2,613.0,rebound,defensive,player,False
+6652252,2nd Half,138,10:13,Troy,Florida St.,Florida St.,Shon Abaev,"Shon Abaev, rebound defensive",47-60,player_event,143,Shon Abaev defensive rebound,2,613.0,rebound,defensive,player,False
+6652252,2nd Half,147,09:38,Troy,Florida St.,Troy,Robert Davis Jr.,"Robert Davis Jr., rebound defensive",49-62,player_event,152,Robert Davis Jr. defensive rebound,2,578.0,rebound,defensive,player,False
+6652252,2nd Half,149,09:12,Troy,Florida St.,Troy,Team,"Team, rebound defensive",49-62,player_event,155,Team defensive rebound,2,552.0,rebound,defensive,team,False
+6652252,2nd Half,158,08:23,Troy,Florida St.,Florida St.,Team,"Team, rebound defensive",51-65,player_event,164,Team defensive rebound,2,503.0,rebound,defensive,team,False
+6652252,2nd Half,169,07:01,Troy,Florida St.,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, rebound defensive",53-70,player_event,175,Jacoi Hutchinson defensive rebound,2,421.0,rebound,defensive,player,False
+6652252,2nd Half,175,07:01,Troy,Florida St.,Florida St.,Kameron Taylor,"Kameron Taylor, rebound defensive",54-70,player_event,180,Kameron Taylor defensive rebound,2,421.0,rebound,defensive,player,False
+6652252,2nd Half,201,04:54,Troy,Florida St.,Florida St.,Marcis Ponder,"Marcis Ponder, rebound defensive",59-79,player_event,203,Marcis Ponder defensive rebound,2,294.0,rebound,defensive,player,False
+6652252,2nd Half,209,04:30,Troy,Florida St.,Troy,Romain Valakou,"Romain Valakou, rebound defensive",61-79,player_event,212,Romain Valakou defensive rebound,2,270.0,rebound,defensive,player,False
+6652252,2nd Half,220,03:32,Troy,Florida St.,Florida St.,Sebastian Rancik,"Sebastian Rancik, rebound defensive",64-81,player_event,223,Sebastian Rancik defensive rebound,2,212.0,rebound,defensive,player,False
+6652252,2nd Half,252,01:05,Troy,Florida St.,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, rebound defensive",68-89,player_event,253,Jacoi Hutchinson defensive rebound,2,65.0,rebound,defensive,player,False
+6652252,2nd Half,256,01:04,Troy,Florida St.,Troy,Team,"Team, rebound defensive",68-89,player_event,256,Team defensive rebound,2,64.0,rebound,defensive,team,False
+6652252,2nd Half,258,01:04,Troy,Florida St.,Florida St.,Martay Barnes,"Martay Barnes, rebound defensive",68-89,player_event,258,Martay Barnes defensive rebound,2,64.0,rebound,defensive,player,False
+6652252,2nd Half,260,00:52,Troy,Florida St.,Florida St.,Alex Steen,"Alex Steen, rebound defensive",68-89,player_event,261,Alex Steen defensive rebound,2,52.0,rebound,defensive,player,False
+6652252,2nd Half,263,00:16,Troy,Florida St.,Florida St.,Cooper Schwieger,"Cooper Schwieger, rebound defensive",68-91,player_event,265,Cooper Schwieger defensive rebound,2,16.0,rebound,defensive,player,False

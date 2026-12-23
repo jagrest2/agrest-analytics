@@ -1,0 +1,27 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651243,1st Half,12,18:17,ETSU,NC State,ETSU,Kendall Campbell,"Kendall Campbell, turnover lostball",0-3,player_event,16,Kendall Campbell turnover (lost ball),1,1097.0,turnover,player,lost_ball
+6651243,1st Half,17,17:11,ETSU,NC State,NC State,Darius Adams,"Darius Adams, turnover badpass",3-3,player_event,22,Darius Adams turnover (bad pass),1,1031.0,turnover,player,bad_pass
+6651243,1st Half,63,13:02,ETSU,NC State,NC State,Christian Hammond,"Christian Hammond, turnover lostball",12-8,player_event,69,Christian Hammond turnover (lost ball),1,782.0,turnover,player,lost_ball
+6651243,1st Half,88,10:53,ETSU,NC State,NC State,Wolfpack,"Wolfpack, turnover shot clock violation",16-10,player_event,96,Wolfpack turnover (shot clock violation),1,653.0,turnover,player,other
+6651243,1st Half,97,10:10,ETSU,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, turnover lostball",16-10,player_event,106,Ven-Allen Lubin turnover (lost ball),1,610.0,turnover,player,lost_ball
+6651243,1st Half,100,09:41,ETSU,NC State,NC State,Robert Jurkovic,"Robert Jurkovic, turnover lostball",18-10,player_event,109,Robert Jurkovic turnover (lost ball),1,581.0,turnover,player,lost_ball
+6651243,1st Half,104,09:25,ETSU,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, turnover traveling",18-10,player_event,114,Ven-Allen Lubin turnover (traveling),1,565.0,turnover,player,travel
+6651243,1st Half,114,08:44,ETSU,NC State,ETSU,Jayden Cooper,"Jayden Cooper, turnover badpass",18-12,player_event,125,Jayden Cooper turnover (bad pass),1,524.0,turnover,player,bad_pass
+6651243,1st Half,140,06:47,ETSU,NC State,ETSU,Trevor Hennig,"Trevor Hennig, turnover traveling",23-18,player_event,147,Trevor Hennig turnover (traveling),1,407.0,turnover,player,travel
+6651243,1st Half,145,06:16,ETSU,NC State,ETSU,Jayden Cooper,"Jayden Cooper, turnover badpass",23-21,player_event,151,Jayden Cooper turnover (bad pass),1,376.0,turnover,player,bad_pass
+6651243,1st Half,157,05:46,ETSU,NC State,ETSU,Colt Busse,"Colt Busse, turnover badpass",23-23,player_event,164,Colt Busse turnover (bad pass),1,346.0,turnover,player,bad_pass
+6651243,1st Half,164,04:37,ETSU,NC State,ETSU,Jayden Cooper,"Jayden Cooper, turnover out of bounds",25-29,player_event,171,Jayden Cooper turnover (out of bounds),1,277.0,turnover,player,other
+6651243,1st Half,172,03:27,ETSU,NC State,ETSU,Jayden Cooper,"Jayden Cooper, turnover offensive",28-32,player_event,180,Jayden Cooper turnover (offensive foul),1,207.0,turnover,player,offensive
+6651243,1st Half,194,01:46,ETSU,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, turnover lostball",33-35,player_event,204,Ven-Allen Lubin turnover (lost ball),1,106.0,turnover,player,lost_ball
+6651243,1st Half,202,01:27,ETSU,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, turnover offensive",33-35,player_event,213,Ven-Allen Lubin turnover (offensive foul),1,87.0,turnover,player,offensive
+6651243,1st Half,204,00:32,ETSU,NC State,NC State,"Paul McNeil, Jr.","Paul McNeil, Jr., turnover badpass",36-35,player_event,215,"Paul McNeil, Jr. turnover (bad pass)",1,32.0,turnover,player,bad_pass
+6651243,1st Half,206,00:06,ETSU,NC State,ETSU,BJ Ward,"BJ Ward, turnover lostball",36-35,player_event,217,BJ Ward turnover (lost ball),1,6.0,turnover,player,lost_ball
+6651243,2nd Half,20,17:47,ETSU,NC State,NC State,Darius Adams,"Darius Adams, turnover badpass",43-38,player_event,21,Darius Adams turnover (bad pass),2,1067.0,turnover,player,bad_pass
+6651243,2nd Half,94,11:07,ETSU,NC State,ETSU,Tyran Mason,"Tyran Mason, turnover offensive",52-52,player_event,106,Tyran Mason turnover (offensive foul),2,667.0,turnover,player,offensive
+6651243,2nd Half,103,10:14,ETSU,NC State,ETSU,Elton Smith,"Elton Smith, turnover lostball",52-55,player_event,114,Elton Smith turnover (lost ball),2,614.0,turnover,player,lost_ball
+6651243,2nd Half,117,08:44,ETSU,NC State,NC State,RJ Keene,"RJ Keene, turnover lostball",56-57,player_event,126,RJ Keene turnover (lost ball),2,524.0,turnover,player,lost_ball
+6651243,2nd Half,119,08:33,ETSU,NC State,ETSU,Trevor Hennig,"Trevor Hennig, turnover badpass",56-57,player_event,128,Trevor Hennig turnover (bad pass),2,513.0,turnover,player,bad_pass
+6651243,2nd Half,142,07:15,ETSU,NC State,ETSU,BJ Ward,"BJ Ward, turnover badpass",56-59,player_event,153,BJ Ward turnover (bad pass),2,435.0,turnover,player,bad_pass
+6651243,2nd Half,150,05:26,ETSU,NC State,ETSU,BJ Ward,"BJ Ward, turnover badpass",58-61,player_event,161,BJ Ward turnover (bad pass),2,326.0,turnover,player,bad_pass
+6651243,2nd Half,171,03:28,ETSU,NC State,ETSU,Jayden Cooper,"Jayden Cooper, turnover lostball",59-70,player_event,182,Jayden Cooper turnover (lost ball),2,208.0,turnover,player,lost_ball
+6651243,2nd Half,203,00:00,ETSU,NC State,NC State,Wolfpack,"Wolfpack, turnover shot clock violation",63-77,player_event,216,Wolfpack turnover (shot clock violation),2,0.0,turnover,player,other

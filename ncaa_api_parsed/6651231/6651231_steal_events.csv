@@ -1,0 +1,16 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6651231,1st Half,5,19:08,NJIT,Dayton,NJIT,David Bolden,"David Bolden, steal",0-0,player_event,6,Travis Perry turnover (lost ball) (David Bolden steals),1,1148.0,steal
+6651231,1st Half,36,16:38,NJIT,Dayton,Dayton,Zaide Lowery,"Zaide Lowery, steal",2-8,player_event,40,David Bolden turnover (lost ball) (Zaide Lowery steals),1,998.0,steal
+6651231,1st Half,72,14:40,NJIT,Dayton,NJIT,John Kelly,"John Kelly, steal",4-10,player_event,76,Aiden Derkack turnover (lost ball) (John Kelly steals),1,880.0,steal
+6651231,1st Half,133,08:40,NJIT,Dayton,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., steal",10-22,player_event,143,"Landen Joseph turnover (bad pass) (Mario Tatum, Jr. steals)",1,520.0,steal
+6651231,1st Half,186,05:06,NJIT,Dayton,Dayton,Zaide Lowery,"Zaide Lowery, steal",14-33,player_event,203,"Mario Tatum, Jr. turnover (bad pass) (Zaide Lowery steals)",1,306.0,steal
+6651231,1st Half,218,03:08,NJIT,Dayton,NJIT,AJ Altobelli,"AJ Altobelli, steal",17-38,player_event,235,Zaide Lowery turnover (lost ball) (AJ Altobelli steals),1,188.0,steal
+6651231,2nd Half,14,19:20,NJIT,Dayton,Dayton,Grant Randall,"Grant Randall, steal",23-49,player_event,14,David Bolden turnover (bad pass) (Grant Randall steals),2,1160.0,steal
+6651231,2nd Half,28,18:23,NJIT,Dayton,Dayton,Zaide Lowery,"Zaide Lowery, steal",23-49,player_event,32,David Bolden turnover (lost ball) (Zaide Lowery steals),2,1103.0,steal
+6651231,2nd Half,52,15:47,NJIT,Dayton,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, steal",30-57,player_event,57,Amael L'Etang turnover (bad pass) (Victor Vanderstraeten steals),2,947.0,steal
+6651231,2nd Half,54,15:42,NJIT,Dayton,Dayton,Grant Randall,"Grant Randall, steal",30-57,player_event,59,Victor Vanderstraeten turnover (lost ball) (Grant Randall steals),2,942.0,steal
+6651231,2nd Half,56,15:37,NJIT,Dayton,NJIT,David Bolden,"David Bolden, steal",30-57,player_event,61,Zaide Lowery turnover (lost ball) (David Bolden steals),2,937.0,steal
+6651231,2nd Half,68,15:16,NJIT,Dayton,NJIT,David Bolden,"David Bolden, steal",30-57,player_event,73,Amael L'Etang turnover (lost ball) (David Bolden steals),2,916.0,steal
+6651231,2nd Half,70,14:54,NJIT,Dayton,Dayton,Tristian Ford,"Tristian Ford, steal",30-57,player_event,75,John Kelly turnover (lost ball) (Tristian Ford steals),2,894.0,steal
+6651231,2nd Half,204,02:58,NJIT,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, steal",52-80,player_event,212,Brendan Oliver turnover (lost ball) (Amael L'Etang steals),2,178.0,steal
+6651231,2nd Half,217,02:02,NJIT,Dayton,NJIT,Jayonni Durrough,"Jayonni Durrough, steal",54-83,player_event,225,Grant Randall turnover (lost ball) (Jayonni Durrough steals),2,122.0,steal

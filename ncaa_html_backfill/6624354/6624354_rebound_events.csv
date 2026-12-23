@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6624354,1st Half,8,19:27:00,Liberty,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",0-2,player_event,1,1167.0,rebound,defensive,player,False
+6624354,1st Half,10,19:20:00,Liberty,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound offensive",0-2,player_event,1,1160.0,rebound,offensive,player,False
+6624354,1st Half,13,19:06:00,Liberty,High Point,Liberty,Team,"Team, rebound offensive team;",0-4,player_event,1,1146.0,rebound,offensive,team,False
+6624354,1st Half,21,17:51:00,Liberty,High Point,Liberty,Team,"Team, rebound defensive team;",4-6,player_event,1,1071.0,rebound,defensive,team,False
+6624354,1st Half,23,17:30:00,Liberty,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",4-6,player_event,1,1050.0,rebound,defensive,player,False
+6624354,1st Half,38,16:12:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, rebound defensive",8-6,player_event,1,972.0,rebound,defensive,player,False
+6624354,1st Half,40,15:55:00,Liberty,High Point,High Point,Curtis Williams Jr.,"Curtis Williams Jr., rebound defensive",8-6,player_event,1,955.0,rebound,defensive,player,False
+6624354,1st Half,62,14:36:00,Liberty,High Point,High Point,Filip Brankovic,"Filip Brankovic, rebound defensive",8-12,player_event,1,876.0,rebound,defensive,player,False
+6624354,1st Half,64,14:19:00,Liberty,High Point,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., rebound defensive",8-12,player_event,1,859.0,rebound,defensive,player,False
+6624354,1st Half,76,13:33:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",8-14,player_event,1,813.0,rebound,defensive,player,False
+6624354,1st Half,81,13:08:00,Liberty,High Point,High Point,Filip Brankovic,"Filip Brankovic, rebound defensive",8-14,player_event,1,788.0,rebound,defensive,player,False
+6624354,1st Half,88,12:26:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",10-16,player_event,1,746.0,rebound,defensive,player,False
+6624354,1st Half,94,11:40:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, rebound offensive",13-18,player_event,1,700.0,rebound,offensive,player,False
+6624354,1st Half,117,10:27:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",17-20,player_event,1,627.0,rebound,defensive,player,False
+6624354,1st Half,122,09:40:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound offensive",20-20,player_event,1,580.0,rebound,offensive,player,False
+6624354,1st Half,126,09:38:00,Liberty,High Point,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., rebound defensive",20-21,player_event,1,578.0,rebound,defensive,player,False
+6624354,1st Half,131,09:19:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",20-21,player_event,1,559.0,rebound,defensive,player,False
+6624354,1st Half,157,07:30:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",22-25,player_event,1,450.0,rebound,defensive,player,False
+6624354,1st Half,163,07:08:00,Liberty,High Point,Liberty,Team,"Team, rebound offensivedeadball",22-25,player_event,1,428.0,rebound,offensive,team,True
+6624354,1st Half,166,06:46:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, rebound defensive",23-25,player_event,1,406.0,rebound,defensive,player,False
+6624354,1st Half,168,06:37:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, rebound offensive",23-25,player_event,1,397.0,rebound,offensive,player,False
+6624354,1st Half,169,06:30:00,Liberty,High Point,Liberty,Team,"Team, rebound offensivedeadball",23-25,player_event,1,390.0,rebound,offensive,team,True
+6624354,1st Half,180,06:27:00,Liberty,High Point,High Point,Filip Brankovic,"Filip Brankovic, rebound defensive",23-25,player_event,1,387.0,rebound,defensive,player,False
+6624354,1st Half,186,05:58:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, rebound defensive",23-25,player_event,1,358.0,rebound,defensive,player,False
+6624354,1st Half,189,05:29:00,Liberty,High Point,Liberty,Dillon Claussen,"Dillon Claussen, rebound defensive",25-25,player_event,1,329.0,rebound,defensive,player,False
+6624354,1st Half,191,05:16:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, rebound defensive",25-25,player_event,1,316.0,rebound,defensive,player,False
+6624354,1st Half,199,04:49:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, rebound defensive",25-27,player_event,1,289.0,rebound,defensive,player,False
+6624354,1st Half,201,04:32:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, rebound offensive",25-27,player_event,1,272.0,rebound,offensive,player,False
+6624354,1st Half,204,04:04:00,Liberty,High Point,High Point,Filip Brankovic,"Filip Brankovic, rebound defensive",25-29,player_event,1,244.0,rebound,defensive,player,False
+6624354,1st Half,208,03:51:00,Liberty,High Point,High Point,Trey Pearson,"Trey Pearson, rebound defensive",25-29,player_event,1,231.0,rebound,defensive,player,False
+6624354,1st Half,221,02:54:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound offensive",27-32,player_event,1,174.0,rebound,offensive,player,False
+6624354,1st Half,224,02:48:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, rebound defensive",27-32,player_event,1,168.0,rebound,defensive,player,False
+6624354,1st Half,241,01:13:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",32-34,player_event,1,73.0,rebound,defensive,player,False
+6624354,2nd Half,12,19:08:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, rebound offensive",34-37,player_event,2,1148.0,rebound,offensive,player,False
+6624354,2nd Half,17,19:03:00,Liberty,High Point,High Point,Curtis Williams Jr.,"Curtis Williams Jr., rebound defensive",34-37,player_event,2,1143.0,rebound,defensive,player,False
+6624354,2nd Half,23,18:18:00,Liberty,High Point,Liberty,Osmar Garcia-Araujo,"Osmar Garcia-Araujo, rebound defensive",37-37,player_event,2,1098.0,rebound,defensive,player,False
+6624354,2nd Half,25,18:11:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",37-37,player_event,2,1091.0,rebound,defensive,player,False
+6624354,2nd Half,27,18:04:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, rebound defensive",37-37,player_event,2,1084.0,rebound,defensive,player,False
+6624354,2nd Half,30,17:41:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound defensive",37-37,player_event,2,1061.0,rebound,defensive,player,False
+6624354,2nd Half,36,16:56:00,Liberty,High Point,High Point,Isaac Garrett,"Isaac Garrett, rebound defensive",37-40,player_event,2,1016.0,rebound,defensive,player,False
+6624354,2nd Half,38,16:25:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",37-40,player_event,2,985.0,rebound,defensive,player,False
+6624354,2nd Half,50,16:10:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, rebound defensive",37-40,player_event,2,970.0,rebound,defensive,player,False
+6624354,2nd Half,55,15:59:00,Liberty,High Point,Liberty,Team,"Team, rebound offensive team;",37-40,player_event,2,959.0,rebound,offensive,team,False
+6624354,2nd Half,63,15:54:00,Liberty,High Point,High Point,Trey Pearson,"Trey Pearson, rebound defensive",37-40,player_event,2,954.0,rebound,defensive,player,False
+6624354,2nd Half,67,15:26:00,Liberty,High Point,Liberty,Osmar Garcia-Araujo,"Osmar Garcia-Araujo, rebound offensive",37-43,player_event,2,926.0,rebound,offensive,player,False
+6624354,2nd Half,76,14:01:00,Liberty,High Point,Liberty,Zander Carter,"Zander Carter, rebound defensive",39-47,player_event,2,841.0,rebound,defensive,player,False
+6624354,2nd Half,82,12:58:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, rebound defensive",42-49,player_event,2,778.0,rebound,defensive,player,False
+6624354,2nd Half,101,12:38:00,Liberty,High Point,Liberty,Team,"Team, rebound offensive team;",42-51,player_event,2,758.0,rebound,offensive,team,False
+6624354,2nd Half,107,11:35:00,Liberty,High Point,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., rebound defensive",46-53,player_event,2,695.0,rebound,defensive,player,False
+6624354,2nd Half,109,11:21:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",46-53,player_event,2,681.0,rebound,defensive,player,False
+6624354,2nd Half,111,11:13:00,Liberty,High Point,Liberty,Dillon Claussen,"Dillon Claussen, rebound defensive",46-53,player_event,2,673.0,rebound,defensive,player,False
+6624354,2nd Half,126,10:41:00,Liberty,High Point,Liberty,Eli Sancomb,"Eli Sancomb, rebound offensive",46-53,player_event,2,641.0,rebound,offensive,player,False
+6624354,2nd Half,130,10:33:00,Liberty,High Point,Liberty,Team,"Team, rebound offensive team;",46-53,player_event,2,633.0,rebound,offensive,team,False
+6624354,2nd Half,134,09:46:00,Liberty,High Point,High Point,Team,"Team, rebound offensive team;",46-53,player_event,2,586.0,rebound,offensive,team,False
+6624354,2nd Half,147,08:34:00,Liberty,High Point,High Point,Team,"Team, rebound defensive team;",48-57,player_event,2,514.0,rebound,defensive,team,False
+6624354,2nd Half,153,07:52:00,Liberty,High Point,High Point,Team,"Team, rebound defensive team;",48-60,player_event,2,472.0,rebound,defensive,team,False
+6624354,2nd Half,158,07:28:00,Liberty,High Point,High Point,Team,"Team, rebound offensive team;",48-60,player_event,2,448.0,rebound,offensive,team,False
+6624354,2nd Half,161,07:01:00,Liberty,High Point,High Point,Curtis Williams Jr.,"Curtis Williams Jr., rebound defensive",48-62,player_event,2,421.0,rebound,defensive,player,False
+6624354,2nd Half,164,06:57:00,Liberty,High Point,High Point,Cam'Ron Fletcher,"Cam'Ron Fletcher, rebound offensive",48-62,player_event,2,417.0,rebound,offensive,player,False
+6624354,2nd Half,184,06:03:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound offensive",50-64,player_event,2,363.0,rebound,offensive,player,False
+6624354,2nd Half,191,05:27:00,Liberty,High Point,Liberty,Dillon Claussen,"Dillon Claussen, rebound defensive",50-67,player_event,2,327.0,rebound,defensive,player,False
+6624354,2nd Half,206,04:22:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",52-70,player_event,2,262.0,rebound,defensive,player,False
+6624354,2nd Half,208,04:05:00,Liberty,High Point,Liberty,Eli Herbert,"Eli Herbert, rebound defensive",52-70,player_event,2,245.0,rebound,defensive,player,False
+6624354,2nd Half,215,04:02:00,Liberty,High Point,High Point,Frankquon Sherman,"Frankquon Sherman, rebound defensive",53-70,player_event,2,242.0,rebound,defensive,player,False
+6624354,2nd Half,217,03:33:00,Liberty,High Point,Liberty,Team,"Team, rebound defensive team;",53-70,player_event,2,213.0,rebound,defensive,team,False
+6624354,2nd Half,232,02:39:00,Liberty,High Point,High Point,Braden Hausen,"Braden Hausen, rebound offensive",55-70,player_event,2,159.0,rebound,offensive,player,False
+6624354,2nd Half,238,02:06:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, rebound defensive",55-70,player_event,2,126.0,rebound,defensive,player,False
+6624354,2nd Half,245,01:42:00,Liberty,High Point,Liberty,Team,"Team, rebound defensive team;",55-70,player_event,2,102.0,rebound,defensive,team,False
+6624354,2nd Half,248,01:37:00,Liberty,High Point,High Point,Conrad Martinez,"Conrad Martinez, rebound defensive",55-70,player_event,2,97.0,rebound,defensive,player,False
+6624354,2nd Half,261,00:47:40,Liberty,High Point,Liberty,Drew Grimes,"Drew Grimes, rebound defensive",57-72,player_event,2,47.4,rebound,defensive,player,False
+6624354,2nd Half,264,00:23:10,Liberty,High Point,High Point,Braden Hausen,"Braden Hausen, rebound defensive",57-72,player_event,2,23.1,rebound,defensive,player,False

@@ -1,0 +1,44 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6630685,1st Half,91,12:38:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, freethrow 2of2   made",16-20,player_event,1,758.0,free_throw,2,2,made,False,False,False
+6630685,1st Half,92,12:38:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, freethrow 1of2   made",16-19,player_event,1,758.0,free_throw,1,2,made,False,False,False
+6630685,1st Half,128,10:22:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, freethrow 2of2 fromturnover;  missed",18-25,player_event,1,622.0,free_throw,2,2,missed,False,False,True
+6630685,1st Half,136,10:22:00,Notre Dame,Villanova,Notre Dame,Logan Duncomb,"Logan Duncomb, freethrow 1of2 fromturnover;  missed",18-25,player_event,1,622.0,free_throw,1,2,missed,False,False,True
+6630685,1st Half,184,06:41:00,Notre Dame,Villanova,Notre Dame,Ethan Roberts,"Ethan Roberts, freethrow 2of2 fromturnover;  made",24-27,player_event,1,401.0,free_throw,2,2,made,False,False,True
+6630685,1st Half,186,06:41:00,Notre Dame,Villanova,Notre Dame,Ethan Roberts,"Ethan Roberts, freethrow 1of2 fromturnover;  made",23-27,player_event,1,401.0,free_throw,1,2,made,False,False,True
+6630685,1st Half,190,06:05:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, freethrow 1of2   made",24-28,player_event,1,365.0,free_throw,1,2,made,False,False,False
+6630685,1st Half,192,06:05:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, freethrow 2of2   made",24-29,player_event,1,365.0,free_throw,2,2,made,False,False,False
+6630685,1st Half,207,04:50:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., freethrow 2of2 2ndchance;  made",26-31,player_event,1,290.0,free_throw,2,2,made,False,True,False
+6630685,1st Half,213,04:50:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., freethrow 1of2 2ndchance;  made",26-30,player_event,1,290.0,free_throw,1,2,made,False,True,False
+6630685,1st Half,233,03:34:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 1of2   missed",26-33,player_event,1,214.0,free_throw,1,2,missed,False,False,False
+6630685,1st Half,242,03:34:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 2of2   made",27-33,player_event,1,214.0,free_throw,2,2,made,False,False,False
+6630685,1st Half,264,01:55:00,Notre Dame,Villanova,Notre Dame,Braeden Shrewsberry,"Braeden Shrewsberry, freethrow 1of1 fromturnover;  missed",27-33,player_event,1,115.0,free_throw,1,1,missed,False,False,True
+6630685,1st Half,267,01:55:00,Notre Dame,Villanova,Villanova,Jake Fiegen,"Jake Fiegen, freethrow 1of1   missed",27-33,player_event,1,115.0,free_throw,1,1,missed,False,False,False
+6630685,1st Half,280,01:10:00,Notre Dame,Villanova,Notre Dame,Ethan Roberts,"Ethan Roberts, freethrow 2of2   made",29-33,player_event,1,70.0,free_throw,2,2,made,False,False,False
+6630685,1st Half,287,01:10:00,Notre Dame,Villanova,Notre Dame,Ethan Roberts,"Ethan Roberts, freethrow 1of2   made",28-33,player_event,1,70.0,free_throw,1,2,made,False,False,False
+6630685,2nd Half,37,16:35:00,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, freethrow 2of2 fromturnover;  missed",36-44,player_event,2,995.0,free_throw,2,2,missed,False,False,True
+6630685,2nd Half,41,16:35:00,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, freethrow 1of2 fromturnover;  made",36-44,player_event,2,995.0,free_throw,1,2,made,False,False,True
+6630685,2nd Half,48,15:33:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 1of2   made",39-46,player_event,2,933.0,free_throw,1,2,made,False,False,False
+6630685,2nd Half,54,15:33:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 2of2   made",40-46,player_event,2,933.0,free_throw,2,2,made,False,False,False
+6630685,2nd Half,69,14:28:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., freethrow 1of2   missed",40-46,player_event,2,868.0,free_throw,1,2,missed,False,False,False
+6630685,2nd Half,71,14:28:00,Notre Dame,Villanova,Villanova,Kwame Evans Jr.,"Kwame Evans Jr., freethrow 2of2   made",40-47,player_event,2,868.0,free_throw,2,2,made,False,False,False
+6630685,2nd Half,154,09:01:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, freethrow 1of2 fromturnover;  missed",53-60,player_event,2,541.0,free_throw,1,2,missed,False,False,True
+6630685,2nd Half,155,09:01:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, freethrow 2of2 fromturnover;  made",53-61,player_event,2,541.0,free_throw,2,2,made,False,False,True
+6630685,2nd Half,161,08:38:00,Notre Dame,Villanova,Notre Dame,Tommy Ahneman,"Tommy Ahneman, freethrow 1of2   made",54-61,player_event,2,518.0,free_throw,1,2,made,False,False,False
+6630685,2nd Half,166,08:38:00,Notre Dame,Villanova,Notre Dame,Tommy Ahneman,"Tommy Ahneman, freethrow 2of2   made",55-61,player_event,2,518.0,free_throw,2,2,made,False,False,False
+6630685,2nd Half,167,08:25:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, freethrow 2of2   made",55-62,player_event,2,505.0,free_throw,2,2,made,False,False,False
+6630685,2nd Half,170,08:25:00,Notre Dame,Villanova,Villanova,Devin Royal,"Devin Royal, freethrow 1of2   missed",55-61,player_event,2,505.0,free_throw,1,2,missed,False,False,False
+6630685,2nd Half,179,07:59:00,Notre Dame,Villanova,Villanova,Tyler Perkins,"Tyler Perkins, freethrow 1of1   missed",55-62,player_event,2,479.0,free_throw,1,1,missed,False,False,False
+6630685,2nd Half,210,04:57:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 1of2   made",59-62,player_event,2,297.0,free_throw,1,2,made,False,False,False
+6630685,2nd Half,213,04:57:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 2of2   made",60-62,player_event,2,297.0,free_throw,2,2,made,False,False,False
+6630685,2nd Half,223,03:37:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 3of3   made",63-66,player_event,2,217.0,free_throw,3,3,made,False,False,False
+6630685,2nd Half,224,03:37:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 2of3   made",62-66,player_event,2,217.0,free_throw,2,3,made,False,False,False
+6630685,2nd Half,225,03:37:00,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 1of3   made",61-66,player_event,2,217.0,free_throw,1,3,made,False,False,False
+6630685,2nd Half,232,02:33:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, freethrow 2of2   made",65-68,player_event,2,153.0,free_throw,2,2,made,False,False,False
+6630685,2nd Half,235,02:33:00,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, freethrow 1of2   made",65-67,player_event,2,153.0,free_throw,1,2,made,False,False,False
+6630685,2nd Half,257,00:24:80,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 2of2   made",72-68,player_event,2,24.8,free_throw,2,2,made,False,False,False
+6630685,2nd Half,260,00:24:80,Notre Dame,Villanova,Notre Dame,Braeden Smith,"Braeden Smith, freethrow 1of2   made",71-68,player_event,2,24.8,free_throw,1,2,made,False,False,False
+6630685,2nd Half,263,00:19:10,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, freethrow 1of2   made",72-69,player_event,2,19.1,free_throw,1,2,made,False,False,False
+6630685,2nd Half,266,00:19:10,Notre Dame,Villanova,Villanova,Elijah Crawford,"Elijah Crawford, freethrow 2of2   made",72-70,player_event,2,19.1,free_throw,2,2,made,False,False,False
+6630685,2nd Half,272,00:16:30,Notre Dame,Villanova,Notre Dame,Braeden Shrewsberry,"Braeden Shrewsberry, freethrow 1of1   missed",72-70,player_event,2,16.3,free_throw,1,1,missed,False,False,False
+6630685,2nd Half,283,00:04:10,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, freethrow 1of2   made",73-70,player_event,2,4.1,free_throw,1,2,made,False,False,False
+6630685,2nd Half,285,00:04:10,Notre Dame,Villanova,Notre Dame,Brady Koehler,"Brady Koehler, freethrow 2of2   made",74-70,player_event,2,4.1,free_throw,2,2,made,False,False,False

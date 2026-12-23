@@ -1,0 +1,6 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650205,1st Half,104,11:03,New Mexico St.,Gonzaga,New Mexico St.,Adrame Diongue,"Adrame Diongue, block",16-22,player_event,103,Adrame Diongue blocks Braden Huff's two point layup,1,663.0,block
+6650205,1st Half,181,03:09,New Mexico St.,Gonzaga,Gonzaga,Xaivian Lee,"Xaivian Lee, block",33-39,player_event,186,Xaivian Lee blocks Jermaine Washington's three point jumpshot,1,189.0,block
+6650205,2nd Half,18,17:50,New Mexico St.,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, block",42-54,player_event,20,Braden Huff blocks Leopold Levillain's two point jumpshot,2,1070.0,block
+6650205,2nd Half,249,01:38,New Mexico St.,Gonzaga,Gonzaga,Sam Funches,"Sam Funches, block",68-107,player_event,247,Sam Funches blocks DeLan Grant's three point jumpshot,2,98.0,block
+6650205,2nd Half,255,01:10,New Mexico St.,Gonzaga,Gonzaga,Luca Foster,"Luca Foster, block",68-107,player_event,255,Luca Foster blocks DeLan Grant's two point layup,2,70.0,block

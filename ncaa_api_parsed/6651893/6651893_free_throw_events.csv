@@ -1,0 +1,16 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6651893,1st Half,196,04:11,FGCU,UCF,UCF,Mister Dean,"Mister Dean, freethrow 1of1 missed",27-32,player_event,212,Mister Dean misses regular free throw 1 of 1,1,251.0,free_throw,1,1,missed,False,False,False
+6651893,2nd Half,15,18:24,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, freethrow 1of2 missed",41-39,player_event,16,Justin Houser misses regular free throw 1 of 2,2,1104.0,free_throw,1,2,missed,False,False,False
+6651893,2nd Half,42,16:59,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 1of2 missed",44-44,player_event,39,Dior Johnson misses regular free throw 1 of 2,2,1019.0,free_throw,1,2,missed,False,False,False
+6651893,2nd Half,124,10:11,FGCU,UCF,UCF,John Bol,"John Bol, freethrow 2of2 missed",59-64,player_event,121,John Bol misses regular free throw 2 of 2,2,611.0,free_throw,2,2,missed,False,False,False
+6651893,2nd Half,130,09:45,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, freethrow 1of1 missed",62-64,player_event,126,Lewis Walker misses regular free throw 1 of 1,2,585.0,free_throw,1,1,missed,False,False,False
+6651893,2nd Half,136,09:37,FGCU,UCF,UCF,John Bol,"John Bol, freethrow 1of2 missed",62-64,player_event,132,John Bol misses regular free throw 1 of 2,2,577.0,free_throw,1,2,missed,False,False,False
+6651893,2nd Half,160,08:13,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 1of2 missed",64-68,player_event,154,Arturo Dean misses regular free throw 1 of 2,2,493.0,free_throw,1,2,missed,False,False,False
+6651893,2nd Half,192,06:04,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, freethrow 2of2 missed",71-71,player_event,185,Turk Brown misses regular free throw 2 of 2,2,364.0,free_throw,2,2,missed,False,False,False
+6651893,2nd Half,203,04:51,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 1of2 missed",73-73,player_event,196,Arturo Dean misses regular free throw 1 of 2,2,291.0,free_throw,1,2,missed,False,False,False
+6651893,2nd Half,242,01:06,FGCU,UCF,UCF,John Bol,"John Bol, freethrow 1of2 missed",80-81,player_event,236,John Bol misses regular free throw 1 of 2,2,66.0,free_throw,1,2,missed,False,False,False
+6651893,2nd Half,244,01:06,FGCU,UCF,UCF,John Bol,"John Bol, freethrow 2of2 missed",80-81,player_event,238,John Bol misses regular free throw 2 of 2,2,66.0,free_throw,2,2,missed,False,False,False
+6651893,2nd Half,261,00:38,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, freethrow 2of2 missed",80-82,player_event,254,Arturo Dean misses regular free throw 2 of 2,2,38.0,free_throw,2,2,missed,False,False,False
+6651893,1 OT,22,02:15,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 1of2 missed",87-89,player_event,23,Dior Johnson misses regular free throw 1 of 2,3,135.0,free_throw,1,2,missed,False,False,False
+6651893,1 OT,45,00:01,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 2of2 missed",95-96,player_event,44,Dior Johnson misses regular free throw 2 of 2,3,1.0,free_throw,2,2,missed,False,False,False
+6651893,1 OT,47,00:01,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, freethrow 1of2 missed",95-96,player_event,46,Dior Johnson misses regular free throw 1 of 2,3,1.0,free_throw,1,2,missed,False,False,False

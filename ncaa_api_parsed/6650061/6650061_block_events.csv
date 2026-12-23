@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650061,1st Half,165,01:06,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, block",35-20,player_event,182,Thomas Batties II blocks Noah Pit's three point jumpshot,1,66.0,block
+6650061,2nd Half,16,18:26,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, block",41-20,player_event,16,Thomas Batties II blocks Noah Pit's two point jumpshot,2,1106.0,block
+6650061,2nd Half,21,17:47,Harvard,UChicago,Harvard,Thomas Batties II,"Thomas Batties II, block",43-20,player_event,22,Thomas Batties II blocks Daniel Cochran's two point layup,2,1067.0,block
+6650061,2nd Half,192,00:20,Harvard,UChicago,UChicago,Stanyslas Dhondt,"Stanyslas Dhondt, block",63-44,player_event,207,Stanyslas Dhondt blocks Brandon Burrell's two point jumpshot,2,20.0,block

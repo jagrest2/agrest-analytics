@@ -1,0 +1,97 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6621246,1st Half,18,18:17:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound offensive",5-4,player_event,1,1097.0,rebound,offensive,player,False
+6621246,1st Half,23,17:48:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",5-6,player_event,1,1068.0,rebound,defensive,player,False
+6621246,1st Half,25,17:36:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, rebound offensive",5-6,player_event,1,1056.0,rebound,offensive,player,False
+6621246,1st Half,27,17:19:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, rebound defensive",5-6,player_event,1,1039.0,rebound,defensive,player,False
+6621246,1st Half,31,16:43:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, rebound defensive",5-8,player_event,1,1003.0,rebound,defensive,player,False
+6621246,1st Half,33,16:36:00,Oakland,Michigan,Michigan,Team,"Team, rebound offensivedeadball",5-8,player_event,1,996.0,rebound,offensive,team,True
+6621246,1st Half,39,16:23:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, rebound defensive",5-8,player_event,1,983.0,rebound,defensive,player,False
+6621246,1st Half,52,15:31:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound defensive",5-8,player_event,1,931.0,rebound,defensive,player,False
+6621246,1st Half,62,14:35:00,Oakland,Michigan,Oakland,William Kassi,"William Kassi, rebound offensive",5-10,player_event,1,875.0,rebound,offensive,player,False
+6621246,1st Half,76,13:31:00,Oakland,Michigan,Michigan,Ricky Liburd,"Ricky Liburd, rebound defensive",12-13,player_event,1,811.0,rebound,defensive,player,False
+6621246,1st Half,78,13:10:00,Oakland,Michigan,Oakland,Hamoudy Mashhour,"Hamoudy Mashhour, rebound defensive",12-13,player_event,1,790.0,rebound,defensive,player,False
+6621246,1st Half,93,11:53:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, rebound defensive",16-13,player_event,1,713.0,rebound,defensive,player,False
+6621246,1st Half,97,11:35:00,Oakland,Michigan,Michigan,Team,"Team, rebound offensive team;",18-13,player_event,1,695.0,rebound,offensive,team,False
+6621246,1st Half,107,11:23:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",18-13,player_event,1,683.0,rebound,defensive,player,False
+6621246,1st Half,109,10:59:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound defensive",18-13,player_event,1,659.0,rebound,defensive,player,False
+6621246,1st Half,125,09:39:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., rebound offensive",18-17,player_event,1,579.0,rebound,offensive,player,False
+6621246,1st Half,128,09:33:00,Oakland,Michigan,Oakland,Team,"Team, rebound offensive team;",18-17,player_event,1,573.0,rebound,offensive,team,False
+6621246,1st Half,130,09:33:00,Oakland,Michigan,Oakland,William Kassi,"William Kassi, rebound defensive",18-17,player_event,1,573.0,rebound,defensive,player,False
+6621246,1st Half,132,09:19:00,Oakland,Michigan,Michigan,Kenny Noland,"Kenny Noland, rebound defensive",18-17,player_event,1,559.0,rebound,defensive,player,False
+6621246,1st Half,136,08:50:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, rebound defensive",18-19,player_event,1,530.0,rebound,defensive,player,False
+6621246,1st Half,143,08:39:00,Oakland,Michigan,Michigan,Team,"Team, rebound offensivedeadball",18-19,player_event,1,519.0,rebound,offensive,team,True
+6621246,1st Half,147,08:18:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound offensive",18-19,player_event,1,498.0,rebound,offensive,player,False
+6621246,1st Half,159,07:52:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound defensive",19-21,player_event,1,472.0,rebound,defensive,player,False
+6621246,1st Half,160,07:52:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, rebound offensive",19-21,player_event,1,472.0,rebound,offensive,player,False
+6621246,1st Half,164,07:05:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, rebound defensive",19-24,player_event,1,425.0,rebound,defensive,player,False
+6621246,1st Half,166,06:48:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound offensive",19-24,player_event,1,408.0,rebound,offensive,player,False
+6621246,1st Half,176,06:35:00,Oakland,Michigan,Michigan,Team,"Team, rebound defensive team;",19-27,player_event,1,395.0,rebound,defensive,team,False
+6621246,1st Half,186,05:44:00,Oakland,Michigan,Michigan,Team,"Team, rebound offensivedeadball",22-29,player_event,1,344.0,rebound,offensive,team,True
+6621246,1st Half,199,04:54:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, rebound offensive",25-32,player_event,1,294.0,rebound,offensive,player,False
+6621246,1st Half,203,04:13:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",27-34,player_event,1,253.0,rebound,defensive,player,False
+6621246,1st Half,211,03:25:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, rebound offensive",29-36,player_event,1,205.0,rebound,offensive,player,False
+6621246,1st Half,217,02:36:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, rebound defensive",34-39,player_event,1,156.0,rebound,defensive,player,False
+6621246,1st Half,220,02:32:00,Oakland,Michigan,Michigan,Team,"Team, rebound offensivedeadball",34-39,player_event,1,152.0,rebound,offensive,team,True
+6621246,1st Half,237,01:16:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound defensive",36-42,player_event,1,76.0,rebound,defensive,player,False
+6621246,1st Half,240,01:03:00,Oakland,Michigan,Michigan,Team,"Team, rebound offensivedeadball",36-42,player_event,1,63.0,rebound,offensive,team,True
+6621246,1st Half,248,01:02:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, rebound defensive",36-43,player_event,1,62.0,rebound,defensive,player,False
+6621246,1st Half,251,00:38:10,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound offensive",36-43,player_event,1,38.1,rebound,offensive,player,False
+6621246,1st Half,255,00:06:80,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound defensive",36-45,player_event,1,6.8,rebound,defensive,player,False
+6621246,2nd Half,7,19:44:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound defensive",36-47,player_event,2,1184.0,rebound,defensive,player,False
+6621246,2nd Half,9,19:28:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, rebound defensive",36-47,player_event,2,1168.0,rebound,defensive,player,False
+6621246,2nd Half,11,19:14:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, rebound defensive",36-47,player_event,2,1154.0,rebound,defensive,player,False
+6621246,2nd Half,21,18:54:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound defensive",38-47,player_event,2,1134.0,rebound,defensive,player,False
+6621246,2nd Half,25,18:33:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, rebound offensive",38-47,player_event,2,1113.0,rebound,offensive,player,False
+6621246,2nd Half,35,18:11:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound offensive",40-49,player_event,2,1091.0,rebound,offensive,player,False
+6621246,2nd Half,38,18:09:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, rebound offensive",41-49,player_event,2,1089.0,rebound,offensive,player,False
+6621246,2nd Half,45,17:39:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., rebound offensive",41-49,player_event,2,1059.0,rebound,offensive,player,False
+6621246,2nd Half,52,17:35:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, rebound defensive",41-49,player_event,2,1055.0,rebound,defensive,player,False
+6621246,2nd Half,56,17:17:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, rebound defensive",41-49,player_event,2,1037.0,rebound,defensive,player,False
+6621246,2nd Half,60,16:45:00,Oakland,Michigan,Michigan,Team,"Team, rebound defensive team;",41-49,player_event,2,1005.0,rebound,defensive,team,False
+6621246,2nd Half,73,15:54:00,Oakland,Michigan,Oakland,Hamoudy Mashhour,"Hamoudy Mashhour, rebound offensive",41-49,player_event,2,954.0,rebound,offensive,player,False
+6621246,2nd Half,79,15:14:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, rebound defensive",43-49,player_event,2,914.0,rebound,defensive,player,False
+6621246,2nd Half,81,14:53:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound offensive",43-49,player_event,2,893.0,rebound,offensive,player,False
+6621246,2nd Half,88,14:42:00,Oakland,Michigan,Michigan,Quinn Costello,"Quinn Costello, rebound defensive",43-49,player_event,2,882.0,rebound,defensive,player,False
+6621246,2nd Half,97,14:00:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, rebound defensive",43-52,player_event,2,840.0,rebound,defensive,player,False
+6621246,2nd Half,103,13:30:00,Oakland,Michigan,Oakland,Hamoudy Mashhour,"Hamoudy Mashhour, rebound defensive",43-52,player_event,2,810.0,rebound,defensive,player,False
+6621246,2nd Half,118,12:55:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, rebound offensive",43-54,player_event,2,775.0,rebound,offensive,player,False
+6621246,2nd Half,122,12:43:00,Oakland,Michigan,Michigan,Team,"Team, rebound defensivedeadball",43-54,player_event,2,763.0,rebound,defensive,team,True
+6621246,2nd Half,124,12:37:00,Oakland,Michigan,Michigan,Quinn Costello,"Quinn Costello, rebound offensive",43-54,player_event,2,757.0,rebound,offensive,player,False
+6621246,2nd Half,145,11:47:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, rebound offensive",47-59,player_event,2,707.0,rebound,offensive,player,False
+6621246,2nd Half,149,11:22:00,Oakland,Michigan,Oakland,Team,"Team, rebound offensive team;",47-62,player_event,2,682.0,rebound,offensive,team,False
+6621246,2nd Half,152,11:03:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound offensive",47-62,player_event,2,663.0,rebound,offensive,player,False
+6621246,2nd Half,154,11:00:00,Oakland,Michigan,Oakland,Nathan Ahner,"Nathan Ahner, rebound offensive",47-62,player_event,2,660.0,rebound,offensive,player,False
+6621246,2nd Half,157,10:48:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound offensive",47-62,player_event,2,648.0,rebound,offensive,player,False
+6621246,2nd Half,162,10:48:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, rebound offensive",47-62,player_event,2,648.0,rebound,offensive,player,False
+6621246,2nd Half,164,10:47:00,Oakland,Michigan,Michigan,Quinn Costello,"Quinn Costello, rebound defensive",47-62,player_event,2,647.0,rebound,defensive,player,False
+6621246,2nd Half,166,10:33:00,Oakland,Michigan,Oakland,RJ Taylor,"RJ Taylor, rebound defensive",47-62,player_event,2,633.0,rebound,defensive,player,False
+6621246,2nd Half,168,10:08:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, rebound offensive",47-62,player_event,2,608.0,rebound,offensive,player,False
+6621246,2nd Half,178,10:02:00,Oakland,Michigan,Oakland,Team,"Team, rebound offensivedeadball",47-62,player_event,2,602.0,rebound,offensive,team,True
+6621246,2nd Half,185,09:46:00,Oakland,Michigan,Oakland,Team,"Team, rebound defensive team;",48-62,player_event,2,586.0,rebound,defensive,team,False
+6621246,2nd Half,192,09:28:00,Oakland,Michigan,Oakland,Team,"Team, rebound defensive team;",48-62,player_event,2,568.0,rebound,defensive,team,False
+6621246,2nd Half,198,09:06:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",50-62,player_event,2,546.0,rebound,defensive,player,False
+6621246,2nd Half,212,08:19:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, rebound offensive",55-62,player_event,2,499.0,rebound,offensive,player,False
+6621246,2nd Half,233,07:22:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, rebound defensive",55-67,player_event,2,442.0,rebound,defensive,player,False
+6621246,2nd Half,235,07:06:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, rebound defensive",55-67,player_event,2,426.0,rebound,defensive,player,False
+6621246,2nd Half,247,06:20:00,Oakland,Michigan,Michigan,Team,"Team, rebound defensivedeadball",55-69,player_event,2,380.0,rebound,defensive,team,True
+6621246,2nd Half,258,05:51:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, rebound offensive",56-71,player_event,2,351.0,rebound,offensive,player,False
+6621246,2nd Half,266,05:35:00,Oakland,Michigan,Michigan,Team,"Team, rebound offensivedeadball",58-71,player_event,2,335.0,rebound,offensive,team,True
+6621246,2nd Half,283,04:39:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, rebound offensive",60-74,player_event,2,279.0,rebound,offensive,player,False
+6621246,2nd Half,284,04:37:00,Oakland,Michigan,Oakland,Camden Thompson,"Camden Thompson, rebound defensive",60-75,player_event,2,277.0,rebound,defensive,player,False
+6621246,2nd Half,287,04:15:00,Oakland,Michigan,Oakland,Team,"Team, rebound offensive team;",60-75,player_event,2,255.0,rebound,offensive,team,False
+6621246,2nd Half,292,04:07:00,Oakland,Michigan,Oakland,Team,"Team, rebound offensivedeadball",60-75,player_event,2,247.0,rebound,offensive,team,True
+6621246,2nd Half,295,04:07:00,Oakland,Michigan,Oakland,Camden Thompson,"Camden Thompson, rebound offensive",60-75,player_event,2,247.0,rebound,offensive,player,False
+6621246,2nd Half,300,03:55:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, rebound defensive",61-75,player_event,2,235.0,rebound,defensive,player,False
+6621246,2nd Half,302,03:32:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, rebound defensive",61-75,player_event,2,212.0,rebound,defensive,player,False
+6621246,2nd Half,304,03:19:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, rebound offensive",61-75,player_event,2,199.0,rebound,offensive,player,False
+6621246,2nd Half,306,03:15:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, rebound offensive",61-75,player_event,2,195.0,rebound,offensive,player,False
+6621246,2nd Half,308,03:03:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",61-75,player_event,2,183.0,rebound,defensive,player,False
+6621246,2nd Half,310,02:50:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., rebound defensive",61-75,player_event,2,170.0,rebound,defensive,player,False
+6621246,2nd Half,312,02:36:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, rebound offensive",61-75,player_event,2,156.0,rebound,offensive,player,False
+6621246,2nd Half,314,02:30:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, rebound offensive",61-75,player_event,2,150.0,rebound,offensive,player,False
+6621246,2nd Half,325,01:45:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, rebound defensive",64-79,player_event,2,105.0,rebound,defensive,player,False
+6621246,2nd Half,328,01:45:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound offensive",64-79,player_event,2,105.0,rebound,offensive,player,False
+6621246,2nd Half,329,01:45:00,Oakland,Michigan,Michigan,Team,"Team, rebound defensive team;",64-79,player_event,2,105.0,rebound,defensive,team,False
+6621246,2nd Half,334,00:38:10,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, rebound defensive",66-81,player_event,2,38.1,rebound,defensive,player,False
+6621246,2nd Half,350,00:22:10,Oakland,Michigan,Oakland,Ivan Stojanovski,"Ivan Stojanovski, rebound defensive",66-81,player_event,2,22.1,rebound,defensive,player,False
+6621246,2nd Half,358,00:00:20,Oakland,Michigan,Michigan,Quinn Costello,"Quinn Costello, rebound defensive",68-84,player_event,2,0.2,rebound,defensive,player,False

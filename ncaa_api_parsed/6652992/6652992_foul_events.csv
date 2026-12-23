@@ -1,0 +1,89 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652992,1st Half,22,17:33,Southern U.,Drake,Southern U.,Aaron Hall,"Aaron Hall, foul shooting",0-3,player_event,27,Aaron Hall shooting foul (Justin Burns draws the foul),1,1053.0,foul_committed,shooting
+6652992,1st Half,23,17:33,Southern U.,Drake,Drake,Justin Burns,"Justin Burns, foulon",0-3,player_event,27,Aaron Hall shooting foul (Justin Burns draws the foul),1,1053.0,foul_drawn,
+6652992,1st Half,26,16:34,Southern U.,Drake,Southern U.,Cam Amboree,"Cam Amboree, foul shooting",2-7,player_event,30,Cam Amboree shooting foul (Dre Kindell draws the foul),1,994.0,foul_committed,shooting
+6652992,1st Half,27,16:34,Southern U.,Drake,Drake,Dre Kindell,"Dre Kindell, foulon",2-7,player_event,30,Cam Amboree shooting foul (Dre Kindell draws the foul),1,994.0,foul_drawn,
+6652992,1st Half,30,16:27,Southern U.,Drake,Drake,Dre Kindell,"Dre Kindell, foul shooting",2-8,player_event,33,Dre Kindell shooting foul (Cam Amboree draws the foul),1,987.0,foul_committed,shooting
+6652992,1st Half,31,16:27,Southern U.,Drake,Southern U.,Cam Amboree,"Cam Amboree, foulon",2-8,player_event,33,Dre Kindell shooting foul (Cam Amboree draws the foul),1,987.0,foul_drawn,
+6652992,1st Half,62,14:08,Southern U.,Drake,Drake,Eli Shetlar,"Eli Shetlar, foul personal",7-16,player_event,66,Eli Shetlar personal foul (RChaun King draws the foul),1,848.0,foul_committed,personal
+6652992,1st Half,63,14:08,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foulon",7-16,player_event,66,Eli Shetlar personal foul (RChaun King draws the foul),1,848.0,foul_drawn,
+6652992,1st Half,70,13:41,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foul personal",7-16,player_event,74,Jon Carroll personal foul (Malik Ferguson draws the foul),1,821.0,foul_committed,personal
+6652992,1st Half,71,13:41,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",7-16,player_event,74,Jon Carroll personal foul (Malik Ferguson draws the foul),1,821.0,foul_drawn,
+6652992,1st Half,78,13:24,Southern U.,Drake,Drake,Eli Shetlar,"Eli Shetlar, foul shooting",7-16,player_event,82,Eli Shetlar shooting foul (Malik Ferguson draws the foul),1,804.0,foul_committed,shooting
+6652992,1st Half,79,13:24,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",7-16,player_event,82,Eli Shetlar shooting foul (Malik Ferguson draws the foul),1,804.0,foul_drawn,
+6652992,1st Half,92,12:57,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foul personal",11-16,player_event,95,RChaun King personal foul (Jon Carroll draws the foul),1,777.0,foul_committed,personal
+6652992,1st Half,93,12:57,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",11-16,player_event,95,RChaun King personal foul (Jon Carroll draws the foul),1,777.0,foul_drawn,
+6652992,1st Half,96,12:35,Southern U.,Drake,Drake,Andrew Alia,"Andrew Alia, foul personal",11-16,player_event,98,Andrew Alia personal foul (Joseph Hunter draws the foul),1,755.0,foul_committed,personal
+6652992,1st Half,97,12:35,Southern U.,Drake,Southern U.,Joseph Hunter,"Joseph Hunter, foulon",11-16,player_event,98,Andrew Alia personal foul (Joseph Hunter draws the foul),1,755.0,foul_drawn,
+6652992,1st Half,105,11:20,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foul shooting",15-16,player_event,108,Malik Ferguson shooting foul (Dre Kindell draws the foul),1,680.0,foul_committed,shooting
+6652992,1st Half,106,11:20,Southern U.,Drake,Drake,Dre Kindell,"Dre Kindell, foulon",15-16,player_event,108,Malik Ferguson shooting foul (Dre Kindell draws the foul),1,680.0,foul_drawn,
+6652992,1st Half,116,10:27,Southern U.,Drake,Drake,Andrew Alia,"Andrew Alia, foul personal",15-16,player_event,119,Andrew Alia personal foul (RChaun King draws the foul),1,627.0,foul_committed,personal
+6652992,1st Half,117,10:27,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foulon",15-16,player_event,119,Andrew Alia personal foul (RChaun King draws the foul),1,627.0,foul_drawn,
+6652992,1st Half,136,09:28,Southern U.,Drake,Drake,LJ Rush,"LJ Rush, foul personal",20-16,player_event,139,LJ Rush personal foul (Duran Parish draws the foul),1,568.0,foul_committed,personal
+6652992,1st Half,137,09:28,Southern U.,Drake,Southern U.,Duran Parish,"Duran Parish, foulon",20-16,player_event,139,LJ Rush personal foul (Duran Parish draws the foul),1,568.0,foul_drawn,
+6652992,1st Half,140,09:20,Southern U.,Drake,Southern U.,Joseph Hunter,"Joseph Hunter, foul personal",20-16,player_event,142,Joseph Hunter personal foul (Justin Burns draws the foul),1,560.0,foul_committed,personal
+6652992,1st Half,141,09:20,Southern U.,Drake,Drake,Justin Burns,"Justin Burns, foulon",20-16,player_event,142,Joseph Hunter personal foul (Justin Burns draws the foul),1,560.0,foul_drawn,
+6652992,1st Half,153,08:23,Southern U.,Drake,Drake,Griffen Goodbary,"Griffen Goodbary, foul personal",20-18,player_event,155,Griffen Goodbary personal foul (Aaron Hall draws the foul),1,503.0,foul_committed,personal
+6652992,1st Half,154,08:23,Southern U.,Drake,Southern U.,Aaron Hall,"Aaron Hall, foulon",20-18,player_event,155,Griffen Goodbary personal foul (Aaron Hall draws the foul),1,503.0,foul_drawn,
+6652992,1st Half,155,08:07,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foul shooting",22-18,player_event,156,Malik Ferguson shooting foul (Eli Shetlar draws the foul),1,487.0,foul_committed,shooting
+6652992,1st Half,156,08:07,Southern U.,Drake,Drake,Eli Shetlar,"Eli Shetlar, foulon",22-18,player_event,156,Malik Ferguson shooting foul (Eli Shetlar draws the foul),1,487.0,foul_drawn,
+6652992,1st Half,197,04:09,Southern U.,Drake,Drake,Griffen Goodbary,"Griffen Goodbary, foul personal",27-26,player_event,199,Griffen Goodbary personal foul (RChaun King draws the foul),1,249.0,foul_committed,personal
+6652992,1st Half,198,04:09,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foulon",27-26,player_event,199,Griffen Goodbary personal foul (RChaun King draws the foul),1,249.0,foul_drawn,
+6652992,1st Half,228,02:20,Southern U.,Drake,Southern U.,Ibrahim Olajuwon,"Ibrahim Olajuwon, foul shooting",27-30,player_event,231,Ibrahim Olajuwon shooting foul (Jon Carroll draws the foul),1,140.0,foul_committed,shooting
+6652992,1st Half,229,02:20,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",27-30,player_event,231,Ibrahim Olajuwon shooting foul (Jon Carroll draws the foul),1,140.0,foul_drawn,
+6652992,2nd Half,16,18:47,Southern U.,Drake,Southern U.,Daniel Dormu,"Daniel Dormu, foul shooting",27-35,player_event,17,Daniel Dormu shooting foul (Dre Kindell draws the foul),2,1127.0,foul_committed,shooting
+6652992,2nd Half,17,18:47,Southern U.,Drake,Drake,Dre Kindell,"Dre Kindell, foulon",27-35,player_event,17,Daniel Dormu shooting foul (Dre Kindell draws the foul),2,1127.0,foul_drawn,
+6652992,2nd Half,28,17:11,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foul shooting",29-39,player_event,29,Jon Carroll shooting foul (Daniel Dormu draws the foul),2,1031.0,foul_committed,shooting
+6652992,2nd Half,29,17:11,Southern U.,Drake,Southern U.,Daniel Dormu,"Daniel Dormu, foulon",29-39,player_event,29,Jon Carroll shooting foul (Daniel Dormu draws the foul),2,1031.0,foul_drawn,
+6652992,2nd Half,34,16:47,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foul personal",31-39,player_event,35,Malik Ferguson personal foul (Jon Carroll draws the foul),2,1007.0,foul_committed,personal
+6652992,2nd Half,35,16:47,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",31-39,player_event,35,Malik Ferguson personal foul (Jon Carroll draws the foul),2,1007.0,foul_drawn,
+6652992,2nd Half,46,15:32,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foul personal",34-44,player_event,46,Jon Carroll personal foul (Malik Ferguson draws the foul),2,932.0,foul_committed,personal
+6652992,2nd Half,47,15:32,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",34-44,player_event,46,Jon Carroll personal foul (Malik Ferguson draws the foul),2,932.0,foul_drawn,
+6652992,2nd Half,59,15:30,Southern U.,Drake,Drake,Eli Shetlar,"Eli Shetlar, foul shooting",36-44,player_event,58,Eli Shetlar shooting foul (Malik Ferguson draws the foul),2,930.0,foul_committed,shooting
+6652992,2nd Half,60,15:30,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",36-44,player_event,58,Eli Shetlar shooting foul (Malik Ferguson draws the foul),2,930.0,foul_drawn,
+6652992,2nd Half,65,15:15,Southern U.,Drake,Drake,Griffen Goodbary,"Griffen Goodbary, foul personal",36-44,player_event,64,Griffen Goodbary personal foul (Duran Parish draws the foul),2,915.0,foul_committed,personal
+6652992,2nd Half,66,15:15,Southern U.,Drake,Southern U.,Duran Parish,"Duran Parish, foulon",36-44,player_event,64,Griffen Goodbary personal foul (Duran Parish draws the foul),2,915.0,foul_drawn,
+6652992,2nd Half,67,14:59,Southern U.,Drake,Drake,Griffen Goodbary,"Griffen Goodbary, foul personal",36-44,player_event,65,Griffen Goodbary personal foul (Daniel Dormu draws the foul),2,899.0,foul_committed,personal
+6652992,2nd Half,68,14:59,Southern U.,Drake,Southern U.,Daniel Dormu,"Daniel Dormu, foulon",36-44,player_event,65,Griffen Goodbary personal foul (Daniel Dormu draws the foul),2,899.0,foul_drawn,
+6652992,2nd Half,73,14:48,Southern U.,Drake,Drake,Justin Burns,"Justin Burns, foul personal",36-44,player_event,70,Justin Burns personal foul (RChaun King draws the foul),2,888.0,foul_committed,personal
+6652992,2nd Half,74,14:48,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foulon",36-44,player_event,70,Justin Burns personal foul (RChaun King draws the foul),2,888.0,foul_drawn,
+6652992,2nd Half,75,14:32,Southern U.,Drake,Drake,Eli Shetlar,"Eli Shetlar, foul shooting",36-44,player_event,71,Eli Shetlar shooting foul (Malik Ferguson draws the foul),2,872.0,foul_committed,shooting
+6652992,2nd Half,76,14:32,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",36-44,player_event,71,Eli Shetlar shooting foul (Malik Ferguson draws the foul),2,872.0,foul_drawn,
+6652992,2nd Half,84,13:52,Southern U.,Drake,Southern U.,Daniel Dormu,"Daniel Dormu, foul shooting",38-46,player_event,80,Daniel Dormu shooting foul (Dre Kindell draws the foul),2,832.0,foul_committed,shooting
+6652992,2nd Half,85,13:52,Southern U.,Drake,Drake,Dre Kindell,"Dre Kindell, foulon",38-46,player_event,80,Daniel Dormu shooting foul (Dre Kindell draws the foul),2,832.0,foul_drawn,
+6652992,2nd Half,91,12:59,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foul personal",40-50,player_event,87,RChaun King personal foul (Jon Carroll draws the foul),2,779.0,foul_committed,personal
+6652992,2nd Half,92,12:59,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",40-50,player_event,87,RChaun King personal foul (Jon Carroll draws the foul),2,779.0,foul_drawn,
+6652992,2nd Half,119,10:48,Southern U.,Drake,Drake,Andrew Alia,"Andrew Alia, foul shooting",47-54,player_event,117,Andrew Alia shooting foul (Joseph Hunter draws the foul),2,648.0,foul_committed,shooting
+6652992,2nd Half,120,10:48,Southern U.,Drake,Southern U.,Joseph Hunter,"Joseph Hunter, foulon",47-54,player_event,117,Andrew Alia shooting foul (Joseph Hunter draws the foul),2,648.0,foul_drawn,
+6652992,2nd Half,125,10:31,Southern U.,Drake,Southern U.,Noah Boyde,"Noah Boyde, foul personal",47-54,player_event,122,Noah Boyde personal foul (Jon Carroll draws the foul),2,631.0,foul_committed,personal
+6652992,2nd Half,126,10:31,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",47-54,player_event,122,Noah Boyde personal foul (Jon Carroll draws the foul),2,631.0,foul_drawn,
+6652992,2nd Half,132,09:55,Southern U.,Drake,Southern U.,Duran Parish,"Duran Parish, foul personal",49-54,player_event,129,Duran Parish personal foul (Owen Larson draws the foul),2,595.0,foul_committed,personal
+6652992,2nd Half,133,09:55,Southern U.,Drake,Drake,Owen Larson,"Owen Larson, foulon",49-54,player_event,129,Duran Parish personal foul (Owen Larson draws the foul),2,595.0,foul_drawn,
+6652992,2nd Half,136,09:49,Southern U.,Drake,Southern U.,Lionel Larvadain,"Lionel Larvadain, foul personal",49-54,player_event,132,Lionel Larvadain personal foul (Jon Carroll draws the foul),2,589.0,foul_committed,personal
+6652992,2nd Half,137,09:49,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",49-54,player_event,132,Lionel Larvadain personal foul (Jon Carroll draws the foul),2,589.0,foul_drawn,
+6652992,2nd Half,142,09:25,Southern U.,Drake,Southern U.,Noah Boyde,"Noah Boyde, foul shooting",49-56,player_event,139,Noah Boyde shooting foul (Jon Carroll draws the foul),2,565.0,foul_committed,shooting
+6652992,2nd Half,143,09:25,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",49-56,player_event,139,Noah Boyde shooting foul (Jon Carroll draws the foul),2,565.0,foul_drawn,
+6652992,2nd Half,150,09:13,Southern U.,Drake,Southern U.,Lionel Larvadain,"Lionel Larvadain, foul personal",49-57,player_event,146,Lionel Larvadain personal foul (Dre Kindell draws the foul),2,553.0,foul_committed,personal
+6652992,2nd Half,151,09:13,Southern U.,Drake,Drake,Dre Kindell,"Dre Kindell, foulon",49-57,player_event,146,Lionel Larvadain personal foul (Dre Kindell draws the foul),2,553.0,foul_drawn,
+6652992,2nd Half,154,09:00,Southern U.,Drake,Drake,Griffen Goodbary,"Griffen Goodbary, foul personal",49-59,player_event,149,Griffen Goodbary personal foul (RChaun King draws the foul),2,540.0,foul_committed,personal
+6652992,2nd Half,155,09:00,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foulon",49-59,player_event,149,Griffen Goodbary personal foul (RChaun King draws the foul),2,540.0,foul_drawn,
+6652992,2nd Half,160,08:35,Southern U.,Drake,Southern U.,Aaron Hall,"Aaron Hall, foul shooting",49-59,player_event,154,Aaron Hall shooting foul (Justin Burns draws the foul),2,515.0,foul_committed,shooting
+6652992,2nd Half,161,08:35,Southern U.,Drake,Drake,Justin Burns,"Justin Burns, foulon",49-59,player_event,154,Aaron Hall shooting foul (Justin Burns draws the foul),2,515.0,foul_drawn,
+6652992,2nd Half,193,05:01,Southern U.,Drake,Southern U.,Duran Parish,"Duran Parish, foul personal",55-66,player_event,188,Duran Parish personal foul (Owen Larson draws the foul),2,301.0,foul_committed,personal
+6652992,2nd Half,194,05:01,Southern U.,Drake,Drake,Owen Larson,"Owen Larson, foulon",55-66,player_event,188,Duran Parish personal foul (Owen Larson draws the foul),2,301.0,foul_drawn,
+6652992,2nd Half,199,04:37,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foul personal",55-67,player_event,194,RChaun King personal foul (Jon Carroll draws the foul),2,277.0,foul_committed,personal
+6652992,2nd Half,200,04:37,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",55-67,player_event,194,RChaun King personal foul (Jon Carroll draws the foul),2,277.0,foul_drawn,
+6652992,2nd Half,213,03:03,Southern U.,Drake,Drake,Owen Larson,"Owen Larson, foul personal",57-71,player_event,210,Owen Larson personal foul (Malik Ferguson draws the foul),2,183.0,foul_committed,personal
+6652992,2nd Half,214,03:03,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",57-71,player_event,210,Owen Larson personal foul (Malik Ferguson draws the foul),2,183.0,foul_drawn,
+6652992,2nd Half,215,02:45,Southern U.,Drake,Southern U.,Duran Parish,"Duran Parish, foul shooting",59-71,player_event,211,Duran Parish shooting foul (Justin Burns draws the foul),2,165.0,foul_committed,shooting
+6652992,2nd Half,216,02:45,Southern U.,Drake,Drake,Justin Burns,"Justin Burns, foulon",59-71,player_event,211,Duran Parish shooting foul (Justin Burns draws the foul),2,165.0,foul_drawn,
+6652992,2nd Half,223,02:37,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foul personal",59-71,player_event,219,Jon Carroll personal foul (RChaun King draws the foul),2,157.0,foul_committed,personal
+6652992,2nd Half,224,02:37,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foulon",59-71,player_event,219,Jon Carroll personal foul (RChaun King draws the foul),2,157.0,foul_drawn,
+6652992,2nd Half,238,01:43,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, foul personal",61-71,player_event,235,RChaun King personal foul (Jon Carroll draws the foul),2,103.0,foul_committed,personal
+6652992,2nd Half,239,01:43,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foulon",61-71,player_event,235,RChaun King personal foul (Jon Carroll draws the foul),2,103.0,foul_drawn,
+6652992,2nd Half,252,00:56,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, foul personal",64-73,player_event,248,Jon Carroll personal foul (Malik Ferguson draws the foul),2,56.0,foul_committed,personal
+6652992,2nd Half,253,00:56,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",64-73,player_event,248,Jon Carroll personal foul (Malik Ferguson draws the foul),2,56.0,foul_drawn,
+6652992,2nd Half,256,00:53,Southern U.,Drake,Southern U.,Daniel Dormu,"Daniel Dormu, foul personal",66-73,player_event,251,Daniel Dormu personal foul (Andrew Alia draws the foul),2,53.0,foul_committed,personal
+6652992,2nd Half,257,00:53,Southern U.,Drake,Drake,Andrew Alia,"Andrew Alia, foulon",66-73,player_event,251,Daniel Dormu personal foul (Andrew Alia draws the foul),2,53.0,foul_drawn,
+6652992,2nd Half,264,00:47,Southern U.,Drake,Drake,Justin Burns,"Justin Burns, foul shooting",66-73,player_event,258,Justin Burns shooting foul (Malik Ferguson draws the foul),2,47.0,foul_committed,shooting
+6652992,2nd Half,265,00:47,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",66-73,player_event,258,Justin Burns shooting foul (Malik Ferguson draws the foul),2,47.0,foul_drawn,

@@ -1,0 +1,53 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650248,1st Half,22,16:31,Wagner,Miami (FL),Wagner,Youssouf Singare,"Youssouf Singare, foul shooting",6-6,player_event,27,Youssouf Singare shooting foul (Shelton Henderson draws the foul),1,991.0,foul_committed,shooting
+6650248,1st Half,23,16:31,Wagner,Miami (FL),Miami (FL),Shelton Henderson,"Shelton Henderson, foulon",6-6,player_event,27,Youssouf Singare shooting foul (Shelton Henderson draws the foul),1,991.0,foul_drawn,
+6650248,1st Half,24,16:16,Wagner,Miami (FL),Miami (FL),Somto Cyril,"Somto Cyril, foul shooting",6-8,player_event,28,Somto Cyril shooting foul (Tajae Jones draws the foul),1,976.0,foul_committed,shooting
+6650248,1st Half,25,16:16,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, foulon",6-8,player_event,28,Somto Cyril shooting foul (Tajae Jones draws the foul),1,976.0,foul_drawn,
+6650248,1st Half,47,14:01,Wagner,Miami (FL),Wagner,William Patterson,"William Patterson, foul shooting",10-13,player_event,53,William Patterson shooting foul (Malik Reneau draws the foul),1,841.0,foul_committed,shooting
+6650248,1st Half,48,14:01,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, foulon",10-13,player_event,53,William Patterson shooting foul (Malik Reneau draws the foul),1,841.0,foul_drawn,
+6650248,1st Half,87,10:01,Wagner,Miami (FL),Miami (FL),Robert Miller III,"Robert Miller III, foul shooting",12-22,player_event,101,Robert Miller III shooting foul (Jaren Curtis draws the foul),1,601.0,foul_committed,shooting
+6650248,1st Half,88,10:01,Wagner,Miami (FL),Wagner,Jaren Curtis,"Jaren Curtis, foulon",12-22,player_event,101,Robert Miller III shooting foul (Jaren Curtis draws the foul),1,601.0,foul_drawn,
+6650248,1st Half,104,09:34,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, foul personal",12-22,player_event,118,AJ Rodriguez personal foul (Shelton Henderson draws the foul),1,574.0,foul_committed,personal
+6650248,1st Half,105,09:34,Wagner,Miami (FL),Miami (FL),Shelton Henderson,"Shelton Henderson, foulon",12-22,player_event,118,AJ Rodriguez personal foul (Shelton Henderson draws the foul),1,574.0,foul_drawn,
+6650248,1st Half,112,08:48,Wagner,Miami (FL),Miami (FL),Shelton Henderson,"Shelton Henderson, foul personal",12-22,player_event,126,Shelton Henderson personal foul (Jaren Curtis draws the foul),1,528.0,foul_committed,personal
+6650248,1st Half,113,08:48,Wagner,Miami (FL),Wagner,Jaren Curtis,"Jaren Curtis, foulon",12-22,player_event,126,Shelton Henderson personal foul (Jaren Curtis draws the foul),1,528.0,foul_drawn,
+6650248,1st Half,145,06:04,Wagner,Miami (FL),Wagner,William Patterson,"William Patterson, foul shooting",14-25,player_event,165,William Patterson shooting foul (Shelton Henderson draws the foul),1,364.0,foul_committed,shooting
+6650248,1st Half,146,06:04,Wagner,Miami (FL),Miami (FL),Shelton Henderson,"Shelton Henderson, foulon",14-25,player_event,165,William Patterson shooting foul (Shelton Henderson draws the foul),1,364.0,foul_drawn,
+6650248,1st Half,170,04:27,Wagner,Miami (FL),Miami (FL),Acaden Lewis,"Acaden Lewis, foul personal",14-30,player_event,193,Acaden Lewis personal foul (Taj Bryant draws the foul),1,267.0,foul_committed,personal
+6650248,1st Half,171,04:27,Wagner,Miami (FL),Wagner,Taj Bryant,"Taj Bryant, foulon",14-30,player_event,193,Acaden Lewis personal foul (Taj Bryant draws the foul),1,267.0,foul_drawn,
+6650248,1st Half,177,03:41,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, foul personal",16-30,player_event,201,Malik Reneau personal foul (Youssouf Singare draws the foul),1,221.0,foul_committed,personal
+6650248,1st Half,178,03:41,Wagner,Miami (FL),Wagner,Youssouf Singare,"Youssouf Singare, foulon",16-30,player_event,201,Malik Reneau personal foul (Youssouf Singare draws the foul),1,221.0,foul_drawn,
+6650248,1st Half,197,01:47,Wagner,Miami (FL),Wagner,Youssouf Singare,"Youssouf Singare, foul shooting",18-30,player_event,225,Youssouf Singare shooting foul (Somto Cyril draws the foul),1,107.0,foul_committed,shooting
+6650248,1st Half,198,01:47,Wagner,Miami (FL),Miami (FL),Somto Cyril,"Somto Cyril, foulon",18-30,player_event,225,Youssouf Singare shooting foul (Somto Cyril draws the foul),1,107.0,foul_drawn,
+6650248,1st Half,208,01:30,Wagner,Miami (FL),Wagner,Fredrick Hassan,"Fredrick Hassan, foul shooting",18-33,player_event,236,Fredrick Hassan shooting foul (Acaden Lewis draws the foul),1,90.0,foul_committed,shooting
+6650248,1st Half,209,01:30,Wagner,Miami (FL),Miami (FL),Acaden Lewis,"Acaden Lewis, foulon",18-33,player_event,236,Fredrick Hassan shooting foul (Acaden Lewis draws the foul),1,90.0,foul_drawn,
+6650248,2nd Half,25,17:34,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, foul personal",21-36,player_event,28,AJ Rodriguez personal foul (Caleb Gaskins draws the foul),2,1054.0,foul_committed,personal
+6650248,2nd Half,26,17:34,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, foulon",21-36,player_event,28,AJ Rodriguez personal foul (Caleb Gaskins draws the foul),2,1054.0,foul_drawn,
+6650248,2nd Half,29,17:16,Wagner,Miami (FL),Miami (FL),Somto Cyril,"Somto Cyril, foul shooting",21-36,player_event,31,Somto Cyril shooting foul (AJ Rodriguez draws the foul),2,1036.0,foul_committed,shooting
+6650248,2nd Half,30,17:16,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, foulon",21-36,player_event,31,Somto Cyril shooting foul (AJ Rodriguez draws the foul),2,1036.0,foul_drawn,
+6650248,2nd Half,33,16:51,Wagner,Miami (FL),Wagner,Youssouf Singare,"Youssouf Singare, foul shooting",22-36,player_event,34,Youssouf Singare shooting foul (Somto Cyril draws the foul),2,1011.0,foul_committed,shooting
+6650248,2nd Half,34,16:51,Wagner,Miami (FL),Miami (FL),Somto Cyril,"Somto Cyril, foulon",22-36,player_event,34,Youssouf Singare shooting foul (Somto Cyril draws the foul),2,1011.0,foul_drawn,
+6650248,2nd Half,37,16:32,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, foul shooting",22-38,player_event,37,Malik Reneau shooting foul (Tajae Jones draws the foul),2,992.0,foul_committed,shooting
+6650248,2nd Half,38,16:32,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, foulon",22-38,player_event,37,Malik Reneau shooting foul (Tajae Jones draws the foul),2,992.0,foul_drawn,
+6650248,2nd Half,76,13:41,Wagner,Miami (FL),Wagner,Ryan Pettis,"Ryan Pettis, foul personal",28-46,player_event,76,Ryan Pettis personal foul (Dante Allen draws the foul),2,821.0,foul_committed,personal
+6650248,2nd Half,77,13:41,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, foulon",28-46,player_event,76,Ryan Pettis personal foul (Dante Allen draws the foul),2,821.0,foul_drawn,
+6650248,2nd Half,81,13:15,Wagner,Miami (FL),Miami (FL),Robert Miller III,"Robert Miller III, foul personal",28-46,player_event,81,Robert Miller III personal foul (Tajae Jones draws the foul),2,795.0,foul_committed,personal
+6650248,2nd Half,82,13:15,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, foulon",28-46,player_event,81,Robert Miller III personal foul (Tajae Jones draws the foul),2,795.0,foul_drawn,
+6650248,2nd Half,95,11:51,Wagner,Miami (FL),Miami (FL),Nick Dorn,"Nick Dorn, foul personal",28-50,player_event,95,Nick Dorn personal foul (Kareem Watson draws the foul),2,711.0,foul_committed,personal
+6650248,2nd Half,96,11:51,Wagner,Miami (FL),Wagner,Kareem Watson,"Kareem Watson, foulon",28-50,player_event,95,Nick Dorn personal foul (Kareem Watson draws the foul),2,711.0,foul_drawn,
+6650248,2nd Half,108,11:10,Wagner,Miami (FL),Wagner,Ryan Pettis,"Ryan Pettis, foul shooting",28-50,player_event,110,Ryan Pettis shooting foul (Dante Allen draws the foul),2,670.0,foul_committed,shooting
+6650248,2nd Half,109,11:10,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, foulon",28-50,player_event,110,Ryan Pettis shooting foul (Dante Allen draws the foul),2,670.0,foul_drawn,
+6650248,2nd Half,111,10:49,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, foul shooting",30-52,player_event,112,Caleb Gaskins shooting foul (Tajae Jones draws the foul),2,649.0,foul_committed,shooting
+6650248,2nd Half,112,10:49,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, foulon",30-52,player_event,112,Caleb Gaskins shooting foul (Tajae Jones draws the foul),2,649.0,foul_drawn,
+6650248,2nd Half,115,10:32,Wagner,Miami (FL),Wagner,Youssouf Singare,"Youssouf Singare, foul shooting",31-54,player_event,115,Youssouf Singare shooting foul (Robert Miller III draws the foul),2,632.0,foul_committed,shooting
+6650248,2nd Half,116,10:32,Wagner,Miami (FL),Miami (FL),Robert Miller III,"Robert Miller III, foulon",31-54,player_event,115,Youssouf Singare shooting foul (Robert Miller III draws the foul),2,632.0,foul_drawn,
+6650248,2nd Half,139,08:05,Wagner,Miami (FL),Wagner,AJ Rodriguez,"AJ Rodriguez, foul shooting",36-61,player_event,140,AJ Rodriguez shooting foul (Somto Cyril draws the foul),2,485.0,foul_committed,shooting
+6650248,2nd Half,140,08:05,Wagner,Miami (FL),Miami (FL),Somto Cyril,"Somto Cyril, foulon",36-61,player_event,140,AJ Rodriguez shooting foul (Somto Cyril draws the foul),2,485.0,foul_drawn,
+6650248,2nd Half,152,07:12,Wagner,Miami (FL),Miami (FL),Malik Reneau,"Malik Reneau, foul shooting",39-65,player_event,152,Malik Reneau shooting foul (Tajae Jones draws the foul),2,432.0,foul_committed,shooting
+6650248,2nd Half,153,07:12,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, foulon",39-65,player_event,152,Malik Reneau shooting foul (Tajae Jones draws the foul),2,432.0,foul_drawn,
+6650248,2nd Half,163,06:41,Wagner,Miami (FL),Wagner,Taj Bryant,"Taj Bryant, foul personal",40-67,player_event,162,Taj Bryant personal foul (Caleb Gaskins draws the foul),2,401.0,foul_committed,personal
+6650248,2nd Half,164,06:41,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, foulon",40-67,player_event,162,Taj Bryant personal foul (Caleb Gaskins draws the foul),2,401.0,foul_drawn,
+6650248,2nd Half,184,04:29,Wagner,Miami (FL),Miami (FL),Caleb Gaskins,"Caleb Gaskins, foul personal",44-75,player_event,184,Caleb Gaskins personal foul (Tajae Jones draws the foul),2,269.0,foul_committed,personal
+6650248,2nd Half,185,04:29,Wagner,Miami (FL),Wagner,Tajae Jones,"Tajae Jones, foulon",44-75,player_event,184,Caleb Gaskins personal foul (Tajae Jones draws the foul),2,269.0,foul_drawn,
+6650248,2nd Half,224,01:09,Wagner,Miami (FL),Wagner,Kareem Watson,"Kareem Watson, foul personal",51-81,player_event,231,Kareem Watson personal foul (Dante Allen draws the foul),2,69.0,foul_committed,personal
+6650248,2nd Half,225,01:09,Wagner,Miami (FL),Miami (FL),Dante Allen,"Dante Allen, foulon",51-81,player_event,231,Kareem Watson personal foul (Dante Allen draws the foul),2,69.0,foul_drawn,

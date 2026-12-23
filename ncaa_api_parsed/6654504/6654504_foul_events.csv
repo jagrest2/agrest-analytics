@@ -1,0 +1,59 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654504,1st Half,6,18:53,Hofstra,Princeton,Princeton,Jacob Huggins,"Jacob Huggins, foul personal",0-3,player_event,7,Jacob Huggins personal foul (Justin Moore draws the foul),1,1133.0,foul_committed,personal
+6654504,1st Half,7,18:53,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, foulon",0-3,player_event,7,Jacob Huggins personal foul (Justin Moore draws the foul),1,1133.0,foul_drawn,
+6654504,1st Half,29,15:08,Hofstra,Princeton,Princeton,Jack Stanton,"Jack Stanton, foul personal",9-9,player_event,35,Jack Stanton personal foul (Spence Wewe draws the foul),1,908.0,foul_committed,personal
+6654504,1st Half,30,15:08,Hofstra,Princeton,Hofstra,Spence Wewe,"Spence Wewe, foulon",9-9,player_event,35,Jack Stanton personal foul (Spence Wewe draws the foul),1,908.0,foul_drawn,
+6654504,1st Half,49,14:10,Hofstra,Princeton,Princeton,Jack Stanton,"Jack Stanton, foul personal",9-9,player_event,57,Jack Stanton personal foul (Trey Boyd III draws the foul),1,850.0,foul_committed,personal
+6654504,1st Half,50,14:10,Hofstra,Princeton,Hofstra,Trey Boyd III,"Trey Boyd III, foulon",9-9,player_event,57,Jack Stanton personal foul (Trey Boyd III draws the foul),1,850.0,foul_drawn,
+6654504,1st Half,53,14:06,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, foul personal",9-9,player_event,60,Landon Clark personal foul (Nick Jefferson draws the foul),1,846.0,foul_committed,personal
+6654504,1st Half,54,14:06,Hofstra,Princeton,Hofstra,Nick Jefferson,"Nick Jefferson, foulon",9-9,player_event,60,Landon Clark personal foul (Nick Jefferson draws the foul),1,846.0,foul_drawn,
+6654504,1st Half,90,10:19,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foul personal",13-14,player_event,100,Imanuel Zorgvol personal foul (Jackson Hicke draws the foul),1,619.0,foul_committed,personal
+6654504,1st Half,91,10:19,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foulon",13-14,player_event,100,Imanuel Zorgvol personal foul (Jackson Hicke draws the foul),1,619.0,foul_drawn,
+6654504,1st Half,98,09:59,Hofstra,Princeton,Hofstra,Joshua DeCady,"Joshua DeCady, foul personal",13-14,player_event,108,Joshua DeCady personal foul (Jackson Hicke draws the foul),1,599.0,foul_committed,personal
+6654504,1st Half,99,09:59,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foulon",13-14,player_event,108,Joshua DeCady personal foul (Jackson Hicke draws the foul),1,599.0,foul_drawn,
+6654504,1st Half,104,09:03,Hofstra,Princeton,Hofstra,Joshua DeCady,"Joshua DeCady, foul personal",13-16,player_event,113,Joshua DeCady personal foul (Jackson Hicke draws the foul),1,543.0,foul_committed,personal
+6654504,1st Half,105,09:03,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foulon",13-16,player_event,113,Joshua DeCady personal foul (Jackson Hicke draws the foul),1,543.0,foul_drawn,
+6654504,1st Half,115,08:32,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, foul personal",13-18,player_event,125,Landon Clark personal foul (Spence Wewe draws the foul),1,512.0,foul_committed,personal
+6654504,1st Half,116,08:32,Hofstra,Princeton,Hofstra,Spence Wewe,"Spence Wewe, foulon",13-18,player_event,125,Landon Clark personal foul (Spence Wewe draws the foul),1,512.0,foul_drawn,
+6654504,1st Half,169,03:12,Hofstra,Princeton,Princeton,Jacob Huggins,"Jacob Huggins, foul personal",21-21,player_event,187,Jacob Huggins personal foul (Riley Dunn draws the foul),1,192.0,foul_committed,personal
+6654504,1st Half,170,03:12,Hofstra,Princeton,Hofstra,Riley Dunn,"Riley Dunn, foulon",21-21,player_event,187,Jacob Huggins personal foul (Riley Dunn draws the foul),1,192.0,foul_drawn,
+6654504,1st Half,188,01:35,Hofstra,Princeton,Hofstra,Riley Dunn,"Riley Dunn, foul shooting",26-21,player_event,208,Riley Dunn shooting foul (Jackson Hicke draws the foul),1,95.0,foul_committed,shooting
+6654504,1st Half,189,01:35,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foulon",26-21,player_event,208,Riley Dunn shooting foul (Jackson Hicke draws the foul),1,95.0,foul_drawn,
+6654504,1st Half,204,00:34,Hofstra,Princeton,Hofstra,Trey Boyd III,"Trey Boyd III, foul personal",28-23,player_event,225,Trey Boyd III personal foul (Jackson Hicke draws the foul),1,34.0,foul_committed,personal
+6654504,1st Half,205,00:34,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foulon",28-23,player_event,225,Trey Boyd III personal foul (Jackson Hicke draws the foul),1,34.0,foul_drawn,
+6654504,2nd Half,9,19:37,Hofstra,Princeton,Hofstra,Spence Wewe,"Spence Wewe, foul shooting",30-23,player_event,9,Spence Wewe shooting foul (Jackson Hicke draws the foul),2,1177.0,foul_committed,shooting
+6654504,2nd Half,10,19:37,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foulon",30-23,player_event,9,Spence Wewe shooting foul (Jackson Hicke draws the foul),2,1177.0,foul_drawn,
+6654504,2nd Half,22,17:28,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, foul personal",32-25,player_event,26,Dalen Davis personal foul (Justin Moore draws the foul),2,1048.0,foul_committed,personal
+6654504,2nd Half,23,17:28,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, foulon",32-25,player_event,26,Dalen Davis personal foul (Justin Moore draws the foul),2,1048.0,foul_drawn,
+6654504,2nd Half,30,17:16,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, foul shooting",32-27,player_event,34,Justin Moore shooting foul (Ethan Sabec draws the foul),2,1036.0,foul_committed,shooting
+6654504,2nd Half,31,17:16,Hofstra,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, foulon",32-27,player_event,34,Justin Moore shooting foul (Ethan Sabec draws the foul),2,1036.0,foul_drawn,
+6654504,2nd Half,32,17:06,Hofstra,Princeton,Princeton,Jack Stanton,"Jack Stanton, foul personal",32-28,player_event,35,Jack Stanton personal foul (Trey Boyd III draws the foul),2,1026.0,foul_committed,personal
+6654504,2nd Half,33,17:06,Hofstra,Princeton,Hofstra,Trey Boyd III,"Trey Boyd III, foulon",32-28,player_event,35,Jack Stanton personal foul (Trey Boyd III draws the foul),2,1026.0,foul_drawn,
+6654504,2nd Half,61,15:09,Hofstra,Princeton,Princeton,CJ Happy,"CJ Happy, foul shooting",37-28,player_event,67,CJ Happy shooting foul (Imanuel Zorgvol draws the foul),2,909.0,foul_committed,shooting
+6654504,2nd Half,62,15:09,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foulon",37-28,player_event,67,CJ Happy shooting foul (Imanuel Zorgvol draws the foul),2,909.0,foul_drawn,
+6654504,2nd Half,81,14:16,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, foul personal",38-31,player_event,88,Dalen Davis personal foul (Justin Moore draws the foul),2,856.0,foul_committed,personal
+6654504,2nd Half,82,14:16,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, foulon",38-31,player_event,88,Dalen Davis personal foul (Justin Moore draws the foul),2,856.0,foul_drawn,
+6654504,2nd Half,85,13:57,Hofstra,Princeton,Hofstra,Joshua DeCady,"Joshua DeCady, foul shooting",40-31,player_event,91,Joshua DeCady shooting foul (Jacob Huggins draws the foul),2,837.0,foul_committed,shooting
+6654504,2nd Half,86,13:57,Hofstra,Princeton,Princeton,Jacob Huggins,"Jacob Huggins, foulon",40-31,player_event,91,Joshua DeCady shooting foul (Jacob Huggins draws the foul),2,837.0,foul_drawn,
+6654504,2nd Half,112,11:24,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, foul shooting",45-34,player_event,120,Tanner Thomas shooting foul (Jackson Hicke draws the foul),2,684.0,foul_committed,shooting
+6654504,2nd Half,113,11:24,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foulon",45-34,player_event,120,Tanner Thomas shooting foul (Jackson Hicke draws the foul),2,684.0,foul_drawn,
+6654504,2nd Half,145,07:58,Hofstra,Princeton,Hofstra,Riley Dunn,"Riley Dunn, foul shooting",49-42,player_event,156,Riley Dunn shooting foul (Jackson Hicke draws the foul),2,478.0,foul_committed,shooting
+6654504,2nd Half,146,07:58,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foulon",49-42,player_event,156,Riley Dunn shooting foul (Jackson Hicke draws the foul),2,478.0,foul_drawn,
+6654504,2nd Half,159,06:23,Hofstra,Princeton,Princeton,Malik Abdullahi,"Malik Abdullahi, foul personal",49-44,player_event,171,Malik Abdullahi personal foul (Justin Moore draws the foul),2,383.0,foul_committed,personal
+6654504,2nd Half,160,06:23,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, foulon",49-44,player_event,171,Malik Abdullahi personal foul (Justin Moore draws the foul),2,383.0,foul_drawn,
+6654504,2nd Half,167,05:51,Hofstra,Princeton,Hofstra,Riley Dunn,"Riley Dunn, foul shooting",49-44,player_event,179,Riley Dunn shooting foul (Malik Abdullahi draws the foul),2,351.0,foul_committed,shooting
+6654504,2nd Half,168,05:51,Hofstra,Princeton,Princeton,Malik Abdullahi,"Malik Abdullahi, foulon",49-44,player_event,179,Riley Dunn shooting foul (Malik Abdullahi draws the foul),2,351.0,foul_drawn,
+6654504,2nd Half,178,04:55,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, foul personal",49-45,player_event,191,Dalen Davis personal foul (Justin Moore draws the foul),2,295.0,foul_committed,personal
+6654504,2nd Half,179,04:55,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, foulon",49-45,player_event,191,Dalen Davis personal foul (Justin Moore draws the foul),2,295.0,foul_drawn,
+6654504,2nd Half,194,03:21,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foul personal",51-45,player_event,210,Imanuel Zorgvol personal foul (Landon Clark draws the foul),2,201.0,foul_committed,personal
+6654504,2nd Half,195,03:21,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, foulon",51-45,player_event,210,Imanuel Zorgvol personal foul (Landon Clark draws the foul),2,201.0,foul_drawn,
+6654504,2nd Half,214,01:55,Hofstra,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, foul personal",53-45,player_event,232,Ethan Sabec personal foul (Imanuel Zorgvol draws the foul),2,115.0,foul_committed,personal
+6654504,2nd Half,215,01:55,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, foulon",53-45,player_event,232,Ethan Sabec personal foul (Imanuel Zorgvol draws the foul),2,115.0,foul_drawn,
+6654504,2nd Half,222,01:31,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, foul personal",53-45,player_event,240,Jackson Hicke personal foul (Justin Moore draws the foul),2,91.0,foul_committed,personal
+6654504,2nd Half,223,01:31,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, foulon",53-45,player_event,240,Jackson Hicke personal foul (Justin Moore draws the foul),2,91.0,foul_drawn,
+6654504,2nd Half,238,00:59,Hofstra,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, foul personal",55-50,player_event,257,Christopher Kirkpatrick personal foul (Nick Jefferson draws the foul),2,59.0,foul_committed,personal
+6654504,2nd Half,239,00:59,Hofstra,Princeton,Hofstra,Nick Jefferson,"Nick Jefferson, foulon",55-50,player_event,257,Christopher Kirkpatrick personal foul (Nick Jefferson draws the foul),2,59.0,foul_drawn,
+6654504,2nd Half,270,00:02,Hofstra,Princeton,Hofstra,Justin Moore,"Justin Moore, foul personal",57-58,player_event,288,Justin Moore personal foul (Christopher Kirkpatrick draws the foul),2,2.0,foul_committed,personal
+6654504,2nd Half,271,00:02,Hofstra,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, foulon",57-58,player_event,288,Justin Moore personal foul (Christopher Kirkpatrick draws the foul),2,2.0,foul_drawn,
+6654504,2nd Half,272,00:00,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, foul personal",57-60,player_event,289,Dalen Davis personal foul (Deywilk Tavarez draws the foul),2,0.0,foul_committed,personal
+6654504,2nd Half,273,00:00,Hofstra,Princeton,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, foulon",57-60,player_event,289,Dalen Davis personal foul (Deywilk Tavarez draws the foul),2,0.0,foul_drawn,

@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654029,1st Half,17,17:47,N.C. A&T,Ohio,Ohio,Jackson Paveletzke,"Jackson Paveletzke, turnover badpass",5-2,player_event,21,Jackson Paveletzke turnover (bad pass),1,1067.0,turnover,player,bad_pass
+6654029,1st Half,22,17:07,N.C. A&T,Ohio,N.C. A&T,Matthew Webster,"Matthew Webster, turnover badpass",7-2,player_event,27,Matthew Webster turnover (bad pass),1,1027.0,turnover,player,bad_pass
+6654029,1st Half,24,17:00,N.C. A&T,Ohio,Ohio,Dusan Makitan,"Dusan Makitan, turnover lostball",7-2,player_event,29,Dusan Makitan turnover (lost ball),1,1020.0,turnover,player,lost_ball
+6654029,1st Half,29,16:33,N.C. A&T,Ohio,N.C. A&T,Will Felton,"Will Felton, turnover offensive",9-5,player_event,34,Will Felton turnover (offensive foul),1,993.0,turnover,player,offensive
+6654029,1st Half,48,14:03,N.C. A&T,Ohio,Ohio,Javan Simmons,"Javan Simmons, turnover badpass",16-10,player_event,52,Javan Simmons turnover (bad pass),1,843.0,turnover,player,bad_pass
+6654029,1st Half,70,12:09,N.C. A&T,Ohio,Ohio,Kiir Kuany,"Kiir Kuany, turnover lostball",16-13,player_event,76,Kiir Kuany turnover (lost ball),1,729.0,turnover,player,lost_ball
+6654029,1st Half,106,09:08,N.C. A&T,Ohio,N.C. A&T,Vasileious Pourlidas,"Vasileious Pourlidas, turnover badpass",20-17,player_event,113,Vasileious Pourlidas turnover (bad pass),1,548.0,turnover,player,bad_pass
+6654029,1st Half,141,06:06,N.C. A&T,Ohio,Ohio,Javan Simmons,"Javan Simmons, turnover badpass",25-26,player_event,147,Javan Simmons turnover (bad pass),1,366.0,turnover,player,bad_pass
+6654029,1st Half,163,04:14,N.C. A&T,Ohio,N.C. A&T,Ponce James,"Ponce James, turnover badpass",29-32,player_event,170,Ponce James turnover (bad pass),1,254.0,turnover,player,bad_pass
+6654029,1st Half,171,03:15,N.C. A&T,Ohio,Ohio,Javan Simmons,"Javan Simmons, turnover badpass",29-35,player_event,179,Javan Simmons turnover (bad pass),1,195.0,turnover,player,bad_pass
+6654029,2nd Half,55,15:12,N.C. A&T,Ohio,Ohio,Jackson Paveletzke,"Jackson Paveletzke, turnover badpass",36-49,player_event,58,Jackson Paveletzke turnover (bad pass),2,912.0,turnover,player,bad_pass
+6654029,2nd Half,68,14:34,N.C. A&T,Ohio,N.C. A&T,Ponce James,"Ponce James, turnover badpass",38-49,player_event,71,Ponce James turnover (bad pass),2,874.0,turnover,player,bad_pass
+6654029,2nd Half,76,13:34,N.C. A&T,Ohio,Ohio,Zay Mosley,"Zay Mosley, turnover offensive",38-51,player_event,81,Zay Mosley turnover (offensive foul),2,814.0,turnover,player,offensive
+6654029,2nd Half,83,13:30,N.C. A&T,Ohio,N.C. A&T,Danny Delgardo III,"Danny Delgardo III, turnover badpass",38-51,player_event,88,Danny Delgardo III turnover (bad pass),2,810.0,turnover,player,bad_pass
+6654029,2nd Half,165,07:50,N.C. A&T,Ohio,Ohio,Che Brogan,"Che Brogan, turnover lostball",49-61,player_event,172,Che Brogan turnover (lost ball),2,470.0,turnover,player,lost_ball
+6654029,2nd Half,167,07:36,N.C. A&T,Ohio,N.C. A&T,Saxton Simley,"Saxton Simley, turnover badpass",49-61,player_event,174,Saxton Simley turnover (bad pass),2,456.0,turnover,player,bad_pass
+6654029,2nd Half,180,06:53,N.C. A&T,Ohio,N.C. A&T,Ponce James,"Ponce James, turnover lostball",49-64,player_event,186,Ponce James turnover (lost ball),2,413.0,turnover,player,lost_ball
+6654029,2nd Half,197,05:20,N.C. A&T,Ohio,Ohio,Jackson Paveletzke,"Jackson Paveletzke, turnover badpass",54-68,player_event,204,Jackson Paveletzke turnover (bad pass),2,320.0,turnover,player,bad_pass
+6654029,2nd Half,200,05:01,N.C. A&T,Ohio,Ohio,Dusan Makitan,"Dusan Makitan, turnover traveling",56-68,player_event,207,Dusan Makitan turnover (traveling),2,301.0,turnover,player,travel
+6654029,2nd Half,204,04:16,N.C. A&T,Ohio,Ohio,Jackson Paveletzke,"Jackson Paveletzke, turnover badpass",58-68,player_event,212,Jackson Paveletzke turnover (bad pass),2,256.0,turnover,player,bad_pass
+6654029,2nd Half,221,03:07,N.C. A&T,Ohio,Ohio,Javan Simmons,"Javan Simmons, turnover badpass",64-70,player_event,229,Javan Simmons turnover (bad pass),2,187.0,turnover,player,bad_pass
+6654029,2nd Half,241,01:09,N.C. A&T,Ohio,Ohio,Dusan Makitan,"Dusan Makitan, turnover offensive",68-77,player_event,247,Dusan Makitan turnover (offensive foul),2,69.0,turnover,player,offensive
+6654029,2nd Half,258,00:16,N.C. A&T,Ohio,N.C. A&T,Saxton Simley,"Saxton Simley, turnover offensive",70-80,player_event,262,Saxton Simley turnover (offensive foul),2,16.0,turnover,player,offensive
+6654029,2nd Half,259,00:09,N.C. A&T,Ohio,Ohio,Dusan Makitan,"Dusan Makitan, turnover badpass",70-80,player_event,263,Dusan Makitan turnover (bad pass),2,9.0,turnover,player,bad_pass

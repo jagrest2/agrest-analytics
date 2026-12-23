@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650973,1st Half,16,17:42,Ohio St.,BYU,Ohio St.,Andrija Jelavic,"Andrija Jelavic, foul shooting",3-0,player_event,18,Andrija Jelavic shooting foul (Robert Wright III draws the foul),1,1062.0,foul_committed,shooting
+6650973,1st Half,17,17:42,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foulon",3-0,player_event,18,Andrija Jelavic shooting foul (Robert Wright III draws the foul),1,1062.0,foul_drawn,
+6650973,1st Half,32,15:50,Ohio St.,BYU,Ohio St.,Amare Bynum,"Amare Bynum, foul personal",8-5,player_event,34,Amare Bynum personal foul (Jaxon Kohler draws the foul),1,950.0,foul_committed,personal
+6650973,1st Half,33,15:50,Ohio St.,BYU,BYU,Jaxon Kohler,"Jaxon Kohler, foulon",8-5,player_event,34,Amare Bynum personal foul (Jaxon Kohler draws the foul),1,950.0,foul_drawn,
+6650973,1st Half,40,15:21,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foul shooting",10-5,player_event,42,Robert Wright III shooting foul (Josh Ojianwuna draws the foul),1,921.0,foul_committed,shooting
+6650973,1st Half,41,15:21,Ohio St.,BYU,Ohio St.,Josh Ojianwuna,"Josh Ojianwuna, foulon",10-5,player_event,42,Robert Wright III shooting foul (Josh Ojianwuna draws the foul),1,921.0,foul_drawn,
+6650973,1st Half,68,14:04,Ohio St.,BYU,Ohio St.,John Mobley Jr.,"John Mobley Jr., foul personal",13-7,player_event,72,John Mobley Jr. personal foul (Collin Chandler draws the foul),1,844.0,foul_committed,personal
+6650973,1st Half,69,14:04,Ohio St.,BYU,BYU,Collin Chandler,"Collin Chandler, foulon",13-7,player_event,72,John Mobley Jr. personal foul (Collin Chandler draws the foul),1,844.0,foul_drawn,
+6650973,1st Half,72,13:07,Ohio St.,BYU,Ohio St.,Lee Aaliya,"Lee Aaliya, foul personal",13-7,player_event,75,Lee Aaliya personal foul (Nate Pickens draws the foul),1,787.0,foul_committed,personal
+6650973,1st Half,73,13:07,Ohio St.,BYU,BYU,Nate Pickens,"Nate Pickens, foulon",13-7,player_event,75,Lee Aaliya personal foul (Nate Pickens draws the foul),1,787.0,foul_drawn,
+6650973,1st Half,77,12:19,Ohio St.,BYU,Ohio St.,Justin Pippen,"Justin Pippen, foul personal",13-9,player_event,80,Justin Pippen personal foul (Robert Wright III draws the foul),1,739.0,foul_committed,personal
+6650973,1st Half,78,12:19,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foulon",13-9,player_event,80,Justin Pippen personal foul (Robert Wright III draws the foul),1,739.0,foul_drawn,
+6650973,1st Half,97,12:11,Ohio St.,BYU,Ohio St.,Andrija Jelavic,"Andrija Jelavic, foul shooting",13-9,player_event,99,Andrija Jelavic shooting foul (Khadim Mboup draws the foul),1,731.0,foul_committed,shooting
+6650973,1st Half,98,12:11,Ohio St.,BYU,BYU,Khadim Mboup,"Khadim Mboup, foulon",13-9,player_event,99,Andrija Jelavic shooting foul (Khadim Mboup draws the foul),1,731.0,foul_drawn,
+6650973,1st Half,102,12:10,Ohio St.,BYU,BYU,Bruce Branch III,"Bruce Branch III, foul personal",13-10,player_event,103,Bruce Branch III personal foul (Amare Bynum draws the foul),1,730.0,foul_committed,personal
+6650973,1st Half,103,12:10,Ohio St.,BYU,Ohio St.,Amare Bynum,"Amare Bynum, foulon",13-10,player_event,103,Bruce Branch III personal foul (Amare Bynum draws the foul),1,730.0,foul_drawn,
+6650973,1st Half,114,11:03,Ohio St.,BYU,BYU,Khadim Mboup,"Khadim Mboup, foul personal",15-10,player_event,117,Khadim Mboup personal foul (Ivan Njegovan draws the foul),1,663.0,foul_committed,personal
+6650973,1st Half,115,11:03,Ohio St.,BYU,Ohio St.,Ivan Njegovan,"Ivan Njegovan, foulon",15-10,player_event,117,Khadim Mboup personal foul (Ivan Njegovan draws the foul),1,663.0,foul_drawn,
+6650973,1st Half,122,10:25,Ohio St.,BYU,Ohio St.,Ivan Njegovan,"Ivan Njegovan, foul personal",17-10,player_event,124,Ivan Njegovan personal foul (Khadim Mboup draws the foul),1,625.0,foul_committed,personal
+6650973,1st Half,123,10:25,Ohio St.,BYU,BYU,Khadim Mboup,"Khadim Mboup, foulon",17-10,player_event,124,Ivan Njegovan personal foul (Khadim Mboup draws the foul),1,625.0,foul_drawn,
+6650973,1st Half,128,10:08,Ohio St.,BYU,BYU,Khadim Mboup,"Khadim Mboup, foul personal",17-10,player_event,129,Khadim Mboup personal foul (Ivan Njegovan draws the foul),1,608.0,foul_committed,personal
+6650973,1st Half,129,10:08,Ohio St.,BYU,Ohio St.,Ivan Njegovan,"Ivan Njegovan, foulon",17-10,player_event,129,Khadim Mboup personal foul (Ivan Njegovan draws the foul),1,608.0,foul_drawn,
+6650973,1st Half,138,09:43,Ohio St.,BYU,Ohio St.,Ivan Njegovan,"Ivan Njegovan, foul shooting",20-10,player_event,138,Ivan Njegovan shooting foul (Collin Chandler draws the foul),1,583.0,foul_committed,shooting
+6650973,1st Half,139,09:43,Ohio St.,BYU,BYU,Collin Chandler,"Collin Chandler, foulon",20-10,player_event,138,Ivan Njegovan shooting foul (Collin Chandler draws the foul),1,583.0,foul_drawn,
+6650973,1st Half,148,08:23,Ohio St.,BYU,Ohio St.,Justin Pippen,"Justin Pippen, foul personal",24-13,player_event,147,Justin Pippen personal foul (Robert Wright III draws the foul),1,503.0,foul_committed,personal
+6650973,1st Half,149,08:23,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foulon",24-13,player_event,147,Justin Pippen personal foul (Robert Wright III draws the foul),1,503.0,foul_drawn,
+6650973,1st Half,159,07:39,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foul personal",24-15,player_event,158,Robert Wright III personal foul (Curtis Givens III draws the foul),1,459.0,foul_committed,personal
+6650973,1st Half,160,07:39,Ohio St.,BYU,Ohio St.,Curtis Givens III,"Curtis Givens III, foulon",24-15,player_event,158,Robert Wright III personal foul (Curtis Givens III draws the foul),1,459.0,foul_drawn,
+6650973,1st Half,175,07:01,Ohio St.,BYU,Ohio St.,John Mobley Jr.,"John Mobley Jr., foul shooting",24-15,player_event,174,John Mobley Jr. shooting foul (Robert Wright III draws the foul),1,421.0,foul_committed,shooting
+6650973,1st Half,176,07:01,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foulon",24-15,player_event,174,John Mobley Jr. shooting foul (Robert Wright III draws the foul),1,421.0,foul_drawn,
+6650973,1st Half,191,05:56,Ohio St.,BYU,BYU,Bruce Branch III,"Bruce Branch III, foul shooting",24-17,player_event,192,Bruce Branch III shooting foul (John Mobley Jr. draws the foul),1,356.0,foul_committed,shooting
+6650973,1st Half,192,05:56,Ohio St.,BYU,Ohio St.,John Mobley Jr.,"John Mobley Jr., foulon",24-17,player_event,192,Bruce Branch III shooting foul (John Mobley Jr. draws the foul),1,356.0,foul_drawn,
+6650973,1st Half,229,01:48,Ohio St.,BYU,Ohio St.,Josh Ojianwuna,"Josh Ojianwuna, foul personal",31-26,player_event,234,Josh Ojianwuna personal foul (Robert Wright III draws the foul),1,108.0,foul_committed,personal
+6650973,1st Half,230,01:48,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foulon",31-26,player_event,234,Josh Ojianwuna personal foul (Robert Wright III draws the foul),1,108.0,foul_drawn,
+6650973,2nd Half,30,17:00,Ohio St.,BYU,Ohio St.,Justin Pippen,"Justin Pippen, foul shooting",43-46,player_event,33,Justin Pippen shooting foul (Robert Wright III draws the foul),2,1020.0,foul_committed,shooting
+6650973,2nd Half,31,17:00,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foulon",43-46,player_event,33,Justin Pippen shooting foul (Robert Wright III draws the foul),2,1020.0,foul_drawn,
+6650973,2nd Half,36,16:33,Ohio St.,BYU,Ohio St.,Amare Bynum,"Amare Bynum, foul personal",43-47,player_event,39,Amare Bynum personal foul (Tyler Betsey draws the foul),2,993.0,foul_committed,personal
+6650973,2nd Half,37,16:33,Ohio St.,BYU,BYU,Tyler Betsey,"Tyler Betsey, foulon",43-47,player_event,39,Amare Bynum personal foul (Tyler Betsey draws the foul),2,993.0,foul_drawn,
+6650973,2nd Half,39,16:19,Ohio St.,BYU,Ohio St.,Andrija Jelavic,"Andrija Jelavic, foul shooting",43-49,player_event,41,Andrija Jelavic shooting foul (Jaxon Kohler draws the foul),2,979.0,foul_committed,shooting
+6650973,2nd Half,40,16:19,Ohio St.,BYU,BYU,Jaxon Kohler,"Jaxon Kohler, foulon",43-49,player_event,41,Andrija Jelavic shooting foul (Jaxon Kohler draws the foul),2,979.0,foul_drawn,
+6650973,2nd Half,45,16:18,Ohio St.,BYU,BYU,Nate Pickens,"Nate Pickens, foul personal",43-50,player_event,46,Nate Pickens personal foul (John Mobley Jr. draws the foul),2,978.0,foul_committed,personal
+6650973,2nd Half,46,16:18,Ohio St.,BYU,Ohio St.,John Mobley Jr.,"John Mobley Jr., foulon",43-50,player_event,46,Nate Pickens personal foul (John Mobley Jr. draws the foul),2,978.0,foul_drawn,
+6650973,2nd Half,47,16:07,Ohio St.,BYU,BYU,Nate Pickens,"Nate Pickens, foul personal",43-50,player_event,47,Nate Pickens personal foul (John Mobley Jr. draws the foul),2,967.0,foul_committed,personal
+6650973,2nd Half,48,16:07,Ohio St.,BYU,Ohio St.,John Mobley Jr.,"John Mobley Jr., foulon",43-50,player_event,47,Nate Pickens personal foul (John Mobley Jr. draws the foul),2,967.0,foul_drawn,
+6650973,2nd Half,70,14:56,Ohio St.,BYU,BYU,Collin Chandler,"Collin Chandler, foul shooting",48-50,player_event,72,Collin Chandler shooting foul (Curtis Givens III draws the foul),2,896.0,foul_committed,shooting
+6650973,2nd Half,71,14:56,Ohio St.,BYU,Ohio St.,Curtis Givens III,"Curtis Givens III, foulon",48-50,player_event,72,Collin Chandler shooting foul (Curtis Givens III draws the foul),2,896.0,foul_drawn,
+6650973,2nd Half,83,13:37,Ohio St.,BYU,BYU,Jake Wahlin,"Jake Wahlin, foul personal",50-52,player_event,88,Jake Wahlin personal foul (Jimmie Williams draws the foul),2,817.0,foul_committed,personal
+6650973,2nd Half,84,13:37,Ohio St.,BYU,Ohio St.,Jimmie Williams,"Jimmie Williams, foulon",50-52,player_event,88,Jake Wahlin personal foul (Jimmie Williams draws the foul),2,817.0,foul_drawn,
+6650973,2nd Half,86,13:01,Ohio St.,BYU,Ohio St.,Justin Pippen,"Justin Pippen, foul personal",52-52,player_event,90,Justin Pippen personal foul (Jake Wahlin draws the foul),2,781.0,foul_committed,personal
+6650973,2nd Half,87,13:01,Ohio St.,BYU,BYU,Jake Wahlin,"Jake Wahlin, foulon",52-52,player_event,90,Justin Pippen personal foul (Jake Wahlin draws the foul),2,781.0,foul_drawn,
+6650973,2nd Half,93,12:27,Ohio St.,BYU,BYU,Jake Wahlin,"Jake Wahlin, foul shooting",54-55,player_event,96,Jake Wahlin shooting foul (Amare Bynum draws the foul),2,747.0,foul_committed,shooting
+6650973,2nd Half,94,12:27,Ohio St.,BYU,Ohio St.,Amare Bynum,"Amare Bynum, foulon",54-55,player_event,96,Jake Wahlin shooting foul (Amare Bynum draws the foul),2,747.0,foul_drawn,
+6650973,2nd Half,119,10:32,Ohio St.,BYU,BYU,Tyler Betsey,"Tyler Betsey, foul personal",57-59,player_event,122,Tyler Betsey personal foul (Andrija Jelavic draws the foul),2,632.0,foul_committed,personal
+6650973,2nd Half,120,10:32,Ohio St.,BYU,Ohio St.,Andrija Jelavic,"Andrija Jelavic, foulon",57-59,player_event,122,Tyler Betsey personal foul (Andrija Jelavic draws the foul),2,632.0,foul_drawn,
+6650973,2nd Half,126,10:27,Ohio St.,BYU,BYU,Brooks Bahr,"Brooks Bahr, foul shooting",57-59,player_event,128,Brooks Bahr shooting foul (Amare Bynum draws the foul),2,627.0,foul_committed,shooting
+6650973,2nd Half,127,10:27,Ohio St.,BYU,Ohio St.,Amare Bynum,"Amare Bynum, foulon",57-59,player_event,128,Brooks Bahr shooting foul (Amare Bynum draws the foul),2,627.0,foul_drawn,
+6650973,2nd Half,133,09:57,Ohio St.,BYU,Ohio St.,Josh Ojianwuna,"Josh Ojianwuna, foul shooting",59-62,player_event,134,Josh Ojianwuna shooting foul (Jaxon Kohler draws the foul),2,597.0,foul_committed,shooting
+6650973,2nd Half,134,09:57,Ohio St.,BYU,BYU,Jaxon Kohler,"Jaxon Kohler, foulon",59-62,player_event,134,Josh Ojianwuna shooting foul (Jaxon Kohler draws the foul),2,597.0,foul_drawn,
+6650973,2nd Half,144,09:18,Ohio St.,BYU,BYU,Brooks Bahr,"Brooks Bahr, foul personal",59-66,player_event,144,Brooks Bahr personal foul (John Mobley Jr. draws the foul),2,558.0,foul_committed,personal
+6650973,2nd Half,145,09:18,Ohio St.,BYU,Ohio St.,John Mobley Jr.,"John Mobley Jr., foulon",59-66,player_event,144,Brooks Bahr personal foul (John Mobley Jr. draws the foul),2,558.0,foul_drawn,
+6650973,2nd Half,157,07:40,Ohio St.,BYU,BYU,Jake Wahlin,"Jake Wahlin, foul personal",61-71,player_event,157,Jake Wahlin personal foul (Josh Ojianwuna draws the foul),2,460.0,foul_committed,personal
+6650973,2nd Half,158,07:40,Ohio St.,BYU,Ohio St.,Josh Ojianwuna,"Josh Ojianwuna, foulon",61-71,player_event,157,Jake Wahlin personal foul (Josh Ojianwuna draws the foul),2,460.0,foul_drawn,
+6650973,2nd Half,162,07:24,Ohio St.,BYU,Ohio St.,Josh Ojianwuna,"Josh Ojianwuna, foul shooting",61-71,player_event,161,Josh Ojianwuna shooting foul (Bruce Branch III draws the foul),2,444.0,foul_committed,shooting
+6650973,2nd Half,163,07:24,Ohio St.,BYU,BYU,Bruce Branch III,"Bruce Branch III, foulon",61-71,player_event,161,Josh Ojianwuna shooting foul (Bruce Branch III draws the foul),2,444.0,foul_drawn,
+6650973,2nd Half,179,06:03,Ohio St.,BYU,BYU,Brooks Bahr,"Brooks Bahr, foul personal",63-73,player_event,179,Brooks Bahr personal foul (Justin Pippen draws the foul),2,363.0,foul_committed,personal
+6650973,2nd Half,180,06:03,Ohio St.,BYU,Ohio St.,Justin Pippen,"Justin Pippen, foulon",63-73,player_event,179,Brooks Bahr personal foul (Justin Pippen draws the foul),2,363.0,foul_drawn,
+6650973,2nd Half,190,05:19,Ohio St.,BYU,Ohio St.,John Mobley Jr.,"John Mobley Jr., foul personal",65-73,player_event,190,John Mobley Jr. personal foul (Collin Chandler draws the foul),2,319.0,foul_committed,personal
+6650973,2nd Half,191,05:19,Ohio St.,BYU,BYU,Collin Chandler,"Collin Chandler, foulon",65-73,player_event,190,John Mobley Jr. personal foul (Collin Chandler draws the foul),2,319.0,foul_drawn,
+6650973,2nd Half,199,04:48,Ohio St.,BYU,Ohio St.,John Mobley Jr.,"John Mobley Jr., foul personal",67-73,player_event,199,John Mobley Jr. personal foul (Collin Chandler draws the foul),2,288.0,foul_committed,personal
+6650973,2nd Half,200,04:48,Ohio St.,BYU,BYU,Collin Chandler,"Collin Chandler, foulon",67-73,player_event,199,John Mobley Jr. personal foul (Collin Chandler draws the foul),2,288.0,foul_drawn,
+6650973,2nd Half,207,04:26,Ohio St.,BYU,BYU,Khadim Mboup,"Khadim Mboup, foul personal",67-75,player_event,208,Khadim Mboup personal foul (Anthony Thompson draws the foul),2,266.0,foul_committed,personal
+6650973,2nd Half,208,04:26,Ohio St.,BYU,Ohio St.,Anthony Thompson,"Anthony Thompson, foulon",67-75,player_event,208,Khadim Mboup personal foul (Anthony Thompson draws the foul),2,266.0,foul_drawn,
+6650973,2nd Half,216,03:37,Ohio St.,BYU,BYU,Bruce Branch III,"Bruce Branch III, foul personal",69-77,player_event,217,Bruce Branch III personal foul (Jimmie Williams draws the foul),2,217.0,foul_committed,personal
+6650973,2nd Half,217,03:37,Ohio St.,BYU,Ohio St.,Jimmie Williams,"Jimmie Williams, foulon",69-77,player_event,217,Bruce Branch III personal foul (Jimmie Williams draws the foul),2,217.0,foul_drawn,
+6650973,2nd Half,227,02:58,Ohio St.,BYU,Ohio St.,Jimmie Williams,"Jimmie Williams, foul personal",74-80,player_event,227,Jimmie Williams personal foul (Robert Wright III draws the foul),2,178.0,foul_committed,personal
+6650973,2nd Half,228,02:58,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foulon",74-80,player_event,227,Jimmie Williams personal foul (Robert Wright III draws the foul),2,178.0,foul_drawn,
+6650973,2nd Half,234,02:11,Ohio St.,BYU,Ohio St.,Justin Pippen,"Justin Pippen, foul personal",76-84,player_event,234,Justin Pippen personal foul (Robert Wright III draws the foul),2,131.0,foul_committed,personal
+6650973,2nd Half,235,02:11,Ohio St.,BYU,BYU,Robert Wright III,"Robert Wright III, foulon",76-84,player_event,234,Justin Pippen personal foul (Robert Wright III draws the foul),2,131.0,foul_drawn,
+6650973,2nd Half,243,01:39,Ohio St.,BYU,BYU,Bruce Branch III,"Bruce Branch III, foul shooting",76-88,player_event,242,Bruce Branch III shooting foul (Jimmie Williams draws the foul),2,99.0,foul_committed,shooting
+6650973,2nd Half,244,01:39,Ohio St.,BYU,Ohio St.,Jimmie Williams,"Jimmie Williams, foulon",76-88,player_event,242,Bruce Branch III shooting foul (Jimmie Williams draws the foul),2,99.0,foul_drawn,
+6650973,2nd Half,252,00:53,Ohio St.,BYU,Ohio St.,Amare Bynum,"Amare Bynum, foul personal",81-91,player_event,250,Amare Bynum personal foul (Tyler Betsey draws the foul),2,53.0,foul_committed,personal
+6650973,2nd Half,253,00:53,Ohio St.,BYU,BYU,Tyler Betsey,"Tyler Betsey, foulon",81-91,player_event,250,Amare Bynum personal foul (Tyler Betsey draws the foul),2,53.0,foul_drawn,

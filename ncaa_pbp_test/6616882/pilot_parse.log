@@ -1,0 +1,35 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6616882\6616882_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+     team  points  est_possessions  off_eff  def_eff
+   Butler      96             78.1    123.0     77.2
+Lafayette      60             77.7     77.2    123.0
+
+TEAM MINUTES VALIDATION
+     team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+   Butler        12000.0       13             12000            0.0          200.0       PASS
+Lafayette        12000.0       15             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 12:07:00 (45-75)
+Sustained analytically final: 2nd Half 12:07:00 (45-75)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 12:07:00 (45-75) — Beckett Currie, 2pt jumpshot   missed
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+     team  points est_possessions  off_eff  def_eff
+   Butler      75          57.125    131.3     79.3
+Lafayette      45          56.750     79.3    131.3
+Game ID: 6616882
+Total records: 588
+Periods found: 2

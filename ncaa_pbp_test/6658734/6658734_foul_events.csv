@@ -1,0 +1,75 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6658734,1st Half,15,17:59:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, foul personal",0-3,player_event,1,1079.0,foul_committed,personal
+6658734,1st Half,16,17:59:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, foulon",0-3,player_event,1,1079.0,foul_drawn,
+6658734,1st Half,19,17:38:00,Bellarmine,Vanderbilt,Bellarmine,Jacob Wassler,"Jacob Wassler, foul personal shooting;2freethrow;",0-3,player_event,1,1058.0,foul_committed,shooting
+6658734,1st Half,20,17:38:00,Bellarmine,Vanderbilt,Vanderbilt,Berke Buyuktuncel,"Berke Buyuktuncel, foulon",0-3,player_event,1,1058.0,foul_drawn,
+6658734,1st Half,32,16:21:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, foulon",5-5,player_event,1,981.0,foul_drawn,
+6658734,1st Half,34,16:21:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, foul personal shooting;2freethrow;",5-5,player_event,1,981.0,foul_committed,shooting
+6658734,1st Half,68,14:21:00,Bellarmine,Vanderbilt,Bellarmine,Jacob Wassler,"Jacob Wassler, foul personal shooting;1freethrow;",7-12,player_event,1,861.0,foul_committed,shooting
+6658734,1st Half,73,14:21:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, foulon",7-12,player_event,1,861.0,foul_drawn,
+6658734,1st Half,84,13:00:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, foulon",9-12,player_event,1,780.0,foul_drawn,
+6658734,1st Half,87,13:00:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, foul personal",9-12,player_event,1,780.0,foul_committed,personal
+6658734,1st Half,99,11:49:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, foul offensive",12-12,player_event,1,709.0,foul_committed,offensive
+6658734,1st Half,102,11:49:00,Bellarmine,Vanderbilt,Bellarmine,DeMarcus Surratt,"DeMarcus Surratt, foulon",12-12,player_event,1,709.0,foul_drawn,
+6658734,1st Half,122,09:47:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, foul personal shooting;2freethrow;",14-17,player_event,1,587.0,foul_committed,shooting
+6658734,1st Half,123,09:47:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, foulon",14-17,player_event,1,587.0,foul_drawn,
+6658734,1st Half,130,09:15:00,Bellarmine,Vanderbilt,Bellarmine,Kenyon Goodin,"Kenyon Goodin, foul personal",14-18,player_event,1,555.0,foul_committed,personal
+6658734,1st Half,131,09:15:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, foulon",14-18,player_event,1,555.0,foul_drawn,
+6658734,1st Half,140,08:50:00,Bellarmine,Vanderbilt,Bellarmine,Tommy Clark,"Tommy Clark, foul personal",14-21,player_event,1,530.0,foul_committed,personal
+6658734,1st Half,141,08:50:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, foulon",14-21,player_event,1,530.0,foul_drawn,
+6658734,1st Half,143,08:45:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, foul personal",14-21,player_event,1,525.0,foul_committed,personal
+6658734,1st Half,144,08:45:00,Bellarmine,Vanderbilt,Bellarmine,Kenyon Goodin,"Kenyon Goodin, foulon",14-21,player_event,1,525.0,foul_drawn,
+6658734,1st Half,149,08:06:00,Bellarmine,Vanderbilt,Bellarmine,Kenyon Goodin,"Kenyon Goodin, foulon",14-21,player_event,1,486.0,foul_drawn,
+6658734,1st Half,150,08:06:00,Bellarmine,Vanderbilt,Vanderbilt,Eric Sheffield,"Eric Sheffield, foul offensive",14-21,player_event,1,486.0,foul_committed,offensive
+6658734,1st Half,160,07:40:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, foulon",14-21,player_event,1,460.0,foul_drawn,
+6658734,1st Half,165,07:40:00,Bellarmine,Vanderbilt,Bellarmine,Julius Gizzi,"Julius Gizzi, foul personal oneandone;",14-21,player_event,1,460.0,foul_committed,personal
+6658734,1st Half,168,07:28:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, foulon",14-25,player_event,1,448.0,foul_drawn,
+6658734,1st Half,173,07:28:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, foul personal shooting;1freethrow;",14-25,player_event,1,448.0,foul_committed,shooting
+6658734,1st Half,207,03:29:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, foul personal shooting;2freethrow;",16-35,player_event,1,209.0,foul_committed,shooting
+6658734,1st Half,208,03:29:00,Bellarmine,Vanderbilt,Bellarmine,Julius Gizzi,"Julius Gizzi, foulon",16-35,player_event,1,209.0,foul_drawn,
+6658734,1st Half,223,01:43:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, foul personal oneandone;",17-40,player_event,1,103.0,foul_committed,personal
+6658734,1st Half,224,01:43:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, foulon",17-40,player_event,1,103.0,foul_drawn,
+6658734,1st Half,228,01:23:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, foulon",17-40,player_event,1,83.0,foul_drawn,
+6658734,1st Half,229,01:23:00,Bellarmine,Vanderbilt,Vanderbilt,Berke Buyuktuncel,"Berke Buyuktuncel, foul personal oneandone;",17-40,player_event,1,83.0,foul_committed,personal
+6658734,1st Half,235,01:21:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, foulon",17-40,player_event,1,81.0,foul_drawn,
+6658734,1st Half,239,01:21:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, foul personal oneandone;",17-40,player_event,1,81.0,foul_committed,personal
+6658734,1st Half,249,00:39:10,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, foul personal oneandone;",17-42,player_event,1,39.1,foul_committed,personal
+6658734,1st Half,251,00:39:10,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, foulon",17-42,player_event,1,39.1,foul_drawn,
+6658734,1st Half,259,00:11:70,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, foulon",17-42,player_event,1,11.7,foul_drawn,
+6658734,1st Half,261,00:11:70,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, foul personal shooting;2freethrow;",17-42,player_event,1,11.7,foul_committed,shooting
+6658734,2nd Half,29,17:56:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, foul personal",17-51,player_event,2,1076.0,foul_committed,personal
+6658734,2nd Half,30,17:56:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, foulon",17-51,player_event,2,1076.0,foul_drawn,
+6658734,2nd Half,50,16:03:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, foulon",19-57,player_event,2,963.0,foul_drawn,
+6658734,2nd Half,52,16:03:00,Bellarmine,Vanderbilt,Bellarmine,Jacob Wassler,"Jacob Wassler, foul personal shooting;2freethrow;",19-57,player_event,2,963.0,foul_committed,shooting
+6658734,2nd Half,64,15:32:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, foul personal shooting;2freethrow;",19-59,player_event,2,932.0,foul_committed,shooting
+6658734,2nd Half,67,15:32:00,Bellarmine,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, foulon",19-59,player_event,2,932.0,foul_drawn,
+6658734,2nd Half,70,15:17:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, foulon",19-62,player_event,2,917.0,foul_drawn,
+6658734,2nd Half,73,15:17:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, foul offensive",19-62,player_event,2,917.0,foul_committed,offensive
+6658734,2nd Half,83,14:38:00,Bellarmine,Vanderbilt,Bellarmine,Kenyon Goodin,"Kenyon Goodin, foulon",21-64,player_event,2,878.0,foul_drawn,
+6658734,2nd Half,84,14:38:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, foul offensive",21-64,player_event,2,878.0,foul_committed,offensive
+6658734,2nd Half,88,13:53:00,Bellarmine,Vanderbilt,Bellarmine,Grant Neal,"Grant Neal, foulon",21-66,player_event,2,833.0,foul_drawn,
+6658734,2nd Half,89,13:53:00,Bellarmine,Vanderbilt,Vanderbilt,Eric Sheffield,"Eric Sheffield, foul personal",21-66,player_event,2,833.0,foul_committed,personal
+6658734,2nd Half,97,12:46:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, foulon",23-66,player_event,2,766.0,foul_drawn,
+6658734,2nd Half,100,12:46:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, foul personal shooting;2freethrow;",23-66,player_event,2,766.0,foul_committed,shooting
+6658734,2nd Half,105,12:20:00,Bellarmine,Vanderbilt,Bellarmine,Kenyon Goodin,"Kenyon Goodin, foulon",23-68,player_event,2,740.0,foul_drawn,
+6658734,2nd Half,109,12:20:00,Bellarmine,Vanderbilt,Vanderbilt,T.O. Barrett,"T.O. Barrett, foul personal",23-68,player_event,2,740.0,foul_committed,personal
+6658734,2nd Half,112,11:59:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, foul personal",23-68,player_event,2,719.0,foul_committed,personal
+6658734,2nd Half,113,11:59:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, foulon",23-68,player_event,2,719.0,foul_drawn,
+6658734,2nd Half,114,11:55:00,Bellarmine,Vanderbilt,Bellarmine,Jacob Wassler,"Jacob Wassler, foulon",23-68,player_event,2,715.0,foul_drawn,
+6658734,2nd Half,120,11:55:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, foul offensive",23-68,player_event,2,715.0,foul_committed,offensive
+6658734,2nd Half,129,10:34:00,Bellarmine,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, foulon",25-70,player_event,2,634.0,foul_drawn,
+6658734,2nd Half,132,10:34:00,Bellarmine,Vanderbilt,Bellarmine,Sam Donald,"Sam Donald, foul personal shooting;2freethrow;",25-70,player_event,2,634.0,foul_committed,shooting
+6658734,2nd Half,138,10:24:00,Bellarmine,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, foul personal shooting;1freethrow;",27-72,player_event,2,624.0,foul_committed,shooting
+6658734,2nd Half,139,10:24:00,Bellarmine,Vanderbilt,Bellarmine,DeMarcus Surratt,"DeMarcus Surratt, foulon",27-72,player_event,2,624.0,foul_drawn,
+6658734,2nd Half,151,09:47:00,Bellarmine,Vanderbilt,Vanderbilt,Jayden Leverett,"Jayden Leverett, foulon",28-72,player_event,2,587.0,foul_drawn,
+6658734,2nd Half,155,09:47:00,Bellarmine,Vanderbilt,Bellarmine,Kenyon Goodin,"Kenyon Goodin, foul personal shooting;2freethrow;",28-72,player_event,2,587.0,foul_committed,shooting
+6658734,2nd Half,156,09:35:00,Bellarmine,Vanderbilt,Vanderbilt,Chandler Bing,"Chandler Bing, foul personal shooting;2freethrow;",28-74,player_event,2,575.0,foul_committed,shooting
+6658734,2nd Half,159,09:35:00,Bellarmine,Vanderbilt,Bellarmine,Tyler Doyle,"Tyler Doyle, foulon",28-74,player_event,2,575.0,foul_drawn,
+6658734,2nd Half,178,06:49:00,Bellarmine,Vanderbilt,Vanderbilt,Berke Buyuktuncel,"Berke Buyuktuncel, foul personal shooting;1freethrow;",34-80,player_event,2,409.0,foul_committed,shooting
+6658734,2nd Half,179,06:49:00,Bellarmine,Vanderbilt,Bellarmine,DeMarcus Surratt,"DeMarcus Surratt, foulon",34-80,player_event,2,409.0,foul_drawn,
+6658734,2nd Half,217,04:45:00,Bellarmine,Vanderbilt,Bellarmine,Mason Darrell,"Mason Darrell, foul personal oneandone;",37-84,player_event,2,285.0,foul_committed,personal
+6658734,2nd Half,219,04:45:00,Bellarmine,Vanderbilt,Vanderbilt,Anthony Brown Jr,"Anthony Brown Jr, foulon",37-84,player_event,2,285.0,foul_drawn,
+6658734,2nd Half,223,04:32:00,Bellarmine,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, foul personal oneandone;",37-86,player_event,2,272.0,foul_committed,personal
+6658734,2nd Half,226,04:32:00,Bellarmine,Vanderbilt,Bellarmine,Julius Gizzi,"Julius Gizzi, foulon",37-86,player_event,2,272.0,foul_drawn,
+6658734,2nd Half,242,03:19:00,Bellarmine,Vanderbilt,Vanderbilt,Ethan Mgbako,"Ethan Mgbako, foul personal 2freethrow;",42-88,player_event,2,199.0,foul_committed,personal
+6658734,2nd Half,244,03:19:00,Bellarmine,Vanderbilt,Bellarmine,Grant Whitaker,"Grant Whitaker, foulon",42-88,player_event,2,199.0,foul_drawn,

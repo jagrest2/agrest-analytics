@@ -1,0 +1,87 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653548,1st Half,2,19:33,NIU,Tulsa,NIU,Colin Hardrick,"Colin Hardrick, foul shooting",0-0,player_event,2,Colin Hardrick shooting foul (Kobi Williams draws the foul),1,1173.0,foul_committed,shooting
+6653548,1st Half,3,19:33,NIU,Tulsa,Tulsa,Kobi Williams,"Kobi Williams, foulon",0-0,player_event,2,Colin Hardrick shooting foul (Kobi Williams draws the foul),1,1173.0,foul_drawn,
+6653548,1st Half,56,13:23,NIU,Tulsa,NIU,Max Weisbrod,"Max Weisbrod, foul shooting",7-23,player_event,61,Max Weisbrod shooting foul (Myles Rigsby draws the foul),1,803.0,foul_committed,shooting
+6653548,1st Half,57,13:23,NIU,Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foulon",7-23,player_event,61,Max Weisbrod shooting foul (Myles Rigsby draws the foul),1,803.0,foul_drawn,
+6653548,1st Half,67,12:32,NIU,Tulsa,NIU,Bennett Basich,"Bennett Basich, foul shooting",10-26,player_event,72,Bennett Basich shooting foul (Kaleb Banks draws the foul),1,752.0,foul_committed,shooting
+6653548,1st Half,68,12:32,NIU,Tulsa,Tulsa,Kaleb Banks,"Kaleb Banks, foulon",10-26,player_event,72,Bennett Basich shooting foul (Kaleb Banks draws the foul),1,752.0,foul_drawn,
+6653548,1st Half,71,12:19,NIU,Tulsa,Tulsa,Leon Sifferlin,"Leon Sifferlin, foul personal",10-26,player_event,75,Leon Sifferlin personal foul (Jack Daugherty draws the foul),1,739.0,foul_committed,personal
+6653548,1st Half,72,12:19,NIU,Tulsa,NIU,Jack Daugherty,"Jack Daugherty, foulon",10-26,player_event,75,Leon Sifferlin personal foul (Jack Daugherty draws the foul),1,739.0,foul_drawn,
+6653548,1st Half,75,12:08,NIU,Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, foul personal",10-26,player_event,78,Aleksa Dimitrijevic personal foul (Mykolaus Ivanauskas draws the foul),1,728.0,foul_committed,personal
+6653548,1st Half,76,12:08,NIU,Tulsa,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, foulon",10-26,player_event,78,Aleksa Dimitrijevic personal foul (Mykolaus Ivanauskas draws the foul),1,728.0,foul_drawn,
+6653548,1st Half,105,11:10,NIU,Tulsa,NIU,Colin Hardrick,"Colin Hardrick, foul personal",10-26,player_event,108,Colin Hardrick personal foul (Chris Loofe draws the foul),1,670.0,foul_committed,personal
+6653548,1st Half,106,11:10,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",10-26,player_event,108,Colin Hardrick personal foul (Chris Loofe draws the foul),1,670.0,foul_drawn,
+6653548,1st Half,111,09:56,NIU,Tulsa,Tulsa,Kobi Williams,"Kobi Williams, foul shooting",12-31,player_event,113,Kobi Williams shooting foul (Keller Hanson draws the foul),1,596.0,foul_committed,shooting
+6653548,1st Half,112,09:56,NIU,Tulsa,NIU,Keller Hanson,"Keller Hanson, foulon",12-31,player_event,113,Kobi Williams shooting foul (Keller Hanson draws the foul),1,596.0,foul_drawn,
+6653548,1st Half,113,09:42,NIU,Tulsa,NIU,Keller Hanson,"Keller Hanson, foul personal",14-31,player_event,114,Keller Hanson personal foul (Chris Loofe draws the foul),1,582.0,foul_committed,personal
+6653548,1st Half,114,09:42,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",14-31,player_event,114,Keller Hanson personal foul (Chris Loofe draws the foul),1,582.0,foul_drawn,
+6653548,1st Half,116,09:37,NIU,Tulsa,NIU,Trevor Polite,"Trevor Polite, foul shooting",14-33,player_event,116,Trevor Polite shooting foul (Myles Rigsby draws the foul),1,577.0,foul_committed,shooting
+6653548,1st Half,117,09:37,NIU,Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foulon",14-33,player_event,116,Trevor Polite shooting foul (Myles Rigsby draws the foul),1,577.0,foul_drawn,
+6653548,1st Half,124,08:43,NIU,Tulsa,Tulsa,Macon Emory,"Macon Emory, foul personal",14-33,player_event,125,Macon Emory personal foul (Trevor Polite draws the foul),1,523.0,foul_committed,personal
+6653548,1st Half,125,08:43,NIU,Tulsa,NIU,Trevor Polite,"Trevor Polite, foulon",14-33,player_event,125,Macon Emory personal foul (Trevor Polite draws the foul),1,523.0,foul_drawn,
+6653548,1st Half,132,08:17,NIU,Tulsa,NIU,Brayden Gross,"Brayden Gross, foul shooting",14-33,player_event,133,Brayden Gross shooting foul (Myles Rigsby draws the foul),1,497.0,foul_committed,shooting
+6653548,1st Half,133,08:17,NIU,Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foulon",14-33,player_event,133,Brayden Gross shooting foul (Myles Rigsby draws the foul),1,497.0,foul_drawn,
+6653548,1st Half,148,07:24,NIU,Tulsa,Tulsa,Kobi Williams,"Kobi Williams, foul personal",16-37,player_event,148,Kobi Williams personal foul (Max Weisbrod draws the foul),1,444.0,foul_committed,personal
+6653548,1st Half,149,07:24,NIU,Tulsa,NIU,Max Weisbrod,"Max Weisbrod, foulon",16-37,player_event,148,Kobi Williams personal foul (Max Weisbrod draws the foul),1,444.0,foul_drawn,
+6653548,1st Half,157,06:57,NIU,Tulsa,NIU,Bennett Basich,"Bennett Basich, foul shooting",18-37,player_event,156,Bennett Basich shooting foul (Denton Forsythe draws the foul),1,417.0,foul_committed,shooting
+6653548,1st Half,158,06:57,NIU,Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, foulon",18-37,player_event,156,Bennett Basich shooting foul (Denton Forsythe draws the foul),1,417.0,foul_drawn,
+6653548,1st Half,161,06:35,NIU,Tulsa,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, foul personal",18-39,player_event,160,Mykolaus Ivanauskas personal foul (Derelle Desire draws the foul),1,395.0,foul_committed,personal
+6653548,1st Half,162,06:35,NIU,Tulsa,Tulsa,Derelle Desire,"Derelle Desire, foulon",18-39,player_event,160,Mykolaus Ivanauskas personal foul (Derelle Desire draws the foul),1,395.0,foul_drawn,
+6653548,1st Half,167,06:19,NIU,Tulsa,NIU,Max Weisbrod,"Max Weisbrod, foul shooting",18-40,player_event,165,Max Weisbrod shooting foul (Jaylen Lawal draws the foul),1,379.0,foul_committed,shooting
+6653548,1st Half,168,06:19,NIU,Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, foulon",18-40,player_event,165,Max Weisbrod shooting foul (Jaylen Lawal draws the foul),1,379.0,foul_drawn,
+6653548,1st Half,179,05:57,NIU,Tulsa,Tulsa,Mike Williams III,"Mike Williams III, foul shooting",18-42,player_event,176,Mike Williams III shooting foul (Colin Hardrick draws the foul),1,357.0,foul_committed,shooting
+6653548,1st Half,180,05:57,NIU,Tulsa,NIU,Colin Hardrick,"Colin Hardrick, foulon",18-42,player_event,176,Mike Williams III shooting foul (Colin Hardrick draws the foul),1,357.0,foul_drawn,
+6653548,1st Half,183,05:55,NIU,Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, foul personal",19-42,player_event,179,Denton Forsythe personal foul (Brayden Gross draws the foul),1,355.0,foul_committed,personal
+6653548,1st Half,184,05:55,NIU,Tulsa,NIU,Brayden Gross,"Brayden Gross, foulon",19-42,player_event,179,Denton Forsythe personal foul (Brayden Gross draws the foul),1,355.0,foul_drawn,
+6653548,1st Half,215,03:49,NIU,Tulsa,NIU,Trevor Polite,"Trevor Polite, foul shooting",22-46,player_event,216,Trevor Polite shooting foul (Kaleb Banks draws the foul),1,229.0,foul_committed,shooting
+6653548,1st Half,216,03:49,NIU,Tulsa,Tulsa,Kaleb Banks,"Kaleb Banks, foulon",22-46,player_event,216,Trevor Polite shooting foul (Kaleb Banks draws the foul),1,229.0,foul_drawn,
+6653548,1st Half,233,01:55,NIU,Tulsa,NIU,Brayden Gross,"Brayden Gross, foul personal",24-51,player_event,237,Brayden Gross personal foul (Chris Loofe draws the foul),1,115.0,foul_committed,personal
+6653548,1st Half,234,01:55,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",24-51,player_event,237,Brayden Gross personal foul (Chris Loofe draws the foul),1,115.0,foul_drawn,
+6653548,2nd Half,25,18:00,NIU,Tulsa,Tulsa,Macon Emory,"Macon Emory, foul personal",35-62,player_event,26,Macon Emory personal foul (Brayden Gross draws the foul),2,1080.0,foul_committed,personal
+6653548,2nd Half,26,18:00,NIU,Tulsa,NIU,Brayden Gross,"Brayden Gross, foulon",35-62,player_event,26,Macon Emory personal foul (Brayden Gross draws the foul),2,1080.0,foul_drawn,
+6653548,2nd Half,29,17:43,NIU,Tulsa,NIU,Brayden Gross,"Brayden Gross, foul shooting",35-62,player_event,30,Brayden Gross shooting foul (Jaylen Lawal draws the foul),2,1063.0,foul_committed,shooting
+6653548,2nd Half,30,17:43,NIU,Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, foulon",35-62,player_event,30,Brayden Gross shooting foul (Jaylen Lawal draws the foul),2,1063.0,foul_drawn,
+6653548,2nd Half,38,16:43,NIU,Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foul personal",38-66,player_event,39,Myles Rigsby personal foul (David Douglas Jr. draws the foul),2,1003.0,foul_committed,personal
+6653548,2nd Half,39,16:43,NIU,Tulsa,NIU,David Douglas Jr.,"David Douglas Jr., foulon",38-66,player_event,39,Myles Rigsby personal foul (David Douglas Jr. draws the foul),2,1003.0,foul_drawn,
+6653548,2nd Half,44,16:43,NIU,Tulsa,Tulsa,Macon Emory,"Macon Emory, foul personal",38-66,player_event,44,Macon Emory personal foul (Jack Daugherty draws the foul),2,1003.0,foul_committed,personal
+6653548,2nd Half,45,16:43,NIU,Tulsa,NIU,Jack Daugherty,"Jack Daugherty, foulon",38-66,player_event,44,Macon Emory personal foul (Jack Daugherty draws the foul),2,1003.0,foul_drawn,
+6653548,2nd Half,57,16:00,NIU,Tulsa,NIU,Colin Hardrick,"Colin Hardrick, foul personal",38-66,player_event,56,Colin Hardrick personal foul (Chris Loofe draws the foul),2,960.0,foul_committed,personal
+6653548,2nd Half,58,16:00,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",38-66,player_event,56,Colin Hardrick personal foul (Chris Loofe draws the foul),2,960.0,foul_drawn,
+6653548,2nd Half,63,15:27,NIU,Tulsa,NIU,Trevor Polite,"Trevor Polite, foul personal",38-66,player_event,63,Trevor Polite personal foul (Chris Loofe draws the foul),2,927.0,foul_committed,personal
+6653548,2nd Half,64,15:27,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",38-66,player_event,63,Trevor Polite personal foul (Chris Loofe draws the foul),2,927.0,foul_drawn,
+6653548,2nd Half,69,14:32,NIU,Tulsa,NIU,Jack Daugherty,"Jack Daugherty, foul shooting",41-66,player_event,69,Jack Daugherty shooting foul (Jaylen Lawal draws the foul),2,872.0,foul_committed,shooting
+6653548,2nd Half,70,14:32,NIU,Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, foulon",41-66,player_event,69,Jack Daugherty shooting foul (Jaylen Lawal draws the foul),2,872.0,foul_drawn,
+6653548,2nd Half,78,13:12,NIU,Tulsa,Tulsa,Jaylen Lawal,"Jaylen Lawal, foul personal",44-73,player_event,79,Jaylen Lawal personal foul (Trevor Polite draws the foul),2,792.0,foul_committed,personal
+6653548,2nd Half,79,13:12,NIU,Tulsa,NIU,Trevor Polite,"Trevor Polite, foulon",44-73,player_event,79,Jaylen Lawal personal foul (Trevor Polite draws the foul),2,792.0,foul_drawn,
+6653548,2nd Half,88,12:56,NIU,Tulsa,NIU,Bennett Basich,"Bennett Basich, foul personal",44-73,player_event,89,Bennett Basich personal foul (Myles Rigsby draws the foul),2,776.0,foul_committed,personal
+6653548,2nd Half,89,12:56,NIU,Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foulon",44-73,player_event,89,Bennett Basich personal foul (Myles Rigsby draws the foul),2,776.0,foul_drawn,
+6653548,2nd Half,90,12:41,NIU,Tulsa,NIU,Bennett Basich,"Bennett Basich, foul personal",44-73,player_event,90,Bennett Basich personal foul (Denton Forsythe draws the foul),2,761.0,foul_committed,personal
+6653548,2nd Half,91,12:41,NIU,Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, foulon",44-73,player_event,90,Bennett Basich personal foul (Denton Forsythe draws the foul),2,761.0,foul_drawn,
+6653548,2nd Half,106,11:21,NIU,Tulsa,Tulsa,Kobi Williams,"Kobi Williams, foul shooting",46-74,player_event,109,Kobi Williams shooting foul (David Douglas Jr. draws the foul),2,681.0,foul_committed,shooting
+6653548,2nd Half,107,11:21,NIU,Tulsa,NIU,David Douglas Jr.,"David Douglas Jr., foulon",46-74,player_event,109,Kobi Williams shooting foul (David Douglas Jr. draws the foul),2,681.0,foul_drawn,
+6653548,2nd Half,135,09:45,NIU,Tulsa,Tulsa,Mike Williams III,"Mike Williams III, foul shooting",52-80,player_event,138,Mike Williams III shooting foul (Colin Hardrick draws the foul),2,585.0,foul_committed,shooting
+6653548,2nd Half,136,09:45,NIU,Tulsa,NIU,Colin Hardrick,"Colin Hardrick, foulon",52-80,player_event,138,Mike Williams III shooting foul (Colin Hardrick draws the foul),2,585.0,foul_drawn,
+6653548,2nd Half,143,08:40,NIU,Tulsa,Tulsa,Mike Williams III,"Mike Williams III, foul personal",54-80,player_event,148,Mike Williams III personal foul (Colin Hardrick draws the foul),2,520.0,foul_committed,personal
+6653548,2nd Half,144,08:40,NIU,Tulsa,NIU,Colin Hardrick,"Colin Hardrick, foulon",54-80,player_event,148,Mike Williams III personal foul (Colin Hardrick draws the foul),2,520.0,foul_drawn,
+6653548,2nd Half,156,08:07,NIU,Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, foul personal",54-82,player_event,161,Aleksa Dimitrijevic personal foul (Akiva McBirney-Griffin draws the foul),2,487.0,foul_committed,personal
+6653548,2nd Half,157,08:07,NIU,Tulsa,NIU,Akiva McBirney-Griffin,"Akiva McBirney-Griffin, foulon",54-82,player_event,161,Aleksa Dimitrijevic personal foul (Akiva McBirney-Griffin draws the foul),2,487.0,foul_drawn,
+6653548,2nd Half,164,07:57,NIU,Tulsa,NIU,Akiva McBirney-Griffin,"Akiva McBirney-Griffin, foul personal",56-82,player_event,169,Akiva McBirney-Griffin personal foul (Derelle Desire draws the foul),2,477.0,foul_committed,personal
+6653548,2nd Half,165,07:57,NIU,Tulsa,Tulsa,Derelle Desire,"Derelle Desire, foulon",56-82,player_event,169,Akiva McBirney-Griffin personal foul (Derelle Desire draws the foul),2,477.0,foul_drawn,
+6653548,2nd Half,188,06:13,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foul shooting",63-84,player_event,195,Chris Loofe shooting foul (David Douglas Jr. draws the foul),2,373.0,foul_committed,shooting
+6653548,2nd Half,189,06:13,NIU,Tulsa,NIU,David Douglas Jr.,"David Douglas Jr., foulon",63-84,player_event,195,Chris Loofe shooting foul (David Douglas Jr. draws the foul),2,373.0,foul_drawn,
+6653548,2nd Half,192,05:58,NIU,Tulsa,NIU,Trevor Polite,"Trevor Polite, foul shooting",64-84,player_event,198,Trevor Polite shooting foul (Macon Emory draws the foul),2,358.0,foul_committed,shooting
+6653548,2nd Half,193,05:58,NIU,Tulsa,Tulsa,Macon Emory,"Macon Emory, foulon",64-84,player_event,198,Trevor Polite shooting foul (Macon Emory draws the foul),2,358.0,foul_drawn,
+6653548,2nd Half,198,05:57,NIU,Tulsa,NIU,Max Weisbrod,"Max Weisbrod, foul personal",64-85,player_event,203,Max Weisbrod personal foul (Chris Loofe draws the foul),2,357.0,foul_committed,personal
+6653548,2nd Half,199,05:57,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",64-85,player_event,203,Max Weisbrod personal foul (Chris Loofe draws the foul),2,357.0,foul_drawn,
+6653548,2nd Half,200,05:42,NIU,Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foul shooting",64-87,player_event,204,Myles Rigsby shooting foul (Akiva McBirney-Griffin draws the foul),2,342.0,foul_committed,shooting
+6653548,2nd Half,201,05:42,NIU,Tulsa,NIU,Akiva McBirney-Griffin,"Akiva McBirney-Griffin, foulon",64-87,player_event,204,Myles Rigsby shooting foul (Akiva McBirney-Griffin draws the foul),2,342.0,foul_drawn,
+6653548,2nd Half,202,05:31,NIU,Tulsa,NIU,Max Weisbrod,"Max Weisbrod, foul personal",66-87,player_event,205,Max Weisbrod personal foul (Chris Loofe draws the foul),2,331.0,foul_committed,personal
+6653548,2nd Half,203,05:31,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",66-87,player_event,205,Max Weisbrod personal foul (Chris Loofe draws the foul),2,331.0,foul_drawn,
+6653548,2nd Half,218,03:49,NIU,Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, foul personal",69-89,player_event,222,Myles Rigsby personal foul (Mykolaus Ivanauskas draws the foul),2,229.0,foul_committed,personal
+6653548,2nd Half,219,03:49,NIU,Tulsa,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, foulon",69-89,player_event,222,Myles Rigsby personal foul (Mykolaus Ivanauskas draws the foul),2,229.0,foul_drawn,
+6653548,2nd Half,225,03:22,NIU,Tulsa,NIU,Trevor Polite,"Trevor Polite, foul shooting",71-91,player_event,228,Trevor Polite shooting foul (Chris Loofe draws the foul),2,202.0,foul_committed,shooting
+6653548,2nd Half,226,03:22,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",71-91,player_event,228,Trevor Polite shooting foul (Chris Loofe draws the foul),2,202.0,foul_drawn,
+6653548,2nd Half,243,01:26,NIU,Tulsa,NIU,Uzziah Buntyn,"Uzziah Buntyn, foul shooting",73-92,player_event,248,Uzziah Buntyn shooting foul (Chris Loofe draws the foul),2,86.0,foul_committed,shooting
+6653548,2nd Half,244,01:26,NIU,Tulsa,Tulsa,Chris Loofe,"Chris Loofe, foulon",73-92,player_event,248,Uzziah Buntyn shooting foul (Chris Loofe draws the foul),2,86.0,foul_drawn,
+6653548,2nd Half,269,00:30,NIU,Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, foul personal",73-94,player_event,274,Aleksa Dimitrijevic personal foul (Akiva McBirney-Griffin draws the foul),2,30.0,foul_committed,personal
+6653548,2nd Half,270,00:30,NIU,Tulsa,NIU,Akiva McBirney-Griffin,"Akiva McBirney-Griffin, foulon",73-94,player_event,274,Aleksa Dimitrijevic personal foul (Akiva McBirney-Griffin draws the foul),2,30.0,foul_drawn,

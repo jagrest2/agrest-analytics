@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651772,1st Half,4,19:15,Milwaukee,Santa Clara,Milwaukee,Nate Malosa,"Nate Malosa, turnover badpass",0-3,player_event,4,Nate Malosa turnover (bad pass),1,1155.0,turnover,player,bad_pass
+6651772,1st Half,20,17:36,Milwaukee,Santa Clara,Milwaukee,Tre Norman,"Tre Norman, turnover lostball",0-8,player_event,22,Tre Norman turnover (lost ball),1,1056.0,turnover,player,lost_ball
+6651772,1st Half,28,16:52,Milwaukee,Santa Clara,Milwaukee,Isaiah Dorceus,"Isaiah Dorceus, turnover badpass",0-10,player_event,32,Isaiah Dorceus turnover (bad pass),1,1012.0,turnover,player,bad_pass
+6651772,1st Half,36,16:23,Milwaukee,Santa Clara,Milwaukee,Tre Norman,"Tre Norman, turnover badpass",0-10,player_event,40,Tre Norman turnover (bad pass),1,983.0,turnover,player,bad_pass
+6651772,1st Half,42,16:01,Milwaukee,Santa Clara,Milwaukee,Tre Norman,"Tre Norman, turnover badpass",0-12,player_event,46,Tre Norman turnover (bad pass),1,961.0,turnover,player,bad_pass
+6651772,1st Half,54,15:37,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, turnover lostball",0-12,player_event,58,Danilo Jovanovich turnover (lost ball),1,937.0,turnover,player,lost_ball
+6651772,1st Half,56,15:20,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, turnover offensive",0-12,player_event,60,Elijah Mahi turnover (offensive foul),1,920.0,turnover,player,offensive
+6651772,1st Half,57,15:05,Milwaukee,Santa Clara,Milwaukee,Tre Norman,"Tre Norman, turnover badpass",0-12,player_event,61,Tre Norman turnover (bad pass),1,905.0,turnover,player,bad_pass
+6651772,1st Half,82,13:15,Milwaukee,Santa Clara,Santa Clara,Brad Longcor III,"Brad Longcor III, turnover badpass",3-14,player_event,91,Brad Longcor III turnover (bad pass),1,795.0,turnover,player,bad_pass
+6651772,1st Half,84,13:11,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, turnover lostball",3-14,player_event,93,Danilo Jovanovich turnover (lost ball),1,791.0,turnover,player,lost_ball
+6651772,1st Half,119,10:39,Milwaukee,Santa Clara,Santa Clara,Fedor Zugic,"Fedor Zugic, turnover badpass",7-20,player_event,128,Fedor Zugic turnover (bad pass),1,639.0,turnover,player,bad_pass
+6651772,1st Half,122,10:25,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, turnover lostball",7-20,player_event,131,Danilo Jovanovich turnover (lost ball),1,625.0,turnover,player,lost_ball
+6651772,1st Half,145,08:34,Milwaukee,Santa Clara,Milwaukee,Dylan Omweno,"Dylan Omweno, turnover badpass",12-23,player_event,152,Dylan Omweno turnover (bad pass),1,514.0,turnover,player,bad_pass
+6651772,1st Half,175,06:33,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, turnover badpass",15-29,player_event,182,Elijah Mahi turnover (bad pass),1,393.0,turnover,player,bad_pass
+6651772,1st Half,182,05:47,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, turnover badpass",15-31,player_event,191,Danilo Jovanovich turnover (bad pass),1,347.0,turnover,player,bad_pass
+6651772,1st Half,209,03:52,Milwaukee,Santa Clara,Santa Clara,Thierry Darlan,"Thierry Darlan, turnover badpass",20-38,player_event,218,Thierry Darlan turnover (bad pass),1,232.0,turnover,player,bad_pass
+6651772,1st Half,217,03:40,Milwaukee,Santa Clara,Milwaukee,Team,"Team, turnover offensive",20-40,player_event,226,Team turnover (offensive foul),1,220.0,turnover,team,offensive
+6651772,1st Half,220,03:31,Milwaukee,Santa Clara,Milwaukee,Nate Malosa,"Nate Malosa, turnover lostball",20-43,player_event,229,Nate Malosa turnover (lost ball),1,211.0,turnover,player,lost_ball
+6651772,2nd Half,18,18:37,Milwaukee,Santa Clara,Milwaukee,Tre Norman,"Tre Norman, turnover badpass",29-48,player_event,20,Tre Norman turnover (bad pass),2,1117.0,turnover,player,bad_pass
+6651772,2nd Half,87,13:29,Milwaukee,Santa Clara,Milwaukee,Isaiah Dorceus,"Isaiah Dorceus, turnover lostball",40-65,player_event,95,Isaiah Dorceus turnover (lost ball),2,809.0,turnover,player,lost_ball
+6651772,2nd Half,103,12:07,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, turnover traveling",44-73,player_event,109,Danilo Jovanovich turnover (traveling),2,727.0,turnover,player,travel
+6651772,2nd Half,118,10:36,Milwaukee,Santa Clara,Santa Clara,Sidi Gueye,"Sidi Gueye, turnover offensive",50-79,player_event,125,Sidi Gueye turnover (offensive foul),2,636.0,turnover,player,offensive
+6651772,2nd Half,129,10:00,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, turnover traveling",52-79,player_event,137,Elijah Mahi turnover (traveling),2,600.0,turnover,player,travel
+6651772,2nd Half,177,07:22,Milwaukee,Santa Clara,Santa Clara,David Castillo,"David Castillo, turnover offensive",60-82,player_event,185,David Castillo turnover (offensive foul),2,442.0,turnover,player,offensive
+6651772,2nd Half,192,06:08,Milwaukee,Santa Clara,Milwaukee,Nate Malosa,"Nate Malosa, turnover traveling",60-82,player_event,202,Nate Malosa turnover (traveling),2,368.0,turnover,player,travel
+6651772,2nd Half,202,05:08,Milwaukee,Santa Clara,Santa Clara,Sidi Gueye,"Sidi Gueye, turnover offensive",63-84,player_event,212,Sidi Gueye turnover (offensive foul),2,308.0,turnover,player,offensive
+6651772,2nd Half,209,04:37,Milwaukee,Santa Clara,Santa Clara,Sidi Gueye,"Sidi Gueye, turnover badpass",63-84,player_event,221,Sidi Gueye turnover (bad pass),2,277.0,turnover,player,bad_pass
+6651772,2nd Half,228,03:39,Milwaukee,Santa Clara,Milwaukee,Al Amadou,"Al Amadou, turnover badpass",63-85,player_event,243,Al Amadou turnover (bad pass),2,219.0,turnover,player,bad_pass
+6651772,2nd Half,232,03:28,Milwaukee,Santa Clara,Santa Clara,Brad Longcor III,"Brad Longcor III, turnover traveling",63-85,player_event,247,Brad Longcor III turnover (traveling),2,208.0,turnover,player,travel

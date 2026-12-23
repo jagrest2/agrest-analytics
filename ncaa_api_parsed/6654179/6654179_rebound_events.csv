@@ -1,0 +1,79 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654179,1st Half,3,19:27,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",0-0,player_event,4,David Burnett defensive rebound,1,1167.0,rebound,defensive,player,False
+6654179,1st Half,7,19:27,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",0-0,player_event,7,Team defensive rebound,1,1167.0,rebound,defensive,team,False
+6654179,1st Half,9,19:22,Delaware St.,Navy,Delaware St.,Anthony Parker,"Anthony Parker, rebound defensive",0-0,player_event,9,Anthony Parker defensive rebound,1,1162.0,rebound,defensive,player,False
+6654179,1st Half,17,19:00,Delaware St.,Navy,Delaware St.,Anthony Parker,"Anthony Parker, rebound defensive",2-3,player_event,16,Anthony Parker defensive rebound,1,1140.0,rebound,defensive,player,False
+6654179,1st Half,22,18:16,Delaware St.,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",2-3,player_event,22,Jerry Ashley Jr. defensive rebound,1,1096.0,rebound,defensive,player,False
+6654179,1st Half,30,17:15,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",4-5,player_event,31,David Burnett defensive rebound,1,1035.0,rebound,defensive,player,False
+6654179,1st Half,34,17:09,Delaware St.,Navy,Delaware St.,Team,"Team, rebound defensive",4-5,player_event,35,Team defensive rebound,1,1029.0,rebound,defensive,team,False
+6654179,1st Half,39,16:32,Delaware St.,Navy,Delaware St.,Nasir Muhammad,"Nasir Muhammad, rebound defensive",6-5,player_event,41,Nasir Muhammad defensive rebound,1,992.0,rebound,defensive,player,False
+6654179,1st Half,44,16:09,Delaware St.,Navy,Navy,Jordan Pennick,"Jordan Pennick, rebound defensive",6-7,player_event,47,Jordan Pennick defensive rebound,1,969.0,rebound,defensive,player,False
+6654179,1st Half,49,15:27,Delaware St.,Navy,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",6-9,player_event,52,Jinwoo Kim defensive rebound,1,927.0,rebound,defensive,player,False
+6654179,1st Half,53,14:56,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",6-12,player_event,57,Team defensive rebound,1,896.0,rebound,defensive,team,False
+6654179,1st Half,55,14:40,Delaware St.,Navy,Delaware St.,Farouk Muntari,"Farouk Muntari, rebound defensive",6-12,player_event,60,Farouk Muntari defensive rebound,1,880.0,rebound,defensive,player,False
+6654179,1st Half,57,14:32,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",6-12,player_event,63,David Burnett defensive rebound,1,872.0,rebound,defensive,player,False
+6654179,1st Half,61,14:15,Delaware St.,Navy,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",6-12,player_event,68,Jinwoo Kim defensive rebound,1,855.0,rebound,defensive,player,False
+6654179,1st Half,79,12:30,Delaware St.,Navy,Delaware St.,Farouk Muntari,"Farouk Muntari, rebound defensive",12-12,player_event,87,Farouk Muntari defensive rebound,1,750.0,rebound,defensive,player,False
+6654179,1st Half,96,11:09,Delaware St.,Navy,Delaware St.,Gideon Ekukwai,"Gideon Ekukwai, rebound defensive",17-15,player_event,105,Gideon Ekukwai defensive rebound,1,669.0,rebound,defensive,player,False
+6654179,1st Half,98,11:01,Delaware St.,Navy,Navy,Jordan Pennick,"Jordan Pennick, rebound defensive",17-15,player_event,108,Jordan Pennick defensive rebound,1,661.0,rebound,defensive,player,False
+6654179,1st Half,100,10:47,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",17-15,player_event,111,David Burnett defensive rebound,1,647.0,rebound,defensive,player,False
+6654179,1st Half,102,10:47,Delaware St.,Navy,Delaware St.,Isaiah Sullivan,"Isaiah Sullivan, rebound defensive",17-15,player_event,114,Isaiah Sullivan defensive rebound,1,647.0,rebound,defensive,player,False
+6654179,1st Half,112,10:26,Delaware St.,Navy,Delaware St.,Team,"Team, rebound defensive",17-15,player_event,123,Team defensive rebound,1,626.0,rebound,defensive,team,False
+6654179,1st Half,120,09:04,Delaware St.,Navy,Delaware St.,Team,"Team, rebound defensive",20-18,player_event,131,Team defensive rebound,1,544.0,rebound,defensive,team,False
+6654179,1st Half,133,08:06,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",20-18,player_event,143,David Burnett defensive rebound,1,486.0,rebound,defensive,player,False
+6654179,1st Half,144,07:42,Delaware St.,Navy,Delaware St.,Team,"Team, rebound defensive",20-21,player_event,153,Team defensive rebound,1,462.0,rebound,defensive,team,False
+6654179,1st Half,146,07:39,Delaware St.,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",20-21,player_event,155,Jerry Ashley Jr. defensive rebound,1,459.0,rebound,defensive,player,False
+6654179,1st Half,150,07:28,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",20-22,player_event,158,Team defensive rebound,1,448.0,rebound,defensive,team,False
+6654179,1st Half,156,07:26,Delaware St.,Navy,Delaware St.,Joshua Obiora,"Joshua Obiora, rebound defensive",20-22,player_event,164,Joshua Obiora defensive rebound,1,446.0,rebound,defensive,player,False
+6654179,1st Half,168,05:40,Delaware St.,Navy,Navy,Cooper Jackson,"Cooper Jackson, rebound defensive",25-24,player_event,176,Cooper Jackson defensive rebound,1,340.0,rebound,defensive,player,False
+6654179,1st Half,170,05:20,Delaware St.,Navy,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",25-24,player_event,179,Jinwoo Kim defensive rebound,1,320.0,rebound,defensive,player,False
+6654179,1st Half,172,05:14,Delaware St.,Navy,Delaware St.,Nasir Muhammad,"Nasir Muhammad, rebound defensive",25-24,player_event,182,Nasir Muhammad defensive rebound,1,314.0,rebound,defensive,player,False
+6654179,1st Half,175,04:52,Delaware St.,Navy,Delaware St.,Team,"Team, rebound defensive",25-24,player_event,186,Team defensive rebound,1,292.0,rebound,defensive,team,False
+6654179,1st Half,191,03:51,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",25-24,player_event,202,Team defensive rebound,1,231.0,rebound,defensive,team,False
+6654179,1st Half,194,03:32,Delaware St.,Navy,Delaware St.,Nasir Muhammad,"Nasir Muhammad, rebound defensive",25-24,player_event,206,Nasir Muhammad defensive rebound,1,212.0,rebound,defensive,player,False
+6654179,1st Half,196,03:24,Delaware St.,Navy,Navy,Justin Nordin,"Justin Nordin, rebound defensive",25-24,player_event,209,Justin Nordin defensive rebound,1,204.0,rebound,defensive,player,False
+6654179,1st Half,200,03:09,Delaware St.,Navy,Delaware St.,Farouk Muntari,"Farouk Muntari, rebound defensive",25-24,player_event,214,Farouk Muntari defensive rebound,1,189.0,rebound,defensive,player,False
+6654179,1st Half,213,01:41,Delaware St.,Navy,Delaware St.,Nehemiah Reedus,"Nehemiah Reedus, rebound defensive",27-26,player_event,227,Nehemiah Reedus defensive rebound,1,101.0,rebound,defensive,player,False
+6654179,1st Half,215,01:36,Delaware St.,Navy,Delaware St.,Isaiah Sullivan,"Isaiah Sullivan, rebound defensive",27-26,player_event,230,Isaiah Sullivan defensive rebound,1,96.0,rebound,defensive,player,False
+6654179,1st Half,219,01:22,Delaware St.,Navy,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",27-26,player_event,235,Jinwoo Kim defensive rebound,1,82.0,rebound,defensive,player,False
+6654179,1st Half,227,00:56,Delaware St.,Navy,Navy,Jordan Pennick,"Jordan Pennick, rebound defensive",27-28,player_event,242,Jordan Pennick defensive rebound,1,56.0,rebound,defensive,player,False
+6654179,1st Half,231,00:27,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",27-30,player_event,247,Team defensive rebound,1,27.0,rebound,defensive,team,False
+6654179,1st Half,235,00:01,Delaware St.,Navy,Delaware St.,Isaiah Sullivan,"Isaiah Sullivan, rebound defensive",27-32,player_event,251,Isaiah Sullivan defensive rebound,1,1.0,rebound,defensive,player,False
+6654179,2nd Half,8,19:44,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",29-32,player_event,9,David Burnett defensive rebound,2,1184.0,rebound,defensive,player,False
+6654179,2nd Half,12,19:00,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",29-34,player_event,14,David Burnett defensive rebound,2,1140.0,rebound,defensive,player,False
+6654179,2nd Half,23,17:46,Delaware St.,Navy,Delaware St.,Nehemiah Reedus,"Nehemiah Reedus, rebound defensive",29-36,player_event,22,Nehemiah Reedus defensive rebound,2,1066.0,rebound,defensive,player,False
+6654179,2nd Half,29,17:19,Delaware St.,Navy,Delaware St.,Joshua Obiora,"Joshua Obiora, rebound defensive",31-36,player_event,28,Joshua Obiora defensive rebound,2,1039.0,rebound,defensive,player,False
+6654179,2nd Half,31,17:00,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",31-36,player_event,31,Team defensive rebound,2,1020.0,rebound,defensive,team,False
+6654179,2nd Half,38,16:23,Delaware St.,Navy,Delaware St.,Joshua Obiora,"Joshua Obiora, rebound defensive",33-36,player_event,38,Joshua Obiora defensive rebound,2,983.0,rebound,defensive,player,False
+6654179,2nd Half,42,15:54,Delaware St.,Navy,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",33-36,player_event,42,Jinwoo Kim defensive rebound,2,954.0,rebound,defensive,player,False
+6654179,2nd Half,53,15:35,Delaware St.,Navy,Delaware St.,Team,"Team, rebound defensive",33-36,player_event,53,Team defensive rebound,2,935.0,rebound,defensive,team,False
+6654179,2nd Half,57,15:20,Delaware St.,Navy,Delaware St.,Team,"Team, rebound defensive",33-36,player_event,56,Team defensive rebound,2,920.0,rebound,defensive,team,False
+6654179,2nd Half,61,15:19,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",33-36,player_event,60,Team defensive rebound,2,919.0,rebound,defensive,team,False
+6654179,2nd Half,65,14:19,Delaware St.,Navy,Delaware St.,Farouk Muntari,"Farouk Muntari, rebound defensive",33-38,player_event,65,Farouk Muntari defensive rebound,2,859.0,rebound,defensive,player,False
+6654179,2nd Half,80,12:56,Delaware St.,Navy,Delaware St.,Nehemiah Reedus,"Nehemiah Reedus, rebound defensive",38-38,player_event,80,Nehemiah Reedus defensive rebound,2,776.0,rebound,defensive,player,False
+6654179,2nd Half,82,12:52,Delaware St.,Navy,Navy,Sean Griffin,"Sean Griffin, rebound defensive",38-38,player_event,83,Sean Griffin defensive rebound,2,772.0,rebound,defensive,player,False
+6654179,2nd Half,85,12:13,Delaware St.,Navy,Navy,Sean Griffin,"Sean Griffin, rebound defensive",38-41,player_event,87,Sean Griffin defensive rebound,2,733.0,rebound,defensive,player,False
+6654179,2nd Half,97,11:34,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",38-43,player_event,98,Team defensive rebound,2,694.0,rebound,defensive,team,False
+6654179,2nd Half,99,11:31,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",38-43,player_event,100,David Burnett defensive rebound,2,691.0,rebound,defensive,player,False
+6654179,2nd Half,101,11:10,Delaware St.,Navy,Delaware St.,Anthony Parker,"Anthony Parker, rebound defensive",38-43,player_event,103,Anthony Parker defensive rebound,2,670.0,rebound,defensive,player,False
+6654179,2nd Half,113,09:40,Delaware St.,Navy,Navy,Sean Griffin,"Sean Griffin, rebound defensive",43-49,player_event,116,Sean Griffin defensive rebound,2,580.0,rebound,defensive,player,False
+6654179,2nd Half,117,09:01,Delaware St.,Navy,Navy,Jordan Pennick,"Jordan Pennick, rebound defensive",43-49,player_event,121,Jordan Pennick defensive rebound,2,541.0,rebound,defensive,player,False
+6654179,2nd Half,127,08:07,Delaware St.,Navy,Delaware St.,Joshua Obiora,"Joshua Obiora, rebound defensive",45-53,player_event,129,Joshua Obiora defensive rebound,2,487.0,rebound,defensive,player,False
+6654179,2nd Half,136,07:37,Delaware St.,Navy,Delaware St.,Farouk Muntari,"Farouk Muntari, rebound defensive",48-53,player_event,138,Farouk Muntari defensive rebound,2,457.0,rebound,defensive,player,False
+6654179,2nd Half,139,07:10,Delaware St.,Navy,Delaware St.,Anthony Parker,"Anthony Parker, rebound defensive",48-53,player_event,142,Anthony Parker defensive rebound,2,430.0,rebound,defensive,player,False
+6654179,2nd Half,146,06:41,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",50-53,player_event,150,David Burnett defensive rebound,2,401.0,rebound,defensive,player,False
+6654179,2nd Half,153,06:37,Delaware St.,Navy,Navy,Sean Griffin,"Sean Griffin, rebound defensive",50-53,player_event,156,Sean Griffin defensive rebound,2,397.0,rebound,defensive,player,False
+6654179,2nd Half,155,06:37,Delaware St.,Navy,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",50-53,player_event,158,Jinwoo Kim defensive rebound,2,397.0,rebound,defensive,player,False
+6654179,2nd Half,157,06:17,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",50-53,player_event,161,David Burnett defensive rebound,2,377.0,rebound,defensive,player,False
+6654179,2nd Half,164,05:14,Delaware St.,Navy,Delaware St.,Nehemiah Reedus,"Nehemiah Reedus, rebound defensive",50-53,player_event,169,Nehemiah Reedus defensive rebound,2,314.0,rebound,defensive,player,False
+6654179,2nd Half,166,04:59,Delaware St.,Navy,Delaware St.,Nehemiah Reedus,"Nehemiah Reedus, rebound defensive",50-53,player_event,172,Nehemiah Reedus defensive rebound,2,299.0,rebound,defensive,player,False
+6654179,2nd Half,170,04:41,Delaware St.,Navy,Navy,David Burnett,"David Burnett, rebound defensive",50-53,player_event,177,David Burnett defensive rebound,2,281.0,rebound,defensive,player,False
+6654179,2nd Half,177,04:16,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",50-55,player_event,183,Team defensive rebound,2,256.0,rebound,defensive,team,False
+6654179,2nd Half,185,03:17,Delaware St.,Navy,Navy,Jinwoo Kim,"Jinwoo Kim, rebound defensive",52-58,player_event,192,Jinwoo Kim defensive rebound,2,197.0,rebound,defensive,player,False
+6654179,2nd Half,198,02:11,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",52-60,player_event,203,Team defensive rebound,2,131.0,rebound,defensive,team,False
+6654179,2nd Half,200,02:10,Delaware St.,Navy,Delaware St.,Joshua Obiora,"Joshua Obiora, rebound defensive",52-60,player_event,205,Joshua Obiora defensive rebound,2,130.0,rebound,defensive,player,False
+6654179,2nd Half,204,01:19,Delaware St.,Navy,Navy,Jerry Ashley Jr.,"Jerry Ashley Jr., rebound defensive",52-60,player_event,210,Jerry Ashley Jr. defensive rebound,2,79.0,rebound,defensive,player,False
+6654179,2nd Half,232,00:32,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",56-65,player_event,236,Team defensive rebound,2,32.0,rebound,defensive,team,False
+6654179,2nd Half,242,00:25,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",58-66,player_event,245,Team defensive rebound,2,25.0,rebound,defensive,team,False
+6654179,2nd Half,246,00:23,Delaware St.,Navy,Delaware St.,Nehemiah Reedus,"Nehemiah Reedus, rebound defensive",58-66,player_event,249,Nehemiah Reedus defensive rebound,2,23.0,rebound,defensive,player,False
+6654179,2nd Half,248,00:19,Delaware St.,Navy,Navy,Team,"Team, rebound defensive",58-66,player_event,252,Team defensive rebound,2,19.0,rebound,defensive,team,False

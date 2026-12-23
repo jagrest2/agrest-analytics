@@ -1,0 +1,39 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6647305,1st Half,132,09:32:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, freethrow 1of2   made",21-24,player_event,1,572.0,free_throw,1,2,made,False,False,False
+6647305,1st Half,133,09:32:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, freethrow 2of2   missed",21-24,player_event,1,572.0,free_throw,2,2,missed,False,False,False
+6647305,1st Half,148,08:58:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, freethrow 1of1   missed",23-24,player_event,1,538.0,free_throw,1,1,missed,False,False,False
+6647305,1st Half,152,08:42:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, freethrow 1of2 2ndchance;  made",24-24,player_event,1,522.0,free_throw,1,2,made,False,True,False
+6647305,1st Half,157,08:42:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, freethrow 2of2 2ndchance;  made",25-24,player_event,1,522.0,free_throw,2,2,made,False,True,False
+6647305,1st Half,193,07:00:00,Pepperdine,Cornell,Cornell,Jacob Beccles,"Jacob Beccles, freethrow 1of2 fastbreak;fromturnover;  made",25-27,player_event,1,420.0,free_throw,1,2,made,True,False,True
+6647305,1st Half,197,06:59:00,Pepperdine,Cornell,Cornell,Jacob Beccles,"Jacob Beccles, freethrow 2of2 fastbreak;fromturnover;  missed",25-27,player_event,1,419.0,free_throw,2,2,missed,True,False,True
+6647305,1st Half,225,05:34:00,Pepperdine,Cornell,Pepperdine,Will McClendon,"Will McClendon, freethrow 1of2 fastbreak;  made",26-30,player_event,1,334.0,free_throw,1,2,made,True,False,False
+6647305,1st Half,226,05:34:00,Pepperdine,Cornell,Pepperdine,Will McClendon,"Will McClendon, freethrow 2of2 fastbreak;  made",27-30,player_event,1,334.0,free_throw,2,2,made,True,False,False
+6647305,1st Half,236,04:50:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, freethrow 1of2   missed",27-30,player_event,1,290.0,free_throw,1,2,missed,False,False,False
+6647305,1st Half,239,04:49:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, freethrow 2of2   missed",27-30,player_event,1,289.0,free_throw,2,2,missed,False,False,False
+6647305,1st Half,253,04:15:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, freethrow 2of2   made",30-32,player_event,1,255.0,free_throw,2,2,made,False,False,False
+6647305,1st Half,259,04:15:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, freethrow 1of2   missed",29-32,player_event,1,255.0,free_throw,1,2,missed,False,False,False
+6647305,1st Half,293,02:09:00,Pepperdine,Cornell,Cornell,Mateen Rafiq,"Mateen Rafiq, freethrow 1of1 2ndchance;  made",34-40,player_event,1,129.0,free_throw,1,1,made,False,True,False
+6647305,1st Half,312,00:57:40,Pepperdine,Cornell,Cornell,Anthony Nimani,"Anthony Nimani, freethrow 1of2   made",37-45,player_event,1,57.4,free_throw,1,2,made,False,False,False
+6647305,1st Half,315,00:57:40,Pepperdine,Cornell,Cornell,Anthony Nimani,"Anthony Nimani, freethrow 2of2   made",37-46,player_event,1,57.4,free_throw,2,2,made,False,False,False
+6647305,2nd Half,91,14:13:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, freethrow 1of1 2ndchance;  made",52-62,player_event,2,853.0,free_throw,1,1,made,False,True,False
+6647305,2nd Half,102,13:12:00,Pepperdine,Cornell,Pepperdine,Will McClendon,"Will McClendon, freethrow 2of2 fastbreak;  made",53-66,player_event,2,792.0,free_throw,2,2,made,True,False,False
+6647305,2nd Half,116,13:12:00,Pepperdine,Cornell,Pepperdine,Will McClendon,"Will McClendon, freethrow 1of2 fastbreak;  missed",52-66,player_event,2,792.0,free_throw,1,2,missed,True,False,False
+6647305,2nd Half,128,12:10:00,Pepperdine,Cornell,Pepperdine,Anthony Robinson,"Anthony Robinson, freethrow 1of1 2ndchance;fromturnover;  made",58-68,player_event,2,730.0,free_throw,1,1,made,False,True,True
+6647305,2nd Half,148,10:56:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, freethrow 2of2 fromturnover;  made",63-72,player_event,2,656.0,free_throw,2,2,made,False,False,True
+6647305,2nd Half,149,10:56:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, freethrow 1of2 fromturnover;  made",62-72,player_event,2,656.0,free_throw,1,2,made,False,False,True
+6647305,2nd Half,163,09:56:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, freethrow 1of2 fastbreak;fromturnover;  made",66-75,player_event,2,596.0,free_throw,1,2,made,True,False,True
+6647305,2nd Half,168,09:55:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, freethrow 2of2 fastbreak;fromturnover;  missed",66-75,player_event,2,595.0,free_throw,2,2,missed,True,False,True
+6647305,2nd Half,185,08:53:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, freethrow 2of2   made",70-78,player_event,2,533.0,free_throw,2,2,made,False,False,False
+6647305,2nd Half,186,08:53:00,Pepperdine,Cornell,Pepperdine,Petar Majstorovic,"Petar Majstorovic, freethrow 1of2   made",69-78,player_event,2,533.0,free_throw,1,2,made,False,False,False
+6647305,2nd Half,206,07:29:00,Pepperdine,Cornell,Pepperdine,Evan Haywood,"Evan Haywood, freethrow 2of2 fastbreak;  made",72-80,player_event,2,449.0,free_throw,2,2,made,True,False,False
+6647305,2nd Half,212,07:29:00,Pepperdine,Cornell,Pepperdine,Evan Haywood,"Evan Haywood, freethrow 1of2 fastbreak;  made",71-80,player_event,2,449.0,free_throw,1,2,made,True,False,False
+6647305,2nd Half,225,06:03:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, freethrow 2of2   made",73-82,player_event,2,363.0,free_throw,2,2,made,False,False,False
+6647305,2nd Half,228,06:03:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, freethrow 1of2   missed",72-82,player_event,2,363.0,free_throw,1,2,missed,False,False,False
+6647305,2nd Half,276,02:23:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, freethrow 2of2 fromturnover;  made",80-82,player_event,2,143.0,free_throw,2,2,made,False,False,True
+6647305,2nd Half,278,02:23:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, freethrow 1of2 fromturnover;  missed",79-82,player_event,2,143.0,free_throw,1,2,missed,False,False,True
+6647305,2nd Half,288,01:28:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, freethrow 1of2   made",80-83,player_event,2,88.0,free_throw,1,2,made,False,False,False
+6647305,2nd Half,291,01:28:00,Pepperdine,Cornell,Cornell,Kaspar Sepp,"Kaspar Sepp, freethrow 2of2   made",80-84,player_event,2,88.0,free_throw,2,2,made,False,False,False
+6647305,2nd Half,293,01:16:00,Pepperdine,Cornell,Pepperdine,Alex Constanza,"Alex Constanza, freethrow 1of1   made",83-84,player_event,2,76.0,free_throw,1,1,made,False,False,False
+6647305,2nd Half,303,00:30:50,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, freethrow 1of2   missed",85-84,player_event,2,30.5,free_throw,1,2,missed,False,False,False
+6647305,2nd Half,307,00:30:00,Pepperdine,Cornell,Cornell,Quinn Gibson,"Quinn Gibson, freethrow 2of2   missed",85-84,player_event,2,30.0,free_throw,2,2,missed,False,False,False
+6647305,2nd Half,329,00:05:40,Pepperdine,Cornell,Cornell,Luke Kennevan,"Luke Kennevan, freethrow 1of1   missed",85-86,player_event,2,5.4,free_throw,1,1,missed,False,False,False

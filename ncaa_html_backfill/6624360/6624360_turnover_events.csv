@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6624360,1st Half,7,19:36:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, turnover lostball",0-0,player_event,1,1176.0,turnover,player,lost_ball
+6624360,1st Half,25,17:57:00,Winthrop,Queens (NC),Winthrop,Anthony Smith lll,"Anthony Smith lll, turnover badpass",2-5,player_event,1,1077.0,turnover,player,bad_pass
+6624360,1st Half,29,17:07:00,Winthrop,Queens (NC),Queens (NC),Isaiah Henry,"Isaiah Henry, turnover lostball",4-8,player_event,1,1027.0,turnover,player,lost_ball
+6624360,1st Half,64,14:26:00,Winthrop,Queens (NC),Winthrop,Joel Cwik,"Joel Cwik, turnover lostball",9-14,player_event,1,866.0,turnover,player,lost_ball
+6624360,1st Half,69,13:59:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, turnover outofbounds",9-14,player_event,1,839.0,turnover,player,other
+6624360,1st Half,102,11:35:00,Winthrop,Queens (NC),Winthrop,Spence Sims,"Spence Sims, turnover travel",14-22,player_event,1,695.0,turnover,player,travel
+6624360,1st Half,124,10:18:00,Winthrop,Queens (NC),Winthrop,Team,"Team, turnover shotclock team;",14-24,player_event,1,618.0,turnover,team,other
+6624360,1st Half,193,06:18:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, turnover travel",25-35,player_event,1,378.0,turnover,player,travel
+6624360,1st Half,221,04:31:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, turnover badpass",30-40,player_event,1,271.0,turnover,player,bad_pass
+6624360,1st Half,231,03:53:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, turnover badpass",30-42,player_event,1,233.0,turnover,player,bad_pass
+6624360,1st Half,256,02:34:00,Winthrop,Queens (NC),Winthrop,Kaleb Evans,"Kaleb Evans, turnover badpass",33-46,player_event,1,154.0,turnover,player,bad_pass
+6624360,1st Half,271,01:01:00,Winthrop,Queens (NC),Winthrop,Anthony Smith lll,"Anthony Smith lll, turnover badpass",38-50,player_event,1,61.0,turnover,player,bad_pass
+6624360,2nd Half,7,19:38:00,Winthrop,Queens (NC),Winthrop,Spence Sims,"Spence Sims, turnover badpass",38-55,player_event,2,1178.0,turnover,player,bad_pass
+6624360,2nd Half,17,18:41:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, turnover badpass",40-55,player_event,2,1121.0,turnover,player,bad_pass
+6624360,2nd Half,22,18:25:00,Winthrop,Queens (NC),Queens (NC),Nasir Mann,"Nasir Mann, turnover offensive",42-55,player_event,2,1105.0,turnover,player,offensive
+6624360,2nd Half,87,14:24:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, turnover badpass",54-69,player_event,2,864.0,turnover,player,bad_pass
+6624360,2nd Half,89,14:22:00,Winthrop,Queens (NC),Winthrop,Anthony Smith lll,"Anthony Smith lll, turnover lostball",54-71,player_event,2,862.0,turnover,player,lost_ball
+6624360,2nd Half,152,09:58:00,Winthrop,Queens (NC),Queens (NC),Avantae Parker,"Avantae Parker, turnover badpass",67-79,player_event,2,598.0,turnover,player,bad_pass
+6624360,2nd Half,158,08:55:00,Winthrop,Queens (NC),Winthrop,Anthony Smith lll,"Anthony Smith lll, turnover badpass",70-81,player_event,2,535.0,turnover,player,bad_pass
+6624360,2nd Half,166,08:42:00,Winthrop,Queens (NC),Queens (NC),Jordan Watford,"Jordan Watford, turnover offensive",70-81,player_event,2,522.0,turnover,player,offensive
+6624360,2nd Half,175,07:06:00,Winthrop,Queens (NC),Winthrop,Keshawn Fisher,"Keshawn Fisher, turnover lostball",75-85,player_event,2,426.0,turnover,player,lost_ball
+6624360,2nd Half,195,05:31:00,Winthrop,Queens (NC),Queens (NC),Caleb Jones,"Caleb Jones, turnover lostball",77-90,player_event,2,331.0,turnover,player,lost_ball
+6624360,2nd Half,201,04:44:00,Winthrop,Queens (NC),Winthrop,Kyle Morgan,"Kyle Morgan, turnover badpass",80-92,player_event,2,284.0,turnover,player,bad_pass

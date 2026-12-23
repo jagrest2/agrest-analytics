@@ -1,0 +1,10 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6649272,1st Half,88,11:14,FDU,Butler,Butler,Jordan Ellerbee,"Jordan Ellerbee, steal",14-23,player_event,102,Pavle Stosic turnover (lost ball) (Jordan Ellerbee steals),1,674.0,steal
+6649272,1st Half,115,08:54,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, steal",14-23,player_event,135,Drayton Jones turnover (bad pass) (JR Jacobs steals),1,534.0,steal
+6649272,1st Half,177,04:34,FDU,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, steal",23-37,player_event,198,Raysean Johnson turnover (lost ball) (Eduardo Klafke steals),1,274.0,steal
+6649272,2nd Half,13,19:32,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, steal",31-52,player_event,12,Drayton Jones turnover (lost ball) (JR Jacobs steals),2,1172.0,steal
+6649272,2nd Half,65,15:00,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, steal",43-64,player_event,68,Eduardo Klafke turnover (bad pass) (JR Jacobs steals),2,900.0,steal
+6649272,2nd Half,212,04:33,FDU,Butler,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, steal",60-91,player_event,222,Samis Calderon turnover (bad pass) (Ras Elijah Godbolt steals),2,273.0,steal
+6649272,2nd Half,246,02:43,FDU,Butler,FDU,Pavle Stosic,"Pavle Stosic, steal",61-94,player_event,258,Jordan Ellerbee turnover (lost ball) (Pavle Stosic steals),2,163.0,steal
+6649272,2nd Half,250,02:25,FDU,Butler,FDU,Pavle Stosic,"Pavle Stosic, steal",63-94,player_event,262,Samu Adler turnover (bad pass) (Pavle Stosic steals),2,145.0,steal
+6649272,2nd Half,287,00:02,FDU,Butler,FDU,JR Jacobs,"JR Jacobs, steal",65-99,player_event,300,Jordan Ellerbee turnover (lost ball) (JR Jacobs steals),2,2.0,steal

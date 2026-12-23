@@ -1,0 +1,33 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652694,1st Half,4,19:03,Regent,Norfolk St.,Regent,Chauncey Gilliam,"Chauncey Gilliam, turnover lostball",2-2,player_event,4,Chauncey Gilliam turnover (lost ball),1,1143.0,turnover,player,lost_ball
+6652694,1st Half,6,18:39,Regent,Norfolk St.,Norfolk St.,Chris Walker,"Chris Walker, turnover out of bounds",2-2,player_event,6,Chris Walker turnover (out of bounds),1,1119.0,turnover,player,other
+6652694,1st Half,29,15:26,Regent,Norfolk St.,Norfolk St.,Jordan Skyers,"Jordan Skyers, turnover lostball",4-6,player_event,35,Jordan Skyers turnover (lost ball),1,926.0,turnover,player,lost_ball
+6652694,1st Half,41,14:22,Regent,Norfolk St.,Regent,Team,"Team, turnover offensive",6-8,player_event,47,Team turnover (offensive foul),1,862.0,turnover,team,offensive
+6652694,1st Half,60,12:52,Regent,Norfolk St.,Regent,Lamar Walters,"Lamar Walters, turnover badpass",6-8,player_event,68,Lamar Walters turnover (bad pass),1,772.0,turnover,player,bad_pass
+6652694,1st Half,64,12:46,Regent,Norfolk St.,Norfolk St.,Keon Mitchell,"Keon Mitchell, turnover badpass",6-8,player_event,72,Keon Mitchell turnover (bad pass),1,766.0,turnover,player,bad_pass
+6652694,1st Half,80,11:27,Regent,Norfolk St.,Regent,Chase Mullen,"Chase Mullen, turnover out of bounds",6-14,player_event,91,Chase Mullen turnover (out of bounds),1,687.0,turnover,player,other
+6652694,1st Half,104,09:12,Regent,Norfolk St.,Regent,Dorian Tema,"Dorian Tema, turnover lostball",11-18,player_event,116,Dorian Tema turnover (lost ball),1,552.0,turnover,player,lost_ball
+6652694,1st Half,119,08:13,Regent,Norfolk St.,Regent,Dorian Tema,"Dorian Tema, turnover traveling",11-21,player_event,133,Dorian Tema turnover (traveling),1,493.0,turnover,player,travel
+6652694,1st Half,122,07:48,Regent,Norfolk St.,Regent,Chrsitian Brown,"Chrsitian Brown, turnover out of bounds",11-21,player_event,137,Chrsitian Brown turnover (out of bounds),1,468.0,turnover,player,other
+6652694,1st Half,132,06:59,Regent,Norfolk St.,Regent,Ichi Layne,"Ichi Layne, turnover lostball",11-23,player_event,148,Ichi Layne turnover (lost ball),1,419.0,turnover,player,lost_ball
+6652694,1st Half,149,05:13,Regent,Norfolk St.,Regent,Joshua Hanna,"Joshua Hanna, turnover badpass",11-25,player_event,170,Joshua Hanna turnover (bad pass),1,313.0,turnover,player,bad_pass
+6652694,1st Half,192,02:16,Regent,Norfolk St.,Norfolk St.,Justin Jones,"Justin Jones, turnover badpass",15-32,player_event,215,Justin Jones turnover (bad pass),1,136.0,turnover,player,bad_pass
+6652694,1st Half,206,01:28,Regent,Norfolk St.,Regent,Lamar Walters,"Lamar Walters, turnover lostball",15-33,player_event,228,Lamar Walters turnover (lost ball),1,88.0,turnover,player,lost_ball
+6652694,2nd Half,34,17:43,Regent,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., turnover offensive",17-39,player_event,38,J.C. Riley Jr. turnover (offensive foul),2,1063.0,turnover,player,offensive
+6652694,2nd Half,35,17:12,Regent,Norfolk St.,Regent,Dorian Tema,"Dorian Tema, turnover lostball",17-39,player_event,39,Dorian Tema turnover (lost ball),2,1032.0,turnover,player,lost_ball
+6652694,2nd Half,37,17:05,Regent,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., turnover badpass",17-39,player_event,41,J.C. Riley Jr. turnover (bad pass),2,1025.0,turnover,player,bad_pass
+6652694,2nd Half,45,16:12,Regent,Norfolk St.,Regent,Chrsitian Brown,"Chrsitian Brown, turnover badpass",20-39,player_event,51,Chrsitian Brown turnover (bad pass),2,972.0,turnover,player,bad_pass
+6652694,2nd Half,60,14:58,Regent,Norfolk St.,Regent,Team,"Team, turnover offensive",21-44,player_event,66,Team turnover (offensive foul),2,898.0,turnover,team,offensive
+6652694,2nd Half,71,14:17,Regent,Norfolk St.,Norfolk St.,Keon Mitchell,"Keon Mitchell, turnover badpass",21-47,player_event,77,Keon Mitchell turnover (bad pass),2,857.0,turnover,player,bad_pass
+6652694,2nd Half,111,11:06,Regent,Norfolk St.,Regent,Royals,"Royals, turnover shot clock violation",25-51,player_event,119,Royals turnover (shot clock violation),2,666.0,turnover,player,other
+6652694,2nd Half,112,10:56,Regent,Norfolk St.,Norfolk St.,Jamese Jordan,"Jamese Jordan, turnover offensive",25-51,player_event,120,Jamese Jordan turnover (offensive foul),2,656.0,turnover,player,offensive
+6652694,2nd Half,121,10:17,Regent,Norfolk St.,Norfolk St.,Justin Jones,"Justin Jones, turnover badpass",28-51,player_event,129,Justin Jones turnover (bad pass),2,617.0,turnover,player,bad_pass
+6652694,2nd Half,142,07:41,Regent,Norfolk St.,Regent,Joshua Hanna,"Joshua Hanna, turnover lostball",34-55,player_event,149,Joshua Hanna turnover (lost ball),2,461.0,turnover,player,lost_ball
+6652694,2nd Half,165,05:56,Regent,Norfolk St.,Regent,Chauncey Gilliam,"Chauncey Gilliam, turnover lostball",35-59,player_event,175,Chauncey Gilliam turnover (lost ball),2,356.0,turnover,player,lost_ball
+6652694,2nd Half,190,03:52,Regent,Norfolk St.,Norfolk St.,J.C. Riley Jr.,"J.C. Riley Jr., turnover traveling",42-63,player_event,199,J.C. Riley Jr. turnover (traveling),2,232.0,turnover,player,travel
+6652694,2nd Half,202,02:35,Regent,Norfolk St.,Regent,Antoine Brown,"Antoine Brown, turnover lostball",42-65,player_event,214,Antoine Brown turnover (lost ball),2,155.0,turnover,player,lost_ball
+6652694,2nd Half,215,01:58,Regent,Norfolk St.,Norfolk St.,Team,"Team, turnover offensive",43-68,player_event,225,Team turnover (offensive foul),2,118.0,turnover,team,offensive
+6652694,2nd Half,216,01:41,Regent,Norfolk St.,Regent,Antoine Brown,"Antoine Brown, turnover badpass",43-68,player_event,226,Antoine Brown turnover (bad pass),2,101.0,turnover,player,bad_pass
+6652694,2nd Half,218,01:33,Regent,Norfolk St.,Norfolk St.,Keon Mitchell,"Keon Mitchell, turnover badpass",43-68,player_event,228,Keon Mitchell turnover (bad pass),2,93.0,turnover,player,bad_pass
+6652694,2nd Half,220,01:28,Regent,Norfolk St.,Regent,Josiah Mincey,"Josiah Mincey, turnover traveling",43-68,player_event,230,Josiah Mincey turnover (traveling),2,88.0,turnover,player,travel
+6652694,2nd Half,223,01:20,Regent,Norfolk St.,Norfolk St.,Keon Mitchell,"Keon Mitchell, turnover badpass",43-68,player_event,233,Keon Mitchell turnover (bad pass),2,80.0,turnover,player,bad_pass

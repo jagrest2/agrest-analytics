@@ -1,0 +1,63 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6612138,1st Half,21,17:56:00,Loyola Maryland,Georgetown,Loyola Maryland,D'Andre Harrison,"D'Andre Harrison, foul personal",0-5,player_event,1,1076.0,foul_committed,personal
+6612138,1st Half,22,17:56:00,Loyola Maryland,Georgetown,Georgetown,Elmarko Jackson,"Elmarko Jackson, foulon",0-5,player_event,1,1076.0,foul_drawn,
+6612138,1st Half,58,14:04:00,Loyola Maryland,Georgetown,Loyola Maryland,Carter Berg-McLean,"Carter Berg-McLean, foul personal",6-16,player_event,1,844.0,foul_committed,personal
+6612138,1st Half,59,14:04:00,Loyola Maryland,Georgetown,Georgetown,Jaland Lowe,"Jaland Lowe, foulon",6-16,player_event,1,844.0,foul_drawn,
+6612138,1st Half,66,13:51:00,Loyola Maryland,Georgetown,Georgetown,Josiah Parker,"Josiah Parker, foul personal",6-16,player_event,1,831.0,foul_committed,personal
+6612138,1st Half,67,13:51:00,Loyola Maryland,Georgetown,Loyola Maryland,Carter Berg-McLean,"Carter Berg-McLean, foulon",6-16,player_event,1,831.0,foul_drawn,
+6612138,1st Half,93,11:54:00,Loyola Maryland,Georgetown,Loyola Maryland,Abdullah Amzil,"Abdullah Amzil, foul personal",8-18,player_event,1,714.0,foul_committed,personal
+6612138,1st Half,95,11:54:00,Loyola Maryland,Georgetown,Georgetown,Elmarko Jackson,"Elmarko Jackson, foulon",8-18,player_event,1,714.0,foul_drawn,
+6612138,1st Half,100,11:47:00,Loyola Maryland,Georgetown,Loyola Maryland,Abdullah Amzil,"Abdullah Amzil, foul personal shooting;1freethrow;",8-20,player_event,1,707.0,foul_committed,shooting
+6612138,1st Half,102,11:47:00,Loyola Maryland,Georgetown,Georgetown,Chol Machot,"Chol Machot, foulon",8-20,player_event,1,707.0,foul_drawn,
+6612138,1st Half,160,06:36:00,Loyola Maryland,Georgetown,Georgetown,Kayvaun Mulready,"Kayvaun Mulready, foulon",15-27,player_event,1,396.0,foul_drawn,
+6612138,1st Half,161,06:36:00,Loyola Maryland,Georgetown,Loyola Maryland,Max Ortega,"Max Ortega, foul personal",15-27,player_event,1,396.0,foul_committed,personal
+6612138,1st Half,164,06:28:00,Loyola Maryland,Georgetown,Loyola Maryland,Carter Berg-McLean,"Carter Berg-McLean, foul personal",15-27,player_event,1,388.0,foul_committed,personal
+6612138,1st Half,167,06:28:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",15-27,player_event,1,388.0,foul_drawn,
+6612138,1st Half,170,06:04:00,Loyola Maryland,Georgetown,Georgetown,Jaland Lowe,"Jaland Lowe, foul personal",15-30,player_event,1,364.0,foul_committed,personal
+6612138,1st Half,171,06:04:00,Loyola Maryland,Georgetown,Loyola Maryland,D'Andre Harrison,"D'Andre Harrison, foulon",15-30,player_event,1,364.0,foul_drawn,
+6612138,1st Half,172,05:58:00,Loyola Maryland,Georgetown,Loyola Maryland,Robbie Long III,"Robbie Long III, foulon",15-30,player_event,1,358.0,foul_drawn,
+6612138,1st Half,173,05:58:00,Loyola Maryland,Georgetown,Georgetown,Kayvaun Mulready,"Kayvaun Mulready, foul personal",15-30,player_event,1,358.0,foul_committed,personal
+6612138,1st Half,184,05:42:00,Loyola Maryland,Georgetown,Loyola Maryland,D'Andre Harrison,"D'Andre Harrison, foulon",15-30,player_event,1,342.0,foul_drawn,
+6612138,1st Half,186,05:42:00,Loyola Maryland,Georgetown,Georgetown,Kayvaun Mulready,"Kayvaun Mulready, foul personal shooting;2freethrow;",15-30,player_event,1,342.0,foul_committed,shooting
+6612138,1st Half,196,05:17:00,Loyola Maryland,Georgetown,Loyola Maryland,Everett Barnes,"Everett Barnes, foul personal shooting;2freethrow;",15-30,player_event,1,317.0,foul_committed,shooting
+6612138,1st Half,197,05:17:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",15-30,player_event,1,317.0,foul_drawn,
+6612138,1st Half,201,05:05:00,Loyola Maryland,Georgetown,Loyola Maryland,Leo Ricketts,"Leo Ricketts, foul personal shooting;2freethrow;",15-32,player_event,1,305.0,foul_committed,shooting
+6612138,1st Half,202,05:05:00,Loyola Maryland,Georgetown,Georgetown,Elmarko Jackson,"Elmarko Jackson, foulon",15-32,player_event,1,305.0,foul_drawn,
+6612138,2nd Half,24,17:26:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",25-50,player_event,2,1046.0,foul_drawn,
+6612138,2nd Half,25,17:26:00,Loyola Maryland,Georgetown,Loyola Maryland,D'Andre Harrison,"D'Andre Harrison, foul personal",25-50,player_event,2,1046.0,foul_committed,personal
+6612138,2nd Half,28,17:10:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",25-50,player_event,2,1030.0,foul_drawn,
+6612138,2nd Half,29,17:10:00,Loyola Maryland,Georgetown,Loyola Maryland,Everett Barnes,"Everett Barnes, foul personal",25-50,player_event,2,1030.0,foul_committed,personal
+6612138,2nd Half,30,17:02:00,Loyola Maryland,Georgetown,Loyola Maryland,Carter Berg-McLean,"Carter Berg-McLean, foul personal",25-50,player_event,2,1022.0,foul_committed,personal
+6612138,2nd Half,31,17:02:00,Loyola Maryland,Georgetown,Georgetown,Kayvaun Mulready,"Kayvaun Mulready, foulon",25-50,player_event,2,1022.0,foul_drawn,
+6612138,2nd Half,37,16:25:00,Loyola Maryland,Georgetown,Georgetown,Caleb Williams,"Caleb Williams, foul personal",28-50,player_event,2,985.0,foul_committed,personal
+6612138,2nd Half,40,16:25:00,Loyola Maryland,Georgetown,Loyola Maryland,Sebastien Emenalo,"Sebastien Emenalo, foulon",28-50,player_event,2,985.0,foul_drawn,
+6612138,2nd Half,62,15:01:00,Loyola Maryland,Georgetown,Georgetown,Jaland Lowe,"Jaland Lowe, foul personal",33-50,player_event,2,901.0,foul_committed,personal
+6612138,2nd Half,64,15:01:00,Loyola Maryland,Georgetown,Loyola Maryland,Leo Ricketts,"Leo Ricketts, foulon",33-50,player_event,2,901.0,foul_drawn,
+6612138,2nd Half,124,09:15:00,Loyola Maryland,Georgetown,Loyola Maryland,Everett Barnes,"Everett Barnes, foul personal",45-58,player_event,2,555.0,foul_committed,personal
+6612138,2nd Half,125,09:15:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",45-58,player_event,2,555.0,foul_drawn,
+6612138,2nd Half,155,07:29:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",45-62,player_event,2,449.0,foul_drawn,
+6612138,2nd Half,156,07:29:00,Loyola Maryland,Georgetown,Loyola Maryland,Gage Howard,"Gage Howard, foul personal shooting;2freethrow;",45-62,player_event,2,449.0,foul_committed,shooting
+6612138,2nd Half,163,06:49:00,Loyola Maryland,Georgetown,Loyola Maryland,Gage Howard,"Gage Howard, foulon",45-63,player_event,2,409.0,foul_drawn,
+6612138,2nd Half,166,06:49:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foul offensive",45-63,player_event,2,409.0,foul_committed,offensive
+6612138,2nd Half,171,06:17:00,Loyola Maryland,Georgetown,Loyola Maryland,D'Andre Harrison,"D'Andre Harrison, foul personal shooting;2freethrow;",45-63,player_event,2,377.0,foul_committed,shooting
+6612138,2nd Half,175,06:17:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",45-63,player_event,2,377.0,foul_drawn,
+6612138,2nd Half,182,06:01:00,Loyola Maryland,Georgetown,Georgetown,Josiah Parker,"Josiah Parker, foul personal",45-65,player_event,2,361.0,foul_committed,personal
+6612138,2nd Half,183,06:01:00,Loyola Maryland,Georgetown,Loyola Maryland,D'Andre Harrison,"D'Andre Harrison, foulon",45-65,player_event,2,361.0,foul_drawn,
+6612138,2nd Half,185,05:57:00,Loyola Maryland,Georgetown,Loyola Maryland,Troy Cicero Jr.,"Troy Cicero Jr., foulon",45-65,player_event,2,357.0,foul_drawn,
+6612138,2nd Half,187,05:57:00,Loyola Maryland,Georgetown,Georgetown,Jaland Lowe,"Jaland Lowe, foul personal",45-65,player_event,2,357.0,foul_committed,personal
+6612138,2nd Half,193,05:41:00,Loyola Maryland,Georgetown,Loyola Maryland,Everett Barnes,"Everett Barnes, foul personal shooting;1freethrow;",45-67,player_event,2,341.0,foul_committed,shooting
+6612138,2nd Half,194,05:41:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",45-67,player_event,2,341.0,foul_drawn,
+6612138,2nd Half,202,05:10:00,Loyola Maryland,Georgetown,Loyola Maryland,Gage Howard,"Gage Howard, foul personal shooting;2freethrow;",45-68,player_event,2,310.0,foul_committed,shooting
+6612138,2nd Half,203,05:10:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",45-68,player_event,2,310.0,foul_drawn,
+6612138,2nd Half,208,04:35:00,Loyola Maryland,Georgetown,Loyola Maryland,Max Ortega,"Max Ortega, foul personal oneandone;",45-70,player_event,2,275.0,foul_committed,personal
+6612138,2nd Half,212,04:35:00,Loyola Maryland,Georgetown,Georgetown,Caleb Williams,"Caleb Williams, foulon",45-70,player_event,2,275.0,foul_drawn,
+6612138,2nd Half,227,03:30:00,Loyola Maryland,Georgetown,Georgetown,Vincent Iwuchukwu,"Vincent Iwuchukwu, foulon",47-72,player_event,2,210.0,foul_drawn,
+6612138,2nd Half,230,03:30:00,Loyola Maryland,Georgetown,Loyola Maryland,Gage Howard,"Gage Howard, foul personal shooting;2freethrow;",47-72,player_event,2,210.0,foul_committed,shooting
+6612138,2nd Half,232,03:16:00,Loyola Maryland,Georgetown,Loyola Maryland,Gage Howard,"Gage Howard, foul offensive",47-73,player_event,2,196.0,foul_committed,offensive
+6612138,2nd Half,233,03:16:00,Loyola Maryland,Georgetown,Georgetown,Jaland Lowe,"Jaland Lowe, foulon",47-73,player_event,2,196.0,foul_drawn,
+6612138,2nd Half,258,01:36:00,Loyola Maryland,Georgetown,Georgetown,Elmarko Jackson,"Elmarko Jackson, foul personal",49-77,player_event,2,96.0,foul_committed,personal
+6612138,2nd Half,263,01:36:00,Loyola Maryland,Georgetown,Loyola Maryland,Carter Berg-McLean,"Carter Berg-McLean, foulon",49-77,player_event,2,96.0,foul_drawn,
+6612138,2nd Half,269,01:27:00,Loyola Maryland,Georgetown,Loyola Maryland,Abdullah Amzil,"Abdullah Amzil, foul personal shooting;1freethrow;",49-79,player_event,2,87.0,foul_committed,shooting
+6612138,2nd Half,274,01:27:00,Loyola Maryland,Georgetown,Georgetown,Elmarko Jackson,"Elmarko Jackson, foulon",49-79,player_event,2,87.0,foul_drawn,
+6612138,2nd Half,282,00:59:20,Loyola Maryland,Georgetown,Georgetown,Justin Caldwell,"Justin Caldwell, foul offensive",52-80,player_event,2,59.2,foul_committed,offensive
+6612138,2nd Half,284,00:59:20,Loyola Maryland,Georgetown,Loyola Maryland,Max Ortega,"Max Ortega, foulon",52-80,player_event,2,59.2,foul_drawn,

@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652583,1st Half,14,18:42,UT Martin,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, turnover badpass",4-4,player_event,14,Reece Hagy turnover (bad pass),1,1122.0,turnover,player,bad_pass
+6652583,1st Half,47,16:01,UT Martin,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, turnover traveling",10-8,player_event,49,Manasseh Stackhouse turnover (traveling),1,961.0,turnover,player,travel
+6652583,1st Half,68,14:51,UT Martin,IU Indy,UT Martin,Nikas Stuknys,"Nikas Stuknys, turnover badpass",12-8,player_event,71,Nikas Stuknys turnover (bad pass),1,891.0,turnover,player,bad_pass
+6652583,1st Half,79,13:55,UT Martin,IU Indy,UT Martin,Nikas Stuknys,"Nikas Stuknys, turnover traveling",12-8,player_event,86,Nikas Stuknys turnover (traveling),1,835.0,turnover,player,travel
+6652583,1st Half,109,11:53,UT Martin,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, turnover badpass",16-10,player_event,118,Manasseh Stackhouse turnover (bad pass),1,713.0,turnover,player,bad_pass
+6652583,1st Half,111,11:49,UT Martin,IU Indy,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, turnover badpass",16-10,player_event,120,Vladimir Khryapa turnover (bad pass),1,709.0,turnover,player,bad_pass
+6652583,1st Half,176,06:08,UT Martin,IU Indy,UT Martin,Davi Remagen,"Davi Remagen, turnover badpass",26-21,player_event,191,Davi Remagen turnover (bad pass),1,368.0,turnover,player,bad_pass
+6652583,1st Half,187,05:34,UT Martin,IU Indy,UT Martin,Davi Remagen,"Davi Remagen, turnover offensive",26-23,player_event,202,Davi Remagen turnover (offensive foul),1,334.0,turnover,player,offensive
+6652583,1st Half,196,05:08,UT Martin,IU Indy,UT Martin,Kaan Onat,"Kaan Onat, turnover traveling",26-23,player_event,213,Kaan Onat turnover (traveling),1,308.0,turnover,player,travel
+6652583,1st Half,215,03:10,UT Martin,IU Indy,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",29-27,player_event,231,Kaan Onat turnover (lost ball),1,190.0,turnover,player,lost_ball
+6652583,1st Half,249,01:04,UT Martin,IU Indy,UT Martin,Kaan Onat,"Kaan Onat, turnover badpass",34-31,player_event,265,Kaan Onat turnover (bad pass),1,64.0,turnover,player,bad_pass
+6652583,2nd Half,24,17:26,UT Martin,IU Indy,UT Martin,Davi Remagen,"Davi Remagen, turnover badpass",41-40,player_event,26,Davi Remagen turnover (bad pass),2,1046.0,turnover,player,bad_pass
+6652583,2nd Half,50,16:13,UT Martin,IU Indy,UT Martin,Davi Remagen,"Davi Remagen, turnover badpass",43-44,player_event,51,Davi Remagen turnover (bad pass),2,973.0,turnover,player,bad_pass
+6652583,2nd Half,56,15:38,UT Martin,IU Indy,UT Martin,Kaan Onat,"Kaan Onat, turnover badpass",43-44,player_event,58,Kaan Onat turnover (bad pass),2,938.0,turnover,player,bad_pass
+6652583,2nd Half,58,15:33,UT Martin,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, turnover badpass",43-44,player_event,60,Manasseh Stackhouse turnover (bad pass),2,933.0,turnover,player,bad_pass
+6652583,2nd Half,115,11:14,UT Martin,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, turnover lostball",54-48,player_event,125,Reece Hagy turnover (lost ball),2,674.0,turnover,player,lost_ball
+6652583,2nd Half,127,10:36,UT Martin,IU Indy,IU Indy,Gus Etchison,"Gus Etchison, turnover lostball",56-48,player_event,138,Gus Etchison turnover (lost ball),2,636.0,turnover,player,lost_ball
+6652583,2nd Half,133,10:36,UT Martin,IU Indy,UT Martin,Nikas Stuknys,"Nikas Stuknys, turnover offensive",56-48,player_event,144,Nikas Stuknys turnover (offensive foul),2,636.0,turnover,player,offensive
+6652583,2nd Half,144,09:10,UT Martin,IU Indy,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, turnover badpass",59-50,player_event,156,Ousseynou Sambe turnover (bad pass),2,550.0,turnover,player,bad_pass
+6652583,2nd Half,192,05:41,UT Martin,IU Indy,UT Martin,Kaan Onat,"Kaan Onat, turnover offensive",66-56,player_event,205,Kaan Onat turnover (offensive foul),2,341.0,turnover,player,offensive
+6652583,2nd Half,195,05:11,UT Martin,IU Indy,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",66-59,player_event,207,Kaan Onat turnover (lost ball),2,311.0,turnover,player,lost_ball
+6652583,2nd Half,202,05:06,UT Martin,IU Indy,UT Martin,Nikola Janicic,"Nikola Janicic, turnover badpass",66-61,player_event,214,Nikola Janicic turnover (bad pass),2,306.0,turnover,player,bad_pass
+6652583,2nd Half,238,03:19,UT Martin,IU Indy,IU Indy,Jaguars,"Jaguars, turnover shot clock violation",69-62,player_event,248,Jaguars turnover (shot clock violation),2,199.0,turnover,player,other
+6652583,2nd Half,241,03:15,UT Martin,IU Indy,UT Martin,Filip Petkovski,"Filip Petkovski, turnover lostball",69-62,player_event,251,Filip Petkovski turnover (lost ball),2,195.0,turnover,player,lost_ball
+6652583,2nd Half,244,02:30,UT Martin,IU Indy,UT Martin,Kaan Onat,"Kaan Onat, turnover traveling",69-65,player_event,254,Kaan Onat turnover (traveling),2,150.0,turnover,player,travel
+6652583,2nd Half,249,02:09,UT Martin,IU Indy,UT Martin,Nikola Janicic,"Nikola Janicic, turnover badpass",69-67,player_event,259,Nikola Janicic turnover (bad pass),2,129.0,turnover,player,bad_pass
+6652583,2nd Half,286,00:02,UT Martin,IU Indy,UT Martin,Davi Remagen,"Davi Remagen, turnover lostball",74-75,player_event,292,Davi Remagen turnover (lost ball),2,2.0,turnover,player,lost_ball

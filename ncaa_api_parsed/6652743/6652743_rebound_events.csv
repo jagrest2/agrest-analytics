@@ -1,0 +1,75 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652743,1st Half,5,19:15,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Team,"Team, rebound defensive",0-0,player_event,6,Team defensive rebound,1,1155.0,rebound,defensive,team,False
+6652743,1st Half,13,19:01,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Braylon Johnson,"Braylon Johnson, rebound defensive",0-0,player_event,13,Braylon Johnson defensive rebound,1,1141.0,rebound,defensive,player,False
+6652743,1st Half,15,19:01,Ark.-Pine Bluff,Baylor,Baylor,Juslin Bodo Bodo,"Juslin Bodo Bodo, rebound defensive",0-0,player_event,16,Juslin Bodo Bodo defensive rebound,1,1141.0,rebound,defensive,player,False
+6652743,1st Half,17,19:01,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Braylon Johnson,"Braylon Johnson, rebound defensive",0-0,player_event,19,Braylon Johnson defensive rebound,1,1141.0,rebound,defensive,player,False
+6652743,1st Half,33,17:34,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jai’chaunn Hayes,"Jai’chaunn Hayes, rebound defensive",0-2,player_event,34,Jai’chaunn Hayes defensive rebound,1,1054.0,rebound,defensive,player,False
+6652743,1st Half,45,16:39,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,C.J. Smith,"C.J. Smith, rebound defensive",0-4,player_event,46,C.J. Smith defensive rebound,1,999.0,rebound,defensive,player,False
+6652743,1st Half,47,16:28,Ark.-Pine Bluff,Baylor,Baylor,Kayden Mingo,"Kayden Mingo, rebound defensive",0-4,player_event,49,Kayden Mingo defensive rebound,1,988.0,rebound,defensive,player,False
+6652743,1st Half,49,16:17,Ark.-Pine Bluff,Baylor,Baylor,Juslin Bodo Bodo,"Juslin Bodo Bodo, rebound defensive",0-4,player_event,52,Juslin Bodo Bodo defensive rebound,1,977.0,rebound,defensive,player,False
+6652743,1st Half,55,15:43,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jai’chaunn Hayes,"Jai’chaunn Hayes, rebound defensive",0-7,player_event,59,Jai’chaunn Hayes defensive rebound,1,943.0,rebound,defensive,player,False
+6652743,1st Half,75,14:40,Ark.-Pine Bluff,Baylor,Baylor,Team,"Team, rebound defensive",2-10,player_event,78,Team defensive rebound,1,880.0,rebound,defensive,team,False
+6652743,1st Half,79,14:04,Ark.-Pine Bluff,Baylor,Baylor,Caden Powell,"Caden Powell, rebound defensive",2-13,player_event,83,Caden Powell defensive rebound,1,844.0,rebound,defensive,player,False
+6652743,1st Half,81,13:55,Ark.-Pine Bluff,Baylor,Baylor,Team,"Team, rebound defensive",2-13,player_event,86,Team defensive rebound,1,835.0,rebound,defensive,team,False
+6652743,1st Half,91,13:34,Ark.-Pine Bluff,Baylor,Baylor,Caden Powell,"Caden Powell, rebound defensive",2-13,player_event,97,Caden Powell defensive rebound,1,814.0,rebound,defensive,player,False
+6652743,1st Half,93,13:24,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Kalli Johnson,"Kalli Johnson, rebound defensive",2-13,player_event,100,Kalli Johnson defensive rebound,1,804.0,rebound,defensive,player,False
+6652743,1st Half,109,11:51,Ark.-Pine Bluff,Baylor,Baylor,Caden Powell,"Caden Powell, rebound defensive",4-17,player_event,115,Caden Powell defensive rebound,1,711.0,rebound,defensive,player,False
+6652743,1st Half,113,11:15,Ark.-Pine Bluff,Baylor,Baylor,Isaac Celiscar,"Isaac Celiscar, rebound defensive",4-17,player_event,119,Isaac Celiscar defensive rebound,1,675.0,rebound,defensive,player,False
+6652743,1st Half,122,11:00,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Team,"Team, rebound defensive",4-17,player_event,129,Team defensive rebound,1,660.0,rebound,defensive,team,False
+6652743,1st Half,147,09:04,Ark.-Pine Bluff,Baylor,Baylor,Mayo Soyoye,"Mayo Soyoye, rebound defensive",4-23,player_event,152,Mayo Soyoye defensive rebound,1,544.0,rebound,defensive,player,False
+6652743,1st Half,166,08:00,Ark.-Pine Bluff,Baylor,Baylor,Team,"Team, rebound defensive",6-27,player_event,170,Team defensive rebound,1,480.0,rebound,defensive,team,False
+6652743,1st Half,168,07:49,Ark.-Pine Bluff,Baylor,Baylor,Dylan Mingo,"Dylan Mingo, rebound defensive",6-28,player_event,173,Dylan Mingo defensive rebound,1,469.0,rebound,defensive,player,False
+6652743,1st Half,174,07:08,Ark.-Pine Bluff,Baylor,Baylor,Isaac Williams,"Isaac Williams, rebound defensive",6-30,player_event,179,Isaac Williams defensive rebound,1,428.0,rebound,defensive,player,False
+6652743,1st Half,193,06:19,Ark.-Pine Bluff,Baylor,Baylor,Juslin Bodo Bodo,"Juslin Bodo Bodo, rebound defensive",7-34,player_event,197,Juslin Bodo Bodo defensive rebound,1,379.0,rebound,defensive,player,False
+6652743,1st Half,197,06:00,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jalen Tatum,"Jalen Tatum, rebound defensive",7-36,player_event,201,Jalen Tatum defensive rebound,1,360.0,rebound,defensive,player,False
+6652743,1st Half,199,05:54,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,David Giddens,"David Giddens, rebound defensive",7-36,player_event,204,David Giddens defensive rebound,1,354.0,rebound,defensive,player,False
+6652743,1st Half,215,05:17,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Macaleab Rich,"Macaleab Rich, rebound defensive",7-40,player_event,220,Macaleab Rich defensive rebound,1,317.0,rebound,defensive,player,False
+6652743,1st Half,217,05:14,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Macaleab Rich,"Macaleab Rich, rebound defensive",7-40,player_event,223,Macaleab Rich defensive rebound,1,314.0,rebound,defensive,player,False
+6652743,1st Half,221,05:06,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jai’chaunn Hayes,"Jai’chaunn Hayes, rebound defensive",7-40,player_event,228,Jai’chaunn Hayes defensive rebound,1,306.0,rebound,defensive,player,False
+6652743,1st Half,231,04:47,Ark.-Pine Bluff,Baylor,Baylor,Caden Powell,"Caden Powell, rebound defensive",7-40,player_event,239,Caden Powell defensive rebound,1,287.0,rebound,defensive,player,False
+6652743,1st Half,233,04:44,Ark.-Pine Bluff,Baylor,Baylor,Isaac Celiscar,"Isaac Celiscar, rebound defensive",7-40,player_event,242,Isaac Celiscar defensive rebound,1,284.0,rebound,defensive,player,False
+6652743,1st Half,235,04:41,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Team,"Team, rebound defensive",7-40,player_event,245,Team defensive rebound,1,281.0,rebound,defensive,team,False
+6652743,1st Half,249,03:16,Ark.-Pine Bluff,Baylor,Baylor,Isaac Williams,"Isaac Williams, rebound defensive",10-44,player_event,258,Isaac Williams defensive rebound,1,196.0,rebound,defensive,player,False
+6652743,1st Half,253,03:13,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Creed Williamson,"Creed Williamson, rebound defensive",10-45,player_event,261,Creed Williamson defensive rebound,1,193.0,rebound,defensive,player,False
+6652743,1st Half,257,02:27,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Macaleab Rich,"Macaleab Rich, rebound defensive",12-45,player_event,266,Macaleab Rich defensive rebound,1,147.0,rebound,defensive,player,False
+6652743,1st Half,262,01:50,Ark.-Pine Bluff,Baylor,Baylor,Evan Chatman,"Evan Chatman, rebound defensive",12-47,player_event,272,Evan Chatman defensive rebound,1,110.0,rebound,defensive,player,False
+6652743,1st Half,284,01:06,Ark.-Pine Bluff,Baylor,Baylor,Mayo Soyoye,"Mayo Soyoye, rebound defensive",12-52,player_event,294,Mayo Soyoye defensive rebound,1,66.0,rebound,defensive,player,False
+6652743,1st Half,288,00:55,Ark.-Pine Bluff,Baylor,Baylor,Elijah Williams,"Elijah Williams, rebound defensive",12-54,player_event,298,Elijah Williams defensive rebound,1,55.0,rebound,defensive,player,False
+6652743,1st Half,293,00:41,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Team,"Team, rebound defensive",12-56,player_event,302,Team defensive rebound,1,41.0,rebound,defensive,team,False
+6652743,1st Half,295,00:30,Ark.-Pine Bluff,Baylor,Baylor,Mayo Soyoye,"Mayo Soyoye, rebound defensive",13-56,player_event,305,Mayo Soyoye defensive rebound,1,30.0,rebound,defensive,player,False
+6652743,2nd Half,17,19:32,Ark.-Pine Bluff,Baylor,Baylor,Caden Powell,"Caden Powell, rebound defensive",13-58,player_event,18,Caden Powell defensive rebound,2,1172.0,rebound,defensive,player,False
+6652743,2nd Half,26,18:42,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Creed Williamson,"Creed Williamson, rebound defensive",13-60,player_event,27,Creed Williamson defensive rebound,2,1122.0,rebound,defensive,player,False
+6652743,2nd Half,34,17:46,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jai’chaunn Hayes,"Jai’chaunn Hayes, rebound defensive",16-62,player_event,34,Jai’chaunn Hayes defensive rebound,2,1066.0,rebound,defensive,player,False
+6652743,2nd Half,38,17:31,Ark.-Pine Bluff,Baylor,Baylor,Evan Chatman,"Evan Chatman, rebound defensive",16-62,player_event,37,Evan Chatman defensive rebound,2,1051.0,rebound,defensive,player,False
+6652743,2nd Half,42,17:08,Ark.-Pine Bluff,Baylor,Baylor,Evan Chatman,"Evan Chatman, rebound defensive",16-62,player_event,42,Evan Chatman defensive rebound,2,1028.0,rebound,defensive,player,False
+6652743,2nd Half,44,16:44,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jai’chaunn Hayes,"Jai’chaunn Hayes, rebound defensive",16-62,player_event,45,Jai’chaunn Hayes defensive rebound,2,1004.0,rebound,defensive,player,False
+6652743,2nd Half,80,15:33,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Team,"Team, rebound defensive",19-68,player_event,75,Team defensive rebound,2,933.0,rebound,defensive,team,False
+6652743,2nd Half,82,15:33,Ark.-Pine Bluff,Baylor,Baylor,Dylan Mingo,"Dylan Mingo, rebound defensive",19-68,player_event,77,Dylan Mingo defensive rebound,2,933.0,rebound,defensive,player,False
+6652743,2nd Half,84,15:22,Ark.-Pine Bluff,Baylor,Baylor,Juslin Bodo Bodo,"Juslin Bodo Bodo, rebound defensive",19-68,player_event,80,Juslin Bodo Bodo defensive rebound,2,922.0,rebound,defensive,player,False
+6652743,2nd Half,86,15:16,Ark.-Pine Bluff,Baylor,Baylor,Brett Decker Jr.,"Brett Decker Jr., rebound defensive",19-68,player_event,83,Brett Decker Jr. defensive rebound,2,916.0,rebound,defensive,player,False
+6652743,2nd Half,91,14:40,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Kalli Johnson,"Kalli Johnson, rebound defensive",19-68,player_event,89,Kalli Johnson defensive rebound,2,880.0,rebound,defensive,player,False
+6652743,2nd Half,93,14:37,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Creed Williamson,"Creed Williamson, rebound defensive",19-68,player_event,92,Creed Williamson defensive rebound,2,877.0,rebound,defensive,player,False
+6652743,2nd Half,114,13:05,Ark.-Pine Bluff,Baylor,Baylor,Isaac Celiscar,"Isaac Celiscar, rebound defensive",24-74,player_event,113,Isaac Celiscar defensive rebound,2,785.0,rebound,defensive,player,False
+6652743,2nd Half,116,12:51,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jalen Tatum,"Jalen Tatum, rebound defensive",24-74,player_event,116,Jalen Tatum defensive rebound,2,771.0,rebound,defensive,player,False
+6652743,2nd Half,135,11:58,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Braylon Johnson,"Braylon Johnson, rebound defensive",27-76,player_event,135,Braylon Johnson defensive rebound,2,718.0,rebound,defensive,player,False
+6652743,2nd Half,145,10:54,Ark.-Pine Bluff,Baylor,Baylor,Evan Chatman,"Evan Chatman, rebound defensive",29-79,player_event,145,Evan Chatman defensive rebound,2,654.0,rebound,defensive,player,False
+6652743,2nd Half,158,09:53,Ark.-Pine Bluff,Baylor,Baylor,Evan Chatman,"Evan Chatman, rebound defensive",29-84,player_event,157,Evan Chatman defensive rebound,2,593.0,rebound,defensive,player,False
+6652743,2nd Half,161,09:22,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jalen Tatum,"Jalen Tatum, rebound defensive",29-86,player_event,161,Jalen Tatum defensive rebound,2,562.0,rebound,defensive,player,False
+6652743,2nd Half,176,09:07,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Macaleab Rich,"Macaleab Rich, rebound defensive",32-86,player_event,174,Macaleab Rich defensive rebound,2,547.0,rebound,defensive,player,False
+6652743,2nd Half,178,08:58,Ark.-Pine Bluff,Baylor,Baylor,Maikcol Perez,"Maikcol Perez, rebound defensive",32-86,player_event,177,Maikcol Perez defensive rebound,2,538.0,rebound,defensive,player,False
+6652743,2nd Half,185,08:17,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Team,"Team, rebound defensive",32-86,player_event,183,Team defensive rebound,2,497.0,rebound,defensive,team,False
+6652743,2nd Half,189,08:17,Ark.-Pine Bluff,Baylor,Baylor,Isaac Williams,"Isaac Williams, rebound defensive",32-86,player_event,187,Isaac Williams defensive rebound,2,497.0,rebound,defensive,player,False
+6652743,2nd Half,196,07:47,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Team,"Team, rebound defensive",32-86,player_event,193,Team defensive rebound,2,467.0,rebound,defensive,team,False
+6652743,2nd Half,200,07:33,Ark.-Pine Bluff,Baylor,Baylor,Team,"Team, rebound defensive",33-86,player_event,196,Team defensive rebound,2,453.0,rebound,defensive,team,False
+6652743,2nd Half,202,07:33,Ark.-Pine Bluff,Baylor,Baylor,Dylan Mingo,"Dylan Mingo, rebound defensive",33-86,player_event,198,Dylan Mingo defensive rebound,2,453.0,rebound,defensive,player,False
+6652743,2nd Half,209,07:30,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Jai’chaunn Hayes,"Jai’chaunn Hayes, rebound defensive",33-88,player_event,204,Jai’chaunn Hayes defensive rebound,2,450.0,rebound,defensive,player,False
+6652743,2nd Half,219,06:15,Ark.-Pine Bluff,Baylor,Baylor,Dylan Mingo,"Dylan Mingo, rebound defensive",36-92,player_event,215,Dylan Mingo defensive rebound,2,375.0,rebound,defensive,player,False
+6652743,2nd Half,229,05:57,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Creed Williamson,"Creed Williamson, rebound defensive",36-93,player_event,224,Creed Williamson defensive rebound,2,357.0,rebound,defensive,player,False
+6652743,2nd Half,239,04:43,Ark.-Pine Bluff,Baylor,Baylor,Mayo Soyoye,"Mayo Soyoye, rebound defensive",39-96,player_event,233,Mayo Soyoye defensive rebound,2,283.0,rebound,defensive,player,False
+6652743,2nd Half,244,04:30,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Macaleab Rich,"Macaleab Rich, rebound defensive",39-96,player_event,239,Macaleab Rich defensive rebound,2,270.0,rebound,defensive,player,False
+6652743,2nd Half,255,03:46,Ark.-Pine Bluff,Baylor,Ark.-Pine Bluff,Creed Williamson,"Creed Williamson, rebound defensive",41-98,player_event,250,Creed Williamson defensive rebound,2,226.0,rebound,defensive,player,False
+6652743,2nd Half,263,02:54,Ark.-Pine Bluff,Baylor,Baylor,Elijah Williams,"Elijah Williams, rebound defensive",47-100,player_event,259,Elijah Williams defensive rebound,2,174.0,rebound,defensive,player,False
+6652743,2nd Half,284,01:26,Ark.-Pine Bluff,Baylor,Baylor,Mayo Soyoye,"Mayo Soyoye, rebound defensive",49-106,player_event,281,Mayo Soyoye defensive rebound,2,86.0,rebound,defensive,player,False
+6652743,2nd Half,296,00:38,Ark.-Pine Bluff,Baylor,Baylor,Team,"Team, rebound defensive",51-108,player_event,294,Team defensive rebound,2,38.0,rebound,defensive,team,False
+6652743,2nd Half,298,00:15,Ark.-Pine Bluff,Baylor,Baylor,Maikcol Perez,"Maikcol Perez, rebound defensive",51-108,player_event,297,Maikcol Perez defensive rebound,2,15.0,rebound,defensive,player,False
+6652743,2nd Half,302,00:15,Ark.-Pine Bluff,Baylor,Baylor,Team,"Team, rebound defensive",51-108,player_event,300,Team defensive rebound,2,15.0,rebound,defensive,team,False

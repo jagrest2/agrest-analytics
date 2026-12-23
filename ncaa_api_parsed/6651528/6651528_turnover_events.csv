@@ -1,0 +1,20 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651528,1st Half,26,17:13,Wake Forest,Vanderbilt,Wake Forest,Kevair Kennedy,"Kevair Kennedy, turnover lostball",4-5,player_event,30,Kevair Kennedy turnover (lost ball),1,1033.0,turnover,player,lost_ball
+6651528,1st Half,116,10:55,Wake Forest,Vanderbilt,Wake Forest,Demon Deacons,"Demon Deacons, turnover shot clock violation",13-22,player_event,128,Demon Deacons turnover (shot clock violation),1,655.0,turnover,player,other
+6651528,1st Half,119,10:33,Wake Forest,Vanderbilt,Wake Forest,Isaac Carr,"Isaac Carr, turnover badpass",13-22,player_event,132,Isaac Carr turnover (bad pass),1,633.0,turnover,player,bad_pass
+6651528,1st Half,141,09:04,Wake Forest,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, turnover lostball",15-25,player_event,156,Tyler Tanner turnover (lost ball),1,544.0,turnover,player,lost_ball
+6651528,1st Half,155,07:37,Wake Forest,Vanderbilt,Vanderbilt,Ace Glass III,"Ace Glass III, turnover badpass",20-27,player_event,170,Ace Glass III turnover (bad pass),1,457.0,turnover,player,bad_pass
+6651528,1st Half,187,05:33,Wake Forest,Vanderbilt,Wake Forest,Jamari McDowell,"Jamari McDowell, turnover badpass",23-28,player_event,202,Jamari McDowell turnover (bad pass),1,333.0,turnover,player,bad_pass
+6651528,1st Half,189,05:28,Wake Forest,Vanderbilt,Vanderbilt,Bangot Dak,"Bangot Dak, turnover lostball",23-28,player_event,204,Bangot Dak turnover (lost ball),1,328.0,turnover,player,lost_ball
+6651528,1st Half,226,02:54,Wake Forest,Vanderbilt,Wake Forest,Isaac Carr,"Isaac Carr, turnover badpass",27-32,player_event,243,Isaac Carr turnover (bad pass),1,174.0,turnover,player,bad_pass
+6651528,1st Half,229,02:31,Wake Forest,Vanderbilt,Wake Forest,Isaac Carr,"Isaac Carr, turnover badpass",27-34,player_event,246,Isaac Carr turnover (bad pass),1,151.0,turnover,player,bad_pass
+6651528,2nd Half,5,19:33,Wake Forest,Vanderbilt,Vanderbilt,Sebastian Williams-Adams,"Sebastian Williams-Adams, turnover traveling",27-39,player_event,5,Sebastian Williams-Adams turnover (traveling),2,1173.0,turnover,player,travel
+6651528,2nd Half,29,16:27,Wake Forest,Vanderbilt,Wake Forest,Kevair Kennedy,"Kevair Kennedy, turnover lostball",33-42,player_event,31,Kevair Kennedy turnover (lost ball),2,987.0,turnover,player,lost_ball
+6651528,2nd Half,37,15:50,Wake Forest,Vanderbilt,Wake Forest,Xander Pintelon,"Xander Pintelon, turnover lostball",33-42,player_event,38,Xander Pintelon turnover (lost ball),2,950.0,turnover,player,lost_ball
+6651528,2nd Half,67,13:37,Wake Forest,Vanderbilt,Vanderbilt,Commodores,"Commodores, turnover shot clock violation",35-44,player_event,69,Commodores turnover (shot clock violation),2,817.0,turnover,player,other
+6651528,2nd Half,68,13:28,Wake Forest,Vanderbilt,Wake Forest,Kevair Kennedy,"Kevair Kennedy, turnover lostball",35-44,player_event,70,Kevair Kennedy turnover (lost ball),2,808.0,turnover,player,lost_ball
+6651528,2nd Half,73,13:06,Wake Forest,Vanderbilt,Vanderbilt,Berke Buyuktuncel,"Berke Buyuktuncel, turnover offensive",37-44,player_event,75,Berke Buyuktuncel turnover (offensive foul),2,786.0,turnover,player,offensive
+6651528,2nd Half,84,11:26,Wake Forest,Vanderbilt,Wake Forest,Isaac Carr,"Isaac Carr, turnover offensive",40-46,player_event,87,Isaac Carr turnover (offensive foul),2,686.0,turnover,player,offensive
+6651528,2nd Half,148,05:28,Wake Forest,Vanderbilt,Wake Forest,Xander Pintelon,"Xander Pintelon, turnover out of bounds",47-58,player_event,160,Xander Pintelon turnover (out of bounds),2,328.0,turnover,player,other
+6651528,2nd Half,159,04:22,Wake Forest,Vanderbilt,Vanderbilt,Tyler Tanner,"Tyler Tanner, turnover badpass",47-63,player_event,171,Tyler Tanner turnover (bad pass),2,262.0,turnover,player,bad_pass
+6651528,2nd Half,174,02:50,Wake Forest,Vanderbilt,Wake Forest,Kevair Kennedy,"Kevair Kennedy, turnover out of bounds",47-68,player_event,186,Kevair Kennedy turnover (out of bounds),2,170.0,turnover,player,other

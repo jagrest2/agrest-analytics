@@ -1,0 +1,76 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650841,1st Half,5,19:19,North Dakota,Winthrop,Winthrop,Keshawn Fisher,"Keshawn Fisher, rebound defensive",2-0,player_event,6,Keshawn Fisher defensive rebound,1,1159.0,rebound,defensive,player,False
+6650841,1st Half,7,19:12,North Dakota,Winthrop,Winthrop,Anthony Smith lll,"Anthony Smith lll, rebound defensive",2-0,player_event,9,Anthony Smith lll defensive rebound,1,1152.0,rebound,defensive,player,False
+6650841,1st Half,18,17:03,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",4-7,player_event,20,Seifeldin Hendawy defensive rebound,1,1023.0,rebound,defensive,player,False
+6650841,1st Half,29,16:28,North Dakota,Winthrop,Winthrop,Keshawn Fisher,"Keshawn Fisher, rebound defensive",4-7,player_event,32,Keshawn Fisher defensive rebound,1,988.0,rebound,defensive,player,False
+6650841,1st Half,31,16:12,North Dakota,Winthrop,Winthrop,Anthony Smith lll,"Anthony Smith lll, rebound defensive",4-7,player_event,35,Anthony Smith lll defensive rebound,1,972.0,rebound,defensive,player,False
+6650841,1st Half,34,15:54,North Dakota,Winthrop,Winthrop,Anthony Smith lll,"Anthony Smith lll, rebound defensive",4-9,player_event,39,Anthony Smith lll defensive rebound,1,954.0,rebound,defensive,player,False
+6650841,1st Half,36,15:44,North Dakota,Winthrop,Winthrop,Kyle Morgan,"Kyle Morgan, rebound defensive",4-9,player_event,42,Kyle Morgan defensive rebound,1,944.0,rebound,defensive,player,False
+6650841,1st Half,38,15:38,North Dakota,Winthrop,Winthrop,Eesher Singh Sarai,"Eesher Singh Sarai, rebound defensive",4-9,player_event,45,Eesher Singh Sarai defensive rebound,1,938.0,rebound,defensive,player,False
+6650841,1st Half,49,15:18,North Dakota,Winthrop,Winthrop,Keshawn Fisher,"Keshawn Fisher, rebound defensive",4-9,player_event,56,Keshawn Fisher defensive rebound,1,918.0,rebound,defensive,player,False
+6650841,1st Half,52,15:01,North Dakota,Winthrop,Winthrop,Keshawn Fisher,"Keshawn Fisher, rebound defensive",4-11,player_event,60,Keshawn Fisher defensive rebound,1,901.0,rebound,defensive,player,False
+6650841,1st Half,62,14:30,North Dakota,Winthrop,Winthrop,George Natsvlishvili,"George Natsvlishvili, rebound defensive",4-13,player_event,70,George Natsvlishvili defensive rebound,1,870.0,rebound,defensive,player,False
+6650841,1st Half,86,12:49,North Dakota,Winthrop,Winthrop,Joel Cwik,"Joel Cwik, rebound defensive",6-18,player_event,93,Joel Cwik defensive rebound,1,769.0,rebound,defensive,player,False
+6650841,1st Half,92,12:36,North Dakota,Winthrop,Winthrop,Team,"Team, rebound defensive",8-18,player_event,98,Team defensive rebound,1,756.0,rebound,defensive,team,False
+6650841,1st Half,94,12:20,North Dakota,Winthrop,North Dakota,Team,"Team, rebound defensive",8-19,player_event,101,Team defensive rebound,1,740.0,rebound,defensive,team,False
+6650841,1st Half,103,11:37,North Dakota,Winthrop,North Dakota,Carter Evanson,"Carter Evanson, rebound defensive",11-19,player_event,111,Carter Evanson defensive rebound,1,697.0,rebound,defensive,player,False
+6650841,1st Half,116,11:15,North Dakota,Winthrop,Winthrop,Team,"Team, rebound defensive",11-19,player_event,123,Team defensive rebound,1,675.0,rebound,defensive,team,False
+6650841,1st Half,118,10:53,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",11-20,player_event,126,Seifeldin Hendawy defensive rebound,1,653.0,rebound,defensive,player,False
+6650841,1st Half,120,10:34,North Dakota,Winthrop,North Dakota,Zack Parks,"Zack Parks, rebound defensive",11-20,player_event,129,Zack Parks defensive rebound,1,634.0,rebound,defensive,player,False
+6650841,1st Half,123,10:15,North Dakota,Winthrop,North Dakota,Carter Evanson,"Carter Evanson, rebound defensive",13-20,player_event,133,Carter Evanson defensive rebound,1,615.0,rebound,defensive,player,False
+6650841,1st Half,132,08:54,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",16-25,player_event,143,Seifeldin Hendawy defensive rebound,1,534.0,rebound,defensive,player,False
+6650841,1st Half,147,08:24,North Dakota,Winthrop,Winthrop,Tai Hamilton,"Tai Hamilton, rebound defensive",16-28,player_event,159,Tai Hamilton defensive rebound,1,504.0,rebound,defensive,player,False
+6650841,1st Half,149,08:14,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, rebound defensive",16-28,player_event,162,Samuel Hincapie defensive rebound,1,494.0,rebound,defensive,player,False
+6650841,1st Half,155,08:06,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",17-28,player_event,167,Seifeldin Hendawy defensive rebound,1,486.0,rebound,defensive,player,False
+6650841,1st Half,171,07:02,North Dakota,Winthrop,North Dakota,Andrija Radojevic,"Andrija Radojevic, rebound defensive",19-28,player_event,184,Andrija Radojevic defensive rebound,1,422.0,rebound,defensive,player,False
+6650841,1st Half,182,06:09,North Dakota,Winthrop,North Dakota,Jayden Thomas,"Jayden Thomas, rebound defensive",22-31,player_event,194,Jayden Thomas defensive rebound,1,369.0,rebound,defensive,player,False
+6650841,1st Half,202,05:03,North Dakota,Winthrop,North Dakota,Josh Jones,"Josh Jones, rebound defensive",26-34,player_event,213,Josh Jones defensive rebound,1,303.0,rebound,defensive,player,False
+6650841,1st Half,208,04:40,North Dakota,Winthrop,North Dakota,Team,"Team, rebound defensive",28-36,player_event,218,Team defensive rebound,1,280.0,rebound,defensive,team,False
+6650841,1st Half,223,03:45,North Dakota,Winthrop,North Dakota,Daemon Ely,"Daemon Ely, rebound defensive",31-39,player_event,233,Daemon Ely defensive rebound,1,225.0,rebound,defensive,player,False
+6650841,1st Half,228,03:35,North Dakota,Winthrop,Winthrop,Anthony Smith lll,"Anthony Smith lll, rebound defensive",32-39,player_event,237,Anthony Smith lll defensive rebound,1,215.0,rebound,defensive,player,False
+6650841,1st Half,230,03:15,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",32-39,player_event,240,Seifeldin Hendawy defensive rebound,1,195.0,rebound,defensive,player,False
+6650841,1st Half,234,03:15,North Dakota,Winthrop,Winthrop,Team,"Team, rebound defensive",32-39,player_event,243,Team defensive rebound,1,195.0,rebound,defensive,team,False
+6650841,1st Half,240,03:15,North Dakota,Winthrop,North Dakota,Zack Parks,"Zack Parks, rebound defensive",32-39,player_event,249,Zack Parks defensive rebound,1,195.0,rebound,defensive,player,False
+6650841,1st Half,242,02:53,North Dakota,Winthrop,North Dakota,Carter Evanson,"Carter Evanson, rebound defensive",32-39,player_event,252,Carter Evanson defensive rebound,1,173.0,rebound,defensive,player,False
+6650841,1st Half,252,01:42,North Dakota,Winthrop,North Dakota,Team,"Team, rebound defensive",36-41,player_event,263,Team defensive rebound,1,102.0,rebound,defensive,team,False
+6650841,1st Half,270,00:01,North Dakota,Winthrop,Winthrop,Team,"Team, rebound defensive",42-43,player_event,278,Team defensive rebound,1,1.0,rebound,defensive,team,False
+6650841,1st Half,274,00:00,North Dakota,Winthrop,Winthrop,Tai Hamilton,"Tai Hamilton, rebound defensive",42-45,player_event,282,Tai Hamilton defensive rebound,1,0.0,rebound,defensive,player,False
+6650841,2nd Half,20,19:08,North Dakota,Winthrop,Winthrop,Spence Sims,"Spence Sims, rebound defensive",42-48,player_event,20,Spence Sims defensive rebound,2,1148.0,rebound,defensive,player,False
+6650841,2nd Half,28,18:02,North Dakota,Winthrop,North Dakota,Zach Kraft,"Zach Kraft, rebound defensive",44-48,player_event,28,Zach Kraft defensive rebound,2,1082.0,rebound,defensive,player,False
+6650841,2nd Half,38,17:28,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, rebound defensive",46-50,player_event,38,Samuel Hincapie defensive rebound,2,1048.0,rebound,defensive,player,False
+6650841,2nd Half,45,16:53,North Dakota,Winthrop,Winthrop,Anthony Smith lll,"Anthony Smith lll, rebound defensive",48-50,player_event,46,Anthony Smith lll defensive rebound,2,1013.0,rebound,defensive,player,False
+6650841,2nd Half,50,16:47,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, rebound defensive",48-50,player_event,52,Samuel Hincapie defensive rebound,2,1007.0,rebound,defensive,player,False
+6650841,2nd Half,62,16:27,North Dakota,Winthrop,Winthrop,Joel Cwik,"Joel Cwik, rebound defensive",50-50,player_event,64,Joel Cwik defensive rebound,2,987.0,rebound,defensive,player,False
+6650841,2nd Half,75,16:09,North Dakota,Winthrop,North Dakota,Andrija Radojevic,"Andrija Radojevic, rebound defensive",50-50,player_event,77,Andrija Radojevic defensive rebound,2,969.0,rebound,defensive,player,False
+6650841,2nd Half,87,15:26,North Dakota,Winthrop,North Dakota,Andrija Radojevic,"Andrija Radojevic, rebound defensive",54-50,player_event,88,Andrija Radojevic defensive rebound,2,926.0,rebound,defensive,player,False
+6650841,2nd Half,91,15:14,North Dakota,Winthrop,North Dakota,Team,"Team, rebound defensive",54-50,player_event,91,Team defensive rebound,2,914.0,rebound,defensive,team,False
+6650841,2nd Half,99,14:43,North Dakota,Winthrop,North Dakota,Carter Evanson,"Carter Evanson, rebound defensive",55-52,player_event,100,Carter Evanson defensive rebound,2,883.0,rebound,defensive,player,False
+6650841,2nd Half,101,14:35,North Dakota,Winthrop,North Dakota,Jayden Thomas,"Jayden Thomas, rebound defensive",55-52,player_event,103,Jayden Thomas defensive rebound,2,875.0,rebound,defensive,player,False
+6650841,2nd Half,112,14:24,North Dakota,Winthrop,North Dakota,Team,"Team, rebound defensive",55-52,player_event,113,Team defensive rebound,2,864.0,rebound,defensive,team,False
+6650841,2nd Half,120,13:58,North Dakota,Winthrop,North Dakota,Zack Parks,"Zack Parks, rebound defensive",55-52,player_event,121,Zack Parks defensive rebound,2,838.0,rebound,defensive,player,False
+6650841,2nd Half,125,13:14,North Dakota,Winthrop,North Dakota,Zack Parks,"Zack Parks, rebound defensive",55-55,player_event,127,Zack Parks defensive rebound,2,794.0,rebound,defensive,player,False
+6650841,2nd Half,134,13:11,North Dakota,Winthrop,North Dakota,Zack Parks,"Zack Parks, rebound defensive",57-55,player_event,135,Zack Parks defensive rebound,2,791.0,rebound,defensive,player,False
+6650841,2nd Half,136,12:55,North Dakota,Winthrop,North Dakota,Daemon Ely,"Daemon Ely, rebound defensive",57-55,player_event,138,Daemon Ely defensive rebound,2,775.0,rebound,defensive,player,False
+6650841,2nd Half,138,12:42,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",57-55,player_event,141,Seifeldin Hendawy defensive rebound,2,762.0,rebound,defensive,player,False
+6650841,2nd Half,142,12:38,North Dakota,Winthrop,Winthrop,Team,"Team, rebound defensive",57-55,player_event,144,Team defensive rebound,2,758.0,rebound,defensive,team,False
+6650841,2nd Half,152,12:12,North Dakota,Winthrop,Winthrop,Team,"Team, rebound defensive",57-56,player_event,153,Team defensive rebound,2,732.0,rebound,defensive,team,False
+6650841,2nd Half,165,11:56,North Dakota,Winthrop,North Dakota,Jayden Thomas,"Jayden Thomas, rebound defensive",59-57,player_event,164,Jayden Thomas defensive rebound,2,716.0,rebound,defensive,player,False
+6650841,2nd Half,174,10:21,North Dakota,Winthrop,North Dakota,Jayden Thomas,"Jayden Thomas, rebound defensive",65-59,player_event,174,Jayden Thomas defensive rebound,2,621.0,rebound,defensive,player,False
+6650841,2nd Half,186,09:20,North Dakota,Winthrop,Winthrop,Anthony Smith lll,"Anthony Smith lll, rebound defensive",67-61,player_event,187,Anthony Smith lll defensive rebound,2,560.0,rebound,defensive,player,False
+6650841,2nd Half,194,09:20,North Dakota,Winthrop,Winthrop,Kyle Morgan,"Kyle Morgan, rebound defensive",67-61,player_event,194,Kyle Morgan defensive rebound,2,560.0,rebound,defensive,player,False
+6650841,2nd Half,199,08:49,North Dakota,Winthrop,North Dakota,Team,"Team, rebound defensive",67-63,player_event,198,Team defensive rebound,2,529.0,rebound,defensive,team,False
+6650841,2nd Half,203,08:22,North Dakota,Winthrop,North Dakota,Josh Jones,"Josh Jones, rebound defensive",68-63,player_event,203,Josh Jones defensive rebound,2,502.0,rebound,defensive,player,False
+6650841,2nd Half,220,06:59,North Dakota,Winthrop,North Dakota,Josh Jones,"Josh Jones, rebound defensive",74-67,player_event,219,Josh Jones defensive rebound,2,419.0,rebound,defensive,player,False
+6650841,2nd Half,238,05:16,North Dakota,Winthrop,Winthrop,Keshawn Fisher,"Keshawn Fisher, rebound defensive",79-75,player_event,238,Keshawn Fisher defensive rebound,2,316.0,rebound,defensive,player,False
+6650841,2nd Half,242,05:06,North Dakota,Winthrop,Winthrop,George Natsvlishvili,"George Natsvlishvili, rebound defensive",79-77,player_event,242,George Natsvlishvili defensive rebound,2,306.0,rebound,defensive,player,False
+6650841,2nd Half,252,04:22,North Dakota,Winthrop,North Dakota,Andrija Radojevic,"Andrija Radojevic, rebound defensive",81-80,player_event,252,Andrija Radojevic defensive rebound,2,262.0,rebound,defensive,player,False
+6650841,2nd Half,259,04:12,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, rebound defensive",83-81,player_event,258,Samuel Hincapie defensive rebound,2,252.0,rebound,defensive,player,False
+6650841,2nd Half,266,03:25,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, rebound defensive",85-81,player_event,265,Samuel Hincapie defensive rebound,2,205.0,rebound,defensive,player,False
+6650841,2nd Half,268,03:03,North Dakota,Winthrop,Winthrop,Spence Sims,"Spence Sims, rebound defensive",85-81,player_event,268,Spence Sims defensive rebound,2,183.0,rebound,defensive,player,False
+6650841,2nd Half,270,02:44,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",85-81,player_event,271,Seifeldin Hendawy defensive rebound,2,164.0,rebound,defensive,player,False
+6650841,2nd Half,280,01:59,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",87-85,player_event,281,Seifeldin Hendawy defensive rebound,2,119.0,rebound,defensive,player,False
+6650841,2nd Half,282,01:50,North Dakota,Winthrop,Winthrop,George Natsvlishvili,"George Natsvlishvili, rebound defensive",87-85,player_event,284,George Natsvlishvili defensive rebound,2,110.0,rebound,defensive,player,False
+6650841,2nd Half,286,01:40,North Dakota,Winthrop,North Dakota,Carter Evanson,"Carter Evanson, rebound defensive",87-85,player_event,289,Carter Evanson defensive rebound,2,100.0,rebound,defensive,player,False
+6650841,2nd Half,290,00:41,North Dakota,Winthrop,Winthrop,Seifeldin Hendawy,"Seifeldin Hendawy, rebound defensive",89-87,player_event,294,Seifeldin Hendawy defensive rebound,2,41.0,rebound,defensive,player,False
+6650841,2nd Half,294,00:39,North Dakota,Winthrop,North Dakota,Team,"Team, rebound defensive",89-90,player_event,298,Team defensive rebound,2,39.0,rebound,defensive,team,False
+6650841,2nd Half,324,00:00,North Dakota,Winthrop,North Dakota,Samuel Hincapie,"Samuel Hincapie, rebound defensive",93-90,player_event,327,Samuel Hincapie defensive rebound,2,0.0,rebound,defensive,player,False

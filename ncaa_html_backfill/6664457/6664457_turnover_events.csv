@@ -1,0 +1,45 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6664457,1st Half,7,19:43:00,Morris,South Carolina St.,Morris,Leith Kenon,"Leith Kenon, turnover lostball",0-0,player_event,1,1183.0,turnover,player,lost_ball
+6664457,1st Half,23,18:35:00,Morris,South Carolina St.,Morris,Team,"Team, turnover other team;",2-1,player_event,1,1115.0,turnover,team,other
+6664457,1st Half,29,18:15:00,Morris,South Carolina St.,South Carolina St.,Christopher Parker,"Christopher Parker, turnover outofbounds",2-1,player_event,1,1095.0,turnover,player,other
+6664457,1st Half,30,18:15:00,Morris,South Carolina St.,Morris,Leith Kenon,"Leith Kenon, turnover badpass",2-1,player_event,1,1095.0,turnover,player,bad_pass
+6664457,1st Half,31,18:09:00,Morris,South Carolina St.,Morris,Jordan Kwende,"Jordan Kwende, turnover travel",2-1,player_event,1,1089.0,turnover,player,travel
+6664457,1st Half,32,17:46:00,Morris,South Carolina St.,South Carolina St.,Mitchell Taylor,"Mitchell Taylor, turnover lostball",2-1,player_event,1,1066.0,turnover,player,lost_ball
+6664457,1st Half,63,15:48:00,Morris,South Carolina St.,Morris,Leith Kenon,"Leith Kenon, turnover badpass",4-3,player_event,1,948.0,turnover,player,bad_pass
+6664457,1st Half,65,15:21:00,Morris,South Carolina St.,South Carolina St.,Braylon Jackson,"Braylon Jackson, turnover outofbounds",4-3,player_event,1,921.0,turnover,player,other
+6664457,1st Half,76,14:22:00,Morris,South Carolina St.,Morris,Troy Butler,"Troy Butler, turnover lostball",6-3,player_event,1,862.0,turnover,player,lost_ball
+6664457,1st Half,80,14:10:00,Morris,South Carolina St.,Morris,Troy Butler,"Troy Butler, turnover badpass",6-5,player_event,1,850.0,turnover,player,bad_pass
+6664457,1st Half,85,13:53:00,Morris,South Carolina St.,South Carolina St.,Jayden Pretty,"Jayden Pretty, turnover offensive",9-5,player_event,1,833.0,turnover,player,offensive
+6664457,1st Half,122,12:04:00,Morris,South Carolina St.,Morris,Jayden Hosien,"Jayden Hosien, turnover lostball",9-12,player_event,1,724.0,turnover,player,lost_ball
+6664457,1st Half,135,11:20:00,Morris,South Carolina St.,Morris,Kameron Rodriguez,"Kameron Rodriguez, turnover outofbounds",9-15,player_event,1,680.0,turnover,player,other
+6664457,1st Half,146,10:56:00,Morris,South Carolina St.,Morris,Kameron Rodriguez,"Kameron Rodriguez, turnover lostball",9-15,player_event,1,656.0,turnover,player,lost_ball
+6664457,1st Half,152,10:09:00,Morris,South Carolina St.,Morris,Damian Mack,"Damian Mack, turnover lostball",9-17,player_event,1,609.0,turnover,player,lost_ball
+6664457,1st Half,158,10:04:00,Morris,South Carolina St.,South Carolina St.,Noah Treadwell,"Noah Treadwell, turnover travel",9-17,player_event,1,604.0,turnover,player,travel
+6664457,1st Half,203,06:48:00,Morris,South Carolina St.,South Carolina St.,Braylon Jackson,"Braylon Jackson, turnover badpass",16-26,player_event,1,408.0,turnover,player,bad_pass
+6664457,1st Half,233,05:13:00,Morris,South Carolina St.,Morris,Troy Butler,"Troy Butler, turnover badpass",22-32,player_event,1,313.0,turnover,player,bad_pass
+6664457,1st Half,243,04:31:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, turnover lostball",24-34,player_event,1,271.0,turnover,player,lost_ball
+6664457,1st Half,246,04:20:00,Morris,South Carolina St.,Morris,Troy Butler,"Troy Butler, turnover badpass",24-34,player_event,1,260.0,turnover,player,bad_pass
+6664457,1st Half,267,03:30:00,Morris,South Carolina St.,Morris,Team,"Team, turnover 10sec team;",24-38,player_event,1,210.0,turnover,team,10_second_violation
+6664457,1st Half,273,02:41:00,Morris,South Carolina St.,South Carolina St.,Noah Treadwell,"Noah Treadwell, turnover offensive",24-40,player_event,1,161.0,turnover,player,offensive
+6664457,1st Half,280,02:11:00,Morris,South Carolina St.,South Carolina St.,Deshaun Jackson Jr.,"Deshaun Jackson Jr., turnover badpass",24-40,player_event,1,131.0,turnover,player,bad_pass
+6664457,1st Half,285,02:02:00,Morris,South Carolina St.,Morris,Damian Mack,"Damian Mack, turnover badpass",24-40,player_event,1,122.0,turnover,player,bad_pass
+6664457,1st Half,307,01:13:00,Morris,South Carolina St.,Morris,Gary Blair,"Gary Blair, turnover lostball",26-44,player_event,1,73.0,turnover,player,lost_ball
+6664457,1st Half,311,00:49:90,Morris,South Carolina St.,Morris,Jordan Kwende,"Jordan Kwende, turnover badpass",26-44,player_event,1,49.9,turnover,player,bad_pass
+6664457,2nd Half,17,19:50:00,Morris,South Carolina St.,Morris,Damian Mack,"Damian Mack, turnover lostball",28-49,player_event,2,1190.0,turnover,player,lost_ball
+6664457,2nd Half,54,18:08:00,Morris,South Carolina St.,Morris,Team,"Team, turnover 10sec team;",30-55,player_event,2,1088.0,turnover,team,10_second_violation
+6664457,2nd Half,64,17:40:00,Morris,South Carolina St.,Morris,Eric Graham II,"Eric Graham II, turnover lostball",30-57,player_event,2,1060.0,turnover,player,lost_ball
+6664457,2nd Half,71,17:10:00,Morris,South Carolina St.,South Carolina St.,Team,"Team, turnover shotclock team;",30-57,player_event,2,1030.0,turnover,team,other
+6664457,2nd Half,77,16:34:00,Morris,South Carolina St.,Morris,Jayden Hosien,"Jayden Hosien, turnover lostball",32-57,player_event,2,994.0,turnover,player,lost_ball
+6664457,2nd Half,101,15:11:00,Morris,South Carolina St.,Morris,Kameron Rodriguez,"Kameron Rodriguez, turnover lostball",34-61,player_event,2,911.0,turnover,player,lost_ball
+6664457,2nd Half,131,13:00:00,Morris,South Carolina St.,South Carolina St.,Bryce Adams,"Bryce Adams, turnover offensive",34-63,player_event,2,780.0,turnover,player,offensive
+6664457,2nd Half,136,12:50:00,Morris,South Carolina St.,Morris,Troy Butler,"Troy Butler, turnover lostball",34-63,player_event,2,770.0,turnover,player,lost_ball
+6664457,2nd Half,161,11:57:00,Morris,South Carolina St.,South Carolina St.,Mitchell Taylor,"Mitchell Taylor, turnover badpass",34-68,player_event,2,717.0,turnover,player,bad_pass
+6664457,2nd Half,202,08:53:00,Morris,South Carolina St.,Morris,Jayden Hosien,"Jayden Hosien, turnover outofbounds",39-72,player_event,2,533.0,turnover,player,other
+6664457,2nd Half,225,07:16:00,Morris,South Carolina St.,Morris,Jalen Kidd,"Jalen Kidd, turnover travel",42-77,player_event,2,436.0,turnover,player,travel
+6664457,2nd Half,257,05:24:00,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, turnover badpass",43-81,player_event,2,324.0,turnover,player,bad_pass
+6664457,2nd Half,261,05:09:00,Morris,South Carolina St.,South Carolina St.,Braylon Jackson,"Braylon Jackson, turnover travel",45-81,player_event,2,309.0,turnover,player,travel
+6664457,2nd Half,262,04:52:00,Morris,South Carolina St.,Morris,Damian Mack,"Damian Mack, turnover travel",45-81,player_event,2,292.0,turnover,player,travel
+6664457,2nd Half,271,04:22:00,Morris,South Carolina St.,Morris,Jordan Kwende,"Jordan Kwende, turnover offensive",45-84,player_event,2,262.0,turnover,player,offensive
+6664457,2nd Half,322,00:47:90,Morris,South Carolina St.,Morris,Leith Kenon,"Leith Kenon, turnover badpass",52-92,player_event,2,47.9,turnover,player,bad_pass
+6664457,2nd Half,337,00:27:90,Morris,South Carolina St.,South Carolina St.,"Clayton Everett, Jr","Clayton Everett, Jr, turnover lostball",53-92,player_event,2,27.9,turnover,player,lost_ball
+6664457,2nd Half,338,00:21:40,Morris,South Carolina St.,Morris,Miles Hannah,"Miles Hannah, turnover lostball",53-92,player_event,2,21.4,turnover,player,lost_ball

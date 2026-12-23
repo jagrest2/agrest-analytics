@@ -1,0 +1,40 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6651453,1st Half,25,17:25:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, freethrow 1of2   made",1-6,player_event,1,1045.0,free_throw,1,2,made,False,False,False
+6651453,1st Half,28,17:24:00,Fisk,Middle Tenn.,Fisk,K JONES,"K JONES, freethrow 2of2   missed",1-6,player_event,1,1044.0,free_throw,2,2,missed,False,False,False
+6651453,1st Half,75,13:08:00,Fisk,Middle Tenn.,Middle Tenn.,Luka Jovanovic,"Luka Jovanovic, freethrow 2of2   made",5-16,player_event,1,788.0,free_throw,2,2,made,False,False,False
+6651453,1st Half,86,13:08:00,Fisk,Middle Tenn.,Middle Tenn.,Luka Jovanovic,"Luka Jovanovic, freethrow 1of2   missed",5-15,player_event,1,788.0,free_throw,1,2,missed,False,False,False
+6651453,1st Half,169,07:01:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, freethrow 1of2 fromturnover;  missed",16-29,player_event,1,421.0,free_throw,1,2,missed,False,False,True
+6651453,1st Half,173,07:01:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, freethrow 2of2 fromturnover;  made",16-30,player_event,1,421.0,free_throw,2,2,made,False,False,True
+6651453,1st Half,181,06:45:00,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, freethrow 1of2 2ndchance;fastbreak;fromturnover;  missed",16-30,player_event,1,405.0,free_throw,1,2,missed,True,True,True
+6651453,1st Half,183,06:45:00,Fisk,Middle Tenn.,Middle Tenn.,Ofri Naveh,"Ofri Naveh, freethrow 2of2 2ndchance;fastbreak;fromturnover;  made",16-31,player_event,1,405.0,free_throw,2,2,made,True,True,True
+6651453,1st Half,209,04:29:00,Fisk,Middle Tenn.,Middle Tenn.,Marcus Whitlock,"Marcus Whitlock, freethrow 1of1   made",24-38,player_event,1,269.0,free_throw,1,1,made,False,False,False
+6651453,1st Half,220,03:53:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, freethrow 2of3 fromturnover;  made",24-43,player_event,1,233.0,free_throw,2,3,made,False,False,True
+6651453,1st Half,222,03:53:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, freethrow 3of3 fromturnover;  made",24-44,player_event,1,233.0,free_throw,3,3,made,False,False,True
+6651453,1st Half,223,03:53:00,Fisk,Middle Tenn.,Middle Tenn.,Eli Rice,"Eli Rice, freethrow 1of3 fromturnover;  made",24-42,player_event,1,233.0,free_throw,1,3,made,False,False,True
+6651453,1st Half,230,03:23:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, freethrow 2of2 fromturnover;  made",26-44,player_event,1,203.0,free_throw,2,2,made,False,False,True
+6651453,1st Half,234,03:23:00,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, freethrow 1of2 fromturnover;  made",25-44,player_event,1,203.0,free_throw,1,2,made,False,False,True
+6651453,1st Half,249,02:20:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, freethrow 1of2   made",26-45,player_event,1,140.0,free_throw,1,2,made,False,False,False
+6651453,1st Half,250,02:20:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, freethrow 2of2   made",26-46,player_event,1,140.0,free_throw,2,2,made,False,False,False
+6651453,1st Half,268,00:55:40,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, freethrow 1of2   made",29-49,player_event,1,55.4,free_throw,1,2,made,False,False,False
+6651453,1st Half,269,00:55:40,Fisk,Middle Tenn.,Fisk,K JEFFRIES,"K JEFFRIES, freethrow 2of2   made",30-49,player_event,1,55.4,free_throw,2,2,made,False,False,False
+6651453,2nd Half,63,16:05:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, freethrow 2of2 2ndchance;  made",43-63,player_event,2,965.0,free_throw,2,2,made,False,True,False
+6651453,2nd Half,69,16:05:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, freethrow 1of2 2ndchance;  made",43-62,player_event,2,965.0,free_throw,1,2,made,False,True,False
+6651453,2nd Half,114,12:41:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, freethrow 1of2 fastbreak;  made",48-69,player_event,2,761.0,free_throw,1,2,made,True,False,False
+6651453,2nd Half,117,12:41:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, freethrow 2of2 fastbreak;  made",48-70,player_event,2,761.0,free_throw,2,2,made,True,False,False
+6651453,2nd Half,177,08:49:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, freethrow 1of2   made",57-83,player_event,2,529.0,free_throw,1,2,made,False,False,False
+6651453,2nd Half,180,08:49:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, freethrow 2of2   made",58-83,player_event,2,529.0,free_throw,2,2,made,False,False,False
+6651453,2nd Half,183,08:17:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, freethrow 1of2   made",59-86,player_event,2,497.0,free_throw,1,2,made,False,False,False
+6651453,2nd Half,184,08:17:00,Fisk,Middle Tenn.,Fisk,J ALEXANDER,"J ALEXANDER, freethrow 2of2   made",60-86,player_event,2,497.0,free_throw,2,2,made,False,False,False
+6651453,2nd Half,196,07:39:00,Fisk,Middle Tenn.,Middle Tenn.,Kaleb Siler,"Kaleb Siler, freethrow 1of1 2ndchance;  missed",60-88,player_event,2,459.0,free_throw,1,1,missed,False,True,False
+6651453,2nd Half,218,06:27:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, freethrow 1of2   made",64-91,player_event,2,387.0,free_throw,1,2,made,False,False,False
+6651453,2nd Half,219,06:27:00,Fisk,Middle Tenn.,Fisk,S WILLIAMS,"S WILLIAMS, freethrow 2of2   made",65-91,player_event,2,387.0,free_throw,2,2,made,False,False,False
+6651453,2nd Half,230,05:09:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, freethrow 1of2   made",69-95,player_event,2,309.0,free_throw,1,2,made,False,False,False
+6651453,2nd Half,234,05:09:00,Fisk,Middle Tenn.,Middle Tenn.,Quintero Barnett,"Quintero Barnett, freethrow 2of2   made",69-96,player_event,2,309.0,free_throw,2,2,made,False,False,False
+6651453,2nd Half,241,04:20:00,Fisk,Middle Tenn.,Middle Tenn.,Jahvin Carter,"Jahvin Carter, freethrow 1of1 fromturnover;  made",69-102,player_event,2,260.0,free_throw,1,1,made,False,False,True
+6651453,2nd Half,265,03:19:00,Fisk,Middle Tenn.,Fisk,N PERRY,"N PERRY, freethrow 1of1 2ndchance;  missed",69-104,player_event,2,199.0,free_throw,1,1,missed,False,True,False
+6651453,2nd Half,277,02:49:00,Fisk,Middle Tenn.,Fisk,K WILLIAMS,"K WILLIAMS, freethrow 1of2   made",70-106,player_event,2,169.0,free_throw,1,2,made,False,False,False
+6651453,2nd Half,280,02:49:00,Fisk,Middle Tenn.,Fisk,K WILLIAMS,"K WILLIAMS, freethrow 2of2   missed",70-106,player_event,2,169.0,free_throw,2,2,missed,False,False,False
+6651453,2nd Half,284,02:15:00,Fisk,Middle Tenn.,Fisk,R EDWARDS,"R EDWARDS, freethrow 2of2   missed",71-108,player_event,2,135.0,free_throw,2,2,missed,False,False,False
+6651453,2nd Half,286,02:15:00,Fisk,Middle Tenn.,Fisk,R EDWARDS,"R EDWARDS, freethrow 1of2   made",71-108,player_event,2,135.0,free_throw,1,2,made,False,False,False
+6651453,2nd Half,293,02:04:00,Fisk,Middle Tenn.,Middle Tenn.,Aiden Bolden,"Aiden Bolden, freethrow 2of2   made",71-109,player_event,2,124.0,free_throw,2,2,made,False,False,False
+6651453,2nd Half,295,02:04:00,Fisk,Middle Tenn.,Middle Tenn.,Aiden Bolden,"Aiden Bolden, freethrow 1of2   missed",71-108,player_event,2,124.0,free_throw,1,2,missed,False,False,False

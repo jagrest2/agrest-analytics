@@ -1,0 +1,83 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652713,1st Half,5,19:23,Lipscomb,Iowa,Lipscomb,Hugo Tidare,"Hugo Tidare, foul shooting",0-0,player_event,5,Hugo Tidare shooting foul (Tate Sage draws the foul),1,1163.0,foul_committed,shooting
+6652713,1st Half,6,19:23,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foulon",0-0,player_event,5,Hugo Tidare shooting foul (Tate Sage draws the foul),1,1163.0,foul_drawn,
+6652713,1st Half,12,18:21,Lipscomb,Iowa,Iowa,Kael Combs,"Kael Combs, foul personal",0-4,player_event,13,Kael Combs personal foul (Mateo Esmeraldo draws the foul),1,1101.0,foul_committed,personal
+6652713,1st Half,13,18:21,Lipscomb,Iowa,Lipscomb,Mateo Esmeraldo,"Mateo Esmeraldo, foulon",0-4,player_event,13,Kael Combs personal foul (Mateo Esmeraldo draws the foul),1,1101.0,foul_drawn,
+6652713,1st Half,22,17:25,Lipscomb,Iowa,Iowa,Cooper Koch,"Cooper Koch, foul shooting",0-4,player_event,26,Cooper Koch shooting foul (Titas Sargiunas draws the foul),1,1045.0,foul_committed,shooting
+6652713,1st Half,23,17:25,Lipscomb,Iowa,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foulon",0-4,player_event,26,Cooper Koch shooting foul (Titas Sargiunas draws the foul),1,1045.0,foul_drawn,
+6652713,1st Half,30,16:27,Lipscomb,Iowa,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foul personal",4-6,player_event,33,Titas Sargiunas personal foul (Cooper Koch draws the foul),1,987.0,foul_committed,personal
+6652713,1st Half,31,16:27,Lipscomb,Iowa,Iowa,Cooper Koch,"Cooper Koch, foulon",4-6,player_event,33,Titas Sargiunas personal foul (Cooper Koch draws the foul),1,987.0,foul_drawn,
+6652713,1st Half,36,16:16,Lipscomb,Iowa,Lipscomb,Luke Jack,"Luke Jack, foul shooting",4-6,player_event,38,Luke Jack shooting foul (Trevin Jirak draws the foul),1,976.0,foul_committed,shooting
+6652713,1st Half,37,16:16,Lipscomb,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foulon",4-6,player_event,38,Luke Jack shooting foul (Trevin Jirak draws the foul),1,976.0,foul_drawn,
+6652713,1st Half,40,15:57,Lipscomb,Iowa,Iowa,Isaia Howard,"Isaia Howard, foul personal",4-7,player_event,41,Isaia Howard personal foul (Takai Simpkins draws the foul),1,957.0,foul_committed,personal
+6652713,1st Half,41,15:57,Lipscomb,Iowa,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",4-7,player_event,41,Isaia Howard personal foul (Takai Simpkins draws the foul),1,957.0,foul_drawn,
+6652713,1st Half,58,13:53,Lipscomb,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foul shooting",6-12,player_event,61,Ty'Reek Coleman shooting foul (Mateo Esmeraldo draws the foul),1,833.0,foul_committed,shooting
+6652713,1st Half,59,13:53,Lipscomb,Iowa,Lipscomb,Mateo Esmeraldo,"Mateo Esmeraldo, foulon",6-12,player_event,61,Ty'Reek Coleman shooting foul (Mateo Esmeraldo draws the foul),1,833.0,foul_drawn,
+6652713,1st Half,70,13:47,Lipscomb,Iowa,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foul shooting",7-12,player_event,72,Kennedy Okpara shooting foul (Kael Combs draws the foul),1,827.0,foul_committed,shooting
+6652713,1st Half,71,13:47,Lipscomb,Iowa,Iowa,Kael Combs,"Kael Combs, foulon",7-12,player_event,72,Kennedy Okpara shooting foul (Kael Combs draws the foul),1,827.0,foul_drawn,
+6652713,1st Half,76,13:12,Lipscomb,Iowa,Lipscomb,Vuk Visnjic,"Vuk Visnjic, foul personal",7-14,player_event,78,Vuk Visnjic personal foul (Kael Combs draws the foul),1,792.0,foul_committed,personal
+6652713,1st Half,77,13:12,Lipscomb,Iowa,Iowa,Kael Combs,"Kael Combs, foulon",7-14,player_event,78,Vuk Visnjic personal foul (Kael Combs draws the foul),1,792.0,foul_drawn,
+6652713,1st Half,80,13:03,Lipscomb,Iowa,Iowa,Isaia Howard,"Isaia Howard, foul personal",7-14,player_event,82,Isaia Howard personal foul (Titas Sargiunas draws the foul),1,783.0,foul_committed,personal
+6652713,1st Half,81,13:03,Lipscomb,Iowa,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foulon",7-14,player_event,82,Isaia Howard personal foul (Titas Sargiunas draws the foul),1,783.0,foul_drawn,
+6652713,1st Half,101,11:24,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foul personal",9-16,player_event,104,Tate Sage personal foul (Devyn Martin draws the foul),1,684.0,foul_committed,personal
+6652713,1st Half,102,11:24,Lipscomb,Iowa,Lipscomb,Devyn Martin,"Devyn Martin, foulon",9-16,player_event,104,Tate Sage personal foul (Devyn Martin draws the foul),1,684.0,foul_drawn,
+6652713,1st Half,110,10:49,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foul personal",9-16,player_event,114,Tate Sage personal foul (Hugo Tidare draws the foul),1,649.0,foul_committed,personal
+6652713,1st Half,111,10:49,Lipscomb,Iowa,Lipscomb,Hugo Tidare,"Hugo Tidare, foulon",9-16,player_event,114,Tate Sage personal foul (Hugo Tidare draws the foul),1,649.0,foul_drawn,
+6652713,1st Half,144,08:07,Lipscomb,Iowa,Iowa,Kael Combs,"Kael Combs, foul shooting",12-24,player_event,151,Kael Combs shooting foul (Takai Simpkins draws the foul),1,487.0,foul_committed,shooting
+6652713,1st Half,145,08:07,Lipscomb,Iowa,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",12-24,player_event,151,Kael Combs shooting foul (Takai Simpkins draws the foul),1,487.0,foul_drawn,
+6652713,1st Half,150,07:19,Lipscomb,Iowa,Lipscomb,Hugo Tidare,"Hugo Tidare, foul shooting",14-26,player_event,157,Hugo Tidare shooting foul (Kael Combs draws the foul),1,439.0,foul_committed,shooting
+6652713,1st Half,151,07:19,Lipscomb,Iowa,Iowa,Kael Combs,"Kael Combs, foulon",14-26,player_event,157,Hugo Tidare shooting foul (Kael Combs draws the foul),1,439.0,foul_drawn,
+6652713,1st Half,155,06:48,Lipscomb,Iowa,Lipscomb,Hugo Tidare,"Hugo Tidare, foul personal",16-26,player_event,161,Hugo Tidare personal foul (Trevin Jirak draws the foul),1,408.0,foul_committed,personal
+6652713,1st Half,156,06:48,Lipscomb,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foulon",16-26,player_event,161,Hugo Tidare personal foul (Trevin Jirak draws the foul),1,408.0,foul_drawn,
+6652713,1st Half,165,06:34,Lipscomb,Iowa,Iowa,Isaia Howard,"Isaia Howard, foul shooting",16-26,player_event,170,Isaia Howard shooting foul (Takai Simpkins draws the foul),1,394.0,foul_committed,shooting
+6652713,1st Half,166,06:34,Lipscomb,Iowa,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",16-26,player_event,170,Isaia Howard shooting foul (Takai Simpkins draws the foul),1,394.0,foul_drawn,
+6652713,1st Half,195,04:28,Lipscomb,Iowa,Lipscomb,Mateo Esmeraldo,"Mateo Esmeraldo, foul personal",27-26,player_event,202,Mateo Esmeraldo personal foul (Ty'Reek Coleman draws the foul),1,268.0,foul_committed,personal
+6652713,1st Half,196,04:28,Lipscomb,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",27-26,player_event,202,Mateo Esmeraldo personal foul (Ty'Reek Coleman draws the foul),1,268.0,foul_drawn,
+6652713,1st Half,212,02:41,Lipscomb,Iowa,Lipscomb,Truman Byrne,"Truman Byrne, foul personal",27-30,player_event,220,Truman Byrne personal foul (Jaidyn Coon draws the foul),1,161.0,foul_committed,personal
+6652713,1st Half,213,02:41,Lipscomb,Iowa,Iowa,Jaidyn Coon,"Jaidyn Coon, foulon",27-30,player_event,220,Truman Byrne personal foul (Jaidyn Coon draws the foul),1,161.0,foul_drawn,
+6652713,2nd Half,19,18:04,Lipscomb,Iowa,Lipscomb,Hugo Tidare,"Hugo Tidare, foul shooting",29-40,player_event,22,Hugo Tidare shooting foul (Tate Sage draws the foul),2,1084.0,foul_committed,shooting
+6652713,2nd Half,20,18:04,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foulon",29-40,player_event,22,Hugo Tidare shooting foul (Tate Sage draws the foul),2,1084.0,foul_drawn,
+6652713,2nd Half,39,17:20,Lipscomb,Iowa,Iowa,Cam Manyawu,"Cam Manyawu, foul personal",29-40,player_event,44,Cam Manyawu personal foul (Vuk Visnjic draws the foul),2,1040.0,foul_committed,personal
+6652713,2nd Half,40,17:20,Lipscomb,Iowa,Lipscomb,Vuk Visnjic,"Vuk Visnjic, foulon",29-40,player_event,44,Cam Manyawu personal foul (Vuk Visnjic draws the foul),2,1040.0,foul_drawn,
+6652713,2nd Half,43,16:56,Lipscomb,Iowa,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foul shooting",29-40,player_event,47,Kennedy Okpara shooting foul (Cam Manyawu draws the foul),2,1016.0,foul_committed,shooting
+6652713,2nd Half,44,16:56,Lipscomb,Iowa,Iowa,Cam Manyawu,"Cam Manyawu, foulon",29-40,player_event,47,Kennedy Okpara shooting foul (Cam Manyawu draws the foul),2,1016.0,foul_drawn,
+6652713,2nd Half,48,16:25,Lipscomb,Iowa,Lipscomb,Sawyer Dotson,"Sawyer Dotson, foul personal",31-41,player_event,51,Sawyer Dotson personal foul (Tate Sage draws the foul),2,985.0,foul_committed,personal
+6652713,2nd Half,49,16:25,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foulon",31-41,player_event,51,Sawyer Dotson personal foul (Tate Sage draws the foul),2,985.0,foul_drawn,
+6652713,2nd Half,52,16:13,Lipscomb,Iowa,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foul personal",31-41,player_event,54,Kennedy Okpara personal foul (Trevin Jirak draws the foul),2,973.0,foul_committed,personal
+6652713,2nd Half,53,16:13,Lipscomb,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foulon",31-41,player_event,54,Kennedy Okpara personal foul (Trevin Jirak draws the foul),2,973.0,foul_drawn,
+6652713,2nd Half,56,16:04,Lipscomb,Iowa,Lipscomb,Sawyer Dotson,"Sawyer Dotson, foul personal",31-41,player_event,57,Sawyer Dotson personal foul (Trevin Jirak draws the foul),2,964.0,foul_committed,personal
+6652713,2nd Half,57,16:04,Lipscomb,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foulon",31-41,player_event,57,Sawyer Dotson personal foul (Trevin Jirak draws the foul),2,964.0,foul_drawn,
+6652713,2nd Half,58,15:54,Lipscomb,Iowa,Lipscomb,Devyn Martin,"Devyn Martin, foul shooting",31-41,player_event,58,Devyn Martin shooting foul (Tate Sage draws the foul),2,954.0,foul_committed,shooting
+6652713,2nd Half,59,15:54,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foulon",31-41,player_event,58,Devyn Martin shooting foul (Tate Sage draws the foul),2,954.0,foul_drawn,
+6652713,2nd Half,66,15:36,Lipscomb,Iowa,Lipscomb,Vuk Visnjic,"Vuk Visnjic, foul shooting",31-44,player_event,65,Vuk Visnjic shooting foul (Kael Combs draws the foul),2,936.0,foul_committed,shooting
+6652713,2nd Half,67,15:36,Lipscomb,Iowa,Iowa,Kael Combs,"Kael Combs, foulon",31-44,player_event,65,Vuk Visnjic shooting foul (Kael Combs draws the foul),2,936.0,foul_drawn,
+6652713,2nd Half,84,13:41,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foul shooting",33-49,player_event,85,Tate Sage shooting foul (Devyn Martin draws the foul),2,821.0,foul_committed,shooting
+6652713,2nd Half,85,13:41,Lipscomb,Iowa,Lipscomb,Devyn Martin,"Devyn Martin, foulon",33-49,player_event,85,Tate Sage shooting foul (Devyn Martin draws the foul),2,821.0,foul_drawn,
+6652713,2nd Half,92,13:11,Lipscomb,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foul personal",34-49,player_event,93,Ty'Reek Coleman personal foul (Devyn Martin draws the foul),2,791.0,foul_committed,personal
+6652713,2nd Half,93,13:11,Lipscomb,Iowa,Lipscomb,Devyn Martin,"Devyn Martin, foulon",34-49,player_event,93,Ty'Reek Coleman personal foul (Devyn Martin draws the foul),2,791.0,foul_drawn,
+6652713,2nd Half,96,12:38,Lipscomb,Iowa,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foul personal",34-49,player_event,97,Titas Sargiunas personal foul (Isaia Howard draws the foul),2,758.0,foul_committed,personal
+6652713,2nd Half,97,12:38,Lipscomb,Iowa,Iowa,Isaia Howard,"Isaia Howard, foulon",34-49,player_event,97,Titas Sargiunas personal foul (Isaia Howard draws the foul),2,758.0,foul_drawn,
+6652713,2nd Half,100,12:20,Lipscomb,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foul personal",34-49,player_event,100,Trevin Jirak personal foul (Devyn Martin draws the foul),2,740.0,foul_committed,personal
+6652713,2nd Half,101,12:20,Lipscomb,Iowa,Lipscomb,Devyn Martin,"Devyn Martin, foulon",34-49,player_event,100,Trevin Jirak personal foul (Devyn Martin draws the foul),2,740.0,foul_drawn,
+6652713,2nd Half,104,12:14,Lipscomb,Iowa,Lipscomb,Josh Scott,"Josh Scott, foul personal",34-49,player_event,104,Josh Scott personal foul (Ty'Reek Coleman draws the foul),2,734.0,foul_committed,personal
+6652713,2nd Half,105,12:14,Lipscomb,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",34-49,player_event,104,Josh Scott personal foul (Ty'Reek Coleman draws the foul),2,734.0,foul_drawn,
+6652713,2nd Half,120,11:00,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foul personal",34-51,player_event,119,Tate Sage personal foul (Titas Sargiunas draws the foul),2,660.0,foul_committed,personal
+6652713,2nd Half,121,11:00,Lipscomb,Iowa,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foulon",34-51,player_event,119,Tate Sage personal foul (Titas Sargiunas draws the foul),2,660.0,foul_drawn,
+6652713,2nd Half,124,10:44,Lipscomb,Iowa,Iowa,Peyton McCollum,"Peyton McCollum, foul shooting",34-51,player_event,122,Peyton McCollum shooting foul (Takai Simpkins draws the foul),2,644.0,foul_committed,shooting
+6652713,2nd Half,125,10:44,Lipscomb,Iowa,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",34-51,player_event,122,Peyton McCollum shooting foul (Takai Simpkins draws the foul),2,644.0,foul_drawn,
+6652713,2nd Half,143,09:14,Lipscomb,Iowa,Iowa,Peyton McCollum,"Peyton McCollum, foul personal",35-54,player_event,142,Peyton McCollum personal foul (Takai Simpkins draws the foul),2,554.0,foul_committed,personal
+6652713,2nd Half,144,09:14,Lipscomb,Iowa,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",35-54,player_event,142,Peyton McCollum personal foul (Takai Simpkins draws the foul),2,554.0,foul_drawn,
+6652713,2nd Half,151,08:47,Lipscomb,Iowa,Iowa,Jaidyn Coon,"Jaidyn Coon, foul personal",37-56,player_event,150,Jaidyn Coon personal foul (Kennedy Okpara draws the foul),2,527.0,foul_committed,personal
+6652713,2nd Half,152,08:47,Lipscomb,Iowa,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foulon",37-56,player_event,150,Jaidyn Coon personal foul (Kennedy Okpara draws the foul),2,527.0,foul_drawn,
+6652713,2nd Half,173,07:01,Lipscomb,Iowa,Lipscomb,Takai Simpkins,"Takai Simpkins, foul shooting",43-58,player_event,175,Takai Simpkins shooting foul (Jaidyn Coon draws the foul),2,421.0,foul_committed,shooting
+6652713,2nd Half,174,07:01,Lipscomb,Iowa,Iowa,Jaidyn Coon,"Jaidyn Coon, foulon",43-58,player_event,175,Takai Simpkins shooting foul (Jaidyn Coon draws the foul),2,421.0,foul_drawn,
+6652713,2nd Half,184,06:06,Lipscomb,Iowa,Lipscomb,Luke Jack,"Luke Jack, foul shooting",43-61,player_event,186,Luke Jack shooting foul (Ty'Reek Coleman draws the foul),2,366.0,foul_committed,shooting
+6652713,2nd Half,185,06:06,Lipscomb,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",43-61,player_event,186,Luke Jack shooting foul (Ty'Reek Coleman draws the foul),2,366.0,foul_drawn,
+6652713,2nd Half,205,04:50,Lipscomb,Iowa,Iowa,Tate Sage,"Tate Sage, foul personal",43-67,player_event,208,Tate Sage personal foul (Hugo Tidare draws the foul),2,290.0,foul_committed,personal
+6652713,2nd Half,206,04:50,Lipscomb,Iowa,Lipscomb,Hugo Tidare,"Hugo Tidare, foulon",43-67,player_event,208,Tate Sage personal foul (Hugo Tidare draws the foul),2,290.0,foul_drawn,
+6652713,2nd Half,241,02:21,Lipscomb,Iowa,Lipscomb,Hendrix Loughridge,"Hendrix Loughridge, foul shooting",47-69,player_event,249,Hendrix Loughridge shooting foul (Ty'Reek Coleman draws the foul),2,141.0,foul_committed,shooting
+6652713,2nd Half,242,02:21,Lipscomb,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",47-69,player_event,249,Hendrix Loughridge shooting foul (Ty'Reek Coleman draws the foul),2,141.0,foul_drawn,
+6652713,2nd Half,256,00:35,Lipscomb,Iowa,Lipscomb,Zion Wells,"Zion Wells, foul personal",52-76,player_event,264,Zion Wells personal foul (Ty'Reek Coleman draws the foul),2,35.0,foul_committed,personal
+6652713,2nd Half,257,00:35,Lipscomb,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",52-76,player_event,264,Zion Wells personal foul (Ty'Reek Coleman draws the foul),2,35.0,foul_drawn,
+6652713,2nd Half,262,00:15,Lipscomb,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foul shooting",52-76,player_event,269,Ty'Reek Coleman shooting foul (Zion Wells draws the foul),2,15.0,foul_committed,shooting
+6652713,2nd Half,263,00:15,Lipscomb,Iowa,Lipscomb,Zion Wells,"Zion Wells, foulon",52-76,player_event,269,Ty'Reek Coleman shooting foul (Zion Wells draws the foul),2,15.0,foul_drawn,

@@ -1,0 +1,31 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653547,1st Half,23,17:56,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, turnover lostball",1-4,player_event,28,Jackson Harding turnover (lost ball),1,1076.0,turnover,player,lost_ball
+6653547,1st Half,31,16:35,Ottawa (KS),Tulsa,Ottawa (KS),Aries Hull,"Aries Hull, turnover badpass",1-7,player_event,38,Aries Hull turnover (bad pass),1,995.0,turnover,player,bad_pass
+6653547,1st Half,57,14:55,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, turnover badpass",1-9,player_event,66,Jayven Price turnover (bad pass),1,895.0,turnover,player,bad_pass
+6653547,1st Half,79,13:28,Ottawa (KS),Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, turnover lostball",1-9,player_event,94,Aleksa Dimitrijevic turnover (lost ball),1,808.0,turnover,player,lost_ball
+6653547,1st Half,88,12:25,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, turnover lostball",1-9,player_event,105,Jayven Price turnover (lost ball),1,745.0,turnover,player,lost_ball
+6653547,1st Half,97,12:01,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, turnover badpass",1-11,player_event,114,Aiden Olmestead turnover (bad pass),1,721.0,turnover,player,bad_pass
+6653547,1st Half,111,11:15,Ottawa (KS),Tulsa,Ottawa (KS),Micah Willis,"Micah Willis, turnover lostball",1-16,player_event,129,Micah Willis turnover (lost ball),1,675.0,turnover,player,lost_ball
+6653547,1st Half,145,08:18,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, turnover lostball",6-22,player_event,167,Aiden Olmestead turnover (lost ball),1,498.0,turnover,player,lost_ball
+6653547,1st Half,159,06:36,Ottawa (KS),Tulsa,Ottawa (KS),Seb Khan,"Seb Khan, turnover lostball",6-31,player_event,181,Seb Khan turnover (lost ball),1,396.0,turnover,player,lost_ball
+6653547,1st Half,176,04:51,Ottawa (KS),Tulsa,Ottawa (KS),Jackson Harding,"Jackson Harding, turnover badpass",7-33,player_event,201,Jackson Harding turnover (bad pass),1,291.0,turnover,player,bad_pass
+6653547,1st Half,215,02:37,Ottawa (KS),Tulsa,Tulsa,Mike Williams III,"Mike Williams III, turnover badpass",10-36,player_event,240,Mike Williams III turnover (bad pass),1,157.0,turnover,player,bad_pass
+6653547,1st Half,231,01:23,Ottawa (KS),Tulsa,Tulsa,Mike Williams III,"Mike Williams III, turnover lostball",12-39,player_event,255,Mike Williams III turnover (lost ball),1,83.0,turnover,player,lost_ball
+6653547,1st Half,234,01:07,Ottawa (KS),Tulsa,Ottawa (KS),Seb Khan,"Seb Khan, turnover badpass",12-39,player_event,258,Seb Khan turnover (bad pass),1,67.0,turnover,player,bad_pass
+6653547,2nd Half,26,17:42,Ottawa (KS),Tulsa,Ottawa (KS),Seb Khan,"Seb Khan, turnover lostball",15-51,player_event,27,Seb Khan turnover (lost ball),2,1062.0,turnover,player,lost_ball
+6653547,2nd Half,35,16:44,Ottawa (KS),Tulsa,Tulsa,Myles Rigsby,"Myles Rigsby, turnover out of bounds",18-53,player_event,34,Myles Rigsby turnover (out of bounds),2,1004.0,turnover,player,other
+6653547,2nd Half,65,14:53,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, turnover lostball",23-61,player_event,63,Jayven Price turnover (lost ball),2,893.0,turnover,player,lost_ball
+6653547,2nd Half,88,13:49,Ottawa (KS),Tulsa,Tulsa,Denton Forsythe,"Denton Forsythe, turnover badpass",25-61,player_event,85,Denton Forsythe turnover (bad pass),2,829.0,turnover,player,bad_pass
+6653547,2nd Half,93,12:52,Ottawa (KS),Tulsa,Tulsa,Aleksa Dimitrijevic,"Aleksa Dimitrijevic, turnover badpass",28-61,player_event,91,Aleksa Dimitrijevic turnover (bad pass),2,772.0,turnover,player,bad_pass
+6653547,2nd Half,95,12:46,Ottawa (KS),Tulsa,Ottawa (KS),Jayven Price,"Jayven Price, turnover badpass",28-61,player_event,93,Jayven Price turnover (bad pass),2,766.0,turnover,player,bad_pass
+6653547,2nd Half,144,08:02,Ottawa (KS),Tulsa,Ottawa (KS),Josiah Pattinson,"Josiah Pattinson, turnover badpass",35-75,player_event,146,Josiah Pattinson turnover (bad pass),2,482.0,turnover,player,bad_pass
+6653547,2nd Half,148,07:48,Ottawa (KS),Tulsa,Ottawa (KS),Aiden Olmestead,"Aiden Olmestead, turnover lostball",35-77,player_event,150,Aiden Olmestead turnover (lost ball),2,468.0,turnover,player,lost_ball
+6653547,2nd Half,157,07:36,Ottawa (KS),Tulsa,Tulsa,Kobi Williams,"Kobi Williams, turnover badpass",35-77,player_event,159,Kobi Williams turnover (bad pass),2,456.0,turnover,player,bad_pass
+6653547,2nd Half,163,06:53,Ottawa (KS),Tulsa,Tulsa,Kobi Williams,"Kobi Williams, turnover lostball",37-80,player_event,166,Kobi Williams turnover (lost ball),2,413.0,turnover,player,lost_ball
+6653547,2nd Half,168,06:16,Ottawa (KS),Tulsa,Tulsa,Kobi Williams,"Kobi Williams, turnover badpass",40-80,player_event,171,Kobi Williams turnover (bad pass),2,376.0,turnover,player,bad_pass
+6653547,2nd Half,181,05:24,Ottawa (KS),Tulsa,Ottawa (KS),Deng Luwal,"Deng Luwal, turnover lostball",43-81,player_event,183,Deng Luwal turnover (lost ball),2,324.0,turnover,player,lost_ball
+6653547,2nd Half,196,04:36,Ottawa (KS),Tulsa,Ottawa (KS),Josiah Pattinson,"Josiah Pattinson, turnover badpass",43-84,player_event,199,Josiah Pattinson turnover (bad pass),2,276.0,turnover,player,bad_pass
+6653547,2nd Half,204,04:21,Ottawa (KS),Tulsa,Ottawa (KS),Alex Russell,"Alex Russell, turnover badpass",43-86,player_event,206,Alex Russell turnover (bad pass),2,261.0,turnover,player,bad_pass
+6653547,2nd Half,221,03:17,Ottawa (KS),Tulsa,Ottawa (KS),Heustin Stroops,"Heustin Stroops, turnover badpass",43-89,player_event,222,Heustin Stroops turnover (bad pass),2,197.0,turnover,player,bad_pass
+6653547,2nd Half,232,02:07,Ottawa (KS),Tulsa,Ottawa (KS),Carlos Arocho,"Carlos Arocho, turnover lostball",45-94,player_event,234,Carlos Arocho turnover (lost ball),2,127.0,turnover,player,lost_ball
+6653547,2nd Half,255,00:22,Ottawa (KS),Tulsa,Tulsa,Leon Sifferlin,"Leon Sifferlin, turnover badpass",50-98,player_event,257,Leon Sifferlin turnover (bad pass),2,22.0,turnover,player,bad_pass

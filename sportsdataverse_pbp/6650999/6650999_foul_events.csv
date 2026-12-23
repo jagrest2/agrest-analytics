@@ -1,0 +1,85 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650999,1st Half,15:18,Siena,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, foul personal",10-15,player_event,32,1,918.0,foul_committed,personal
+6650999,1st Half,15:18,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",10-15,player_event,33,1,918.0,foul_drawn,
+6650999,1st Half,14:29,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",10-17,player_event,43,1,869.0,foul_drawn,
+6650999,1st Half,14:29,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, foul personal",10-17,player_event,44,1,869.0,foul_committed,personal
+6650999,1st Half,12:33,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, foulon",10-20,player_event,71,1,753.0,foul_drawn,
+6650999,1st Half,12:33,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, foul personal",10-20,player_event,72,1,753.0,foul_committed,personal
+6650999,1st Half,12:29,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., foul personal",10-20,player_event,77,1,749.0,foul_committed,personal
+6650999,1st Half,12:29,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foulon",10-20,player_event,78,1,749.0,foul_drawn,
+6650999,1st Half,11:59,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foulon",12-22,player_event,83,1,719.0,foul_drawn,
+6650999,1st Half,11:59,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foul personal",12-22,player_event,84,1,719.0,foul_committed,personal
+6650999,1st Half,11:41,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foul offensive",12-22,player_event,87,1,701.0,foul_committed,offensive
+6650999,1st Half,11:41,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, foulon",12-22,player_event,88,1,701.0,foul_drawn,
+6650999,1st Half,10:34,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foul personal",17-24,player_event,98,1,634.0,foul_committed,personal
+6650999,1st Half,10:34,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",17-24,player_event,99,1,634.0,foul_drawn,
+6650999,1st Half,08:45,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, foul personal shooting;2freethrow;",21-27,player_event,124,1,525.0,foul_committed,shooting
+6650999,1st Half,08:45,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, foulon",21-27,player_event,125,1,525.0,foul_drawn,
+6650999,1st Half,07:11,Siena,Seton Hall,Siena,Andres Amon,"Andres Amon, foul offensive",23-30,player_event,145,1,431.0,foul_committed,offensive
+6650999,1st Half,07:11,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, foulon",23-30,player_event,147,1,431.0,foul_drawn,
+6650999,1st Half,02:20,Siena,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, foulon",38-43,player_event,193,1,140.0,foul_drawn,
+6650999,1st Half,02:20,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, foul personal",38-43,player_event,194,1,140.0,foul_committed,personal
+6650999,1st Half,02:04,Siena,Seton Hall,Seton Hall,Ilay Dolinski,"Ilay Dolinski, foul personal",38-43,player_event,196,1,124.0,foul_committed,personal
+6650999,1st Half,02:04,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",38-43,player_event,197,1,124.0,foul_drawn,
+6650999,1st Half,01:20,Siena,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, foulon",38-43,player_event,207,1,80.0,foul_drawn,
+6650999,1st Half,01:20,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foul personal shooting;2freethrow;",38-43,player_event,208,1,80.0,foul_committed,shooting
+6650999,1st Half,01:08,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, foul personal shooting;2freethrow;",38-44,player_event,212,1,68.0,foul_committed,shooting
+6650999,1st Half,01:08,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, foulon",38-44,player_event,213,1,68.0,foul_drawn,
+6650999,2nd Half,19:44,Siena,Seton Hall,Seton Hall,Del Jones,"Del Jones, foul personal shooting;2freethrow;",43-47,player_event,16,2,1184.0,foul_committed,shooting
+6650999,2nd Half,19:44,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",43-47,player_event,17,2,1184.0,foul_drawn,
+6650999,2nd Half,18:32,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",45-51,player_event,24,2,1112.0,foul_drawn,
+6650999,2nd Half,18:32,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, foul personal",45-51,player_event,25,2,1112.0,foul_committed,personal
+6650999,2nd Half,17:53,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, foul personal",48-51,player_event,33,2,1073.0,foul_committed,personal
+6650999,2nd Half,17:53,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foulon",48-51,player_event,34,2,1073.0,foul_drawn,
+6650999,2nd Half,17:08,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",50-51,player_event,43,2,1028.0,foul_drawn,
+6650999,2nd Half,17:08,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, foul personal shooting;2freethrow;",50-51,player_event,44,2,1028.0,foul_committed,shooting
+6650999,2nd Half,16:32,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, foulon",54-51,player_event,55,2,992.0,foul_drawn,
+6650999,2nd Half,16:32,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, foul personal shooting;2freethrow;",54-51,player_event,56,2,992.0,foul_committed,shooting
+6650999,2nd Half,16:24,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",54-53,player_event,59,2,984.0,foul_drawn,
+6650999,2nd Half,16:24,Siena,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, foul personal shooting;2freethrow;",54-53,player_event,60,2,984.0,foul_committed,shooting
+6650999,2nd Half,15:30,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, foul personal shooting;2freethrow;",59-55,player_event,74,2,930.0,foul_committed,shooting
+6650999,2nd Half,15:30,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, foulon",59-55,player_event,75,2,930.0,foul_drawn,
+6650999,2nd Half,14:50,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, foulon",59-57,player_event,84,2,890.0,foul_drawn,
+6650999,2nd Half,14:50,Siena,Seton Hall,Seton Hall,Rodney Brown Jr.,"Rodney Brown Jr., foul personal",59-57,player_event,85,2,890.0,foul_committed,personal
+6650999,2nd Half,14:14,Siena,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, foul personal shooting;2freethrow;",62-59,player_event,89,2,854.0,foul_committed,shooting
+6650999,2nd Half,14:14,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",62-59,player_event,90,2,854.0,foul_drawn,
+6650999,2nd Half,12:21,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, foul personal",64-61,player_event,107,2,741.0,foul_committed,personal
+6650999,2nd Half,12:21,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foulon",64-61,player_event,108,2,741.0,foul_drawn,
+6650999,2nd Half,11:12,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., foulon",68-66,player_event,123,2,672.0,foul_drawn,
+6650999,2nd Half,11:12,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foul personal shooting;1freethrow;",68-66,player_event,124,2,672.0,foul_committed,shooting
+6650999,2nd Half,10:28,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, foul personal",69-68,player_event,135,2,628.0,foul_committed,personal
+6650999,2nd Half,10:28,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, foulon",69-68,player_event,136,2,628.0,foul_drawn,
+6650999,2nd Half,10:19,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foul personal",69-68,player_event,139,2,619.0,foul_committed,personal
+6650999,2nd Half,10:19,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foulon",69-68,player_event,140,2,619.0,foul_drawn,
+6650999,2nd Half,08:53,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, foul personal shooting;2freethrow;",73-70,player_event,151,2,533.0,foul_committed,shooting
+6650999,2nd Half,08:53,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, foulon",73-70,player_event,152,2,533.0,foul_drawn,
+6650999,2nd Half,08:34,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, foul personal shooting;1freethrow;",73-73,player_event,159,2,514.0,foul_committed,shooting
+6650999,2nd Half,08:34,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, foulon",73-73,player_event,160,2,514.0,foul_drawn,
+6650999,2nd Half,08:24,Siena,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, foul personal shooting;2freethrow;",73-74,player_event,162,2,504.0,foul_committed,shooting
+6650999,2nd Half,08:24,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",73-74,player_event,163,2,504.0,foul_drawn,
+6650999,2nd Half,08:22,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, foul personal oneandone;",74-74,player_event,166,2,502.0,foul_committed,personal
+6650999,2nd Half,08:22,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foulon",74-74,player_event,169,2,502.0,foul_drawn,
+6650999,2nd Half,07:45,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., foul personal oneandone;",74-74,player_event,179,2,465.0,foul_committed,personal
+6650999,2nd Half,07:45,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, foulon",74-74,player_event,180,2,465.0,foul_drawn,
+6650999,2nd Half,05:55,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., foul personal 2freethrow;",78-75,player_event,202,2,355.0,foul_committed,personal
+6650999,2nd Half,05:55,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foulon",78-75,player_event,203,2,355.0,foul_drawn,
+6650999,2nd Half,05:06,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, foulon",80-76,player_event,220,2,306.0,foul_drawn,
+6650999,2nd Half,05:06,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., foul personal oneandone;",80-76,player_event,221,2,306.0,foul_committed,personal
+6650999,2nd Half,04:45,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, foulon",80-78,player_event,229,2,285.0,foul_drawn,
+6650999,2nd Half,04:45,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, foul personal shooting;1freethrow;",80-78,player_event,230,2,285.0,foul_committed,shooting
+6650999,2nd Half,03:34,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, foul personal shooting;2freethrow;",82-78,player_event,240,2,214.0,foul_committed,shooting
+6650999,2nd Half,03:34,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, foulon",82-78,player_event,241,2,214.0,foul_drawn,
+6650999,2nd Half,03:10,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, foul personal 2freethrow;",82-80,player_event,246,2,190.0,foul_committed,personal
+6650999,2nd Half,03:10,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, foulon",82-80,player_event,247,2,190.0,foul_drawn,
+6650999,2nd Half,01:34,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, foul personal shooting;2freethrow;",82-85,player_event,265,2,94.0,foul_committed,shooting
+6650999,2nd Half,01:34,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, foulon",82-85,player_event,266,2,94.0,foul_drawn,
+6650999,2nd Half,00:38,Siena,Seton Hall,Siena,Tan Yildizoglu,"Tan Yildizoglu, foul personal 2freethrow;",83-87,player_event,275,2,38.0,foul_committed,personal
+6650999,2nd Half,00:38,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, foulon",83-87,player_event,278,2,38.0,foul_drawn,
+6650999,2nd Half,00:24,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, foulon",85-88,player_event,294,2,24.0,foul_drawn,
+6650999,2nd Half,00:24,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foul personal 2freethrow;",85-88,player_event,295,2,24.0,foul_committed,personal
+6650999,2nd Half,00:17,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, foulon",85-89,player_event,302,2,17.0,foul_drawn,
+6650999,2nd Half,00:17,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, foul personal 2freethrow;",85-89,player_event,303,2,17.0,foul_committed,personal
+6650999,2nd Half,00:05,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, foulon",85-91,player_event,309,2,5.0,foul_drawn,
+6650999,2nd Half,00:05,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, foul personal shooting;2freethrow;",85-91,player_event,310,2,5.0,foul_committed,shooting
+6650999,2nd Half,00:04,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, foul personal 2freethrow;",86-91,player_event,315,2,4.0,foul_committed,personal
+6650999,2nd Half,00:04,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, foulon",86-91,player_event,316,2,4.0,foul_drawn,

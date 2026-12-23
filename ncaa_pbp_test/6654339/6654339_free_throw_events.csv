@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6654339,1st Half,63,15:20:00,Central Conn. St.,Temple,Central Conn. St.,Brayden Jackson,"Brayden Jackson, freethrow 1of2 fastbreak;fromturnover;  missed",0-17,player_event,1,920.0,free_throw,1,2,missed,True,False,True
+6654339,1st Half,66,15:20:00,Central Conn. St.,Temple,Central Conn. St.,Brayden Jackson,"Brayden Jackson, freethrow 2of2 fastbreak;fromturnover;  missed",0-17,player_event,1,920.0,free_throw,2,2,missed,True,False,True
+6654339,1st Half,89,13:38:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, freethrow 1of2 fastbreak;  missed",5-17,player_event,1,818.0,free_throw,1,2,missed,True,False,False
+6654339,1st Half,97,13:38:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, freethrow 2of2 fastbreak;  made",6-17,player_event,1,818.0,free_throw,2,2,made,True,False,False
+6654339,1st Half,130,11:17:00,Central Conn. St.,Temple,Central Conn. St.,James Jones,"James Jones, freethrow 1of2   missed",9-19,player_event,1,677.0,free_throw,1,2,missed,False,False,False
+6654339,1st Half,135,11:17:00,Central Conn. St.,Temple,Central Conn. St.,James Jones,"James Jones, freethrow 2of2   made",10-19,player_event,1,677.0,free_throw,2,2,made,False,False,False
+6654339,1st Half,183,06:55:00,Central Conn. St.,Temple,Temple,Deuce Drake,"Deuce Drake, freethrow 1of2   made",14-28,player_event,1,415.0,free_throw,1,2,made,False,False,False
+6654339,1st Half,184,06:55:00,Central Conn. St.,Temple,Temple,Deuce Drake,"Deuce Drake, freethrow 2of2   made",14-29,player_event,1,415.0,free_throw,2,2,made,False,False,False
+6654339,1st Half,232,02:00:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, freethrow 2of2   made",16-34,player_event,1,120.0,free_throw,2,2,made,False,False,False
+6654339,1st Half,237,02:00:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, freethrow 1of2   missed",16-33,player_event,1,120.0,free_throw,1,2,missed,False,False,False
+6654339,2nd Half,26,18:06:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, freethrow 1of2 fromturnover;  made",19-36,player_event,2,1086.0,free_throw,1,2,made,False,False,True
+6654339,2nd Half,28,18:06:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, freethrow 2of2 fromturnover;  made",20-36,player_event,2,1086.0,free_throw,2,2,made,False,False,True
+6654339,2nd Half,40,17:20:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, freethrow 1of2 2ndchance;  missed",20-36,player_event,2,1040.0,free_throw,1,2,missed,False,True,False
+6654339,2nd Half,41,17:20:00,Central Conn. St.,Temple,Central Conn. St.,Elijah Parker,"Elijah Parker, freethrow 2of2 2ndchance;  missed",20-36,player_event,2,1040.0,free_throw,2,2,missed,False,True,False
+6654339,2nd Half,115,11:19:00,Central Conn. St.,Temple,Central Conn. St.,Rashawn Tibby,"Rashawn Tibby, freethrow 1of2 2ndchance;  missed",26-49,player_event,2,679.0,free_throw,1,2,missed,False,True,False
+6654339,2nd Half,120,11:19:00,Central Conn. St.,Temple,Central Conn. St.,Rashawn Tibby,"Rashawn Tibby, freethrow 2of2 2ndchance;  made",27-49,player_event,2,679.0,free_throw,2,2,made,False,True,False
+6654339,2nd Half,163,06:56:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, freethrow 1of1   made",41-56,player_event,2,416.0,free_throw,1,1,made,False,False,False
+6654339,2nd Half,170,06:44:00,Central Conn. St.,Temple,Temple,Baboucarr Njie,"Baboucarr Njie, freethrow 2of2   missed",41-56,player_event,2,404.0,free_throw,2,2,missed,False,False,False
+6654339,2nd Half,172,06:44:00,Central Conn. St.,Temple,Temple,Baboucarr Njie,"Baboucarr Njie, freethrow 1of2   missed",41-56,player_event,2,404.0,free_throw,1,2,missed,False,False,False
+6654339,2nd Half,209,02:57:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, freethrow 2of2 2ndchance;  made",48-62,player_event,2,177.0,free_throw,2,2,made,False,True,False
+6654339,2nd Half,211,02:57:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, freethrow 1of2 2ndchance;  missed",48-61,player_event,2,177.0,free_throw,1,2,missed,False,True,False
+6654339,2nd Half,244,00:06:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, freethrow 2of2   made",56-68,player_event,2,6.0,free_throw,2,2,made,False,False,False
+6654339,2nd Half,245,00:06:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, freethrow 1of2   made",56-67,player_event,2,6.0,free_throw,1,2,made,False,False,False

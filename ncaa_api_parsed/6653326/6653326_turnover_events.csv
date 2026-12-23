@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653326,1st Half,51,14:25,Valparaiso,Purdue,Valparaiso,Kai Yu,"Kai Yu, turnover traveling",2-4,player_event,57,Kai Yu turnover (traveling),1,865.0,turnover,player,travel
+6653326,1st Half,60,13:54,Valparaiso,Purdue,Valparaiso,Rajan Roberts,"Rajan Roberts, turnover lostball",2-5,player_event,65,Rajan Roberts turnover (lost ball),1,834.0,turnover,player,lost_ball
+6653326,1st Half,92,10:50,Valparaiso,Purdue,Valparaiso,Rajan Roberts,"Rajan Roberts, turnover badpass",4-10,player_event,100,Rajan Roberts turnover (bad pass),1,650.0,turnover,player,bad_pass
+6653326,1st Half,164,04:24,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, turnover lostball",9-23,player_event,179,Daniel Jacobsen turnover (lost ball),1,264.0,turnover,player,lost_ball
+6653326,1st Half,186,01:48,Valparaiso,Purdue,Purdue,Luke Ertel,"Luke Ertel, turnover lostball",15-29,player_event,200,Luke Ertel turnover (lost ball),1,108.0,turnover,player,lost_ball
+6653326,1st Half,193,00:43,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, turnover lostball",17-32,player_event,208,JT Pettigrew turnover (lost ball),1,43.0,turnover,player,lost_ball
+6653326,2nd Half,9,19:47,Valparaiso,Purdue,Purdue,Omer Mayer,"Omer Mayer, turnover badpass",20-32,player_event,9,Omer Mayer turnover (bad pass),2,1187.0,turnover,player,bad_pass
+6653326,2nd Half,11,19:30,Valparaiso,Purdue,Valparaiso,Justus McNair,"Justus McNair, turnover badpass",20-32,player_event,11,Justus McNair turnover (bad pass),2,1170.0,turnover,player,bad_pass
+6653326,2nd Half,19,18:18,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, turnover lostball",22-34,player_event,20,Daniel Jacobsen turnover (lost ball),2,1098.0,turnover,player,lost_ball
+6653326,2nd Half,21,18:02,Valparaiso,Purdue,Valparaiso,JT Pettigrew,"JT Pettigrew, turnover traveling",22-34,player_event,22,JT Pettigrew turnover (traveling),2,1082.0,turnover,player,travel
+6653326,2nd Half,45,15:25,Valparaiso,Purdue,Valparaiso,Sader Servilus,"Sader Servilus, turnover lostball",28-39,player_event,46,Sader Servilus turnover (lost ball),2,925.0,turnover,player,lost_ball
+6653326,2nd Half,49,14:54,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, turnover badpass",28-39,player_event,51,Daniel Jacobsen turnover (bad pass),2,894.0,turnover,player,bad_pass
+6653326,2nd Half,81,13:01,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, turnover badpass",32-41,player_event,83,C.J. Cox turnover (bad pass),2,781.0,turnover,player,bad_pass
+6653326,2nd Half,95,11:56,Valparaiso,Purdue,Purdue,Boilermakers,"Boilermakers, turnover shot clock violation",32-41,player_event,98,Boilermakers turnover (shot clock violation),2,716.0,turnover,player,other
+6653326,2nd Half,111,10:28,Valparaiso,Purdue,Valparaiso,Terron Garrett,"Terron Garrett, turnover lostball",36-43,player_event,115,Terron Garrett turnover (lost ball),2,628.0,turnover,player,lost_ball
+6653326,2nd Half,124,09:09,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, turnover lostball",40-46,player_event,129,Daniel Jacobsen turnover (lost ball),2,549.0,turnover,player,lost_ball
+6653326,2nd Half,141,08:12,Valparaiso,Purdue,Purdue,C.J. Cox,"C.J. Cox, turnover offensive",42-46,player_event,146,C.J. Cox turnover (offensive foul),2,492.0,turnover,player,offensive
+6653326,1 OT,32,02:01,Valparaiso,Purdue,Purdue,Daniel Jacobsen,"Daniel Jacobsen, turnover offensive",62-64,player_event,36,Daniel Jacobsen turnover (offensive foul),3,121.0,turnover,player,offensive
+6653326,1 OT,49,00:50,Valparaiso,Purdue,Purdue,Gicarri Harris,"Gicarri Harris, turnover lostball",64-68,player_event,54,Gicarri Harris turnover (lost ball),3,50.0,turnover,player,lost_ball
+6653326,2 OT,41,02:02,Valparaiso,Purdue,Valparaiso,Rajan Roberts,"Rajan Roberts, turnover lostball",77-76,player_event,40,Rajan Roberts turnover (lost ball),4,122.0,turnover,player,lost_ball

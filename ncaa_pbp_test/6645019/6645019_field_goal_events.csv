@@ -1,0 +1,133 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,shot_value,shot_result,shot_fastbreak,shot_second_chance,shot_from_turnover,shot_in_paint,shot_blocked
+6645019,1st Half,7,19:42:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt layup pointsinthepaint;  made",0-2,player_event,1,1182.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,8,19:26:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, 2pt jumpshot pointsinthepaint;  missed",0-2,player_event,1,1166.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st Half,10,19:11:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 2pt pullupjumpshot   missed",0-2,player_event,1,1151.0,two_point_shot,2,missed,False,False,False,False,False
+6645019,1st Half,13,18:48:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 3pt jumpshot fromturnover;  missed",0-2,player_event,1,1128.0,three_point_shot,3,missed,False,False,True,False,False
+6645019,1st Half,15,18:31:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",3-2,player_event,1,1111.0,three_point_shot,3,made,False,False,False,False,False
+6645019,1st Half,17,18:05:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt jumpshot   missed",3-2,player_event,1,1085.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,19,17:53:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, 3pt jumpshot   missed",3-2,player_event,1,1073.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,31,17:13:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt jumpshot   missed",5-4,player_event,1,1033.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,33,17:01:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, 2pt jumpshot pointsinthepaint;  missed",5-4,player_event,1,1021.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st Half,35,16:54:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",5-4,player_event,1,1014.0,two_point_shot,2,missed,False,True,False,True,False
+6645019,1st Half,41,16:35:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, 2pt layup pointsinthepaint;  missed",5-6,player_event,1,995.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st Half,43,16:19:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, 3pt jumpshot   missed",5-6,player_event,1,979.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,45,16:14:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt jumpshot 2ndchance;pointsinthepaint;  missed",5-6,player_event,1,974.0,two_point_shot,2,missed,False,True,False,True,False
+6645019,1st Half,60,15:48:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 3pt jumpshot   missed",5-6,player_event,1,948.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,62,15:30:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt layup pointsinthepaint;  missed",5-6,player_event,1,930.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st Half,64,15:02:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 3pt jumpshot   missed",5-6,player_event,1,902.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,69,14:26:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, 2pt jumpshot fromturnover;  missed",5-6,player_event,1,866.0,two_point_shot,2,missed,False,False,True,False,False
+6645019,1st Half,71,14:07:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 2pt pullupjumpshot pointsinthepaint;  missed",5-6,player_event,1,847.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st Half,77,13:30:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",7-6,player_event,1,810.0,two_point_shot,2,made,True,False,True,True,False
+6645019,1st Half,89,13:03:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt stepbackjumpshot   missed",7-6,player_event,1,783.0,two_point_shot,2,missed,False,False,False,False,False
+6645019,1st Half,91,12:54:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 2pt drivinglayup pointsinthepaint;  made",9-6,player_event,1,774.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,93,12:36:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt layup pointsinthepaint;  made",9-8,player_event,1,756.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,131,11:12:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 3pt jumpshot   made",12-12,player_event,1,672.0,three_point_shot,3,made,False,False,False,False,False
+6645019,1st Half,135,10:58:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, 2pt layup pointsinthepaint;  missed",12-12,player_event,1,658.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st Half,143,10:29:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 3pt jumpshot   made",14-15,player_event,1,629.0,three_point_shot,3,made,False,False,False,False,False
+6645019,1st Half,154,09:52:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt turnaroundjumpshot pointsinthepaint;  missed",14-15,player_event,1,592.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st Half,156,09:40:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot   missed",14-15,player_event,1,580.0,two_point_shot,2,missed,False,False,False,False,False
+6645019,1st Half,159,09:22:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot   made",17-15,player_event,1,562.0,three_point_shot,3,made,False,False,False,False,False
+6645019,1st Half,166,08:55:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, 3pt jumpshot fromturnover;  made",20-15,player_event,1,535.0,three_point_shot,3,made,False,False,True,False,False
+6645019,1st Half,183,07:57:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt floatingjumpshot pointsinthepaint;  made",21-17,player_event,1,477.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,195,07:35:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",21-18,player_event,1,455.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,198,07:11:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt drivinglayup pointsinthepaint;  made",21-20,player_event,1,431.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,201,07:04:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 2pt dunk pointsinthepaint;fastbreak;  made",23-21,player_event,1,424.0,two_point_shot,2,made,True,False,False,True,False
+6645019,1st Half,204,06:53:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 2pt layup pointsinthepaint;  made",23-23,player_event,1,413.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,207,06:18:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 3pt jumpshot fromturnover;  missed",23-23,player_event,1,378.0,three_point_shot,3,missed,False,False,True,False,False
+6645019,1st Half,209,06:01:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt drivinglayup pointsinthepaint;  made",25-23,player_event,1,361.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,210,05:46:00,UT Martin,Tulane,Tulane,Noah Mister,"Noah Mister, 3pt jumpshot   missed",25-23,player_event,1,346.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,224,05:06:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 3pt jumpshot   missed",25-23,player_event,1,306.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,235,04:15:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",28-25,player_event,1,255.0,three_point_shot,3,made,False,False,False,False,False
+6645019,1st Half,244,03:58:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt drivinglayup pointsinthepaint;  made",28-27,player_event,1,238.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,245,03:30:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, 2pt jumpshot pointsinthepaint;  missed",28-27,player_event,1,210.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st Half,247,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt layup pointsinthepaint;  made",28-29,player_event,1,188.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,253,02:55:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",31-30,player_event,1,175.0,three_point_shot,3,made,False,False,False,False,False
+6645019,1st Half,255,02:35:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 3pt jumpshot   missed",31-30,player_event,1,155.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,257,02:19:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",31-30,player_event,1,139.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,261,01:58:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt turnaroundjumpshot pointsinthepaint;  made",31-32,player_event,1,118.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,262,01:37:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 3pt jumpshot   missed",31-32,player_event,1,97.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,268,01:25:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot 2ndchance;  missed",31-32,player_event,1,85.0,three_point_shot,3,missed,False,True,False,False,False
+6645019,1st Half,272,01:08:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 2pt dunk fromturnover;pointsinthepaint;  made",33-32,player_event,1,68.0,two_point_shot,2,made,False,False,True,True,False
+6645019,1st Half,276,00:49:60,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt jumpshot   missed",33-32,player_event,1,49.6,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st Half,278,00:41:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt drivinglayup pointsinthepaint;  made",35-32,player_event,1,41.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st Half,279,00:16:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 3pt jumpshot   made",35-35,player_event,1,16.0,three_point_shot,3,made,False,False,False,False,False
+6645019,1st Half,281,00:00:10,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt drivinglayup pointsinthepaint;  made",37-35,player_event,1,0.1,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,7,19:37:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt drivinglayup fromturnover;pointsinthepaint;  made",37-37,player_event,2,1177.0,two_point_shot,2,made,False,False,True,True,False
+6645019,2nd Half,13,19:15:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt layup fromturnover;pointsinthepaint;  made",37-39,player_event,2,1155.0,two_point_shot,2,made,False,False,True,True,False
+6645019,2nd Half,19,18:40:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 3pt jumpshot   made",38-42,player_event,2,1120.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,33,17:57:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 2pt layup pointsinthepaint;  made",40-42,player_event,2,1077.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,41,17:22:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 2pt dunk pointsinthepaint;  made",42-42,player_event,2,1042.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,42,17:03:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, 3pt jumpshot   made",42-45,player_event,2,1023.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,44,16:40:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt drivinglayup pointsinthepaint;  made",44-45,player_event,2,1000.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,45,16:12:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt pullupjumpshot   made",44-47,player_event,2,972.0,two_point_shot,2,made,False,False,False,False,False
+6645019,2nd Half,46,15:58:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   made",47-47,player_event,2,958.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,48,15:41:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot   missed",47-47,player_event,2,941.0,two_point_shot,2,missed,False,False,False,False,False
+6645019,2nd Half,50,15:32:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, 3pt jumpshot   made",50-47,player_event,2,932.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,56,15:15:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt stepbackjumpshot   made",50-49,player_event,2,915.0,two_point_shot,2,made,False,False,False,False,False
+6645019,2nd Half,57,14:56:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",50-49,player_event,2,896.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd Half,59,14:50:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot 2ndchance;  missed",50-49,player_event,2,890.0,three_point_shot,3,missed,False,True,False,False,False
+6645019,2nd Half,63,14:17:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot blocked;  missed",50-49,player_event,2,857.0,two_point_shot,2,missed,False,False,False,False,True
+6645019,2nd Half,66,14:12:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot 2ndchance;  missed",50-49,player_event,2,852.0,two_point_shot,2,missed,False,True,False,False,False
+6645019,2nd Half,68,13:50:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   made",53-49,player_event,2,830.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,69,13:27:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot pointsinthepaint;  missed",53-49,player_event,2,807.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,2nd Half,75,13:25:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",53-49,player_event,2,805.0,two_point_shot,2,missed,False,True,False,True,False
+6645019,2nd Half,77,13:12:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot 2ndchance;  missed",53-49,player_event,2,792.0,two_point_shot,2,missed,False,True,False,False,False
+6645019,2nd Half,78,13:09:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt tipindunk 2ndchance;pointsinthepaint;  made",53-51,player_event,2,789.0,two_point_shot,2,made,False,True,False,True,False
+6645019,2nd Half,84,13:00:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   made",56-51,player_event,2,780.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,86,12:45:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, 2pt drivinglayup pointsinthepaint;  made",57-53,player_event,2,765.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,95,12:07:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 2pt pullupjumpshot pointsinthepaint;  made",57-55,player_event,2,727.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,98,11:37:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 3pt jumpshot fromturnover;  missed",57-55,player_event,2,697.0,three_point_shot,3,missed,False,False,True,False,False
+6645019,2nd Half,108,11:05:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   made",60-55,player_event,2,665.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,111,10:46:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt layup pointsinthepaint;  missed",61-55,player_event,2,646.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,2nd Half,113,10:43:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",61-55,player_event,2,643.0,two_point_shot,2,missed,False,True,False,True,False
+6645019,2nd Half,116,10:37:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot fastbreak;  made",64-55,player_event,2,637.0,three_point_shot,3,made,True,False,False,False,False
+6645019,2nd Half,121,10:12:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot   missed",64-55,player_event,2,612.0,two_point_shot,2,missed,False,False,False,False,False
+6645019,2nd Half,123,10:06:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   missed",64-55,player_event,2,606.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd Half,125,09:40:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt turnaroundjumpshot   made",64-57,player_event,2,580.0,two_point_shot,2,made,False,False,False,False,False
+6645019,2nd Half,126,09:15:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 2pt layup pointsinthepaint;blocked;  missed",64-57,player_event,2,555.0,two_point_shot,2,missed,False,False,False,True,True
+6645019,2nd Half,128,09:10:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",66-57,player_event,2,550.0,two_point_shot,2,made,False,True,False,True,False
+6645019,2nd Half,142,08:43:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 2pt jumpshot   missed",66-59,player_event,2,523.0,two_point_shot,2,missed,False,False,False,False,False
+6645019,2nd Half,144,08:31:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt jumpshot pointsinthepaint;blocked;  missed",66-59,player_event,2,511.0,two_point_shot,2,missed,False,False,False,True,True
+6645019,2nd Half,147,08:26:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",66-61,player_event,2,506.0,two_point_shot,2,made,False,True,False,True,False
+6645019,2nd Half,148,08:05:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   missed",66-61,player_event,2,485.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd Half,163,07:23:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   missed",66-63,player_event,2,443.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd Half,177,06:27:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot fromturnover;fastbreak;  made",69-65,player_event,2,387.0,three_point_shot,3,made,True,False,True,False,False
+6645019,2nd Half,183,06:14:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt drivinglayup pointsinthepaint;  made",69-67,player_event,2,374.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,184,05:51:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",69-68,player_event,2,351.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd Half,209,04:41:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt pullupjumpshot fromturnover;  made",69-72,player_event,2,281.0,two_point_shot,2,made,False,False,True,False,False
+6645019,2nd Half,215,04:17:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 2pt drivinglayup pointsinthepaint;  made",71-72,player_event,2,257.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,216,03:47:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt layup pointsinthepaint;blocked;  missed",71-72,player_event,2,227.0,two_point_shot,2,missed,False,False,False,True,True
+6645019,2nd Half,219,03:34:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 2pt jumpshot   missed",71-72,player_event,2,214.0,two_point_shot,2,missed,False,False,False,False,False
+6645019,2nd Half,221,03:22:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot 2ndchance;  missed",71-72,player_event,2,202.0,three_point_shot,3,missed,False,True,False,False,False
+6645019,2nd Half,232,02:40:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, 3pt jumpshot   made",74-74,player_event,2,160.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,234,02:15:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, 2pt drivinglayup pointsinthepaint;  made",74-76,player_event,2,135.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,235,01:56:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, 3pt jumpshot   made",77-76,player_event,2,116.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,247,01:11:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",80-78,player_event,2,71.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd Half,251,00:43:60,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot pointsinthepaint;  missed",80-78,player_event,2,43.6,two_point_shot,2,missed,False,False,False,True,False
+6645019,2nd Half,253,00:23:90,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",80-78,player_event,2,23.9,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd Half,255,00:09:10,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt stepbackjumpshot pointsinthepaint;  made",80-80,player_event,2,9.1,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd Half,259,00:01:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt pullupjumpshot pointsinthepaint;  missed",80-80,player_event,2,1.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st OT,7,04:38:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 2pt pullupjumpshot   made",82-80,player_event,3,278.0,two_point_shot,2,made,False,False,False,False,False
+6645019,1st OT,8,04:09:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot   made",82-82,player_event,3,249.0,two_point_shot,2,made,False,False,False,False,False
+6645019,1st OT,9,03:45:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",85-82,player_event,3,225.0,three_point_shot,3,made,False,False,False,False,False
+6645019,1st OT,17,03:13:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",85-82,player_event,3,193.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,1st OT,35,02:38:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot 2ndchance;  missed",86-83,player_event,3,158.0,three_point_shot,3,missed,False,True,False,False,False
+6645019,1st OT,37,02:21:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot pointsinthepaint;  missed",86-83,player_event,3,141.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,1st OT,60,01:41:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt drivinglayup pointsinthepaint;  made",88-87,player_event,3,101.0,two_point_shot,2,made,False,False,False,True,False
+6645019,1st OT,65,01:10:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, 2pt jumpshot   made",90-88,player_event,3,70.0,two_point_shot,2,made,False,False,False,False,False
+6645019,1st OT,70,00:58:10,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt pullupjumpshot   made",90-91,player_event,3,58.1,three_point_shot,3,made,False,False,False,False,False
+6645019,1st OT,71,00:39:10,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt jumpshot pointsinthepaint;blocked;  missed",90-91,player_event,3,39.1,two_point_shot,2,missed,False,False,False,True,True
+6645019,1st OT,87,00:00:40,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, 3pt jumpshot   missed",91-91,player_event,3,0.4,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd OT,9,04:40:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt layup fromturnover;pointsinthepaint;  missed",91-91,player_event,4,280.0,two_point_shot,2,missed,False,False,True,True,False
+6645019,2nd OT,12,04:26:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt drivinglayup 2ndchance;fromturnover;pointsinthepaint;  made",91-93,player_event,4,266.0,two_point_shot,2,made,False,True,True,True,False
+6645019,2nd OT,13,04:05:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 2pt layup pointsinthepaint;  missed",91-93,player_event,4,245.0,two_point_shot,2,missed,False,False,False,True,False
+6645019,2nd OT,23,03:52:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt jumpshot   missed",91-93,player_event,4,232.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd OT,26,03:25:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",94-93,player_event,4,205.0,three_point_shot,3,made,False,False,False,False,False
+6645019,2nd OT,30,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt floatingjumpshot pointsinthepaint;  made",94-95,player_event,4,188.0,two_point_shot,2,made,False,False,False,True,False
+6645019,2nd OT,49,02:11:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot   missed",96-98,player_event,4,131.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd OT,56,01:41:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot fromturnover;pointsinthepaint;  missed",96-98,player_event,4,101.0,two_point_shot,2,missed,False,False,True,True,False
+6645019,2nd OT,58,01:32:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot   missed",96-98,player_event,4,92.0,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd OT,67,01:03:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, 3pt jumpshot fromturnover;  missed",97-98,player_event,4,63.0,three_point_shot,3,missed,False,False,True,False,False
+6645019,2nd OT,69,00:51:60,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",97-98,player_event,4,51.6,three_point_shot,3,missed,False,False,False,False,False
+6645019,2nd OT,73,00:21:50,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt layup pointsinthepaint;blocked;  missed",97-98,player_event,4,21.5,two_point_shot,2,missed,False,False,False,True,True
+6645019,2nd OT,76,00:19:80,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, 2pt tipinlayup 2ndchance;pointsinthepaint;blocked;  missed",97-98,player_event,4,19.8,two_point_shot,2,missed,False,True,False,True,True

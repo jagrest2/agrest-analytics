@@ -1,0 +1,33 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651001,1st Half,4,19:28,Allen,Wofford,Allen,Ky'Den Mays,"Ky'Den Mays, turnover offensive",0-3,player_event,4,Ky'Den Mays turnover (offensive foul),1,1168.0,turnover,player,offensive
+6651001,1st Half,5,19:20,Allen,Wofford,Wofford,Jacob Daniels,"Jacob Daniels, turnover lostball",0-3,player_event,5,Jacob Daniels turnover (lost ball),1,1160.0,turnover,player,lost_ball
+6651001,1st Half,35,16:28,Allen,Wofford,Wofford,Jacob Daniels,"Jacob Daniels, turnover lostball",3-11,player_event,38,Jacob Daniels turnover (lost ball),1,988.0,turnover,player,lost_ball
+6651001,1st Half,68,14:28,Allen,Wofford,Wofford,Cutter Sisk,"Cutter Sisk, turnover badpass",5-14,player_event,69,Cutter Sisk turnover (bad pass),1,868.0,turnover,player,bad_pass
+6651001,1st Half,70,13:42,Allen,Wofford,Wofford,Luke Flynn,"Luke Flynn, turnover lostball",7-14,player_event,71,Luke Flynn turnover (lost ball),1,822.0,turnover,player,lost_ball
+6651001,1st Half,74,13:26,Allen,Wofford,Allen,Rob Dix,"Rob Dix, turnover badpass",7-14,player_event,75,Rob Dix turnover (bad pass),1,806.0,turnover,player,bad_pass
+6651001,1st Half,78,12:30,Allen,Wofford,Wofford,Mihail Kalinov,"Mihail Kalinov, turnover badpass",9-16,player_event,79,Mihail Kalinov turnover (bad pass),1,750.0,turnover,player,bad_pass
+6651001,1st Half,84,12:21,Allen,Wofford,Allen,Rob Dix,"Rob Dix, turnover lostball",9-16,player_event,84,Rob Dix turnover (lost ball),1,741.0,turnover,player,lost_ball
+6651001,1st Half,97,10:58,Allen,Wofford,Allen,Tavaris Bell,"Tavaris Bell, turnover out of bounds",9-21,player_event,97,Tavaris Bell turnover (out of bounds),1,658.0,turnover,player,other
+6651001,1st Half,136,07:14,Allen,Wofford,Allen,Tavaris Bell,"Tavaris Bell, turnover lostball",14-34,player_event,134,Tavaris Bell turnover (lost ball),1,434.0,turnover,player,lost_ball
+6651001,1st Half,174,04:02,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, turnover out of bounds",19-44,player_event,173,Julian McGowan turnover (out of bounds),1,242.0,turnover,player,other
+6651001,1st Half,186,02:53,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, turnover lostball",19-44,player_event,187,Julian McGowan turnover (lost ball),1,173.0,turnover,player,lost_ball
+6651001,2nd Half,36,17:17,Allen,Wofford,Allen,Mackhi Jackson,"Mackhi Jackson, turnover lostball",24-68,player_event,41,Mackhi Jackson turnover (lost ball),2,1037.0,turnover,player,lost_ball
+6651001,2nd Half,61,16:01,Allen,Wofford,Allen,Julian McGowan,"Julian McGowan, turnover lostball",27-73,player_event,65,Julian McGowan turnover (lost ball),2,961.0,turnover,player,lost_ball
+6651001,2nd Half,63,15:56,Allen,Wofford,Wofford,Mihail Kalinov,"Mihail Kalinov, turnover badpass",27-73,player_event,67,Mihail Kalinov turnover (bad pass),2,956.0,turnover,player,bad_pass
+6651001,2nd Half,68,15:37,Allen,Wofford,Wofford,Davis Miller,"Davis Miller, turnover badpass",29-73,player_event,72,Davis Miller turnover (bad pass),2,937.0,turnover,player,bad_pass
+6651001,2nd Half,83,13:51,Allen,Wofford,Allen,Christopher McKnight,"Christopher McKnight, turnover badpass",36-78,player_event,87,Christopher McKnight turnover (bad pass),2,831.0,turnover,player,bad_pass
+6651001,2nd Half,85,13:49,Allen,Wofford,Wofford,Mihail Kalinov,"Mihail Kalinov, turnover badpass",36-78,player_event,89,Mihail Kalinov turnover (bad pass),2,829.0,turnover,player,bad_pass
+6651001,2nd Half,97,13:13,Allen,Wofford,Wofford,Mihail Kalinov,"Mihail Kalinov, turnover badpass",39-78,player_event,100,Mihail Kalinov turnover (bad pass),2,793.0,turnover,player,bad_pass
+6651001,2nd Half,113,12:03,Allen,Wofford,Allen,Christopher McKnight,"Christopher McKnight, turnover badpass",40-83,player_event,115,Christopher McKnight turnover (bad pass),2,723.0,turnover,player,bad_pass
+6651001,2nd Half,115,11:59,Allen,Wofford,Wofford,Hank Neace,"Hank Neace, turnover badpass",40-83,player_event,117,Hank Neace turnover (bad pass),2,719.0,turnover,player,bad_pass
+6651001,2nd Half,122,11:44,Allen,Wofford,Wofford,Jhett Carter,"Jhett Carter, turnover badpass",41-83,player_event,123,Jhett Carter turnover (bad pass),2,704.0,turnover,player,bad_pass
+6651001,2nd Half,125,11:31,Allen,Wofford,Allen,Phoenix Bullock,"Phoenix Bullock, turnover lostball",41-83,player_event,126,Phoenix Bullock turnover (lost ball),2,691.0,turnover,player,lost_ball
+6651001,2nd Half,126,11:19,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, turnover badpass",41-83,player_event,127,Jyi Dawkins turnover (bad pass),2,679.0,turnover,player,bad_pass
+6651001,2nd Half,156,09:02,Allen,Wofford,Wofford,Mihail Kalinov,"Mihail Kalinov, turnover badpass",45-87,player_event,160,Mihail Kalinov turnover (bad pass),2,542.0,turnover,player,bad_pass
+6651001,2nd Half,162,08:48,Allen,Wofford,Wofford,Jhett Carter,"Jhett Carter, turnover lostball",47-87,player_event,165,Jhett Carter turnover (lost ball),2,528.0,turnover,player,lost_ball
+6651001,2nd Half,185,05:47,Allen,Wofford,Wofford,Jyi Dawkins,"Jyi Dawkins, turnover lostball",51-89,player_event,192,Jyi Dawkins turnover (lost ball),2,347.0,turnover,player,lost_ball
+6651001,2nd Half,197,05:27,Allen,Wofford,Wofford,Hank Neace,"Hank Neace, turnover lostball",53-89,player_event,204,Hank Neace turnover (lost ball),2,327.0,turnover,player,lost_ball
+6651001,2nd Half,222,03:50,Allen,Wofford,Wofford,Davis Miller,"Davis Miller, turnover lostball",54-94,player_event,228,Davis Miller turnover (lost ball),2,230.0,turnover,player,lost_ball
+6651001,2nd Half,230,03:13,Allen,Wofford,Wofford,Mihail Kalinov,"Mihail Kalinov, turnover lostball",56-96,player_event,235,Mihail Kalinov turnover (lost ball),2,193.0,turnover,player,lost_ball
+6651001,2nd Half,240,02:21,Allen,Wofford,Wofford,Chris Arias,"Chris Arias, turnover lostball",60-96,player_event,244,Chris Arias turnover (lost ball),2,141.0,turnover,player,lost_ball
+6651001,2nd Half,264,00:00,Allen,Wofford,Wofford,Terriers,"Terriers, turnover shot clock violation",67-100,player_event,269,Terriers turnover (shot clock violation),2,0.0,turnover,player,other

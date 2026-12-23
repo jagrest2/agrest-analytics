@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651893,1st Half,5,19:35,FGCU,UCF,UCF,Team,"Team, rebound defensive",0-0,player_event,6,Team defensive rebound,1,1175.0,rebound,defensive,team,False
+6651893,1st Half,7,19:14,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, rebound defensive",0-0,player_event,9,Turk Brown defensive rebound,1,1154.0,rebound,defensive,player,False
+6651893,1st Half,9,19:00,FGCU,UCF,UCF,John Bol,"John Bol, rebound defensive",0-0,player_event,12,John Bol defensive rebound,1,1140.0,rebound,defensive,player,False
+6651893,1st Half,44,15:34,FGCU,UCF,FGCU,Chase Konieczny,"Chase Konieczny, rebound defensive",5-10,player_event,45,Chase Konieczny defensive rebound,1,934.0,rebound,defensive,player,False
+6651893,1st Half,47,15:18,FGCU,UCF,FGCU,Team,"Team, rebound defensive",5-10,player_event,49,Team defensive rebound,1,918.0,rebound,defensive,team,False
+6651893,1st Half,59,14:48,FGCU,UCF,FGCU,Chase Konieczny,"Chase Konieczny, rebound defensive",7-10,player_event,60,Chase Konieczny defensive rebound,1,888.0,rebound,defensive,player,False
+6651893,1st Half,67,14:04,FGCU,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, rebound defensive",9-10,player_event,69,Elijah Hulsewe defensive rebound,1,844.0,rebound,defensive,player,False
+6651893,1st Half,70,13:47,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, rebound defensive",9-12,player_event,73,Lewis Walker defensive rebound,1,827.0,rebound,defensive,player,False
+6651893,1st Half,72,13:33,FGCU,UCF,FGCU,"Jackson ""BB"" Washington","Jackson ""BB"" Washington, rebound defensive",9-12,player_event,76,"Jackson ""BB"" Washington defensive rebound",1,813.0,rebound,defensive,player,False
+6651893,1st Half,74,13:20,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",9-12,player_event,79,Dior Johnson defensive rebound,1,800.0,rebound,defensive,player,False
+6651893,1st Half,97,12:23,FGCU,UCF,FGCU,Matt McCarthy,"Matt McCarthy, rebound defensive",11-15,player_event,100,Matt McCarthy defensive rebound,1,743.0,rebound,defensive,player,False
+6651893,1st Half,105,11:19,FGCU,UCF,UCF,Jason Asemota,"Jason Asemota, rebound defensive",13-18,player_event,109,Jason Asemota defensive rebound,1,679.0,rebound,defensive,player,False
+6651893,1st Half,112,10:38,FGCU,UCF,FGCU,Chase Konieczny,"Chase Konieczny, rebound defensive",13-20,player_event,116,Chase Konieczny defensive rebound,1,638.0,rebound,defensive,player,False
+6651893,1st Half,114,10:34,FGCU,UCF,FGCU,Team,"Team, rebound defensive",13-20,player_event,119,Team defensive rebound,1,634.0,rebound,defensive,team,False
+6651893,1st Half,120,10:14,FGCU,UCF,FGCU,Darren Williams,"Darren Williams, rebound defensive",15-20,player_event,125,Darren Williams defensive rebound,1,614.0,rebound,defensive,player,False
+6651893,1st Half,122,10:04,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",15-20,player_event,128,Bryson Lucas defensive rebound,1,604.0,rebound,defensive,player,False
+6651893,1st Half,124,09:53,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",15-20,player_event,131,Bryson Lucas defensive rebound,1,593.0,rebound,defensive,player,False
+6651893,1st Half,127,09:30,FGCU,UCF,UCF,Team,"Team, rebound defensive",17-20,player_event,135,Team defensive rebound,1,570.0,rebound,defensive,team,False
+6651893,1st Half,141,09:12,FGCU,UCF,UCF,Team,"Team, rebound defensive",17-20,player_event,149,Team defensive rebound,1,552.0,rebound,defensive,team,False
+6651893,1st Half,144,08:51,FGCU,UCF,UCF,Team,"Team, rebound defensive",17-20,player_event,153,Team defensive rebound,1,531.0,rebound,defensive,team,False
+6651893,1st Half,148,08:08,FGCU,UCF,UCF,Mister Dean,"Mister Dean, rebound defensive",17-23,player_event,158,Mister Dean defensive rebound,1,488.0,rebound,defensive,player,False
+6651893,1st Half,150,08:05,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, rebound defensive",17-23,player_event,161,Justin Houser defensive rebound,1,485.0,rebound,defensive,player,False
+6651893,1st Half,157,06:50,FGCU,UCF,FGCU,Darren Williams,"Darren Williams, rebound defensive",22-25,player_event,169,Darren Williams defensive rebound,1,410.0,rebound,defensive,player,False
+6651893,1st Half,159,06:33,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, rebound defensive",22-25,player_event,172,Arturo Dean defensive rebound,1,393.0,rebound,defensive,player,False
+6651893,1st Half,161,06:25,FGCU,UCF,UCF,John Bol,"John Bol, rebound defensive",22-25,player_event,175,John Bol defensive rebound,1,385.0,rebound,defensive,player,False
+6651893,1st Half,163,06:16,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, rebound defensive",22-25,player_event,178,Turk Brown defensive rebound,1,376.0,rebound,defensive,player,False
+6651893,1st Half,165,06:09,FGCU,UCF,UCF,Mister Dean,"Mister Dean, rebound defensive",22-25,player_event,181,Mister Dean defensive rebound,1,369.0,rebound,defensive,player,False
+6651893,1st Half,190,04:17,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, rebound defensive",27-30,player_event,206,Arturo Dean defensive rebound,1,257.0,rebound,defensive,player,False
+6651893,1st Half,192,04:14,FGCU,UCF,UCF,Mister Dean,"Mister Dean, rebound defensive",27-30,player_event,209,Mister Dean defensive rebound,1,254.0,rebound,defensive,player,False
+6651893,1st Half,197,04:10,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, rebound defensive",27-32,player_event,213,Justin Houser defensive rebound,1,250.0,rebound,defensive,player,False
+6651893,1st Half,204,03:40,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, rebound defensive",29-32,player_event,220,Justin Houser defensive rebound,1,220.0,rebound,defensive,player,False
+6651893,1st Half,213,02:53,FGCU,UCF,FGCU,Team,"Team, rebound defensive",32-32,player_event,230,Team defensive rebound,1,173.0,rebound,defensive,team,False
+6651893,1st Half,221,01:44,FGCU,UCF,FGCU,Chase Konieczny,"Chase Konieczny, rebound defensive",34-32,player_event,238,Chase Konieczny defensive rebound,1,104.0,rebound,defensive,player,False
+6651893,2nd Half,10,19:04,FGCU,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound defensive",41-39,player_event,11,Isaiah Malone defensive rebound,2,1144.0,rebound,defensive,player,False
+6651893,2nd Half,12,18:47,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",41-39,player_event,14,Bryson Lucas defensive rebound,2,1127.0,rebound,defensive,player,False
+6651893,2nd Half,16,18:24,FGCU,UCF,FGCU,Team,"Team, rebound defensive",41-39,player_event,17,Team defensive rebound,2,1104.0,rebound,defensive,team,False
+6651893,2nd Half,28,17:55,FGCU,UCF,UCF,Team,"Team, rebound defensive",42-42,player_event,29,Team defensive rebound,2,1075.0,rebound,defensive,team,False
+6651893,2nd Half,43,16:59,FGCU,UCF,UCF,Team,"Team, rebound defensive",44-44,player_event,40,Team defensive rebound,2,1019.0,rebound,defensive,team,False
+6651893,2nd Half,47,16:35,FGCU,UCF,UCF,Lewis Walker,"Lewis Walker, rebound defensive",44-45,player_event,45,Lewis Walker defensive rebound,2,995.0,rebound,defensive,player,False
+6651893,2nd Half,51,16:00,FGCU,UCF,FGCU,Team,"Team, rebound defensive",44-47,player_event,50,Team defensive rebound,2,960.0,rebound,defensive,team,False
+6651893,2nd Half,60,15:02,FGCU,UCF,FGCU,Matt McCarthy,"Matt McCarthy, rebound defensive",44-49,player_event,60,Matt McCarthy defensive rebound,2,902.0,rebound,defensive,player,False
+6651893,2nd Half,93,12:34,FGCU,UCF,UCF,Team,"Team, rebound defensive",49-58,player_event,92,Team defensive rebound,2,754.0,rebound,defensive,team,False
+6651893,2nd Half,103,11:22,FGCU,UCF,FGCU,Chase Konieczny,"Chase Konieczny, rebound defensive",54-63,player_event,102,Chase Konieczny defensive rebound,2,682.0,rebound,defensive,player,False
+6651893,2nd Half,115,10:38,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, rebound defensive",57-63,player_event,115,Justin Houser defensive rebound,2,638.0,rebound,defensive,player,False
+6651893,2nd Half,125,10:09,FGCU,UCF,FGCU,Matt McCarthy,"Matt McCarthy, rebound defensive",59-64,player_event,122,Matt McCarthy defensive rebound,2,609.0,rebound,defensive,player,False
+6651893,2nd Half,131,09:44,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",62-64,player_event,127,Bryson Lucas defensive rebound,2,584.0,rebound,defensive,player,False
+6651893,2nd Half,133,09:37,FGCU,UCF,UCF,Team,"Team, rebound defensive",62-64,player_event,130,Team defensive rebound,2,577.0,rebound,defensive,team,False
+6651893,2nd Half,137,09:37,FGCU,UCF,UCF,Team,"Team, rebound defensive",62-64,player_event,133,Team defensive rebound,2,577.0,rebound,defensive,team,False
+6651893,2nd Half,147,09:06,FGCU,UCF,UCF,Dior Johnson,"Dior Johnson, rebound defensive",62-65,player_event,143,Dior Johnson defensive rebound,2,546.0,rebound,defensive,player,False
+6651893,2nd Half,161,08:13,FGCU,UCF,UCF,Team,"Team, rebound defensive",64-68,player_event,155,Team defensive rebound,2,493.0,rebound,defensive,team,False
+6651893,2nd Half,165,07:53,FGCU,UCF,FGCU,George Washington III,"George Washington III, rebound defensive",64-69,player_event,160,George Washington III defensive rebound,2,473.0,rebound,defensive,player,False
+6651893,2nd Half,176,07:42,FGCU,UCF,FGCU,Charles Outlaw,"Charles Outlaw, rebound defensive",66-69,player_event,171,Charles Outlaw defensive rebound,2,462.0,rebound,defensive,player,False
+6651893,2nd Half,193,06:03,FGCU,UCF,UCF,Isaiah Malone,"Isaiah Malone, rebound defensive",71-71,player_event,186,Isaiah Malone defensive rebound,2,363.0,rebound,defensive,player,False
+6651893,2nd Half,197,05:29,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, rebound defensive",71-73,player_event,190,Arturo Dean defensive rebound,2,329.0,rebound,defensive,player,False
+6651893,2nd Half,199,05:22,FGCU,UCF,FGCU,Charles Outlaw,"Charles Outlaw, rebound defensive",71-73,player_event,193,Charles Outlaw defensive rebound,2,322.0,rebound,defensive,player,False
+6651893,2nd Half,204,04:51,FGCU,UCF,UCF,Team,"Team, rebound defensive",73-73,player_event,197,Team defensive rebound,2,291.0,rebound,defensive,team,False
+6651893,2nd Half,213,04:03,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, rebound defensive",76-76,player_event,206,Arturo Dean defensive rebound,2,243.0,rebound,defensive,player,False
+6651893,2nd Half,219,03:12,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, rebound defensive",76-79,player_event,213,Justin Houser defensive rebound,2,192.0,rebound,defensive,player,False
+6651893,2nd Half,232,02:48,FGCU,UCF,FGCU,Justin Houser,"Justin Houser, rebound defensive",78-79,player_event,226,Justin Houser defensive rebound,2,168.0,rebound,defensive,player,False
+6651893,2nd Half,239,01:06,FGCU,UCF,UCF,John Bol,"John Bol, rebound defensive",80-81,player_event,234,John Bol defensive rebound,2,66.0,rebound,defensive,player,False
+6651893,2nd Half,243,01:06,FGCU,UCF,UCF,Team,"Team, rebound defensive",80-81,player_event,237,Team defensive rebound,2,66.0,rebound,defensive,team,False
+6651893,2nd Half,245,01:06,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",80-81,player_event,239,Bryson Lucas defensive rebound,2,66.0,rebound,defensive,player,False
+6651893,2nd Half,262,00:38,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",80-82,player_event,255,Bryson Lucas defensive rebound,2,38.0,rebound,defensive,player,False
+6651893,2nd Half,265,00:06,FGCU,UCF,FGCU,Turk Brown,"Turk Brown, rebound defensive",80-82,player_event,259,Turk Brown defensive rebound,2,6.0,rebound,defensive,player,False
+6651893,1 OT,12,02:59,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",82-89,player_event,13,Bryson Lucas defensive rebound,3,179.0,rebound,defensive,player,False
+6651893,1 OT,15,02:40,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",84-89,player_event,17,Bryson Lucas defensive rebound,3,160.0,rebound,defensive,player,False
+6651893,1 OT,23,02:15,FGCU,UCF,UCF,Team,"Team, rebound defensive",87-89,player_event,24,Team defensive rebound,3,135.0,rebound,defensive,team,False
+6651893,1 OT,29,01:14,FGCU,UCF,UCF,Arturo Dean,"Arturo Dean, rebound defensive",90-90,player_event,31,Arturo Dean defensive rebound,3,74.0,rebound,defensive,player,False
+6651893,1 OT,38,00:20,FGCU,UCF,UCF,John Bol,"John Bol, rebound defensive",92-94,player_event,39,John Bol defensive rebound,3,20.0,rebound,defensive,player,False
+6651893,1 OT,46,00:01,FGCU,UCF,FGCU,Bryson Lucas,"Bryson Lucas, rebound defensive",95-96,player_event,45,Bryson Lucas defensive rebound,3,1.0,rebound,defensive,player,False
+6651893,1 OT,48,00:01,FGCU,UCF,UCF,Team,"Team, rebound defensive",95-96,player_event,47,Team defensive rebound,3,1.0,rebound,defensive,team,False

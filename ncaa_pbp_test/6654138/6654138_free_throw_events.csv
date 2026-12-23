@@ -1,0 +1,66 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6654138,1st Half,7,19:41:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 1of2   made",1-0,player_event,1,1181.0,free_throw,1,2,made,False,False,False
+6654138,1st Half,8,19:41:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 2of2   made",2-0,player_event,1,1181.0,free_throw,2,2,made,False,False,False
+6654138,1st Half,19,18:44:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, freethrow 2of2 fastbreak;fromturnover;  made",4-0,player_event,1,1124.0,free_throw,2,2,made,True,False,True
+6654138,1st Half,21,18:44:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, freethrow 1of2 fastbreak;fromturnover;  made",3-0,player_event,1,1124.0,free_throw,1,2,made,True,False,True
+6654138,1st Half,35,17:29:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2   missed",6-4,player_event,1,1049.0,free_throw,1,2,missed,False,False,False
+6654138,1st Half,36,17:29:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2   made",7-4,player_event,1,1049.0,free_throw,2,2,made,False,False,False
+6654138,1st Half,60,15:34:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2   made",9-9,player_event,1,934.0,free_throw,2,2,made,False,False,False
+6654138,1st Half,61,15:34:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2   made",8-9,player_event,1,934.0,free_throw,1,2,made,False,False,False
+6654138,1st Half,71,15:02:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, freethrow 2of2   missed",11-9,player_event,1,902.0,free_throw,2,2,missed,False,False,False
+6654138,1st Half,72,15:02:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, freethrow 1of2   missed",11-9,player_event,1,902.0,free_throw,1,2,missed,False,False,False
+6654138,1st Half,82,14:31:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 1of2   missed",11-9,player_event,1,871.0,free_throw,1,2,missed,False,False,False
+6654138,1st Half,87,14:31:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 2of2   made",11-10,player_event,1,871.0,free_throw,2,2,made,False,False,False
+6654138,1st Half,132,11:15:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, freethrow 1of2 fastbreak;  made",19-14,player_event,1,675.0,free_throw,1,2,made,True,False,False
+6654138,1st Half,139,11:14:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, freethrow 2of2 fastbreak;  missed",19-14,player_event,1,674.0,free_throw,2,2,missed,True,False,False
+6654138,1st Half,149,10:29:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 2of2   made",19-16,player_event,1,629.0,free_throw,2,2,made,False,False,False
+6654138,1st Half,153,10:29:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 1of2   made",19-15,player_event,1,629.0,free_throw,1,2,made,False,False,False
+6654138,1st Half,165,09:39:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, freethrow 1of1 2ndchance;  missed",19-16,player_event,1,579.0,free_throw,1,1,missed,False,True,False
+6654138,1st Half,169,09:18:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, freethrow 1of2   made",20-19,player_event,1,558.0,free_throw,1,2,made,False,False,False
+6654138,1st Half,171,09:18:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, freethrow 2of2   made",21-19,player_event,1,558.0,free_throw,2,2,made,False,False,False
+6654138,1st Half,178,09:07:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., freethrow 1of1   made",21-22,player_event,1,547.0,free_throw,1,1,made,False,False,False
+6654138,1st Half,208,06:15:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, freethrow 1of1   made",30-30,player_event,1,375.0,free_throw,1,1,made,False,False,False
+6654138,1st Half,214,06:09:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2   made",31-30,player_event,1,369.0,free_throw,1,2,made,False,False,False
+6654138,1st Half,215,06:09:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2   made",32-30,player_event,1,369.0,free_throw,2,2,made,False,False,False
+6654138,1st Half,218,05:47:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., freethrow 1of2   missed",32-30,player_event,1,347.0,free_throw,1,2,missed,False,False,False
+6654138,1st Half,220,05:47:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., freethrow 2of2   made",32-31,player_event,1,347.0,free_throw,2,2,made,False,False,False
+6654138,1st Half,251,04:32:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, freethrow 1of2 fromturnover;  made",32-32,player_event,1,272.0,free_throw,1,2,made,False,False,True
+6654138,1st Half,253,04:31:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, freethrow 2of2 fromturnover;  missed",32-32,player_event,1,271.0,free_throw,2,2,missed,False,False,True
+6654138,1st Half,264,04:04:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, freethrow 1of2 fromturnover;  made",32-33,player_event,1,244.0,free_throw,1,2,made,False,False,True
+6654138,1st Half,269,04:03:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, freethrow 2of2 fromturnover;  missed",32-33,player_event,1,243.0,free_throw,2,2,missed,False,False,True
+6654138,1st Half,277,03:44:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, freethrow 2of2 2ndchance;  made",32-35,player_event,1,224.0,free_throw,2,2,made,False,True,False
+6654138,1st Half,278,03:44:00,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, freethrow 1of2 2ndchance;  made",32-34,player_event,1,224.0,free_throw,1,2,made,False,True,False
+6654138,1st Half,300,01:28:00,Memphis,Iowa St.,Memphis,Josh Holloway,"Josh Holloway, freethrow 1of2 fromturnover;  made",35-37,player_event,1,88.0,free_throw,1,2,made,False,False,True
+6654138,1st Half,303,01:28:00,Memphis,Iowa St.,Memphis,Josh Holloway,"Josh Holloway, freethrow 2of2 fromturnover;  made",36-37,player_event,1,88.0,free_throw,2,2,made,False,False,True
+6654138,1st Half,311,01:04:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 1of2   made",37-37,player_event,1,64.0,free_throw,1,2,made,False,False,False
+6654138,1st Half,313,01:04:00,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 2of2   made",38-37,player_event,1,64.0,free_throw,2,2,made,False,False,False
+6654138,2nd Half,65,15:09:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, freethrow 1of2   made",45-43,player_event,2,909.0,free_throw,1,2,made,False,False,False
+6654138,2nd Half,66,15:09:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, freethrow 2of2   made",45-44,player_event,2,909.0,free_throw,2,2,made,False,False,False
+6654138,2nd Half,89,13:10:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., freethrow 1of1   missed",48-48,player_event,2,790.0,free_throw,1,1,missed,False,False,False
+6654138,2nd Half,94,13:00:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, freethrow 2of2   made",50-48,player_event,2,780.0,free_throw,2,2,made,False,False,False
+6654138,2nd Half,98,13:00:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, freethrow 1of2   made",49-48,player_event,2,780.0,free_throw,1,2,made,False,False,False
+6654138,2nd Half,113,12:04:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2 fastbreak;fromturnover;  made",55-50,player_event,2,724.0,free_throw,2,2,made,True,False,True
+6654138,2nd Half,114,12:04:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2 fastbreak;fromturnover;  made",54-50,player_event,2,724.0,free_throw,1,2,made,True,False,True
+6654138,2nd Half,122,11:16:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2   made",56-52,player_event,2,676.0,free_throw,2,2,made,False,False,False
+6654138,2nd Half,124,11:16:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2   missed",55-52,player_event,2,676.0,free_throw,1,2,missed,False,False,False
+6654138,2nd Half,164,08:12:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 2of2   made",63-60,player_event,2,492.0,free_throw,2,2,made,False,False,False
+6654138,2nd Half,167,08:12:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 1of2   made",63-59,player_event,2,492.0,free_throw,1,2,made,False,False,False
+6654138,2nd Half,180,07:05:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 1of2 fromturnover;  made",63-61,player_event,2,425.0,free_throw,1,2,made,False,False,True
+6654138,2nd Half,181,07:05:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 2of2 fromturnover;  made",63-62,player_event,2,425.0,free_throw,2,2,made,False,False,True
+6654138,2nd Half,194,05:57:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, freethrow 1of1 fastbreak;  missed",66-62,player_event,2,357.0,free_throw,1,1,missed,True,False,False
+6654138,2nd Half,220,04:17:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, freethrow 2of2 2ndchance;  missed",69-64,player_event,2,257.0,free_throw,2,2,missed,False,True,False
+6654138,2nd Half,221,04:17:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, freethrow 1of2 2ndchance;  missed",69-64,player_event,2,257.0,free_throw,1,2,missed,False,True,False
+6654138,2nd Half,235,03:23:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, freethrow 1of2 fromturnover;  made",69-67,player_event,2,203.0,free_throw,1,2,made,False,False,True
+6654138,2nd Half,240,03:22:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, freethrow 2of2 fromturnover;  missed",69-67,player_event,2,202.0,free_throw,2,2,missed,False,False,True
+6654138,2nd Half,247,03:15:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., freethrow 1of2 2ndchance;  made",69-68,player_event,2,195.0,free_throw,1,2,made,False,True,False
+6654138,2nd Half,251,03:15:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., freethrow 2of2 2ndchance;  made",69-69,player_event,2,195.0,free_throw,2,2,made,False,True,False
+6654138,2nd Half,255,02:39:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2   made",73-69,player_event,2,159.0,free_throw,2,2,made,False,False,False
+6654138,2nd Half,256,02:39:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2   made",72-69,player_event,2,159.0,free_throw,1,2,made,False,False,False
+6654138,2nd Half,276,01:00:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 2of2   made",75-73,player_event,2,60.0,free_throw,2,2,made,False,False,False
+6654138,2nd Half,280,01:00:00,Memphis,Iowa St.,Iowa St.,Jaquan Johnson,"Jaquan Johnson, freethrow 1of2   made",75-72,player_event,2,60.0,free_throw,1,2,made,False,False,False
+6654138,2nd Half,283,00:34:60,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, freethrow 1of2 fastbreak;  made",78-74,player_event,2,34.6,free_throw,1,2,made,True,False,False
+6654138,2nd Half,288,00:34:20,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, freethrow 2of2 fastbreak;  missed",78-74,player_event,2,34.2,free_throw,2,2,missed,True,False,False
+6654138,2nd Half,295,00:20:90,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 1of2   made",79-74,player_event,2,20.9,free_throw,1,2,made,False,False,False
+6654138,2nd Half,296,00:20:90,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, freethrow 2of2   made",80-74,player_event,2,20.9,free_throw,2,2,made,False,False,False
+6654138,2nd Half,306,00:09:60,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 2of2   missed",80-76,player_event,2,9.6,free_throw,2,2,missed,False,False,False
+6654138,2nd Half,309,00:09:60,Memphis,Iowa St.,Memphis,Rihards Vavers,"Rihards Vavers, freethrow 1of2   missed",80-76,player_event,2,9.6,free_throw,1,2,missed,False,False,False

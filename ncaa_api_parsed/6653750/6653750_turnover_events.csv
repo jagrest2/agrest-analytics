@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653750,1st Half,13,17:09,New College (FL),FGCU,FGCU,Bryson Lucas,"Bryson Lucas, turnover lostball",8-7,player_event,15,Bryson Lucas turnover (lost ball),1,1029.0,turnover,player,lost_ball
+6653750,1st Half,19,16:57,New College (FL),FGCU,FGCU,Bryson Lucas,"Bryson Lucas, turnover badpass",8-7,player_event,21,Bryson Lucas turnover (bad pass),1,1017.0,turnover,player,bad_pass
+6653750,1st Half,53,14:43,New College (FL),FGCU,FGCU,Matt McCarthy,"Matt McCarthy, turnover badpass",10-9,player_event,60,Matt McCarthy turnover (bad pass),1,883.0,turnover,player,bad_pass
+6653750,1st Half,65,13:30,New College (FL),FGCU,FGCU,Chase Konieczny,"Chase Konieczny, turnover badpass",14-11,player_event,72,Chase Konieczny turnover (bad pass),1,810.0,turnover,player,bad_pass
+6653750,1st Half,68,13:02,New College (FL),FGCU,FGCU,Darren Williams,"Darren Williams, turnover badpass",16-11,player_event,75,Darren Williams turnover (bad pass),1,782.0,turnover,player,bad_pass
+6653750,1st Half,77,12:07,New College (FL),FGCU,New College (FL),Will Murphree,"Will Murphree, turnover lostball",16-11,player_event,87,Will Murphree turnover (lost ball),1,727.0,turnover,player,lost_ball
+6653750,1st Half,158,04:35,New College (FL),FGCU,New College (FL),Will Murphree,"Will Murphree, turnover offensive",31-30,player_event,176,Will Murphree turnover (offensive foul),1,275.0,turnover,player,offensive
+6653750,1st Half,171,03:05,New College (FL),FGCU,New College (FL),Ty Townsend,"Ty Townsend, turnover badpass",31-32,player_event,190,Ty Townsend turnover (bad pass),1,185.0,turnover,player,bad_pass
+6653750,1st Half,181,02:23,New College (FL),FGCU,FGCU,Darren Williams,"Darren Williams, turnover badpass",34-34,player_event,199,Darren Williams turnover (bad pass),1,143.0,turnover,player,bad_pass
+6653750,1st Half,186,02:12,New College (FL),FGCU,New College (FL),Ricardo Corvil,"Ricardo Corvil, turnover offensive",34-34,player_event,204,Ricardo Corvil turnover (offensive foul),1,132.0,turnover,player,offensive
+6653750,1st Half,193,01:24,New College (FL),FGCU,FGCU,Bryson Lucas,"Bryson Lucas, turnover offensive",34-34,player_event,213,Bryson Lucas turnover (offensive foul),1,84.0,turnover,player,offensive
+6653750,2nd Half,51,15:35,New College (FL),FGCU,FGCU,Chase Konieczny,"Chase Konieczny, turnover badpass",41-53,player_event,59,Chase Konieczny turnover (bad pass),2,935.0,turnover,player,bad_pass
+6653750,2nd Half,53,15:32,New College (FL),FGCU,New College (FL),Will Murphree,"Will Murphree, turnover lostball",41-53,player_event,61,Will Murphree turnover (lost ball),2,932.0,turnover,player,lost_ball
+6653750,2nd Half,58,15:02,New College (FL),FGCU,New College (FL),Will Murphree,"Will Murphree, turnover lostball",41-55,player_event,67,Will Murphree turnover (lost ball),2,902.0,turnover,player,lost_ball
+6653750,2nd Half,62,14:30,New College (FL),FGCU,New College (FL),Will Murphree,"Will Murphree, turnover lostball",41-55,player_event,72,Will Murphree turnover (lost ball),2,870.0,turnover,player,lost_ball
+6653750,2nd Half,137,08:36,New College (FL),FGCU,New College (FL),Ty Townsend,"Ty Townsend, turnover badpass",48-72,player_event,149,Ty Townsend turnover (bad pass),2,516.0,turnover,player,bad_pass
+6653750,2nd Half,160,07:32,New College (FL),FGCU,New College (FL),Dezmond McKinney,"Dezmond McKinney, turnover lostball",48-75,player_event,171,Dezmond McKinney turnover (lost ball),2,452.0,turnover,player,lost_ball
+6653750,2nd Half,161,07:19,New College (FL),FGCU,FGCU,Gabe Tanner,"Gabe Tanner, turnover badpass",48-75,player_event,172,Gabe Tanner turnover (bad pass),2,439.0,turnover,player,bad_pass
+6653750,2nd Half,163,07:13,New College (FL),FGCU,New College (FL),Carson McCormick,"Carson McCormick, turnover badpass",48-75,player_event,174,Carson McCormick turnover (bad pass),2,433.0,turnover,player,bad_pass
+6653750,2nd Half,164,06:59,New College (FL),FGCU,FGCU,Nikolas Sermpezis,"Nikolas Sermpezis, turnover badpass",48-75,player_event,175,Nikolas Sermpezis turnover (bad pass),2,419.0,turnover,player,bad_pass
+6653750,2nd Half,166,06:37,New College (FL),FGCU,FGCU,Gabe Tanner,"Gabe Tanner, turnover badpass",50-75,player_event,177,Gabe Tanner turnover (bad pass),2,397.0,turnover,player,bad_pass
+6653750,2nd Half,174,05:45,New College (FL),FGCU,FGCU,George Washington III,"George Washington III, turnover badpass",52-78,player_event,186,George Washington III turnover (bad pass),2,345.0,turnover,player,bad_pass
+6653750,2nd Half,192,04:33,New College (FL),FGCU,FGCU,Trace Westercamp,"Trace Westercamp, turnover lostball",58-80,player_event,204,Trace Westercamp turnover (lost ball),2,273.0,turnover,player,lost_ball
+6653750,2nd Half,221,02:30,New College (FL),FGCU,FGCU,Gabe Tanner,"Gabe Tanner, turnover badpass",62-82,player_event,234,Gabe Tanner turnover (bad pass),2,150.0,turnover,player,bad_pass
+6653750,2nd Half,234,02:00,New College (FL),FGCU,FGCU,Nikolas Sermpezis,"Nikolas Sermpezis, turnover badpass",65-84,player_event,246,Nikolas Sermpezis turnover (bad pass),2,120.0,turnover,player,bad_pass
+6653750,2nd Half,259,00:11,New College (FL),FGCU,FGCU,Trace Westercamp,"Trace Westercamp, turnover badpass",67-89,player_event,275,Trace Westercamp turnover (bad pass),2,11.0,turnover,player,bad_pass
+6653750,2nd Half,260,00:01,New College (FL),FGCU,New College (FL),Ty Townsend,"Ty Townsend, turnover badpass",67-89,player_event,276,Ty Townsend turnover (bad pass),2,1.0,turnover,player,bad_pass

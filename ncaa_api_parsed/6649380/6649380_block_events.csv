@@ -1,0 +1,4 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6649380,1st Half,11,18:49,USC Upstate,East Carolina,USC Upstate,Amont'e Allen-Johnson,"Amont'e Allen-Johnson, block",2-0,player_event,14,Amont'e Allen-Johnson blocks Kaseem Watson's two point jumpshot,1,1129.0,block
+6649380,1st Half,151,07:50,USC Upstate,East Carolina,East Carolina,Kaseem Watson,"Kaseem Watson, block",20-25,player_event,160,Kaseem Watson blocks Ries Naugle's two point layup,1,470.0,block
+6649380,2nd Half,91,12:05,USC Upstate,East Carolina,East Carolina,Kaden Cooper,"Kaden Cooper, block",43-61,player_event,95,Kaden Cooper blocks Jalyn Patterson's two point layup,2,725.0,block

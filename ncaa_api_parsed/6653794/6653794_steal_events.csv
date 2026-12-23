@@ -1,0 +1,16 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653794,1st Half,6,19:33,Jacksonville St.,South Alabama,Jacksonville St.,Leon Horner,"Leon Horner, steal",0-0,player_event,6,Diego Roman turnover (bad pass) (Leon Horner steals),1,1173.0,steal
+6653794,1st Half,18,17:36,Jacksonville St.,South Alabama,Jacksonville St.,Jordan Stiemke,"Jordan Stiemke, steal",3-2,player_event,21,Diego Roman turnover (lost ball) (Jordan Stiemke steals),1,1056.0,steal
+6653794,1st Half,46,13:56,Jacksonville St.,South Alabama,South Alabama,Diego Roman,"Diego Roman, steal",8-9,player_event,55,Naas Cunningham turnover (bad pass) (Diego Roman steals),1,836.0,steal
+6653794,1st Half,79,10:04,Jacksonville St.,South Alabama,Jacksonville St.,Jordan Stiemke,"Jordan Stiemke, steal",14-13,player_event,93,Jalen Langsy turnover (lost ball) (Jordan Stiemke steals),1,604.0,steal
+6653794,1st Half,108,08:58,Jacksonville St.,South Alabama,Jacksonville St.,Grant Gondrezick II,"Grant Gondrezick II, steal",17-13,player_event,122,Diego Roman turnover (lost ball) (Grant Gondrezick II steals),1,538.0,steal
+6653794,1st Half,115,08:33,Jacksonville St.,South Alabama,Jacksonville St.,Jordan Vick,"Jordan Vick, steal",17-13,player_event,129,Roderick Williams Jr turnover (bad pass) (Jordan Vick steals),1,513.0,steal
+6653794,1st Half,182,01:43,Jacksonville St.,South Alabama,South Alabama,Jalen Langsy,"Jalen Langsy, steal",23-20,player_event,208,Naas Cunningham turnover (lost ball) (Jalen Langsy steals),1,103.0,steal
+6653794,2nd Half,64,14:52,Jacksonville St.,South Alabama,Jacksonville St.,Chris Lockett Jr.,"Chris Lockett Jr., steal",43-32,player_event,64,Diego Roman turnover (bad pass) (Chris Lockett Jr. steals),2,892.0,steal
+6653794,2nd Half,112,09:05,Jacksonville St.,South Alabama,Jacksonville St.,Jordan Stiemke,"Jordan Stiemke, steal",51-43,player_event,111,Peyton Law turnover (lost ball) (Jordan Stiemke steals),2,545.0,steal
+6653794,2nd Half,138,05:06,Jacksonville St.,South Alabama,South Alabama,Jalen Langsy,"Jalen Langsy, steal",55-47,player_event,143,Leon Horner turnover (lost ball) (Jalen Langsy steals),2,306.0,steal
+6653794,2nd Half,173,02:01,Jacksonville St.,South Alabama,South Alabama,Lenni Kunzewitsch,"Lenni Kunzewitsch, steal",62-52,player_event,177,Naas Cunningham turnover (bad pass) (Lenni Kunzewitsch steals),2,121.0,steal
+6653794,2nd Half,195,00:46,Jacksonville St.,South Alabama,South Alabama,Peyton Law,"Peyton Law, steal",64-59,player_event,200,Leon Horner turnover (lost ball) (Peyton Law steals),2,46.0,steal
+6653794,2 OT,7,04:10,Jacksonville St.,South Alabama,Jacksonville St.,Jordan Stiemke,"Jordan Stiemke, steal",73-72,player_event,6,Diego Roman turnover (bad pass) (Jordan Stiemke steals),4,250.0,steal
+6653794,2 OT,14,02:50,Jacksonville St.,South Alabama,South Alabama,Jalen Langsy,"Jalen Langsy, steal",75-72,player_event,15,Jordan Stiemke turnover (lost ball) (Jalen Langsy steals),4,170.0,steal
+6653794,2 OT,25,01:03,Jacksonville St.,South Alabama,South Alabama,Jalen Langsy,"Jalen Langsy, steal",75-79,player_event,28,Chris Lockett Jr. turnover (bad pass) (Jalen Langsy steals),4,63.0,steal

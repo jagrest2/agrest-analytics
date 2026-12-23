@@ -1,0 +1,81 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653004,1st Half,32,16:30:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, foul personal shooting;2freethrow;",6-3,player_event,1,990.0,foul_committed,shooting
+6653004,1st Half,33,16:30:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, foulon",6-3,player_event,1,990.0,foul_drawn,
+6653004,1st Half,44,15:48:00,Jackson St.,Texas Tech,Jackson St.,DJ Davis,"DJ Davis, foul personal shooting;2freethrow;",6-5,player_event,1,948.0,foul_committed,shooting
+6653004,1st Half,45,15:48:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, foulon",6-5,player_event,1,948.0,foul_drawn,
+6653004,1st Half,54,15:00:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, foul personal shooting;2freethrow;",6-9,player_event,1,900.0,foul_committed,shooting
+6653004,1st Half,61,15:00:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, foulon",6-9,player_event,1,900.0,foul_drawn,
+6653004,1st Half,68,14:24:00,Jackson St.,Texas Tech,Jackson St.,Chip Brunt,"Chip Brunt, foul personal shooting;2freethrow;",6-9,player_event,1,864.0,foul_committed,shooting
+6653004,1st Half,71,14:24:00,Jackson St.,Texas Tech,Texas Tech,Damarion Dennis,"Damarion Dennis, foulon",6-9,player_event,1,864.0,foul_drawn,
+6653004,1st Half,76,13:55:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, foul personal shooting;2freethrow;",6-10,player_event,1,835.0,foul_committed,shooting
+6653004,1st Half,77,13:55:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, foulon",6-10,player_event,1,835.0,foul_drawn,
+6653004,1st Half,84,13:05:00,Jackson St.,Texas Tech,Jackson St.,Chip Brunt,"Chip Brunt, foul personal",7-13,player_event,1,785.0,foul_committed,personal
+6653004,1st Half,85,13:05:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, foulon",7-13,player_event,1,785.0,foul_drawn,
+6653004,1st Half,138,08:25:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, foulon",12-22,player_event,1,505.0,foul_drawn,
+6653004,1st Half,140,08:25:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, foul personal",12-22,player_event,1,505.0,foul_committed,personal
+6653004,1st Half,160,07:06:00,Jackson St.,Texas Tech,Jackson St.,Blake Nettles,"Blake Nettles, foulon",15-22,player_event,1,426.0,foul_drawn,
+6653004,1st Half,161,07:06:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, foul personal",15-22,player_event,1,426.0,foul_committed,personal
+6653004,1st Half,164,06:55:00,Jackson St.,Texas Tech,Jackson St.,Kobe Butler,"Kobe Butler, foulon",15-22,player_event,1,415.0,foul_drawn,
+6653004,1st Half,169,06:55:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, foul personal shooting;2freethrow;",15-22,player_event,1,415.0,foul_committed,shooting
+6653004,1st Half,177,05:41:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, foulon",16-27,player_event,1,341.0,foul_drawn,
+6653004,1st Half,178,05:41:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, foul personal shooting;2freethrow;",16-27,player_event,1,341.0,foul_committed,shooting
+6653004,1st Half,189,05:31:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, foul offensive",16-27,player_event,1,331.0,foul_committed,offensive
+6653004,1st Half,190,05:31:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, foulon",16-27,player_event,1,331.0,foul_drawn,
+6653004,1st Half,210,03:21:00,Jackson St.,Texas Tech,Jackson St.,Delyle Williams,"Delyle Williams, foul personal",16-29,player_event,1,201.0,foul_committed,personal
+6653004,1st Half,211,03:21:00,Jackson St.,Texas Tech,Texas Tech,Dra Gibbs-Lawhorn,"Dra Gibbs-Lawhorn, foulon",16-29,player_event,1,201.0,foul_drawn,
+6653004,1st Half,222,02:34:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, foul personal shooting;3freethrow;",16-31,player_event,1,154.0,foul_committed,shooting
+6653004,1st Half,223,02:34:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, foulon",16-31,player_event,1,154.0,foul_drawn,
+6653004,1st Half,236,01:33:00,Jackson St.,Texas Tech,Jackson St.,DJ Davis,"DJ Davis, foul personal shooting;2freethrow;",18-35,player_event,1,93.0,foul_committed,shooting
+6653004,1st Half,238,01:33:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, foulon",18-35,player_event,1,93.0,foul_drawn,
+6653004,1st Half,243,01:07:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, foulon",18-37,player_event,1,67.0,foul_drawn,
+6653004,1st Half,245,01:07:00,Jackson St.,Texas Tech,Texas Tech,Dra Gibbs-Lawhorn,"Dra Gibbs-Lawhorn, foul offensive",18-37,player_event,1,67.0,foul_committed,offensive
+6653004,1st Half,249,00:52:70,Jackson St.,Texas Tech,Texas Tech,Damarion Dennis,"Damarion Dennis, foulon",18-37,player_event,1,52.7,foul_drawn,
+6653004,1st Half,251,00:52:70,Jackson St.,Texas Tech,Jackson St.,Ebo Wilson,"Ebo Wilson, foul offensive",18-37,player_event,1,52.7,foul_committed,offensive
+6653004,1st Half,258,00:33:70,Jackson St.,Texas Tech,Jackson St.,Kobe Butler,"Kobe Butler, foul personal shooting;2freethrow;",18-37,player_event,1,33.7,foul_committed,shooting
+6653004,1st Half,259,00:33:70,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, foulon",18-37,player_event,1,33.7,foul_drawn,
+6653004,1st Half,267,00:09:60,Jackson St.,Texas Tech,Jackson St.,Kobe Butler,"Kobe Butler, foul personal shooting;2freethrow;",18-38,player_event,1,9.6,foul_committed,shooting
+6653004,1st Half,268,00:09:60,Jackson St.,Texas Tech,Texas Tech,Amari Barrett,"Amari Barrett, foulon",18-38,player_event,1,9.6,foul_drawn,
+6653004,2nd Half,18,18:42:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, foulon",18-40,player_event,2,1122.0,foul_drawn,
+6653004,2nd Half,19,18:42:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, foul personal",18-40,player_event,2,1122.0,foul_committed,personal
+6653004,2nd Half,20,18:29:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, foul personal shooting;2freethrow;",18-40,player_event,2,1109.0,foul_committed,shooting
+6653004,2nd Half,21,18:29:00,Jackson St.,Texas Tech,Jackson St.,Daeshun Ruffin,"Daeshun Ruffin, foulon",18-40,player_event,2,1109.0,foul_drawn,
+6653004,2nd Half,55,15:54:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, foulon",22-50,player_event,2,954.0,foul_drawn,
+6653004,2nd Half,58,15:54:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, foul personal shooting;2freethrow;",22-50,player_event,2,954.0,foul_committed,shooting
+6653004,2nd Half,64,15:15:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, foul offensive",22-51,player_event,2,915.0,foul_committed,offensive
+6653004,2nd Half,66,15:15:00,Jackson St.,Texas Tech,Texas Tech,Dra Gibbs-Lawhorn,"Dra Gibbs-Lawhorn, foulon",22-51,player_event,2,915.0,foul_drawn,
+6653004,2nd Half,74,14:21:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, foulon",22-53,player_event,2,861.0,foul_drawn,
+6653004,2nd Half,75,14:21:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, foul personal shooting;2freethrow;",22-53,player_event,2,861.0,foul_committed,shooting
+6653004,2nd Half,95,12:54:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, foul personal shooting;2freethrow;",22-58,player_event,2,774.0,foul_committed,shooting
+6653004,2nd Half,101,12:54:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, foulon",22-58,player_event,2,774.0,foul_drawn,
+6653004,2nd Half,107,12:44:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, foulon",23-58,player_event,2,764.0,foul_drawn,
+6653004,2nd Half,108,12:44:00,Jackson St.,Texas Tech,Jackson St.,Ebo Wilson,"Ebo Wilson, foul personal",23-58,player_event,2,764.0,foul_committed,personal
+6653004,2nd Half,110,12:27:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, foul personal",23-58,player_event,2,747.0,foul_committed,personal
+6653004,2nd Half,112,12:27:00,Jackson St.,Texas Tech,Jackson St.,Dorian McMillian,"Dorian McMillian, foulon",23-58,player_event,2,747.0,foul_drawn,
+6653004,2nd Half,124,11:01:00,Jackson St.,Texas Tech,Jackson St.,Blake Nettles,"Blake Nettles, foul personal",25-60,player_event,2,661.0,foul_committed,personal
+6653004,2nd Half,125,11:01:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, foulon",25-60,player_event,2,661.0,foul_drawn,
+6653004,2nd Half,127,10:52:00,Jackson St.,Texas Tech,Texas Tech,DaKari Spear,"DaKari Spear, foulon",25-60,player_event,2,652.0,foul_drawn,
+6653004,2nd Half,129,10:52:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, foul personal shooting;2freethrow;",25-60,player_event,2,652.0,foul_committed,shooting
+6653004,2nd Half,131,10:48:00,Jackson St.,Texas Tech,Texas Tech,Bassala Bagayoko,"Bassala Bagayoko, foulon",25-61,player_event,2,648.0,foul_drawn,
+6653004,2nd Half,132,10:48:00,Jackson St.,Texas Tech,Jackson St.,Blake Nettles,"Blake Nettles, foul personal oneandone;",25-61,player_event,2,648.0,foul_committed,personal
+6653004,2nd Half,135,10:42:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, foul personal",25-61,player_event,2,642.0,foul_committed,personal
+6653004,2nd Half,136,10:42:00,Jackson St.,Texas Tech,Jackson St.,AT Manyuon,"AT Manyuon, foulon",25-61,player_event,2,642.0,foul_drawn,
+6653004,2nd Half,141,10:37:00,Jackson St.,Texas Tech,Texas Tech,Cruz Davis,"Cruz Davis, foul personal",25-61,player_event,2,637.0,foul_committed,personal
+6653004,2nd Half,144,10:37:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, foulon",25-61,player_event,2,637.0,foul_drawn,
+6653004,2nd Half,165,08:47:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, foulon",27-63,player_event,2,527.0,foul_drawn,
+6653004,2nd Half,166,08:47:00,Jackson St.,Texas Tech,Jackson St.,Blake Nettles,"Blake Nettles, foul personal shooting;2freethrow;",27-63,player_event,2,527.0,foul_committed,shooting
+6653004,2nd Half,171,08:31:00,Jackson St.,Texas Tech,Jackson St.,Dorian McMillian,"Dorian McMillian, foulon",27-65,player_event,2,511.0,foul_drawn,
+6653004,2nd Half,174,08:31:00,Jackson St.,Texas Tech,Texas Tech,Josiah Moseley,"Josiah Moseley, foul personal shooting;2freethrow;",27-65,player_event,2,511.0,foul_committed,shooting
+6653004,2nd Half,193,06:22:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, foulon",31-67,player_event,2,382.0,foul_drawn,
+6653004,2nd Half,198,06:22:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, foul personal shooting;2freethrow;",31-67,player_event,2,382.0,foul_committed,shooting
+6653004,2nd Half,202,06:08:00,Jackson St.,Texas Tech,Texas Tech,Darrion Williams,"Darrion Williams, foul offensive",32-67,player_event,2,368.0,foul_committed,offensive
+6653004,2nd Half,204,06:08:00,Jackson St.,Texas Tech,Jackson St.,Mike Williams,"Mike Williams, foulon",32-67,player_event,2,368.0,foul_drawn,
+6653004,2nd Half,212,05:18:00,Jackson St.,Texas Tech,Texas Tech,Donovan Atwell,"Donovan Atwell, foul offensive",34-69,player_event,2,318.0,foul_committed,offensive
+6653004,2nd Half,217,05:18:00,Jackson St.,Texas Tech,Jackson St.,Nikk Williams,"Nikk Williams, foulon",34-69,player_event,2,318.0,foul_drawn,
+6653004,2nd Half,219,05:10:00,Jackson St.,Texas Tech,Jackson St.,Dorian McMillian,"Dorian McMillian, foul offensive",34-69,player_event,2,310.0,foul_committed,offensive
+6653004,2nd Half,220,05:10:00,Jackson St.,Texas Tech,Texas Tech,Damarion Dennis,"Damarion Dennis, foulon",34-69,player_event,2,310.0,foul_drawn,
+6653004,2nd Half,227,04:18:00,Jackson St.,Texas Tech,Texas Tech,DaKari Spear,"DaKari Spear, foulon",36-69,player_event,2,258.0,foul_drawn,
+6653004,2nd Half,229,04:18:00,Jackson St.,Texas Tech,Jackson St.,AT Manyuon,"AT Manyuon, foul personal 2freethrow;",36-69,player_event,2,258.0,foul_committed,personal
+6653004,2nd Half,265,01:35:00,Jackson St.,Texas Tech,Texas Tech,Damarion Dennis,"Damarion Dennis, foulon",39-73,player_event,2,95.0,foul_drawn,
+6653004,2nd Half,269,01:35:00,Jackson St.,Texas Tech,Jackson St.,AT Manyuon,"AT Manyuon, foul personal 2freethrow;",39-73,player_event,2,95.0,foul_committed,personal
+6653004,2nd Half,276,01:13:00,Jackson St.,Texas Tech,Jackson St.,Ebo Wilson,"Ebo Wilson, foul personal shooting;1freethrow;",39-76,player_event,2,73.0,foul_committed,shooting
+6653004,2nd Half,278,01:13:00,Jackson St.,Texas Tech,Texas Tech,Amari Barrett,"Amari Barrett, foulon",39-76,player_event,2,73.0,foul_drawn,

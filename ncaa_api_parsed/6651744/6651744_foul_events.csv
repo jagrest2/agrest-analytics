@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651744,1st Half,13,18:46,CSUN,Kansas St.,Kansas St.,Jaden Schutt,"Jaden Schutt, foul shooting",3-5,player_event,16,Jaden Schutt shooting foul (Josiah Davis draws the foul),1,1126.0,foul_committed,shooting
+6651744,1st Half,14,18:46,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, foulon",3-5,player_event,16,Jaden Schutt shooting foul (Josiah Davis draws the foul),1,1126.0,foul_drawn,
+6651744,1st Half,41,15:42,CSUN,Kansas St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, foul personal",9-11,player_event,50,Brooklyn Hicks personal foul (Brandon Rechsteiner draws the foul),1,942.0,foul_committed,personal
+6651744,1st Half,42,15:42,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, foulon",9-11,player_event,50,Brooklyn Hicks personal foul (Brandon Rechsteiner draws the foul),1,942.0,foul_drawn,
+6651744,1st Half,67,13:55,CSUN,Kansas St.,CSUN,Lamine Niang,"Lamine Niang, foul shooting",13-14,player_event,78,Lamine Niang shooting foul (Isaiah Abraham draws the foul),1,835.0,foul_committed,shooting
+6651744,1st Half,68,13:55,CSUN,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, foulon",13-14,player_event,78,Lamine Niang shooting foul (Isaiah Abraham draws the foul),1,835.0,foul_drawn,
+6651744,1st Half,95,12:29,CSUN,Kansas St.,CSUN,Daniel Culberson,"Daniel Culberson, foul shooting",15-18,player_event,106,Daniel Culberson shooting foul (Matt Gilhool draws the foul),1,749.0,foul_committed,shooting
+6651744,1st Half,96,12:29,CSUN,Kansas St.,Kansas St.,Matt Gilhool,"Matt Gilhool, foulon",15-18,player_event,106,Daniel Culberson shooting foul (Matt Gilhool draws the foul),1,749.0,foul_drawn,
+6651744,1st Half,102,11:57,CSUN,Kansas St.,CSUN,Daniel Culberson,"Daniel Culberson, foul shooting",15-21,player_event,113,Daniel Culberson shooting foul (Montana Wheeler draws the foul),1,717.0,foul_committed,shooting
+6651744,1st Half,103,11:57,CSUN,Kansas St.,Kansas St.,Montana Wheeler,"Montana Wheeler, foulon",15-21,player_event,113,Daniel Culberson shooting foul (Montana Wheeler draws the foul),1,717.0,foul_drawn,
+6651744,1st Half,118,10:28,CSUN,Kansas St.,Kansas St.,Montana Wheeler,"Montana Wheeler, foul personal",17-27,player_event,129,Montana Wheeler personal foul (Josiah Davis draws the foul),1,628.0,foul_committed,personal
+6651744,1st Half,119,10:28,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, foulon",17-27,player_event,129,Montana Wheeler personal foul (Josiah Davis draws the foul),1,628.0,foul_drawn,
+6651744,1st Half,140,08:58,CSUN,Kansas St.,Kansas St.,Matt Gilhool,"Matt Gilhool, foul shooting",19-32,player_event,153,Matt Gilhool shooting foul (Josiah Davis draws the foul),1,538.0,foul_committed,shooting
+6651744,1st Half,141,08:58,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, foulon",19-32,player_event,153,Matt Gilhool shooting foul (Josiah Davis draws the foul),1,538.0,foul_drawn,
+6651744,1st Half,162,07:46,CSUN,Kansas St.,Kansas St.,JT Rock,"JT Rock, foul shooting",21-34,player_event,176,JT Rock shooting foul (BJ Omot draws the foul),1,466.0,foul_committed,shooting
+6651744,1st Half,163,07:46,CSUN,Kansas St.,CSUN,BJ Omot,"BJ Omot, foulon",21-34,player_event,176,JT Rock shooting foul (BJ Omot draws the foul),1,466.0,foul_drawn,
+6651744,1st Half,185,05:42,CSUN,Kansas St.,CSUN,Keziah Ekissi,"Keziah Ekissi, foul personal",22-39,player_event,205,Keziah Ekissi personal foul (Brandon Rechsteiner draws the foul),1,342.0,foul_committed,personal
+6651744,1st Half,186,05:42,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, foulon",22-39,player_event,205,Keziah Ekissi personal foul (Brandon Rechsteiner draws the foul),1,342.0,foul_drawn,
+6651744,1st Half,197,05:34,CSUN,Kansas St.,CSUN,Emmanuel Stephen,"Emmanuel Stephen, foul shooting",22-39,player_event,216,Emmanuel Stephen shooting foul (Jaylen Alexander draws the foul),1,334.0,foul_committed,shooting
+6651744,1st Half,198,05:34,CSUN,Kansas St.,Kansas St.,Jaylen Alexander,"Jaylen Alexander, foulon",22-39,player_event,216,Emmanuel Stephen shooting foul (Jaylen Alexander draws the foul),1,334.0,foul_drawn,
+6651744,1st Half,222,03:26,CSUN,Kansas St.,CSUN,Naceiar Kirksey,"Naceiar Kirksey, foul shooting",24-47,player_event,243,Naceiar Kirksey shooting foul (Montana Wheeler draws the foul),1,206.0,foul_committed,shooting
+6651744,1st Half,223,03:26,CSUN,Kansas St.,Kansas St.,Montana Wheeler,"Montana Wheeler, foulon",24-47,player_event,243,Naceiar Kirksey shooting foul (Montana Wheeler draws the foul),1,206.0,foul_drawn,
+6651744,1st Half,243,02:39,CSUN,Kansas St.,CSUN,Caleb Smith,"Caleb Smith, foul personal",24-52,player_event,265,Caleb Smith personal foul (Matt Gilhool draws the foul),1,159.0,foul_committed,personal
+6651744,1st Half,244,02:39,CSUN,Kansas St.,Kansas St.,Matt Gilhool,"Matt Gilhool, foulon",24-52,player_event,265,Caleb Smith personal foul (Matt Gilhool draws the foul),1,159.0,foul_drawn,
+6651744,1st Half,249,02:21,CSUN,Kansas St.,Kansas St.,Devin Hutcherson,"Devin Hutcherson, foul personal",24-52,player_event,270,Devin Hutcherson personal foul (Keziah Ekissi draws the foul),1,141.0,foul_committed,personal
+6651744,1st Half,250,02:21,CSUN,Kansas St.,CSUN,Keziah Ekissi,"Keziah Ekissi, foulon",24-52,player_event,270,Devin Hutcherson personal foul (Keziah Ekissi draws the foul),1,141.0,foul_drawn,
+6651744,1st Half,271,01:04,CSUN,Kansas St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, foul personal",26-52,player_event,295,Brooklyn Hicks personal foul (Brandon Rechsteiner draws the foul),1,64.0,foul_committed,personal
+6651744,1st Half,272,01:04,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, foulon",26-52,player_event,295,Brooklyn Hicks personal foul (Brandon Rechsteiner draws the foul),1,64.0,foul_drawn,
+6651744,2nd Half,7,19:31,CSUN,Kansas St.,Kansas St.,Dezdrick Lindsay,"Dezdrick Lindsay, foul shooting",29-57,player_event,8,Dezdrick Lindsay shooting foul (Mikah Ballew draws the foul),2,1171.0,foul_committed,shooting
+6651744,2nd Half,8,19:31,CSUN,Kansas St.,CSUN,Mikah Ballew,"Mikah Ballew, foulon",29-57,player_event,8,Dezdrick Lindsay shooting foul (Mikah Ballew draws the foul),2,1171.0,foul_drawn,
+6651744,2nd Half,13,18:54,CSUN,Kansas St.,Kansas St.,Pape N'Diaye,"Pape N'Diaye, foul shooting",30-57,player_event,13,Pape N'Diaye shooting foul (BJ Omot draws the foul),2,1134.0,foul_committed,shooting
+6651744,2nd Half,14,18:54,CSUN,Kansas St.,CSUN,BJ Omot,"BJ Omot, foulon",30-57,player_event,13,Pape N'Diaye shooting foul (BJ Omot draws the foul),2,1134.0,foul_drawn,
+6651744,2nd Half,34,18:10,CSUN,Kansas St.,CSUN,Mikah Ballew,"Mikah Ballew, foul personal",31-57,player_event,35,Mikah Ballew personal foul (Montana Wheeler draws the foul),2,1090.0,foul_committed,personal
+6651744,2nd Half,35,18:10,CSUN,Kansas St.,Kansas St.,Montana Wheeler,"Montana Wheeler, foulon",31-57,player_event,35,Mikah Ballew personal foul (Montana Wheeler draws the foul),2,1090.0,foul_drawn,
+6651744,2nd Half,36,17:55,CSUN,Kansas St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, foul shooting",31-57,player_event,36,Brooklyn Hicks shooting foul (Matt Gilhool draws the foul),2,1075.0,foul_committed,shooting
+6651744,2nd Half,37,17:55,CSUN,Kansas St.,Kansas St.,Matt Gilhool,"Matt Gilhool, foulon",31-57,player_event,36,Brooklyn Hicks shooting foul (Matt Gilhool draws the foul),2,1075.0,foul_drawn,
+6651744,2nd Half,53,16:41,CSUN,Kansas St.,Kansas St.,Brock Vice,"Brock Vice, foul shooting",33-62,player_event,53,Brock Vice shooting foul (Brooklyn Hicks draws the foul),2,1001.0,foul_committed,shooting
+6651744,2nd Half,54,16:41,CSUN,Kansas St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, foulon",33-62,player_event,53,Brock Vice shooting foul (Brooklyn Hicks draws the foul),2,1001.0,foul_drawn,
+6651744,2nd Half,81,14:28,CSUN,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, foul shooting",38-62,player_event,82,Isaiah Abraham shooting foul (Josiah Davis draws the foul),2,868.0,foul_committed,shooting
+6651744,2nd Half,82,14:28,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, foulon",38-62,player_event,82,Isaiah Abraham shooting foul (Josiah Davis draws the foul),2,868.0,foul_drawn,
+6651744,2nd Half,83,14:06,CSUN,Kansas St.,CSUN,Keziah Ekissi,"Keziah Ekissi, foul personal",40-62,player_event,83,Keziah Ekissi personal foul (Isaiah Abraham draws the foul),2,846.0,foul_committed,personal
+6651744,2nd Half,84,14:06,CSUN,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, foulon",40-62,player_event,83,Keziah Ekissi personal foul (Isaiah Abraham draws the foul),2,846.0,foul_drawn,
+6651744,2nd Half,85,14:06,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, foul personal",40-62,player_event,84,Josiah Davis personal foul (Jaden Schutt draws the foul),2,846.0,foul_committed,personal
+6651744,2nd Half,86,14:06,CSUN,Kansas St.,Kansas St.,Jaden Schutt,"Jaden Schutt, foulon",40-62,player_event,84,Josiah Davis personal foul (Jaden Schutt draws the foul),2,846.0,foul_drawn,
+6651744,2nd Half,107,12:57,CSUN,Kansas St.,CSUN,Daniel Culberson,"Daniel Culberson, foul personal",42-62,player_event,108,Daniel Culberson personal foul (Brandon Rechsteiner draws the foul),2,777.0,foul_committed,personal
+6651744,2nd Half,108,12:57,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, foulon",42-62,player_event,108,Daniel Culberson personal foul (Brandon Rechsteiner draws the foul),2,777.0,foul_drawn,
+6651744,2nd Half,142,10:43,CSUN,Kansas St.,CSUN,Emmanuel Stephen,"Emmanuel Stephen, foul shooting",45-67,player_event,145,Emmanuel Stephen shooting foul (JT Rock draws the foul),2,643.0,foul_committed,shooting
+6651744,2nd Half,143,10:43,CSUN,Kansas St.,Kansas St.,JT Rock,"JT Rock, foulon",45-67,player_event,145,Emmanuel Stephen shooting foul (JT Rock draws the foul),2,643.0,foul_drawn,
+6651744,2nd Half,150,09:49,CSUN,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, foul shooting",47-68,player_event,153,Isaiah Abraham shooting foul (Caleb Smith draws the foul),2,589.0,foul_committed,shooting
+6651744,2nd Half,151,09:49,CSUN,Kansas St.,CSUN,Caleb Smith,"Caleb Smith, foulon",47-68,player_event,153,Isaiah Abraham shooting foul (Caleb Smith draws the foul),2,589.0,foul_drawn,
+6651744,2nd Half,158,09:44,CSUN,Kansas St.,CSUN,Daniel Culberson,"Daniel Culberson, foul personal",48-68,player_event,160,Daniel Culberson personal foul (Brandon Rechsteiner draws the foul),2,584.0,foul_committed,personal
+6651744,2nd Half,159,09:44,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, foulon",48-68,player_event,160,Daniel Culberson personal foul (Brandon Rechsteiner draws the foul),2,584.0,foul_drawn,
+6651744,2nd Half,169,08:57,CSUN,Kansas St.,Kansas St.,Matt Gilhool,"Matt Gilhool, foul shooting",52-70,player_event,171,Matt Gilhool shooting foul (Jael Martin draws the foul),2,537.0,foul_committed,shooting
+6651744,2nd Half,170,08:57,CSUN,Kansas St.,CSUN,Jael Martin,"Jael Martin, foulon",52-70,player_event,171,Matt Gilhool shooting foul (Jael Martin draws the foul),2,537.0,foul_drawn,
+6651744,2nd Half,187,07:41,CSUN,Kansas St.,CSUN,Caleb Smith,"Caleb Smith, foul shooting",56-74,player_event,189,Caleb Smith shooting foul (Isaiah Abraham draws the foul),2,461.0,foul_committed,shooting
+6651744,2nd Half,188,07:41,CSUN,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, foulon",56-74,player_event,189,Caleb Smith shooting foul (Isaiah Abraham draws the foul),2,461.0,foul_drawn,
+6651744,2nd Half,208,06:15,CSUN,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, foul shooting",61-78,player_event,211,Isaiah Abraham shooting foul (Josiah Davis draws the foul),2,375.0,foul_committed,shooting
+6651744,2nd Half,209,06:15,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, foulon",61-78,player_event,211,Isaiah Abraham shooting foul (Josiah Davis draws the foul),2,375.0,foul_drawn,
+6651744,2nd Half,220,05:40,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, foul shooting",66-81,player_event,222,Brandon Rechsteiner shooting foul (Mikah Ballew draws the foul),2,340.0,foul_committed,shooting
+6651744,2nd Half,221,05:40,CSUN,Kansas St.,CSUN,Mikah Ballew,"Mikah Ballew, foulon",66-81,player_event,222,Brandon Rechsteiner shooting foul (Mikah Ballew draws the foul),2,340.0,foul_drawn,
+6651744,2nd Half,229,04:49,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, foul shooting",68-86,player_event,230,Josiah Davis shooting foul (Brock Vice draws the foul),2,289.0,foul_committed,shooting
+6651744,2nd Half,230,04:49,CSUN,Kansas St.,Kansas St.,Brock Vice,"Brock Vice, foulon",68-86,player_event,230,Josiah Davis shooting foul (Brock Vice draws the foul),2,289.0,foul_drawn,
+6651744,2nd Half,241,03:53,CSUN,Kansas St.,CSUN,Jael Martin,"Jael Martin, foul personal",70-86,player_event,243,Jael Martin personal foul (Isaiah Abraham draws the foul),2,233.0,foul_committed,personal
+6651744,2nd Half,242,03:53,CSUN,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, foulon",70-86,player_event,243,Jael Martin personal foul (Isaiah Abraham draws the foul),2,233.0,foul_drawn,
+6651744,2nd Half,275,00:56,CSUN,Kansas St.,Kansas St.,Jaden Schutt,"Jaden Schutt, foul shooting",75-94,player_event,280,Jaden Schutt shooting foul (Mikah Ballew draws the foul),2,56.0,foul_committed,shooting
+6651744,2nd Half,276,00:56,CSUN,Kansas St.,CSUN,Mikah Ballew,"Mikah Ballew, foulon",75-94,player_event,280,Jaden Schutt shooting foul (Mikah Ballew draws the foul),2,56.0,foul_drawn,
+6651744,2nd Half,279,00:26,CSUN,Kansas St.,Kansas St.,Matt Gilhool,"Matt Gilhool, foul personal",77-94,player_event,284,Matt Gilhool personal foul (Keziah Ekissi draws the foul),2,26.0,foul_committed,personal
+6651744,2nd Half,280,00:26,CSUN,Kansas St.,CSUN,Keziah Ekissi,"Keziah Ekissi, foulon",77-94,player_event,284,Matt Gilhool personal foul (Keziah Ekissi draws the foul),2,26.0,foul_drawn,
+6651744,2nd Half,284,00:26,CSUN,Kansas St.,CSUN,Jael Martin,"Jael Martin, foul personal",78-94,player_event,288,Jael Martin personal foul (Matt Gilhool draws the foul),2,26.0,foul_committed,personal
+6651744,2nd Half,285,00:26,CSUN,Kansas St.,Kansas St.,Matt Gilhool,"Matt Gilhool, foulon",78-94,player_event,288,Jael Martin personal foul (Matt Gilhool draws the foul),2,26.0,foul_drawn,

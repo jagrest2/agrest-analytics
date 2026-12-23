@@ -1,0 +1,66 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6627314,1st Half,19,17:11:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, freethrow 2of2 2ndchance;  made",7-8,player_event,1,1031.0,free_throw,2,2,made,False,True,False
+6627314,1st Half,21,17:11:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, freethrow 1of2 2ndchance;  missed",7-7,player_event,1,1031.0,free_throw,1,2,missed,False,True,False
+6627314,1st Half,30,16:29:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, freethrow 2of2   made",11-8,player_event,1,989.0,free_throw,2,2,made,False,False,False
+6627314,1st Half,36,16:29:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, freethrow 1of2   made",10-8,player_event,1,989.0,free_throw,1,2,made,False,False,False
+6627314,1st Half,48,15:51:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, freethrow 2of2 fromturnover;  made",11-10,player_event,1,951.0,free_throw,2,2,made,False,False,True
+6627314,1st Half,52,15:51:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, freethrow 1of2 fromturnover;  made",11-9,player_event,1,951.0,free_throw,1,2,made,False,False,True
+6627314,1st Half,54,15:26:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, freethrow 1of2   made",12-10,player_event,1,926.0,free_throw,1,2,made,False,False,False
+6627314,1st Half,60,15:26:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, freethrow 2of2   missed",12-10,player_event,1,926.0,free_throw,2,2,missed,False,False,False
+6627314,1st Half,105,12:16:00,Miami (FL),Florida,Miami (FL),Brent Bland,"Brent Bland, freethrow 1of1 fastbreak;  missed",17-15,player_event,1,736.0,free_throw,1,1,missed,True,False,False
+6627314,1st Half,123,11:10:00,Miami (FL),Florida,Florida,Denzel Aberdeen,"Denzel Aberdeen, freethrow 1of1 fastbreak;fromturnover;  made",17-21,player_event,1,670.0,free_throw,1,1,made,True,False,True
+6627314,1st Half,147,09:28:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, freethrow 1of2   made",20-26,player_event,1,568.0,free_throw,1,2,made,False,False,False
+6627314,1st Half,151,09:28:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, freethrow 2of2   made",21-26,player_event,1,568.0,free_throw,2,2,made,False,False,False
+6627314,1st Half,196,06:03:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, freethrow 2of2 2ndchance;fromturnover;  made",25-35,player_event,1,363.0,free_throw,2,2,made,False,True,True
+6627314,1st Half,198,06:03:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, freethrow 1of2 2ndchance;fromturnover;  made",25-34,player_event,1,363.0,free_throw,1,2,made,False,True,True
+6627314,1st Half,206,05:43:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, freethrow 1of1   missed",25-35,player_event,1,343.0,free_throw,1,1,missed,False,False,False
+6627314,1st Half,217,04:45:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, freethrow 1of1   missed",25-38,player_event,1,285.0,free_throw,1,1,missed,False,False,False
+6627314,1st Half,243,03:01:00,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, freethrow 1of2   made",31-41,player_event,1,181.0,free_throw,1,2,made,False,False,False
+6627314,1st Half,244,03:01:00,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, freethrow 2of2   made",32-41,player_event,1,181.0,free_throw,2,2,made,False,False,False
+6627314,1st Half,250,02:27:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, freethrow 1of2 2ndchance;  missed",32-41,player_event,1,147.0,free_throw,1,2,missed,False,True,False
+6627314,1st Half,251,02:27:00,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, freethrow 2of2 2ndchance;  made",32-42,player_event,1,147.0,free_throw,2,2,made,False,True,False
+6627314,1st Half,261,01:27:00,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, freethrow 2of2   made",34-44,player_event,1,87.0,free_throw,2,2,made,False,False,False
+6627314,1st Half,265,01:27:00,Miami (FL),Florida,Miami (FL),Robert Miller III,"Robert Miller III, freethrow 1of2   made",33-44,player_event,1,87.0,free_throw,1,2,made,False,False,False
+6627314,1st Half,270,01:01:00,Miami (FL),Florida,Florida,Isaiah Brown,"Isaiah Brown, freethrow 1of2   made",34-45,player_event,1,61.0,free_throw,1,2,made,False,False,False
+6627314,1st Half,272,01:01:00,Miami (FL),Florida,Florida,Isaiah Brown,"Isaiah Brown, freethrow 2of2   made",34-46,player_event,1,61.0,free_throw,2,2,made,False,False,False
+6627314,1st Half,279,00:40:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, freethrow 2of2   missed",36-46,player_event,1,40.0,free_throw,2,2,missed,False,False,False
+6627314,1st Half,284,00:40:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, freethrow 1of2   missed",36-46,player_event,1,40.0,free_throw,1,2,missed,False,False,False
+6627314,2nd Half,14,18:52:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, freethrow 1of2   made",39-46,player_event,2,1132.0,free_throw,1,2,made,False,False,False
+6627314,2nd Half,16,18:52:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, freethrow 2of2   missed",39-46,player_event,2,1132.0,free_throw,2,2,missed,False,False,False
+6627314,2nd Half,23,18:08:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 1of2   missed",41-46,player_event,2,1088.0,free_throw,1,2,missed,False,False,False
+6627314,2nd Half,26,18:08:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 2of2   missed",41-46,player_event,2,1088.0,free_throw,2,2,missed,False,False,False
+6627314,2nd Half,56,15:52:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, freethrow 1of2 2ndchance;  made",47-53,player_event,2,952.0,free_throw,1,2,made,False,True,False
+6627314,2nd Half,59,15:52:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, freethrow 2of2 2ndchance;  made",48-53,player_event,2,952.0,free_throw,2,2,made,False,True,False
+6627314,2nd Half,65,15:07:00,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, freethrow 1of2 fastbreak;  made",49-53,player_event,2,907.0,free_throw,1,2,made,True,False,False
+6627314,2nd Half,68,15:07:00,Miami (FL),Florida,Miami (FL),Dante Allen,"Dante Allen, freethrow 2of2 fastbreak;  missed",49-53,player_event,2,907.0,free_throw,2,2,missed,True,False,False
+6627314,2nd Half,98,12:46:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, freethrow 1of2 2ndchance;fromturnover;  missed",51-59,player_event,2,766.0,free_throw,1,2,missed,False,True,True
+6627314,2nd Half,102,12:46:00,Miami (FL),Florida,Florida,Thomas Haugh,"Thomas Haugh, freethrow 2of2 2ndchance;fromturnover;  made",51-60,player_event,2,766.0,free_throw,2,2,made,False,True,True
+6627314,2nd Half,115,11:37:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 1of2   made",53-61,player_event,2,697.0,free_throw,1,2,made,False,False,False
+6627314,2nd Half,116,11:37:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 2of2   missed",53-61,player_event,2,697.0,free_throw,2,2,missed,False,False,False
+6627314,2nd Half,129,11:15:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, freethrow 1of2   made",54-61,player_event,2,675.0,free_throw,1,2,made,False,False,False
+6627314,2nd Half,131,11:15:00,Miami (FL),Florida,Miami (FL),Somto Cyril,"Somto Cyril, freethrow 2of2   made",55-61,player_event,2,675.0,free_throw,2,2,made,False,False,False
+6627314,2nd Half,172,08:54:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, freethrow 1of2 fastbreak;  made",56-66,player_event,2,534.0,free_throw,1,2,made,True,False,False
+6627314,2nd Half,174,08:54:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, freethrow 2of2 fastbreak;  missed",56-66,player_event,2,534.0,free_throw,2,2,missed,True,False,False
+6627314,2nd Half,177,08:41:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, freethrow 1of1   missed",56-66,player_event,2,521.0,free_throw,1,1,missed,False,False,False
+6627314,2nd Half,192,08:15:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, freethrow 2of2   made",58-66,player_event,2,495.0,free_throw,2,2,made,False,False,False
+6627314,2nd Half,193,08:15:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, freethrow 1of2   made",57-66,player_event,2,495.0,free_throw,1,2,made,False,False,False
+6627314,2nd Half,200,07:38:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 1of2   made",58-67,player_event,2,458.0,free_throw,1,2,made,False,False,False
+6627314,2nd Half,202,07:38:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 2of2   made",58-68,player_event,2,458.0,free_throw,2,2,made,False,False,False
+6627314,2nd Half,209,07:08:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, freethrow 1of1   missed",60-68,player_event,2,428.0,free_throw,1,1,missed,False,False,False
+6627314,2nd Half,223,05:53:00,Miami (FL),Florida,Florida,Urban Klavzar,"Urban Klavzar, freethrow 1of2   missed",60-68,player_event,2,353.0,free_throw,1,2,missed,False,False,False
+6627314,2nd Half,225,05:53:00,Miami (FL),Florida,Florida,Urban Klavzar,"Urban Klavzar, freethrow 2of2   made",60-69,player_event,2,353.0,free_throw,2,2,made,False,False,False
+6627314,2nd Half,240,05:05:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, freethrow 2of2 2ndchance;fromturnover;  made",61-69,player_event,2,305.0,free_throw,2,2,made,False,True,True
+6627314,2nd Half,242,05:05:00,Miami (FL),Florida,Miami (FL),Shelton Henderson,"Shelton Henderson, freethrow 1of2 2ndchance;fromturnover;  missed",60-69,player_event,2,305.0,free_throw,1,2,missed,False,True,True
+6627314,2nd Half,251,04:35:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, freethrow 2of2 2ndchance;fromturnover;  missed",62-69,player_event,2,275.0,free_throw,2,2,missed,False,True,True
+6627314,2nd Half,252,04:35:00,Miami (FL),Florida,Miami (FL),Caleb Gaskins,"Caleb Gaskins, freethrow 1of2 2ndchance;fromturnover;  made",62-69,player_event,2,275.0,free_throw,1,2,made,False,True,True
+6627314,2nd Half,281,03:01:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, freethrow 1of2 fastbreak;  made",63-71,player_event,2,181.0,free_throw,1,2,made,True,False,False
+6627314,2nd Half,282,03:01:00,Miami (FL),Florida,Miami (FL),Malik Reneau,"Malik Reneau, freethrow 2of2 fastbreak;  missed",63-71,player_event,2,181.0,free_throw,2,2,missed,True,False,False
+6627314,2nd Half,289,01:50:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, freethrow 1of2   made",63-72,player_event,2,110.0,free_throw,1,2,made,False,False,False
+6627314,2nd Half,290,01:50:00,Miami (FL),Florida,Florida,Rueben Chinyelu,"Rueben Chinyelu, freethrow 2of2   missed",63-72,player_event,2,110.0,free_throw,2,2,missed,False,False,False
+6627314,2nd Half,305,01:21:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 1of2   made",63-73,player_event,2,81.0,free_throw,1,2,made,False,False,False
+6627314,2nd Half,308,01:21:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 2of2   made",63-74,player_event,2,81.0,free_throw,2,2,made,False,False,False
+6627314,2nd Half,313,01:20:00,Miami (FL),Florida,Miami (FL),Acaden Lewis,"Acaden Lewis, freethrow 1of1   missed",65-74,player_event,2,80.0,free_throw,1,1,missed,False,False,False
+6627314,2nd Half,325,01:03:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 2of2   made",65-75,player_event,2,63.0,free_throw,2,2,made,False,False,False
+6627314,2nd Half,328,01:03:00,Miami (FL),Florida,Florida,Boogie Fland,"Boogie Fland, freethrow 1of2   missed",65-74,player_event,2,63.0,free_throw,1,2,missed,False,False,False
+6627314,2nd Half,336,00:55:20,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, freethrow 2of2   made",67-77,player_event,2,55.2,free_throw,2,2,made,False,False,False
+6627314,2nd Half,337,00:55:20,Miami (FL),Florida,Florida,Alex Condon,"Alex Condon, freethrow 1of2   made",67-76,player_event,2,55.2,free_throw,1,2,made,False,False,False

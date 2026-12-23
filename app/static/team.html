@@ -1,324 +1,569 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Team Profile | Agrest Analytics</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        // Custom color logic for Net Ratings
-        function getColorClass(val) {
-            if (val > 5) return 'text-emerald-400 font-bold';
-            if (val > 0) return 'text-emerald-300';
-            if (val < -5) return 'text-red-400 font-bold';
-            if (val < 0) return 'text-red-300';
-            return 'text-gray-400';
-        }
-        
-        function formatNet(val) {
-            return val > 0 ? `+${val.toFixed(2)}` : val.toFixed(2);
-        }
-    </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Profile | Agrest Analytics</title>
+
+  <style>
+    :root {
+      --orange: #f28c28;
+      --navy: #17243a;
+      --background: #f5f6f8;
+      --border: #e2e5e9;
+      --muted: #687386;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: #242a33;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                   Roboto, sans-serif;
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 22px 5%;
+      border-bottom: 4px solid var(--orange);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    header p {
+      margin: 6px 0 0;
+      color: #cbd3df;
+    }
+
+    main {
+      max-width: 1250px;
+      margin: 28px auto;
+      padding: 0 20px;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #1769aa;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .panel {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+      margin-bottom: 22px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.03);
+    }
+
+    .panel h2 {
+      margin: 0 0 18px;
+      font-size: 20px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .stat-card {
+      background: #f8f9fb;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 15px;
+    }
+
+    .stat-label {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 8px;
+    }
+
+    .stat-value {
+      font-size: 23px;
+      font-weight: 700;
+    }
+
+    .status {
+      color: var(--muted);
+      padding: 8px 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      white-space: nowrap;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: #f7f8fa;
+      font-size: 12px;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 23px;
+      }
+
+      main {
+        padding: 0 12px;
+      }
+
+      .panel {
+        padding: 15px;
+      }
+    }
+
+    /* Tournament section dividers */
+    .tournament-divider td {
+        background-color: #173f70;
+        color: white;
+        font-weight: 700;
+        text-align: center;
+        padding: 9px 12px;
+        letter-spacing: 0.5px;
+        border-top: 2px solid #0d2b4d;
+        border-bottom: 2px solid #0d2b4d;
+    }
+  </style>
 </head>
-<body class="bg-gray-900 text-gray-100 font-sans antialiased pb-20">
 
-    <nav class="bg-gray-800 border-b border-gray-700 px-6 py-4">
-        <div class="max-w-7xl mx-auto flex justify-between items-center">
-            <a href="index.html" class="text-xl font-bold tracking-wider text-indigo-400">AGREST ANALYTICS</a>
-            <a href="index.html" class="text-sm bg-gray-700 hover:bg-gray-600 px-4 py-2 rounded transition text-gray-300">← Main Dashboard</a>
-        </div>
-    </nav>
+<body>
+  <header>
+    <h1 id="teamName">Loading team...</h1>
+    <p id="seasonLabel">Agrest Analytics · Team Profile</p>
+  </header>
 
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10" id="app-container" style="display: none;">
-        
-        <!-- Header -->
-        <div class="mb-10 border-b border-gray-700 pb-6">
-            <h1 id="team-title" class="text-5xl font-extrabold tracking-tight text-white mb-2">Team Name</h1>
-            <p class="text-gray-400 text-lg">Advanced Lineup & Efficiency Profile</p>
-        </div>
+  <main>
+    <a class="back-link" href="/home.html">
+      &larr; Back to Team Ratings
+    </a>
 
-        <!-- Section 3: The Custom Lineup Lab -->
-        <div class="mb-12 bg-gray-800 rounded-xl border border-indigo-500/30 p-6 shadow-lg shadow-indigo-500/10">
-            <h2 class="text-2xl font-bold text-white mb-1">Custom Lineup Lab</h2>
-            <p class="text-gray-400 text-sm mb-6">Select up to 5 players to instantly calculate their shared efficiency metrics.</p>
-            
-            <div id="player-selector" class="flex flex-wrap gap-2 mb-6">
-                <!-- Player buttons injected here -->
-            </div>
+    <section class="panel">
+      <h2>Team Overview</h2>
+      <div id="teamStatus" class="status">
+        Loading team statistics...
+      </div>
+      <div id="teamStats" class="stats-grid"></div>
+    </section>
 
-            <div id="custom-results" class="bg-gray-900 rounded-lg p-6 border border-gray-700 hidden">
-                <div class="grid grid-cols-2 md:grid-cols-5 gap-6 text-center">
-                    <div>
-                        <p class="text-xs text-gray-500 uppercase">Minutes</p>
-                        <p id="c-min" class="text-xl font-bold text-white">0</p>
-                    </div>
-                    <div>
-                        <p class="text-xs text-gray-500 uppercase">Possessions</p>
-                        <p id="c-poss" class="text-xl font-bold text-white">0</p>
-                    </div>
-                    <div>
-                        <p class="text-xs text-gray-500 uppercase">Offensive Rtg</p>
-                        <p id="c-off" class="text-xl font-bold text-orange-400">0</p>
-                    </div>
-                    <div>
-                        <p class="text-xs text-gray-500 uppercase">Defensive Rtg</p>
-                        <p id="c-def" class="text-xl font-bold text-blue-400">0</p>
-                    </div>
-                    <div>
-                        <p class="text-xs text-gray-500 uppercase">Net Rating</p>
-                        <p id="c-net" class="text-2xl font-black">0</p>
-                    </div>
-                </div>
-            </div>
-            <p id="custom-error" class="text-red-400 text-sm hidden mt-4">This combination has not played together.</p>
+    <section class="panel">
+        <h2>
+            Schedule & Results
+            <span id="scheduleSeasonLabel"></span>
+        </h2>
+
+        <div id="scheduleStatus" class="status">
+            Loading schedule...
         </div>
 
-        <!-- Section 1: Roster Matrix -->
-        <div class="mb-12">
-            <h2 class="text-2xl font-bold text-white mb-4">Individual Player Efficiencies (1-Man)</h2>
-            <div class="bg-gray-800 rounded-lg border border-gray-700 overflow-x-auto">
-                <table class="min-w-full divide-y divide-gray-700 text-left text-sm">
-                    <thead class="bg-gray-700/50 text-gray-300 font-semibold uppercase tracking-wider text-xs">
-                        <tr>
-                            <th class="px-6 py-3">Player</th>
-                            <th class="px-4 py-3 text-right">Pos / #</th>
-                            <th class="px-4 py-3 text-right">Mins</th>
-                            <th class="px-4 py-3 text-right">Poss</th>
-                            <th class="px-4 py-3 text-right">Off Rtg</th>
-                            <th class="px-4 py-3 text-right">Def Rtg</th>
-                            <th class="px-4 py-3 text-right">Net Rtg</th>
-                        </tr>
-                    </thead>
-                    <tbody id="roster-body" class="divide-y divide-gray-700 text-gray-300"></tbody>
-                </table>
-            </div>
+        <div class="table-wrap">
+            <table id="scheduleTable">
+                <thead></thead>
+                <tbody></tbody>
+            </table>
         </div>
+    </section>
 
-        <!-- Section 2: Best Lineups -->
-        <div class="mb-12">
-            <h2 class="text-2xl font-bold text-white mb-4">Top Lineup Combinations (Min 20 Poss)</h2>
-            
-            <!-- Tabs -->
-            <div class="flex space-x-2 border-b border-gray-700 mb-6 pb-2" id="combo-tabs">
-                <button onclick="showLineups(5)" class="px-4 py-2 bg-indigo-600 text-white rounded-md font-bold transition">5-Man</button>
-                <button onclick="showLineups(4)" class="px-4 py-2 bg-gray-800 hover:bg-gray-700 text-gray-300 rounded-md transition">4-Man</button>
-                <button onclick="showLineups(3)" class="px-4 py-2 bg-gray-800 hover:bg-gray-700 text-gray-300 rounded-md transition">3-Man</button>
-                <button onclick="showLineups(2)" class="px-4 py-2 bg-gray-800 hover:bg-gray-700 text-gray-300 rounded-md transition">2-Man</button>
-            </div>
+    <section class="panel">
+      <h2>Player Statistics</h2>
+      <div class="table-wrap">
+        <table id="playerTable">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
 
-            <div class="bg-gray-800 rounded-lg border border-gray-700 overflow-x-auto">
-                <table class="min-w-full divide-y divide-gray-700 text-left text-sm">
-                    <thead class="bg-gray-700/50 text-gray-300 font-semibold uppercase tracking-wider text-xs">
-                        <tr>
-                            <th class="px-6 py-3">Combination</th>
-                            <th class="px-4 py-3 text-right">Mins</th>
-                            <th class="px-4 py-3 text-right">Poss</th>
-                            <th class="px-4 py-3 text-right">Off Rtg</th>
-                            <th class="px-4 py-3 text-right">Def Rtg</th>
-                            <th class="px-4 py-3 text-right">Net Rtg</th>
-                        </tr>
-                    </thead>
-                    <tbody id="lineups-body" class="divide-y divide-gray-700 text-gray-300"></tbody>
-                </table>
-            </div>
-        </div>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const teamName = decodeURIComponent(
+      window.location.pathname.split("/").pop()
+    );
+    const season = params.get("season") || "2027";
+    const scheduleSeason = params.get("scheduleSeason") || "2027";
 
-    </main>
+    document.getElementById("teamName").textContent =
+      teamName.replace(/\+/g, " ");
 
-    <!-- State & Logic -->
-    <script>
-        let currentTeamId = null;
-        let bestLineupsData = null;
-        let selectedPlayers = new Set();
+    document.getElementById("seasonLabel").textContent =
+      `Season ${season} · Agrest Analytics`;
 
-        document.addEventListener("DOMContentLoaded", async () => {
-            const urlParams = new URLSearchParams(window.location.search);
-            const teamName = urlParams.get('name');
+    
+    async function loadTeamProfile() {
+    const status = document.getElementById("teamStatus");
+    const stats = document.getElementById("teamStats");
 
-            if (!teamName) {
-                document.body.innerHTML = "<h1 class='text-white text-center mt-20 text-2xl'>No team specified in URL.</h1>";
-                return;
+    status.textContent = `Loading ${season} team statistics...`;
+    stats.innerHTML = "";
+
+    try {
+        const response = await fetch(
+        `/api/team-profile?name=${encodeURIComponent(teamName)}&season=${encodeURIComponent(season)}`
+        );
+
+        const data = await response.json();
+
+        if (response.status === 404) {
+        status.textContent =
+            `2027–${String(Number(season)).slice(-2)} ratings for ${teamName} ` +
+            "are not available yet. Team ratings will appear once data is added.";
+        return;
+        }
+
+        if (!response.ok) {
+        throw new Error(data.detail || `HTTP ${response.status}`);
+        }
+
+        const excluded = new Set([
+        "Team", "Conference", "Season", "TeamName", "team", "season"
+        ]);
+
+        for (const [key, value] of Object.entries(data)) {
+        if (
+            excluded.has(key) ||
+            value === null ||
+            value === undefined ||
+            value === ""
+        ) {
+            continue;
+        }
+
+        const card = document.createElement("div");
+        card.className = "stat-card";
+
+        const label = document.createElement("span");
+        label.className = "stat-label";
+        label.textContent = key.replace(/_/g, " ");
+
+        const statValue = document.createElement("span");
+        statValue.className = "stat-value";
+        statValue.textContent =
+            typeof value === "number" ? value.toFixed(2) : value;
+
+        card.append(label, statValue);
+        stats.appendChild(card);
+        }
+
+        status.textContent = "Team statistics loaded.";
+    } catch (error) {
+        console.error("Team statistics error:", error);
+        status.textContent =
+        `Unable to load team statistics: ${error.message}`;
+    }
+    }
+
+
+
+    async function loadPlayerStats() {
+    const status = document.getElementById("playerStatus");
+    const tableHead = document.querySelector("#playerTable thead");
+    const tableBody = document.querySelector("#playerTable tbody");
+
+    //status.textContent = `Loading ${season} player statistics...`;
+    tableHead.innerHTML = "";
+    tableBody.innerHTML = "";
+
+    try {
+        const url =
+        `/api/player-stats?season=${encodeURIComponent(season)}` +
+        `&team=${encodeURIComponent(teamName)}`;
+
+        const response = await fetch(url);
+
+        if (!response.ok) {
+        const errorData = await response.json().catch(() => ({}));
+        throw new Error(
+            errorData.detail || `Server returned HTTP ${response.status}`
+        );
+        }
+
+        const data = await response.json();
+        const players = data.players || [];
+
+        if (players.length === 0) {
+        status.textContent =
+            `No player statistics found for ${teamName} in ${season}. ` +
+            "Check that the season data has been scraped and the team name matches.";
+        return;
+        }
+
+        const columns = [
+        ["Player", player => player.name ?? "—"],
+        ["Pos", player => player.position ?? "—"],
+        ["GP", player => number(player.games, 0)],
+        ["GS", player => number(player.starts, 0)],
+        ["MPG", player => average(player.minutes, player.games)],
+        ["PPG", player => average(player.points, player.games)],
+        ["RPG", player => average(player.rebounds?.total, player.games)],
+        ["APG", player => average(player.assists, player.games)],
+        ["SPG", player => average(player.steals, player.games)],
+        ["BPG", player => average(player.blocks, player.games)],
+        ["FG%", player => percentage(player.fieldGoals?.pct)],
+        ["3P%", player => percentage(player.threePointFieldGoals?.pct)],
+        ["FT%", player => percentage(player.freeThrows?.pct)],
+        ["Usage", player => percentage(player.usage)],
+        ["ORtg", player => number(player.offensiveRating)],
+        ["DRtg", player => number(player.defensiveRating)],
+        ["Net Rtg", player => number(player.netRating)]
+        ];
+
+        const headerRow = document.createElement("tr");
+
+        for (const [title] of columns) {
+        const th = document.createElement("th");
+        th.textContent = title;
+        headerRow.appendChild(th);
+        }
+
+        tableHead.appendChild(headerRow);
+
+        // Put the players with the most total minutes first.
+        players.sort(
+        (a, b) => (Number(b.minutes) || 0) - (Number(a.minutes) || 0)
+        );
+
+        for (const player of players) {
+        const row = document.createElement("tr");
+
+        for (const [, getValue] of columns) {
+            const cell = document.createElement("td");
+            cell.textContent = getValue(player);
+            row.appendChild(cell);
+        }
+
+        tableBody.appendChild(row);
+        }
+
+        //status.textContent =
+        //`${players.length} players loaded for ${teamName}, season ${season}.`;
+    } catch (error) {
+        console.error("Player stats error:", error);
+        status.textContent = `Unable to load player statistics: ${error.message}`;
+    }
+    }
+
+    function number(value, decimals = 1) {
+    if (value === null || value === undefined || value === "") return "—";
+
+    const parsed = Number(value);
+    return Number.isFinite(parsed) ? parsed.toFixed(decimals) : "—";
+    }
+
+    function average(total, games) {
+    const totalValue = Number(total);
+    const gameValue = Number(games);
+
+    if (
+        total === null || total === undefined ||
+        games === null || games === undefined ||
+        !Number.isFinite(totalValue) ||
+        !Number.isFinite(gameValue) ||
+        gameValue <= 0
+    ) {
+        return "—";
+    }
+
+    return (totalValue / gameValue).toFixed(1);
+    }
+
+    function percentage(value) {
+    if (value === null || value === undefined || value === "") return "—";
+
+    const parsed = Number(value);
+    if (!Number.isFinite(parsed)) return "—";
+
+    // The API may express percentages as either 0–1 or 0–100.
+    return `${(parsed <= 1 ? parsed * 100 : parsed).toFixed(1)}%`;
+    }
+
+      async function loadSchedule() {
+      const status = document.getElementById("scheduleStatus");
+      const tableHead = document.querySelector("#scheduleTable thead");
+      const tableBody = document.querySelector("#scheduleTable tbody");
+      const seasonLabel = document.getElementById("scheduleSeasonLabel");
+
+      status.textContent = "Loading schedule...";
+      seasonLabel.textContent = `(${Number(scheduleSeason) - 1}-${String(scheduleSeason).slice(-2)})`;
+
+      try {
+          const response = await fetch(
+              `/api/team-schedule?team=${encodeURIComponent(teamName)}&season=${encodeURIComponent(scheduleSeason)}`
+          );
+
+          const data = await response.json();
+
+          if (!response.ok) {
+              throw new Error(data.detail || `HTTP ${response.status}`);
+          }
+
+          const games = data.games || [];
+
+          if (games.length === 0) {
+              status.textContent = `No schedule found for ${teamName}.`;
+              tableHead.innerHTML = "";
+              tableBody.innerHTML = "";
+              return;
+          }
+
+          // Create table headers
+          const headers = ["Date", "Opponent", "Result", "Score", "Record"];
+
+          tableHead.innerHTML = `
+              <tr>
+                  ${headers.map(header => `<th>${header}</th>`).join("")}
+              </tr>
+          `;
+
+          // Create table rows
+        tableBody.innerHTML = "";
+
+        let previousTournamentSection = "regular";
+
+        games.forEach(game => {
+
+            // Determine whether this game belongs to a tournament.
+            let currentTournamentSection = "regular";
+            let dividerLabel = "";
+
+            const tournamentValue = String(game.tournament || "").toLowerCase();
+
+            const isNCAATournament = (
+                tournamentValue === "true" ||
+                tournamentValue === "1" ||
+                tournamentValue === "yes"
+            );
+
+            if (isNCAATournament) {
+                currentTournamentSection = "ncaa";
+                dividerLabel = "NCAA Tournament";
+
+            } else if (
+                String(game.gametype || "").toUpperCase() === "TRNMNT" &&
+                String(game.notes || "").trim() !== ""
+            ) {
+                const tournamentName = String(game.notes).trim();
+
+                currentTournamentSection = `tournament-${tournamentName}`;
+                dividerLabel = `${tournamentName} Tournament`;
             }
 
-            document.getElementById('team-title').textContent = teamName;
-            
-            try {
-                // Fetch Master Analytics from Backend
-                const response = await fetch(`/api/team-analytics?name=${encodeURIComponent(teamName)}`);
-                if (!response.ok) throw new Error("Team not found or data missing.");
-                
-                const data = await response.json();
-                currentTeamId = data.team_id;
-                
-                // ==========================================
-                // DATA SANITIZATION: Clean Roster & Lineups
-                // ==========================================
-                
-                const seenNames = new Set();
-                const seenIds = new Set();
+            // Insert a divider when entering a new tournament section.
+            if (
+                currentTournamentSection !== "regular" &&
+                currentTournamentSection !== previousTournamentSection
+            ) {
+                const dividerRow = document.createElement("tr");
+                dividerRow.classList.add("tournament-divider");
 
-                // 1. Clean Roster Data
-                const cleanRoster = (data.roster || []).filter(p => {
-                    const name = p.names && p.names.length > 0 ? p.names[0].trim() : "";
-                    const id = p.ids && p.ids.length > 0 ? p.ids[0] : null;
-                    const nameLower = name.toLowerCase();
+                const dividerCell = document.createElement("td");
+                dividerCell.colSpan = 5;
+                dividerCell.textContent = dividerLabel;
 
-                    // Filter out unknowns or blank names
-                    if (!name || nameLower === "unknown" || nameLower.includes("unknown player")) {
-                        return false;
+                dividerRow.appendChild(dividerCell);
+                tableBody.appendChild(dividerRow);
+            }
+
+            previousTournamentSection = currentTournamentSection;
+
+            // Create the regular game row.
+            const row = document.createElement("tr");
+          console.log("SCHEDULE DATE CHECK:", {
+              opponent: game.opponent,
+              rawDate: game.date
+          });
+          const date = game.date
+              ? (() => {
+                  const datePart = String(game.date).slice(0, 10);
+                  const [year, month, day] = datePart.split("-").map(Number);
+
+                  return new Date(year, month - 1, day).toLocaleDateString("en-US", {
+                      month: "short",
+                      day: "numeric",
+                      year: "numeric"
+                  });
+              })()
+              : "—";
+
+            const result = game.completed
+                ? (game.result || "—")
+                : "—";
+
+            const score = game.completed &&
+                game.team_score !== null &&
+                game.opponent_score !== null
+                ? `${game.team_score}–${game.opponent_score}`
+                : "—";
+
+            const values = [
+                date,
+                game.opponent || "—",
+                result,
+                score,
+                game.team_record || "—"
+            ];
+
+            values.forEach((value, index) => {
+                const cell = document.createElement("td");
+                cell.textContent = value;
+
+                if (index === 2) {
+                    if (result === "W") {
+                        cell.classList.add("win");
+                    } else if (result === "L") {
+                        cell.classList.add("loss");
                     }
-
-                    // Filter out duplicates by either Name or ID
-                    if (seenNames.has(nameLower) || (id && seenIds.has(id))) {
-                        return false;
-                    }
-
-                    seenNames.add(nameLower);
-                    if (id) seenIds.add(id);
-
-                    return true;
-                });
-
-                // 2. Clean Lineups Data
-                bestLineupsData = data.best_lineups || {};
-                for (const size in bestLineupsData) {
-                    bestLineupsData[size] = bestLineupsData[size].filter(combo => {
-                        // Filter out any combination that includes an "unknown" player
-                        return !combo.names.some(name => {
-                            const n = name ? name.toLowerCase().trim() : "";
-                            return n === "unknown" || n.includes("unknown player");
-                        });
-                    });
                 }
-                
-                // ==========================================
-                
-                // Build UI using the cleaned roster data
-                buildRosterTable(cleanRoster);
-                buildCustomSelector(cleanRoster);
-                showLineups(5); // Default to showing 5-Man
-                
-                document.getElementById('app-container').style.display = 'block';
 
-            } catch (err) {
-                console.error(err);
-                document.body.innerHTML = `<h1 class='text-red-400 text-center mt-20 text-2xl'>${err.message}</h1>`;
-            }
+                row.appendChild(cell);
+            });
+
+            tableBody.appendChild(row);
         });
 
-        // --- Roster Table ---
-        function buildRosterTable(roster) {
-            const tbody = document.getElementById('roster-body');
-            roster.forEach(p => {
-                const tr = document.createElement('tr');
-                tr.className = "hover:bg-gray-700/30";
-                tr.innerHTML = `
-                    <td class="px-6 py-4 font-bold text-white">${p.names[0]}</td>
-                    <td class="px-4 py-4 text-right text-gray-400">${p.position || '-'} | #${p.jersey || '-'}</td>
-                    <td class="px-4 py-4 text-right">${p.minutes}</td>
-                    <td class="px-4 py-4 text-right">${p.possessions}</td>
-                    <td class="px-4 py-4 text-right text-orange-400">${p.off_eff.toFixed(2)}</td>
-                    <td class="px-4 py-4 text-right text-blue-400">${p.def_eff.toFixed(2)}</td>
-                    <td class="px-4 py-4 text-right text-lg ${getColorClass(p.net_eff)}">${formatNet(p.net_eff)}</td>
-                `;
-                tbody.appendChild(tr);
-            });
-        }
+          status.textContent = `${games.length} games loaded.`;
 
-        // --- Best Lineups Table ---
-        function showLineups(size) {
-            // Update Tab Styling
-            const buttons = document.getElementById('combo-tabs').children;
-            for(let btn of buttons) {
-                if(btn.textContent.includes(size)) {
-                    btn.className = "px-4 py-2 bg-indigo-600 text-white rounded-md font-bold transition";
-                } else {
-                    btn.className = "px-4 py-2 bg-gray-800 hover:bg-gray-700 text-gray-300 rounded-md transition";
-                }
-            }
+      } catch (error) {
+          console.error("Error loading schedule:", error);
+          status.textContent = `Unable to load schedule: ${error.message}`;
+      }
+  }
+    
 
-            const tbody = document.getElementById('lineups-body');
-            tbody.innerHTML = '';
-            
-            const combos = bestLineupsData[size];
-            if(!combos || combos.length === 0) {
-                tbody.innerHTML = `<tr><td colspan="6" class="px-6 py-8 text-center text-gray-500">Not enough data. (Minimum 20 possessions required)</td></tr>`;
-                return;
-            }
+    
 
-            combos.forEach(c => {
-                const tr = document.createElement('tr');
-                tr.className = "hover:bg-gray-700/30";
-                tr.innerHTML = `
-                    <td class="px-6 py-4 font-medium text-gray-200">${c.names.join(' <span class="text-gray-600 mx-1">+</span> ')}</td>
-                    <td class="px-4 py-4 text-right">${c.minutes}</td>
-                    <td class="px-4 py-4 text-right">${c.possessions}</td>
-                    <td class="px-4 py-4 text-right text-orange-400">${c.off_eff.toFixed(2)}</td>
-                    <td class="px-4 py-4 text-right text-blue-400">${c.def_eff.toFixed(2)}</td>
-                    <td class="px-4 py-4 text-right text-lg ${getColorClass(c.net_eff)}">${formatNet(c.net_eff)}</td>
-                `;
-                tbody.appendChild(tr);
-            });
-        }
-
-        // --- Custom Lineup Lab ---
-        function buildCustomSelector(roster) {
-            const container = document.getElementById('player-selector');
-            roster.forEach(p => {
-                const btn = document.createElement('button');
-                btn.textContent = p.names[0];
-                btn.className = "px-3 py-1.5 bg-gray-800 border border-gray-600 text-gray-300 rounded-full text-sm hover:border-gray-400 transition";
-                btn.onclick = () => togglePlayer(p.ids[0], btn);
-                container.appendChild(btn);
-            });
-        }
-
-        async function togglePlayer(id, btnElement) {
-            if (selectedPlayers.has(id)) {
-                selectedPlayers.delete(id);
-                btnElement.classList.replace('bg-indigo-600', 'bg-gray-800');
-                btnElement.classList.replace('border-indigo-400', 'border-gray-600');
-                btnElement.classList.replace('text-white', 'text-gray-300');
-            } else {
-                if (selectedPlayers.size >= 5) {
-                    alert("You can only select up to 5 players for a lineup.");
-                    return;
-                }
-                selectedPlayers.add(id);
-                btnElement.classList.replace('bg-gray-800', 'bg-indigo-600');
-                btnElement.classList.replace('border-gray-600', 'border-indigo-400');
-                btnElement.classList.replace('text-gray-300', 'text-white');
-            }
-
-            if (selectedPlayers.size === 0) {
-                document.getElementById('custom-results').classList.add('hidden');
-                document.getElementById('custom-error').classList.add('hidden');
-                return;
-            }
-
-            // Hit the API to get custom combination stats
-            const pids = Array.from(selectedPlayers).join(',');
-            const res = await fetch(`/api/custom-lineup?team_id=${currentTeamId}&pids=${pids}`);
-            const data = await res.json();
-
-            if (data.error) {
-                document.getElementById('custom-results').classList.add('hidden');
-                document.getElementById('custom-error').textContent = data.error;
-                document.getElementById('custom-error').classList.remove('hidden');
-            } else {
-                document.getElementById('custom-error').classList.add('hidden');
-                document.getElementById('custom-results').classList.remove('hidden');
-                
-                document.getElementById('c-min').textContent = data.minutes;
-                document.getElementById('c-poss').textContent = data.possessions;
-                document.getElementById('c-off').textContent = data.off_eff.toFixed(2);
-                document.getElementById('c-def').textContent = data.def_eff.toFixed(2);
-                
-                const netEl = document.getElementById('c-net');
-                netEl.textContent = formatNet(data.net_eff);
-                netEl.className = `text-2xl font-black ${getColorClass(data.net_eff)}`;
-            }
-        }
-    </script>
+    loadTeamProfile();
+    loadPlayerStats();
+    loadSchedule();
+  </script>
 </body>
 </html>

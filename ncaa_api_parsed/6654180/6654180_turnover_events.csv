@@ -1,0 +1,27 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654180,1st Half,4,19:22,Central Penn,Navy,Central Penn,Rashad Holland-Alli,"Rashad Holland-Alli, turnover badpass",0-3,player_event,4,Rashad Holland-Alli turnover (bad pass),1,1162.0,turnover,player,bad_pass
+6654180,1st Half,20,17:08,Central Penn,Navy,Central Penn,Rashad Holland-Alli,"Rashad Holland-Alli, turnover lostball",4-10,player_event,21,Rashad Holland-Alli turnover (lost ball),1,1028.0,turnover,player,lost_ball
+6654180,1st Half,46,14:40,Central Penn,Navy,Navy,Luke Mayberry,"Luke Mayberry, turnover lostball",6-14,player_event,48,Luke Mayberry turnover (lost ball),1,880.0,turnover,player,lost_ball
+6654180,1st Half,70,12:51,Central Penn,Navy,Navy,David Burnett,"David Burnett, turnover badpass",8-14,player_event,76,David Burnett turnover (bad pass),1,771.0,turnover,player,bad_pass
+6654180,1st Half,72,12:24,Central Penn,Navy,Central Penn,Gabriel Kearney,"Gabriel Kearney, turnover badpass",8-14,player_event,78,Gabriel Kearney turnover (bad pass),1,744.0,turnover,player,bad_pass
+6654180,1st Half,81,12:09,Central Penn,Navy,Central Penn,Gabriel Kearney,"Gabriel Kearney, turnover badpass",8-17,player_event,86,Gabriel Kearney turnover (bad pass),1,729.0,turnover,player,bad_pass
+6654180,1st Half,82,11:56,Central Penn,Navy,Navy,Luke Mayberry,"Luke Mayberry, turnover badpass",8-17,player_event,87,Luke Mayberry turnover (bad pass),1,716.0,turnover,player,bad_pass
+6654180,1st Half,98,11:02,Central Penn,Navy,Central Penn,DiGreg Stevenson,"DiGreg Stevenson, turnover badpass",10-19,player_event,102,DiGreg Stevenson turnover (bad pass),1,662.0,turnover,player,bad_pass
+6654180,1st Half,104,10:24,Central Penn,Navy,Central Penn,DiGreg Stevenson,"DiGreg Stevenson, turnover badpass",10-21,player_event,110,DiGreg Stevenson turnover (bad pass),1,624.0,turnover,player,bad_pass
+6654180,1st Half,114,09:32,Central Penn,Navy,Central Penn,Gabriel Kearney,"Gabriel Kearney, turnover traveling",10-24,player_event,119,Gabriel Kearney turnover (traveling),1,572.0,turnover,player,travel
+6654180,1st Half,170,04:57,Central Penn,Navy,Navy,Cooper Jackson,"Cooper Jackson, turnover lostball",13-40,player_event,175,Cooper Jackson turnover (lost ball),1,297.0,turnover,player,lost_ball
+6654180,1st Half,198,02:57,Central Penn,Navy,Navy,David Burnett,"David Burnett, turnover lostball",13-42,player_event,205,David Burnett turnover (lost ball),1,177.0,turnover,player,lost_ball
+6654180,1st Half,214,01:48,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, turnover lostball",14-46,player_event,219,Michael Baturin turnover (lost ball),1,108.0,turnover,player,lost_ball
+6654180,1st Half,230,00:45,Central Penn,Navy,Central Penn,Benjamin Spangler,"Benjamin Spangler, turnover offensive",14-50,player_event,233,Benjamin Spangler turnover (offensive foul),1,45.0,turnover,player,offensive
+6654180,2nd Half,18,19:50,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, turnover lostball",14-52,player_event,18,Michael Baturin turnover (lost ball),2,1190.0,turnover,player,lost_ball
+6654180,2nd Half,42,17:04,Central Penn,Navy,Central Penn,Gabriel Kearney,"Gabriel Kearney, turnover badpass",18-55,player_event,45,Gabriel Kearney turnover (bad pass),2,1024.0,turnover,player,bad_pass
+6654180,2nd Half,47,16:36,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, turnover lostball",18-57,player_event,51,Michael Baturin turnover (lost ball),2,996.0,turnover,player,lost_ball
+6654180,2nd Half,78,14:31,Central Penn,Navy,Central Penn,Rashad Holland-Alli,"Rashad Holland-Alli, turnover lostball",21-63,player_event,82,Rashad Holland-Alli turnover (lost ball),2,871.0,turnover,player,lost_ball
+6654180,2nd Half,111,11:17,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, turnover lostball",25-77,player_event,116,Michael Baturin turnover (lost ball),2,677.0,turnover,player,lost_ball
+6654180,2nd Half,121,10:41,Central Penn,Navy,Navy,Drew Timmons,"Drew Timmons, turnover lostball",28-79,player_event,125,Drew Timmons turnover (lost ball),2,641.0,turnover,player,lost_ball
+6654180,2nd Half,151,08:05,Central Penn,Navy,Navy,Charles Crane,"Charles Crane, turnover lostball",30-83,player_event,160,Charles Crane turnover (lost ball),2,485.0,turnover,player,lost_ball
+6654180,2nd Half,181,06:26,Central Penn,Navy,Navy,Drew Timmons,"Drew Timmons, turnover badpass",34-85,player_event,191,Drew Timmons turnover (bad pass),2,386.0,turnover,player,bad_pass
+6654180,2nd Half,196,05:03,Central Penn,Navy,Central Penn,Kellen Jones,"Kellen Jones, turnover badpass",36-89,player_event,204,Kellen Jones turnover (bad pass),2,303.0,turnover,player,bad_pass
+6654180,2nd Half,206,04:30,Central Penn,Navy,Central Penn,Michael Baturin,"Michael Baturin, turnover lostball",36-91,player_event,213,Michael Baturin turnover (lost ball),2,270.0,turnover,player,lost_ball
+6654180,2nd Half,233,03:24,Central Penn,Navy,Central Penn,Benjamin Spangler,"Benjamin Spangler, turnover lostball",36-91,player_event,240,Benjamin Spangler turnover (lost ball),2,204.0,turnover,player,lost_ball
+6654180,2nd Half,254,00:58,Central Penn,Navy,Navy,Tobi Raji,"Tobi Raji, turnover lostball",41-100,player_event,263,Tobi Raji turnover (lost ball),2,58.0,turnover,player,lost_ball

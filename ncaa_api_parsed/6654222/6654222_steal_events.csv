@@ -1,0 +1,9 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654222,1st Half,29,16:58,Bob Jones,Furman,Furman,Charles Johnston,"Charles Johnston, steal",3-9,player_event,31,Brandon Wilkins turnover (bad pass) (Charles Johnston steals),1,1018.0,steal
+6654222,1st Half,109,11:46,Bob Jones,Furman,Furman,Charles Johnston,"Charles Johnston, steal",10-21,player_event,108,Amari McCalope turnover (bad pass) (Charles Johnston steals),1,706.0,steal
+6654222,1st Half,144,08:10,Bob Jones,Furman,Furman,Luka Toews,"Luka Toews, steal",13-37,player_event,144,Amari McCalope turnover (lost ball) (Luka Toews steals),1,490.0,steal
+6654222,1st Half,183,05:44,Bob Jones,Furman,Furman,Collin O'Neal,"Collin O'Neal, steal",19-44,player_event,183,Lewis Robertson turnover (lost ball) (Collin O'Neal steals),1,344.0,steal
+6654222,2nd Half,70,15:10,Bob Jones,Furman,Furman,Jordan Butler,"Jordan Butler, steal",38-78,player_event,73,Braxton Murray turnover (lost ball) (Jordan Butler steals),2,910.0,steal
+6654222,2nd Half,96,13:02,Bob Jones,Furman,Furman,Cameron Elwer,"Cameron Elwer, steal",38-84,player_event,103,Lewis Robertson turnover (bad pass) (Cameron Elwer steals),2,782.0,steal
+6654222,2nd Half,144,09:16,Bob Jones,Furman,Furman,Davis Molnar,"Davis Molnar, steal",41-96,player_event,153,Braxton Murray turnover (lost ball) (Davis Molnar steals),2,556.0,steal
+6654222,2nd Half,147,09:12,Bob Jones,Furman,Bob Jones,Braxton Murray,"Braxton Murray, steal",41-96,player_event,156,Davis Molnar turnover (lost ball) (Braxton Murray steals),2,552.0,steal

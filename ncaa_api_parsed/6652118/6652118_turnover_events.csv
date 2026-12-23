@@ -1,0 +1,32 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652118,1st Half,13,18:25,Bucknell,Maryland,Bucknell,Jayden Williams,"Jayden Williams, turnover badpass",3-6,player_event,13,Jayden Williams turnover (bad pass),1,1105.0,turnover,player,bad_pass
+6652118,1st Half,40,16:34,Bucknell,Maryland,Bucknell,Ethan Marten-Coney,"Ethan Marten-Coney, turnover traveling",7-12,player_event,41,Ethan Marten-Coney turnover (traveling),1,994.0,turnover,player,travel
+6652118,1st Half,47,15:49,Bucknell,Maryland,Bucknell,Luca Soroa Schaller,"Luca Soroa Schaller, turnover badpass",7-12,player_event,51,Luca Soroa Schaller turnover (bad pass),1,949.0,turnover,player,bad_pass
+6652118,1st Half,49,15:31,Bucknell,Maryland,Maryland,Pharrel Payne,"Pharrel Payne, turnover lostball",7-12,player_event,53,Pharrel Payne turnover (lost ball),1,931.0,turnover,player,lost_ball
+6652118,1st Half,63,14:21,Bucknell,Maryland,Bucknell,Aleksander Pachucki,"Aleksander Pachucki, turnover lostball",10-12,player_event,70,Aleksander Pachucki turnover (lost ball),1,861.0,turnover,player,lost_ball
+6652118,1st Half,76,13:32,Bucknell,Maryland,Maryland,Kaden House,"Kaden House, turnover lostball",10-14,player_event,81,Kaden House turnover (lost ball),1,812.0,turnover,player,lost_ball
+6652118,1st Half,104,11:33,Bucknell,Maryland,Maryland,Bishop Boswell,"Bishop Boswell, turnover badpass",12-14,player_event,113,Bishop Boswell turnover (bad pass),1,693.0,turnover,player,bad_pass
+6652118,1st Half,110,11:14,Bucknell,Maryland,Bucknell,Kyle Marshall,"Kyle Marshall, turnover lostball",12-14,player_event,118,Kyle Marshall turnover (lost ball),1,674.0,turnover,player,lost_ball
+6652118,1st Half,124,10:23,Bucknell,Maryland,Maryland,Baba Oladotun,"Baba Oladotun, turnover lostball",15-16,player_event,130,Baba Oladotun turnover (lost ball),1,623.0,turnover,player,lost_ball
+6652118,1st Half,174,06:43,Bucknell,Maryland,Bucknell,Luke Soden,"Luke Soden, turnover lostball",25-26,player_event,177,Luke Soden turnover (lost ball),1,403.0,turnover,player,lost_ball
+6652118,1st Half,175,06:34,Bucknell,Maryland,Maryland,D.J. Wagner,"D.J. Wagner, turnover badpass",25-26,player_event,178,D.J. Wagner turnover (bad pass),1,394.0,turnover,player,bad_pass
+6652118,1st Half,179,06:15,Bucknell,Maryland,Maryland,Andre Mills,"Andre Mills, turnover lostball",25-26,player_event,183,Andre Mills turnover (lost ball),1,375.0,turnover,player,lost_ball
+6652118,1st Half,185,05:31,Bucknell,Maryland,Bucknell,Jacob Meachem,"Jacob Meachem, turnover badpass",25-28,player_event,190,Jacob Meachem turnover (bad pass),1,331.0,turnover,player,bad_pass
+6652118,1st Half,208,05:00,Bucknell,Maryland,Bucknell,Jayden Williams,"Jayden Williams, turnover badpass",25-31,player_event,213,Jayden Williams turnover (bad pass),1,300.0,turnover,player,bad_pass
+6652118,1st Half,222,03:41,Bucknell,Maryland,Bucknell,Team,"Team, turnover offensive",28-33,player_event,228,Team turnover (offensive foul),1,221.0,turnover,team,offensive
+6652118,1st Half,239,02:30,Bucknell,Maryland,Bucknell,Ethan Marten-Coney,"Ethan Marten-Coney, turnover badpass",28-36,player_event,246,Ethan Marten-Coney turnover (bad pass),1,150.0,turnover,player,bad_pass
+6652118,1st Half,240,02:24,Bucknell,Maryland,Maryland,Bishop Boswell,"Bishop Boswell, turnover lostball",28-36,player_event,247,Bishop Boswell turnover (lost ball),1,144.0,turnover,player,lost_ball
+6652118,1st Half,262,00:16,Bucknell,Maryland,Bucknell,Jayden Williams,"Jayden Williams, turnover badpass",30-42,player_event,273,Jayden Williams turnover (bad pass),1,16.0,turnover,player,bad_pass
+6652118,1st Half,265,00:03,Bucknell,Maryland,Bucknell,Jayden Williams,"Jayden Williams, turnover badpass",30-44,player_event,276,Jayden Williams turnover (bad pass),1,3.0,turnover,player,bad_pass
+6652118,2nd Half,7,19:33,Bucknell,Maryland,Maryland,Andre Mills,"Andre Mills, turnover badpass",30-44,player_event,8,Andre Mills turnover (bad pass),2,1173.0,turnover,player,bad_pass
+6652118,2nd Half,16,17:50,Bucknell,Maryland,Maryland,Pharrel Payne,"Pharrel Payne, turnover lostball",32-48,player_event,19,Pharrel Payne turnover (lost ball),2,1070.0,turnover,player,lost_ball
+6652118,2nd Half,19,17:32,Bucknell,Maryland,Maryland,Robert Jennings,"Robert Jennings, turnover badpass",34-48,player_event,22,Robert Jennings turnover (bad pass),2,1052.0,turnover,player,bad_pass
+6652118,2nd Half,46,16:15,Bucknell,Maryland,Bucknell,Jayden Williams,"Jayden Williams, turnover badpass",34-48,player_event,52,Jayden Williams turnover (bad pass),2,975.0,turnover,player,bad_pass
+6652118,2nd Half,49,15:59,Bucknell,Maryland,Bucknell,Luca Soroa Schaller,"Luca Soroa Schaller, turnover lostball",34-50,player_event,55,Luca Soroa Schaller turnover (lost ball),2,959.0,turnover,player,lost_ball
+6652118,2nd Half,83,13:48,Bucknell,Maryland,Bucknell,Rocco Lamuno,"Rocco Lamuno, turnover badpass",37-57,player_event,90,Rocco Lamuno turnover (bad pass),2,828.0,turnover,player,bad_pass
+6652118,2nd Half,153,09:29,Bucknell,Maryland,Maryland,Andre Mills,"Andre Mills, turnover offensive",44-70,player_event,165,Andre Mills turnover (offensive foul),2,569.0,turnover,player,offensive
+6652118,2nd Half,227,04:23,Bucknell,Maryland,Maryland,Tomislav Buljan,"Tomislav Buljan, turnover lostball",61-84,player_event,239,Tomislav Buljan turnover (lost ball),2,263.0,turnover,player,lost_ball
+6652118,2nd Half,244,03:47,Bucknell,Maryland,Maryland,D.J. Wagner,"D.J. Wagner, turnover badpass",63-84,player_event,256,D.J. Wagner turnover (bad pass),2,227.0,turnover,player,bad_pass
+6652118,2nd Half,248,03:02,Bucknell,Maryland,Bucknell,Kyle Marshall,"Kyle Marshall, turnover out of bounds",63-86,player_event,261,Kyle Marshall turnover (out of bounds),2,182.0,turnover,player,other
+6652118,2nd Half,257,02:41,Bucknell,Maryland,Bucknell,Kyle Marshall,"Kyle Marshall, turnover badpass",63-88,player_event,270,Kyle Marshall turnover (bad pass),2,161.0,turnover,player,bad_pass
+6652118,2nd Half,275,01:18,Bucknell,Maryland,Bucknell,Jayden Williams,"Jayden Williams, turnover lostball",66-92,player_event,288,Jayden Williams turnover (lost ball),2,78.0,turnover,player,lost_ball

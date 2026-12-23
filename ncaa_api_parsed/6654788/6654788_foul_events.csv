@@ -1,0 +1,41 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654788,1st Half,4,19:28,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, foul personal",0-0,player_event,5,"Keyshawn Mitchell personal foul (Mario Tatum, Jr. draws the foul)",1,1168.0,foul_committed,personal
+6654788,1st Half,5,19:28,NJIT,Iona,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foulon",0-0,player_event,5,"Keyshawn Mitchell personal foul (Mario Tatum, Jr. draws the foul)",1,1168.0,foul_drawn,
+6654788,1st Half,6,19:12,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, foul personal",0-0,player_event,6,"Kevon Vanderhorst personal foul (Mario Tatum, Jr. draws the foul)",1,1152.0,foul_committed,personal
+6654788,1st Half,7,19:12,NJIT,Iona,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foulon",0-0,player_event,6,"Kevon Vanderhorst personal foul (Mario Tatum, Jr. draws the foul)",1,1152.0,foul_drawn,
+6654788,1st Half,16,18:11,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, foul shooting",0-0,player_event,18,Victor Vanderstraeten shooting foul (Aiden Disu draws the foul),1,1091.0,foul_committed,shooting
+6654788,1st Half,17,18:11,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, foulon",0-0,player_event,18,Victor Vanderstraeten shooting foul (Aiden Disu draws the foul),1,1091.0,foul_drawn,
+6654788,1st Half,45,14:28,NJIT,Iona,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., foul personal",8-5,player_event,52,Brandon Stores Jr. personal foul (Oliver Sassella draws the foul),1,868.0,foul_committed,personal
+6654788,1st Half,46,14:28,NJIT,Iona,Iona,Oliver Sassella,"Oliver Sassella, foulon",8-5,player_event,52,Brandon Stores Jr. personal foul (Oliver Sassella draws the foul),1,868.0,foul_drawn,
+6654788,1st Half,79,11:39,NJIT,Iona,Iona,Alliou Fall,"Alliou Fall, foul shooting",11-9,player_event,88,Alliou Fall shooting foul (Victor Vanderstraeten draws the foul),1,699.0,foul_committed,shooting
+6654788,1st Half,80,11:39,NJIT,Iona,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, foulon",11-9,player_event,88,Alliou Fall shooting foul (Victor Vanderstraeten draws the foul),1,699.0,foul_drawn,
+6654788,1st Half,94,10:11,NJIT,Iona,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., foul personal",13-9,player_event,104,Brandon Stores Jr. personal foul (Aiden Disu draws the foul),1,611.0,foul_committed,personal
+6654788,1st Half,95,10:11,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, foulon",13-9,player_event,104,Brandon Stores Jr. personal foul (Aiden Disu draws the foul),1,611.0,foul_drawn,
+6654788,1st Half,108,08:58,NJIT,Iona,NJIT,John Kelly,"John Kelly, foul personal",15-13,player_event,118,John Kelly personal foul (Keyshawn Mitchell draws the foul),1,538.0,foul_committed,personal
+6654788,1st Half,109,08:58,NJIT,Iona,Iona,Keyshawn Mitchell,"Keyshawn Mitchell, foulon",15-13,player_event,118,John Kelly personal foul (Keyshawn Mitchell draws the foul),1,538.0,foul_drawn,
+6654788,1st Half,159,04:11,NJIT,Iona,NJIT,Rocco Awad,"Rocco Awad, foul shooting",15-28,player_event,174,Rocco Awad shooting foul (Alliou Fall draws the foul),1,251.0,foul_committed,shooting
+6654788,1st Half,160,04:11,NJIT,Iona,Iona,Alliou Fall,"Alliou Fall, foulon",15-28,player_event,174,Rocco Awad shooting foul (Alliou Fall draws the foul),1,251.0,foul_drawn,
+6654788,1st Half,200,01:33,NJIT,Iona,Iona,Oliver Sassella,"Oliver Sassella, foul personal",15-39,player_event,217,"Oliver Sassella personal foul (Mario Tatum, Jr. draws the foul)",1,93.0,foul_committed,personal
+6654788,1st Half,201,01:33,NJIT,Iona,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foulon",15-39,player_event,217,"Oliver Sassella personal foul (Mario Tatum, Jr. draws the foul)",1,93.0,foul_drawn,
+6654788,1st Half,202,01:24,NJIT,Iona,Iona,Oliver Sassella,"Oliver Sassella, foul personal",15-39,player_event,218,"Oliver Sassella personal foul (Mario Tatum, Jr. draws the foul)",1,84.0,foul_committed,personal
+6654788,1st Half,203,01:24,NJIT,Iona,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foulon",15-39,player_event,218,"Oliver Sassella personal foul (Mario Tatum, Jr. draws the foul)",1,84.0,foul_drawn,
+6654788,1st Half,208,01:12,NJIT,Iona,Iona,Oliver Sassella,"Oliver Sassella, foul shooting",15-39,player_event,224,Oliver Sassella shooting foul (John Kelly draws the foul),1,72.0,foul_committed,shooting
+6654788,1st Half,209,01:12,NJIT,Iona,NJIT,John Kelly,"John Kelly, foulon",15-39,player_event,224,Oliver Sassella shooting foul (John Kelly draws the foul),1,72.0,foul_drawn,
+6654788,1st Half,220,00:36,NJIT,Iona,Iona,Kosy Akametu,"Kosy Akametu, foul shooting",18-39,player_event,236,Kosy Akametu shooting foul (Jayonni Durrough draws the foul),1,36.0,foul_committed,shooting
+6654788,1st Half,221,00:36,NJIT,Iona,NJIT,Jayonni Durrough,"Jayonni Durrough, foulon",18-39,player_event,236,Kosy Akametu shooting foul (Jayonni Durrough draws the foul),1,36.0,foul_drawn,
+6654788,2nd Half,39,16:22,NJIT,Iona,Iona,Oliver Sassella,"Oliver Sassella, foul shooting",27-44,player_event,45,Oliver Sassella shooting foul (David Bolden draws the foul),2,982.0,foul_committed,shooting
+6654788,2nd Half,40,16:22,NJIT,Iona,NJIT,David Bolden,"David Bolden, foulon",27-44,player_event,45,Oliver Sassella shooting foul (David Bolden draws the foul),2,982.0,foul_drawn,
+6654788,2nd Half,45,15:55,NJIT,Iona,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., foul shooting",29-44,player_event,50,Brandon Stores Jr. shooting foul (Aiden Disu draws the foul),2,955.0,foul_committed,shooting
+6654788,2nd Half,46,15:55,NJIT,Iona,Iona,Aiden Disu,"Aiden Disu, foulon",29-44,player_event,50,Brandon Stores Jr. shooting foul (Aiden Disu draws the foul),2,955.0,foul_drawn,
+6654788,2nd Half,63,14:40,NJIT,Iona,Iona,Alliou Fall,"Alliou Fall, foul shooting",29-49,player_event,70,Alliou Fall shooting foul (John Kelly draws the foul),2,880.0,foul_committed,shooting
+6654788,2nd Half,64,14:40,NJIT,Iona,NJIT,John Kelly,"John Kelly, foulon",29-49,player_event,70,Alliou Fall shooting foul (John Kelly draws the foul),2,880.0,foul_drawn,
+6654788,2nd Half,67,14:16,NJIT,Iona,NJIT,David Bolden,"David Bolden, foul shooting",31-49,player_event,73,David Bolden shooting foul (Sadiku Ibine Ayo draws the foul),2,856.0,foul_committed,shooting
+6654788,2nd Half,68,14:16,NJIT,Iona,Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, foulon",31-49,player_event,73,David Bolden shooting foul (Sadiku Ibine Ayo draws the foul),2,856.0,foul_drawn,
+6654788,2nd Half,110,10:34,NJIT,Iona,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., foul personal",35-53,player_event,123,Brandon Stores Jr. personal foul (Oliver Sassella draws the foul),2,634.0,foul_committed,personal
+6654788,2nd Half,111,10:34,NJIT,Iona,Iona,Oliver Sassella,"Oliver Sassella, foulon",35-53,player_event,123,Brandon Stores Jr. personal foul (Oliver Sassella draws the foul),2,634.0,foul_drawn,
+6654788,2nd Half,197,03:12,NJIT,Iona,Iona,Kevon Vanderhorst,"Kevon Vanderhorst, foul personal",47-65,player_event,222,Kevon Vanderhorst personal foul (David Bolden draws the foul),2,192.0,foul_committed,personal
+6654788,2nd Half,198,03:12,NJIT,Iona,NJIT,David Bolden,"David Bolden, foulon",47-65,player_event,222,Kevon Vanderhorst personal foul (David Bolden draws the foul),2,192.0,foul_drawn,
+6654788,2nd Half,201,02:37,NJIT,Iona,NJIT,David Bolden,"David Bolden, foul shooting",49-65,player_event,225,David Bolden shooting foul (Martin Kheil draws the foul),2,157.0,foul_committed,shooting
+6654788,2nd Half,202,02:37,NJIT,Iona,Iona,Martin Kheil,"Martin Kheil, foulon",49-65,player_event,225,David Bolden shooting foul (Martin Kheil draws the foul),2,157.0,foul_drawn,
+6654788,2nd Half,234,01:11,NJIT,Iona,NJIT,Brendan Oliver,"Brendan Oliver, foul personal",49-70,player_event,260,Brendan Oliver personal foul (Panagiotis Lefas draws the foul),2,71.0,foul_committed,personal
+6654788,2nd Half,235,01:11,NJIT,Iona,Iona,Panagiotis Lefas,"Panagiotis Lefas, foulon",49-70,player_event,260,Brendan Oliver personal foul (Panagiotis Lefas draws the foul),2,71.0,foul_drawn,

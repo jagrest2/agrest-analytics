@@ -1,0 +1,87 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6621246,1st Half,6,19:41:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, foul personal shooting;2freethrow;",0-0,player_event,1,1181.0,foul_committed,shooting
+6621246,1st Half,8,19:41:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, foulon",0-0,player_event,1,1181.0,foul_drawn,
+6621246,1st Half,12,19:05:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foul personal",3-2,player_event,1,1145.0,foul_committed,personal
+6621246,1st Half,13,19:05:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foulon",3-2,player_event,1,1145.0,foul_drawn,
+6621246,1st Half,36,16:36:00,Oakland,Michigan,Oakland,RJ Taylor,"RJ Taylor, foul personal",5-8,player_event,1,996.0,foul_committed,personal
+6621246,1st Half,37,16:36:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foulon",5-8,player_event,1,996.0,foul_drawn,
+6621246,1st Half,40,15:59:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foul personal",5-8,player_event,1,959.0,foul_committed,personal
+6621246,1st Half,42,15:59:00,Oakland,Michigan,Oakland,William Kassi,"William Kassi, foulon",5-8,player_event,1,959.0,foul_drawn,
+6621246,1st Half,49,15:51:00,Oakland,Michigan,Michigan,Quinn Costello,"Quinn Costello, foul personal",5-8,player_event,1,951.0,foul_committed,personal
+6621246,1st Half,50,15:51:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foulon",5-8,player_event,1,951.0,foul_drawn,
+6621246,1st Half,56,14:54:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foulon",5-10,player_event,1,894.0,foul_drawn,
+6621246,1st Half,57,14:54:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, foul personal",5-10,player_event,1,894.0,foul_committed,personal
+6621246,1st Half,71,13:32:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",11-13,player_event,1,812.0,foul_drawn,
+6621246,1st Half,72,13:32:00,Oakland,Michigan,Michigan,Ricky Liburd,"Ricky Liburd, foul personal shooting;2freethrow;",11-13,player_event,1,812.0,foul_committed,shooting
+6621246,1st Half,79,12:54:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",12-13,player_event,1,774.0,foul_drawn,
+6621246,1st Half,86,12:54:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, foul personal shooting;2freethrow;",12-13,player_event,1,774.0,foul_committed,shooting
+6621246,1st Half,110,10:59:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foul personal",18-13,player_event,1,659.0,foul_committed,personal
+6621246,1st Half,111,10:59:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foulon",18-13,player_event,1,659.0,foul_drawn,
+6621246,1st Half,139,08:39:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, foul personal",18-19,player_event,1,519.0,foul_committed,personal
+6621246,1st Half,142,08:39:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",18-19,player_event,1,519.0,foul_drawn,
+6621246,1st Half,156,07:53:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, foul personal shooting;2freethrow;",18-21,player_event,1,473.0,foul_committed,shooting
+6621246,1st Half,157,07:53:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, foulon",18-21,player_event,1,473.0,foul_drawn,
+6621246,1st Half,172,06:45:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, foulon",19-26,player_event,1,405.0,foul_drawn,
+6621246,1st Half,173,06:45:00,Oakland,Michigan,Oakland,Camden Thompson,"Camden Thompson, foul personal shooting;1freethrow;",19-26,player_event,1,405.0,foul_committed,shooting
+6621246,1st Half,180,05:53:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",21-29,player_event,1,353.0,foul_drawn,
+6621246,1st Half,181,05:53:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foul personal shooting;1freethrow;",21-29,player_event,1,353.0,foul_committed,shooting
+6621246,1st Half,182,05:44:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, foulon",22-29,player_event,1,344.0,foul_drawn,
+6621246,1st Half,183,05:44:00,Oakland,Michigan,Oakland,William Kassi,"William Kassi, foul personal shooting;2freethrow;",22-29,player_event,1,344.0,foul_committed,shooting
+6621246,1st Half,206,04:09:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, foul personal oneandone;",27-34,player_event,1,249.0,foul_committed,personal
+6621246,1st Half,207,04:09:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foulon",27-34,player_event,1,249.0,foul_drawn,
+6621246,1st Half,230,02:32:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, foulon",34-39,player_event,1,152.0,foul_drawn,
+6621246,1st Half,232,02:32:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, foul personal shooting;2freethrow;",34-39,player_event,1,152.0,foul_committed,shooting
+6621246,1st Half,239,01:03:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foul personal oneandone;",36-42,player_event,1,63.0,foul_committed,personal
+6621246,1st Half,242,01:03:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foulon",36-42,player_event,1,63.0,foul_drawn,
+6621246,2nd Half,12,19:11:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foulon",36-47,player_event,2,1151.0,foul_drawn,
+6621246,2nd Half,13,19:11:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, foul personal",36-47,player_event,2,1151.0,foul_committed,personal
+6621246,2nd Half,14,19:09:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foul personal",36-47,player_event,2,1149.0,foul_committed,personal
+6621246,2nd Half,15,19:09:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, foulon",36-47,player_event,2,1149.0,foul_drawn,
+6621246,2nd Half,19,18:54:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foul personal shooting;1freethrow;",38-47,player_event,2,1134.0,foul_committed,shooting
+6621246,2nd Half,20,18:54:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",38-47,player_event,2,1134.0,foul_drawn,
+6621246,2nd Half,29,18:11:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foul personal shooting;2freethrow;",40-49,player_event,2,1091.0,foul_committed,shooting
+6621246,2nd Half,37,18:11:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",40-49,player_event,2,1091.0,foul_drawn,
+6621246,2nd Half,39,18:08:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foul offensive",41-49,player_event,2,1088.0,foul_committed,offensive
+6621246,2nd Half,41,18:08:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",41-49,player_event,2,1088.0,foul_drawn,
+6621246,2nd Half,42,17:49:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, foul personal",41-49,player_event,2,1069.0,foul_committed,personal
+6621246,2nd Half,43,17:49:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, foulon",41-49,player_event,2,1069.0,foul_drawn,
+6621246,2nd Half,68,16:14:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, foul personal",41-49,player_event,2,974.0,foul_committed,personal
+6621246,2nd Half,69,16:14:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, foulon",41-49,player_event,2,974.0,foul_drawn,
+6621246,2nd Half,70,16:08:00,Oakland,Michigan,Michigan,Quinn Costello,"Quinn Costello, foul personal",41-49,player_event,2,968.0,foul_committed,personal
+6621246,2nd Half,71,16:08:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",41-49,player_event,2,968.0,foul_drawn,
+6621246,2nd Half,75,15:35:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foul personal",43-49,player_event,2,935.0,foul_committed,personal
+6621246,2nd Half,77,15:35:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",43-49,player_event,2,935.0,foul_drawn,
+6621246,2nd Half,92,14:14:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, foul personal",43-52,player_event,2,854.0,foul_committed,personal
+6621246,2nd Half,94,14:14:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, foulon",43-52,player_event,2,854.0,foul_drawn,
+6621246,2nd Half,104,13:20:00,Oakland,Michigan,Michigan,Kenny Noland,"Kenny Noland, foul personal",43-52,player_event,2,800.0,foul_committed,personal
+6621246,2nd Half,105,13:20:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foulon",43-52,player_event,2,800.0,foul_drawn,
+6621246,2nd Half,114,13:17:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, foulon",43-52,player_event,2,797.0,foul_drawn,
+6621246,2nd Half,117,13:17:00,Oakland,Michigan,Oakland,Hamoudy Mashhour,"Hamoudy Mashhour, foul personal shooting;2freethrow;",43-52,player_event,2,797.0,foul_committed,shooting
+6621246,2nd Half,133,12:20:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, foulon",43-56,player_event,2,740.0,foul_drawn,
+6621246,2nd Half,134,12:20:00,Oakland,Michigan,Michigan,Quinn Costello,"Quinn Costello, foul personal oneandone;",43-56,player_event,2,740.0,foul_committed,personal
+6621246,2nd Half,138,12:04:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, foul personal oneandone;",45-59,player_event,2,724.0,foul_committed,personal
+6621246,2nd Half,139,12:04:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, foulon",45-59,player_event,2,724.0,foul_drawn,
+6621246,2nd Half,160,10:48:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",47-62,player_event,2,648.0,foul_drawn,
+6621246,2nd Half,163,10:48:00,Oakland,Michigan,Michigan,Kenny Noland,"Kenny Noland, foul personal oneandone;",47-62,player_event,2,648.0,foul_committed,personal
+6621246,2nd Half,169,10:02:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, foulon",47-62,player_event,2,602.0,foul_drawn,
+6621246,2nd Half,176,10:02:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foul personal shooting;2freethrow;",47-62,player_event,2,602.0,foul_committed,shooting
+6621246,2nd Half,193,09:21:00,Oakland,Michigan,Michigan,Jalen Reed,"Jalen Reed, foul personal shooting;2freethrow;",48-62,player_event,2,561.0,foul_committed,shooting
+6621246,2nd Half,194,09:21:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, foulon",48-62,player_event,2,561.0,foul_drawn,
+6621246,2nd Half,202,09:00:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",52-62,player_event,2,540.0,foul_drawn,
+6621246,2nd Half,205,09:00:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foul personal shooting;1freethrow;",52-62,player_event,2,540.0,foul_committed,shooting
+6621246,2nd Half,216,08:18:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foul personal shooting;3freethrow;",55-62,player_event,2,498.0,foul_committed,shooting
+6621246,2nd Half,218,08:18:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, foulon",55-62,player_event,2,498.0,foul_drawn,
+6621246,2nd Half,230,07:51:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, foul personal shooting;2freethrow;",55-65,player_event,2,471.0,foul_committed,shooting
+6621246,2nd Half,231,07:51:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",55-65,player_event,2,471.0,foul_drawn,
+6621246,2nd Half,250,05:54:00,Oakland,Michigan,Oakland,William Kassi,"William Kassi, foulon",55-71,player_event,2,354.0,foul_drawn,
+6621246,2nd Half,251,05:54:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, foul personal 2freethrow;",55-71,player_event,2,354.0,foul_committed,personal
+6621246,2nd Half,263,05:35:00,Oakland,Michigan,Oakland,Ryder Bradley,"Ryder Bradley, foul personal shooting;2freethrow;",58-71,player_event,2,335.0,foul_committed,shooting
+6621246,2nd Half,264,05:35:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., foulon",58-71,player_event,2,335.0,foul_drawn,
+6621246,2nd Half,273,04:50:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, foul personal 2freethrow;",58-74,player_event,2,290.0,foul_committed,personal
+6621246,2nd Half,277,04:50:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., foulon",58-74,player_event,2,290.0,foul_drawn,
+6621246,2nd Half,279,04:39:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, foulon",60-74,player_event,2,279.0,foul_drawn,
+6621246,2nd Half,280,04:39:00,Oakland,Michigan,Oakland,Camden Thompson,"Camden Thompson, foul personal 2freethrow;",60-74,player_event,2,279.0,foul_committed,personal
+6621246,2nd Half,294,04:07:00,Oakland,Michigan,Michigan,Quinn Costello,"Quinn Costello, foul personal shooting;2freethrow;",60-75,player_event,2,247.0,foul_committed,shooting
+6621246,2nd Half,298,04:07:00,Oakland,Michigan,Oakland,Camden Thompson,"Camden Thompson, foulon",60-75,player_event,2,247.0,foul_drawn,
+6621246,2nd Half,351,00:19:40,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, foul personal 2freethrow;",66-81,player_event,2,19.4,foul_committed,personal
+6621246,2nd Half,352,00:19:40,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, foulon",66-81,player_event,2,19.4,foul_drawn,

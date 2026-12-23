@@ -1,0 +1,67 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652752,1st Half,30,15:55,Pacific,Bradley,Pacific,CJ Jones,"CJ Jones, foul shooting",6-5,player_event,38,CJ Jones shooting foul (Noah Williams draws the foul),1,955.0,foul_committed,shooting
+6652752,1st Half,31,15:55,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, foulon",6-5,player_event,38,CJ Jones shooting foul (Noah Williams draws the foul),1,955.0,foul_drawn,
+6652752,1st Half,46,14:37,Pacific,Bradley,Pacific,Jaden Winston,"Jaden Winston, foul personal",11-6,player_event,54,Jaden Winston personal foul (Benjamin Thornbrue draws the foul),1,877.0,foul_committed,personal
+6652752,1st Half,47,14:37,Pacific,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, foulon",11-6,player_event,54,Jaden Winston personal foul (Benjamin Thornbrue draws the foul),1,877.0,foul_drawn,
+6652752,1st Half,75,12:55,Pacific,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, foul personal",13-6,player_event,87,Benjamin Thornbrue personal foul (Gavin Ripp draws the foul),1,775.0,foul_committed,personal
+6652752,1st Half,76,12:55,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foulon",13-6,player_event,87,Benjamin Thornbrue personal foul (Gavin Ripp draws the foul),1,775.0,foul_drawn,
+6652752,1st Half,81,12:33,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, foul personal",13-6,player_event,94,Xander Alarie personal foul (Jaylen Thompson draws the foul),1,753.0,foul_committed,personal
+6652752,1st Half,82,12:33,Pacific,Bradley,Pacific,Jaylen Thompson,"Jaylen Thompson, foulon",13-6,player_event,94,Xander Alarie personal foul (Jaylen Thompson draws the foul),1,753.0,foul_drawn,
+6652752,1st Half,97,11:46,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foul personal",15-6,player_event,110,Gavin Ripp personal foul (Xander Alarie draws the foul),1,706.0,foul_committed,personal
+6652752,1st Half,98,11:46,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, foulon",15-6,player_event,110,Gavin Ripp personal foul (Xander Alarie draws the foul),1,706.0,foul_drawn,
+6652752,1st Half,117,09:52,Pacific,Bradley,Pacific,CJ Jones,"CJ Jones, foul personal",17-6,player_event,131,CJ Jones personal foul (Xander Alarie draws the foul),1,592.0,foul_committed,personal
+6652752,1st Half,118,09:52,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, foulon",17-6,player_event,131,CJ Jones personal foul (Xander Alarie draws the foul),1,592.0,foul_drawn,
+6652752,1st Half,124,09:25,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, foul shooting",17-6,player_event,137,Trevon Payton shooting foul (Dominick Harris draws the foul),1,565.0,foul_committed,shooting
+6652752,1st Half,125,09:25,Pacific,Bradley,Pacific,Dominick Harris,"Dominick Harris, foulon",17-6,player_event,137,Trevon Payton shooting foul (Dominick Harris draws the foul),1,565.0,foul_drawn,
+6652752,1st Half,131,08:28,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, foul shooting",19-8,player_event,145,Xander Alarie shooting foul (Jaion Pitt draws the foul),1,508.0,foul_committed,shooting
+6652752,1st Half,132,08:28,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, foulon",19-8,player_event,145,Xander Alarie shooting foul (Jaion Pitt draws the foul),1,508.0,foul_drawn,
+6652752,1st Half,158,05:29,Pacific,Bradley,Pacific,Dominick Harris,"Dominick Harris, foul personal",24-13,player_event,174,Dominick Harris personal foul (Jackson Seastrunk draws the foul),1,329.0,foul_committed,personal
+6652752,1st Half,159,05:29,Pacific,Bradley,Bradley,Jackson Seastrunk,"Jackson Seastrunk, foulon",24-13,player_event,174,Dominick Harris personal foul (Jackson Seastrunk draws the foul),1,329.0,foul_drawn,
+6652752,1st Half,172,04:27,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foul shooting",24-13,player_event,189,Gavin Ripp shooting foul (Trevon Payton draws the foul),1,267.0,foul_committed,shooting
+6652752,1st Half,173,04:27,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, foulon",24-13,player_event,189,Gavin Ripp shooting foul (Trevon Payton draws the foul),1,267.0,foul_drawn,
+6652752,1st Half,193,02:59,Pacific,Bradley,Bradley,Kyle Grill,"Kyle Grill, foul personal",26-14,player_event,211,Kyle Grill personal foul (Adriel Nyorha draws the foul),1,179.0,foul_committed,personal
+6652752,1st Half,194,02:59,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, foulon",26-14,player_event,211,Kyle Grill personal foul (Adriel Nyorha draws the foul),1,179.0,foul_drawn,
+6652752,1st Half,197,02:38,Pacific,Bradley,Pacific,Jacob McFarland,"Jacob McFarland, foul shooting",26-14,player_event,215,Jacob McFarland shooting foul (Kyle Grill draws the foul),1,158.0,foul_committed,shooting
+6652752,1st Half,198,02:38,Pacific,Bradley,Bradley,Kyle Grill,"Kyle Grill, foulon",26-14,player_event,215,Jacob McFarland shooting foul (Kyle Grill draws the foul),1,158.0,foul_drawn,
+6652752,1st Half,205,01:26,Pacific,Bradley,Bradley,Kyle Grill,"Kyle Grill, foul shooting",26-16,player_event,225,Kyle Grill shooting foul (Jaylen Thompson draws the foul),1,86.0,foul_committed,shooting
+6652752,1st Half,206,01:26,Pacific,Bradley,Pacific,Jaylen Thompson,"Jaylen Thompson, foulon",26-16,player_event,225,Kyle Grill shooting foul (Jaylen Thompson draws the foul),1,86.0,foul_drawn,
+6652752,2nd Half,12,19:34,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, foul shooting",29-21,player_event,13,Adriel Nyorha shooting foul (Noah Williams draws the foul),2,1174.0,foul_committed,shooting
+6652752,2nd Half,13,19:34,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, foulon",29-21,player_event,13,Adriel Nyorha shooting foul (Noah Williams draws the foul),2,1174.0,foul_drawn,
+6652752,2nd Half,14,19:23,Pacific,Bradley,Bradley,Max Gaspa,"Max Gaspa, foul shooting",29-22,player_event,14,Max Gaspa shooting foul (Jaden Winston draws the foul),2,1163.0,foul_committed,shooting
+6652752,2nd Half,15,19:23,Pacific,Bradley,Pacific,Jaden Winston,"Jaden Winston, foulon",29-22,player_event,14,Max Gaspa shooting foul (Jaden Winston draws the foul),2,1163.0,foul_drawn,
+6652752,2nd Half,55,15:24,Pacific,Bradley,Pacific,CJ Jones,"CJ Jones, foul shooting",40-28,player_event,62,CJ Jones shooting foul (Trevon Payton draws the foul),2,924.0,foul_committed,shooting
+6652752,2nd Half,56,15:24,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, foulon",40-28,player_event,62,CJ Jones shooting foul (Trevon Payton draws the foul),2,924.0,foul_drawn,
+6652752,2nd Half,78,13:16,Pacific,Bradley,Pacific,CJ Jones,"CJ Jones, foul personal",43-32,player_event,87,CJ Jones personal foul (Jackson Seastrunk draws the foul),2,796.0,foul_committed,personal
+6652752,2nd Half,79,13:16,Pacific,Bradley,Bradley,Jackson Seastrunk,"Jackson Seastrunk, foulon",43-32,player_event,87,CJ Jones personal foul (Jackson Seastrunk draws the foul),2,796.0,foul_drawn,
+6652752,2nd Half,87,12:46,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, foul shooting",43-34,player_event,97,Adriel Nyorha shooting foul (Jackson Seastrunk draws the foul),2,766.0,foul_committed,shooting
+6652752,2nd Half,88,12:46,Pacific,Bradley,Bradley,Jackson Seastrunk,"Jackson Seastrunk, foulon",43-34,player_event,97,Adriel Nyorha shooting foul (Jackson Seastrunk draws the foul),2,766.0,foul_drawn,
+6652752,2nd Half,102,11:27,Pacific,Bradley,Pacific,Jaden Winston,"Jaden Winston, foul personal",48-34,player_event,112,Jaden Winston personal foul (Noah Williams draws the foul),2,687.0,foul_committed,personal
+6652752,2nd Half,103,11:27,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, foulon",48-34,player_event,112,Jaden Winston personal foul (Noah Williams draws the foul),2,687.0,foul_drawn,
+6652752,2nd Half,111,10:45,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foul personal",48-37,player_event,121,Josh Ibukunoluwa personal foul (Jaden Winston draws the foul),2,645.0,foul_committed,personal
+6652752,2nd Half,112,10:45,Pacific,Bradley,Pacific,Jaden Winston,"Jaden Winston, foulon",48-37,player_event,121,Josh Ibukunoluwa personal foul (Jaden Winston draws the foul),2,645.0,foul_drawn,
+6652752,2nd Half,117,10:29,Pacific,Bradley,Bradley,Jackson Seastrunk,"Jackson Seastrunk, foul personal",51-37,player_event,127,Jackson Seastrunk personal foul (Gavin Ripp draws the foul),2,629.0,foul_committed,personal
+6652752,2nd Half,118,10:29,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foulon",51-37,player_event,127,Jackson Seastrunk personal foul (Gavin Ripp draws the foul),2,629.0,foul_drawn,
+6652752,2nd Half,133,09:19,Pacific,Bradley,Pacific,Jaden Winston,"Jaden Winston, foul shooting",54-37,player_event,142,Jaden Winston shooting foul (Trevon Payton draws the foul),2,559.0,foul_committed,shooting
+6652752,2nd Half,134,09:19,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, foulon",54-37,player_event,142,Jaden Winston shooting foul (Trevon Payton draws the foul),2,559.0,foul_drawn,
+6652752,2nd Half,143,07:57,Pacific,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, foul personal",54-39,player_event,151,Benjamin Thornbrue personal foul (Gavin Ripp draws the foul),2,477.0,foul_committed,personal
+6652752,2nd Half,144,07:57,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foulon",54-39,player_event,151,Benjamin Thornbrue personal foul (Gavin Ripp draws the foul),2,477.0,foul_drawn,
+6652752,2nd Half,156,07:00,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, foul personal",54-42,player_event,165,Noah Williams personal foul (Gavin Ripp draws the foul),2,420.0,foul_committed,personal
+6652752,2nd Half,157,07:00,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foulon",54-42,player_event,165,Noah Williams personal foul (Gavin Ripp draws the foul),2,420.0,foul_drawn,
+6652752,2nd Half,165,06:18,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foul personal",54-42,player_event,175,Josh Ibukunoluwa personal foul (Gavin Ripp draws the foul),2,378.0,foul_committed,personal
+6652752,2nd Half,166,06:18,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foulon",54-42,player_event,175,Josh Ibukunoluwa personal foul (Gavin Ripp draws the foul),2,378.0,foul_drawn,
+6652752,2nd Half,175,05:30,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foul personal",54-44,player_event,185,Gavin Ripp personal foul (Xander Alarie draws the foul),2,330.0,foul_committed,personal
+6652752,2nd Half,176,05:30,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, foulon",54-44,player_event,185,Gavin Ripp personal foul (Xander Alarie draws the foul),2,330.0,foul_drawn,
+6652752,2nd Half,185,04:53,Pacific,Bradley,Pacific,Jaylen Thompson,"Jaylen Thompson, foul shooting",54-44,player_event,195,Jaylen Thompson shooting foul (Trevon Payton draws the foul),2,293.0,foul_committed,shooting
+6652752,2nd Half,186,04:53,Pacific,Bradley,Bradley,Trevon Payton,"Trevon Payton, foulon",54-44,player_event,195,Jaylen Thompson shooting foul (Trevon Payton draws the foul),2,293.0,foul_drawn,
+6652752,2nd Half,194,04:00,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, foul shooting",54-46,player_event,203,Noah Williams shooting foul (Jaden Winston draws the foul),2,240.0,foul_committed,shooting
+6652752,2nd Half,195,04:00,Pacific,Bradley,Pacific,Jaden Winston,"Jaden Winston, foulon",54-46,player_event,203,Noah Williams shooting foul (Jaden Winston draws the foul),2,240.0,foul_drawn,
+6652752,2nd Half,212,02:28,Pacific,Bradley,Pacific,Gavin Ripp,"Gavin Ripp, foul personal",56-46,player_event,224,Gavin Ripp personal foul (Josh Ibukunoluwa draws the foul),2,148.0,foul_committed,personal
+6652752,2nd Half,213,02:28,Pacific,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foulon",56-46,player_event,224,Gavin Ripp personal foul (Josh Ibukunoluwa draws the foul),2,148.0,foul_drawn,
+6652752,2nd Half,218,02:14,Pacific,Bradley,Bradley,Xander Alarie,"Xander Alarie, foul personal",56-46,player_event,229,Xander Alarie personal foul (Jaion Pitt draws the foul),2,134.0,foul_committed,personal
+6652752,2nd Half,219,02:14,Pacific,Bradley,Pacific,Jaion Pitt,"Jaion Pitt, foulon",56-46,player_event,229,Xander Alarie personal foul (Jaion Pitt draws the foul),2,134.0,foul_drawn,
+6652752,2nd Half,229,00:45,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, foul personal",58-48,player_event,241,Noah Williams personal foul (Adriel Nyorha draws the foul),2,45.0,foul_committed,personal
+6652752,2nd Half,230,00:45,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, foulon",58-48,player_event,241,Noah Williams personal foul (Adriel Nyorha draws the foul),2,45.0,foul_drawn,
+6652752,2nd Half,240,00:34,Pacific,Bradley,Bradley,Noah Williams,"Noah Williams, foul personal",60-50,player_event,251,Noah Williams personal foul (Adriel Nyorha draws the foul),2,34.0,foul_committed,personal
+6652752,2nd Half,241,00:34,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, foulon",60-50,player_event,251,Noah Williams personal foul (Adriel Nyorha draws the foul),2,34.0,foul_drawn,
+6652752,2nd Half,253,00:11,Pacific,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, foul personal",62-52,player_event,266,Benjamin Thornbrue personal foul (Adriel Nyorha draws the foul),2,11.0,foul_committed,personal
+6652752,2nd Half,254,00:11,Pacific,Bradley,Pacific,Adriel Nyorha,"Adriel Nyorha, foulon",62-52,player_event,266,Benjamin Thornbrue personal foul (Adriel Nyorha draws the foul),2,11.0,foul_drawn,

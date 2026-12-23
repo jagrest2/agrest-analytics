@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654865,1st Half,24,16:47,Maine,Sacred Heart,Sacred Heart,Jaylen Robinson,"Jaylen Robinson, turnover lostball",4-2,player_event,27,Jaylen Robinson turnover (lost ball),1,1007.0,turnover,player,lost_ball
+6654865,1st Half,25,16:35,Maine,Sacred Heart,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, turnover traveling",4-2,player_event,28,Villiam Garcia Adsten turnover (traveling),1,995.0,turnover,player,travel
+6654865,1st Half,28,16:13,Maine,Sacred Heart,Maine,Ace Flagg,"Ace Flagg, turnover lostball",4-2,player_event,32,Ace Flagg turnover (lost ball),1,973.0,turnover,player,lost_ball
+6654865,1st Half,52,12:44,Maine,Sacred Heart,Maine,DeAndre Williams,"DeAndre Williams, turnover badpass",8-8,player_event,62,DeAndre Williams turnover (bad pass),1,764.0,turnover,player,bad_pass
+6654865,1st Half,79,11:24,Maine,Sacred Heart,Sacred Heart,JoJo Wallace,"JoJo Wallace, turnover badpass",12-8,player_event,90,JoJo Wallace turnover (bad pass),1,684.0,turnover,player,bad_pass
+6654865,1st Half,92,10:44,Maine,Sacred Heart,Maine,Yanis Bamba,"Yanis Bamba, turnover badpass",12-8,player_event,105,Yanis Bamba turnover (bad pass),1,644.0,turnover,player,bad_pass
+6654865,1st Half,114,09:32,Maine,Sacred Heart,Maine,Ayden Evans,"Ayden Evans, turnover lostball",14-10,player_event,126,Ayden Evans turnover (lost ball),1,572.0,turnover,player,lost_ball
+6654865,1st Half,123,08:25,Maine,Sacred Heart,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, turnover lostball",14-14,player_event,138,Villiam Garcia Adsten turnover (lost ball),1,505.0,turnover,player,lost_ball
+6654865,1st Half,139,07:50,Maine,Sacred Heart,Maine,Black Bears,"Black Bears, turnover shot clock violation",14-16,player_event,153,Black Bears turnover (shot clock violation),1,470.0,turnover,player,other
+6654865,1st Half,183,03:45,Maine,Sacred Heart,Maine,Killian Gribben,"Killian Gribben, turnover lostball",25-23,player_event,199,Killian Gribben turnover (lost ball),1,225.0,turnover,player,lost_ball
+6654865,1st Half,210,01:18,Maine,Sacred Heart,Sacred Heart,Jaylen Robinson,"Jaylen Robinson, turnover lostball",25-27,player_event,230,Jaylen Robinson turnover (lost ball),1,78.0,turnover,player,lost_ball
+6654865,1st Half,218,00:09,Maine,Sacred Heart,Sacred Heart,Pioneers,"Pioneers, turnover shot clock violation",25-27,player_event,239,Pioneers turnover (shot clock violation),1,9.0,turnover,player,other
+6654865,2nd Half,36,16:41,Maine,Sacred Heart,Maine,Hudson Franz,"Hudson Franz, turnover lostball",32-39,player_event,39,Hudson Franz turnover (lost ball),2,1001.0,turnover,player,lost_ball
+6654865,2nd Half,58,15:08,Maine,Sacred Heart,Sacred Heart,Jaden Slaughter,"Jaden Slaughter, turnover lostball",34-39,player_event,61,Jaden Slaughter turnover (lost ball),2,908.0,turnover,player,lost_ball
+6654865,2nd Half,122,10:14,Maine,Sacred Heart,Maine,Darius Lopes,"Darius Lopes, turnover lostball",49-51,player_event,128,Darius Lopes turnover (lost ball),2,614.0,turnover,player,lost_ball
+6654865,2nd Half,154,06:40,Maine,Sacred Heart,Maine,Ace Flagg,"Ace Flagg, turnover badpass",57-58,player_event,164,Ace Flagg turnover (bad pass),2,400.0,turnover,player,bad_pass
+6654865,2nd Half,191,03:01,Maine,Sacred Heart,Sacred Heart,Jaylen Robinson,"Jaylen Robinson, turnover lostball",67-66,player_event,204,Jaylen Robinson turnover (lost ball),2,181.0,turnover,player,lost_ball
+6654865,2nd Half,195,02:24,Maine,Sacred Heart,Sacred Heart,Jo Van Buggenhout,"Jo Van Buggenhout, turnover badpass",67-66,player_event,208,Jo Van Buggenhout turnover (bad pass),2,144.0,turnover,player,bad_pass

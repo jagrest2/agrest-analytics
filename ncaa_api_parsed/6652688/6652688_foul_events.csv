@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652688,1st Half,2,19:36,Maine,Providence,Maine,Ace Flagg,"Ace Flagg, foul personal",0-0,player_event,2,Ace Flagg personal foul (Leonardo Marangon draws the foul),1,1176.0,foul_committed,personal
+6652688,1st Half,3,19:36,Maine,Providence,Providence,Leonardo Marangon,"Leonardo Marangon, foulon",0-0,player_event,2,Ace Flagg personal foul (Leonardo Marangon draws the foul),1,1176.0,foul_drawn,
+6652688,1st Half,4,19:26,Maine,Providence,Maine,Darius Lopes,"Darius Lopes, foul personal",0-0,player_event,3,Darius Lopes personal foul (Malik Mack draws the foul),1,1166.0,foul_committed,personal
+6652688,1st Half,5,19:26,Maine,Providence,Providence,Malik Mack,"Malik Mack, foulon",0-0,player_event,3,Darius Lopes personal foul (Malik Mack draws the foul),1,1166.0,foul_drawn,
+6652688,1st Half,19,17:55,Maine,Providence,Providence,Miles Byrd,"Miles Byrd, foul personal",3-2,player_event,21,Miles Byrd personal foul (DeAndre Williams draws the foul),1,1075.0,foul_committed,personal
+6652688,1st Half,20,17:55,Maine,Providence,Maine,DeAndre Williams,"DeAndre Williams, foulon",3-2,player_event,21,Miles Byrd personal foul (DeAndre Williams draws the foul),1,1075.0,foul_drawn,
+6652688,1st Half,52,15:02,Maine,Providence,Providence,Miles Byrd,"Miles Byrd, foul shooting",6-10,player_event,57,Miles Byrd shooting foul (Ayden Evans draws the foul),1,902.0,foul_committed,shooting
+6652688,1st Half,53,15:02,Maine,Providence,Maine,Ayden Evans,"Ayden Evans, foulon",6-10,player_event,57,Miles Byrd shooting foul (Ayden Evans draws the foul),1,902.0,foul_drawn,
+6652688,1st Half,70,13:22,Maine,Providence,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foul personal",10-16,player_event,74,Villiam Garcia Adsten personal foul (Leonardo Marangon draws the foul),1,802.0,foul_committed,personal
+6652688,1st Half,71,13:22,Maine,Providence,Providence,Leonardo Marangon,"Leonardo Marangon, foulon",10-16,player_event,74,Villiam Garcia Adsten personal foul (Leonardo Marangon draws the foul),1,802.0,foul_drawn,
+6652688,1st Half,76,13:06,Maine,Providence,Providence,Samson Aletan,"Samson Aletan, foul shooting",10-16,player_event,80,Samson Aletan shooting foul (Darius Lopes draws the foul),1,786.0,foul_committed,shooting
+6652688,1st Half,77,13:06,Maine,Providence,Maine,Darius Lopes,"Darius Lopes, foulon",10-16,player_event,80,Samson Aletan shooting foul (Darius Lopes draws the foul),1,786.0,foul_drawn,
+6652688,1st Half,90,12:21,Maine,Providence,Maine,Darius Lopes,"Darius Lopes, foul personal",10-16,player_event,93,Darius Lopes personal foul (Gavin Hightower draws the foul),1,741.0,foul_committed,personal
+6652688,1st Half,91,12:21,Maine,Providence,Providence,Gavin Hightower,"Gavin Hightower, foulon",10-16,player_event,93,Darius Lopes personal foul (Gavin Hightower draws the foul),1,741.0,foul_drawn,
+6652688,1st Half,160,06:33,Maine,Providence,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foul shooting",18-24,player_event,170,Villiam Garcia Adsten shooting foul (Gavin Hightower draws the foul),1,393.0,foul_committed,shooting
+6652688,1st Half,161,06:33,Maine,Providence,Providence,Gavin Hightower,"Gavin Hightower, foulon",18-24,player_event,170,Villiam Garcia Adsten shooting foul (Gavin Hightower draws the foul),1,393.0,foul_drawn,
+6652688,1st Half,197,03:28,Maine,Providence,Maine,Ayden Evans,"Ayden Evans, foul shooting",18-30,player_event,213,Ayden Evans shooting foul (Ryan Mela draws the foul),1,208.0,foul_committed,shooting
+6652688,1st Half,198,03:28,Maine,Providence,Providence,Ryan Mela,"Ryan Mela, foulon",18-30,player_event,213,Ayden Evans shooting foul (Ryan Mela draws the foul),1,208.0,foul_drawn,
+6652688,1st Half,202,03:13,Maine,Providence,Providence,Jacob Bannarbie,"Jacob Bannarbie, foul shooting",20-31,player_event,217,Jacob Bannarbie shooting foul (Hudson Franz draws the foul),1,193.0,foul_committed,shooting
+6652688,1st Half,203,03:13,Maine,Providence,Maine,Hudson Franz,"Hudson Franz, foulon",20-31,player_event,217,Jacob Bannarbie shooting foul (Hudson Franz draws the foul),1,193.0,foul_drawn,
+6652688,1st Half,227,01:06,Maine,Providence,Maine,DeAndre Williams,"DeAndre Williams, foul personal",23-31,player_event,244,DeAndre Williams personal foul (Malik Mack draws the foul),1,66.0,foul_committed,personal
+6652688,1st Half,228,01:06,Maine,Providence,Providence,Malik Mack,"Malik Mack, foulon",23-31,player_event,244,DeAndre Williams personal foul (Malik Mack draws the foul),1,66.0,foul_drawn,
+6652688,1st Half,235,00:46,Maine,Providence,Maine,Wesley Waddles,"Wesley Waddles, foul personal",23-31,player_event,252,Wesley Waddles personal foul (Leonardo Marangon draws the foul),1,46.0,foul_committed,personal
+6652688,1st Half,236,00:46,Maine,Providence,Providence,Leonardo Marangon,"Leonardo Marangon, foulon",23-31,player_event,252,Wesley Waddles personal foul (Leonardo Marangon draws the foul),1,46.0,foul_drawn,
+6652688,1st Half,243,00:44,Maine,Providence,Providence,Samson Aletan,"Samson Aletan, foul personal",23-32,player_event,259,Samson Aletan personal foul (Killian Gribben draws the foul),1,44.0,foul_committed,personal
+6652688,1st Half,244,00:44,Maine,Providence,Maine,Killian Gribben,"Killian Gribben, foulon",23-32,player_event,259,Samson Aletan personal foul (Killian Gribben draws the foul),1,44.0,foul_drawn,
+6652688,1st Half,259,00:24,Maine,Providence,Providence,Leonardo Marangon,"Leonardo Marangon, foul personal",25-34,player_event,274,Leonardo Marangon personal foul (Hudson Franz draws the foul),1,24.0,foul_committed,personal
+6652688,1st Half,260,00:24,Maine,Providence,Maine,Hudson Franz,"Hudson Franz, foulon",25-34,player_event,274,Leonardo Marangon personal foul (Hudson Franz draws the foul),1,24.0,foul_drawn,
+6652688,2nd Half,14,18:44,Maine,Providence,Providence,Gavin Hightower,"Gavin Hightower, foul personal",26-39,player_event,16,Gavin Hightower personal foul (Darius Lopes draws the foul),2,1124.0,foul_committed,personal
+6652688,2nd Half,15,18:44,Maine,Providence,Maine,Darius Lopes,"Darius Lopes, foulon",26-39,player_event,16,Gavin Hightower personal foul (Darius Lopes draws the foul),2,1124.0,foul_drawn,
+6652688,2nd Half,26,17:25,Maine,Providence,Maine,Ace Flagg,"Ace Flagg, foul shooting",26-43,player_event,27,Ace Flagg shooting foul (Ryan Mela draws the foul),2,1045.0,foul_committed,shooting
+6652688,2nd Half,27,17:25,Maine,Providence,Providence,Ryan Mela,"Ryan Mela, foulon",26-43,player_event,27,Ace Flagg shooting foul (Ryan Mela draws the foul),2,1045.0,foul_drawn,
+6652688,2nd Half,52,14:57,Maine,Providence,Providence,Miles Byrd,"Miles Byrd, foul personal",31-49,player_event,55,Miles Byrd personal foul (Killian Gribben draws the foul),2,897.0,foul_committed,personal
+6652688,2nd Half,53,14:57,Maine,Providence,Maine,Killian Gribben,"Killian Gribben, foulon",31-49,player_event,55,Miles Byrd personal foul (Killian Gribben draws the foul),2,897.0,foul_drawn,
+6652688,2nd Half,59,14:37,Maine,Providence,Providence,Samson Aletan,"Samson Aletan, foul personal",31-49,player_event,61,Samson Aletan personal foul (DeAndre Williams draws the foul),2,877.0,foul_committed,personal
+6652688,2nd Half,60,14:37,Maine,Providence,Maine,DeAndre Williams,"DeAndre Williams, foulon",31-49,player_event,61,Samson Aletan personal foul (DeAndre Williams draws the foul),2,877.0,foul_drawn,
+6652688,2nd Half,63,14:21,Maine,Providence,Maine,Ayden Evans,"Ayden Evans, foul shooting",31-49,player_event,64,Ayden Evans shooting foul (Miles Byrd draws the foul),2,861.0,foul_committed,shooting
+6652688,2nd Half,64,14:21,Maine,Providence,Providence,Miles Byrd,"Miles Byrd, foulon",31-49,player_event,64,Ayden Evans shooting foul (Miles Byrd draws the foul),2,861.0,foul_drawn,
+6652688,2nd Half,67,14:10,Maine,Providence,Providence,Gavin Hightower,"Gavin Hightower, foul personal",31-51,player_event,67,Gavin Hightower personal foul (Caleb Crawford draws the foul),2,850.0,foul_committed,personal
+6652688,2nd Half,68,14:10,Maine,Providence,Maine,Caleb Crawford,"Caleb Crawford, foulon",31-51,player_event,67,Gavin Hightower personal foul (Caleb Crawford draws the foul),2,850.0,foul_drawn,
+6652688,2nd Half,80,12:59,Maine,Providence,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foul personal",33-51,player_event,82,Villiam Garcia Adsten personal foul (Leonardo Marangon draws the foul),2,779.0,foul_committed,personal
+6652688,2nd Half,81,12:59,Maine,Providence,Providence,Leonardo Marangon,"Leonardo Marangon, foulon",33-51,player_event,82,Villiam Garcia Adsten personal foul (Leonardo Marangon draws the foul),2,779.0,foul_drawn,
+6652688,2nd Half,86,12:59,Maine,Providence,Maine,Hudson Franz,"Hudson Franz, foul personal",33-51,player_event,87,Hudson Franz personal foul (Ryan Mela draws the foul),2,779.0,foul_committed,personal
+6652688,2nd Half,87,12:59,Maine,Providence,Providence,Ryan Mela,"Ryan Mela, foulon",33-51,player_event,87,Hudson Franz personal foul (Ryan Mela draws the foul),2,779.0,foul_drawn,
+6652688,2nd Half,108,10:55,Maine,Providence,Providence,Ryan Mela,"Ryan Mela, foul personal",36-57,player_event,110,Ryan Mela personal foul (Hudson Franz draws the foul),2,655.0,foul_committed,personal
+6652688,2nd Half,109,10:55,Maine,Providence,Maine,Hudson Franz,"Hudson Franz, foulon",36-57,player_event,110,Ryan Mela personal foul (Hudson Franz draws the foul),2,655.0,foul_drawn,
+6652688,2nd Half,121,10:06,Maine,Providence,Providence,Ryan Mela,"Ryan Mela, foul personal",38-59,player_event,125,Ryan Mela personal foul (Ace Flagg draws the foul),2,606.0,foul_committed,personal
+6652688,2nd Half,122,10:06,Maine,Providence,Maine,Ace Flagg,"Ace Flagg, foulon",38-59,player_event,125,Ryan Mela personal foul (Ace Flagg draws the foul),2,606.0,foul_drawn,
+6652688,2nd Half,131,09:26,Maine,Providence,Maine,Darius Lopes,"Darius Lopes, foul shooting",39-62,player_event,135,Darius Lopes shooting foul (Javon Bardwell draws the foul),2,566.0,foul_committed,shooting
+6652688,2nd Half,132,09:26,Maine,Providence,Providence,Javon Bardwell,"Javon Bardwell, foulon",39-62,player_event,135,Darius Lopes shooting foul (Javon Bardwell draws the foul),2,566.0,foul_drawn,
+6652688,2nd Half,139,09:25,Maine,Providence,Maine,Ace Flagg,"Ace Flagg, foul personal",39-62,player_event,142,Ace Flagg personal foul (Ryan Mela draws the foul),2,565.0,foul_committed,personal
+6652688,2nd Half,140,09:25,Maine,Providence,Providence,Ryan Mela,"Ryan Mela, foulon",39-62,player_event,142,Ace Flagg personal foul (Ryan Mela draws the foul),2,565.0,foul_drawn,
+6652688,2nd Half,147,08:58,Maine,Providence,Maine,DeAndre Williams,"DeAndre Williams, foul personal",39-64,player_event,149,DeAndre Williams personal foul (Javon Bardwell draws the foul),2,538.0,foul_committed,personal
+6652688,2nd Half,148,08:58,Maine,Providence,Providence,Javon Bardwell,"Javon Bardwell, foulon",39-64,player_event,149,DeAndre Williams personal foul (Javon Bardwell draws the foul),2,538.0,foul_drawn,
+6652688,2nd Half,152,08:10,Maine,Providence,Providence,Gavin Hightower,"Gavin Hightower, foul shooting",41-69,player_event,153,Gavin Hightower shooting foul (Wesley Waddles draws the foul),2,490.0,foul_committed,shooting
+6652688,2nd Half,153,08:10,Maine,Providence,Maine,Wesley Waddles,"Wesley Waddles, foulon",41-69,player_event,153,Gavin Hightower shooting foul (Wesley Waddles draws the foul),2,490.0,foul_drawn,
+6652688,2nd Half,166,07:42,Maine,Providence,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foul shooting",41-69,player_event,167,Villiam Garcia Adsten shooting foul (Ryan Mela draws the foul),2,462.0,foul_committed,shooting
+6652688,2nd Half,167,07:42,Maine,Providence,Providence,Ryan Mela,"Ryan Mela, foulon",41-69,player_event,167,Villiam Garcia Adsten shooting foul (Ryan Mela draws the foul),2,462.0,foul_drawn,
+6652688,2nd Half,180,06:36,Maine,Providence,Providence,Ryan Mela,"Ryan Mela, foul personal",44-69,player_event,181,Ryan Mela personal foul (Villiam Garcia Adsten draws the foul),2,396.0,foul_committed,personal
+6652688,2nd Half,181,06:36,Maine,Providence,Maine,Villiam Garcia Adsten,"Villiam Garcia Adsten, foulon",44-69,player_event,181,Ryan Mela personal foul (Villiam Garcia Adsten draws the foul),2,396.0,foul_drawn,
+6652688,2nd Half,218,04:04,Maine,Providence,Providence,Miles Byrd,"Miles Byrd, foul shooting",48-79,player_event,221,Miles Byrd shooting foul (Ace Flagg draws the foul),2,244.0,foul_committed,shooting
+6652688,2nd Half,219,04:04,Maine,Providence,Maine,Ace Flagg,"Ace Flagg, foulon",48-79,player_event,221,Miles Byrd shooting foul (Ace Flagg draws the foul),2,244.0,foul_drawn,
+6652688,2nd Half,228,03:22,Maine,Providence,Providence,Jacob Bannarbie,"Jacob Bannarbie, foul personal",49-79,player_event,233,Jacob Bannarbie personal foul (Hudson Franz draws the foul),2,202.0,foul_committed,personal
+6652688,2nd Half,229,03:22,Maine,Providence,Maine,Hudson Franz,"Hudson Franz, foulon",49-79,player_event,233,Jacob Bannarbie personal foul (Hudson Franz draws the foul),2,202.0,foul_drawn,
+6652688,2nd Half,239,01:56,Maine,Providence,Providence,Javon Bardwell,"Javon Bardwell, foul personal",51-79,player_event,246,Javon Bardwell personal foul (Ayden Evans draws the foul),2,116.0,foul_committed,personal
+6652688,2nd Half,240,01:56,Maine,Providence,Maine,Ayden Evans,"Ayden Evans, foulon",51-79,player_event,246,Javon Bardwell personal foul (Ayden Evans draws the foul),2,116.0,foul_drawn,
+6652688,2nd Half,243,01:27,Maine,Providence,Providence,Jacob Bannarbie,"Jacob Bannarbie, foul shooting",53-81,player_event,249,Jacob Bannarbie shooting foul (Ayden Evans draws the foul),2,87.0,foul_committed,shooting
+6652688,2nd Half,244,01:27,Maine,Providence,Maine,Ayden Evans,"Ayden Evans, foulon",53-81,player_event,249,Jacob Bannarbie shooting foul (Ayden Evans draws the foul),2,87.0,foul_drawn,
+6652688,2nd Half,247,01:04,Maine,Providence,Providence,Gavin Hightower,"Gavin Hightower, foul shooting",55-81,player_event,252,Gavin Hightower shooting foul (Caleb Crawford draws the foul),2,64.0,foul_committed,shooting
+6652688,2nd Half,248,01:04,Maine,Providence,Maine,Caleb Crawford,"Caleb Crawford, foulon",55-81,player_event,252,Gavin Hightower shooting foul (Caleb Crawford draws the foul),2,64.0,foul_drawn,
+6652688,2nd Half,254,00:24,Maine,Providence,Providence,Gavin Hightower,"Gavin Hightower, foul personal",56-83,player_event,259,Gavin Hightower personal foul (Caleb Crawford draws the foul),2,24.0,foul_committed,personal
+6652688,2nd Half,255,00:24,Maine,Providence,Maine,Caleb Crawford,"Caleb Crawford, foulon",56-83,player_event,259,Gavin Hightower personal foul (Caleb Crawford draws the foul),2,24.0,foul_drawn,

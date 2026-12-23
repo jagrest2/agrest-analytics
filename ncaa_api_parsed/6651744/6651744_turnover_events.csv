@@ -1,0 +1,35 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651744,1st Half,15,18:36,CSUN,Kansas St.,Kansas St.,Jaden Schutt,"Jaden Schutt, turnover out of bounds",5-5,player_event,17,Jaden Schutt turnover (out of bounds),1,1116.0,turnover,player,other
+6651744,1st Half,27,16:52,CSUN,Kansas St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, turnover badpass",9-11,player_event,31,Brooklyn Hicks turnover (bad pass),1,1012.0,turnover,player,bad_pass
+6651744,1st Half,33,16:26,CSUN,Kansas St.,Kansas St.,Dezdrick Lindsay,"Dezdrick Lindsay, turnover lostball",9-11,player_event,39,Dezdrick Lindsay turnover (lost ball),1,986.0,turnover,player,lost_ball
+6651744,1st Half,54,15:32,CSUN,Kansas St.,Kansas St.,Brock Vice,"Brock Vice, turnover offensive",9-11,player_event,62,Brock Vice turnover (offensive foul),1,932.0,turnover,player,offensive
+6651744,1st Half,58,14:48,CSUN,Kansas St.,CSUN,Caleb Smith,"Caleb Smith, turnover lostball",11-14,player_event,66,Caleb Smith turnover (lost ball),1,888.0,turnover,player,lost_ball
+6651744,1st Half,83,13:31,CSUN,Kansas St.,CSUN,Emmanuel Stephen,"Emmanuel Stephen, turnover offensive",13-18,player_event,94,Emmanuel Stephen turnover (offensive foul),1,811.0,turnover,player,offensive
+6651744,1st Half,88,13:17,CSUN,Kansas St.,Kansas St.,Matt Gilhool,"Matt Gilhool, turnover offensive",13-18,player_event,99,Matt Gilhool turnover (offensive foul),1,797.0,turnover,player,offensive
+6651744,1st Half,128,10:06,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, turnover badpass",17-27,player_event,140,Josiah Davis turnover (bad pass),1,606.0,turnover,player,bad_pass
+6651744,1st Half,153,08:08,CSUN,Kansas St.,CSUN,BJ Omot,"BJ Omot, turnover lostball",21-34,player_event,167,BJ Omot turnover (lost ball),1,488.0,turnover,player,lost_ball
+6651744,1st Half,161,08:03,CSUN,Kansas St.,Kansas St.,Isaiah Abraham,"Isaiah Abraham, turnover badpass",21-34,player_event,175,Isaiah Abraham turnover (bad pass),1,483.0,turnover,player,bad_pass
+6651744,1st Half,173,06:57,CSUN,Kansas St.,CSUN,Keziah Ekissi,"Keziah Ekissi, turnover badpass",22-34,player_event,189,Keziah Ekissi turnover (bad pass),1,417.0,turnover,player,bad_pass
+6651744,1st Half,209,05:16,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, turnover traveling",22-39,player_event,228,Josiah Davis turnover (traveling),1,316.0,turnover,player,travel
+6651744,1st Half,255,02:14,CSUN,Kansas St.,Kansas St.,Devin Hutcherson,"Devin Hutcherson, turnover badpass",26-52,player_event,275,Devin Hutcherson turnover (bad pass),1,134.0,turnover,player,bad_pass
+6651744,1st Half,259,02:04,CSUN,Kansas St.,Kansas St.,Jaden Schutt,"Jaden Schutt, turnover lostball",26-52,player_event,280,Jaden Schutt turnover (lost ball),1,124.0,turnover,player,lost_ball
+6651744,1st Half,261,02:02,CSUN,Kansas St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, turnover traveling",26-52,player_event,282,Brooklyn Hicks turnover (traveling),1,122.0,turnover,player,travel
+6651744,1st Half,266,01:33,CSUN,Kansas St.,CSUN,Mikah Ballew,"Mikah Ballew, turnover traveling",26-52,player_event,288,Mikah Ballew turnover (traveling),1,93.0,turnover,player,travel
+6651744,2nd Half,11,19:09,CSUN,Kansas St.,Kansas St.,Dezdrick Lindsay,"Dezdrick Lindsay, turnover lostball",30-57,player_event,11,Dezdrick Lindsay turnover (lost ball),2,1149.0,turnover,player,lost_ball
+6651744,2nd Half,17,18:43,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, turnover badpass",31-57,player_event,16,Brandon Rechsteiner turnover (bad pass),2,1123.0,turnover,player,bad_pass
+6651744,2nd Half,19,18:37,CSUN,Kansas St.,CSUN,Jael Martin,"Jael Martin, turnover offensive",31-57,player_event,18,Jael Martin turnover (offensive foul),2,1117.0,turnover,player,offensive
+6651744,2nd Half,40,17:40,CSUN,Kansas St.,CSUN,BJ Omot,"BJ Omot, turnover lostball",31-59,player_event,39,BJ Omot turnover (lost ball),2,1060.0,turnover,player,lost_ball
+6651744,2nd Half,55,16:28,CSUN,Kansas St.,Kansas St.,Jaylen Alexander,"Jaylen Alexander, turnover badpass",35-62,player_event,54,Jaylen Alexander turnover (bad pass),2,988.0,turnover,player,bad_pass
+6651744,2nd Half,71,15:43,CSUN,Kansas St.,Kansas St.,Wildcats,"Wildcats, turnover shot clock violation",38-62,player_event,70,Wildcats turnover (shot clock violation),2,943.0,turnover,player,other
+6651744,2nd Half,72,15:09,CSUN,Kansas St.,CSUN,Matadors,"Matadors, turnover shot clock violation",38-62,player_event,71,Matadors turnover (shot clock violation),2,909.0,turnover,player,other
+6651744,2nd Half,87,14:05,CSUN,Kansas St.,Kansas St.,Pape N'Diaye,"Pape N'Diaye, turnover offensive",40-62,player_event,85,Pape N'Diaye turnover (offensive foul),2,845.0,turnover,player,offensive
+6651744,2nd Half,90,13:49,CSUN,Kansas St.,Kansas St.,Pape N'Diaye,"Pape N'Diaye, turnover lostball",40-62,player_event,89,Pape N'Diaye turnover (lost ball),2,829.0,turnover,player,lost_ball
+6651744,2nd Half,98,13:25,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, turnover badpass",40-62,player_event,97,Josiah Davis turnover (bad pass),2,805.0,turnover,player,bad_pass
+6651744,2nd Half,100,13:17,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, turnover lostball",40-62,player_event,99,Brandon Rechsteiner turnover (lost ball),2,797.0,turnover,player,lost_ball
+6651744,2nd Half,121,12:22,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, turnover badpass",42-62,player_event,122,Josiah Davis turnover (bad pass),2,742.0,turnover,player,bad_pass
+6651744,2nd Half,147,10:04,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, turnover lostball",47-68,player_event,149,Brandon Rechsteiner turnover (lost ball),2,604.0,turnover,player,lost_ball
+6651744,2nd Half,183,07:43,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, turnover badpass",56-72,player_event,185,Josiah Davis turnover (bad pass),2,463.0,turnover,player,bad_pass
+6651744,2nd Half,206,06:20,CSUN,Kansas St.,Kansas St.,Dezdrick Lindsay,"Dezdrick Lindsay, turnover badpass",61-78,player_event,209,Dezdrick Lindsay turnover (bad pass),2,380.0,turnover,player,bad_pass
+6651744,2nd Half,237,04:22,CSUN,Kansas St.,Kansas St.,Brandon Rechsteiner,"Brandon Rechsteiner, turnover lostball",68-86,player_event,239,Brandon Rechsteiner turnover (lost ball),2,262.0,turnover,player,lost_ball
+6651744,2nd Half,250,03:00,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, turnover badpass",73-90,player_event,251,Josiah Davis turnover (bad pass),2,180.0,turnover,player,bad_pass
+6651744,2nd Half,268,02:09,CSUN,Kansas St.,CSUN,Josiah Davis,"Josiah Davis, turnover out of bounds",75-92,player_event,272,Josiah Davis turnover (out of bounds),2,129.0,turnover,player,other

@@ -1,0 +1,39 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651674,1st Half,2,19:43,Jessup,Sacramento St.,Jessup,Cayden McDaniel,"Cayden McDaniel, turnover lostball",0-0,player_event,2,Cayden McDaniel turnover (lost ball),1,1183.0,turnover,player,lost_ball
+6651674,1st Half,6,19:27,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, turnover lostball",0-2,player_event,6,Amarlie Wilkinson turnover (lost ball),1,1167.0,turnover,player,lost_ball
+6651674,1st Half,18,18:42,Jessup,Sacramento St.,Sacramento St.,Marcus Wilson,"Marcus Wilson, turnover out of bounds",0-3,player_event,20,Marcus Wilson turnover (out of bounds),1,1122.0,turnover,player,other
+6651674,1st Half,27,17:55,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, turnover badpass",0-5,player_event,29,Osiris Grady turnover (bad pass),1,1075.0,turnover,player,bad_pass
+6651674,1st Half,37,17:04,Jessup,Sacramento St.,Sacramento St.,Osiris Grady,"Osiris Grady, turnover lostball",4-5,player_event,40,Osiris Grady turnover (lost ball),1,1024.0,turnover,player,lost_ball
+6651674,1st Half,41,16:46,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, turnover badpass",4-5,player_event,45,Mikey Williams turnover (bad pass),1,1006.0,turnover,player,bad_pass
+6651674,1st Half,54,16:10,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, turnover badpass",7-5,player_event,58,Mikey Williams turnover (bad pass),1,970.0,turnover,player,bad_pass
+6651674,1st Half,67,15:16,Jessup,Sacramento St.,Jessup,Michael Brown,"Michael Brown, turnover lostball",7-7,player_event,70,Michael Brown turnover (lost ball),1,916.0,turnover,player,lost_ball
+6651674,1st Half,80,13:42,Jessup,Sacramento St.,Sacramento St.,Ridvan Tutic,"Ridvan Tutic, turnover offensive",10-10,player_event,85,Ridvan Tutic turnover (offensive foul),1,822.0,turnover,player,offensive
+6651674,1st Half,85,13:07,Jessup,Sacramento St.,Jessup,Kendall Connor,"Kendall Connor, turnover badpass",12-10,player_event,91,Kendall Connor turnover (bad pass),1,787.0,turnover,player,bad_pass
+6651674,1st Half,88,12:57,Jessup,Sacramento St.,Jessup,Cayden McDaniel,"Cayden McDaniel, turnover badpass",12-13,player_event,94,Cayden McDaniel turnover (bad pass),1,777.0,turnover,player,bad_pass
+6651674,1st Half,93,12:54,Jessup,Sacramento St.,Sacramento St.,Ridvan Tutic,"Ridvan Tutic, turnover offensive",12-13,player_event,99,Ridvan Tutic turnover (offensive foul),1,774.0,turnover,player,offensive
+6651674,1st Half,105,11:58,Jessup,Sacramento St.,Jessup,Curro Segura,"Curro Segura, turnover traveling",14-15,player_event,110,Curro Segura turnover (traveling),1,718.0,turnover,player,travel
+6651674,1st Half,121,10:48,Jessup,Sacramento St.,Jessup,Wyatt Studer,"Wyatt Studer, turnover out of bounds",16-15,player_event,127,Wyatt Studer turnover (out of bounds),1,648.0,turnover,player,other
+6651674,1st Half,131,10:29,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, turnover lostball",16-18,player_event,136,Amarlie Wilkinson turnover (lost ball),1,629.0,turnover,player,lost_ball
+6651674,1st Half,138,09:46,Jessup,Sacramento St.,Sacramento St.,Joao Das Chagas,"Joao Das Chagas, turnover lostball",18-18,player_event,143,Joao Das Chagas turnover (lost ball),1,586.0,turnover,player,lost_ball
+6651674,1st Half,144,09:16,Jessup,Sacramento St.,Jessup,Tom Parsons,"Tom Parsons, turnover lostball",20-20,player_event,149,Tom Parsons turnover (lost ball),1,556.0,turnover,player,lost_ball
+6651674,1st Half,165,07:54,Jessup,Sacramento St.,Jessup,Wyatt Studer,"Wyatt Studer, turnover offensive",23-27,player_event,168,Wyatt Studer turnover (offensive foul),1,474.0,turnover,player,offensive
+6651674,1st Half,191,06:01,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, turnover lostball",27-30,player_event,193,Amarlie Wilkinson turnover (lost ball),1,361.0,turnover,player,lost_ball
+6651674,1st Half,193,05:56,Jessup,Sacramento St.,Sacramento St.,Taj Glover,"Taj Glover, turnover badpass",27-30,player_event,195,Taj Glover turnover (bad pass),1,356.0,turnover,player,bad_pass
+6651674,1st Half,213,04:32,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, turnover badpass",31-34,player_event,215,Amarlie Wilkinson turnover (bad pass),1,272.0,turnover,player,bad_pass
+6651674,1st Half,239,03:07,Jessup,Sacramento St.,Sacramento St.,Chidi Nwigwe,"Chidi Nwigwe, turnover traveling",33-39,player_event,238,Chidi Nwigwe turnover (traveling),1,187.0,turnover,player,travel
+6651674,1st Half,242,02:46,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, turnover badpass",33-39,player_event,242,Mikey Williams turnover (bad pass),1,166.0,turnover,player,bad_pass
+6651674,1st Half,244,02:43,Jessup,Sacramento St.,Jessup,Amarlie Wilkinson,"Amarlie Wilkinson, turnover badpass",33-39,player_event,244,Amarlie Wilkinson turnover (bad pass),1,163.0,turnover,player,bad_pass
+6651674,2nd Half,18,19:11,Jessup,Sacramento St.,Sacramento St.,Marcus Wilson,"Marcus Wilson, turnover badpass",44-50,player_event,17,Marcus Wilson turnover (bad pass),2,1151.0,turnover,player,bad_pass
+6651674,2nd Half,30,18:08,Jessup,Sacramento St.,Sacramento St.,Marcus Wilson,"Marcus Wilson, turnover lostball",46-52,player_event,28,Marcus Wilson turnover (lost ball),2,1088.0,turnover,player,lost_ball
+6651674,2nd Half,43,16:50,Jessup,Sacramento St.,Jessup,Cayden McDaniel,"Cayden McDaniel, turnover badpass",46-54,player_event,45,Cayden McDaniel turnover (bad pass),2,1010.0,turnover,player,bad_pass
+6651674,2nd Half,54,15:37,Jessup,Sacramento St.,Jessup,Curro Segura,"Curro Segura, turnover lostball",48-58,player_event,57,Curro Segura turnover (lost ball),2,937.0,turnover,player,lost_ball
+6651674,2nd Half,101,12:23,Jessup,Sacramento St.,Sacramento St.,Larry Hughes II,"Larry Hughes II, turnover lostball",58-66,player_event,102,Larry Hughes II turnover (lost ball),2,743.0,turnover,player,lost_ball
+6651674,2nd Half,119,10:40,Jessup,Sacramento St.,Jessup,Cayden McDaniel,"Cayden McDaniel, turnover badpass",60-66,player_event,126,Cayden McDaniel turnover (bad pass),2,640.0,turnover,player,bad_pass
+6651674,2nd Half,144,09:31,Jessup,Sacramento St.,Jessup,Aleksandar Mitrovic,"Aleksandar Mitrovic, turnover traveling",61-67,player_event,148,Aleksandar Mitrovic turnover (traveling),2,571.0,turnover,player,travel
+6651674,2nd Half,149,09:14,Jessup,Sacramento St.,Sacramento St.,Mikey Williams,"Mikey Williams, turnover offensive",61-67,player_event,153,Mikey Williams turnover (offensive foul),2,554.0,turnover,player,offensive
+6651674,2nd Half,189,06:19,Jessup,Sacramento St.,Sacramento St.,Ridvan Tutic,"Ridvan Tutic, turnover lostball",66-79,player_event,189,Ridvan Tutic turnover (lost ball),2,379.0,turnover,player,lost_ball
+6651674,2nd Half,191,06:13,Jessup,Sacramento St.,Jessup,Aleksandar Mitrovic,"Aleksandar Mitrovic, turnover badpass",66-79,player_event,191,Aleksandar Mitrovic turnover (bad pass),2,373.0,turnover,player,bad_pass
+6651674,2nd Half,218,04:31,Jessup,Sacramento St.,Sacramento St.,Marcus Wilson,"Marcus Wilson, turnover badpass",68-84,player_event,216,Marcus Wilson turnover (bad pass),2,271.0,turnover,player,bad_pass
+6651674,2nd Half,267,02:21,Jessup,Sacramento St.,Jessup,Murphy Rodgers,"Murphy Rodgers, turnover badpass",71-89,player_event,268,Murphy Rodgers turnover (bad pass),2,141.0,turnover,player,bad_pass
+6651674,2nd Half,281,01:05,Jessup,Sacramento St.,Sacramento St.,Mason Hunt,"Mason Hunt, turnover lostball",72-90,player_event,282,Mason Hunt turnover (lost ball),2,65.0,turnover,player,lost_ball
+6651674,2nd Half,287,00:26,Jessup,Sacramento St.,Jessup,Tyler Lopez,"Tyler Lopez, turnover badpass",74-90,player_event,289,Tyler Lopez turnover (bad pass),2,26.0,turnover,player,bad_pass

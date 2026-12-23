@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6653555,1st Half,164,06:59:00,UMBC,George Mason,George Mason,Shane Pendergrass,"Shane Pendergrass, freethrow 2of2 fromturnover;  made",15-26,player_event,1,419.0,free_throw,2,2,made,False,False,True
+6653555,1st Half,167,06:59:00,UMBC,George Mason,George Mason,Shane Pendergrass,"Shane Pendergrass, freethrow 1of2 fromturnover;  made",15-25,player_event,1,419.0,free_throw,1,2,made,False,False,True
+6653555,1st Half,185,06:22:00,UMBC,George Mason,George Mason,Shane Pendergrass,"Shane Pendergrass, freethrow 1of1 2ndchance;  made",15-29,player_event,1,382.0,free_throw,1,1,made,False,True,False
+6653555,1st Half,227,03:19:00,UMBC,George Mason,George Mason,Emmanuel Kanga,"Emmanuel Kanga, freethrow 1of1 2ndchance;  missed",20-29,player_event,1,199.0,free_throw,1,1,missed,False,True,False
+6653555,2nd Half,30,17:27:00,UMBC,George Mason,George Mason,Efeosa Oliogu-Elabor,"Efeosa Oliogu-Elabor, freethrow 1of1 fastbreak;fromturnover;  made",32-41,player_event,2,1047.0,free_throw,1,1,made,True,False,True
+6653555,2nd Half,39,17:01:00,UMBC,George Mason,George Mason,Baraka Okojie,"Baraka Okojie, freethrow 2of2   made",32-43,player_event,2,1021.0,free_throw,2,2,made,False,False,False
+6653555,2nd Half,41,17:01:00,UMBC,George Mason,George Mason,Baraka Okojie,"Baraka Okojie, freethrow 1of2   made",32-42,player_event,2,1021.0,free_throw,1,2,made,False,False,False
+6653555,2nd Half,80,13:47:00,UMBC,George Mason,George Mason,Brayden O'Connor,"Brayden O'Connor, freethrow 1of2   made",34-52,player_event,2,827.0,free_throw,1,2,made,False,False,False
+6653555,2nd Half,84,13:47:00,UMBC,George Mason,George Mason,Brayden O'Connor,"Brayden O'Connor, freethrow 2of2   made",34-53,player_event,2,827.0,free_throw,2,2,made,False,False,False
+6653555,2nd Half,101,12:01:00,UMBC,George Mason,George Mason,Makhai Valentine,"Makhai Valentine, freethrow 2of2   made",34-56,player_event,2,721.0,free_throw,2,2,made,False,False,False
+6653555,2nd Half,113,12:01:00,UMBC,George Mason,George Mason,Makhai Valentine,"Makhai Valentine, freethrow 1of2   missed",34-55,player_event,2,721.0,free_throw,1,2,missed,False,False,False
+6653555,2nd Half,120,11:13:00,UMBC,George Mason,George Mason,Makhai Valentine,"Makhai Valentine, freethrow 1of1   made",36-60,player_event,2,673.0,free_throw,1,1,made,False,False,False
+6653555,2nd Half,131,10:48:00,UMBC,George Mason,UMBC,Riley Jacobs,"Riley Jacobs, freethrow 1of2 2ndchance;  made",37-60,player_event,2,648.0,free_throw,1,2,made,False,True,False
+6653555,2nd Half,132,10:47:00,UMBC,George Mason,UMBC,Riley Jacobs,"Riley Jacobs, freethrow 2of2 2ndchance;  missed",37-60,player_event,2,647.0,free_throw,2,2,missed,False,True,False
+6653555,2nd Half,136,10:21:00,UMBC,George Mason,George Mason,Makhai Valentine,"Makhai Valentine, freethrow 1of2 fromturnover;  made",37-61,player_event,2,621.0,free_throw,1,2,made,False,False,True
+6653555,2nd Half,140,10:21:00,UMBC,George Mason,George Mason,Makhai Valentine,"Makhai Valentine, freethrow 2of2 fromturnover;  missed",37-61,player_event,2,621.0,free_throw,2,2,missed,False,False,True
+6653555,2nd Half,159,08:01:00,UMBC,George Mason,George Mason,Makhai Valentine,"Makhai Valentine, freethrow 1of2 fastbreak;fromturnover;  made",45-62,player_event,2,481.0,free_throw,1,2,made,True,False,True
+6653555,2nd Half,169,08:01:00,UMBC,George Mason,George Mason,Makhai Valentine,"Makhai Valentine, freethrow 2of2 fastbreak;fromturnover;  made",45-63,player_event,2,481.0,free_throw,2,2,made,True,False,True
+6653555,2nd Half,178,07:31:00,UMBC,George Mason,UMBC,Riley Jacobs,"Riley Jacobs, freethrow 1of1 2ndchance;  made",48-63,player_event,2,451.0,free_throw,1,1,made,False,True,False
+6653555,2nd Half,186,06:38:00,UMBC,George Mason,George Mason,Emmanuel Kanga,"Emmanuel Kanga, freethrow 2of2   made",48-65,player_event,2,398.0,free_throw,2,2,made,False,False,False
+6653555,2nd Half,190,06:38:00,UMBC,George Mason,George Mason,Emmanuel Kanga,"Emmanuel Kanga, freethrow 1of2   made",48-64,player_event,2,398.0,free_throw,1,2,made,False,False,False
+6653555,2nd Half,219,03:50:00,UMBC,George Mason,George Mason,Brayden O'Connor,"Brayden O'Connor, freethrow 1of2 fastbreak;  made",48-72,player_event,2,230.0,free_throw,1,2,made,True,False,False
+6653555,2nd Half,220,03:50:00,UMBC,George Mason,George Mason,Brayden O'Connor,"Brayden O'Connor, freethrow 2of2 fastbreak;  made",48-73,player_event,2,230.0,free_throw,2,2,made,True,False,False
+6653555,2nd Half,239,02:41:00,UMBC,George Mason,UMBC,Devin Ceaser,"Devin Ceaser, freethrow 1of2 fastbreak;  made",49-73,player_event,2,161.0,free_throw,1,2,made,True,False,False
+6653555,2nd Half,241,02:41:00,UMBC,George Mason,George Mason,Michael Marcus Jr.,"Michael Marcus Jr., freethrow 1of2   missed",50-73,player_event,2,161.0,free_throw,1,2,missed,False,False,False
+6653555,2nd Half,245,02:41:00,UMBC,George Mason,George Mason,Michael Marcus Jr.,"Michael Marcus Jr., freethrow 2of2   missed",50-73,player_event,2,161.0,free_throw,2,2,missed,False,False,False
+6653555,2nd Half,247,02:41:00,UMBC,George Mason,UMBC,Devin Ceaser,"Devin Ceaser, freethrow 2of2 fastbreak;  made",50-73,player_event,2,161.0,free_throw,2,2,made,True,False,False
+6653555,2nd Half,262,01:47:00,UMBC,George Mason,UMBC,Jaiden Reynolds,"Jaiden Reynolds, freethrow 2of2   made",52-76,player_event,2,107.0,free_throw,2,2,made,False,False,False
+6653555,2nd Half,265,01:47:00,UMBC,George Mason,UMBC,Jaiden Reynolds,"Jaiden Reynolds, freethrow 1of2   made",51-76,player_event,2,107.0,free_throw,1,2,made,False,False,False

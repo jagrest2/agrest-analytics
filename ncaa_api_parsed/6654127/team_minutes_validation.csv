@@ -1,0 +1,3 @@
+team,total_seconds,players,expected_seconds,seconds_delta,total_minutes,validation
+Evansville,13500.0,9.0,13500,0.0,225.0,PASS
+Southern Ind.,,,13500,,,FAIL

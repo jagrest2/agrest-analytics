@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651444,1st Half,10,18:40,Campbell,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, turnover lostball",0-0,player_event,14,Ven-Allen Lubin turnover (lost ball),1,1120.0,turnover,player,lost_ball
+6651444,1st Half,33,16:43,Campbell,NC State,NC State,Darius Adams,"Darius Adams, turnover badpass",7-1,player_event,38,Darius Adams turnover (bad pass),1,1003.0,turnover,player,bad_pass
+6651444,1st Half,35,16:24,Campbell,NC State,Campbell,Rashawn Inglemon,"Rashawn Inglemon, turnover badpass",7-1,player_event,40,Rashawn Inglemon turnover (bad pass),1,984.0,turnover,player,bad_pass
+6651444,1st Half,42,15:51,Campbell,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, turnover lostball",7-1,player_event,48,Ven-Allen Lubin turnover (lost ball),1,951.0,turnover,player,lost_ball
+6651444,1st Half,62,13:23,Campbell,NC State,Campbell,Andre Wright Jr.,"Andre Wright Jr., turnover lostball",10-9,player_event,72,Andre Wright Jr. turnover (lost ball),1,803.0,turnover,player,lost_ball
+6651444,1st Half,69,12:36,Campbell,NC State,Campbell,Rashawn Inglemon,"Rashawn Inglemon, turnover lostball",10-11,player_event,81,Rashawn Inglemon turnover (lost ball),1,756.0,turnover,player,lost_ball
+6651444,1st Half,71,12:33,Campbell,NC State,NC State,Eemeli Yalaho,"Eemeli Yalaho, turnover out of bounds",10-11,player_event,83,Eemeli Yalaho turnover (out of bounds),1,753.0,turnover,player,other
+6651444,1st Half,86,11:25,Campbell,NC State,NC State,Eemeli Yalaho,"Eemeli Yalaho, turnover lostball",14-13,player_event,98,Eemeli Yalaho turnover (lost ball),1,685.0,turnover,player,lost_ball
+6651444,1st Half,90,11:03,Campbell,NC State,NC State,Christian Hammond,"Christian Hammond, turnover lostball",16-13,player_event,102,Christian Hammond turnover (lost ball),1,663.0,turnover,player,lost_ball
+6651444,1st Half,111,10:02,Campbell,NC State,NC State,Ven-Allen Lubin,"Ven-Allen Lubin, turnover offensive",16-15,player_event,123,Ven-Allen Lubin turnover (offensive foul),1,602.0,turnover,player,offensive
+6651444,1st Half,115,09:27,Campbell,NC State,Campbell,Andre Wright Jr.,"Andre Wright Jr., turnover badpass",16-18,player_event,128,Andre Wright Jr. turnover (bad pass),1,567.0,turnover,player,bad_pass
+6651444,1st Half,122,08:38,Campbell,NC State,Campbell,Andre Wright Jr.,"Andre Wright Jr., turnover out of bounds",16-21,player_event,136,Andre Wright Jr. turnover (out of bounds),1,518.0,turnover,player,other
+6651444,1st Half,159,05:47,Campbell,NC State,Campbell,Karson Rogers,"Karson Rogers, turnover lostball",16-32,player_event,176,Karson Rogers turnover (lost ball),1,347.0,turnover,player,lost_ball
+6651444,1st Half,172,05:16,Campbell,NC State,Campbell,Luka Savanovic,"Luka Savanovic, turnover lostball",16-34,player_event,189,Luka Savanovic turnover (lost ball),1,316.0,turnover,player,lost_ball
+6651444,1st Half,205,02:52,Campbell,NC State,NC State,Zymicah Wilkins,"Zymicah Wilkins, turnover offensive",18-37,player_event,228,Zymicah Wilkins turnover (offensive foul),1,172.0,turnover,player,offensive
+6651444,1st Half,220,01:14,Campbell,NC State,Campbell,Andre Wright Jr.,"Andre Wright Jr., turnover lostball",18-39,player_event,247,Andre Wright Jr. turnover (lost ball),1,74.0,turnover,player,lost_ball
+6651444,1st Half,236,00:35,Campbell,NC State,NC State,Christian Hammond,"Christian Hammond, turnover offensive",19-41,player_event,262,Christian Hammond turnover (offensive foul),1,35.0,turnover,player,offensive
+6651444,1st Half,239,00:04,Campbell,NC State,Campbell,Fighting Camels,"Fighting Camels, turnover shot clock violation",19-41,player_event,266,Fighting Camels turnover (shot clock violation),1,4.0,turnover,player,other
+6651444,2nd Half,50,15:21,Campbell,NC State,NC State,Preston Edmead,"Preston Edmead, turnover lostball",28-55,player_event,55,Preston Edmead turnover (lost ball),2,921.0,turnover,player,lost_ball
+6651444,2nd Half,77,13:44,Campbell,NC State,NC State,Christian Hammond,"Christian Hammond, turnover lostball",30-58,player_event,81,Christian Hammond turnover (lost ball),2,824.0,turnover,player,lost_ball
+6651444,2nd Half,190,04:01,Campbell,NC State,Campbell,Ben Ritger,"Ben Ritger, turnover badpass",53-80,player_event,198,Ben Ritger turnover (bad pass),2,241.0,turnover,player,bad_pass
+6651444,2nd Half,203,02:58,Campbell,NC State,NC State,"Paul McNeil, Jr.","Paul McNeil, Jr., turnover out of bounds",56-80,player_event,214,"Paul McNeil, Jr. turnover (out of bounds)",2,178.0,turnover,player,other
+6651444,2nd Half,219,01:31,Campbell,NC State,NC State,Kingston Whitty,"Kingston Whitty, turnover badpass",59-83,player_event,231,Kingston Whitty turnover (bad pass),2,91.0,turnover,player,bad_pass

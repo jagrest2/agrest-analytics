@@ -1,0 +1,61 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652371,1st Half,7,18:46,Stonehill,Fordham,Stonehill,Team,"Team, rebound defensive",2-2,player_event,8,Team defensive rebound,1,1126.0,rebound,defensive,team,False
+6652371,1st Half,11,18:22,Stonehill,Fordham,Stonehill,Pearse McGuinn,"Pearse McGuinn, rebound defensive",4-2,player_event,12,Pearse McGuinn defensive rebound,1,1102.0,rebound,defensive,player,False
+6652371,1st Half,16,17:41,Stonehill,Fordham,Stonehill,Felipe Patino,"Felipe Patino, rebound defensive",4-4,player_event,18,Felipe Patino defensive rebound,1,1061.0,rebound,defensive,player,False
+6652371,1st Half,38,15:49,Stonehill,Fordham,Stonehill,Pearse McGuinn,"Pearse McGuinn, rebound defensive",6-7,player_event,41,Pearse McGuinn defensive rebound,1,949.0,rebound,defensive,player,False
+6652371,1st Half,42,15:16,Stonehill,Fordham,Stonehill,Eli Greenberg,"Eli Greenberg, rebound defensive",9-7,player_event,46,Eli Greenberg defensive rebound,1,916.0,rebound,defensive,player,False
+6652371,1st Half,46,15:09,Stonehill,Fordham,Stonehill,Pearse McGuinn,"Pearse McGuinn, rebound defensive",9-7,player_event,51,Pearse McGuinn defensive rebound,1,909.0,rebound,defensive,player,False
+6652371,1st Half,48,14:50,Stonehill,Fordham,Fordham,Akira Jacobs,"Akira Jacobs, rebound defensive",9-7,player_event,54,Akira Jacobs defensive rebound,1,890.0,rebound,defensive,player,False
+6652371,1st Half,71,13:57,Stonehill,Fordham,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., rebound defensive",11-9,player_event,77,Anquan Boldin Jr. defensive rebound,1,837.0,rebound,defensive,player,False
+6652371,1st Half,74,12:45,Stonehill,Fordham,Fordham,Jack Whitbourn,"Jack Whitbourn, rebound defensive",13-9,player_event,81,Jack Whitbourn defensive rebound,1,765.0,rebound,defensive,player,False
+6652371,1st Half,76,12:40,Stonehill,Fordham,Stonehill,Jack Medalie,"Jack Medalie, rebound defensive",13-9,player_event,84,Jack Medalie defensive rebound,1,760.0,rebound,defensive,player,False
+6652371,1st Half,78,12:26,Stonehill,Fordham,Fordham,Kelvin Odih,"Kelvin Odih, rebound defensive",13-9,player_event,87,Kelvin Odih defensive rebound,1,746.0,rebound,defensive,player,False
+6652371,1st Half,80,12:11,Stonehill,Fordham,Fordham,Team,"Team, rebound defensive",13-9,player_event,90,Team defensive rebound,1,731.0,rebound,defensive,team,False
+6652371,1st Half,108,10:14,Stonehill,Fordham,Stonehill,Team,"Team, rebound defensive",15-13,player_event,117,Team defensive rebound,1,614.0,rebound,defensive,team,False
+6652371,1st Half,120,09:52,Stonehill,Fordham,Stonehill,Team,"Team, rebound defensive",15-16,player_event,127,Team defensive rebound,1,592.0,rebound,defensive,team,False
+6652371,1st Half,122,09:50,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",15-16,player_event,129,Rikus Schulte defensive rebound,1,590.0,rebound,defensive,player,False
+6652371,1st Half,126,08:58,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",15-19,player_event,134,Rikus Schulte defensive rebound,1,538.0,rebound,defensive,player,False
+6652371,1st Half,128,08:50,Stonehill,Fordham,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., rebound defensive",15-19,player_event,137,Anquan Boldin Jr. defensive rebound,1,530.0,rebound,defensive,player,False
+6652371,1st Half,130,08:31,Stonehill,Fordham,Stonehill,Anquan Boldin Jr.,"Anquan Boldin Jr., rebound defensive",15-19,player_event,140,Anquan Boldin Jr. defensive rebound,1,511.0,rebound,defensive,player,False
+6652371,1st Half,140,08:25,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",15-19,player_event,151,Rikus Schulte defensive rebound,1,505.0,rebound,defensive,player,False
+6652371,1st Half,142,08:09,Stonehill,Fordham,Fordham,Abass Bodija,"Abass Bodija, rebound defensive",15-19,player_event,154,Abass Bodija defensive rebound,1,489.0,rebound,defensive,player,False
+6652371,1st Half,146,08:08,Stonehill,Fordham,Fordham,Team,"Team, rebound defensive",15-19,player_event,157,Team defensive rebound,1,488.0,rebound,defensive,team,False
+6652371,1st Half,152,07:43,Stonehill,Fordham,Fordham,Jack Whitbourn,"Jack Whitbourn, rebound defensive",15-20,player_event,164,Jack Whitbourn defensive rebound,1,463.0,rebound,defensive,player,False
+6652371,1st Half,164,07:01,Stonehill,Fordham,Stonehill,Jack Medalie,"Jack Medalie, rebound defensive",15-20,player_event,176,Jack Medalie defensive rebound,1,421.0,rebound,defensive,player,False
+6652371,1st Half,167,06:38,Stonehill,Fordham,Stonehill,Ewan Steele,"Ewan Steele, rebound defensive",17-20,player_event,180,Ewan Steele defensive rebound,1,398.0,rebound,defensive,player,False
+6652371,1st Half,169,06:17,Stonehill,Fordham,Fordham,Amir Lindsey,"Amir Lindsey, rebound defensive",17-20,player_event,183,Amir Lindsey defensive rebound,1,377.0,rebound,defensive,player,False
+6652371,1st Half,173,05:33,Stonehill,Fordham,Fordham,Akira Jacobs,"Akira Jacobs, rebound defensive",17-22,player_event,188,Akira Jacobs defensive rebound,1,333.0,rebound,defensive,player,False
+6652371,1st Half,175,05:16,Stonehill,Fordham,Fordham,Jack Whitbourn,"Jack Whitbourn, rebound defensive",17-22,player_event,191,Jack Whitbourn defensive rebound,1,316.0,rebound,defensive,player,False
+6652371,1st Half,187,05:11,Stonehill,Fordham,Fordham,Team,"Team, rebound defensive",17-22,player_event,201,Team defensive rebound,1,311.0,rebound,defensive,team,False
+6652371,1st Half,196,04:30,Stonehill,Fordham,Fordham,Jack Whitbourn,"Jack Whitbourn, rebound defensive",19-23,player_event,211,Jack Whitbourn defensive rebound,1,270.0,rebound,defensive,player,False
+6652371,1st Half,213,03:19,Stonehill,Fordham,Stonehill,Amare Allen,"Amare Allen, rebound defensive",23-25,player_event,227,Amare Allen defensive rebound,1,199.0,rebound,defensive,player,False
+6652371,1st Half,218,02:07,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",25-25,player_event,233,Rikus Schulte defensive rebound,1,127.0,rebound,defensive,player,False
+6652371,1st Half,224,01:28,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",25-28,player_event,240,Rikus Schulte defensive rebound,1,88.0,rebound,defensive,player,False
+6652371,1st Half,234,01:01,Stonehill,Fordham,Stonehill,Team,"Team, rebound defensive",27-30,player_event,250,Team defensive rebound,1,61.0,rebound,defensive,team,False
+6652371,1st Half,238,00:54,Stonehill,Fordham,Stonehill,Ewan Steele,"Ewan Steele, rebound defensive",27-30,player_event,255,Ewan Steele defensive rebound,1,54.0,rebound,defensive,player,False
+6652371,1st Half,241,00:00,Stonehill,Fordham,Stonehill,Jack Medalie,"Jack Medalie, rebound defensive",30-30,player_event,259,Jack Medalie defensive rebound,1,0.0,rebound,defensive,player,False
+6652371,2nd Half,10,19:39,Stonehill,Fordham,Fordham,Lateef Patrick Jr,"Lateef Patrick Jr, rebound defensive",30-30,player_event,11,Lateef Patrick Jr defensive rebound,2,1179.0,rebound,defensive,player,False
+6652371,2nd Half,20,18:00,Stonehill,Fordham,Fordham,Abass Bodija,"Abass Bodija, rebound defensive",33-37,player_event,22,Abass Bodija defensive rebound,2,1080.0,rebound,defensive,player,False
+6652371,2nd Half,32,17:05,Stonehill,Fordham,Stonehill,Team,"Team, rebound defensive",33-40,player_event,33,Team defensive rebound,2,1025.0,rebound,defensive,team,False
+6652371,2nd Half,34,16:44,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",33-40,player_event,36,Rikus Schulte defensive rebound,2,1004.0,rebound,defensive,player,False
+6652371,2nd Half,54,14:26,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",37-50,player_event,57,Rikus Schulte defensive rebound,2,866.0,rebound,defensive,player,False
+6652371,2nd Half,60,13:22,Stonehill,Fordham,Stonehill,Team,"Team, rebound defensive",39-54,player_event,64,Team defensive rebound,2,802.0,rebound,defensive,team,False
+6652371,2nd Half,77,12:04,Stonehill,Fordham,Fordham,Abass Bodija,"Abass Bodija, rebound defensive",42-58,player_event,81,Abass Bodija defensive rebound,2,724.0,rebound,defensive,player,False
+6652371,2nd Half,89,11:32,Stonehill,Fordham,Fordham,Hassan Koureissi,"Hassan Koureissi, rebound defensive",42-58,player_event,94,Hassan Koureissi defensive rebound,2,692.0,rebound,defensive,player,False
+6652371,2nd Half,93,10:52,Stonehill,Fordham,Fordham,Jack Whitbourn,"Jack Whitbourn, rebound defensive",42-61,player_event,99,Jack Whitbourn defensive rebound,2,652.0,rebound,defensive,player,False
+6652371,2nd Half,100,10:20,Stonehill,Fordham,Stonehill,Team,"Team, rebound defensive",42-63,player_event,104,Team defensive rebound,2,620.0,rebound,defensive,team,False
+6652371,2nd Half,113,09:35,Stonehill,Fordham,Stonehill,Jack Medalie,"Jack Medalie, rebound defensive",46-65,player_event,118,Jack Medalie defensive rebound,2,575.0,rebound,defensive,player,False
+6652371,2nd Half,117,09:06,Stonehill,Fordham,Fordham,Kelvin Odih,"Kelvin Odih, rebound defensive",49-65,player_event,123,Kelvin Odih defensive rebound,2,546.0,rebound,defensive,player,False
+6652371,2nd Half,121,08:51,Stonehill,Fordham,Stonehill,Amare Allen,"Amare Allen, rebound defensive",49-65,player_event,127,Amare Allen defensive rebound,2,531.0,rebound,defensive,player,False
+6652371,2nd Half,123,08:30,Stonehill,Fordham,Fordham,Lateef Patrick Jr,"Lateef Patrick Jr, rebound defensive",49-65,player_event,130,Lateef Patrick Jr defensive rebound,2,510.0,rebound,defensive,player,False
+6652371,2nd Half,125,08:19,Stonehill,Fordham,Stonehill,Trenton Ruth,"Trenton Ruth, rebound defensive",49-65,player_event,133,Trenton Ruth defensive rebound,2,499.0,rebound,defensive,player,False
+6652371,2nd Half,142,07:44,Stonehill,Fordham,Stonehill,Jack Medalie,"Jack Medalie, rebound defensive",51-67,player_event,149,Jack Medalie defensive rebound,2,464.0,rebound,defensive,player,False
+6652371,2nd Half,154,06:51,Stonehill,Fordham,Fordham,Amir Lindsey,"Amir Lindsey, rebound defensive",54-67,player_event,160,Amir Lindsey defensive rebound,2,411.0,rebound,defensive,player,False
+6652371,2nd Half,164,06:36,Stonehill,Fordham,Fordham,Abass Bodija,"Abass Bodija, rebound defensive",55-67,player_event,169,Abass Bodija defensive rebound,2,396.0,rebound,defensive,player,False
+6652371,2nd Half,181,05:11,Stonehill,Fordham,Fordham,Abass Bodija,"Abass Bodija, rebound defensive",55-71,player_event,182,Abass Bodija defensive rebound,2,311.0,rebound,defensive,player,False
+6652371,2nd Half,185,04:36,Stonehill,Fordham,Fordham,Amir Lindsey,"Amir Lindsey, rebound defensive",55-71,player_event,187,Amir Lindsey defensive rebound,2,276.0,rebound,defensive,player,False
+6652371,2nd Half,209,02:53,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",57-77,player_event,211,Rikus Schulte defensive rebound,2,173.0,rebound,defensive,player,False
+6652371,2nd Half,212,02:13,Stonehill,Fordham,Stonehill,Kemar Grant,"Kemar Grant, rebound defensive",57-79,player_event,215,Kemar Grant defensive rebound,2,133.0,rebound,defensive,player,False
+6652371,2nd Half,218,01:20,Stonehill,Fordham,Fordham,Rikus Schulte,"Rikus Schulte, rebound defensive",57-79,player_event,222,Rikus Schulte defensive rebound,2,80.0,rebound,defensive,player,False
+6652371,2nd Half,226,01:02,Stonehill,Fordham,Stonehill,Kemar Grant,"Kemar Grant, rebound defensive",57-79,player_event,231,Kemar Grant defensive rebound,2,62.0,rebound,defensive,player,False
+6652371,2nd Half,228,00:48,Stonehill,Fordham,Fordham,Hassan Koureissi,"Hassan Koureissi, rebound defensive",57-79,player_event,234,Hassan Koureissi defensive rebound,2,48.0,rebound,defensive,player,False

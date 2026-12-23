@@ -1,0 +1,32 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654882,1st Half,53,15:34,American,Cincinnati,Cincinnati,Adlan Elamin,"Adlan Elamin, turnover badpass",2-5,player_event,63,Adlan Elamin turnover (bad pass),1,934.0,turnover,player,bad_pass
+6654882,1st Half,78,13:41,American,Cincinnati,American,Eric Michaels,"Eric Michaels, turnover lostball",8-7,player_event,91,Eric Michaels turnover (lost ball),1,821.0,turnover,player,lost_ball
+6654882,1st Half,112,09:42,American,Cincinnati,Cincinnati,David Iweze,"David Iweze, turnover offensive",14-20,player_event,127,David Iweze turnover (offensive foul),1,582.0,turnover,player,offensive
+6654882,1st Half,137,08:27,American,Cincinnati,Cincinnati,Jayden Hastings,"Jayden Hastings, turnover badpass",16-22,player_event,153,Jayden Hastings turnover (bad pass),1,507.0,turnover,player,bad_pass
+6654882,1st Half,138,08:17,American,Cincinnati,American,Eric Michaels,"Eric Michaels, turnover offensive",16-22,player_event,154,Eric Michaels turnover (offensive foul),1,497.0,turnover,player,offensive
+6654882,1st Half,145,07:25,American,Cincinnati,Cincinnati,Jayden Hastings,"Jayden Hastings, turnover offensive",16-22,player_event,163,Jayden Hastings turnover (offensive foul),1,445.0,turnover,player,offensive
+6654882,1st Half,156,06:50,American,Cincinnati,Cincinnati,Amani Lyles,"Amani Lyles, turnover offensive",16-22,player_event,174,Amani Lyles turnover (offensive foul),1,410.0,turnover,player,offensive
+6654882,1st Half,157,06:29,American,Cincinnati,American,Eric Michaels,"Eric Michaels, turnover lostball",16-22,player_event,175,Eric Michaels turnover (lost ball),1,389.0,turnover,player,lost_ball
+6654882,1st Half,166,05:59,American,Cincinnati,American,Madden Collins,"Madden Collins, turnover lostball",16-24,player_event,184,Madden Collins turnover (lost ball),1,359.0,turnover,player,lost_ball
+6654882,1st Half,175,05:07,American,Cincinnati,American,Wyatt Nausadis,"Wyatt Nausadis, turnover lostball",19-27,player_event,193,Wyatt Nausadis turnover (lost ball),1,307.0,turnover,player,lost_ball
+6654882,1st Half,189,04:39,American,Cincinnati,American,Madden Collins,"Madden Collins, turnover badpass",19-27,player_event,208,Madden Collins turnover (bad pass),1,279.0,turnover,player,bad_pass
+6654882,1st Half,209,03:18,American,Cincinnati,American,Matt Mayock,"Matt Mayock, turnover lostball",21-32,player_event,229,Matt Mayock turnover (lost ball),1,198.0,turnover,player,lost_ball
+6654882,1st Half,227,02:46,American,Cincinnati,Cincinnati,Tyler Tejada,"Tyler Tejada, turnover lostball",23-32,player_event,246,Tyler Tejada turnover (lost ball),1,166.0,turnover,player,lost_ball
+6654882,1st Half,235,02:06,American,Cincinnati,Cincinnati,Riley Allenspach,"Riley Allenspach, turnover lostball",26-32,player_event,254,Riley Allenspach turnover (lost ball),1,126.0,turnover,player,lost_ball
+6654882,1st Half,236,01:59,American,Cincinnati,American,Matt Mayock,"Matt Mayock, turnover badpass",26-32,player_event,255,Matt Mayock turnover (bad pass),1,119.0,turnover,player,bad_pass
+6654882,1st Half,238,01:49,American,Cincinnati,Cincinnati,Tylen Riley,"Tylen Riley, turnover badpass",26-32,player_event,257,Tylen Riley turnover (bad pass),1,109.0,turnover,player,bad_pass
+6654882,1st Half,255,00:58,American,Cincinnati,Cincinnati,Riley Allenspach,"Riley Allenspach, turnover offensive",31-33,player_event,272,Riley Allenspach turnover (offensive foul),1,58.0,turnover,player,offensive
+6654882,2nd Half,37,17:07,American,Cincinnati,American,Madden Collins,"Madden Collins, turnover lostball",37-39,player_event,41,Madden Collins turnover (lost ball),2,1027.0,turnover,player,lost_ball
+6654882,2nd Half,95,13:20,American,Cincinnati,Cincinnati,Elijah Perryman,"Elijah Perryman, turnover badpass",39-49,player_event,104,Elijah Perryman turnover (bad pass),2,800.0,turnover,player,bad_pass
+6654882,2nd Half,139,09:38,American,Cincinnati,American,Chris Eagan,"Chris Eagan, turnover lostball",41-56,player_event,153,Chris Eagan turnover (lost ball),2,578.0,turnover,player,lost_ball
+6654882,2nd Half,162,08:11,American,Cincinnati,American,Eric Michaels,"Eric Michaels, turnover lostball",41-58,player_event,179,Eric Michaels turnover (lost ball),2,491.0,turnover,player,lost_ball
+6654882,2nd Half,169,07:56,American,Cincinnati,American,Wyatt Nausadis,"Wyatt Nausadis, turnover lostball",41-60,player_event,186,Wyatt Nausadis turnover (lost ball),2,476.0,turnover,player,lost_ball
+6654882,2nd Half,193,06:09,American,Cincinnati,American,Madden Collins,"Madden Collins, turnover badpass",45-65,player_event,209,Madden Collins turnover (bad pass),2,369.0,turnover,player,bad_pass
+6654882,2nd Half,200,05:51,American,Cincinnati,American,Kade Sebastian,"Kade Sebastian, turnover lostball",45-67,player_event,218,Kade Sebastian turnover (lost ball),2,351.0,turnover,player,lost_ball
+6654882,2nd Half,203,05:43,American,Cincinnati,Cincinnati,Tylen Riley,"Tylen Riley, turnover traveling",45-67,player_event,221,Tylen Riley turnover (traveling),2,343.0,turnover,player,travel
+6654882,2nd Half,204,05:38,American,Cincinnati,American,Kade Sebastian,"Kade Sebastian, turnover badpass",45-67,player_event,222,Kade Sebastian turnover (bad pass),2,338.0,turnover,player,bad_pass
+6654882,2nd Half,218,04:57,American,Cincinnati,Cincinnati,Amani Lyles,"Amani Lyles, turnover badpass",47-69,player_event,236,Amani Lyles turnover (bad pass),2,297.0,turnover,player,bad_pass
+6654882,2nd Half,236,03:20,American,Cincinnati,American,Madden Collins,"Madden Collins, turnover badpass",51-72,player_event,252,Madden Collins turnover (bad pass),2,200.0,turnover,player,bad_pass
+6654882,2nd Half,238,03:18,American,Cincinnati,Cincinnati,David Iweze,"David Iweze, turnover badpass",51-72,player_event,254,David Iweze turnover (bad pass),2,198.0,turnover,player,bad_pass
+6654882,2nd Half,240,03:14,American,Cincinnati,American,Madden Collins,"Madden Collins, turnover lostball",51-72,player_event,256,Madden Collins turnover (lost ball),2,194.0,turnover,player,lost_ball
+6654882,2nd Half,279,01:18,American,Cincinnati,American,DJ Sandi,"DJ Sandi, turnover lostball",52-77,player_event,297,DJ Sandi turnover (lost ball),2,78.0,turnover,player,lost_ball

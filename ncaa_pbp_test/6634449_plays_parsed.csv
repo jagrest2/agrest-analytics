@@ -1,0 +1,596 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type
+6634449,1st Period,1,10:00:00,George Mason,Army West Point,,,game start,,game_marker,1,600.0,game_marker
+6634449,1st Period,2,10:00:00,George Mason,Army West Point,,,jumpball startperiod,,game_marker,1,600.0,game_marker
+6634449,1st Period,3,10:00:00,George Mason,Army West Point,,,period start,,game_marker,1,600.0,game_marker
+6634449,1st Period,4,09:59:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, jumpball won",0-0,player_event,1,599.0,jump_ball
+6634449,1st Period,5,09:59:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, jumpball lost",0-0,player_event,1,599.0,jump_ball
+6634449,1st Period,6,09:31:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, turnover badpass",0-0,player_event,1,571.0,turnover
+6634449,1st Period,7,09:23:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, foul personal",0-0,player_event,1,563.0,foul_committed
+6634449,1st Period,8,09:23:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foulon",0-0,player_event,1,563.0,foul_drawn
+6634449,1st Period,9,09:17:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, turnover travel",0-0,player_event,1,557.0,turnover
+6634449,1st Period,10,09:01:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 3pt jumpshot fromturnover;  missed",0-0,player_event,1,541.0,three_point_shot
+6634449,1st Period,11,08:56:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, rebound defensive",0-0,player_event,1,536.0,rebound
+6634449,1st Period,12,08:41:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, 3pt jumpshot   missed",0-0,player_event,1,521.0,three_point_shot
+6634449,1st Period,13,08:37:00,George Mason,Army West Point,George Mason,Team,"Team, rebound defensive team;",0-0,player_event,1,517.0,rebound
+6634449,1st Period,14,08:24:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 2pt drivinglayup pointsinthepaint;  made",2-0,player_event,1,504.0,two_point_shot
+6634449,1st Period,15,08:08:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, 3pt jumpshot   made",2-3,player_event,1,488.0,three_point_shot
+6634449,1st Period,16,08:08:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, assist",2-3,player_event,1,488.0,assist
+6634449,1st Period,17,07:51:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foul personal",2-3,player_event,1,471.0,foul_committed
+6634449,1st Period,18,07:51:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foulon",2-3,player_event,1,471.0,foul_drawn
+6634449,1st Period,19,07:37:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, 2pt hookshot pointsinthepaint;  missed",2-3,player_event,1,457.0,two_point_shot
+6634449,1st Period,20,07:35:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, rebound defensive",2-3,player_event,1,455.0,rebound
+6634449,1st Period,21,07:24:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, 3pt jumpshot   missed",2-3,player_event,1,444.0,three_point_shot
+6634449,1st Period,22,07:20:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, rebound offensive",2-3,player_event,1,440.0,rebound
+6634449,1st Period,23,07:17:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt drivinglayup 2ndchance;pointsinthepaint;  missed",2-3,player_event,1,437.0,two_point_shot
+6634449,1st Period,24,07:14:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, rebound defensive",2-3,player_event,1,434.0,rebound
+6634449,1st Period,25,07:03:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, turnover badpass",2-3,player_event,1,423.0,turnover
+6634449,1st Period,26,07:03:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, steal",2-3,player_event,1,423.0,steal
+6634449,1st Period,27,06:38:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",2-3,player_event,1,398.0,substitution
+6634449,1st Period,28,06:38:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, substitution in",2-3,player_event,1,398.0,substitution
+6634449,1st Period,29,06:38:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, freethrow 2of2 fromturnover;  made",2-5,player_event,1,398.0,free_throw
+6634449,1st Period,30,06:38:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, freethrow 1of2 fromturnover;  made",2-4,player_event,1,398.0,free_throw
+6634449,1st Period,31,06:38:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, substitution out",2-3,player_event,1,398.0,substitution
+6634449,1st Period,32,06:38:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution out",2-3,player_event,1,398.0,substitution
+6634449,1st Period,33,06:38:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foul personal shooting;2freethrow;",2-3,player_event,1,398.0,foul_committed
+6634449,1st Period,34,06:38:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foulon",2-3,player_event,1,398.0,foul_drawn
+6634449,1st Period,35,06:22:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, block",2-5,player_event,1,382.0,block
+6634449,1st Period,36,06:22:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt jumpshot blocked;  missed",2-5,player_event,1,382.0,two_point_shot
+6634449,1st Period,37,06:17:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, rebound defensive",2-5,player_event,1,377.0,rebound
+6634449,1st Period,38,06:09:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, foul personal shooting;2freethrow;",2-5,player_event,1,369.0,foul_committed
+6634449,1st Period,39,06:09:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, freethrow 1of2   missed",2-5,player_event,1,369.0,free_throw
+6634449,1st Period,40,06:09:00,George Mason,Army West Point,Army West Point,Team,"Team, rebound offensivedeadball",2-5,player_event,1,369.0,rebound
+6634449,1st Period,41,06:09:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, foulon",2-5,player_event,1,369.0,foul_drawn
+6634449,1st Period,42,06:09:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, freethrow 2of2   made",2-6,player_event,1,369.0,free_throw
+6634449,1st Period,43,05:57:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 3pt jumpshot   missed",2-6,player_event,1,357.0,three_point_shot
+6634449,1st Period,44,05:51:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",4-6,player_event,1,351.0,two_point_shot
+6634449,1st Period,45,05:51:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, rebound offensive",2-6,player_event,1,351.0,rebound
+6634449,1st Period,46,05:31:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, substitution out",4-8,player_event,1,331.0,substitution
+6634449,1st Period,47,05:31:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foul personal shooting;1freethrow;",4-8,player_event,1,331.0,foul_committed
+6634449,1st Period,48,05:31:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt drivinglayup pointsinthepaint;  made",4-8,player_event,1,331.0,two_point_shot
+6634449,1st Period,49,05:31:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foulon",4-8,player_event,1,331.0,foul_drawn
+6634449,1st Period,50,05:31:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, substitution in",4-8,player_event,1,331.0,substitution
+6634449,1st Period,51,05:31:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 1of1   made",4-9,player_event,1,331.0,free_throw
+6634449,1st Period,52,05:31:00,George Mason,Army West Point,George Mason,Kailani Merrell,"Kailani Merrell, substitution in",4-8,player_event,1,331.0,substitution
+6634449,1st Period,53,05:31:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, substitution out",4-8,player_event,1,331.0,substitution
+6634449,1st Period,54,05:22:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt drivinglayup pointsinthepaint;  made",6-9,player_event,1,322.0,two_point_shot
+6634449,1st Period,55,05:09:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, substitution out",6-9,player_event,1,309.0,substitution
+6634449,1st Period,56,05:09:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, turnover lostball",6-9,player_event,1,309.0,turnover
+6634449,1st Period,57,05:09:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, substitution in",6-9,player_event,1,309.0,substitution
+6634449,1st Period,58,04:53:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, turnover lostball",6-9,player_event,1,293.0,turnover
+6634449,1st Period,59,04:53:00,George Mason,Army West Point,,,timeout commercial,,game_marker,1,293.0,game_marker
+6634449,1st Period,60,04:53:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",6-9,player_event,1,293.0,substitution
+6634449,1st Period,61,04:53:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution in",6-9,player_event,1,293.0,substitution
+6634449,1st Period,62,04:37:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt layup fromturnover;pointsinthepaint;  made",6-11,player_event,1,277.0,two_point_shot
+6634449,1st Period,63,04:37:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, assist",6-11,player_event,1,277.0,assist
+6634449,1st Period,64,04:19:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, 2pt hookshot pointsinthepaint;  missed",6-11,player_event,1,259.0,two_point_shot
+6634449,1st Period,65,04:15:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, rebound defensive",6-11,player_event,1,255.0,rebound
+6634449,1st Period,66,04:03:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, 3pt jumpshot   missed",6-11,player_event,1,243.0,three_point_shot
+6634449,1st Period,67,04:02:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, rebound defensive",6-11,player_event,1,242.0,rebound
+6634449,1st Period,68,03:59:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, turnover outofbounds",6-11,player_event,1,239.0,turnover
+6634449,1st Period,69,03:59:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, substitution out",6-11,player_event,1,239.0,substitution
+6634449,1st Period,70,03:59:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, substitution in",6-11,player_event,1,239.0,substitution
+6634449,1st Period,71,03:56:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, freethrow 2of2 fromturnover;  made",6-13,player_event,1,236.0,free_throw
+6634449,1st Period,72,03:56:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, foul personal 2freethrow;",6-11,player_event,1,236.0,foul_committed
+6634449,1st Period,73,03:56:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, freethrow 1of2 fromturnover;  made",6-12,player_event,1,236.0,free_throw
+6634449,1st Period,74,03:56:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foulon",6-11,player_event,1,236.0,foul_drawn
+6634449,1st Period,75,03:48:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, turnover lostball",6-13,player_event,1,228.0,turnover
+6634449,1st Period,76,03:48:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, steal",6-13,player_event,1,228.0,steal
+6634449,1st Period,77,03:28:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, turnover travel",6-13,player_event,1,208.0,turnover
+6634449,1st Period,78,03:28:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, substitution in",6-13,player_event,1,208.0,substitution
+6634449,1st Period,79,03:28:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",6-13,player_event,1,208.0,substitution
+6634449,1st Period,80,03:28:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution out",6-13,player_event,1,208.0,substitution
+6634449,1st Period,81,03:28:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",6-13,player_event,1,208.0,substitution
+6634449,1st Period,82,03:28:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, substitution in",6-13,player_event,1,208.0,substitution
+6634449,1st Period,83,03:28:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, substitution out",6-13,player_event,1,208.0,substitution
+6634449,1st Period,84,03:12:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, steal",6-13,player_event,1,192.0,steal
+6634449,1st Period,85,03:12:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, turnover badpass",6-13,player_event,1,192.0,turnover
+6634449,1st Period,86,03:06:00,George Mason,Army West Point,Army West Point,Team,"Team, jumpball heldball",6-13,player_event,1,186.0,jump_ball
+6634449,1st Period,87,02:57:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt turnaroundjumpshot fromturnover;pointsinthepaint;  made",6-15,player_event,1,177.0,two_point_shot
+6634449,1st Period,88,02:47:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt stepbackjumpshot   made",9-15,player_event,1,167.0,three_point_shot
+6634449,1st Period,89,02:21:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, turnover badpass",9-15,player_event,1,141.0,turnover
+6634449,1st Period,90,02:21:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, substitution out",9-15,player_event,1,141.0,substitution
+6634449,1st Period,91,02:21:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, substitution in",9-15,player_event,1,141.0,substitution
+6634449,1st Period,92,02:21:00,George Mason,Army West Point,George Mason,Kailani Merrell,"Kailani Merrell, substitution out",9-15,player_event,1,141.0,substitution
+6634449,1st Period,93,02:21:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, substitution in",9-15,player_event,1,141.0,substitution
+6634449,1st Period,94,02:06:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt turnaroundjumpshot fromturnover;  missed",9-15,player_event,1,126.0,two_point_shot
+6634449,1st Period,95,02:05:00,George Mason,Army West Point,Army West Point,Team,"Team, rebound defensive team;",9-15,player_event,1,125.0,rebound
+6634449,1st Period,96,01:46:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt drivinglayup pointsinthepaint;  made",9-17,player_event,1,106.0,two_point_shot
+6634449,1st Period,97,01:30:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 2pt turnaroundjumpshot pointsinthepaint;  made",11-17,player_event,1,90.0,two_point_shot
+6634449,1st Period,98,01:12:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, turnover badpass",11-17,player_event,1,72.0,turnover
+6634449,1st Period,99,01:12:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, steal",11-17,player_event,1,72.0,steal
+6634449,1st Period,100,01:08:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",13-17,player_event,1,68.0,two_point_shot
+6634449,1st Period,101,00:52:20,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution out",13-17,player_event,1,52.2,substitution
+6634449,1st Period,102,00:52:20,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, foul offensive",13-17,player_event,1,52.2,foul_committed
+6634449,1st Period,103,00:52:20,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, turnover offensive",13-17,player_event,1,52.2,turnover
+6634449,1st Period,104,00:52:20,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, foulon",13-17,player_event,1,52.2,foul_drawn
+6634449,1st Period,105,00:52:20,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution out",13-17,player_event,1,52.2,substitution
+6634449,1st Period,106,00:52:20,George Mason,Army West Point,Army West Point,Sam Tillson,"Sam Tillson, substitution in",13-17,player_event,1,52.2,substitution
+6634449,1st Period,107,00:52:20,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution in",13-17,player_event,1,52.2,substitution
+6634449,1st Period,108,00:37:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 2pt floatingjumpshot fromturnover;pointsinthepaint;  missed",13-17,player_event,1,37.0,two_point_shot
+6634449,1st Period,109,00:33:60,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, rebound defensive",13-17,player_event,1,33.6,rebound
+6634449,1st Period,110,00:16:80,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, 2pt pullupjumpshot   missed",13-17,player_event,1,16.8,two_point_shot
+6634449,1st Period,111,00:13:70,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, rebound defensive",13-17,player_event,1,13.7,rebound
+6634449,1st Period,112,00:00:40,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt drivinglayup pointsinthepaint;  made",15-17,player_event,1,0.4,two_point_shot
+6634449,1st Period,113,00:00:00,George Mason,Army West Point,,,period end confirmed;,,game_marker,1,0.0,game_marker
+6634449,2nd Period,1,10:00:00,George Mason,Army West Point,Army West Point,Sam Tillson,"Sam Tillson, substitution out",15-17,player_event,2,600.0,substitution
+6634449,2nd Period,2,10:00:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, substitution out",15-17,player_event,2,600.0,substitution
+6634449,2nd Period,3,10:00:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution in",15-17,player_event,2,600.0,substitution
+6634449,2nd Period,4,10:00:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, substitution in",15-17,player_event,2,600.0,substitution
+6634449,2nd Period,5,10:00:00,George Mason,Army West Point,,,period start,,game_marker,2,600.0,game_marker
+6634449,2nd Period,6,09:51:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foul personal shooting;2freethrow;",15-17,player_event,2,591.0,foul_committed
+6634449,2nd Period,7,09:51:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foulon",15-17,player_event,2,591.0,foul_drawn
+6634449,2nd Period,8,09:51:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, freethrow 1of2   made",16-17,player_event,2,591.0,free_throw
+6634449,2nd Period,9,09:51:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, freethrow 2of2   missed",16-17,player_event,2,591.0,free_throw
+6634449,2nd Period,10,09:49:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, rebound offensive",16-17,player_event,2,589.0,rebound
+6634449,2nd Period,11,09:43:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, turnover offensive",16-17,player_event,2,583.0,turnover
+6634449,2nd Period,12,09:43:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, foul offensive",16-17,player_event,2,583.0,foul_committed
+6634449,2nd Period,13,09:43:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, foulon",16-17,player_event,2,583.0,foul_drawn
+6634449,2nd Period,14,09:43:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",16-17,player_event,2,583.0,substitution
+6634449,2nd Period,15,09:43:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",16-17,player_event,2,583.0,substitution
+6634449,2nd Period,16,09:25:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, turnover lostball",16-17,player_event,2,565.0,turnover
+6634449,2nd Period,17,09:25:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, steal",16-17,player_event,2,565.0,steal
+6634449,2nd Period,18,09:10:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, turnover travel",16-17,player_event,2,550.0,turnover
+6634449,2nd Period,19,08:51:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, 2pt jumpshot fromturnover;  missed",16-17,player_event,2,531.0,two_point_shot
+6634449,2nd Period,20,08:48:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, rebound defensive",16-17,player_event,2,528.0,rebound
+6634449,2nd Period,21,08:43:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt drivinglayup pointsinthepaint;  missed",16-17,player_event,2,523.0,two_point_shot
+6634449,2nd Period,22,08:40:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, rebound defensive",16-17,player_event,2,520.0,rebound
+6634449,2nd Period,23,08:35:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 3pt jumpshot   missed",16-17,player_event,2,515.0,three_point_shot
+6634449,2nd Period,24,08:29:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, rebound defensive",16-17,player_event,2,509.0,rebound
+6634449,2nd Period,25,08:12:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt pullupjumpshot   missed",16-17,player_event,2,492.0,two_point_shot
+6634449,2nd Period,26,08:05:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, rebound defensive",16-17,player_event,2,485.0,rebound
+6634449,2nd Period,27,07:44:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foul offensive",16-17,player_event,2,464.0,foul_committed
+6634449,2nd Period,28,07:44:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution in",16-17,player_event,2,464.0,substitution
+6634449,2nd Period,29,07:44:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, substitution out",16-17,player_event,2,464.0,substitution
+6634449,2nd Period,30,07:44:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foulon",16-17,player_event,2,464.0,foul_drawn
+6634449,2nd Period,31,07:44:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, turnover offensive",16-17,player_event,2,464.0,turnover
+6634449,2nd Period,32,07:27:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 3pt jumpshot fromturnover;  missed",16-17,player_event,2,447.0,three_point_shot
+6634449,2nd Period,33,07:22:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, rebound defensive",16-17,player_event,2,442.0,rebound
+6634449,2nd Period,34,07:03:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 1of2   missed",16-17,player_event,2,423.0,free_throw
+6634449,2nd Period,35,07:03:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foulon",16-17,player_event,2,423.0,foul_drawn
+6634449,2nd Period,36,07:03:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, foul personal shooting;2freethrow;",16-17,player_event,2,423.0,foul_committed
+6634449,2nd Period,37,07:03:00,George Mason,Army West Point,Army West Point,Team,"Team, rebound offensivedeadball",16-17,player_event,2,423.0,rebound
+6634449,2nd Period,38,07:03:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, substitution in",16-18,player_event,2,423.0,substitution
+6634449,2nd Period,39,07:03:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 2of2   made",16-18,player_event,2,423.0,free_throw
+6634449,2nd Period,40,07:03:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution out",16-18,player_event,2,423.0,substitution
+6634449,2nd Period,41,06:46:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, 2pt layup pointsinthepaint;  missed",16-18,player_event,2,406.0,two_point_shot
+6634449,2nd Period,42,06:42:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, rebound defensive",16-18,player_event,2,402.0,rebound
+6634449,2nd Period,43,06:19:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, 2pt drivinglayup pointsinthepaint;  made",16-20,player_event,2,379.0,two_point_shot
+6634449,2nd Period,44,06:08:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, foul personal shooting;2freethrow;",16-20,player_event,2,368.0,foul_committed
+6634449,2nd Period,45,06:08:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foulon",16-20,player_event,2,368.0,foul_drawn
+6634449,2nd Period,46,06:08:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, substitution out",16-20,player_event,2,368.0,substitution
+6634449,2nd Period,47,06:08:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, substitution in",16-20,player_event,2,368.0,substitution
+6634449,2nd Period,48,06:08:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, substitution out",16-20,player_event,2,368.0,substitution
+6634449,2nd Period,49,06:08:00,George Mason,Army West Point,George Mason,Desirae Ashton,"Desirae Ashton, substitution in",16-20,player_event,2,368.0,substitution
+6634449,2nd Period,50,06:08:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, freethrow 1of2   made",17-20,player_event,2,368.0,free_throw
+6634449,2nd Period,51,06:08:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, freethrow 2of2   made",18-20,player_event,2,368.0,free_throw
+6634449,2nd Period,52,05:54:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, 2pt drivinglayup pointsinthepaint;  missed",18-20,player_event,2,354.0,two_point_shot
+6634449,2nd Period,53,05:51:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, rebound defensive",18-20,player_event,2,351.0,rebound
+6634449,2nd Period,54,05:31:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, 2pt drivinglayup pointsinthepaint;  missed",18-20,player_event,2,331.0,two_point_shot
+6634449,2nd Period,55,05:27:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, rebound defensive",18-20,player_event,2,327.0,rebound
+6634449,2nd Period,56,05:23:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt layup pointsinthepaint;  missed",18-20,player_event,2,323.0,two_point_shot
+6634449,2nd Period,57,05:21:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, rebound defensive",18-20,player_event,2,321.0,rebound
+6634449,2nd Period,58,05:02:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, substitution in",18-20,player_event,2,302.0,substitution
+6634449,2nd Period,59,05:02:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, substitution out",18-20,player_event,2,302.0,substitution
+6634449,2nd Period,60,05:02:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foulon",18-20,player_event,2,302.0,foul_drawn
+6634449,2nd Period,61,05:02:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, foul personal",18-20,player_event,2,302.0,foul_committed
+6634449,2nd Period,62,04:43:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 3pt jumpshot   missed",18-20,player_event,2,283.0,three_point_shot
+6634449,2nd Period,63,04:40:00,George Mason,Army West Point,George Mason,Desirae Ashton,"Desirae Ashton, substitution out",18-20,player_event,2,280.0,substitution
+6634449,2nd Period,64,04:40:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution in",18-20,player_event,2,280.0,substitution
+6634449,2nd Period,65,04:40:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, substitution out",18-20,player_event,2,280.0,substitution
+6634449,2nd Period,66,04:40:00,George Mason,Army West Point,,,timeout commercial,,game_marker,2,280.0,game_marker
+6634449,2nd Period,67,04:40:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foulon",18-20,player_event,2,280.0,foul_drawn
+6634449,2nd Period,68,04:40:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, foul personal looseball;",18-20,player_event,2,280.0,foul_committed
+6634449,2nd Period,69,04:40:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, rebound defensive",18-20,player_event,2,280.0,rebound
+6634449,2nd Period,70,04:40:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution out",18-20,player_event,2,280.0,substitution
+6634449,2nd Period,71,04:40:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",18-20,player_event,2,280.0,substitution
+6634449,2nd Period,72,04:40:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, substitution in",18-20,player_event,2,280.0,substitution
+6634449,2nd Period,73,04:24:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt layup pointsinthepaint;  made",18-22,player_event,2,264.0,two_point_shot
+6634449,2nd Period,74,04:24:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, assist",18-22,player_event,2,264.0,assist
+6634449,2nd Period,75,04:24:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, foul personal shooting;1freethrow;",18-22,player_event,2,264.0,foul_committed
+6634449,2nd Period,76,04:24:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foulon",18-22,player_event,2,264.0,foul_drawn
+6634449,2nd Period,77,04:24:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",18-22,player_event,2,264.0,substitution
+6634449,2nd Period,78,04:24:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, substitution in",18-22,player_event,2,264.0,substitution
+6634449,2nd Period,79,04:24:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 1of1   made",18-23,player_event,2,264.0,free_throw
+6634449,2nd Period,80,04:04:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foul personal shooting;2freethrow;",18-23,player_event,2,244.0,foul_committed
+6634449,2nd Period,81,04:04:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foulon",18-23,player_event,2,244.0,foul_drawn
+6634449,2nd Period,82,04:04:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution out",18-23,player_event,2,244.0,substitution
+6634449,2nd Period,83,04:04:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, freethrow 1of2   made",19-23,player_event,2,244.0,free_throw
+6634449,2nd Period,84,04:04:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, substitution in",18-23,player_event,2,244.0,substitution
+6634449,2nd Period,85,04:04:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, freethrow 2of2   made",20-23,player_event,2,244.0,free_throw
+6634449,2nd Period,86,03:49:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt layup pointsinthepaint;  missed",20-23,player_event,2,229.0,two_point_shot
+6634449,2nd Period,87,03:46:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, rebound offensive",20-23,player_event,2,226.0,rebound
+6634449,2nd Period,88,03:44:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, 3pt jumpshot 2ndchance;  missed",20-23,player_event,2,224.0,three_point_shot
+6634449,2nd Period,89,03:41:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, rebound defensive",20-23,player_event,2,221.0,rebound
+6634449,2nd Period,90,03:37:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 2pt drivinglayup pointsinthepaint;  missed",20-23,player_event,2,217.0,two_point_shot
+6634449,2nd Period,91,03:35:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, rebound defensive",20-23,player_event,2,215.0,rebound
+6634449,2nd Period,92,03:22:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foul personal 2freethrow;",20-23,player_event,2,202.0,foul_committed
+6634449,2nd Period,93,03:22:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, foulon",20-23,player_event,2,202.0,foul_drawn
+6634449,2nd Period,94,03:22:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, substitution out",20-23,player_event,2,202.0,substitution
+6634449,2nd Period,95,03:22:00,George Mason,Army West Point,George Mason,Kailani Merrell,"Kailani Merrell, substitution in",20-23,player_event,2,202.0,substitution
+6634449,2nd Period,96,03:22:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, freethrow 1of2   made",20-24,player_event,2,202.0,free_throw
+6634449,2nd Period,97,03:22:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, freethrow 2of2   made",20-25,player_event,2,202.0,free_throw
+6634449,2nd Period,98,03:07:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 2pt turnaroundjumpshot   missed",20-25,player_event,2,187.0,two_point_shot
+6634449,2nd Period,99,03:06:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, foul personal looseball;2freethrow;",20-25,player_event,2,186.0,foul_committed
+6634449,2nd Period,100,03:06:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, rebound defensive",20-25,player_event,2,186.0,rebound
+6634449,2nd Period,101,03:06:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foulon",20-25,player_event,2,186.0,foul_drawn
+6634449,2nd Period,102,03:06:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, freethrow 2of2   made",20-27,player_event,2,186.0,free_throw
+6634449,2nd Period,103,03:06:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, freethrow 1of2   made",20-26,player_event,2,186.0,free_throw
+6634449,2nd Period,104,03:06:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, substitution in",20-25,player_event,2,186.0,substitution
+6634449,2nd Period,105,03:06:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, substitution out",20-25,player_event,2,186.0,substitution
+6634449,2nd Period,106,02:57:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, foul offensive",20-27,player_event,2,177.0,foul_committed
+6634449,2nd Period,107,02:57:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, turnover offensive",20-27,player_event,2,177.0,turnover
+6634449,2nd Period,108,02:57:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foulon",20-27,player_event,2,177.0,foul_drawn
+6634449,2nd Period,109,02:57:00,George Mason,Army West Point,George Mason,Team,"Team, timeout short",20-27,player_event,2,177.0,timeout
+6634449,2nd Period,110,02:57:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",20-27,player_event,2,177.0,substitution
+6634449,2nd Period,111,02:57:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution in",20-27,player_event,2,177.0,substitution
+6634449,2nd Period,112,02:41:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt pullupjumpshot fromturnover;pointsinthepaint;  made",20-29,player_event,2,161.0,two_point_shot
+6634449,2nd Period,113,02:13:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt drivinglayup pointsinthepaint;  missed",20-29,player_event,2,133.0,two_point_shot
+6634449,2nd Period,114,02:10:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, rebound defensive",20-29,player_event,2,130.0,rebound
+6634449,2nd Period,115,01:54:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, 2pt layup pointsinthepaint;  missed",20-29,player_event,2,114.0,two_point_shot
+6634449,2nd Period,116,01:51:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, rebound defensive",20-29,player_event,2,111.0,rebound
+6634449,2nd Period,117,01:43:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt jumpshot   missed",20-29,player_event,2,103.0,three_point_shot
+6634449,2nd Period,118,01:39:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, rebound defensive",20-29,player_event,2,99.0,rebound
+6634449,2nd Period,119,01:22:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt layup pointsinthepaint;  made",20-31,player_event,2,82.0,two_point_shot
+6634449,2nd Period,120,01:22:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, assist",20-31,player_event,2,82.0,assist
+6634449,2nd Period,121,01:06:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 3pt pullupjumpshot   missed",20-31,player_event,2,66.0,three_point_shot
+6634449,2nd Period,122,01:03:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, rebound defensive",20-31,player_event,2,63.0,rebound
+6634449,2nd Period,123,00:49:90,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, 2pt drivinglayup pointsinthepaint;  made",20-33,player_event,2,49.9,two_point_shot
+6634449,2nd Period,124,00:32:70,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt floatingjumpshot pointsinthepaint;  made",22-33,player_event,2,32.7,two_point_shot
+6634449,2nd Period,125,00:03:90,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, 2pt drivinglayup pointsinthepaint;  missed",22-33,player_event,2,3.9,two_point_shot
+6634449,2nd Period,126,00:01:30,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, rebound defensive",22-33,player_event,2,1.3,rebound
+6634449,2nd Period,127,00:00:00,George Mason,Army West Point,,,period end confirmed;,,game_marker,2,0.0,game_marker
+6634449,3rd Period,1,10:00:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, substitution out",22-33,player_event,3,600.0,substitution
+6634449,3rd Period,2,10:00:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution in",22-33,player_event,3,600.0,substitution
+6634449,3rd Period,3,10:00:00,George Mason,Army West Point,,,period start,,game_marker,3,600.0,game_marker
+6634449,3rd Period,4,10:00:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, substitution in",22-33,player_event,3,600.0,substitution
+6634449,3rd Period,5,10:00:00,George Mason,Army West Point,George Mason,Kailani Merrell,"Kailani Merrell, substitution out",22-33,player_event,3,600.0,substitution
+6634449,3rd Period,6,09:38:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, block",22-33,player_event,3,578.0,block
+6634449,3rd Period,7,09:38:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt layup pointsinthepaint;blocked;  missed",22-33,player_event,3,578.0,two_point_shot
+6634449,3rd Period,8,09:33:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, rebound defensive",22-33,player_event,3,573.0,rebound
+6634449,3rd Period,9,09:31:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, foul personal shooting;1freethrow;",24-33,player_event,3,571.0,foul_committed
+6634449,3rd Period,10,09:31:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt drivinglayup pointsinthepaint;fastbreak;  made",24-33,player_event,3,571.0,two_point_shot
+6634449,3rd Period,11,09:31:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, foulon",24-33,player_event,3,571.0,foul_drawn
+6634449,3rd Period,12,09:31:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, freethrow 1of1 fastbreak;  made",25-33,player_event,3,571.0,free_throw
+6634449,3rd Period,13,09:25:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foul personal",25-33,player_event,3,565.0,foul_committed
+6634449,3rd Period,14,09:25:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, foulon",25-33,player_event,3,565.0,foul_drawn
+6634449,3rd Period,15,09:13:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt drivinglayup pointsinthepaint;  made",25-35,player_event,3,553.0,two_point_shot
+6634449,3rd Period,16,09:00:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt floatingjumpshot pointsinthepaint;  missed",25-35,player_event,3,540.0,two_point_shot
+6634449,3rd Period,17,08:57:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, rebound defensive",25-35,player_event,3,537.0,rebound
+6634449,3rd Period,18,08:51:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt layup pointsinthepaint;  made",25-37,player_event,3,531.0,two_point_shot
+6634449,3rd Period,19,08:51:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, assist",25-37,player_event,3,531.0,assist
+6634449,3rd Period,20,08:25:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, 2pt drivinglayup pointsinthepaint;  missed",25-37,player_event,3,505.0,two_point_shot
+6634449,3rd Period,21,08:22:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, rebound defensive",25-37,player_event,3,502.0,rebound
+6634449,3rd Period,22,08:03:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt layup pointsinthepaint;  made",25-39,player_event,3,483.0,two_point_shot
+6634449,3rd Period,23,08:03:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, assist",25-39,player_event,3,483.0,assist
+6634449,3rd Period,24,07:37:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt turnaroundjumpshot   missed",25-39,player_event,3,457.0,two_point_shot
+6634449,3rd Period,25,07:32:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, rebound offensive",25-39,player_event,3,452.0,rebound
+6634449,3rd Period,26,07:32:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",25-39,player_event,3,452.0,two_point_shot
+6634449,3rd Period,27,07:30:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, rebound offensive",25-39,player_event,3,450.0,rebound
+6634449,3rd Period,28,07:29:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt jumpshot 2ndchance;  missed",25-39,player_event,3,449.0,three_point_shot
+6634449,3rd Period,29,07:25:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, rebound defensive",25-39,player_event,3,445.0,rebound
+6634449,3rd Period,30,07:13:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt layup pointsinthepaint;  made",25-41,player_event,3,433.0,two_point_shot
+6634449,3rd Period,31,07:13:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, assist",25-41,player_event,3,433.0,assist
+6634449,3rd Period,32,07:03:00,George Mason,Army West Point,George Mason,Team,"Team, timeout short",25-41,player_event,3,423.0,timeout
+6634449,3rd Period,33,07:03:00,George Mason,Army West Point,,,timeout commercial,,game_marker,3,423.0,game_marker
+6634449,3rd Period,34,07:03:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution out",25-41,player_event,3,423.0,substitution
+6634449,3rd Period,35,07:03:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, substitution out",25-41,player_event,3,423.0,substitution
+6634449,3rd Period,36,07:03:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",25-41,player_event,3,423.0,substitution
+6634449,3rd Period,37,07:03:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",25-41,player_event,3,423.0,substitution
+6634449,3rd Period,38,06:54:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, foul personal shooting;2freethrow;",25-41,player_event,3,414.0,foul_committed
+6634449,3rd Period,39,06:54:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, foulon",25-41,player_event,3,414.0,foul_drawn
+6634449,3rd Period,40,06:54:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, freethrow 1of2   missed",25-41,player_event,3,414.0,free_throw
+6634449,3rd Period,41,06:54:00,George Mason,Army West Point,George Mason,Team,"Team, rebound offensivedeadball",25-41,player_event,3,414.0,rebound
+6634449,3rd Period,42,06:54:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, freethrow 2of2   made",26-41,player_event,3,414.0,free_throw
+6634449,3rd Period,43,06:33:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt jumpshot   missed",26-41,player_event,3,393.0,two_point_shot
+6634449,3rd Period,44,06:30:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, rebound defensive",26-41,player_event,3,390.0,rebound
+6634449,3rd Period,45,06:24:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt drivinglayup pointsinthepaint;  made",28-41,player_event,3,384.0,two_point_shot
+6634449,3rd Period,46,06:13:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, turnover badpass",28-41,player_event,3,373.0,turnover
+6634449,3rd Period,47,06:13:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, steal",28-41,player_event,3,373.0,steal
+6634449,3rd Period,48,06:05:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",30-41,player_event,3,365.0,two_point_shot
+6634449,3rd Period,49,05:43:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 3pt jumpshot   missed",30-41,player_event,3,343.0,three_point_shot
+6634449,3rd Period,50,05:38:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, rebound defensive",30-41,player_event,3,338.0,rebound
+6634449,3rd Period,51,05:22:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt drivinglayup pointsinthepaint;  made",32-41,player_event,3,322.0,two_point_shot
+6634449,3rd Period,52,05:14:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, steal",32-41,player_event,3,314.0,steal
+6634449,3rd Period,53,05:14:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, turnover badpass",32-41,player_event,3,314.0,turnover
+6634449,3rd Period,54,05:01:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, substitution out",34-41,player_event,3,301.0,substitution
+6634449,3rd Period,55,05:01:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, substitution in",34-41,player_event,3,301.0,substitution
+6634449,3rd Period,56,05:01:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, substitution out",34-41,player_event,3,301.0,substitution
+6634449,3rd Period,57,05:01:00,George Mason,Army West Point,,,timeout commercial,,game_marker,3,301.0,game_marker
+6634449,3rd Period,58,05:01:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, assist",34-41,player_event,3,301.0,assist
+6634449,3rd Period,59,05:01:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, substitution in",34-41,player_event,3,301.0,substitution
+6634449,3rd Period,60,05:01:00,George Mason,Army West Point,Army West Point,Team,"Team, timeout short",34-41,player_event,3,301.0,timeout
+6634449,3rd Period,61,05:01:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 2pt layup fromturnover;pointsinthepaint;  made",34-41,player_event,3,301.0,two_point_shot
+6634449,3rd Period,62,04:49:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, turnover lostball",34-41,player_event,3,289.0,turnover
+6634449,3rd Period,63,04:49:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, steal",34-41,player_event,3,289.0,steal
+6634449,3rd Period,64,04:45:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, assist",36-41,player_event,3,285.0,assist
+6634449,3rd Period,65,04:45:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",36-41,player_event,3,285.0,two_point_shot
+6634449,3rd Period,66,04:26:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 3pt jumpshot   made",36-44,player_event,3,266.0,three_point_shot
+6634449,3rd Period,67,04:26:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, assist",36-44,player_event,3,266.0,assist
+6634449,3rd Period,68,04:06:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 2pt layup pointsinthepaint;  made",38-44,player_event,3,246.0,two_point_shot
+6634449,3rd Period,69,04:06:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, assist",38-44,player_event,3,246.0,assist
+6634449,3rd Period,70,03:41:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, 3pt jumpshot   made",38-47,player_event,3,221.0,three_point_shot
+6634449,3rd Period,71,03:41:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, assist",38-47,player_event,3,221.0,assist
+6634449,3rd Period,72,03:30:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 3pt pullupjumpshot   missed",38-47,player_event,3,210.0,three_point_shot
+6634449,3rd Period,73,03:26:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, rebound defensive",38-47,player_event,3,206.0,rebound
+6634449,3rd Period,74,03:15:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, 3pt jumpshot   missed",38-47,player_event,3,195.0,three_point_shot
+6634449,3rd Period,75,03:11:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, rebound defensive",38-47,player_event,3,191.0,rebound
+6634449,3rd Period,76,03:10:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, substitution out",38-47,player_event,3,190.0,substitution
+6634449,3rd Period,77,03:10:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, substitution in",38-47,player_event,3,190.0,substitution
+6634449,3rd Period,78,03:10:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",38-47,player_event,3,190.0,substitution
+6634449,3rd Period,79,03:10:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, substitution in",38-47,player_event,3,190.0,substitution
+6634449,3rd Period,80,02:55:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 3pt jumpshot   missed",38-47,player_event,3,175.0,three_point_shot
+6634449,3rd Period,81,02:51:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, rebound offensive",38-47,player_event,3,171.0,rebound
+6634449,3rd Period,82,02:46:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt stepbackjumpshot 2ndchance;  made",40-47,player_event,3,166.0,two_point_shot
+6634449,3rd Period,83,02:29:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, foul personal",40-47,player_event,3,149.0,foul_committed
+6634449,3rd Period,84,02:29:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, foulon",40-47,player_event,3,149.0,foul_drawn
+6634449,3rd Period,85,02:22:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foul personal",40-47,player_event,3,142.0,foul_committed
+6634449,3rd Period,86,02:22:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, substitution in",40-47,player_event,3,142.0,substitution
+6634449,3rd Period,87,02:22:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution out",40-47,player_event,3,142.0,substitution
+6634449,3rd Period,88,02:22:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, foulon",40-47,player_event,3,142.0,foul_drawn
+6634449,3rd Period,89,02:17:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt layup pointsinthepaint;  made",40-49,player_event,3,137.0,two_point_shot
+6634449,3rd Period,90,02:17:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, assist",40-49,player_event,3,137.0,assist
+6634449,3rd Period,91,02:03:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt jumpshot   missed",40-49,player_event,3,123.0,three_point_shot
+6634449,3rd Period,92,02:01:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, rebound offensive",40-49,player_event,3,121.0,rebound
+6634449,3rd Period,93,02:01:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, foul personal looseball;",40-49,player_event,3,121.0,foul_committed
+6634449,3rd Period,94,02:01:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, foulon",40-49,player_event,3,121.0,foul_drawn
+6634449,3rd Period,95,02:01:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, substitution out",40-49,player_event,3,121.0,substitution
+6634449,3rd Period,96,02:01:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution in",40-49,player_event,3,121.0,substitution
+6634449,3rd Period,97,01:59:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt jumpshot 2ndchance;  missed",40-49,player_event,3,119.0,two_point_shot
+6634449,3rd Period,98,01:57:00,George Mason,Army West Point,George Mason,Team,"Team, jumpball heldball",40-49,player_event,3,117.0,jump_ball
+6634449,3rd Period,99,01:57:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, rebound offensive",40-49,player_event,3,117.0,rebound
+6634449,3rd Period,100,01:52:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt layup 2ndchance;pointsinthepaint;  missed",40-49,player_event,3,112.0,two_point_shot
+6634449,3rd Period,101,01:51:00,George Mason,Army West Point,Army West Point,Team,"Team, jumpball heldball",40-49,player_event,3,111.0,jump_ball
+6634449,3rd Period,102,01:51:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, rebound defensive",40-49,player_event,3,111.0,rebound
+6634449,3rd Period,103,01:45:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, assist",40-51,player_event,3,105.0,assist
+6634449,3rd Period,104,01:45:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt layup pointsinthepaint;  made",40-51,player_event,3,105.0,two_point_shot
+6634449,3rd Period,105,01:40:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt jumpshot   missed",40-51,player_event,3,100.0,three_point_shot
+6634449,3rd Period,106,01:39:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, rebound offensive",40-51,player_event,3,99.0,rebound
+6634449,3rd Period,107,01:25:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, foul personal shooting;2freethrow;",40-51,player_event,3,85.0,foul_committed
+6634449,3rd Period,108,01:25:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, foulon",40-51,player_event,3,85.0,foul_drawn
+6634449,3rd Period,109,01:25:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, freethrow 1of2 2ndchance;  made",41-51,player_event,3,85.0,free_throw
+6634449,3rd Period,110,01:25:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, freethrow 2of2 2ndchance;  missed",41-51,player_event,3,85.0,free_throw
+6634449,3rd Period,111,01:23:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, rebound defensive",41-51,player_event,3,83.0,rebound
+6634449,3rd Period,112,01:17:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution out",41-51,player_event,3,77.0,substitution
+6634449,3rd Period,113,01:17:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution in",41-51,player_event,3,77.0,substitution
+6634449,3rd Period,114,01:17:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, foulon",41-51,player_event,3,77.0,foul_drawn
+6634449,3rd Period,115,01:17:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foul personal",41-51,player_event,3,77.0,foul_committed
+6634449,3rd Period,116,01:04:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt turnaroundjumpshot pointsinthepaint;  missed",41-51,player_event,3,64.0,two_point_shot
+6634449,3rd Period,117,01:03:00,George Mason,Army West Point,Army West Point,Sam Tillson,"Sam Tillson, substitution in",41-51,player_event,3,63.0,substitution
+6634449,3rd Period,118,01:03:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, substitution out",41-51,player_event,3,63.0,substitution
+6634449,3rd Period,119,01:03:00,George Mason,Army West Point,George Mason,Desirae Ashton,"Desirae Ashton, substitution in",41-51,player_event,3,63.0,substitution
+6634449,3rd Period,120,01:03:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, freethrow 1of2   made",42-51,player_event,3,63.0,free_throw
+6634449,3rd Period,121,01:03:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution out",41-51,player_event,3,63.0,substitution
+6634449,3rd Period,122,01:03:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, freethrow 2of2   made",43-51,player_event,3,63.0,free_throw
+6634449,3rd Period,123,01:03:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, rebound defensive",41-51,player_event,3,63.0,rebound
+6634449,3rd Period,124,01:03:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, foulon",41-51,player_event,3,63.0,foul_drawn
+6634449,3rd Period,125,01:03:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foul personal looseball;2freethrow;",41-51,player_event,3,63.0,foul_committed
+6634449,3rd Period,126,00:56:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, assist",43-53,player_event,3,56.0,assist
+6634449,3rd Period,127,00:56:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt layup pointsinthepaint;  made",43-53,player_event,3,56.0,two_point_shot
+6634449,3rd Period,128,00:40:70,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, turnover travel",43-53,player_event,3,40.7,turnover
+6634449,3rd Period,129,00:34:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, freethrow 2of2 fromturnover;  made",43-55,player_event,3,34.0,free_throw
+6634449,3rd Period,130,00:34:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, foul personal shooting;2freethrow;",43-53,player_event,3,34.0,foul_committed
+6634449,3rd Period,131,00:34:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, foulon",43-53,player_event,3,34.0,foul_drawn
+6634449,3rd Period,132,00:34:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",43-53,player_event,3,34.0,substitution
+6634449,3rd Period,133,00:34:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",43-53,player_event,3,34.0,substitution
+6634449,3rd Period,134,00:34:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, freethrow 1of2 fromturnover;  made",43-54,player_event,3,34.0,free_throw
+6634449,3rd Period,135,00:17:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt drivinglayup pointsinthepaint;  made",45-55,player_event,3,17.0,two_point_shot
+6634449,3rd Period,136,00:16:90,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, foul personal shooting;1freethrow;",45-55,player_event,3,16.9,foul_committed
+6634449,3rd Period,137,00:16:90,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, foulon",45-55,player_event,3,16.9,foul_drawn
+6634449,3rd Period,138,00:16:90,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, freethrow 1of1   made",46-55,player_event,3,16.9,free_throw
+6634449,3rd Period,139,00:06:30,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, 3pt jumpshot   made",46-58,player_event,3,6.3,three_point_shot
+6634449,3rd Period,140,00:06:30,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, assist",46-58,player_event,3,6.3,assist
+6634449,3rd Period,141,00:00:00,George Mason,Army West Point,,,period end confirmed;,,game_marker,3,0.0,game_marker
+6634449,4th Period,1,10:00:00,George Mason,Army West Point,George Mason,Desirae Ashton,"Desirae Ashton, substitution out",46-58,player_event,4,600.0,substitution
+6634449,4th Period,2,10:00:00,George Mason,Army West Point,,,period start,,game_marker,4,600.0,game_marker
+6634449,4th Period,3,10:00:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution in",46-58,player_event,4,600.0,substitution
+6634449,4th Period,4,09:44:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 3pt jumpshot   missed",46-58,player_event,4,584.0,three_point_shot
+6634449,4th Period,5,09:39:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, rebound offensive",46-58,player_event,4,579.0,rebound
+6634449,4th Period,6,09:24:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt drivinglayup 2ndchance;pointsinthepaint;  missed",46-58,player_event,4,564.0,two_point_shot
+6634449,4th Period,7,09:22:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, rebound defensive",46-58,player_event,4,562.0,rebound
+6634449,4th Period,8,09:03:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, 2pt pullupjumpshot   made",46-60,player_event,4,543.0,two_point_shot
+6634449,4th Period,9,08:45:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt jumpshot   missed",46-60,player_event,4,525.0,three_point_shot
+6634449,4th Period,10,08:41:00,George Mason,Army West Point,Army West Point,Team,"Team, rebound defensive team;",46-60,player_event,4,521.0,rebound
+6634449,4th Period,11,08:22:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt layup pointsinthepaint;  missed",46-60,player_event,4,502.0,two_point_shot
+6634449,4th Period,12,08:19:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, rebound defensive",46-60,player_event,4,499.0,rebound
+6634449,4th Period,13,08:12:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 2pt drivinglayup pointsinthepaint;  made",48-60,player_event,4,492.0,two_point_shot
+6634449,4th Period,14,07:46:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt turnaroundjumpshot pointsinthepaint;  missed",48-60,player_event,4,466.0,two_point_shot
+6634449,4th Period,15,07:43:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, rebound defensive",48-60,player_event,4,463.0,rebound
+6634449,4th Period,16,07:39:00,George Mason,Army West Point,Army West Point,Audrey Annee,"Audrey Annee, substitution out",48-60,player_event,4,459.0,substitution
+6634449,4th Period,17,07:39:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, substitution out",48-60,player_event,4,459.0,substitution
+6634449,4th Period,18,07:39:00,George Mason,Army West Point,Army West Point,Sam Tillson,"Sam Tillson, substitution out",48-60,player_event,4,459.0,substitution
+6634449,4th Period,19,07:39:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, substitution in",48-60,player_event,4,459.0,substitution
+6634449,4th Period,20,07:39:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foulon",48-60,player_event,4,459.0,foul_drawn
+6634449,4th Period,21,07:39:00,George Mason,Army West Point,Army West Point,Sam Tillson,"Sam Tillson, foul personal shooting;2freethrow;",48-60,player_event,4,459.0,foul_committed
+6634449,4th Period,22,07:39:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, substitution in",48-60,player_event,4,459.0,substitution
+6634449,4th Period,23,07:39:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, freethrow 2of2 fastbreak;  made",50-60,player_event,4,459.0,free_throw
+6634449,4th Period,24,07:39:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, freethrow 1of2 fastbreak;  made",49-60,player_event,4,459.0,free_throw
+6634449,4th Period,25,07:39:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution in",48-60,player_event,4,459.0,substitution
+6634449,4th Period,26,07:29:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, turnover lostball",50-60,player_event,4,449.0,turnover
+6634449,4th Period,27,07:29:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, steal",50-60,player_event,4,449.0,steal
+6634449,4th Period,28,07:24:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, steal",50-60,player_event,4,444.0,steal
+6634449,4th Period,29,07:24:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, turnover lostball",50-60,player_event,4,444.0,turnover
+6634449,4th Period,30,07:01:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, 2pt drivinglayup fromturnover;pointsinthepaint;  missed",50-60,player_event,4,421.0,two_point_shot
+6634449,4th Period,31,06:59:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, rebound defensive",50-60,player_event,4,419.0,rebound
+6634449,4th Period,32,06:33:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt drivinglayup pointsinthepaint;  made",52-60,player_event,4,393.0,two_point_shot
+6634449,4th Period,33,06:05:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, substitution out",52-60,player_event,4,365.0,substitution
+6634449,4th Period,34,06:05:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",52-62,player_event,4,365.0,substitution
+6634449,4th Period,35,06:05:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, substitution out",52-60,player_event,4,365.0,substitution
+6634449,4th Period,36,06:05:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, substitution in",52-60,player_event,4,365.0,substitution
+6634449,4th Period,37,06:05:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 1of2   made",52-61,player_event,4,365.0,free_throw
+6634449,4th Period,38,06:05:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 2of2   made",52-62,player_event,4,365.0,free_throw
+6634449,4th Period,39,06:05:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",52-62,player_event,4,365.0,substitution
+6634449,4th Period,40,06:05:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foulon",52-60,player_event,4,365.0,foul_drawn
+6634449,4th Period,41,06:05:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, foul personal shooting;2freethrow;",52-60,player_event,4,365.0,foul_committed
+6634449,4th Period,42,06:05:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, substitution in",52-60,player_event,4,365.0,substitution
+6634449,4th Period,43,05:50:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 2pt layup pointsinthepaint;  made",54-62,player_event,4,350.0,two_point_shot
+6634449,4th Period,44,05:50:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, assist",54-62,player_event,4,350.0,assist
+6634449,4th Period,45,05:19:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt turnaroundjumpshot   missed",54-62,player_event,4,319.0,two_point_shot
+6634449,4th Period,46,05:16:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, rebound defensive",54-62,player_event,4,316.0,rebound
+6634449,4th Period,47,05:14:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 3pt jumpshot   missed",54-62,player_event,4,314.0,three_point_shot
+6634449,4th Period,48,05:07:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, rebound offensive",54-62,player_event,4,307.0,rebound
+6634449,4th Period,49,04:51:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, 2pt drivinglayup 2ndchance;pointsinthepaint;  made",56-62,player_event,4,291.0,two_point_shot
+6634449,4th Period,50,04:26:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, substitution in",56-62,player_event,4,266.0,substitution
+6634449,4th Period,51,04:26:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",56-62,player_event,4,266.0,substitution
+6634449,4th Period,52,04:26:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution out",56-62,player_event,4,266.0,substitution
+6634449,4th Period,53,04:26:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",56-62,player_event,4,266.0,substitution
+6634449,4th Period,54,04:26:00,George Mason,Army West Point,,,timeout commercial,,game_marker,4,266.0,game_marker
+6634449,4th Period,55,04:26:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, foulon",56-62,player_event,4,266.0,foul_drawn
+6634449,4th Period,56,04:26:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foul personal",56-62,player_event,4,266.0,foul_committed
+6634449,4th Period,57,04:15:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt drivinglayup pointsinthepaint;  missed",56-62,player_event,4,255.0,two_point_shot
+6634449,4th Period,58,04:12:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, rebound offensive",56-62,player_event,4,252.0,rebound
+6634449,4th Period,59,04:05:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution in",56-62,player_event,4,245.0,substitution
+6634449,4th Period,60,04:05:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",56-62,player_event,4,245.0,substitution
+6634449,4th Period,61,04:05:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",56-62,player_event,4,245.0,substitution
+6634449,4th Period,62,04:05:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution out",56-62,player_event,4,245.0,substitution
+6634449,4th Period,63,04:05:00,George Mason,Army West Point,Army West Point,Team,"Team, turnover shotclock team;",56-62,player_event,4,245.0,turnover
+6634449,4th Period,64,03:53:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 2pt floatingjumpshot fromturnover;pointsinthepaint;  missed",56-62,player_event,4,233.0,two_point_shot
+6634449,4th Period,65,03:50:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, rebound defensive",56-62,player_event,4,230.0,rebound
+6634449,4th Period,66,03:29:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt drivinglayup pointsinthepaint;  missed",56-62,player_event,4,209.0,two_point_shot
+6634449,4th Period,67,03:25:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, rebound offensive",56-62,player_event,4,205.0,rebound
+6634449,4th Period,68,03:25:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",56-62,player_event,4,205.0,two_point_shot
+6634449,4th Period,69,03:24:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, rebound defensive",56-62,player_event,4,204.0,rebound
+6634449,4th Period,70,03:13:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, 2pt drivinglayup pointsinthepaint;  missed",56-62,player_event,4,193.0,two_point_shot
+6634449,4th Period,71,03:11:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, rebound defensive",56-62,player_event,4,191.0,rebound
+6634449,4th Period,72,03:03:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, 2pt layup pointsinthepaint;  missed",56-62,player_event,4,183.0,two_point_shot
+6634449,4th Period,73,03:00:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, rebound defensive",56-62,player_event,4,180.0,rebound
+6634449,4th Period,74,02:55:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt stepbackjumpshot   missed",56-62,player_event,4,175.0,three_point_shot
+6634449,4th Period,75,02:51:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, rebound defensive",56-62,player_event,4,171.0,rebound
+6634449,4th Period,76,02:46:00,George Mason,Army West Point,Army West Point,Team,"Team, timeout short",56-62,player_event,4,166.0,timeout
+6634449,4th Period,77,02:46:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",56-62,player_event,4,166.0,substitution
+6634449,4th Period,78,02:46:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution out",56-62,player_event,4,166.0,substitution
+6634449,4th Period,79,02:46:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution in",56-62,player_event,4,166.0,substitution
+6634449,4th Period,80,02:46:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",56-62,player_event,4,166.0,substitution
+6634449,4th Period,81,02:43:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, substitution out",56-62,player_event,4,163.0,substitution
+6634449,4th Period,82,02:43:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, foulon",56-62,player_event,4,163.0,foul_drawn
+6634449,4th Period,83,02:43:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foul personal",56-62,player_event,4,163.0,foul_committed
+6634449,4th Period,84,02:43:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, substitution in",56-62,player_event,4,163.0,substitution
+6634449,4th Period,85,02:43:00,George Mason,Army West Point,George Mason,Team,"Team, headcoachchallenge foul rejected;",56-62,player_event,4,163.0,foul_committed
+6634449,4th Period,86,02:43:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution in",56-62,player_event,4,163.0,substitution
+6634449,4th Period,87,02:43:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, substitution out",56-62,player_event,4,163.0,substitution
+6634449,4th Period,88,02:41:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt jumpshot   missed",56-62,player_event,4,161.0,two_point_shot
+6634449,4th Period,89,02:38:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, rebound defensive",56-62,player_event,4,158.0,rebound
+6634449,4th Period,90,02:25:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, foul personal",56-62,player_event,4,145.0,foul_committed
+6634449,4th Period,91,02:25:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foulon",56-62,player_event,4,145.0,foul_drawn
+6634449,4th Period,92,02:25:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, substitution in",56-62,player_event,4,145.0,substitution
+6634449,4th Period,93,02:25:00,George Mason,Army West Point,Army West Point,Taylor Wilson,"Taylor Wilson, substitution out",56-62,player_event,4,145.0,substitution
+6634449,4th Period,94,02:14:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, 2pt layup pointsinthepaint;  made",58-62,player_event,4,134.0,two_point_shot
+6634449,4th Period,95,02:14:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, assist",58-62,player_event,4,134.0,assist
+6634449,4th Period,96,01:51:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt layup pointsinthepaint;  made",58-64,player_event,4,111.0,two_point_shot
+6634449,4th Period,97,01:51:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, assist",58-64,player_event,4,111.0,assist
+6634449,4th Period,98,01:32:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 3pt jumpshot   missed",58-64,player_event,4,92.0,three_point_shot
+6634449,4th Period,99,01:30:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",58-64,player_event,4,90.0,substitution
+6634449,4th Period,100,01:30:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, foulon",58-64,player_event,4,90.0,foul_drawn
+6634449,4th Period,101,01:30:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foul personal looseball;",58-64,player_event,4,90.0,foul_committed
+6634449,4th Period,102,01:30:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",58-64,player_event,4,90.0,substitution
+6634449,4th Period,103,01:30:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, rebound offensive",58-64,player_event,4,90.0,rebound
+6634449,4th Period,104,01:25:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foul personal shooting;2freethrow;",58-64,player_event,4,85.0,foul_committed
+6634449,4th Period,105,01:25:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foulon",58-64,player_event,4,85.0,foul_drawn
+6634449,4th Period,106,01:25:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",58-64,player_event,4,85.0,substitution
+6634449,4th Period,107,01:25:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",58-64,player_event,4,85.0,substitution
+6634449,4th Period,108,01:25:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, freethrow 1of2 2ndchance;  made",59-64,player_event,4,85.0,free_throw
+6634449,4th Period,109,01:25:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, freethrow 2of2 2ndchance;  made",60-64,player_event,4,85.0,free_throw
+6634449,4th Period,110,01:05:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, 3pt jumpshot   missed",60-64,player_event,4,65.0,three_point_shot
+6634449,4th Period,111,01:01:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, rebound defensive",60-64,player_event,4,61.0,rebound
+6634449,4th Period,112,00:57:20,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 3pt jumpshot   missed",60-64,player_event,4,57.2,three_point_shot
+6634449,4th Period,113,00:54:50,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, foul personal shooting;1freethrow;",62-64,player_event,4,54.5,foul_committed
+6634449,4th Period,114,00:54:50,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, foulon",62-64,player_event,4,54.5,foul_drawn
+6634449,4th Period,115,00:54:50,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, rebound offensive",60-64,player_event,4,54.5,rebound
+6634449,4th Period,116,00:54:50,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",62-64,player_event,4,54.5,two_point_shot
+6634449,4th Period,117,00:54:50,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, freethrow 1of1 2ndchance;  missed",62-64,player_event,4,54.5,free_throw
+6634449,4th Period,118,00:53:80,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, rebound defensive",62-64,player_event,4,53.8,rebound
+6634449,4th Period,119,00:53:80,George Mason,Army West Point,Army West Point,Team,"Team, timeout full",62-64,player_event,4,53.8,timeout
+6634449,4th Period,120,00:29:10,George Mason,Army West Point,George Mason,Team,"Team, timeout short",62-65,player_event,4,29.1,timeout
+6634449,4th Period,121,00:29:10,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, freethrow 2of2   made",62-65,player_event,4,29.1,free_throw
+6634449,4th Period,122,00:29:10,George Mason,Army West Point,Army West Point,Team,"Team, rebound offensivedeadball",62-64,player_event,4,29.1,rebound
+6634449,4th Period,123,00:29:10,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, freethrow 1of2   missed",62-64,player_event,4,29.1,free_throw
+6634449,4th Period,124,00:29:10,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",62-64,player_event,4,29.1,substitution
+6634449,4th Period,125,00:29:10,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, substitution in",62-64,player_event,4,29.1,substitution
+6634449,4th Period,126,00:29:10,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",62-64,player_event,4,29.1,substitution
+6634449,4th Period,127,00:29:10,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution out",62-64,player_event,4,29.1,substitution
+6634449,4th Period,128,00:29:10,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, foulon",62-64,player_event,4,29.1,foul_drawn
+6634449,4th Period,129,00:29:10,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, foul personal shooting;2freethrow;",62-64,player_event,4,29.1,foul_committed
+6634449,4th Period,130,00:22:50,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution in",64-65,player_event,4,22.5,substitution
+6634449,4th Period,131,00:22:50,George Mason,Army West Point,George Mason,Kailani Merrell,"Kailani Merrell, substitution in",64-65,player_event,4,22.5,substitution
+6634449,4th Period,132,00:22:50,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution out",64-65,player_event,4,22.5,substitution
+6634449,4th Period,133,00:22:50,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",64-65,player_event,4,22.5,substitution
+6634449,4th Period,134,00:22:50,George Mason,Army West Point,Army West Point,Team,"Team, timeout short",64-65,player_event,4,22.5,timeout
+6634449,4th Period,135,00:22:50,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt drivinglayup pointsinthepaint;  made",64-65,player_event,4,22.5,two_point_shot
+6634449,4th Period,136,00:18:50,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, foul personal 2freethrow;",64-65,player_event,4,18.5,foul_committed
+6634449,4th Period,137,00:18:50,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foulon",64-65,player_event,4,18.5,foul_drawn
+6634449,4th Period,138,00:18:50,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution out",64-65,player_event,4,18.5,substitution
+6634449,4th Period,139,00:18:50,George Mason,Army West Point,George Mason,Kailani Merrell,"Kailani Merrell, substitution out",64-65,player_event,4,18.5,substitution
+6634449,4th Period,140,00:18:50,George Mason,Army West Point,George Mason,Team,"Team, timeout full",64-67,player_event,4,18.5,timeout
+6634449,4th Period,141,00:18:50,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, substitution in",64-65,player_event,4,18.5,substitution
+6634449,4th Period,142,00:18:50,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",64-65,player_event,4,18.5,substitution
+6634449,4th Period,143,00:18:50,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 1of2   made",64-66,player_event,4,18.5,free_throw
+6634449,4th Period,144,00:18:50,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 2of2   made",64-67,player_event,4,18.5,free_throw
+6634449,4th Period,145,00:15:90,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 3pt pullupjumpshot   made",67-67,player_event,4,15.9,three_point_shot
+6634449,4th Period,146,00:04:20,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, 3pt jumpshot   missed",67-67,player_event,4,4.2,three_point_shot
+6634449,4th Period,147,00:00:70,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, rebound offensive",67-67,player_event,4,0.7,rebound
+6634449,4th Period,148,00:00:00,George Mason,Army West Point,,,period end confirmed;,,game_marker,4,0.0,game_marker
+6634449,1st OT,1,05:00:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",67-67,player_event,5,300.0,substitution
+6634449,1st OT,2,05:00:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",67-67,player_event,5,300.0,substitution
+6634449,1st OT,3,05:00:00,George Mason,Army West Point,,,period start,,game_marker,5,300.0,game_marker
+6634449,1st OT,4,05:00:00,George Mason,Army West Point,,,jumpball startperiod,,game_marker,5,300.0,game_marker
+6634449,1st OT,5,04:58:00,George Mason,Army West Point,George Mason,Mary-Kate Tshibuabua,"Mary-Kate Tshibuabua, jumpball won",67-67,player_event,5,298.0,jump_ball
+6634449,1st OT,6,04:58:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, jumpball lost",67-67,player_event,5,298.0,jump_ball
+6634449,1st OT,7,04:53:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, 2pt drivinglayup pointsinthepaint;  missed",67-67,player_event,5,293.0,two_point_shot
+6634449,1st OT,8,04:51:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 2of2   made",67-69,player_event,5,291.0,free_throw
+6634449,1st OT,9,04:51:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, rebound defensive",67-67,player_event,5,291.0,rebound
+6634449,1st OT,10,04:51:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, foul personal 2freethrow;",67-67,player_event,5,291.0,foul_committed
+6634449,1st OT,11,04:51:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foulon",67-67,player_event,5,291.0,foul_drawn
+6634449,1st OT,12,04:51:00,George Mason,Army West Point,George Mason,Anovia Sheals,"Anovia Sheals, substitution out",67-67,player_event,5,291.0,substitution
+6634449,1st OT,13,04:51:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, substitution in",67-67,player_event,5,291.0,substitution
+6634449,1st OT,14,04:51:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, freethrow 1of2   made",67-68,player_event,5,291.0,free_throw
+6634449,1st OT,15,04:39:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, assist",70-69,player_event,5,279.0,assist
+6634449,1st OT,16,04:39:00,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, 3pt jumpshot   made",70-69,player_event,5,279.0,three_point_shot
+6634449,1st OT,17,04:12:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt layup pointsinthepaint;  missed",70-69,player_event,5,252.0,two_point_shot
+6634449,1st OT,18,04:10:00,George Mason,Army West Point,Army West Point,Team,"Team, jumpball heldball",70-69,player_event,5,250.0,jump_ball
+6634449,1st OT,19,04:10:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, rebound offensive",70-69,player_event,5,250.0,rebound
+6634449,1st OT,20,04:08:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, foulon",70-71,player_event,5,248.0,foul_drawn
+6634449,1st OT,21,04:08:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, foul personal shooting;1freethrow;",70-71,player_event,5,248.0,foul_committed
+6634449,1st OT,22,04:08:00,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, assist",70-71,player_event,5,248.0,assist
+6634449,1st OT,23,04:08:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt layup 2ndchance;pointsinthepaint;  made",70-71,player_event,5,248.0,two_point_shot
+6634449,1st OT,24,04:08:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",70-71,player_event,5,248.0,substitution
+6634449,1st OT,25,04:08:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, freethrow 1of1 2ndchance;  made",70-72,player_event,5,248.0,free_throw
+6634449,1st OT,26,04:08:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",70-71,player_event,5,248.0,substitution
+6634449,1st OT,27,03:50:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt stepbackjumpshot   missed",70-72,player_event,5,230.0,three_point_shot
+6634449,1st OT,28,03:45:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, rebound defensive",70-72,player_event,5,225.0,rebound
+6634449,1st OT,29,03:23:00,George Mason,Army West Point,Army West Point,Fiona Hastick,"Fiona Hastick, 2pt jumpshot   made",70-74,player_event,5,203.0,two_point_shot
+6634449,1st OT,30,03:23:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, assist",70-74,player_event,5,203.0,assist
+6634449,1st OT,31,02:57:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt stepbackjumpshot   missed",70-74,player_event,5,177.0,two_point_shot
+6634449,1st OT,32,02:54:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, rebound defensive",70-74,player_event,5,174.0,rebound
+6634449,1st OT,33,02:34:00,George Mason,Army West Point,Army West Point,Reganne Reardon,"Reganne Reardon, 2pt pullupjumpshot pointsinthepaint;  missed",70-74,player_event,5,154.0,two_point_shot
+6634449,1st OT,34,02:31:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, rebound defensive",70-74,player_event,5,151.0,rebound
+6634449,1st OT,35,02:15:00,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution out",70-74,player_event,5,135.0,substitution
+6634449,1st OT,36,02:15:00,George Mason,Army West Point,Army West Point,Sam Tillson,"Sam Tillson, substitution in",70-74,player_event,5,135.0,substitution
+6634449,1st OT,37,02:15:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, substitution out",70-74,player_event,5,135.0,substitution
+6634449,1st OT,38,02:15:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, foulon",70-74,player_event,5,135.0,foul_drawn
+6634449,1st OT,39,02:15:00,George Mason,Army West Point,Army West Point,Kya Smith,"Kya Smith, foul personal shooting;2freethrow;",70-74,player_event,5,135.0,foul_committed
+6634449,1st OT,40,02:15:00,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution in",70-74,player_event,5,135.0,substitution
+6634449,1st OT,41,02:15:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, freethrow 2of2   made",72-74,player_event,5,135.0,free_throw
+6634449,1st OT,42,02:15:00,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, freethrow 1of2   made",71-74,player_event,5,135.0,free_throw
+6634449,1st OT,43,01:58:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt drivinglayup pointsinthepaint;  made",72-76,player_event,5,118.0,two_point_shot
+6634449,1st OT,44,01:38:00,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 2pt floatingjumpshot   made",74-76,player_event,5,98.0,two_point_shot
+6634449,1st OT,45,01:12:00,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt drivinglayup pointsinthepaint;  made",74-78,player_event,5,72.0,two_point_shot
+6634449,1st OT,46,00:44:30,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, foulon",74-78,player_event,5,44.3,foul_drawn
+6634449,1st OT,47,00:44:30,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foul personal shooting;2freethrow;",74-78,player_event,5,44.3,foul_committed
+6634449,1st OT,48,00:44:30,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, freethrow 1of2   missed",74-78,player_event,5,44.3,free_throw
+6634449,1st OT,49,00:44:30,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, freethrow 2of2   made",75-78,player_event,5,44.3,free_throw
+6634449,1st OT,50,00:44:30,George Mason,Army West Point,George Mason,Team,"Team, rebound offensivedeadball",74-78,player_event,5,44.3,rebound
+6634449,1st OT,51,00:21:90,George Mason,Army West Point,Army West Point,Camryn Tade,"Camryn Tade, 2pt jumpshot   missed",75-78,player_event,5,21.9,two_point_shot
+6634449,1st OT,52,00:19:30,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, rebound defensive",75-78,player_event,5,19.3,rebound
+6634449,1st OT,53,00:14:50,George Mason,Army West Point,George Mason,Mary Amoateng,"Mary Amoateng, 3pt jumpshot   missed",75-78,player_event,5,14.5,three_point_shot
+6634449,1st OT,54,00:10:30,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, rebound defensive",75-78,player_event,5,10.3,rebound
+6634449,1st OT,55,00:04:40,George Mason,Army West Point,George Mason,Makayla Johnson,"Makayla Johnson, foul personal 2freethrow;",75-78,player_event,5,4.4,foul_committed
+6634449,1st OT,56,00:04:40,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, foulon",75-78,player_event,5,4.4,foul_drawn
+6634449,1st OT,57,00:04:40,George Mason,Army West Point,George Mason,Trinity Massenberg,"Trinity Massenberg, substitution out",75-78,player_event,5,4.4,substitution
+6634449,1st OT,58,00:04:40,George Mason,Army West Point,George Mason,Lourdes Da Silva Costa,"Lourdes Da Silva Costa, substitution in",75-78,player_event,5,4.4,substitution
+6634449,1st OT,59,00:04:40,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, freethrow 1of2   made",75-79,player_event,5,4.4,free_throw
+6634449,1st OT,60,00:04:40,George Mason,Army West Point,Army West Point,Brooke Wilson,"Brooke Wilson, freethrow 2of2   made",75-80,player_event,5,4.4,free_throw
+6634449,1st OT,61,00:04:40,George Mason,Army West Point,,,timeout commercial,,game_marker,5,4.4,game_marker
+6634449,1st OT,62,00:04:40,George Mason,Army West Point,George Mason,Team,"Team, timeout short",75-80,player_event,5,4.4,timeout
+6634449,1st OT,63,00:00:10,George Mason,Army West Point,George Mason,Madison Bob,"Madison Bob, 3pt jumpshot   missed",75-80,player_event,5,0.1,three_point_shot
+6634449,1st OT,64,00:00:10,George Mason,Army West Point,George Mason,Team,"Team, rebound offensivedeadball",75-80,player_event,5,0.1,rebound
+6634449,1st OT,65,00:00:00,George Mason,Army West Point,,,period end confirmed;,,game_marker,5,0.0,game_marker
+6634449,1st OT,66,00:00:00,George Mason,Army West Point,,,game end confirmed;,,game_marker,5,0.0,game_marker

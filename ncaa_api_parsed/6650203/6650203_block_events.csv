@@ -1,0 +1,4 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650203,1st Half,33,16:20,Purdue,Gonzaga,Gonzaga,Massamba Diop,"Massamba Diop, block",6-6,player_event,35,Massamba Diop blocks C.J. Cox's two point layup,1,980.0,block
+6650203,1st Half,41,15:54,Purdue,Gonzaga,Purdue,Daniel Jacobsen,"Daniel Jacobsen, block",6-6,player_event,44,Daniel Jacobsen blocks Davis Fogle's two point layup,1,954.0,block
+6650203,2nd Half,91,12:17,Purdue,Gonzaga,Purdue,Jack Benter,"Jack Benter, block",48-56,player_event,88,Jack Benter blocks Braden Huff's two point jumpshot,2,737.0,block

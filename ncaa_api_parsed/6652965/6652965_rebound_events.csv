@@ -1,0 +1,87 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652965,1st Half,5,19:29,Toledo,Michigan St.,Michigan St.,Coen Carr,"Coen Carr, rebound defensive",0-0,player_event,6,Coen Carr defensive rebound,1,1169.0,rebound,defensive,player,False
+6652965,1st Half,12,18:40,Toledo,Michigan St.,Michigan St.,Anton Bonke,"Anton Bonke, rebound defensive",2-0,player_event,13,Anton Bonke defensive rebound,1,1120.0,rebound,defensive,player,False
+6652965,1st Half,16,18:37,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",2-0,player_event,16,Team defensive rebound,1,1117.0,rebound,defensive,team,False
+6652965,1st Half,18,18:19,Toledo,Michigan St.,Michigan St.,Anton Bonke,"Anton Bonke, rebound defensive",2-1,player_event,19,Anton Bonke defensive rebound,1,1099.0,rebound,defensive,player,False
+6652965,1st Half,22,17:58,Toledo,Michigan St.,Toledo,Sean Jones,"Sean Jones, rebound defensive",2-4,player_event,24,Sean Jones defensive rebound,1,1078.0,rebound,defensive,player,False
+6652965,1st Half,27,17:20,Toledo,Michigan St.,Michigan St.,Jasiah Jervis,"Jasiah Jervis, rebound defensive",2-6,player_event,30,Jasiah Jervis defensive rebound,1,1040.0,rebound,defensive,player,False
+6652965,1st Half,31,16:48,Toledo,Michigan St.,Michigan St.,Anton Bonke,"Anton Bonke, rebound defensive",2-9,player_event,35,Anton Bonke defensive rebound,1,1008.0,rebound,defensive,player,False
+6652965,1st Half,45,16:06,Toledo,Michigan St.,Michigan St.,Jordan Scott,"Jordan Scott, rebound defensive",2-14,player_event,48,Jordan Scott defensive rebound,1,966.0,rebound,defensive,player,False
+6652965,1st Half,47,15:57,Toledo,Michigan St.,Toledo,Chris Riddle,"Chris Riddle, rebound defensive",2-14,player_event,51,Chris Riddle defensive rebound,1,957.0,rebound,defensive,player,False
+6652965,1st Half,58,15:48,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",2-14,player_event,61,Team defensive rebound,1,948.0,rebound,defensive,team,False
+6652965,1st Half,60,15:47,Toledo,Michigan St.,Michigan St.,Jordan Scott,"Jordan Scott, rebound defensive",2-14,player_event,63,Jordan Scott defensive rebound,1,947.0,rebound,defensive,player,False
+6652965,1st Half,64,15:23,Toledo,Michigan St.,Toledo,"Will James, Jr.","Will James, Jr., rebound defensive",2-17,player_event,68,"Will James, Jr. defensive rebound",1,923.0,rebound,defensive,player,False
+6652965,1st Half,68,15:11,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",2-17,player_event,72,Team defensive rebound,1,911.0,rebound,defensive,team,False
+6652965,1st Half,75,14:24,Toledo,Michigan St.,Michigan St.,Jasiah Jervis,"Jasiah Jervis, rebound defensive",4-17,player_event,80,Jasiah Jervis defensive rebound,1,864.0,rebound,defensive,player,False
+6652965,1st Half,93,13:21,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",7-19,player_event,98,Team defensive rebound,1,801.0,rebound,defensive,team,False
+6652965,1st Half,100,12:38,Toledo,Michigan St.,Michigan St.,Kaleb Glenn,"Kaleb Glenn, rebound defensive",7-19,player_event,106,Kaleb Glenn defensive rebound,1,758.0,rebound,defensive,player,False
+6652965,1st Half,102,12:29,Toledo,Michigan St.,Toledo,Rich Barron,"Rich Barron, rebound defensive",7-19,player_event,109,Rich Barron defensive rebound,1,749.0,rebound,defensive,player,False
+6652965,1st Half,104,12:23,Toledo,Michigan St.,Michigan St.,Coen Carr,"Coen Carr, rebound defensive",7-19,player_event,112,Coen Carr defensive rebound,1,743.0,rebound,defensive,player,False
+6652965,1st Half,118,11:55,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",7-19,player_event,125,Team defensive rebound,1,715.0,rebound,defensive,team,False
+6652965,1st Half,120,11:53,Toledo,Michigan St.,Michigan St.,Kaleb Glenn,"Kaleb Glenn, rebound defensive",7-19,player_event,127,Kaleb Glenn defensive rebound,1,713.0,rebound,defensive,player,False
+6652965,1st Half,124,11:41,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",7-19,player_event,130,Team defensive rebound,1,701.0,rebound,defensive,team,False
+6652965,1st Half,129,10:58,Toledo,Michigan St.,Toledo,Jaylan Ouwinga,"Jaylan Ouwinga, rebound defensive",7-20,player_event,136,Jaylan Ouwinga defensive rebound,1,658.0,rebound,defensive,player,False
+6652965,1st Half,131,10:43,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",7-20,player_event,139,Team defensive rebound,1,643.0,rebound,defensive,team,False
+6652965,1st Half,151,10:21,Toledo,Michigan St.,Toledo,Angel Montas Jr.,"Angel Montas Jr., rebound defensive",7-20,player_event,157,Angel Montas Jr. defensive rebound,1,621.0,rebound,defensive,player,False
+6652965,1st Half,158,09:33,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",7-22,player_event,164,Team defensive rebound,1,573.0,rebound,defensive,team,False
+6652965,1st Half,160,09:16,Toledo,Michigan St.,Michigan St.,Ethan Taylor,"Ethan Taylor, rebound defensive",7-22,player_event,167,Ethan Taylor defensive rebound,1,556.0,rebound,defensive,player,False
+6652965,1st Half,164,08:49,Toledo,Michigan St.,Michigan St.,Jesse McCulloch,"Jesse McCulloch, rebound defensive",7-24,player_event,172,Jesse McCulloch defensive rebound,1,529.0,rebound,defensive,player,False
+6652965,1st Half,188,07:43,Toledo,Michigan St.,Michigan St.,Jasiah Jervis,"Jasiah Jervis, rebound defensive",9-26,player_event,196,Jasiah Jervis defensive rebound,1,463.0,rebound,defensive,player,False
+6652965,1st Half,190,07:31,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",9-26,player_event,199,Team defensive rebound,1,451.0,rebound,defensive,team,False
+6652965,1st Half,194,06:50,Toledo,Michigan St.,Michigan St.,Ethan Taylor,"Ethan Taylor, rebound defensive",9-28,player_event,204,Ethan Taylor defensive rebound,1,410.0,rebound,defensive,player,False
+6652965,1st Half,198,06:45,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",9-28,player_event,207,Team defensive rebound,1,405.0,rebound,defensive,team,False
+6652965,1st Half,213,05:57,Toledo,Michigan St.,Michigan St.,Kaleb Glenn,"Kaleb Glenn, rebound defensive",12-31,player_event,223,Kaleb Glenn defensive rebound,1,357.0,rebound,defensive,player,False
+6652965,1st Half,222,05:18,Toledo,Michigan St.,Toledo,"Will James, Jr.","Will James, Jr., rebound defensive",15-34,player_event,233,"Will James, Jr. defensive rebound",1,318.0,rebound,defensive,player,False
+6652965,1st Half,224,05:03,Toledo,Michigan St.,Michigan St.,Jordan Scott,"Jordan Scott, rebound defensive",15-34,player_event,236,Jordan Scott defensive rebound,1,303.0,rebound,defensive,player,False
+6652965,1st Half,228,04:55,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",15-34,player_event,239,Team defensive rebound,1,295.0,rebound,defensive,team,False
+6652965,1st Half,238,04:42,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",15-35,player_event,248,Team defensive rebound,1,282.0,rebound,defensive,team,False
+6652965,1st Half,240,04:20,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",15-35,player_event,251,Team defensive rebound,1,260.0,rebound,defensive,team,False
+6652965,1st Half,252,04:06,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",15-35,player_event,262,Team defensive rebound,1,246.0,rebound,defensive,team,False
+6652965,1st Half,258,03:53,Toledo,Michigan St.,Michigan St.,Kur Teng,"Kur Teng, rebound defensive",15-35,player_event,269,Kur Teng defensive rebound,1,233.0,rebound,defensive,player,False
+6652965,1st Half,273,03:34,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",15-37,player_event,282,Team defensive rebound,1,214.0,rebound,defensive,team,False
+6652965,1st Half,281,03:33,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",16-37,player_event,289,Team defensive rebound,1,213.0,rebound,defensive,team,False
+6652965,1st Half,287,03:14,Toledo,Michigan St.,Michigan St.,Coen Carr,"Coen Carr, rebound defensive",16-38,player_event,296,Coen Carr defensive rebound,1,194.0,rebound,defensive,player,False
+6652965,1st Half,289,02:50,Toledo,Michigan St.,Michigan St.,Kaleb Glenn,"Kaleb Glenn, rebound defensive",16-38,player_event,299,Kaleb Glenn defensive rebound,1,170.0,rebound,defensive,player,False
+6652965,1st Half,322,01:44,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",20-42,player_event,329,Team defensive rebound,1,104.0,rebound,defensive,team,False
+6652965,1st Half,340,00:32,Toledo,Michigan St.,Michigan St.,Ethan Taylor,"Ethan Taylor, rebound defensive",22-48,player_event,348,Ethan Taylor defensive rebound,1,32.0,rebound,defensive,player,False
+6652965,1st Half,342,00:20,Toledo,Michigan St.,Toledo,Sean Jones,"Sean Jones, rebound defensive",22-48,player_event,351,Sean Jones defensive rebound,1,20.0,rebound,defensive,player,False
+6652965,2nd Half,6,19:39,Toledo,Michigan St.,Michigan St.,Jordan Scott,"Jordan Scott, rebound defensive",25-48,player_event,7,Jordan Scott defensive rebound,2,1179.0,rebound,defensive,player,False
+6652965,2nd Half,13,18:45,Toledo,Michigan St.,Michigan St.,Coen Carr,"Coen Carr, rebound defensive",25-50,player_event,14,Coen Carr defensive rebound,2,1125.0,rebound,defensive,player,False
+6652965,2nd Half,16,18:01,Toledo,Michigan St.,Michigan St.,Jasiah Jervis,"Jasiah Jervis, rebound defensive",25-52,player_event,18,Jasiah Jervis defensive rebound,2,1081.0,rebound,defensive,player,False
+6652965,2nd Half,18,17:52,Toledo,Michigan St.,Michigan St.,Jesse McCulloch,"Jesse McCulloch, rebound defensive",25-52,player_event,21,Jesse McCulloch defensive rebound,2,1072.0,rebound,defensive,player,False
+6652965,2nd Half,25,17:22,Toledo,Michigan St.,Michigan St.,Anton Bonke,"Anton Bonke, rebound defensive",26-54,player_event,27,Anton Bonke defensive rebound,2,1042.0,rebound,defensive,player,False
+6652965,2nd Half,27,17:14,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",26-54,player_event,30,Team defensive rebound,2,1034.0,rebound,defensive,team,False
+6652965,2nd Half,29,16:51,Toledo,Michigan St.,Michigan St.,Coen Carr,"Coen Carr, rebound defensive",26-54,player_event,33,Coen Carr defensive rebound,2,1011.0,rebound,defensive,player,False
+6652965,2nd Half,39,16:20,Toledo,Michigan St.,Toledo,Angel Montas Jr.,"Angel Montas Jr., rebound defensive",26-56,player_event,43,Angel Montas Jr. defensive rebound,2,980.0,rebound,defensive,player,False
+6652965,2nd Half,47,16:10,Toledo,Michigan St.,Toledo,Angel Montas Jr.,"Angel Montas Jr., rebound defensive",26-56,player_event,51,Angel Montas Jr. defensive rebound,2,970.0,rebound,defensive,player,False
+6652965,2nd Half,52,15:52,Toledo,Michigan St.,Michigan St.,Jeremy Fears Jr.,"Jeremy Fears Jr., rebound defensive",28-56,player_event,57,Jeremy Fears Jr. defensive rebound,2,952.0,rebound,defensive,player,False
+6652965,2nd Half,54,15:34,Toledo,Michigan St.,Michigan St.,Jasiah Jervis,"Jasiah Jervis, rebound defensive",28-56,player_event,60,Jasiah Jervis defensive rebound,2,934.0,rebound,defensive,player,False
+6652965,2nd Half,56,15:27,Toledo,Michigan St.,Michigan St.,Anton Bonke,"Anton Bonke, rebound defensive",28-56,player_event,63,Anton Bonke defensive rebound,2,927.0,rebound,defensive,player,False
+6652965,2nd Half,59,15:08,Toledo,Michigan St.,Michigan St.,Jordan Scott,"Jordan Scott, rebound defensive",28-58,player_event,67,Jordan Scott defensive rebound,2,908.0,rebound,defensive,player,False
+6652965,2nd Half,61,14:55,Toledo,Michigan St.,Michigan St.,Anton Bonke,"Anton Bonke, rebound defensive",28-58,player_event,70,Anton Bonke defensive rebound,2,895.0,rebound,defensive,player,False
+6652965,2nd Half,63,14:53,Toledo,Michigan St.,Michigan St.,Kaleb Glenn,"Kaleb Glenn, rebound defensive",28-58,player_event,73,Kaleb Glenn defensive rebound,2,893.0,rebound,defensive,player,False
+6652965,2nd Half,73,14:36,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",28-60,player_event,82,Team defensive rebound,2,876.0,rebound,defensive,team,False
+6652965,2nd Half,77,14:20,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",29-60,player_event,85,Team defensive rebound,2,860.0,rebound,defensive,team,False
+6652965,2nd Half,79,14:19,Toledo,Michigan St.,Toledo,Jaylan Ouwinga,"Jaylan Ouwinga, rebound defensive",29-60,player_event,87,Jaylan Ouwinga defensive rebound,2,859.0,rebound,defensive,player,False
+6652965,2nd Half,89,13:46,Toledo,Michigan St.,Michigan St.,Cameron Ward,"Cameron Ward, rebound defensive",31-60,player_event,98,Cameron Ward defensive rebound,2,826.0,rebound,defensive,player,False
+6652965,2nd Half,99,13:01,Toledo,Michigan St.,Michigan St.,Anton Bonke,"Anton Bonke, rebound defensive",33-60,player_event,109,Anton Bonke defensive rebound,2,781.0,rebound,defensive,player,False
+6652965,2nd Half,109,12:13,Toledo,Michigan St.,Toledo,"Will James, Jr.","Will James, Jr., rebound defensive",35-63,player_event,118,"Will James, Jr. defensive rebound",2,733.0,rebound,defensive,player,False
+6652965,2nd Half,116,11:37,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",35-63,player_event,125,Team defensive rebound,2,697.0,rebound,defensive,team,False
+6652965,2nd Half,134,09:21,Toledo,Michigan St.,Toledo,"Will James, Jr.","Will James, Jr., rebound defensive",41-71,player_event,142,"Will James, Jr. defensive rebound",2,561.0,rebound,defensive,player,False
+6652965,2nd Half,144,09:09,Toledo,Michigan St.,Michigan St.,Jordan Scott,"Jordan Scott, rebound defensive",42-71,player_event,150,Jordan Scott defensive rebound,2,549.0,rebound,defensive,player,False
+6652965,2nd Half,156,08:52,Toledo,Michigan St.,Toledo,"Will James, Jr.","Will James, Jr., rebound defensive",42-72,player_event,161,"Will James, Jr. defensive rebound",2,532.0,rebound,defensive,player,False
+6652965,2nd Half,166,07:46,Toledo,Michigan St.,Toledo,Chris Riddle,"Chris Riddle, rebound defensive",44-74,player_event,171,Chris Riddle defensive rebound,2,466.0,rebound,defensive,player,False
+6652965,2nd Half,179,06:21,Toledo,Michigan St.,Michigan St.,Julius Avent,"Julius Avent, rebound defensive",45-74,player_event,183,Julius Avent defensive rebound,2,381.0,rebound,defensive,player,False
+6652965,2nd Half,184,05:28,Toledo,Michigan St.,Toledo,Angel Montas Jr.,"Angel Montas Jr., rebound defensive",47-76,player_event,188,Angel Montas Jr. defensive rebound,2,328.0,rebound,defensive,player,False
+6652965,2nd Half,208,04:18,Toledo,Michigan St.,Toledo,Team,"Team, rebound defensive",50-80,player_event,211,Team defensive rebound,2,258.0,rebound,defensive,team,False
+6652965,2nd Half,212,04:02,Toledo,Michigan St.,Michigan St.,Team,"Team, rebound defensive",51-80,player_event,214,Team defensive rebound,2,242.0,rebound,defensive,team,False
+6652965,2nd Half,216,04:01,Toledo,Michigan St.,Toledo,Rashaun Porter,"Rashaun Porter, rebound defensive",51-80,player_event,218,Rashaun Porter defensive rebound,2,241.0,rebound,defensive,player,False
+6652965,2nd Half,218,03:43,Toledo,Michigan St.,Toledo,Rashaun Porter,"Rashaun Porter, rebound defensive",51-80,player_event,221,Rashaun Porter defensive rebound,2,223.0,rebound,defensive,player,False
+6652965,2nd Half,227,02:54,Toledo,Michigan St.,Michigan St.,Ethan Taylor,"Ethan Taylor, rebound defensive",53-83,player_event,230,Ethan Taylor defensive rebound,2,174.0,rebound,defensive,player,False
+6652965,2nd Half,229,02:47,Toledo,Michigan St.,Michigan St.,Kaleb Glenn,"Kaleb Glenn, rebound defensive",53-83,player_event,233,Kaleb Glenn defensive rebound,2,167.0,rebound,defensive,player,False
+6652965,2nd Half,244,02:04,Toledo,Michigan St.,Michigan St.,Ethan Taylor,"Ethan Taylor, rebound defensive",56-88,player_event,246,Ethan Taylor defensive rebound,2,124.0,rebound,defensive,player,False
+6652965,2nd Half,246,01:34,Toledo,Michigan St.,Toledo,Rashaun Porter,"Rashaun Porter, rebound defensive",56-88,player_event,249,Rashaun Porter defensive rebound,2,94.0,rebound,defensive,player,False
+6652965,2nd Half,261,00:56,Toledo,Michigan St.,Michigan St.,Kur Teng,"Kur Teng, rebound defensive",59-88,player_event,265,Kur Teng defensive rebound,2,56.0,rebound,defensive,player,False
+6652965,2nd Half,263,00:53,Toledo,Michigan St.,Toledo,Marco Mattucci,"Marco Mattucci, rebound defensive",59-88,player_event,268,Marco Mattucci defensive rebound,2,53.0,rebound,defensive,player,False
+6652965,2nd Half,265,00:42,Toledo,Michigan St.,Michigan St.,Carlos Medlock Jr.,"Carlos Medlock Jr., rebound defensive",59-88,player_event,271,Carlos Medlock Jr. defensive rebound,2,42.0,rebound,defensive,player,False
+6652965,2nd Half,267,00:30,Toledo,Michigan St.,Toledo,Rashaun Porter,"Rashaun Porter, rebound defensive",59-88,player_event,274,Rashaun Porter defensive rebound,2,30.0,rebound,defensive,player,False

@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650897,1st Half,14,17:53,Holy Cross,Rhode Island,Holy Cross,Chuck Hare,"Chuck Hare, turnover traveling",4-3,player_event,15,Chuck Hare turnover (traveling),1,1073.0,turnover,player,travel
+6650897,1st Half,22,17:12,Holy Cross,Rhode Island,Holy Cross,Tristen Wilson,"Tristen Wilson, turnover badpass",4-5,player_event,22,Tristen Wilson turnover (bad pass),1,1032.0,turnover,player,bad_pass
+6650897,1st Half,134,09:42,Holy Cross,Rhode Island,Holy Cross,Jude Haigh,"Jude Haigh, turnover offensive",13-31,player_event,139,Jude Haigh turnover (offensive foul),1,582.0,turnover,player,offensive
+6650897,1st Half,135,09:29,Holy Cross,Rhode Island,Rhode Island,Jalen Harper,"Jalen Harper, turnover traveling",13-31,player_event,140,Jalen Harper turnover (traveling),1,569.0,turnover,player,travel
+6650897,1st Half,162,07:23,Holy Cross,Rhode Island,Holy Cross,Bradyn Foster,"Bradyn Foster, turnover badpass",13-37,player_event,169,Bradyn Foster turnover (bad pass),1,443.0,turnover,player,bad_pass
+6650897,1st Half,181,05:51,Holy Cross,Rhode Island,Holy Cross,John St. Germain III,"John St. Germain III, turnover badpass",13-40,player_event,191,John St. Germain III turnover (bad pass),1,351.0,turnover,player,bad_pass
+6650897,1st Half,210,03:59,Holy Cross,Rhode Island,Holy Cross,Chuck Hare,"Chuck Hare, turnover badpass",19-47,player_event,220,Chuck Hare turnover (bad pass),1,239.0,turnover,player,bad_pass
+6650897,1st Half,227,03:26,Holy Cross,Rhode Island,Rhode Island,Jaen Chatman,"Jaen Chatman, turnover offensive",19-47,player_event,239,Jaen Chatman turnover (offensive foul),1,206.0,turnover,player,offensive
+6650897,2nd Half,22,18:51,Holy Cross,Rhode Island,Rhode Island,Jonah Hinton,"Jonah Hinton, turnover out of bounds",33-60,player_event,20,Jonah Hinton turnover (out of bounds),2,1131.0,turnover,player,other
+6650897,2nd Half,27,18:33,Holy Cross,Rhode Island,Holy Cross,Jude Haigh,"Jude Haigh, turnover lostball",33-60,player_event,24,Jude Haigh turnover (lost ball),2,1113.0,turnover,player,lost_ball
+6650897,2nd Half,38,17:32,Holy Cross,Rhode Island,Holy Cross,Jaelon Germany,"Jaelon Germany, turnover offensive",35-62,player_event,35,Jaelon Germany turnover (offensive foul),2,1052.0,turnover,player,offensive
+6650897,2nd Half,60,15:48,Holy Cross,Rhode Island,Holy Cross,Aidan Richard,"Aidan Richard, turnover lostball",35-64,player_event,60,Aidan Richard turnover (lost ball),2,948.0,turnover,player,lost_ball
+6650897,2nd Half,131,10:51,Holy Cross,Rhode Island,Rhode Island,Matas Deniusas,"Matas Deniusas, turnover offensive",40-75,player_event,136,Matas Deniusas turnover (offensive foul),2,651.0,turnover,player,offensive
+6650897,2nd Half,149,09:46,Holy Cross,Rhode Island,Holy Cross,Jaelon Germany,"Jaelon Germany, turnover lostball",40-78,player_event,156,Jaelon Germany turnover (lost ball),2,586.0,turnover,player,lost_ball
+6650897,2nd Half,152,09:24,Holy Cross,Rhode Island,Holy Cross,Jaelon Germany,"Jaelon Germany, turnover badpass",40-80,player_event,159,Jaelon Germany turnover (bad pass),2,564.0,turnover,player,bad_pass
+6650897,2nd Half,157,08:29,Holy Cross,Rhode Island,Holy Cross,Crusaders,"Crusaders, turnover shot clock violation",40-82,player_event,164,Crusaders turnover (shot clock violation),2,509.0,turnover,player,other
+6650897,2nd Half,183,07:20,Holy Cross,Rhode Island,Holy Cross,Aidan Richard,"Aidan Richard, turnover out of bounds",41-85,player_event,188,Aidan Richard turnover (out of bounds),2,440.0,turnover,player,other
+6650897,2nd Half,200,05:03,Holy Cross,Rhode Island,Holy Cross,Arius Alijosius,"Arius Alijosius, turnover lostball",46-90,player_event,205,Arius Alijosius turnover (lost ball),2,303.0,turnover,player,lost_ball
+6650897,2nd Half,204,04:41,Holy Cross,Rhode Island,Holy Cross,Elijah Flowers,"Elijah Flowers, turnover badpass",46-92,player_event,209,Elijah Flowers turnover (bad pass),2,281.0,turnover,player,bad_pass
+6650897,2nd Half,213,03:54,Holy Cross,Rhode Island,Rhode Island,Dylan Williamson,"Dylan Williamson, turnover badpass",48-94,player_event,218,Dylan Williamson turnover (bad pass),2,234.0,turnover,player,bad_pass
+6650897,2nd Half,240,02:01,Holy Cross,Rhode Island,Holy Cross,Arius Alijosius,"Arius Alijosius, turnover lostball",53-101,player_event,244,Arius Alijosius turnover (lost ball),2,121.0,turnover,player,lost_ball

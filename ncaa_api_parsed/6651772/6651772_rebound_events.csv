@@ -1,0 +1,77 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651772,1st Half,9,18:35,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, rebound defensive",0-5,player_event,9,Jake Ensminger defensive rebound,1,1115.0,rebound,defensive,player,False
+6651772,1st Half,13,18:04,Milwaukee,Santa Clara,Milwaukee,Amare Hereford,"Amare Hereford, rebound defensive",0-8,player_event,14,Amare Hereford defensive rebound,1,1084.0,rebound,defensive,player,False
+6651772,1st Half,15,18:01,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, rebound defensive",0-8,player_event,17,Jake Ensminger defensive rebound,1,1081.0,rebound,defensive,player,False
+6651772,1st Half,17,17:47,Milwaukee,Santa Clara,Milwaukee,Tre Norman,"Tre Norman, rebound defensive",0-8,player_event,20,Tre Norman defensive rebound,1,1067.0,rebound,defensive,player,False
+6651772,1st Half,25,17:05,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",0-10,player_event,28,Chris Tadjo defensive rebound,1,1025.0,rebound,defensive,player,False
+6651772,1st Half,27,16:56,Milwaukee,Santa Clara,Milwaukee,Nate Malosa,"Nate Malosa, rebound defensive",0-10,player_event,31,Nate Malosa defensive rebound,1,1016.0,rebound,defensive,player,False
+6651772,1st Half,31,16:44,Milwaukee,Santa Clara,Milwaukee,Isaiah Dorceus,"Isaiah Dorceus, rebound defensive",0-10,player_event,36,Isaiah Dorceus defensive rebound,1,1004.0,rebound,defensive,player,False
+6651772,1st Half,53,15:52,Milwaukee,Santa Clara,Milwaukee,Isaiah Dorceus,"Isaiah Dorceus, rebound defensive",0-12,player_event,57,Isaiah Dorceus defensive rebound,1,952.0,rebound,defensive,player,False
+6651772,1st Half,60,14:56,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, rebound defensive",0-12,player_event,65,Danilo Jovanovich defensive rebound,1,896.0,rebound,defensive,player,False
+6651772,1st Half,62,14:51,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, rebound defensive",0-12,player_event,68,Elijah Mahi defensive rebound,1,891.0,rebound,defensive,player,False
+6651772,1st Half,69,14:16,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, rebound defensive",0-14,player_event,76,Elijah Mahi defensive rebound,1,856.0,rebound,defensive,player,False
+6651772,1st Half,71,14:04,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, rebound defensive",0-14,player_event,79,Danilo Jovanovich defensive rebound,1,844.0,rebound,defensive,player,False
+6651772,1st Half,73,13:57,Milwaukee,Santa Clara,Milwaukee,Jake Hansen,"Jake Hansen, rebound defensive",0-14,player_event,82,Jake Hansen defensive rebound,1,837.0,rebound,defensive,player,False
+6651772,1st Half,89,12:43,Milwaukee,Santa Clara,Santa Clara,Team,"Team, rebound defensive",3-16,player_event,99,Team defensive rebound,1,763.0,rebound,defensive,team,False
+6651772,1st Half,101,11:58,Milwaukee,Santa Clara,Santa Clara,Brad Longcor III,"Brad Longcor III, rebound defensive",3-18,player_event,111,Brad Longcor III defensive rebound,1,718.0,rebound,defensive,player,False
+6651772,1st Half,113,11:10,Milwaukee,Santa Clara,Milwaukee,Dylan Omweno,"Dylan Omweno, rebound defensive",5-20,player_event,123,Dylan Omweno defensive rebound,1,670.0,rebound,defensive,player,False
+6651772,1st Half,127,10:22,Milwaukee,Santa Clara,Santa Clara,Team,"Team, rebound defensive",7-20,player_event,135,Team defensive rebound,1,622.0,rebound,defensive,team,False
+6651772,1st Half,144,09:02,Milwaukee,Santa Clara,Milwaukee,Al Amadou,"Al Amadou, rebound defensive",12-23,player_event,151,Al Amadou defensive rebound,1,542.0,rebound,defensive,player,False
+6651772,1st Half,157,07:54,Milwaukee,Santa Clara,Santa Clara,Brad Longcor III,"Brad Longcor III, rebound defensive",13-25,player_event,163,Brad Longcor III defensive rebound,1,474.0,rebound,defensive,player,False
+6651772,1st Half,161,07:18,Milwaukee,Santa Clara,Santa Clara,Thierry Darlan,"Thierry Darlan, rebound defensive",13-27,player_event,168,Thierry Darlan defensive rebound,1,438.0,rebound,defensive,player,False
+6651772,1st Half,169,07:06,Milwaukee,Santa Clara,Santa Clara,Sidi Gueye,"Sidi Gueye, rebound defensive",13-27,player_event,176,Sidi Gueye defensive rebound,1,426.0,rebound,defensive,player,False
+6651772,1st Half,177,06:22,Milwaukee,Santa Clara,Milwaukee,Isaiah Dorceus,"Isaiah Dorceus, rebound defensive",15-29,player_event,185,Isaiah Dorceus defensive rebound,1,382.0,rebound,defensive,player,False
+6651772,1st Half,179,06:13,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, rebound defensive",15-29,player_event,188,Elijah Mahi defensive rebound,1,373.0,rebound,defensive,player,False
+6651772,1st Half,192,05:08,Milwaukee,Santa Clara,Santa Clara,Sash Gavalyugov,"Sash Gavalyugov, rebound defensive",15-34,player_event,202,Sash Gavalyugov defensive rebound,1,308.0,rebound,defensive,player,False
+6651772,1st Half,207,03:59,Milwaukee,Santa Clara,Milwaukee,Jake Hansen,"Jake Hansen, rebound defensive",18-38,player_event,216,Jake Hansen defensive rebound,1,239.0,rebound,defensive,player,False
+6651772,1st Half,212,03:48,Milwaukee,Santa Clara,Santa Clara,David Castillo,"David Castillo, rebound defensive",20-38,player_event,222,David Castillo defensive rebound,1,228.0,rebound,defensive,player,False
+6651772,1st Half,219,03:40,Milwaukee,Santa Clara,Santa Clara,Team,"Team, rebound defensive",20-41,player_event,228,Team defensive rebound,1,220.0,rebound,defensive,team,False
+6651772,1st Half,231,02:19,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",22-46,player_event,240,Chris Tadjo defensive rebound,1,139.0,rebound,defensive,player,False
+6651772,1st Half,233,02:16,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",22-46,player_event,243,Ben Akoro defensive rebound,1,136.0,rebound,defensive,player,False
+6651772,1st Half,243,02:04,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, rebound defensive",24-46,player_event,253,Jake Ensminger defensive rebound,1,124.0,rebound,defensive,player,False
+6651772,1st Half,245,01:57,Milwaukee,Santa Clara,Santa Clara,David Castillo,"David Castillo, rebound defensive",24-46,player_event,256,David Castillo defensive rebound,1,117.0,rebound,defensive,player,False
+6651772,1st Half,249,01:42,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",24-46,player_event,261,Chris Tadjo defensive rebound,1,102.0,rebound,defensive,player,False
+6651772,1st Half,251,01:34,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, rebound defensive",24-46,player_event,264,Elijah Mahi defensive rebound,1,94.0,rebound,defensive,player,False
+6651772,1st Half,253,01:15,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",24-46,player_event,267,Chris Tadjo defensive rebound,1,75.0,rebound,defensive,player,False
+6651772,1st Half,255,01:12,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, rebound defensive",24-46,player_event,270,Danilo Jovanovich defensive rebound,1,72.0,rebound,defensive,player,False
+6651772,1st Half,259,00:48,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",27-46,player_event,275,Ben Akoro defensive rebound,1,48.0,rebound,defensive,player,False
+6651772,1st Half,261,00:38,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",27-46,player_event,278,Chris Tadjo defensive rebound,1,38.0,rebound,defensive,player,False
+6651772,1st Half,263,00:10,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",27-46,player_event,281,Ben Akoro defensive rebound,1,10.0,rebound,defensive,player,False
+6651772,1st Half,265,00:00,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",27-46,player_event,284,Chris Tadjo defensive rebound,1,0.0,rebound,defensive,player,False
+6651772,2nd Half,10,19:28,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, rebound defensive",27-46,player_event,11,Danilo Jovanovich defensive rebound,2,1168.0,rebound,defensive,player,False
+6651772,2nd Half,12,19:05,Milwaukee,Santa Clara,Milwaukee,Nate Malosa,"Nate Malosa, rebound defensive",27-46,player_event,14,Nate Malosa defensive rebound,2,1145.0,rebound,defensive,player,False
+6651772,2nd Half,30,17:40,Milwaukee,Santa Clara,Milwaukee,Aaron Womack III,"Aaron Womack III, rebound defensive",34-51,player_event,32,Aaron Womack III defensive rebound,2,1060.0,rebound,defensive,player,False
+6651772,2nd Half,32,17:28,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, rebound defensive",34-51,player_event,35,Jake Ensminger defensive rebound,2,1048.0,rebound,defensive,player,False
+6651772,2nd Half,42,16:23,Milwaukee,Santa Clara,Milwaukee,Team,"Team, rebound defensive",37-57,player_event,44,Team defensive rebound,2,983.0,rebound,defensive,team,False
+6651772,2nd Half,48,16:06,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, rebound defensive",38-57,player_event,51,Jake Ensminger defensive rebound,2,966.0,rebound,defensive,player,False
+6651772,2nd Half,50,15:57,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",38-57,player_event,54,Ben Akoro defensive rebound,2,957.0,rebound,defensive,player,False
+6651772,2nd Half,52,15:44,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",38-57,player_event,57,Chris Tadjo defensive rebound,2,944.0,rebound,defensive,player,False
+6651772,2nd Half,56,15:19,Milwaukee,Santa Clara,Santa Clara,Fedor Zugic,"Fedor Zugic, rebound defensive",38-59,player_event,62,Fedor Zugic defensive rebound,2,919.0,rebound,defensive,player,False
+6651772,2nd Half,60,14:56,Milwaukee,Santa Clara,Santa Clara,Sash Gavalyugov,"Sash Gavalyugov, rebound defensive",38-59,player_event,67,Sash Gavalyugov defensive rebound,2,896.0,rebound,defensive,player,False
+6651772,2nd Half,64,14:27,Milwaukee,Santa Clara,Milwaukee,Nate Malosa,"Nate Malosa, rebound defensive",38-62,player_event,72,Nate Malosa defensive rebound,2,867.0,rebound,defensive,player,False
+6651772,2nd Half,83,14:03,Milwaukee,Santa Clara,Milwaukee,Al Amadou,"Al Amadou, rebound defensive",38-62,player_event,91,Al Amadou defensive rebound,2,843.0,rebound,defensive,player,False
+6651772,2nd Half,109,11:57,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, rebound defensive",44-73,player_event,116,Elijah Mahi defensive rebound,2,717.0,rebound,defensive,player,False
+6651772,2nd Half,127,10:14,Milwaukee,Santa Clara,Milwaukee,Nate Malosa,"Nate Malosa, rebound defensive",50-79,player_event,135,Nate Malosa defensive rebound,2,614.0,rebound,defensive,player,False
+6651772,2nd Half,137,09:19,Milwaukee,Santa Clara,Santa Clara,Fedor Zugic,"Fedor Zugic, rebound defensive",55-79,player_event,146,Fedor Zugic defensive rebound,2,559.0,rebound,defensive,player,False
+6651772,2nd Half,159,08:15,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",59-82,player_event,166,Ben Akoro defensive rebound,2,495.0,rebound,defensive,player,False
+6651772,2nd Half,161,07:56,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",59-82,player_event,169,Chris Tadjo defensive rebound,2,476.0,rebound,defensive,player,False
+6651772,2nd Half,163,07:47,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, rebound defensive",59-82,player_event,172,Jake Ensminger defensive rebound,2,467.0,rebound,defensive,player,False
+6651772,2nd Half,165,07:44,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",59-82,player_event,175,Ben Akoro defensive rebound,2,464.0,rebound,defensive,player,False
+6651772,2nd Half,172,07:31,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, rebound defensive",60-82,player_event,181,Chris Tadjo defensive rebound,2,451.0,rebound,defensive,player,False
+6651772,2nd Half,181,07:07,Milwaukee,Santa Clara,Milwaukee,Team,"Team, rebound defensive",60-82,player_event,188,Team defensive rebound,2,427.0,rebound,defensive,team,False
+6651772,2nd Half,185,07:06,Milwaukee,Santa Clara,Santa Clara,Elijah Mahi,"Elijah Mahi, rebound defensive",60-82,player_event,192,Elijah Mahi defensive rebound,2,426.0,rebound,defensive,player,False
+6651772,2nd Half,187,06:39,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",60-82,player_event,195,Ben Akoro defensive rebound,2,399.0,rebound,defensive,player,False
+6651772,2nd Half,189,06:29,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, rebound defensive",60-82,player_event,198,Jake Ensminger defensive rebound,2,389.0,rebound,defensive,player,False
+6651772,2nd Half,191,06:20,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",60-82,player_event,201,Ben Akoro defensive rebound,2,380.0,rebound,defensive,player,False
+6651772,2nd Half,206,04:52,Milwaukee,Santa Clara,Santa Clara,Thierry Darlan,"Thierry Darlan, rebound defensive",63-84,player_event,217,Thierry Darlan defensive rebound,2,292.0,rebound,defensive,player,False
+6651772,2nd Half,208,04:38,Milwaukee,Santa Clara,Santa Clara,Sidi Gueye,"Sidi Gueye, rebound defensive",63-84,player_event,220,Sidi Gueye defensive rebound,2,278.0,rebound,defensive,player,False
+6651772,2nd Half,213,04:28,Milwaukee,Santa Clara,Santa Clara,Francis Chukwudebelu,"Francis Chukwudebelu, rebound defensive",63-84,player_event,226,Francis Chukwudebelu defensive rebound,2,268.0,rebound,defensive,player,False
+6651772,2nd Half,215,04:12,Milwaukee,Santa Clara,Santa Clara,Thierry Darlan,"Thierry Darlan, rebound defensive",63-84,player_event,229,Thierry Darlan defensive rebound,2,252.0,rebound,defensive,player,False
+6651772,2nd Half,219,04:08,Milwaukee,Santa Clara,Santa Clara,Team,"Team, rebound defensive",63-84,player_event,232,Team defensive rebound,2,248.0,rebound,defensive,team,False
+6651772,2nd Half,225,03:54,Milwaukee,Santa Clara,Santa Clara,Francis Chukwudebelu,"Francis Chukwudebelu, rebound defensive",63-85,player_event,239,Francis Chukwudebelu defensive rebound,2,234.0,rebound,defensive,player,False
+6651772,2nd Half,227,03:39,Milwaukee,Santa Clara,Milwaukee,Al Amadou,"Al Amadou, rebound defensive",63-85,player_event,242,Al Amadou defensive rebound,2,219.0,rebound,defensive,player,False
+6651772,2nd Half,236,03:18,Milwaukee,Santa Clara,Milwaukee,Team,"Team, rebound defensive",63-85,player_event,250,Team defensive rebound,2,198.0,rebound,defensive,team,False
+6651772,2nd Half,240,02:43,Milwaukee,Santa Clara,Santa Clara,Thierry Darlan,"Thierry Darlan, rebound defensive",64-87,player_event,255,Thierry Darlan defensive rebound,2,163.0,rebound,defensive,player,False
+6651772,2nd Half,260,01:19,Milwaukee,Santa Clara,Milwaukee,Aaron Womack III,"Aaron Womack III, rebound defensive",68-91,player_event,275,Aaron Womack III defensive rebound,2,79.0,rebound,defensive,player,False
+6651772,2nd Half,262,01:01,Milwaukee,Santa Clara,Santa Clara,Thierry Darlan,"Thierry Darlan, rebound defensive",68-91,player_event,278,Thierry Darlan defensive rebound,2,61.0,rebound,defensive,player,False
+6651772,2nd Half,266,00:43,Milwaukee,Santa Clara,Milwaukee,Ben Akoro,"Ben Akoro, rebound defensive",68-93,player_event,283,Ben Akoro defensive rebound,2,43.0,rebound,defensive,player,False

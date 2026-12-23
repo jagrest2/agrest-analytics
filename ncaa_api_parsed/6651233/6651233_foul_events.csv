@@ -1,0 +1,97 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651233,1st Half,6,18:50,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foul personal",2-0,player_event,7,David Douglas Jr. personal foul (Grant Randall draws the foul),1,1130.0,foul_committed,personal
+6651233,1st Half,7,18:50,NIU,Dayton,Dayton,Grant Randall,"Grant Randall, foulon",2-0,player_event,7,David Douglas Jr. personal foul (Grant Randall draws the foul),1,1130.0,foul_drawn,
+6651233,1st Half,10,18:19,NIU,Dayton,Dayton,Tristian Ford,"Tristian Ford, foul shooting",2-0,player_event,11,Tristian Ford shooting foul (Max Weisbrod draws the foul),1,1099.0,foul_committed,shooting
+6651233,1st Half,11,18:19,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, foulon",2-0,player_event,11,Tristian Ford shooting foul (Max Weisbrod draws the foul),1,1099.0,foul_drawn,
+6651233,1st Half,21,17:07,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foul shooting",6-2,player_event,22,Aiden Derkack shooting foul (David Douglas Jr. draws the foul),1,1027.0,foul_committed,shooting
+6651233,1st Half,22,17:07,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foulon",6-2,player_event,22,Aiden Derkack shooting foul (David Douglas Jr. draws the foul),1,1027.0,foul_drawn,
+6651233,1st Half,29,16:23,NIU,Dayton,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal",7-2,player_event,30,Nino Carter-Smith personal foul (Amael L'Etang draws the foul),1,983.0,foul_committed,personal
+6651233,1st Half,30,16:23,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",7-2,player_event,30,Nino Carter-Smith personal foul (Amael L'Etang draws the foul),1,983.0,foul_drawn,
+6651233,1st Half,31,16:14,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, foul personal",7-2,player_event,31,Max Weisbrod personal foul (Tristian Ford draws the foul),1,974.0,foul_committed,personal
+6651233,1st Half,32,16:14,NIU,Dayton,Dayton,Tristian Ford,"Tristian Ford, foulon",7-2,player_event,31,Max Weisbrod personal foul (Tristian Ford draws the foul),1,974.0,foul_drawn,
+6651233,1st Half,47,15:08,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, foul personal",10-4,player_event,46,Bennett Basich personal foul (Amael L'Etang draws the foul),1,908.0,foul_committed,personal
+6651233,1st Half,48,15:08,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",10-4,player_event,46,Bennett Basich personal foul (Amael L'Etang draws the foul),1,908.0,foul_drawn,
+6651233,1st Half,57,14:37,NIU,Dayton,Dayton,Jaiun Simon,"Jaiun Simon, foul personal",10-4,player_event,55,Jaiun Simon personal foul (Bennett Basich draws the foul),1,877.0,foul_committed,personal
+6651233,1st Half,58,14:37,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, foulon",10-4,player_event,55,Jaiun Simon personal foul (Bennett Basich draws the foul),1,877.0,foul_drawn,
+6651233,1st Half,65,13:19,NIU,Dayton,Dayton,Travis Perry,"Travis Perry, foul shooting",10-6,player_event,64,Travis Perry shooting foul (Keller Hanson draws the foul),1,799.0,foul_committed,shooting
+6651233,1st Half,66,13:19,NIU,Dayton,NIU,Keller Hanson,"Keller Hanson, foulon",10-6,player_event,64,Travis Perry shooting foul (Keller Hanson draws the foul),1,799.0,foul_drawn,
+6651233,1st Half,71,13:00,NIU,Dayton,NIU,Keller Hanson,"Keller Hanson, foul shooting",13-6,player_event,69,Keller Hanson shooting foul (Malcolm Thomas draws the foul),1,780.0,foul_committed,shooting
+6651233,1st Half,72,13:00,NIU,Dayton,Dayton,Malcolm Thomas,"Malcolm Thomas, foulon",13-6,player_event,69,Keller Hanson shooting foul (Malcolm Thomas draws the foul),1,780.0,foul_drawn,
+6651233,1st Half,78,12:11,NIU,Dayton,Dayton,Damon Friery,"Damon Friery, foul personal",15-8,player_event,77,Damon Friery personal foul (Keller Hanson draws the foul),1,731.0,foul_committed,personal
+6651233,1st Half,79,12:11,NIU,Dayton,NIU,Keller Hanson,"Keller Hanson, foulon",15-8,player_event,77,Damon Friery personal foul (Keller Hanson draws the foul),1,731.0,foul_drawn,
+6651233,1st Half,103,10:12,NIU,Dayton,Dayton,Jaron Mckie,"Jaron Mckie, foul shooting",20-10,player_event,103,Jaron Mckie shooting foul (David Douglas Jr. draws the foul),1,612.0,foul_committed,shooting
+6651233,1st Half,104,10:12,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foulon",20-10,player_event,103,Jaron Mckie shooting foul (David Douglas Jr. draws the foul),1,612.0,foul_drawn,
+6651233,1st Half,113,09:50,NIU,Dayton,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, foul shooting",22-10,player_event,113,Mykolaus Ivanauskas shooting foul (Landen Joseph draws the foul),1,590.0,foul_committed,shooting
+6651233,1st Half,114,09:50,NIU,Dayton,Dayton,Landen Joseph,"Landen Joseph, foulon",22-10,player_event,113,Mykolaus Ivanauskas shooting foul (Landen Joseph draws the foul),1,590.0,foul_drawn,
+6651233,1st Half,119,09:13,NIU,Dayton,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, foul personal",22-11,player_event,119,Mykolaus Ivanauskas personal foul (Jalen Haynes draws the foul),1,553.0,foul_committed,personal
+6651233,1st Half,120,09:13,NIU,Dayton,Dayton,Jalen Haynes,"Jalen Haynes, foulon",22-11,player_event,119,Mykolaus Ivanauskas personal foul (Jalen Haynes draws the foul),1,553.0,foul_drawn,
+6651233,1st Half,125,08:49,NIU,Dayton,NIU,Trevor Polite,"Trevor Polite, foul personal",22-11,player_event,124,Trevor Polite personal foul (Amael L'Etang draws the foul),1,529.0,foul_committed,personal
+6651233,1st Half,126,08:49,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",22-11,player_event,124,Trevor Polite personal foul (Amael L'Etang draws the foul),1,529.0,foul_drawn,
+6651233,1st Half,131,08:33,NIU,Dayton,Dayton,Grant Randall,"Grant Randall, foul shooting",22-12,player_event,129,Grant Randall shooting foul (David Douglas Jr. draws the foul),1,513.0,foul_committed,shooting
+6651233,1st Half,132,08:33,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foulon",22-12,player_event,129,Grant Randall shooting foul (David Douglas Jr. draws the foul),1,513.0,foul_drawn,
+6651233,1st Half,135,08:25,NIU,Dayton,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal",24-12,player_event,132,Nino Carter-Smith personal foul (Tristian Ford draws the foul),1,505.0,foul_committed,personal
+6651233,1st Half,136,08:25,NIU,Dayton,Dayton,Tristian Ford,"Tristian Ford, foulon",24-12,player_event,132,Nino Carter-Smith personal foul (Tristian Ford draws the foul),1,505.0,foul_drawn,
+6651233,1st Half,139,07:54,NIU,Dayton,NIU,Akiva McBirney-Griffin,"Akiva McBirney-Griffin, foul shooting",27-14,player_event,135,Akiva McBirney-Griffin shooting foul (Jalen Haynes draws the foul),1,474.0,foul_committed,shooting
+6651233,1st Half,140,07:54,NIU,Dayton,Dayton,Jalen Haynes,"Jalen Haynes, foulon",27-14,player_event,135,Akiva McBirney-Griffin shooting foul (Jalen Haynes draws the foul),1,474.0,foul_drawn,
+6651233,1st Half,155,07:08,NIU,Dayton,NIU,Keller Hanson,"Keller Hanson, foul shooting",27-16,player_event,150,Keller Hanson shooting foul (Tristian Ford draws the foul),1,428.0,foul_committed,shooting
+6651233,1st Half,156,07:08,NIU,Dayton,Dayton,Tristian Ford,"Tristian Ford, foulon",27-16,player_event,150,Keller Hanson shooting foul (Tristian Ford draws the foul),1,428.0,foul_drawn,
+6651233,1st Half,167,06:15,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foul personal",27-17,player_event,164,Amael L'Etang personal foul (Bennett Basich draws the foul),1,375.0,foul_committed,personal
+6651233,1st Half,168,06:15,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, foulon",27-17,player_event,164,Amael L'Etang personal foul (Bennett Basich draws the foul),1,375.0,foul_drawn,
+6651233,1st Half,178,05:14,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, foul personal",29-17,player_event,176,Bennett Basich personal foul (Aiden Derkack draws the foul),1,314.0,foul_committed,personal
+6651233,1st Half,179,05:14,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",29-17,player_event,176,Bennett Basich personal foul (Aiden Derkack draws the foul),1,314.0,foul_drawn,
+6651233,1st Half,228,01:36,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, foul shooting",38-24,player_event,230,Max Weisbrod shooting foul (Aiden Derkack draws the foul),1,96.0,foul_committed,shooting
+6651233,1st Half,229,01:36,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",38-24,player_event,230,Max Weisbrod shooting foul (Aiden Derkack draws the foul),1,96.0,foul_drawn,
+6651233,1st Half,237,00:32,NIU,Dayton,Dayton,Landen Joseph,"Landen Joseph, foul personal",38-29,player_event,238,Landen Joseph personal foul (Max Weisbrod draws the foul),1,32.0,foul_committed,personal
+6651233,1st Half,238,00:32,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, foulon",38-29,player_event,238,Landen Joseph personal foul (Max Weisbrod draws the foul),1,32.0,foul_drawn,
+6651233,2nd Half,12,19:24,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, foul personal",40-29,player_event,12,Max Weisbrod personal foul (Amael L'Etang draws the foul),2,1164.0,foul_committed,personal
+6651233,2nd Half,13,19:24,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",40-29,player_event,12,Max Weisbrod personal foul (Amael L'Etang draws the foul),2,1164.0,foul_drawn,
+6651233,2nd Half,18,18:36,NIU,Dayton,NIU,Trevor Polite,"Trevor Polite, foul personal",40-29,player_event,19,Trevor Polite personal foul (Aiden Derkack draws the foul),2,1116.0,foul_committed,personal
+6651233,2nd Half,19,18:36,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",40-29,player_event,19,Trevor Polite personal foul (Aiden Derkack draws the foul),2,1116.0,foul_drawn,
+6651233,2nd Half,20,18:26,NIU,Dayton,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal",40-29,player_event,20,Nino Carter-Smith personal foul (Aiden Derkack draws the foul),2,1106.0,foul_committed,personal
+6651233,2nd Half,21,18:26,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",40-29,player_event,20,Nino Carter-Smith personal foul (Aiden Derkack draws the foul),2,1106.0,foul_drawn,
+6651233,2nd Half,45,16:07,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foul shooting",40-33,player_event,47,David Douglas Jr. shooting foul (Amael L'Etang draws the foul),2,967.0,foul_committed,shooting
+6651233,2nd Half,46,16:07,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",40-33,player_event,47,David Douglas Jr. shooting foul (Amael L'Etang draws the foul),2,967.0,foul_drawn,
+6651233,2nd Half,74,14:12,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, foul shooting",40-34,player_event,79,Bennett Basich shooting foul (Aiden Derkack draws the foul),2,852.0,foul_committed,shooting
+6651233,2nd Half,75,14:12,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",40-34,player_event,79,Bennett Basich shooting foul (Aiden Derkack draws the foul),2,852.0,foul_drawn,
+6651233,2nd Half,81,13:19,NIU,Dayton,Dayton,Travis Perry,"Travis Perry, foul personal",40-37,player_event,86,Travis Perry personal foul (Jack Daugherty draws the foul),2,799.0,foul_committed,personal
+6651233,2nd Half,82,13:19,NIU,Dayton,NIU,Jack Daugherty,"Jack Daugherty, foulon",40-37,player_event,86,Travis Perry personal foul (Jack Daugherty draws the foul),2,799.0,foul_drawn,
+6651233,2nd Half,88,12:52,NIU,Dayton,NIU,Colin Hardrick,"Colin Hardrick, foul personal",40-37,player_event,93,Colin Hardrick personal foul (Tristian Ford draws the foul),2,772.0,foul_committed,personal
+6651233,2nd Half,89,12:52,NIU,Dayton,Dayton,Tristian Ford,"Tristian Ford, foulon",40-37,player_event,93,Colin Hardrick personal foul (Tristian Ford draws the foul),2,772.0,foul_drawn,
+6651233,2nd Half,105,12:12,NIU,Dayton,Dayton,Jalen Haynes,"Jalen Haynes, foul shooting",42-39,player_event,110,Jalen Haynes shooting foul (David Douglas Jr. draws the foul),2,732.0,foul_committed,shooting
+6651233,2nd Half,106,12:12,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foulon",42-39,player_event,110,Jalen Haynes shooting foul (David Douglas Jr. draws the foul),2,732.0,foul_drawn,
+6651233,2nd Half,115,11:47,NIU,Dayton,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, foul shooting",43-41,player_event,120,Mykolaus Ivanauskas shooting foul (Jalen Haynes draws the foul),2,707.0,foul_committed,shooting
+6651233,2nd Half,116,11:47,NIU,Dayton,Dayton,Jalen Haynes,"Jalen Haynes, foulon",43-41,player_event,120,Mykolaus Ivanauskas shooting foul (Jalen Haynes draws the foul),2,707.0,foul_drawn,
+6651233,2nd Half,132,09:57,NIU,Dayton,NIU,Brayden Gross,"Brayden Gross, foul personal",45-44,player_event,138,Brayden Gross personal foul (Aiden Derkack draws the foul),2,597.0,foul_committed,personal
+6651233,2nd Half,133,09:57,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",45-44,player_event,138,Brayden Gross personal foul (Aiden Derkack draws the foul),2,597.0,foul_drawn,
+6651233,2nd Half,153,07:49,NIU,Dayton,Dayton,Jaiun Simon,"Jaiun Simon, foul shooting",52-46,player_event,161,Jaiun Simon shooting foul (Brayden Gross draws the foul),2,469.0,foul_committed,shooting
+6651233,2nd Half,154,07:49,NIU,Dayton,NIU,Brayden Gross,"Brayden Gross, foulon",52-46,player_event,161,Jaiun Simon shooting foul (Brayden Gross draws the foul),2,469.0,foul_drawn,
+6651233,2nd Half,160,07:37,NIU,Dayton,NIU,Trevor Polite,"Trevor Polite, foul personal",53-46,player_event,167,Trevor Polite personal foul (Landen Joseph draws the foul),2,457.0,foul_committed,personal
+6651233,2nd Half,161,07:37,NIU,Dayton,Dayton,Landen Joseph,"Landen Joseph, foulon",53-46,player_event,167,Trevor Polite personal foul (Landen Joseph draws the foul),2,457.0,foul_drawn,
+6651233,2nd Half,162,07:30,NIU,Dayton,Dayton,Tristian Ford,"Tristian Ford, foul personal",53-48,player_event,168,Tristian Ford personal foul (Max Weisbrod draws the foul),2,450.0,foul_committed,personal
+6651233,2nd Half,163,07:30,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, foulon",53-48,player_event,168,Tristian Ford personal foul (Max Weisbrod draws the foul),2,450.0,foul_drawn,
+6651233,2nd Half,171,07:03,NIU,Dayton,NIU,Trevor Polite,"Trevor Polite, foul shooting",54-50,player_event,178,Trevor Polite shooting foul (Grant Randall draws the foul),2,423.0,foul_committed,shooting
+6651233,2nd Half,172,07:03,NIU,Dayton,Dayton,Grant Randall,"Grant Randall, foulon",54-50,player_event,178,Trevor Polite shooting foul (Grant Randall draws the foul),2,423.0,foul_drawn,
+6651233,2nd Half,175,06:49,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foul shooting",54-51,player_event,181,Amael L'Etang shooting foul (David Douglas Jr. draws the foul),2,409.0,foul_committed,shooting
+6651233,2nd Half,176,06:49,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foulon",54-51,player_event,181,Amael L'Etang shooting foul (David Douglas Jr. draws the foul),2,409.0,foul_drawn,
+6651233,2nd Half,179,06:40,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, foul personal",56-51,player_event,184,Bennett Basich personal foul (Aiden Derkack draws the foul),2,400.0,foul_committed,personal
+6651233,2nd Half,180,06:40,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",56-51,player_event,184,Bennett Basich personal foul (Aiden Derkack draws the foul),2,400.0,foul_drawn,
+6651233,2nd Half,186,05:52,NIU,Dayton,Dayton,Landen Joseph,"Landen Joseph, foul personal",56-55,player_event,191,Landen Joseph personal foul (Uzziah Buntyn draws the foul),2,352.0,foul_committed,personal
+6651233,2nd Half,187,05:52,NIU,Dayton,NIU,Uzziah Buntyn,"Uzziah Buntyn, foulon",56-55,player_event,191,Landen Joseph personal foul (Uzziah Buntyn draws the foul),2,352.0,foul_drawn,
+6651233,2nd Half,193,05:03,NIU,Dayton,NIU,Mykolaus Ivanauskas,"Mykolaus Ivanauskas, foul personal",56-57,player_event,198,Mykolaus Ivanauskas personal foul (Aiden Derkack draws the foul),2,303.0,foul_committed,personal
+6651233,2nd Half,194,05:03,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",56-57,player_event,198,Mykolaus Ivanauskas personal foul (Aiden Derkack draws the foul),2,303.0,foul_drawn,
+6651233,2nd Half,216,03:20,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, foul shooting",59-61,player_event,221,Max Weisbrod shooting foul (Aiden Derkack draws the foul),2,200.0,foul_committed,shooting
+6651233,2nd Half,217,03:20,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",59-61,player_event,221,Max Weisbrod shooting foul (Aiden Derkack draws the foul),2,200.0,foul_drawn,
+6651233,2nd Half,233,01:30,NIU,Dayton,NIU,Nino Carter-Smith,"Nino Carter-Smith, foul personal",64-62,player_event,238,Nino Carter-Smith personal foul (Amael L'Etang draws the foul),2,90.0,foul_committed,personal
+6651233,2nd Half,234,01:30,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",64-62,player_event,238,Nino Carter-Smith personal foul (Amael L'Etang draws the foul),2,90.0,foul_drawn,
+6651233,2nd Half,239,01:09,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foul shooting",64-63,player_event,243,Amael L'Etang shooting foul (David Douglas Jr. draws the foul),2,69.0,foul_committed,shooting
+6651233,2nd Half,240,01:09,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foulon",64-63,player_event,243,Amael L'Etang shooting foul (David Douglas Jr. draws the foul),2,69.0,foul_drawn,
+6651233,2nd Half,254,00:24,NIU,Dayton,NIU,Brayden Gross,"Brayden Gross, foul personal",64-65,player_event,258,Brayden Gross personal foul (Amael L'Etang draws the foul),2,24.0,foul_committed,personal
+6651233,2nd Half,255,00:24,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",64-65,player_event,258,Brayden Gross personal foul (Amael L'Etang draws the foul),2,24.0,foul_drawn,
+6651233,1 OT,8,02:53,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foul shooting",70-71,player_event,8,Aiden Derkack shooting foul (David Douglas Jr. draws the foul),3,173.0,foul_committed,shooting
+6651233,1 OT,9,02:53,NIU,Dayton,NIU,David Douglas Jr.,"David Douglas Jr., foulon",70-71,player_event,8,Aiden Derkack shooting foul (David Douglas Jr. draws the foul),3,173.0,foul_drawn,
+6651233,1 OT,18,01:40,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foul personal",74-73,player_event,20,Amael L'Etang personal foul (Max Weisbrod draws the foul),3,100.0,foul_committed,personal
+6651233,1 OT,19,01:40,NIU,Dayton,NIU,Max Weisbrod,"Max Weisbrod, foulon",74-73,player_event,20,Amael L'Etang personal foul (Max Weisbrod draws the foul),3,100.0,foul_drawn,
+6651233,1 OT,20,01:28,NIU,Dayton,NIU,Colin Hardrick,"Colin Hardrick, foul shooting",76-73,player_event,21,Colin Hardrick shooting foul (Amael L'Etang draws the foul),3,88.0,foul_committed,shooting
+6651233,1 OT,21,01:28,NIU,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",76-73,player_event,21,Colin Hardrick shooting foul (Amael L'Etang draws the foul),3,88.0,foul_drawn,
+6651233,1 OT,35,00:04,NIU,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foul personal",79-76,player_event,36,Aiden Derkack personal foul (Bennett Basich draws the foul),3,4.0,foul_committed,personal
+6651233,1 OT,36,00:04,NIU,Dayton,NIU,Bennett Basich,"Bennett Basich, foulon",79-76,player_event,36,Aiden Derkack personal foul (Bennett Basich draws the foul),3,4.0,foul_drawn,

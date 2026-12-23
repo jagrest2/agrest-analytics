@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651231,1st Half,10,18:47,NJIT,Dayton,NJIT,David Bolden,"David Bolden, foul shooting",0-0,player_event,13,David Bolden shooting foul (Amael L'Etang draws the foul),1,1127.0,foul_committed,shooting
+6651231,1st Half,11,18:47,NJIT,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",0-0,player_event,13,David Bolden shooting foul (Amael L'Etang draws the foul),1,1127.0,foul_drawn,
+6651231,1st Half,15,18:33,NJIT,Dayton,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., foul shooting",0-2,player_event,18,Brandon Stores Jr. shooting foul (Amael L'Etang draws the foul),1,1113.0,foul_committed,shooting
+6651231,1st Half,16,18:33,NJIT,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",0-2,player_event,18,Brandon Stores Jr. shooting foul (Amael L'Etang draws the foul),1,1113.0,foul_drawn,
+6651231,1st Half,17,18:29,NJIT,Dayton,Dayton,Zaide Lowery,"Zaide Lowery, foul personal",0-4,player_event,19,Zaide Lowery personal foul (David Bolden draws the foul),1,1109.0,foul_committed,personal
+6651231,1st Half,18,18:29,NJIT,Dayton,NJIT,David Bolden,"David Bolden, foulon",0-4,player_event,19,Zaide Lowery personal foul (David Bolden draws the foul),1,1109.0,foul_drawn,
+6651231,1st Half,21,18:08,NJIT,Dayton,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, foul shooting",0-4,player_event,23,Victor Vanderstraeten shooting foul (Aiden Derkack draws the foul),1,1088.0,foul_committed,shooting
+6651231,1st Half,22,18:08,NJIT,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",0-4,player_event,23,Victor Vanderstraeten shooting foul (Aiden Derkack draws the foul),1,1088.0,foul_drawn,
+6651231,1st Half,27,17:27,NJIT,Dayton,Dayton,Travis Perry,"Travis Perry, foul shooting",0-8,player_event,29,"Travis Perry shooting foul (Mario Tatum, Jr. draws the foul)",1,1047.0,foul_committed,shooting
+6651231,1st Half,28,17:27,NJIT,Dayton,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foulon",0-8,player_event,29,"Travis Perry shooting foul (Mario Tatum, Jr. draws the foul)",1,1047.0,foul_drawn,
+6651231,1st Half,37,16:35,NJIT,Dayton,NJIT,Matheo Coffi,"Matheo Coffi, foul shooting",2-8,player_event,41,Matheo Coffi shooting foul (Aiden Derkack draws the foul),1,995.0,foul_committed,shooting
+6651231,1st Half,38,16:35,NJIT,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",2-8,player_event,41,Matheo Coffi shooting foul (Aiden Derkack draws the foul),1,995.0,foul_drawn,
+6651231,1st Half,39,16:35,NJIT,Dayton,Dayton,Zaide Lowery,"Zaide Lowery, foul personal",2-10,player_event,42,Zaide Lowery personal foul (David Bolden draws the foul),1,995.0,foul_committed,personal
+6651231,1st Half,40,16:35,NJIT,Dayton,NJIT,David Bolden,"David Bolden, foulon",2-10,player_event,42,Zaide Lowery personal foul (David Bolden draws the foul),1,995.0,foul_drawn,
+6651231,1st Half,50,15:49,NJIT,Dayton,Dayton,Landen Joseph,"Landen Joseph, foul personal",4-10,player_event,53,Landen Joseph personal foul (David Bolden draws the foul),1,949.0,foul_committed,personal
+6651231,1st Half,51,15:49,NJIT,Dayton,NJIT,David Bolden,"David Bolden, foulon",4-10,player_event,53,Landen Joseph personal foul (David Bolden draws the foul),1,949.0,foul_drawn,
+6651231,1st Half,67,14:52,NJIT,Dayton,Dayton,Malcolm Thomas,"Malcolm Thomas, foul personal",4-10,player_event,71,Malcolm Thomas personal foul (David Bolden draws the foul),1,892.0,foul_committed,personal
+6651231,1st Half,68,14:52,NJIT,Dayton,NJIT,David Bolden,"David Bolden, foulon",4-10,player_event,71,Malcolm Thomas personal foul (David Bolden draws the foul),1,892.0,foul_drawn,
+6651231,1st Half,95,12:03,NJIT,Dayton,Dayton,Jaiun Simon,"Jaiun Simon, foul shooting",9-12,player_event,104,Jaiun Simon shooting foul (John Kelly draws the foul),1,723.0,foul_committed,shooting
+6651231,1st Half,96,12:03,NJIT,Dayton,NJIT,John Kelly,"John Kelly, foulon",9-12,player_event,104,Jaiun Simon shooting foul (John Kelly draws the foul),1,723.0,foul_drawn,
+6651231,1st Half,125,09:48,NJIT,Dayton,NJIT,John Kelly,"John Kelly, foul personal",10-19,player_event,135,John Kelly personal foul (Damon Friery draws the foul),1,588.0,foul_committed,personal
+6651231,1st Half,126,09:48,NJIT,Dayton,Dayton,Damon Friery,"Damon Friery, foulon",10-19,player_event,135,John Kelly personal foul (Damon Friery draws the foul),1,588.0,foul_drawn,
+6651231,1st Half,134,08:37,NJIT,Dayton,Dayton,Landen Joseph,"Landen Joseph, foul shooting",10-22,player_event,144,Landen Joseph shooting foul (Victor Vanderstraeten draws the foul),1,517.0,foul_committed,shooting
+6651231,1st Half,135,08:37,NJIT,Dayton,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, foulon",10-22,player_event,144,Landen Joseph shooting foul (Victor Vanderstraeten draws the foul),1,517.0,foul_drawn,
+6651231,1st Half,166,06:16,NJIT,Dayton,NJIT,Brendan Oliver,"Brendan Oliver, foul shooting",14-28,player_event,182,Brendan Oliver shooting foul (Tristian Ford draws the foul),1,376.0,foul_committed,shooting
+6651231,1st Half,167,06:16,NJIT,Dayton,Dayton,Tristian Ford,"Tristian Ford, foulon",14-28,player_event,182,Brendan Oliver shooting foul (Tristian Ford draws the foul),1,376.0,foul_drawn,
+6651231,1st Half,189,04:49,NJIT,Dayton,Dayton,Jaiun Simon,"Jaiun Simon, foul shooting",14-35,player_event,206,Jaiun Simon shooting foul (Matheo Coffi draws the foul),1,289.0,foul_committed,shooting
+6651231,1st Half,190,04:49,NJIT,Dayton,NJIT,Matheo Coffi,"Matheo Coffi, foulon",14-35,player_event,206,Jaiun Simon shooting foul (Matheo Coffi draws the foul),1,289.0,foul_drawn,
+6651231,1st Half,200,04:07,NJIT,Dayton,Dayton,Tristian Ford,"Tristian Ford, foul shooting",15-38,player_event,217,Tristian Ford shooting foul (Brandon Stores Jr. draws the foul),1,247.0,foul_committed,shooting
+6651231,1st Half,201,04:07,NJIT,Dayton,NJIT,Brandon Stores Jr.,"Brandon Stores Jr., foulon",15-38,player_event,217,Tristian Ford shooting foul (Brandon Stores Jr. draws the foul),1,247.0,foul_drawn,
+6651231,1st Half,210,03:34,NJIT,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foul personal",16-38,player_event,228,Aiden Derkack personal foul (Matheo Coffi draws the foul),1,214.0,foul_committed,personal
+6651231,1st Half,211,03:34,NJIT,Dayton,NJIT,Matheo Coffi,"Matheo Coffi, foulon",16-38,player_event,228,Aiden Derkack personal foul (Matheo Coffi draws the foul),1,214.0,foul_drawn,
+6651231,1st Half,230,01:38,NJIT,Dayton,Dayton,Malcolm Thomas,"Malcolm Thomas, foul shooting",20-43,player_event,248,Malcolm Thomas shooting foul (John Kelly draws the foul),1,98.0,foul_committed,shooting
+6651231,1st Half,231,01:38,NJIT,Dayton,NJIT,John Kelly,"John Kelly, foulon",20-43,player_event,248,Malcolm Thomas shooting foul (John Kelly draws the foul),1,98.0,foul_drawn,
+6651231,1st Half,253,00:11,NJIT,Dayton,NJIT,John Kelly,"John Kelly, foul personal",23-45,player_event,274,John Kelly personal foul (Aiden Derkack draws the foul),1,11.0,foul_committed,personal
+6651231,1st Half,254,00:11,NJIT,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",23-45,player_event,274,John Kelly personal foul (Aiden Derkack draws the foul),1,11.0,foul_drawn,
+6651231,2nd Half,25,18:28,NJIT,Dayton,Dayton,Travis Perry,"Travis Perry, foul personal",23-49,player_event,30,"Travis Perry personal foul (Mario Tatum, Jr. draws the foul)",2,1108.0,foul_committed,personal
+6651231,2nd Half,26,18:28,NJIT,Dayton,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foulon",23-49,player_event,30,"Travis Perry personal foul (Mario Tatum, Jr. draws the foul)",2,1108.0,foul_drawn,
+6651231,2nd Half,31,18:04,NJIT,Dayton,Dayton,Travis Perry,"Travis Perry, foul shooting",25-51,player_event,35,"Travis Perry shooting foul (Mario Tatum, Jr. draws the foul)",2,1084.0,foul_committed,shooting
+6651231,2nd Half,32,18:04,NJIT,Dayton,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foulon",25-51,player_event,35,"Travis Perry shooting foul (Mario Tatum, Jr. draws the foul)",2,1084.0,foul_drawn,
+6651231,2nd Half,47,16:11,NJIT,Dayton,NJIT,Victor Vanderstraeten,"Victor Vanderstraeten, foul shooting",30-55,player_event,52,Victor Vanderstraeten shooting foul (Amael L'Etang draws the foul),2,971.0,foul_committed,shooting
+6651231,2nd Half,48,16:11,NJIT,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",30-55,player_event,52,Victor Vanderstraeten shooting foul (Amael L'Etang draws the foul),2,971.0,foul_drawn,
+6651231,2nd Half,82,13:08,NJIT,Dayton,NJIT,Quentin Duncan,"Quentin Duncan, foul personal",33-61,player_event,90,Quentin Duncan personal foul (Aiden Derkack draws the foul),2,788.0,foul_committed,personal
+6651231,2nd Half,83,13:08,NJIT,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",33-61,player_event,90,Quentin Duncan personal foul (Aiden Derkack draws the foul),2,788.0,foul_drawn,
+6651231,2nd Half,92,12:31,NJIT,Dayton,Dayton,Tristian Ford,"Tristian Ford, foul shooting",35-63,player_event,99,Tristian Ford shooting foul (John Kelly draws the foul),2,751.0,foul_committed,shooting
+6651231,2nd Half,93,12:31,NJIT,Dayton,NJIT,John Kelly,"John Kelly, foulon",35-63,player_event,99,Tristian Ford shooting foul (John Kelly draws the foul),2,751.0,foul_drawn,
+6651231,2nd Half,109,10:51,NJIT,Dayton,Dayton,Malcolm Thomas,"Malcolm Thomas, foul personal",38-66,player_event,117,Malcolm Thomas personal foul (Quentin Duncan draws the foul),2,651.0,foul_committed,personal
+6651231,2nd Half,110,10:51,NJIT,Dayton,NJIT,Quentin Duncan,"Quentin Duncan, foulon",38-66,player_event,117,Malcolm Thomas personal foul (Quentin Duncan draws the foul),2,651.0,foul_drawn,
+6651231,2nd Half,116,10:20,NJIT,Dayton,Dayton,Landen Joseph,"Landen Joseph, foul personal",38-66,player_event,124,Landen Joseph personal foul (Rocco Awad draws the foul),2,620.0,foul_committed,personal
+6651231,2nd Half,117,10:20,NJIT,Dayton,NJIT,Rocco Awad,"Rocco Awad, foulon",38-66,player_event,124,Landen Joseph personal foul (Rocco Awad draws the foul),2,620.0,foul_drawn,
+6651231,2nd Half,124,09:37,NJIT,Dayton,Dayton,Zaide Lowery,"Zaide Lowery, foul shooting",38-66,player_event,134,Zaide Lowery shooting foul (Quentin Duncan draws the foul),2,577.0,foul_committed,shooting
+6651231,2nd Half,125,09:37,NJIT,Dayton,NJIT,Quentin Duncan,"Quentin Duncan, foulon",38-66,player_event,134,Zaide Lowery shooting foul (Quentin Duncan draws the foul),2,577.0,foul_drawn,
+6651231,2nd Half,140,08:59,NJIT,Dayton,Dayton,Grant Randall,"Grant Randall, foul shooting",39-66,player_event,150,Grant Randall shooting foul (Brendan Oliver draws the foul),2,539.0,foul_committed,shooting
+6651231,2nd Half,141,08:59,NJIT,Dayton,NJIT,Brendan Oliver,"Brendan Oliver, foulon",39-66,player_event,150,Grant Randall shooting foul (Brendan Oliver draws the foul),2,539.0,foul_drawn,
+6651231,2nd Half,158,06:30,NJIT,Dayton,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foul personal",43-69,player_event,172,"Mario Tatum, Jr. personal foul (Jaiun Simon draws the foul)",2,390.0,foul_committed,personal
+6651231,2nd Half,159,06:30,NJIT,Dayton,Dayton,Jaiun Simon,"Jaiun Simon, foulon",43-69,player_event,172,"Mario Tatum, Jr. personal foul (Jaiun Simon draws the foul)",2,390.0,foul_drawn,
+6651231,2nd Half,169,05:15,NJIT,Dayton,Dayton,Grant Randall,"Grant Randall, foul shooting",47-73,player_event,182,"Grant Randall shooting foul (Mario Tatum, Jr. draws the foul)",2,315.0,foul_committed,shooting
+6651231,2nd Half,170,05:15,NJIT,Dayton,NJIT,"Mario Tatum, Jr.","Mario Tatum, Jr., foulon",47-73,player_event,182,"Grant Randall shooting foul (Mario Tatum, Jr. draws the foul)",2,315.0,foul_drawn,
+6651231,2nd Half,173,04:56,NJIT,Dayton,NJIT,Matheo Coffi,"Matheo Coffi, foul shooting",48-73,player_event,185,Matheo Coffi shooting foul (Grant Randall draws the foul),2,296.0,foul_committed,shooting
+6651231,2nd Half,174,04:56,NJIT,Dayton,Dayton,Grant Randall,"Grant Randall, foulon",48-73,player_event,185,Matheo Coffi shooting foul (Grant Randall draws the foul),2,296.0,foul_drawn,
+6651231,2nd Half,177,04:48,NJIT,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foul shooting",48-74,player_event,188,Amael L'Etang shooting foul (John Kelly draws the foul),2,288.0,foul_committed,shooting
+6651231,2nd Half,178,04:48,NJIT,Dayton,NJIT,John Kelly,"John Kelly, foulon",48-74,player_event,188,Amael L'Etang shooting foul (John Kelly draws the foul),2,288.0,foul_drawn,
+6651231,2nd Half,187,04:16,NJIT,Dayton,NJIT,Brendan Oliver,"Brendan Oliver, foul personal",50-74,player_event,197,Brendan Oliver personal foul (Aiden Derkack draws the foul),2,256.0,foul_committed,personal
+6651231,2nd Half,188,04:16,NJIT,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",50-74,player_event,197,Brendan Oliver personal foul (Aiden Derkack draws the foul),2,256.0,foul_drawn,
+6651231,2nd Half,191,03:39,NJIT,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foul shooting",50-77,player_event,200,Amael L'Etang shooting foul (Matheo Coffi draws the foul),2,219.0,foul_committed,shooting
+6651231,2nd Half,192,03:39,NJIT,Dayton,NJIT,Matheo Coffi,"Matheo Coffi, foulon",50-77,player_event,200,Amael L'Etang shooting foul (Matheo Coffi draws the foul),2,219.0,foul_drawn,
+6651231,2nd Half,201,03:09,NJIT,Dayton,NJIT,Rocco Awad,"Rocco Awad, foul shooting",52-79,player_event,210,Rocco Awad shooting foul (Aiden Derkack draws the foul),2,189.0,foul_committed,shooting
+6651231,2nd Half,202,03:09,NJIT,Dayton,Dayton,Aiden Derkack,"Aiden Derkack, foulon",52-79,player_event,210,Rocco Awad shooting foul (Aiden Derkack draws the foul),2,189.0,foul_drawn,
+6651231,2nd Half,209,02:27,NJIT,Dayton,NJIT,Rocco Awad,"Rocco Awad, foul shooting",52-82,player_event,218,Rocco Awad shooting foul (Amael L'Etang draws the foul),2,147.0,foul_committed,shooting
+6651231,2nd Half,210,02:27,NJIT,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",52-82,player_event,218,Rocco Awad shooting foul (Amael L'Etang draws the foul),2,147.0,foul_drawn,
+6651231,2nd Half,223,01:20,NJIT,Dayton,NJIT,Stefan Jimenez-Vojnic,"Stefan Jimenez-Vojnic, foul shooting",56-85,player_event,232,Stefan Jimenez-Vojnic shooting foul (Amael L'Etang draws the foul),2,80.0,foul_committed,shooting
+6651231,2nd Half,224,01:20,NJIT,Dayton,Dayton,Amael L'Etang,"Amael L'Etang, foulon",56-85,player_event,232,Stefan Jimenez-Vojnic shooting foul (Amael L'Etang draws the foul),2,80.0,foul_drawn,

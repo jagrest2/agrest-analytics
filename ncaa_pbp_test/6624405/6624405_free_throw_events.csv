@@ -1,0 +1,58 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6624405,1st Half,12,18:51:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 1of2   made",3-3,player_event,1,1131.0,free_throw,1,2,made,False,False,False
+6624405,1st Half,13,18:51:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 2of2   made",4-3,player_event,1,1131.0,free_throw,2,2,made,False,False,False
+6624405,1st Half,45,16:18:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, freethrow 1of2 fromturnover;  missed",9-5,player_event,1,978.0,free_throw,1,2,missed,False,False,True
+6624405,1st Half,46,16:18:00,Northern Ky.,UTEP,UTEP,Reid Cason,"Reid Cason, freethrow 2of2 fromturnover;  missed",9-5,player_event,1,978.0,free_throw,2,2,missed,False,False,True
+6624405,1st Half,68,15:03:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 2of2   made",11-7,player_event,1,903.0,free_throw,2,2,made,False,False,False
+6624405,1st Half,71,15:03:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 1of2   made",10-7,player_event,1,903.0,free_throw,1,2,made,False,False,False
+6624405,1st Half,83,13:19:00,Northern Ky.,UTEP,UTEP,Reese Miller,"Reese Miller, freethrow 2of2   made",13-11,player_event,1,799.0,free_throw,2,2,made,False,False,False
+6624405,1st Half,85,13:19:00,Northern Ky.,UTEP,UTEP,Reese Miller,"Reese Miller, freethrow 1of2   made",13-10,player_event,1,799.0,free_throw,1,2,made,False,False,False
+6624405,1st Half,115,11:13:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 1of2 fastbreak;  made",18-16,player_event,1,673.0,free_throw,1,2,made,True,False,False
+6624405,1st Half,118,11:13:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 2of2 fastbreak;  made",19-16,player_event,1,673.0,free_throw,2,2,made,True,False,False
+6624405,1st Half,253,01:01:00,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, freethrow 1of1   missed",36-37,player_event,1,61.0,free_throw,1,1,missed,False,False,False
+6624405,1st Half,254,01:01:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, freethrow 1of2   made",37-37,player_event,1,61.0,free_throw,1,2,made,False,False,False
+6624405,1st Half,255,01:01:00,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, freethrow 2of2   made",38-37,player_event,1,61.0,free_throw,2,2,made,False,False,False
+6624405,1st Half,263,00:58:80,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, freethrow 1of1 fastbreak;  missed",38-37,player_event,1,58.8,free_throw,1,1,missed,True,False,False
+6624405,1st Half,265,00:42:70,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, freethrow 2of2   made",40-37,player_event,1,42.7,free_throw,2,2,made,False,False,False
+6624405,1st Half,266,00:42:70,Northern Ky.,UTEP,Northern Ky.,Will Shortt,"Will Shortt, freethrow 1of2   made",39-37,player_event,1,42.7,free_throw,1,2,made,False,False,False
+6624405,1st Half,274,00:26:00,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, freethrow 1of2   made",40-38,player_event,1,26.0,free_throw,1,2,made,False,False,False
+6624405,1st Half,276,00:25:70,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, freethrow 2of2   missed",40-38,player_event,1,25.7,free_throw,2,2,missed,False,False,False
+6624405,2nd Half,18,19:25:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, freethrow 1of1   made",42-41,player_event,2,1165.0,free_throw,1,1,made,False,False,False
+6624405,2nd Half,21,19:00:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 1of2   made",43-41,player_event,2,1140.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,22,19:00:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 2of2   made",44-41,player_event,2,1140.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,33,17:23:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, freethrow 1of1   missed",46-43,player_event,2,1043.0,free_throw,1,1,missed,False,False,False
+6624405,2nd Half,65,14:40:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, freethrow 2of2 2ndchance;  missed",53-48,player_event,2,880.0,free_throw,2,2,missed,False,True,False
+6624405,2nd Half,74,14:40:00,Northern Ky.,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, freethrow 1of2 2ndchance;  made",53-48,player_event,2,880.0,free_throw,1,2,made,False,True,False
+6624405,2nd Half,78,14:32:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 2of2   made",55-48,player_event,2,872.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,80,14:32:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 1of2   made",54-48,player_event,2,872.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,102,13:16:00,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, freethrow 1of2 2ndchance;  made",57-49,player_event,2,796.0,free_throw,1,2,made,False,True,False
+6624405,2nd Half,103,13:16:00,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, freethrow 2of2 2ndchance;  missed",57-49,player_event,2,796.0,free_throw,2,2,missed,False,True,False
+6624405,2nd Half,107,12:56:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, freethrow 1of2   made",58-49,player_event,2,776.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,108,12:56:00,Northern Ky.,UTEP,Northern Ky.,B.J. Davis-Ray,"B.J. Davis-Ray, freethrow 2of2   made",59-49,player_event,2,776.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,151,10:08:00,Northern Ky.,UTEP,UTEP,Leif Moeller,"Leif Moeller, freethrow 1of2 fromturnover;  made",59-55,player_event,2,608.0,free_throw,1,2,made,False,False,True
+6624405,2nd Half,153,10:08:00,Northern Ky.,UTEP,UTEP,Leif Moeller,"Leif Moeller, freethrow 2of2 fromturnover;  made",59-56,player_event,2,608.0,free_throw,2,2,made,False,False,True
+6624405,2nd Half,158,09:43:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 2of2   made",61-56,player_event,2,583.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,159,09:43:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 1of2   made",60-56,player_event,2,583.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,164,09:17:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, freethrow 2of2   made",63-56,player_event,2,557.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,166,09:17:00,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, freethrow 1of2   made",62-56,player_event,2,557.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,182,08:04:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, freethrow 1of2 2ndchance;  made",65-60,player_event,2,484.0,free_throw,1,2,made,False,True,False
+6624405,2nd Half,184,08:04:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, freethrow 2of2 2ndchance;  missed",65-60,player_event,2,484.0,free_throw,2,2,missed,False,True,False
+6624405,2nd Half,190,07:23:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 1of1   missed",65-60,player_event,2,443.0,free_throw,1,1,missed,False,False,False
+6624405,2nd Half,221,05:04:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, freethrow 1of2   made",67-63,player_event,2,304.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,222,05:04:00,Northern Ky.,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, freethrow 2of2   made",67-64,player_event,2,304.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,224,04:52:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 2of2   made",69-64,player_event,2,292.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,227,04:52:00,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 1of2   made",68-64,player_event,2,292.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,246,02:18:00,Northern Ky.,UTEP,UTEP,Jace Whiting,"Jace Whiting, freethrow 1of2   made",74-67,player_event,2,138.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,247,02:18:00,Northern Ky.,UTEP,UTEP,Jace Whiting,"Jace Whiting, freethrow 2of2   made",74-68,player_event,2,138.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,253,01:51:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 2of2 2ndchance;  made",75-68,player_event,2,111.0,free_throw,2,2,made,False,True,False
+6624405,2nd Half,256,01:51:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 1of2 2ndchance;  missed",74-68,player_event,2,111.0,free_throw,1,2,missed,False,True,False
+6624405,2nd Half,261,01:26:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 2of2   made",77-68,player_event,2,86.0,free_throw,2,2,made,False,False,False
+6624405,2nd Half,263,01:26:00,Northern Ky.,UTEP,Northern Ky.,Noah Pagotto,"Noah Pagotto, freethrow 1of2   made",76-68,player_event,2,86.0,free_throw,1,2,made,False,False,False
+6624405,2nd Half,280,00:41:90,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, freethrow 1of2   made",80-71,player_event,2,41.9,free_throw,1,2,made,False,False,False
+6624405,2nd Half,281,00:41:90,Northern Ky.,UTEP,Northern Ky.,Eric Acker,"Eric Acker, freethrow 2of2   made",81-71,player_event,2,41.9,free_throw,2,2,made,False,False,False
+6624405,2nd Half,288,00:31:40,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 1of2 fastbreak;  made",82-73,player_event,2,31.4,free_throw,1,2,made,True,False,False
+6624405,2nd Half,291,00:30:50,Northern Ky.,UTEP,Northern Ky.,Willie Foster,"Willie Foster, freethrow 2of2 fastbreak;  missed",82-73,player_event,2,30.5,free_throw,2,2,missed,True,False,False
+6624405,2nd Half,296,00:20:30,Northern Ky.,UTEP,Northern Ky.,Gabrielius Jokubauskas,"Gabrielius Jokubauskas, freethrow 2of2   made",84-75,player_event,2,20.3,free_throw,2,2,made,False,False,False
+6624405,2nd Half,297,00:20:30,Northern Ky.,UTEP,Northern Ky.,Gabrielius Jokubauskas,"Gabrielius Jokubauskas, freethrow 1of2   made",83-75,player_event,2,20.3,free_throw,1,2,made,False,False,False
+6624405,2nd Half,298,00:16:30,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, freethrow 2of2 fastbreak;  made",84-76,player_event,2,16.3,free_throw,2,2,made,True,False,False
+6624405,2nd Half,301,00:16:30,Northern Ky.,UTEP,UTEP,Donovan Criss,"Donovan Criss, freethrow 1of2 fastbreak;  missed",84-75,player_event,2,16.3,free_throw,1,2,missed,True,False,False

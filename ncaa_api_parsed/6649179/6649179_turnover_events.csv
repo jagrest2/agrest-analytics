@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649179,1st Half,6,19:26,Akron,Louisiana,Louisiana,Jeremiah Evans,"Jeremiah Evans, turnover badpass",0-0,player_event,6,Jeremiah Evans turnover (bad pass),1,1166.0,turnover,player,bad_pass
+6649179,1st Half,69,15:24,Akron,Louisiana,Akron,Tahj Staveskie,"Tahj Staveskie, turnover lostball",13-5,player_event,71,Tahj Staveskie turnover (lost ball),1,924.0,turnover,player,lost_ball
+6649179,1st Half,96,13:13,Akron,Louisiana,Akron,Evan Mahaffey,"Evan Mahaffey, turnover lostball",17-8,player_event,98,Evan Mahaffey turnover (lost ball),1,793.0,turnover,player,lost_ball
+6649179,1st Half,116,12:13,Akron,Louisiana,Akron,Zips,"Zips, turnover shot clock violation",17-11,player_event,115,Zips turnover (shot clock violation),1,733.0,turnover,player,other
+6649179,1st Half,164,08:36,Akron,Louisiana,Akron,Tahj Staveskie,"Tahj Staveskie, turnover lostball",26-18,player_event,167,Tahj Staveskie turnover (lost ball),1,516.0,turnover,player,lost_ball
+6649179,1st Half,179,07:50,Akron,Louisiana,Akron,Evan Mahaffey,"Evan Mahaffey, turnover badpass",26-20,player_event,184,Evan Mahaffey turnover (bad pass),1,470.0,turnover,player,bad_pass
+6649179,1st Half,205,05:48,Akron,Louisiana,Louisiana,Trent Middleton Jr.,"Trent Middleton Jr., turnover lostball",29-22,player_event,212,Trent Middleton Jr. turnover (lost ball),1,348.0,turnover,player,lost_ball
+6649179,1st Half,234,03:47,Akron,Louisiana,Louisiana,Mikhail Dulkay,"Mikhail Dulkay, turnover traveling",35-28,player_event,239,Mikhail Dulkay turnover (traveling),1,227.0,turnover,player,travel
+6649179,1st Half,240,03:31,Akron,Louisiana,Akron,Tahj Staveskie,"Tahj Staveskie, turnover lostball",35-28,player_event,245,Tahj Staveskie turnover (lost ball),1,211.0,turnover,player,lost_ball
+6649179,2nd Half,15,19:09,Akron,Louisiana,Louisiana,Jamyron Keller,"Jamyron Keller, turnover lostball",46-29,player_event,18,Jamyron Keller turnover (lost ball),2,1149.0,turnover,player,lost_ball
+6649179,2nd Half,26,18:05,Akron,Louisiana,Akron,Tahj Staveskie,"Tahj Staveskie, turnover lostball",48-32,player_event,31,Tahj Staveskie turnover (lost ball),2,1085.0,turnover,player,lost_ball
+6649179,2nd Half,42,16:29,Akron,Louisiana,Akron,Tahj Staveskie,"Tahj Staveskie, turnover lostball",51-35,player_event,48,Tahj Staveskie turnover (lost ball),2,989.0,turnover,player,lost_ball
+6649179,2nd Half,47,15:53,Akron,Louisiana,Louisiana,Mikhail Dulkay,"Mikhail Dulkay, turnover lostball",51-35,player_event,55,Mikhail Dulkay turnover (lost ball),2,953.0,turnover,player,lost_ball
+6649179,2nd Half,69,14:42,Akron,Louisiana,Akron,Buddy Hammer Jr.,"Buddy Hammer Jr., turnover traveling",54-36,player_event,76,Buddy Hammer Jr. turnover (traveling),2,882.0,turnover,player,travel
+6649179,2nd Half,72,14:05,Akron,Louisiana,Akron,Kamrin Oriol,"Kamrin Oriol, turnover badpass",54-36,player_event,80,Kamrin Oriol turnover (bad pass),2,845.0,turnover,player,bad_pass
+6649179,2nd Half,75,13:35,Akron,Louisiana,Akron,Ty Pence,"Ty Pence, turnover lostball",54-38,player_event,83,Ty Pence turnover (lost ball),2,815.0,turnover,player,lost_ball
+6649179,2nd Half,95,12:38,Akron,Louisiana,Akron,Colin White,"Colin White, turnover badpass",57-40,player_event,103,Colin White turnover (bad pass),2,758.0,turnover,player,bad_pass
+6649179,2nd Half,139,09:47,Akron,Louisiana,Akron,Ty Pence,"Ty Pence, turnover badpass",61-48,player_event,145,Ty Pence turnover (bad pass),2,587.0,turnover,player,bad_pass
+6649179,2nd Half,168,07:15,Akron,Louisiana,Akron,Colin White,"Colin White, turnover lostball",64-54,player_event,180,Colin White turnover (lost ball),2,435.0,turnover,player,lost_ball
+6649179,2nd Half,212,03:20,Akron,Louisiana,Akron,Halil Barre,"Halil Barre, turnover offensive",71-59,player_event,228,Halil Barre turnover (offensive foul),2,200.0,turnover,player,offensive
+6649179,2nd Half,217,02:58,Akron,Louisiana,Louisiana,Ragin' Cajuns,"Ragin' Cajuns, turnover shot clock violation",71-61,player_event,232,Ragin' Cajuns turnover (shot clock violation),2,178.0,turnover,player,other
+6649179,2nd Half,224,02:09,Akron,Louisiana,Louisiana,Dani Pounds,"Dani Pounds, turnover lostball",72-61,player_event,239,Dani Pounds turnover (lost ball),2,129.0,turnover,player,lost_ball
+6649179,2nd Half,239,00:14,Akron,Louisiana,Akron,Ty Pence,"Ty Pence, turnover lostball",75-61,player_event,256,Ty Pence turnover (lost ball),2,14.0,turnover,player,lost_ball

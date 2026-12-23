@@ -1,0 +1,33 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,source_shot_type,source_shot_result,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6634732,1st Half,16:48,South Alabama,South Dakota St.,South Alabama,LAW,free_throw,made,"LAW,PEYTON made Free Throw",6-5,player_event,19,1,1008.0,free_throw,,,made,False,False,False
+6634732,1st Half,16:48,South Alabama,South Dakota St.,South Alabama,LAW,free_throw,made,"LAW,PEYTON made Free Throw",7-5,player_event,20,1,1008.0,free_throw,,,made,False,False,False
+6634732,1st Half,15:54,South Alabama,South Dakota St.,South Dakota St.,SQUIRES,free_throw,missed,"SQUIRES,ALEC missed Free Throw",9-7,player_event,30,1,954.0,free_throw,,,missed,False,False,False
+6634732,1st Half,12:40,South Alabama,South Dakota St.,South Dakota St.,THOMPSON,free_throw,missed,"THOMPSON,MYLES missed Free Throw",17-16,player_event,60,1,760.0,free_throw,,,missed,False,False,False
+6634732,1st Half,12:40,South Alabama,South Dakota St.,South Dakota St.,THOMPSON,free_throw,missed,"THOMPSON,MYLES missed Free Throw",17-16,player_event,62,1,760.0,free_throw,,,missed,False,False,False
+6634732,1st Half,04:05,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,missed,"KERN,DAVIS missed Free Throw",28-21,player_event,145,1,245.0,free_throw,,,missed,False,False,False
+6634732,1st Half,04:05,South Alabama,South Dakota St.,South Dakota St.,ELLWEIN,free_throw,made,"ELLWEIN,BLAKE made Free Throw",28-22,player_event,148,1,245.0,free_throw,,,made,False,False,False
+6634732,1st Half,03:11,South Alabama,South Dakota St.,South Dakota St.,MEKONNEN,free_throw,missed,"MEKONNEN,JON missed Free Throw",30-22,player_event,158,1,191.0,free_throw,,,missed,False,False,False
+6634732,1st Half,01:54,South Alabama,South Dakota St.,South Alabama,LANGSY,free_throw,made,"LANGSY,JALEN made Free Throw",35-22,player_event,172,1,114.0,free_throw,,,made,False,False,False
+6634732,1st Half,00:51,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,made,"KERN,DAVIS made Free Throw",37-26,player_event,187,1,51.0,free_throw,,,made,False,False,False
+6634732,1st Half,00:51,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,missed,"KERN,DAVIS missed Free Throw",37-26,player_event,188,1,51.0,free_throw,,,missed,False,False,False
+6634732,2nd Half,16:43,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,missed,"KERN,DAVIS missed Free Throw",45-34,player_event,29,2,1003.0,free_throw,,,missed,False,False,False
+6634732,2nd Half,16:43,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,made,"KERN,DAVIS made Free Throw",45-35,player_event,32,2,1003.0,free_throw,,,made,False,False,False
+6634732,2nd Half,16:07,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,made,"KERN,DAVIS made Free Throw",45-36,player_event,38,2,967.0,free_throw,,,made,False,False,False
+6634732,2nd Half,16:07,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,made,"KERN,DAVIS made Free Throw",45-37,player_event,39,2,967.0,free_throw,,,made,False,False,False
+6634732,2nd Half,15:00,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,made,"KERN,DAVIS made Free Throw",45-40,player_event,50,2,900.0,free_throw,,,made,False,False,False
+6634732,2nd Half,15:00,South Alabama,South Dakota St.,South Dakota St.,KERN,free_throw,made,"KERN,DAVIS made Free Throw",45-41,player_event,51,2,900.0,free_throw,,,made,False,False,False
+6634732,2nd Half,13:37,South Alabama,South Dakota St.,South Alabama,WILLIAMS,free_throw,made,"WILLIAMS,DESMOND made Free Throw",48-41,player_event,69,2,817.0,free_throw,,,made,False,False,False
+6634732,2nd Half,13:37,South Alabama,South Dakota St.,South Alabama,WILLIAMS,free_throw,missed,"WILLIAMS,DESMOND missed Free Throw",48-41,player_event,70,2,817.0,free_throw,,,missed,False,False,False
+6634732,2nd Half,12:28,South Alabama,South Dakota St.,South Alabama,LANGSY,free_throw,made,"LANGSY,JALEN made Free Throw",51-43,player_event,84,2,748.0,free_throw,,,made,False,False,False
+6634732,2nd Half,06:40,South Alabama,South Dakota St.,South Dakota St.,RYANS,free_throw,made,"RYANS,EJ made Free Throw",60-54,player_event,127,2,400.0,free_throw,,,made,False,False,False
+6634732,2nd Half,06:40,South Alabama,South Dakota St.,South Dakota St.,RYANS,free_throw,made,"RYANS,EJ made Free Throw",60-55,player_event,128,2,400.0,free_throw,,,made,False,False,False
+6634732,2nd Half,05:19,South Alabama,South Dakota St.,South Dakota St.,SAYLER,free_throw,made,"SAYLER,JOE made Free Throw",62-56,player_event,143,2,319.0,free_throw,,,made,False,False,False
+6634732,2nd Half,05:19,South Alabama,South Dakota St.,South Dakota St.,SAYLER,free_throw,missed,"SAYLER,JOE missed Free Throw",62-56,player_event,144,2,319.0,free_throw,,,missed,False,False,False
+6634732,2nd Half,04:40,South Alabama,South Dakota St.,South Dakota St.,MEKONNEN,free_throw,made,"MEKONNEN,JON made Free Throw",65-57,player_event,150,2,280.0,free_throw,,,made,False,False,False
+6634732,2nd Half,04:40,South Alabama,South Dakota St.,South Dakota St.,MEKONNEN,free_throw,made,"MEKONNEN,JON made Free Throw",65-58,player_event,151,2,280.0,free_throw,,,made,False,False,False
+6634732,2nd Half,02:58,South Alabama,South Dakota St.,South Dakota St.,SQUIRES,free_throw,missed,"SQUIRES,ALEC missed Free Throw",72-61,player_event,165,2,178.0,free_throw,,,missed,False,False,False
+6634732,2nd Half,02:58,South Alabama,South Dakota St.,South Dakota St.,SQUIRES,free_throw,made,"SQUIRES,ALEC made Free Throw",72-62,player_event,167,2,178.0,free_throw,,,made,False,False,False
+6634732,2nd Half,00:23,South Alabama,South Dakota St.,South Alabama,LANGSY,free_throw,made,"LANGSY,JALEN made Free Throw",79-72,player_event,184,2,23.0,free_throw,,,made,False,False,False
+6634732,2nd Half,00:23,South Alabama,South Dakota St.,South Alabama,LANGSY,free_throw,made,"LANGSY,JALEN made Free Throw",80-72,player_event,185,2,23.0,free_throw,,,made,False,False,False
+6634732,2nd Half,00:06,South Alabama,South Dakota St.,South Alabama,LANGSY,free_throw,made,"LANGSY,JALEN made Free Throw",81-72,player_event,197,2,6.0,free_throw,,,made,False,False,False
+6634732,2nd Half,00:06,South Alabama,South Dakota St.,South Alabama,LANGSY,free_throw,made,"LANGSY,JALEN made Free Throw",82-72,player_event,198,2,6.0,free_throw,,,made,False,False,False

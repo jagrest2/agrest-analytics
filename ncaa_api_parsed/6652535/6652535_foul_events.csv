@@ -1,0 +1,55 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652535,1st Half,5,19:02,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, foul shooting",0-2,player_event,6,Jaxson Provost shooting foul (Darrion Baker draws the foul),1,1142.0,foul_committed,shooting
+6652535,1st Half,6,19:02,Eureka,SIUE,SIUE,Darrion Baker,"Darrion Baker, foulon",0-2,player_event,6,Jaxson Provost shooting foul (Darrion Baker draws the foul),1,1142.0,foul_drawn,
+6652535,1st Half,17,18:05,Eureka,SIUE,SIUE,Darrion Baker,"Darrion Baker, foul shooting",3-3,player_event,19,Darrion Baker shooting foul (Santino Ruma draws the foul),1,1085.0,foul_committed,shooting
+6652535,1st Half,18,18:05,Eureka,SIUE,Eureka,Santino Ruma,"Santino Ruma, foulon",3-3,player_event,19,Darrion Baker shooting foul (Santino Ruma draws the foul),1,1085.0,foul_drawn,
+6652535,1st Half,33,16:16,Eureka,SIUE,Eureka,Caden Latta,"Caden Latta, foul shooting",5-7,player_event,36,Caden Latta shooting foul (David Wilson draws the foul),1,976.0,foul_committed,shooting
+6652535,1st Half,34,16:16,Eureka,SIUE,SIUE,David Wilson,"David Wilson, foulon",5-7,player_event,36,Caden Latta shooting foul (David Wilson draws the foul),1,976.0,foul_drawn,
+6652535,1st Half,50,14:57,Eureka,SIUE,SIUE,David Wilson,"David Wilson, foul personal",5-13,player_event,56,David Wilson personal foul (Caden Latta draws the foul),1,897.0,foul_committed,personal
+6652535,1st Half,51,14:57,Eureka,SIUE,Eureka,Caden Latta,"Caden Latta, foulon",5-13,player_event,56,David Wilson personal foul (Caden Latta draws the foul),1,897.0,foul_drawn,
+6652535,1st Half,61,14:25,Eureka,SIUE,Eureka,Mussie Hayelom,"Mussie Hayelom, foul shooting",5-15,player_event,67,Mussie Hayelom shooting foul (Belal Sohaib draws the foul),1,865.0,foul_committed,shooting
+6652535,1st Half,62,14:25,Eureka,SIUE,SIUE,Belal Sohaib,"Belal Sohaib, foulon",5-15,player_event,67,Mussie Hayelom shooting foul (Belal Sohaib draws the foul),1,865.0,foul_drawn,
+6652535,1st Half,70,13:39,Eureka,SIUE,Eureka,Santino Ruma,"Santino Ruma, foul shooting",5-16,player_event,76,Santino Ruma shooting foul (Brennan Miller draws the foul),1,819.0,foul_committed,shooting
+6652535,1st Half,71,13:39,Eureka,SIUE,SIUE,Brennan Miller,"Brennan Miller, foulon",5-16,player_event,76,Santino Ruma shooting foul (Brennan Miller draws the foul),1,819.0,foul_drawn,
+6652535,1st Half,83,12:38,Eureka,SIUE,Eureka,Keon Talgo,"Keon Talgo, foul personal",5-17,player_event,90,Keon Talgo personal foul (Belal Sohaib draws the foul),1,758.0,foul_committed,personal
+6652535,1st Half,84,12:38,Eureka,SIUE,SIUE,Belal Sohaib,"Belal Sohaib, foulon",5-17,player_event,90,Keon Talgo personal foul (Belal Sohaib draws the foul),1,758.0,foul_drawn,
+6652535,1st Half,102,10:04,Eureka,SIUE,SIUE,Darrion Baker,"Darrion Baker, foul personal",7-24,player_event,110,Darrion Baker personal foul (Brady Doss draws the foul),1,604.0,foul_committed,personal
+6652535,1st Half,103,10:04,Eureka,SIUE,Eureka,Brady Doss,"Brady Doss, foulon",7-24,player_event,110,Darrion Baker personal foul (Brady Doss draws the foul),1,604.0,foul_drawn,
+6652535,1st Half,112,09:45,Eureka,SIUE,Eureka,Brady Doss,"Brady Doss, foul shooting",7-24,player_event,120,Brady Doss shooting foul (David Wilson draws the foul),1,585.0,foul_committed,shooting
+6652535,1st Half,113,09:45,Eureka,SIUE,SIUE,David Wilson,"David Wilson, foulon",7-24,player_event,120,Brady Doss shooting foul (David Wilson draws the foul),1,585.0,foul_drawn,
+6652535,1st Half,135,07:54,Eureka,SIUE,SIUE,Jordan Pickett,"Jordan Pickett, foul personal",10-28,player_event,147,Jordan Pickett personal foul (Jaxson Provost draws the foul),1,474.0,foul_committed,personal
+6652535,1st Half,136,07:54,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, foulon",10-28,player_event,147,Jordan Pickett personal foul (Jaxson Provost draws the foul),1,474.0,foul_drawn,
+6652535,1st Half,160,05:58,Eureka,SIUE,SIUE,Jordan Pickett,"Jordan Pickett, foul shooting",10-32,player_event,175,Jordan Pickett shooting foul (Santino Ruma draws the foul),1,358.0,foul_committed,shooting
+6652535,1st Half,161,05:58,Eureka,SIUE,Eureka,Santino Ruma,"Santino Ruma, foulon",10-32,player_event,175,Jordan Pickett shooting foul (Santino Ruma draws the foul),1,358.0,foul_drawn,
+6652535,1st Half,206,01:23,Eureka,SIUE,Eureka,Santino Ruma,"Santino Ruma, foul shooting",17-36,player_event,228,Santino Ruma shooting foul (Dehrio McCaskill draws the foul),1,83.0,foul_committed,shooting
+6652535,1st Half,207,01:23,Eureka,SIUE,SIUE,Dehrio McCaskill,"Dehrio McCaskill, foulon",17-36,player_event,228,Santino Ruma shooting foul (Dehrio McCaskill draws the foul),1,83.0,foul_drawn,
+6652535,1st Half,219,00:04,Eureka,SIUE,Eureka,Santino Ruma,"Santino Ruma, foul shooting",17-40,player_event,243,Santino Ruma shooting foul (Jayden Riley draws the foul),1,4.0,foul_committed,shooting
+6652535,1st Half,220,00:04,Eureka,SIUE,SIUE,Jayden Riley,"Jayden Riley, foulon",17-40,player_event,243,Santino Ruma shooting foul (Jayden Riley draws the foul),1,4.0,foul_drawn,
+6652535,2nd Half,18,18:09,Eureka,SIUE,SIUE,Darrion Baker,"Darrion Baker, foul personal",19-43,player_event,19,Darrion Baker personal foul (Santino Ruma draws the foul),2,1089.0,foul_committed,personal
+6652535,2nd Half,19,18:09,Eureka,SIUE,Eureka,Santino Ruma,"Santino Ruma, foulon",19-43,player_event,19,Darrion Baker personal foul (Santino Ruma draws the foul),2,1089.0,foul_drawn,
+6652535,2nd Half,22,18:07,Eureka,SIUE,SIUE,Gianni Cobb,"Gianni Cobb, foul shooting",19-43,player_event,22,Gianni Cobb shooting foul (Caden Latta draws the foul),2,1087.0,foul_committed,shooting
+6652535,2nd Half,23,18:07,Eureka,SIUE,Eureka,Caden Latta,"Caden Latta, foulon",19-43,player_event,22,Gianni Cobb shooting foul (Caden Latta draws the foul),2,1087.0,foul_drawn,
+6652535,2nd Half,33,16:38,Eureka,SIUE,SIUE,Darrion Baker,"Darrion Baker, foul shooting",23-48,player_event,32,Darrion Baker shooting foul (Jaxson Provost draws the foul),2,998.0,foul_committed,shooting
+6652535,2nd Half,34,16:38,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, foulon",23-48,player_event,32,Darrion Baker shooting foul (Jaxson Provost draws the foul),2,998.0,foul_drawn,
+6652535,2nd Half,40,16:03,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, foul personal",26-48,player_event,39,Jaxson Provost personal foul (Gianni Cobb draws the foul),2,963.0,foul_committed,personal
+6652535,2nd Half,41,16:03,Eureka,SIUE,SIUE,Gianni Cobb,"Gianni Cobb, foulon",26-48,player_event,39,Jaxson Provost personal foul (Gianni Cobb draws the foul),2,963.0,foul_drawn,
+6652535,2nd Half,70,13:30,Eureka,SIUE,SIUE,Brennan Miller,"Brennan Miller, foul shooting",29-52,player_event,76,Brennan Miller shooting foul (Santino Ruma draws the foul),2,810.0,foul_committed,shooting
+6652535,2nd Half,71,13:30,Eureka,SIUE,Eureka,Santino Ruma,"Santino Ruma, foulon",29-52,player_event,76,Brennan Miller shooting foul (Santino Ruma draws the foul),2,810.0,foul_drawn,
+6652535,2nd Half,77,12:56,Eureka,SIUE,SIUE,Gianni Cobb,"Gianni Cobb, foul shooting",33-54,player_event,83,Gianni Cobb shooting foul (Jaxson Provost draws the foul),2,776.0,foul_committed,shooting
+6652535,2nd Half,78,12:56,Eureka,SIUE,Eureka,Jaxson Provost,"Jaxson Provost, foulon",33-54,player_event,83,Gianni Cobb shooting foul (Jaxson Provost draws the foul),2,776.0,foul_drawn,
+6652535,2nd Half,103,10:53,Eureka,SIUE,Eureka,Aleix Grano,"Aleix Grano, foul shooting",33-58,player_event,110,Aleix Grano shooting foul (Brennan Miller draws the foul),2,653.0,foul_committed,shooting
+6652535,2nd Half,104,10:53,Eureka,SIUE,SIUE,Brennan Miller,"Brennan Miller, foulon",33-58,player_event,110,Aleix Grano shooting foul (Brennan Miller draws the foul),2,653.0,foul_drawn,
+6652535,2nd Half,105,10:45,Eureka,SIUE,SIUE,Jayden Riley,"Jayden Riley, foul personal",33-60,player_event,111,Jayden Riley personal foul (Aleix Grano draws the foul),2,645.0,foul_committed,personal
+6652535,2nd Half,106,10:45,Eureka,SIUE,Eureka,Aleix Grano,"Aleix Grano, foulon",33-60,player_event,111,Jayden Riley personal foul (Aleix Grano draws the foul),2,645.0,foul_drawn,
+6652535,2nd Half,121,09:40,Eureka,SIUE,Eureka,Brady Doss,"Brady Doss, foul personal",33-62,player_event,129,Brady Doss personal foul (Jayden Riley draws the foul),2,580.0,foul_committed,personal
+6652535,2nd Half,122,09:40,Eureka,SIUE,SIUE,Jayden Riley,"Jayden Riley, foulon",33-62,player_event,129,Brady Doss personal foul (Jayden Riley draws the foul),2,580.0,foul_drawn,
+6652535,2nd Half,161,05:15,Eureka,SIUE,Eureka,Brennan Edens,"Brennan Edens, foul shooting",35-72,player_event,171,Brennan Edens shooting foul (Gestin Liberis draws the foul),2,315.0,foul_committed,shooting
+6652535,2nd Half,162,05:15,Eureka,SIUE,SIUE,Gestin Liberis,"Gestin Liberis, foulon",35-72,player_event,171,Brennan Edens shooting foul (Gestin Liberis draws the foul),2,315.0,foul_drawn,
+6652535,2nd Half,179,03:34,Eureka,SIUE,Eureka,Larry Olivier,"Larry Olivier, foul shooting",38-79,player_event,188,Larry Olivier shooting foul (Iwo Baganc draws the foul),2,214.0,foul_committed,shooting
+6652535,2nd Half,180,03:34,Eureka,SIUE,SIUE,Iwo Baganc,"Iwo Baganc, foulon",38-79,player_event,188,Larry Olivier shooting foul (Iwo Baganc draws the foul),2,214.0,foul_drawn,
+6652535,2nd Half,193,02:52,Eureka,SIUE,Eureka,Travis Corey,"Travis Corey, foul personal",38-82,player_event,201,Travis Corey personal foul (Gestin Liberis draws the foul),2,172.0,foul_committed,personal
+6652535,2nd Half,194,02:52,Eureka,SIUE,SIUE,Gestin Liberis,"Gestin Liberis, foulon",38-82,player_event,201,Travis Corey personal foul (Gestin Liberis draws the foul),2,172.0,foul_drawn,
+6652535,2nd Half,219,00:49,Eureka,SIUE,Eureka,Myles Aukes,"Myles Aukes, foul shooting",38-89,player_event,228,Myles Aukes shooting foul (Kain McCaskill draws the foul),2,49.0,foul_committed,shooting
+6652535,2nd Half,220,00:49,Eureka,SIUE,SIUE,Kain McCaskill,"Kain McCaskill, foulon",38-89,player_event,228,Myles Aukes shooting foul (Kain McCaskill draws the foul),2,49.0,foul_drawn,
+6652535,2nd Half,221,00:29,Eureka,SIUE,SIUE,Jayden Riley,"Jayden Riley, foul shooting",38-91,player_event,229,Jayden Riley shooting foul (Brennan Edens draws the foul),2,29.0,foul_committed,shooting
+6652535,2nd Half,222,00:29,Eureka,SIUE,Eureka,Brennan Edens,"Brennan Edens, foulon",38-91,player_event,229,Jayden Riley shooting foul (Brennan Edens draws the foul),2,29.0,foul_drawn,

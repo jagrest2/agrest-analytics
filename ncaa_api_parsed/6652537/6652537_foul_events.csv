@@ -1,0 +1,63 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652537,1st Half,5,19:13,SIUE,Lipscomb,SIUE,Darrion Baker,"Darrion Baker, foul shooting",0-2,player_event,5,Darrion Baker shooting foul (Takai Simpkins draws the foul),1,1153.0,foul_committed,shooting
+6652537,1st Half,6,19:13,SIUE,Lipscomb,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",0-2,player_event,5,Darrion Baker shooting foul (Takai Simpkins draws the foul),1,1153.0,foul_drawn,
+6652537,1st Half,17,18:36,SIUE,Lipscomb,Lipscomb,Hugo Tidare,"Hugo Tidare, foul shooting",2-5,player_event,18,Hugo Tidare shooting foul (David Wilson draws the foul),1,1116.0,foul_committed,shooting
+6652537,1st Half,18,18:36,SIUE,Lipscomb,SIUE,David Wilson,"David Wilson, foulon",2-5,player_event,18,Hugo Tidare shooting foul (David Wilson draws the foul),1,1116.0,foul_drawn,
+6652537,1st Half,37,16:18,SIUE,Lipscomb,SIUE,Jordan Pickett,"Jordan Pickett, foul personal",9-8,player_event,42,Jordan Pickett personal foul (Titas Sargiunas draws the foul),1,978.0,foul_committed,personal
+6652537,1st Half,38,16:18,SIUE,Lipscomb,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foulon",9-8,player_event,42,Jordan Pickett personal foul (Titas Sargiunas draws the foul),1,978.0,foul_drawn,
+6652537,1st Half,62,14:12,SIUE,Lipscomb,Lipscomb,Mateo Esmeraldo,"Mateo Esmeraldo, foul personal",11-16,player_event,69,Mateo Esmeraldo personal foul (Gestin Liberis draws the foul),1,852.0,foul_committed,personal
+6652537,1st Half,63,14:12,SIUE,Lipscomb,SIUE,Gestin Liberis,"Gestin Liberis, foulon",11-16,player_event,69,Mateo Esmeraldo personal foul (Gestin Liberis draws the foul),1,852.0,foul_drawn,
+6652537,1st Half,73,14:07,SIUE,Lipscomb,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foul personal",11-16,player_event,79,Kennedy Okpara personal foul (Gianni Cobb draws the foul),1,847.0,foul_committed,personal
+6652537,1st Half,74,14:07,SIUE,Lipscomb,SIUE,Gianni Cobb,"Gianni Cobb, foulon",11-16,player_event,79,Kennedy Okpara personal foul (Gianni Cobb draws the foul),1,847.0,foul_drawn,
+6652537,1st Half,80,13:10,SIUE,Lipscomb,SIUE,Brennan Miller,"Brennan Miller, foul shooting",13-18,player_event,85,Brennan Miller shooting foul (Takai Simpkins draws the foul),1,790.0,foul_committed,shooting
+6652537,1st Half,81,13:10,SIUE,Lipscomb,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",13-18,player_event,85,Brennan Miller shooting foul (Takai Simpkins draws the foul),1,790.0,foul_drawn,
+6652537,1st Half,90,12:02,SIUE,Lipscomb,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foul personal",15-24,player_event,95,Kennedy Okpara personal foul (Corentin Efono draws the foul),1,722.0,foul_committed,personal
+6652537,1st Half,91,12:02,SIUE,Lipscomb,SIUE,Corentin Efono,"Corentin Efono, foulon",15-24,player_event,95,Kennedy Okpara personal foul (Corentin Efono draws the foul),1,722.0,foul_drawn,
+6652537,1st Half,117,11:01,SIUE,Lipscomb,SIUE,David Wilson,"David Wilson, foul shooting",19-24,player_event,125,David Wilson shooting foul (Takai Simpkins draws the foul),1,661.0,foul_committed,shooting
+6652537,1st Half,118,11:01,SIUE,Lipscomb,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",19-24,player_event,125,David Wilson shooting foul (Takai Simpkins draws the foul),1,661.0,foul_drawn,
+6652537,1st Half,146,07:00,SIUE,Lipscomb,SIUE,Darrion Baker,"Darrion Baker, foul shooting",26-34,player_event,160,Darrion Baker shooting foul (Devyn Martin draws the foul),1,420.0,foul_committed,shooting
+6652537,1st Half,147,07:00,SIUE,Lipscomb,Lipscomb,Devyn Martin,"Devyn Martin, foulon",26-34,player_event,160,Darrion Baker shooting foul (Devyn Martin draws the foul),1,420.0,foul_drawn,
+6652537,1st Half,161,06:38,SIUE,Lipscomb,Lipscomb,Hugo Tidare,"Hugo Tidare, foul shooting",26-36,player_event,176,Hugo Tidare shooting foul (Brennan Miller draws the foul),1,398.0,foul_committed,shooting
+6652537,1st Half,162,06:38,SIUE,Lipscomb,SIUE,Brennan Miller,"Brennan Miller, foulon",26-36,player_event,176,Hugo Tidare shooting foul (Brennan Miller draws the foul),1,398.0,foul_drawn,
+6652537,1st Half,169,06:25,SIUE,Lipscomb,SIUE,Gianni Cobb,"Gianni Cobb, foul personal",27-36,player_event,183,Gianni Cobb personal foul (Hugo Tidare draws the foul),1,385.0,foul_committed,personal
+6652537,1st Half,170,06:25,SIUE,Lipscomb,Lipscomb,Hugo Tidare,"Hugo Tidare, foulon",27-36,player_event,183,Gianni Cobb personal foul (Hugo Tidare draws the foul),1,385.0,foul_drawn,
+6652537,1st Half,176,05:44,SIUE,Lipscomb,SIUE,Brennan Miller,"Brennan Miller, foul personal",29-36,player_event,189,Brennan Miller personal foul (Devyn Martin draws the foul),1,344.0,foul_committed,personal
+6652537,1st Half,177,05:44,SIUE,Lipscomb,Lipscomb,Devyn Martin,"Devyn Martin, foulon",29-36,player_event,189,Brennan Miller personal foul (Devyn Martin draws the foul),1,344.0,foul_drawn,
+6652537,1st Half,226,01:28,SIUE,Lipscomb,Lipscomb,Vuk Visnjic,"Vuk Visnjic, foul shooting",31-44,player_event,242,Vuk Visnjic shooting foul (Dehrio McCaskill draws the foul),1,88.0,foul_committed,shooting
+6652537,1st Half,227,01:28,SIUE,Lipscomb,SIUE,Dehrio McCaskill,"Dehrio McCaskill, foulon",31-44,player_event,242,Vuk Visnjic shooting foul (Dehrio McCaskill draws the foul),1,88.0,foul_drawn,
+6652537,1st Half,230,01:09,SIUE,Lipscomb,SIUE,Gestin Liberis,"Gestin Liberis, foul shooting",33-44,player_event,245,Gestin Liberis shooting foul (Takai Simpkins draws the foul),1,69.0,foul_committed,shooting
+6652537,1st Half,231,01:09,SIUE,Lipscomb,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",33-44,player_event,245,Gestin Liberis shooting foul (Takai Simpkins draws the foul),1,69.0,foul_drawn,
+6652537,2nd Half,24,17:23,SIUE,Lipscomb,SIUE,David Wilson,"David Wilson, foul shooting",41-48,player_event,27,David Wilson shooting foul (Devyn Martin draws the foul),2,1043.0,foul_committed,shooting
+6652537,2nd Half,25,17:23,SIUE,Lipscomb,Lipscomb,Devyn Martin,"Devyn Martin, foulon",41-48,player_event,27,David Wilson shooting foul (Devyn Martin draws the foul),2,1043.0,foul_drawn,
+6652537,2nd Half,38,16:42,SIUE,Lipscomb,SIUE,Jayden Riley,"Jayden Riley, foul shooting",41-50,player_event,42,Jayden Riley shooting foul (Devyn Martin draws the foul),2,1002.0,foul_committed,shooting
+6652537,2nd Half,39,16:42,SIUE,Lipscomb,Lipscomb,Devyn Martin,"Devyn Martin, foulon",41-50,player_event,42,Jayden Riley shooting foul (Devyn Martin draws the foul),2,1002.0,foul_drawn,
+6652537,2nd Half,48,16:07,SIUE,Lipscomb,Lipscomb,Josh Scott,"Josh Scott, foul shooting",43-51,player_event,51,Josh Scott shooting foul (Corentin Efono draws the foul),2,967.0,foul_committed,shooting
+6652537,2nd Half,49,16:07,SIUE,Lipscomb,SIUE,Corentin Efono,"Corentin Efono, foulon",43-51,player_event,51,Josh Scott shooting foul (Corentin Efono draws the foul),2,967.0,foul_drawn,
+6652537,2nd Half,62,15:21,SIUE,Lipscomb,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foul personal",47-54,player_event,65,Titas Sargiunas personal foul (Jayden Riley draws the foul),2,921.0,foul_committed,personal
+6652537,2nd Half,63,15:21,SIUE,Lipscomb,SIUE,Jayden Riley,"Jayden Riley, foulon",47-54,player_event,65,Titas Sargiunas personal foul (Jayden Riley draws the foul),2,921.0,foul_drawn,
+6652537,2nd Half,69,15:00,SIUE,Lipscomb,Lipscomb,Vuk Visnjic,"Vuk Visnjic, foul personal",47-54,player_event,71,Vuk Visnjic personal foul (Jayden Riley draws the foul),2,900.0,foul_committed,personal
+6652537,2nd Half,70,15:00,SIUE,Lipscomb,SIUE,Jayden Riley,"Jayden Riley, foulon",47-54,player_event,71,Vuk Visnjic personal foul (Jayden Riley draws the foul),2,900.0,foul_drawn,
+6652537,2nd Half,111,11:12,SIUE,Lipscomb,Lipscomb,Luke Jack,"Luke Jack, foul personal",54-56,player_event,118,Luke Jack personal foul (Gestin Liberis draws the foul),2,672.0,foul_committed,personal
+6652537,2nd Half,112,11:12,SIUE,Lipscomb,SIUE,Gestin Liberis,"Gestin Liberis, foulon",54-56,player_event,118,Luke Jack personal foul (Gestin Liberis draws the foul),2,672.0,foul_drawn,
+6652537,2nd Half,131,09:51,SIUE,Lipscomb,SIUE,Brennan Miller,"Brennan Miller, foul personal",56-56,player_event,139,Brennan Miller personal foul (Takai Simpkins draws the foul),2,591.0,foul_committed,personal
+6652537,2nd Half,132,09:51,SIUE,Lipscomb,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",56-56,player_event,139,Brennan Miller personal foul (Takai Simpkins draws the foul),2,591.0,foul_drawn,
+6652537,2nd Half,143,08:38,SIUE,Lipscomb,SIUE,Darrion Baker,"Darrion Baker, foul shooting",58-60,player_event,151,Darrion Baker shooting foul (Hugo Tidare draws the foul),2,518.0,foul_committed,shooting
+6652537,2nd Half,144,08:38,SIUE,Lipscomb,Lipscomb,Hugo Tidare,"Hugo Tidare, foulon",58-60,player_event,151,Darrion Baker shooting foul (Hugo Tidare draws the foul),2,518.0,foul_drawn,
+6652537,2nd Half,158,07:09,SIUE,Lipscomb,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foul shooting",62-64,player_event,167,Kennedy Okpara shooting foul (Gianni Cobb draws the foul),2,429.0,foul_committed,shooting
+6652537,2nd Half,159,07:09,SIUE,Lipscomb,SIUE,Gianni Cobb,"Gianni Cobb, foulon",62-64,player_event,167,Kennedy Okpara shooting foul (Gianni Cobb draws the foul),2,429.0,foul_drawn,
+6652537,2nd Half,169,06:51,SIUE,Lipscomb,SIUE,Jordan Pickett,"Jordan Pickett, foul personal",62-64,player_event,177,Jordan Pickett personal foul (Kennedy Okpara draws the foul),2,411.0,foul_committed,personal
+6652537,2nd Half,170,06:51,SIUE,Lipscomb,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foulon",62-64,player_event,177,Jordan Pickett personal foul (Kennedy Okpara draws the foul),2,411.0,foul_drawn,
+6652537,2nd Half,178,05:32,SIUE,Lipscomb,SIUE,Gianni Cobb,"Gianni Cobb, foul personal",66-66,player_event,186,Gianni Cobb personal foul (Titas Sargiunas draws the foul),2,332.0,foul_committed,personal
+6652537,2nd Half,179,05:32,SIUE,Lipscomb,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foulon",66-66,player_event,186,Gianni Cobb personal foul (Titas Sargiunas draws the foul),2,332.0,foul_drawn,
+6652537,2nd Half,188,04:43,SIUE,Lipscomb,SIUE,Gianni Cobb,"Gianni Cobb, foul personal",69-68,player_event,195,Gianni Cobb personal foul (Mateo Esmeraldo draws the foul),2,283.0,foul_committed,personal
+6652537,2nd Half,189,04:43,SIUE,Lipscomb,Lipscomb,Mateo Esmeraldo,"Mateo Esmeraldo, foulon",69-68,player_event,195,Gianni Cobb personal foul (Mateo Esmeraldo draws the foul),2,283.0,foul_drawn,
+6652537,2nd Half,192,04:04,SIUE,Lipscomb,SIUE,Darrion Baker,"Darrion Baker, foul shooting",71-70,player_event,198,Darrion Baker shooting foul (Devyn Martin draws the foul),2,244.0,foul_committed,shooting
+6652537,2nd Half,193,04:04,SIUE,Lipscomb,Lipscomb,Devyn Martin,"Devyn Martin, foulon",71-70,player_event,198,Darrion Baker shooting foul (Devyn Martin draws the foul),2,244.0,foul_drawn,
+6652537,2nd Half,209,02:44,SIUE,Lipscomb,SIUE,David Wilson,"David Wilson, foul shooting",73-71,player_event,216,David Wilson shooting foul (Takai Simpkins draws the foul),2,164.0,foul_committed,shooting
+6652537,2nd Half,210,02:44,SIUE,Lipscomb,Lipscomb,Takai Simpkins,"Takai Simpkins, foulon",73-71,player_event,216,David Wilson shooting foul (Takai Simpkins draws the foul),2,164.0,foul_drawn,
+6652537,2nd Half,215,02:08,SIUE,Lipscomb,SIUE,Brennan Miller,"Brennan Miller, foul personal",75-72,player_event,221,Brennan Miller personal foul (Titas Sargiunas draws the foul),2,128.0,foul_committed,personal
+6652537,2nd Half,216,02:08,SIUE,Lipscomb,Lipscomb,Titas Sargiunas,"Titas Sargiunas, foulon",75-72,player_event,221,Brennan Miller personal foul (Titas Sargiunas draws the foul),2,128.0,foul_drawn,
+6652537,2nd Half,229,00:57,SIUE,Lipscomb,Lipscomb,Kennedy Okpara,"Kennedy Okpara, foul personal",75-75,player_event,237,Kennedy Okpara personal foul (David Wilson draws the foul),2,57.0,foul_committed,personal
+6652537,2nd Half,230,00:57,SIUE,Lipscomb,SIUE,David Wilson,"David Wilson, foulon",75-75,player_event,237,Kennedy Okpara personal foul (David Wilson draws the foul),2,57.0,foul_drawn,
+6652537,2nd Half,245,00:07,SIUE,Lipscomb,SIUE,David Wilson,"David Wilson, foul shooting",77-77,player_event,253,David Wilson shooting foul (Devyn Martin draws the foul),2,7.0,foul_committed,shooting
+6652537,2nd Half,246,00:07,SIUE,Lipscomb,Lipscomb,Devyn Martin,"Devyn Martin, foulon",77-77,player_event,253,David Wilson shooting foul (Devyn Martin draws the foul),2,7.0,foul_drawn,

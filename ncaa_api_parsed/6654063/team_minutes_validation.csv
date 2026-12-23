@@ -1,0 +1,3 @@
+team,total_seconds,players,expected_seconds,seconds_delta,total_minutes,validation
+Grand Canyon,12000.0,12,12000,0.0,200.0,PASS
+Texas Southern,13076.0,11,12000,1076.0,217.93333333333334,FAIL

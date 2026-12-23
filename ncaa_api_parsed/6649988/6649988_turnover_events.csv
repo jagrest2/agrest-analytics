@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649988,1st Half,2,19:38,Austin Peay,Kennesaw St.,Kennesaw St.,Trey Simpson,"Trey Simpson, turnover lostball",0-0,player_event,2,Trey Simpson turnover (lost ball),1,1178.0,turnover,player,lost_ball
+6649988,1st Half,14,18:19,Austin Peay,Kennesaw St.,Kennesaw St.,Kris Parker,"Kris Parker, turnover traveling",4-0,player_event,16,Kris Parker turnover (traveling),1,1099.0,turnover,player,travel
+6649988,1st Half,25,17:17,Austin Peay,Kennesaw St.,Kennesaw St.,Trey Simpson,"Trey Simpson, turnover lostball",7-0,player_event,27,Trey Simpson turnover (lost ball),1,1037.0,turnover,player,lost_ball
+6649988,1st Half,58,14:52,Austin Peay,Kennesaw St.,Kennesaw St.,Kaden Rickard,"Kaden Rickard, turnover badpass",15-3,player_event,61,Kaden Rickard turnover (bad pass),1,892.0,turnover,player,bad_pass
+6649988,1st Half,100,11:17,Austin Peay,Kennesaw St.,Kennesaw St.,Trey Simpson,"Trey Simpson, turnover out of bounds",19-3,player_event,107,Trey Simpson turnover (out of bounds),1,677.0,turnover,player,other
+6649988,1st Half,131,09:13,Austin Peay,Kennesaw St.,Kennesaw St.,Trey Simpson,"Trey Simpson, turnover lostball",21-7,player_event,137,Trey Simpson turnover (lost ball),1,553.0,turnover,player,lost_ball
+6649988,1st Half,144,08:06,Austin Peay,Kennesaw St.,Austin Peay,Governors,"Governors, turnover shot clock violation",22-9,player_event,150,Governors turnover (shot clock violation),1,486.0,turnover,player,other
+6649988,1st Half,154,07:45,Austin Peay,Kennesaw St.,Austin Peay,Felipe Minzer,"Felipe Minzer, turnover lostball",22-10,player_event,159,Felipe Minzer turnover (lost ball),1,465.0,turnover,player,lost_ball
+6649988,1st Half,163,06:40,Austin Peay,Kennesaw St.,Kennesaw St.,Kris Parker,"Kris Parker, turnover badpass",22-12,player_event,171,Kris Parker turnover (bad pass),1,400.0,turnover,player,bad_pass
+6649988,1st Half,189,05:19,Austin Peay,Kennesaw St.,Austin Peay,Bradley Floyd,"Bradley Floyd, turnover lostball",26-15,player_event,195,Bradley Floyd turnover (lost ball),1,319.0,turnover,player,lost_ball
+6649988,1st Half,197,05:05,Austin Peay,Kennesaw St.,Austin Peay,Bradley Floyd,"Bradley Floyd, turnover badpass",26-17,player_event,202,Bradley Floyd turnover (bad pass),1,305.0,turnover,player,bad_pass
+6649988,1st Half,199,05:02,Austin Peay,Kennesaw St.,Kennesaw St.,Avery Thomas II,"Avery Thomas II, turnover badpass",26-17,player_event,204,Avery Thomas II turnover (bad pass),1,302.0,turnover,player,bad_pass
+6649988,1st Half,215,04:45,Austin Peay,Kennesaw St.,Kennesaw St.,CJ Beaumont,"CJ Beaumont, turnover lostball",26-17,player_event,219,CJ Beaumont turnover (lost ball),1,285.0,turnover,player,lost_ball
+6649988,1st Half,239,02:53,Austin Peay,Kennesaw St.,Kennesaw St.,Team,"Team, turnover offensive",30-20,player_event,242,Team turnover (offensive foul),1,173.0,turnover,team,offensive
+6649988,1st Half,243,02:25,Austin Peay,Kennesaw St.,Kennesaw St.,Avery Thomas II,"Avery Thomas II, turnover badpass",33-20,player_event,247,Avery Thomas II turnover (bad pass),1,145.0,turnover,player,bad_pass
+6649988,1st Half,245,02:09,Austin Peay,Kennesaw St.,Austin Peay,Alex Davis,"Alex Davis, turnover offensive",33-20,player_event,249,Alex Davis turnover (offensive foul),1,129.0,turnover,player,offensive
+6649988,1st Half,258,01:05,Austin Peay,Kennesaw St.,Austin Peay,Zyree Collins,"Zyree Collins, turnover lostball",33-24,player_event,263,Zyree Collins turnover (lost ball),1,65.0,turnover,player,lost_ball
+6649988,2nd Half,23,18:46,Austin Peay,Kennesaw St.,Kennesaw St.,Jacoby Hill,"Jacoby Hill, turnover badpass",37-29,player_event,26,Jacoby Hill turnover (bad pass),2,1126.0,turnover,player,bad_pass
+6649988,2nd Half,37,17:08,Austin Peay,Kennesaw St.,Austin Peay,Rashaud Marshall,"Rashaud Marshall, turnover offensive",37-31,player_event,41,Rashaud Marshall turnover (offensive foul),2,1028.0,turnover,player,offensive
+6649988,2nd Half,43,16:31,Austin Peay,Kennesaw St.,Kennesaw St.,Trey Simpson,"Trey Simpson, turnover badpass",37-33,player_event,48,Trey Simpson turnover (bad pass),2,991.0,turnover,player,bad_pass
+6649988,2nd Half,76,14:30,Austin Peay,Kennesaw St.,Kennesaw St.,Kyler Theophile,"Kyler Theophile, turnover lostball",40-40,player_event,79,Kyler Theophile turnover (lost ball),2,870.0,turnover,player,lost_ball
+6649988,2nd Half,125,11:37,Austin Peay,Kennesaw St.,Kennesaw St.,Kaden Rickard,"Kaden Rickard, turnover lostball",46-42,player_event,134,Kaden Rickard turnover (lost ball),2,697.0,turnover,player,lost_ball
+6649988,2nd Half,174,07:41,Austin Peay,Kennesaw St.,Austin Peay,Zyree Collins,"Zyree Collins, turnover badpass",57-49,player_event,186,Zyree Collins turnover (bad pass),2,461.0,turnover,player,bad_pass
+6649988,2nd Half,182,07:22,Austin Peay,Kennesaw St.,Austin Peay,Cam Ryans,"Cam Ryans, turnover badpass",57-51,player_event,193,Cam Ryans turnover (bad pass),2,442.0,turnover,player,bad_pass
+6649988,2nd Half,195,05:39,Austin Peay,Kennesaw St.,Kennesaw St.,Kris Parker,"Kris Parker, turnover badpass",61-57,player_event,207,Kris Parker turnover (bad pass),2,339.0,turnover,player,bad_pass
+6649988,2nd Half,199,05:39,Austin Peay,Kennesaw St.,Kennesaw St.,Kyler Theophile,"Kyler Theophile, turnover lostball",61-57,player_event,212,Kyler Theophile turnover (lost ball),2,339.0,turnover,player,lost_ball
+6649988,2nd Half,235,00:45,Austin Peay,Kennesaw St.,Austin Peay,Alex Davis,"Alex Davis, turnover lostball",68-66,player_event,251,Alex Davis turnover (lost ball),2,45.0,turnover,player,lost_ball
+6649988,2nd Half,240,00:22,Austin Peay,Kennesaw St.,Kennesaw St.,Kris Parker,"Kris Parker, turnover lostball",68-69,player_event,256,Kris Parker turnover (lost ball),2,22.0,turnover,player,lost_ball

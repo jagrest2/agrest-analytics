@@ -1,0 +1,106 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651414,1st Half,3,19:33,Arkansas St.,Alabama,Arkansas St.,Layne Taylor,"Layne Taylor, rebound defensive",0-0,player_event,4,Layne Taylor defensive rebound,1,1173.0,rebound,defensive,player,False
+6651414,1st Half,5,19:28,Arkansas St.,Alabama,Alabama,Drew Fielder,"Drew Fielder, rebound defensive",0-0,player_event,7,Drew Fielder defensive rebound,1,1168.0,rebound,defensive,player,False
+6651414,1st Half,7,19:21,Arkansas St.,Alabama,Arkansas St.,Delang Muon,"Delang Muon, rebound defensive",0-0,player_event,10,Delang Muon defensive rebound,1,1161.0,rebound,defensive,player,False
+6651414,1st Half,9,19:05,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",0-0,player_event,13,Amari Allen defensive rebound,1,1145.0,rebound,defensive,player,False
+6651414,1st Half,11,18:46,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",0-0,player_event,16,Brandon Garrison defensive rebound,1,1126.0,rebound,defensive,player,False
+6651414,1st Half,15,18:46,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",0-0,player_event,19,Team defensive rebound,1,1126.0,rebound,defensive,team,False
+6651414,1st Half,17,18:28,Arkansas St.,Alabama,Alabama,Drew Fielder,"Drew Fielder, rebound defensive",0-1,player_event,22,Drew Fielder defensive rebound,1,1108.0,rebound,defensive,player,False
+6651414,1st Half,25,17:41,Arkansas St.,Alabama,Arkansas St.,Royal Blue Smith,"Royal Blue Smith, rebound defensive",3-1,player_event,31,Royal Blue Smith defensive rebound,1,1061.0,rebound,defensive,player,False
+6651414,1st Half,29,17:33,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",4-1,player_event,34,Brandon Garrison defensive rebound,1,1053.0,rebound,defensive,player,False
+6651414,1st Half,36,16:43,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",7-7,player_event,42,Brandon Garrison defensive rebound,1,1003.0,rebound,defensive,player,False
+6651414,1st Half,38,16:34,Arkansas St.,Alabama,Arkansas St.,Delang Muon,"Delang Muon, rebound defensive",7-7,player_event,45,Delang Muon defensive rebound,1,994.0,rebound,defensive,player,False
+6651414,1st Half,41,16:06,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",9-7,player_event,49,Amadou Doumbia defensive rebound,1,966.0,rebound,defensive,player,False
+6651414,1st Half,62,15:42,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",12-7,player_event,69,Team defensive rebound,1,942.0,rebound,defensive,team,False
+6651414,1st Half,64,15:14,Arkansas St.,Alabama,Alabama,Keitenn Bristow,"Keitenn Bristow, rebound defensive",12-8,player_event,72,Keitenn Bristow defensive rebound,1,914.0,rebound,defensive,player,False
+6651414,1st Half,69,14:34,Arkansas St.,Alabama,Arkansas St.,Aliou Maiga,"Aliou Maiga, rebound defensive",12-8,player_event,78,Aliou Maiga defensive rebound,1,874.0,rebound,defensive,player,False
+6651414,1st Half,73,14:10,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",14-8,player_event,83,Team defensive rebound,1,850.0,rebound,defensive,team,False
+6651414,1st Half,79,13:55,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",14-11,player_event,89,Amari Allen defensive rebound,1,835.0,rebound,defensive,player,False
+6651414,1st Half,85,13:24,Arkansas St.,Alabama,Arkansas St.,Aliou Maiga,"Aliou Maiga, rebound defensive",14-11,player_event,96,Aliou Maiga defensive rebound,1,804.0,rebound,defensive,player,False
+6651414,1st Half,87,13:15,Arkansas St.,Alabama,Alabama,Keitenn Bristow,"Keitenn Bristow, rebound defensive",14-11,player_event,99,Keitenn Bristow defensive rebound,1,795.0,rebound,defensive,player,False
+6651414,1st Half,89,13:05,Arkansas St.,Alabama,Alabama,Keitenn Bristow,"Keitenn Bristow, rebound defensive",14-11,player_event,102,Keitenn Bristow defensive rebound,1,785.0,rebound,defensive,player,False
+6651414,1st Half,105,12:49,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",14-11,player_event,118,Brandon Garrison defensive rebound,1,769.0,rebound,defensive,player,False
+6651414,1st Half,110,12:26,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",14-11,player_event,124,Brandon Garrison defensive rebound,1,746.0,rebound,defensive,player,False
+6651414,1st Half,114,12:21,Arkansas St.,Alabama,Arkansas St.,Jordan Pyke,"Jordan Pyke, rebound defensive",14-11,player_event,128,Jordan Pyke defensive rebound,1,741.0,rebound,defensive,player,False
+6651414,1st Half,123,11:47,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",17-11,player_event,137,Amadou Doumbia defensive rebound,1,707.0,rebound,defensive,player,False
+6651414,1st Half,126,11:28,Arkansas St.,Alabama,Alabama,Qayden Samuels,"Qayden Samuels, rebound defensive",19-11,player_event,141,Qayden Samuels defensive rebound,1,688.0,rebound,defensive,player,False
+6651414,1st Half,128,11:28,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",19-11,player_event,144,Team defensive rebound,1,688.0,rebound,defensive,team,False
+6651414,1st Half,139,10:48,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",19-13,player_event,155,Amadou Doumbia defensive rebound,1,648.0,rebound,defensive,player,False
+6651414,1st Half,144,10:12,Arkansas St.,Alabama,Alabama,Qayden Samuels,"Qayden Samuels, rebound defensive",19-16,player_event,161,Qayden Samuels defensive rebound,1,612.0,rebound,defensive,player,False
+6651414,1st Half,146,10:05,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",19-16,player_event,164,Amari Allen defensive rebound,1,605.0,rebound,defensive,player,False
+6651414,1st Half,161,09:33,Arkansas St.,Alabama,Arkansas St.,Aliou Maiga,"Aliou Maiga, rebound defensive",22-21,player_event,178,Aliou Maiga defensive rebound,1,573.0,rebound,defensive,player,False
+6651414,1st Half,166,09:08,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",22-21,player_event,184,Brandon Garrison defensive rebound,1,548.0,rebound,defensive,player,False
+6651414,1st Half,168,09:07,Arkansas St.,Alabama,Arkansas St.,Royal Blue Smith,"Royal Blue Smith, rebound defensive",22-21,player_event,187,Royal Blue Smith defensive rebound,1,547.0,rebound,defensive,player,False
+6651414,1st Half,174,08:41,Arkansas St.,Alabama,Arkansas St.,Delang Muon,"Delang Muon, rebound defensive",25-23,player_event,194,Delang Muon defensive rebound,1,521.0,rebound,defensive,player,False
+6651414,1st Half,191,08:03,Arkansas St.,Alabama,Arkansas St.,Delang Muon,"Delang Muon, rebound defensive",27-25,player_event,211,Delang Muon defensive rebound,1,483.0,rebound,defensive,player,False
+6651414,1st Half,193,07:51,Arkansas St.,Alabama,Arkansas St.,Aaron McGee,"Aaron McGee, rebound defensive",27-25,player_event,214,Aaron McGee defensive rebound,1,471.0,rebound,defensive,player,False
+6651414,1st Half,197,07:29,Arkansas St.,Alabama,Arkansas St.,Team,"Team, rebound defensive",27-25,player_event,219,Team defensive rebound,1,449.0,rebound,defensive,team,False
+6651414,1st Half,216,06:32,Arkansas St.,Alabama,Alabama,London Jemison,"London Jemison, rebound defensive",30-25,player_event,238,London Jemison defensive rebound,1,392.0,rebound,defensive,player,False
+6651414,1st Half,223,05:58,Arkansas St.,Alabama,Arkansas St.,Team,"Team, rebound defensive",30-28,player_event,246,Team defensive rebound,1,358.0,rebound,defensive,team,False
+6651414,1st Half,229,05:38,Arkansas St.,Alabama,Alabama,Keitenn Bristow,"Keitenn Bristow, rebound defensive",30-28,player_event,253,Keitenn Bristow defensive rebound,1,338.0,rebound,defensive,player,False
+6651414,1st Half,235,05:25,Arkansas St.,Alabama,Alabama,Cole Cloer,"Cole Cloer, rebound defensive",30-30,player_event,259,Cole Cloer defensive rebound,1,325.0,rebound,defensive,player,False
+6651414,1st Half,237,05:12,Arkansas St.,Alabama,Alabama,Jamarion Davis-Fleming,"Jamarion Davis-Fleming, rebound defensive",30-30,player_event,262,Jamarion Davis-Fleming defensive rebound,1,312.0,rebound,defensive,player,False
+6651414,1st Half,239,05:12,Arkansas St.,Alabama,Arkansas St.,Chaz Watson,"Chaz Watson, rebound defensive",30-30,player_event,265,Chaz Watson defensive rebound,1,312.0,rebound,defensive,player,False
+6651414,1st Half,261,03:45,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",32-33,player_event,287,Amari Allen defensive rebound,1,225.0,rebound,defensive,player,False
+6651414,1st Half,269,03:11,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",32-35,player_event,293,Team defensive rebound,1,191.0,rebound,defensive,team,False
+6651414,1st Half,275,03:09,Arkansas St.,Alabama,Arkansas St.,Grayson Bennett,"Grayson Bennett, rebound defensive",32-35,player_event,299,Grayson Bennett defensive rebound,1,189.0,rebound,defensive,player,False
+6651414,1st Half,277,03:00,Arkansas St.,Alabama,Alabama,Drew Fielder,"Drew Fielder, rebound defensive",32-35,player_event,302,Drew Fielder defensive rebound,1,180.0,rebound,defensive,player,False
+6651414,1st Half,279,02:43,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",32-35,player_event,305,Team defensive rebound,1,163.0,rebound,defensive,team,False
+6651414,1st Half,298,02:27,Arkansas St.,Alabama,Alabama,London Jemison,"London Jemison, rebound defensive",34-37,player_event,323,London Jemison defensive rebound,1,147.0,rebound,defensive,player,False
+6651414,1st Half,300,02:16,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",34-37,player_event,326,Amari Allen defensive rebound,1,136.0,rebound,defensive,player,False
+6651414,1st Half,305,01:46,Arkansas St.,Alabama,Alabama,Jamarion Davis-Fleming,"Jamarion Davis-Fleming, rebound defensive",34-40,player_event,332,Jamarion Davis-Fleming defensive rebound,1,106.0,rebound,defensive,player,False
+6651414,1st Half,313,01:18,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",34-42,player_event,339,Amari Allen defensive rebound,1,78.0,rebound,defensive,player,False
+6651414,1st Half,315,01:13,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",34-42,player_event,342,Amari Allen defensive rebound,1,73.0,rebound,defensive,player,False
+6651414,1st Half,317,01:09,Arkansas St.,Alabama,Alabama,Keitenn Bristow,"Keitenn Bristow, rebound defensive",34-42,player_event,345,Keitenn Bristow defensive rebound,1,69.0,rebound,defensive,player,False
+6651414,1st Half,319,01:04,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",34-42,player_event,348,Amari Allen defensive rebound,1,64.0,rebound,defensive,player,False
+6651414,1st Half,322,00:47,Arkansas St.,Alabama,Alabama,Jamarion Davis-Fleming,"Jamarion Davis-Fleming, rebound defensive",34-45,player_event,352,Jamarion Davis-Fleming defensive rebound,1,47.0,rebound,defensive,player,False
+6651414,1st Half,327,00:15,Arkansas St.,Alabama,Arkansas St.,Team,"Team, rebound defensive",34-48,player_event,356,Team defensive rebound,1,15.0,rebound,defensive,team,False
+6651414,1st Half,335,00:13,Arkansas St.,Alabama,Alabama,London Jemison,"London Jemison, rebound defensive",34-48,player_event,364,London Jemison defensive rebound,1,13.0,rebound,defensive,player,False
+6651414,2nd Half,14,19:45,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",34-51,player_event,15,Brandon Garrison defensive rebound,2,1185.0,rebound,defensive,player,False
+6651414,2nd Half,18,19:21,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",34-54,player_event,20,Amari Allen defensive rebound,2,1161.0,rebound,defensive,player,False
+6651414,2nd Half,29,18:34,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",38-56,player_event,30,Team defensive rebound,2,1114.0,rebound,defensive,team,False
+6651414,2nd Half,41,17:51,Arkansas St.,Alabama,Arkansas St.,Chaz Watson,"Chaz Watson, rebound defensive",41-59,player_event,42,Chaz Watson defensive rebound,2,1071.0,rebound,defensive,player,False
+6651414,2nd Half,45,17:44,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",41-59,player_event,47,Brandon Garrison defensive rebound,2,1064.0,rebound,defensive,player,False
+6651414,2nd Half,56,16:52,Arkansas St.,Alabama,Alabama,Qayden Samuels,"Qayden Samuels, rebound defensive",44-63,player_event,58,Qayden Samuels defensive rebound,2,1012.0,rebound,defensive,player,False
+6651414,2nd Half,62,16:26,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",44-65,player_event,64,Amari Allen defensive rebound,2,986.0,rebound,defensive,player,False
+6651414,2nd Half,64,16:15,Arkansas St.,Alabama,Alabama,Jamarion Davis-Fleming,"Jamarion Davis-Fleming, rebound defensive",44-65,player_event,67,Jamarion Davis-Fleming defensive rebound,2,975.0,rebound,defensive,player,False
+6651414,2nd Half,74,15:46,Arkansas St.,Alabama,Arkansas St.,Royal Blue Smith,"Royal Blue Smith, rebound defensive",46-67,player_event,77,Royal Blue Smith defensive rebound,2,946.0,rebound,defensive,player,False
+6651414,2nd Half,85,14:47,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",53-67,player_event,89,Amadou Doumbia defensive rebound,2,887.0,rebound,defensive,player,False
+6651414,2nd Half,87,14:42,Arkansas St.,Alabama,Arkansas St.,Jordan Pyke,"Jordan Pyke, rebound defensive",53-67,player_event,92,Jordan Pyke defensive rebound,2,882.0,rebound,defensive,player,False
+6651414,2nd Half,103,13:52,Arkansas St.,Alabama,Arkansas St.,Jordan Pyke,"Jordan Pyke, rebound defensive",55-70,player_event,109,Jordan Pyke defensive rebound,2,832.0,rebound,defensive,player,False
+6651414,2nd Half,107,13:47,Arkansas St.,Alabama,Arkansas St.,Team,"Team, rebound defensive",55-70,player_event,112,Team defensive rebound,2,827.0,rebound,defensive,team,False
+6651414,2nd Half,109,13:46,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",55-70,player_event,114,Amadou Doumbia defensive rebound,2,826.0,rebound,defensive,player,False
+6651414,2nd Half,111,13:46,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",55-70,player_event,117,Amadou Doumbia defensive rebound,2,826.0,rebound,defensive,player,False
+6651414,2nd Half,115,13:46,Arkansas St.,Alabama,Arkansas St.,Team,"Team, rebound defensive",55-70,player_event,120,Team defensive rebound,2,826.0,rebound,defensive,team,False
+6651414,2nd Half,121,13:43,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",55-70,player_event,126,Amari Allen defensive rebound,2,823.0,rebound,defensive,player,False
+6651414,2nd Half,136,12:41,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",58-72,player_event,139,Amadou Doumbia defensive rebound,2,761.0,rebound,defensive,player,False
+6651414,2nd Half,145,12:11,Arkansas St.,Alabama,Arkansas St.,Rho Omed,"Rho Omed, rebound defensive",58-72,player_event,149,Rho Omed defensive rebound,2,731.0,rebound,defensive,player,False
+6651414,2nd Half,147,12:03,Arkansas St.,Alabama,Alabama,London Jemison,"London Jemison, rebound defensive",58-72,player_event,152,London Jemison defensive rebound,2,723.0,rebound,defensive,player,False
+6651414,2nd Half,158,11:38,Arkansas St.,Alabama,Arkansas St.,Layne Taylor,"Layne Taylor, rebound defensive",58-74,player_event,163,Layne Taylor defensive rebound,2,698.0,rebound,defensive,player,False
+6651414,2nd Half,163,10:59,Arkansas St.,Alabama,Arkansas St.,Rho Omed,"Rho Omed, rebound defensive",60-76,player_event,168,Rho Omed defensive rebound,2,659.0,rebound,defensive,player,False
+6651414,2nd Half,171,10:38,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",60-76,player_event,176,Team defensive rebound,2,638.0,rebound,defensive,team,False
+6651414,2nd Half,173,10:15,Arkansas St.,Alabama,Alabama,Jamarion Davis-Fleming,"Jamarion Davis-Fleming, rebound defensive",60-76,player_event,179,Jamarion Davis-Fleming defensive rebound,2,615.0,rebound,defensive,player,False
+6651414,2nd Half,181,09:48,Arkansas St.,Alabama,Arkansas St.,Aaron McGee,"Aaron McGee, rebound defensive",60-78,player_event,187,Aaron McGee defensive rebound,2,588.0,rebound,defensive,player,False
+6651414,2nd Half,185,09:27,Arkansas St.,Alabama,Arkansas St.,Team,"Team, rebound defensive",63-78,player_event,192,Team defensive rebound,2,567.0,rebound,defensive,team,False
+6651414,2nd Half,187,09:08,Arkansas St.,Alabama,Arkansas St.,Chaz Watson,"Chaz Watson, rebound defensive",63-78,player_event,195,Chaz Watson defensive rebound,2,548.0,rebound,defensive,player,False
+6651414,2nd Half,189,09:04,Arkansas St.,Alabama,Alabama,Keitenn Bristow,"Keitenn Bristow, rebound defensive",63-78,player_event,198,Keitenn Bristow defensive rebound,2,544.0,rebound,defensive,player,False
+6651414,2nd Half,191,08:54,Arkansas St.,Alabama,Arkansas St.,Layne Taylor,"Layne Taylor, rebound defensive",63-78,player_event,201,Layne Taylor defensive rebound,2,534.0,rebound,defensive,player,False
+6651414,2nd Half,196,08:36,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",65-78,player_event,205,Team defensive rebound,2,516.0,rebound,defensive,team,False
+6651414,2nd Half,206,08:20,Arkansas St.,Alabama,Arkansas St.,Jordan Pyke,"Jordan Pyke, rebound defensive",65-79,player_event,216,Jordan Pyke defensive rebound,2,500.0,rebound,defensive,player,False
+6651414,2nd Half,223,07:43,Arkansas St.,Alabama,Alabama,Drew Fielder,"Drew Fielder, rebound defensive",67-82,player_event,231,Drew Fielder defensive rebound,2,463.0,rebound,defensive,player,False
+6651414,2nd Half,243,07:08,Arkansas St.,Alabama,Arkansas St.,Chaz Watson,"Chaz Watson, rebound defensive",67-87,player_event,251,Chaz Watson defensive rebound,2,428.0,rebound,defensive,player,False
+6651414,2nd Half,247,07:05,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",68-87,player_event,254,Brandon Garrison defensive rebound,2,425.0,rebound,defensive,player,False
+6651414,2nd Half,251,06:35,Arkansas St.,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, rebound defensive",68-89,player_event,259,Brandon Garrison defensive rebound,2,395.0,rebound,defensive,player,False
+6651414,2nd Half,257,06:26,Arkansas St.,Alabama,Arkansas St.,Jordan Pyke,"Jordan Pyke, rebound defensive",68-91,player_event,264,Jordan Pyke defensive rebound,2,386.0,rebound,defensive,player,False
+6651414,2nd Half,261,06:07,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",71-91,player_event,269,Amadou Doumbia defensive rebound,2,367.0,rebound,defensive,player,False
+6651414,2nd Half,263,05:58,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",71-91,player_event,272,Amari Allen defensive rebound,2,358.0,rebound,defensive,player,False
+6651414,2nd Half,267,05:56,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",71-92,player_event,275,Amadou Doumbia defensive rebound,2,356.0,rebound,defensive,player,False
+6651414,2nd Half,277,05:14,Arkansas St.,Alabama,Alabama,Amari Allen,"Amari Allen, rebound defensive",73-92,player_event,286,Amari Allen defensive rebound,2,314.0,rebound,defensive,player,False
+6651414,2nd Half,297,03:49,Arkansas St.,Alabama,Arkansas St.,Layne Taylor,"Layne Taylor, rebound defensive",75-98,player_event,306,Layne Taylor defensive rebound,2,229.0,rebound,defensive,player,False
+6651414,2nd Half,301,03:24,Arkansas St.,Alabama,Arkansas St.,Amadou Doumbia,"Amadou Doumbia, rebound defensive",78-98,player_event,311,Amadou Doumbia defensive rebound,2,204.0,rebound,defensive,player,False
+6651414,2nd Half,303,03:15,Arkansas St.,Alabama,Alabama,Drew Fielder,"Drew Fielder, rebound defensive",78-98,player_event,314,Drew Fielder defensive rebound,2,195.0,rebound,defensive,player,False
+6651414,2nd Half,307,02:58,Arkansas St.,Alabama,Arkansas St.,Aaron McGee,"Aaron McGee, rebound defensive",78-98,player_event,319,Aaron McGee defensive rebound,2,178.0,rebound,defensive,player,False
+6651414,2nd Half,338,01:08,Arkansas St.,Alabama,Alabama,Keitenn Bristow,"Keitenn Bristow, rebound defensive",84-100,player_event,349,Keitenn Bristow defensive rebound,2,68.0,rebound,defensive,player,False
+6651414,2nd Half,342,01:08,Arkansas St.,Alabama,Alabama,Team,"Team, rebound defensive",84-100,player_event,352,Team defensive rebound,2,68.0,rebound,defensive,team,False
+6651414,2nd Half,346,00:51,Arkansas St.,Alabama,Arkansas St.,Diggy Coleman,"Diggy Coleman, rebound defensive",84-101,player_event,357,Diggy Coleman defensive rebound,2,51.0,rebound,defensive,player,False
+6651414,2nd Half,348,00:39,Arkansas St.,Alabama,Alabama,TJ St. Louis,"TJ St. Louis, rebound defensive",84-101,player_event,360,TJ St. Louis defensive rebound,2,39.0,rebound,defensive,player,False

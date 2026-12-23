@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6652442,1st Half,246,01:27,Mount Olive,UNCW,UNCW,Spencer Elliott,"Spencer Elliott, block",24-33,player_event,274,Spencer Elliott blocks Chase Williams's two point layup,1,87.0,block
+6652442,2nd Half,24,18:25,Mount Olive,UNCW,UNCW,Patrick Wessler,"Patrick Wessler, block",27-43,player_event,23,Patrick Wessler blocks Matt Kirby's two point layup,2,1105.0,block
+6652442,2nd Half,265,03:50,Mount Olive,UNCW,UNCW,Treyvon Maddox,"Treyvon Maddox, block",55-89,player_event,275,Treyvon Maddox blocks Amare Cooper's two point layup,2,230.0,block
+6652442,2nd Half,287,01:45,Mount Olive,UNCW,UNCW,William Seward,"William Seward, block",61-94,player_event,298,William Seward blocks Dashaun Mckoy's three point jumpshot,2,105.0,block

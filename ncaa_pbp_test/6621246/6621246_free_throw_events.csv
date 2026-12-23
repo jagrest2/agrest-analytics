@@ -1,0 +1,51 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6621246,1st Half,7,19:41:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, freethrow 2of2   made",0-2,player_event,1,1181.0,free_throw,2,2,made,False,False,False
+6621246,1st Half,9,19:41:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, freethrow 1of2   made",0-1,player_event,1,1181.0,free_throw,1,2,made,False,False,False
+6621246,1st Half,70,13:32:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 1of2 fromturnover;  made",12-13,player_event,1,812.0,free_throw,1,2,made,False,False,True
+6621246,1st Half,75,13:32:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 2of2 fromturnover;  missed",12-13,player_event,1,812.0,free_throw,2,2,missed,False,False,True
+6621246,1st Half,81,12:54:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 2of2   made",14-13,player_event,1,774.0,free_throw,2,2,made,False,False,False
+6621246,1st Half,83,12:54:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 1of2   made",13-13,player_event,1,774.0,free_throw,1,2,made,False,False,False
+6621246,1st Half,151,07:53:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, freethrow 2of2 2ndchance;  missed",19-21,player_event,1,473.0,free_throw,2,2,missed,False,True,False
+6621246,1st Half,155,07:53:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, freethrow 1of2 2ndchance;  made",19-21,player_event,1,473.0,free_throw,1,2,made,False,True,False
+6621246,1st Half,170,06:45:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, freethrow 1of1 2ndchance;  made",19-27,player_event,1,405.0,free_throw,1,1,made,False,True,False
+6621246,1st Half,179,05:53:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 1of1   made",22-29,player_event,1,353.0,free_throw,1,1,made,False,False,False
+6621246,1st Half,185,05:44:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, freethrow 1of2   missed",22-29,player_event,1,344.0,free_throw,1,2,missed,False,False,False
+6621246,1st Half,188,05:44:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, freethrow 2of2   made",22-30,player_event,1,344.0,free_throw,2,2,made,False,False,False
+6621246,1st Half,204,04:09:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, freethrow 1of2   made",28-34,player_event,1,249.0,free_throw,1,2,made,False,False,False
+6621246,1st Half,205,04:09:00,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, freethrow 2of2   made",29-34,player_event,1,249.0,free_throw,2,2,made,False,False,False
+6621246,1st Half,221,02:32:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, freethrow 1of2 fromturnover;  missed",34-39,player_event,1,152.0,free_throw,1,2,missed,False,False,True
+6621246,1st Half,223,02:32:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, freethrow 2of2 fromturnover;  made",34-40,player_event,1,152.0,free_throw,2,2,made,False,False,True
+6621246,1st Half,244,01:03:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, freethrow 2of2 2ndchance;  missed",36-43,player_event,1,63.0,free_throw,2,2,missed,False,True,False
+6621246,1st Half,246,01:03:00,Oakland,Michigan,Michigan,J.P. Estrella,"J.P. Estrella, freethrow 1of2 2ndchance;  made",36-43,player_event,1,63.0,free_throw,1,2,made,False,True,False
+6621246,2nd Half,17,18:54:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 1of1 fromturnover;  missed",38-47,player_event,2,1134.0,free_throw,1,1,missed,False,False,True
+6621246,2nd Half,30,18:11:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 2of2 2ndchance;  missed",41-49,player_event,2,1091.0,free_throw,2,2,missed,False,True,False
+6621246,2nd Half,32,18:11:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 1of2 2ndchance;  made",41-49,player_event,2,1091.0,free_throw,1,2,made,False,True,False
+6621246,2nd Half,111,13:17:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, freethrow 2of2 fastbreak;fromturnover;  made",43-54,player_event,2,797.0,free_throw,2,2,made,True,False,True
+6621246,2nd Half,113,13:17:00,Oakland,Michigan,Michigan,Elliot Cadeau,"Elliot Cadeau, freethrow 1of2 fastbreak;fromturnover;  made",43-53,player_event,2,797.0,free_throw,1,2,made,True,False,True
+6621246,2nd Half,126,12:20:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, freethrow 1of2   made",44-56,player_event,2,740.0,free_throw,1,2,made,False,False,False
+6621246,2nd Half,130,12:20:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, freethrow 2of2   made",45-56,player_event,2,740.0,free_throw,2,2,made,False,False,False
+6621246,2nd Half,141,12:04:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, freethrow 1of2   made",46-59,player_event,2,724.0,free_throw,1,2,made,False,False,False
+6621246,2nd Half,142,12:04:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, freethrow 2of2   made",47-59,player_event,2,724.0,free_throw,2,2,made,False,False,False
+6621246,2nd Half,161,10:48:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 1of1 2ndchance;  missed",47-62,player_event,2,648.0,free_throw,1,1,missed,False,True,False
+6621246,2nd Half,171,10:02:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, freethrow 2of2 2ndchance;  made",48-62,player_event,2,602.0,free_throw,2,2,made,False,True,False
+6621246,2nd Half,177,10:02:00,Oakland,Michigan,Oakland,Belal El Shakery,"Belal El Shakery, freethrow 1of2 2ndchance;  missed",47-62,player_event,2,602.0,free_throw,1,2,missed,False,True,False
+6621246,2nd Half,195,09:21:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, freethrow 2of2   made",50-62,player_event,2,561.0,free_throw,2,2,made,False,False,False
+6621246,2nd Half,196,09:21:00,Oakland,Michigan,Oakland,Warren Marshall IV,"Warren Marshall IV, freethrow 1of2   made",49-62,player_event,2,561.0,free_throw,1,2,made,False,False,False
+6621246,2nd Half,201,09:00:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 1of1   made",53-62,player_event,2,540.0,free_throw,1,1,made,False,False,False
+6621246,2nd Half,217,08:18:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, freethrow 3of3 2ndchance;  made",55-65,player_event,2,498.0,free_throw,3,3,made,False,True,False
+6621246,2nd Half,220,08:18:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, freethrow 1of3 2ndchance;  made",55-63,player_event,2,498.0,free_throw,1,3,made,False,True,False
+6621246,2nd Half,221,08:18:00,Oakland,Michigan,Michigan,Trey McKenney,"Trey McKenney, freethrow 2of3 2ndchance;  made",55-64,player_event,2,498.0,free_throw,2,3,made,False,True,False
+6621246,2nd Half,227,07:51:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., freethrow 2of2 fastbreak;fromturnover;  made",55-67,player_event,2,471.0,free_throw,2,2,made,True,False,True
+6621246,2nd Half,228,07:51:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., freethrow 1of2 fastbreak;fromturnover;  made",55-66,player_event,2,471.0,free_throw,1,2,made,True,False,True
+6621246,2nd Half,253,05:54:00,Oakland,Michigan,Oakland,William Kassi,"William Kassi, freethrow 1of2   made",56-71,player_event,2,354.0,free_throw,1,2,made,False,False,False
+6621246,2nd Half,255,05:54:00,Oakland,Michigan,Oakland,William Kassi,"William Kassi, freethrow 2of2   missed",56-71,player_event,2,354.0,free_throw,2,2,missed,False,False,False
+6621246,2nd Half,261,05:35:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., freethrow 2of2   made",58-72,player_event,2,335.0,free_throw,2,2,made,False,False,False
+6621246,2nd Half,262,05:35:00,Oakland,Michigan,Michigan,Roddy Gayle Jr.,"Roddy Gayle Jr., freethrow 1of2   missed",58-71,player_event,2,335.0,free_throw,1,2,missed,False,False,False
+6621246,2nd Half,272,04:50:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 1of2   made",59-74,player_event,2,290.0,free_throw,1,2,made,False,False,False
+6621246,2nd Half,276,04:50:00,Oakland,Michigan,Oakland,Chris Fields Jr.,"Chris Fields Jr., freethrow 2of2   made",60-74,player_event,2,290.0,free_throw,2,2,made,False,False,False
+6621246,2nd Half,281,04:39:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, freethrow 1of2 2ndchance;  made",60-75,player_event,2,279.0,free_throw,1,2,made,False,True,False
+6621246,2nd Half,282,04:39:00,Oakland,Michigan,Michigan,Oscar Goodman,"Oscar Goodman, freethrow 2of2 2ndchance;  missed",60-75,player_event,2,279.0,free_throw,2,2,missed,False,True,False
+6621246,2nd Half,296,04:07:00,Oakland,Michigan,Oakland,Camden Thompson,"Camden Thompson, freethrow 1of2 2ndchance;  missed",60-75,player_event,2,247.0,free_throw,1,2,missed,False,True,False
+6621246,2nd Half,297,04:07:00,Oakland,Michigan,Oakland,Camden Thompson,"Camden Thompson, freethrow 2of2 2ndchance;  made",61-75,player_event,2,247.0,free_throw,2,2,made,False,True,False
+6621246,2nd Half,353,00:19:40,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, freethrow 1of2   made",67-81,player_event,2,19.4,free_throw,1,2,made,False,False,False
+6621246,2nd Half,354,00:19:40,Oakland,Michigan,Oakland,Nassim Mashhour,"Nassim Mashhour, freethrow 2of2   made",68-81,player_event,2,19.4,free_throw,2,2,made,False,False,False

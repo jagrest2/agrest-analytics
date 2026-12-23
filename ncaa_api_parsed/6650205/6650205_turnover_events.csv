@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650205,1st Half,18,17:52,New Mexico St.,Gonzaga,Gonzaga,Xaivian Lee,"Xaivian Lee, turnover lostball",6-3,player_event,18,Xaivian Lee turnover (lost ball),1,1072.0,turnover,player,lost_ball
+6650205,1st Half,23,16:59,New Mexico St.,Gonzaga,New Mexico St.,DJ Dudley,"DJ Dudley, turnover lostball",6-6,player_event,24,DJ Dudley turnover (lost ball),1,1019.0,turnover,player,lost_ball
+6650205,1st Half,29,16:19,New Mexico St.,Gonzaga,Gonzaga,Isiah Harwell,"Isiah Harwell, turnover lostball",6-9,player_event,31,Isiah Harwell turnover (lost ball),1,979.0,turnover,player,lost_ball
+6650205,1st Half,31,16:13,New Mexico St.,Gonzaga,New Mexico St.,DJ Dudley,"DJ Dudley, turnover badpass",6-9,player_event,33,DJ Dudley turnover (bad pass),1,973.0,turnover,player,bad_pass
+6650205,1st Half,50,14:44,New Mexico St.,Gonzaga,New Mexico St.,KK Robinson,"KK Robinson, turnover badpass",8-13,player_event,51,KK Robinson turnover (bad pass),1,884.0,turnover,player,bad_pass
+6650205,1st Half,112,10:14,New Mexico St.,Gonzaga,Gonzaga,Javon Bennett,"Javon Bennett, turnover lostball",18-22,player_event,112,Javon Bennett turnover (lost ball),1,614.0,turnover,player,lost_ball
+6650205,1st Half,134,08:00,New Mexico St.,Gonzaga,New Mexico St.,DJ Dudley,"DJ Dudley, turnover badpass",23-27,player_event,137,DJ Dudley turnover (bad pass),1,480.0,turnover,player,bad_pass
+6650205,1st Half,153,06:20,New Mexico St.,Gonzaga,New Mexico St.,Jermaine Washington,"Jermaine Washington, turnover badpass",27-32,player_event,156,Jermaine Washington turnover (bad pass),1,380.0,turnover,player,bad_pass
+6650205,1st Half,158,06:03,New Mexico St.,Gonzaga,New Mexico St.,KK Robinson,"KK Robinson, turnover traveling",27-32,player_event,162,KK Robinson turnover (traveling),1,363.0,turnover,player,travel
+6650205,1st Half,183,02:49,New Mexico St.,Gonzaga,Gonzaga,Davis Fogle,"Davis Fogle, turnover badpass",35-39,player_event,188,Davis Fogle turnover (bad pass),1,169.0,turnover,player,bad_pass
+6650205,1st Half,186,02:27,New Mexico St.,Gonzaga,New Mexico St.,Adrame Diongue,"Adrame Diongue, turnover traveling",35-39,player_event,191,Adrame Diongue turnover (traveling),1,147.0,turnover,player,travel
+6650205,2nd Half,13,18:51,New Mexico St.,Gonzaga,New Mexico St.,Leopold Levillain,"Leopold Levillain, turnover traveling",42-52,player_event,14,Leopold Levillain turnover (traveling),2,1131.0,turnover,player,travel
+6650205,2nd Half,63,14:38,New Mexico St.,Gonzaga,New Mexico St.,Jae'Coby Osborne,"Jae'Coby Osborne, turnover badpass",50-61,player_event,65,Jae'Coby Osborne turnover (bad pass),2,878.0,turnover,player,bad_pass
+6650205,2nd Half,89,12:31,New Mexico St.,Gonzaga,Gonzaga,Nathan De Sousa,"Nathan De Sousa, turnover badpass",55-68,player_event,87,Nathan De Sousa turnover (bad pass),2,751.0,turnover,player,bad_pass
+6650205,2nd Half,114,10:32,New Mexico St.,Gonzaga,New Mexico St.,Aggies,"Aggies, turnover shot clock violation",60-73,player_event,112,Aggies turnover (shot clock violation),2,632.0,turnover,player,other
+6650205,2nd Half,127,10:14,New Mexico St.,Gonzaga,New Mexico St.,Gabe Pickens,"Gabe Pickens, turnover lostball",60-75,player_event,126,Gabe Pickens turnover (lost ball),2,614.0,turnover,player,lost_ball
+6650205,2nd Half,139,08:53,New Mexico St.,Gonzaga,New Mexico St.,Aggies,"Aggies, turnover shot clock violation",62-79,player_event,138,Aggies turnover (shot clock violation),2,533.0,turnover,player,other
+6650205,2nd Half,148,08:10,New Mexico St.,Gonzaga,New Mexico St.,Adrame Diongue,"Adrame Diongue, turnover lostball",62-79,player_event,149,Adrame Diongue turnover (lost ball),2,490.0,turnover,player,lost_ball
+6650205,2nd Half,151,07:48,New Mexico St.,Gonzaga,New Mexico St.,KK Robinson,"KK Robinson, turnover badpass",62-81,player_event,152,KK Robinson turnover (bad pass),2,468.0,turnover,player,bad_pass
+6650205,2nd Half,154,07:28,New Mexico St.,Gonzaga,New Mexico St.,KK Robinson,"KK Robinson, turnover badpass",62-83,player_event,155,KK Robinson turnover (bad pass),2,448.0,turnover,player,bad_pass
+6650205,2nd Half,164,06:39,New Mexico St.,Gonzaga,New Mexico St.,Aggies,"Aggies, turnover shot clock violation",62-87,player_event,164,Aggies turnover (shot clock violation),2,399.0,turnover,player,other
+6650205,2nd Half,177,06:12,New Mexico St.,Gonzaga,New Mexico St.,KK Robinson,"KK Robinson, turnover badpass",62-88,player_event,177,KK Robinson turnover (bad pass),2,372.0,turnover,player,bad_pass
+6650205,2nd Half,190,05:38,New Mexico St.,Gonzaga,New Mexico St.,Adrame Diongue,"Adrame Diongue, turnover lostball",62-91,player_event,189,Adrame Diongue turnover (lost ball),2,338.0,turnover,player,lost_ball
+6650205,2nd Half,193,05:19,New Mexico St.,Gonzaga,New Mexico St.,Gabe Pickens,"Gabe Pickens, turnover badpass",62-93,player_event,192,Gabe Pickens turnover (bad pass),2,319.0,turnover,player,bad_pass
+6650205,2nd Half,256,00:58,New Mexico St.,Gonzaga,Gonzaga,Parker Jefferson,"Parker Jefferson, turnover lostball",68-107,player_event,256,Parker Jefferson turnover (lost ball),2,58.0,turnover,player,lost_ball

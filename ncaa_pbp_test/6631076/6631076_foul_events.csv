@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6631076,1st Half,61,13:54:00,Bowling Green,Georgia St.,Bowling Green,Trey Simmons,"Trey Simmons, foul personal",15-13,player_event,1,834.0,foul_committed,personal
+6631076,1st Half,62,13:54:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, foulon",15-13,player_event,1,834.0,foul_drawn,
+6631076,1st Half,75,13:05:00,Bowling Green,Georgia St.,Bowling Green,Camden Karel,"Camden Karel, foul personal looseball;",15-16,player_event,1,785.0,foul_committed,personal
+6631076,1st Half,76,13:05:00,Bowling Green,Georgia St.,Georgia St.,Jonas Sirtautas,"Jonas Sirtautas, foulon",15-16,player_event,1,785.0,foul_drawn,
+6631076,1st Half,86,12:02:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, foulon",15-19,player_event,1,722.0,foul_drawn,
+6631076,1st Half,91,12:02:00,Bowling Green,Georgia St.,Bowling Green,"Juan Cranford, Jr.","Juan Cranford, Jr., foul personal",15-19,player_event,1,722.0,foul_committed,personal
+6631076,1st Half,104,11:32:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, foul personal shooting;2freethrow;",15-19,player_event,1,692.0,foul_committed,shooting
+6631076,1st Half,105,11:32:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foulon",15-19,player_event,1,692.0,foul_drawn,
+6631076,1st Half,108,11:09:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, foulon",16-19,player_event,1,669.0,foul_drawn,
+6631076,1st Half,109,11:09:00,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, foul offensive",16-19,player_event,1,669.0,foul_committed,offensive
+6631076,1st Half,133,08:36:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, foulon",20-19,player_event,1,516.0,foul_drawn,
+6631076,1st Half,139,08:36:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, foul personal shooting;2freethrow;",20-19,player_event,1,516.0,foul_committed,shooting
+6631076,1st Half,156,07:13:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foul offensive",23-19,player_event,1,433.0,foul_committed,offensive
+6631076,1st Half,157,07:13:00,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, foulon",23-19,player_event,1,433.0,foul_drawn,
+6631076,1st Half,171,05:45:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, foulon",25-21,player_event,1,345.0,foul_drawn,
+6631076,1st Half,175,05:45:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foul personal looseball;",25-21,player_event,1,345.0,foul_committed,personal
+6631076,1st Half,178,05:29:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, foulon",25-21,player_event,1,329.0,foul_drawn,
+6631076,1st Half,184,05:29:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, foul personal shooting;2freethrow;",25-21,player_event,1,329.0,foul_committed,shooting
+6631076,1st Half,197,03:37:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, foulon",28-28,player_event,1,217.0,foul_drawn,
+6631076,1st Half,198,03:37:00,Bowling Green,Georgia St.,Bowling Green,Trey Simmons,"Trey Simmons, foul personal shooting;1freethrow;",28-28,player_event,1,217.0,foul_committed,shooting
+6631076,1st Half,211,02:49:00,Bowling Green,Georgia St.,Georgia St.,Mason Nicholson,"Mason Nicholson, foul personal",28-28,player_event,1,169.0,foul_committed,personal
+6631076,1st Half,219,02:49:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, foulon",28-28,player_event,1,169.0,foul_drawn,
+6631076,2nd Half,13,19:10:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, foul personal shooting;2freethrow;",34-34,player_event,2,1150.0,foul_committed,shooting
+6631076,2nd Half,14,19:10:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foulon",34-34,player_event,2,1150.0,foul_drawn,
+6631076,2nd Half,26,17:41:00,Bowling Green,Georgia St.,Georgia St.,Mason Nicholson,"Mason Nicholson, foulon",37-34,player_event,2,1061.0,foul_drawn,
+6631076,2nd Half,27,17:41:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, foul personal",37-34,player_event,2,1061.0,foul_committed,personal
+6631076,2nd Half,49,15:58:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, foul personal looseball;",42-34,player_event,2,958.0,foul_committed,personal
+6631076,2nd Half,50,15:58:00,Bowling Green,Georgia St.,Bowling Green,Preston Squire,"Preston Squire, foulon",42-34,player_event,2,958.0,foul_drawn,
+6631076,2nd Half,64,14:18:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, foul personal shooting;1freethrow;",50-38,player_event,2,858.0,foul_committed,shooting
+6631076,2nd Half,69,14:18:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foulon",50-38,player_event,2,858.0,foul_drawn,
+6631076,2nd Half,79,13:13:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foul offensive",53-41,player_event,2,793.0,foul_committed,offensive
+6631076,2nd Half,83,13:13:00,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, foulon",53-41,player_event,2,793.0,foul_drawn,
+6631076,2nd Half,93,12:01:00,Bowling Green,Georgia St.,Bowling Green,Trey Simmons,"Trey Simmons, foul personal",56-41,player_event,2,721.0,foul_committed,personal
+6631076,2nd Half,94,12:01:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, foulon",56-41,player_event,2,721.0,foul_drawn,
+6631076,2nd Half,114,10:52:00,Bowling Green,Georgia St.,Bowling Green,"Juan Cranford, Jr.","Juan Cranford, Jr., foul personal flagrant1;2freethrow;",56-44,player_event,2,652.0,foul_committed,flagrant
+6631076,2nd Half,115,10:52:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, foulon",56-44,player_event,2,652.0,foul_drawn,
+6631076,2nd Half,126,10:16:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, foul personal looseball;",59-44,player_event,2,616.0,foul_committed,personal
+6631076,2nd Half,127,10:16:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, foulon",59-44,player_event,2,616.0,foul_drawn,
+6631076,2nd Half,136,08:57:00,Bowling Green,Georgia St.,Georgia St.,Mason Nicholson,"Mason Nicholson, foul personal shooting;2freethrow;",63-46,player_event,2,537.0,foul_committed,shooting
+6631076,2nd Half,137,08:57:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, foulon",63-46,player_event,2,537.0,foul_drawn,
+6631076,2nd Half,143,08:28:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, foulon",65-46,player_event,2,508.0,foul_drawn,
+6631076,2nd Half,144,08:28:00,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, foul personal",65-46,player_event,2,508.0,foul_committed,personal
+6631076,2nd Half,145,08:23:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, foul personal looseball;",65-46,player_event,2,503.0,foul_committed,personal
+6631076,2nd Half,146,08:23:00,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, foulon",65-46,player_event,2,503.0,foul_drawn,
+6631076,2nd Half,172,05:32:00,Bowling Green,Georgia St.,Georgia St.,Christopher Jones,"Christopher Jones, foul personal oneandone;",65-55,player_event,2,332.0,foul_committed,personal
+6631076,2nd Half,173,05:32:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, foulon",65-55,player_event,2,332.0,foul_drawn,
+6631076,2nd Half,177,04:47:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, foulon",66-57,player_event,2,287.0,foul_drawn,
+6631076,2nd Half,178,04:47:00,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, foul offensive",66-57,player_event,2,287.0,foul_committed,offensive
+6631076,2nd Half,182,04:37:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, foulon",66-57,player_event,2,277.0,foul_drawn,
+6631076,2nd Half,185,04:37:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, foul personal shooting;3freethrow;",66-57,player_event,2,277.0,foul_committed,shooting
+6631076,2nd Half,187,04:29:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, foulon",66-59,player_event,2,269.0,foul_drawn,
+6631076,2nd Half,189,04:29:00,Bowling Green,Georgia St.,Georgia St.,David Thomas,"David Thomas, foul personal oneandone;",66-59,player_event,2,269.0,foul_committed,personal
+6631076,2nd Half,202,03:04:00,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, foul personal shooting;2freethrow;",70-64,player_event,2,184.0,foul_committed,shooting
+6631076,2nd Half,204,03:04:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, foulon",70-64,player_event,2,184.0,foul_drawn,
+6631076,2nd Half,205,02:51:00,Bowling Green,Georgia St.,Bowling Green,Makhi Leach,"Makhi Leach, foulon",70-65,player_event,2,171.0,foul_drawn,
+6631076,2nd Half,206,02:51:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, foul personal oneandone;",70-65,player_event,2,171.0,foul_committed,personal
+6631076,2nd Half,219,01:21:00,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, foul personal 2freethrow;",70-65,player_event,2,81.0,foul_committed,personal
+6631076,2nd Half,221,01:21:00,Bowling Green,Georgia St.,Bowling Green,Preston Squire,"Preston Squire, foulon",70-65,player_event,2,81.0,foul_drawn,
+6631076,2nd Half,226,01:02:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, foulon",71-65,player_event,2,62.0,foul_drawn,
+6631076,2nd Half,227,01:02:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foul personal 2freethrow;",71-65,player_event,2,62.0,foul_committed,personal
+6631076,2nd Half,228,01:02:00,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, foul personal 2freethrow;",71-66,player_event,2,62.0,foul_committed,personal
+6631076,2nd Half,233,01:02:00,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foulon",71-66,player_event,2,62.0,foul_drawn,
+6631076,2nd Half,237,00:31:10,Bowling Green,Georgia St.,Georgia St.,Jaden Jackson,"Jaden Jackson, foul personal 2freethrow;",71-68,player_event,2,31.1,foul_committed,personal
+6631076,2nd Half,239,00:31:10,Bowling Green,Georgia St.,Bowling Green,Tristan Beckford,"Tristan Beckford, foulon",71-68,player_event,2,31.1,foul_drawn,
+6631076,2nd Half,246,00:13:50,Bowling Green,Georgia St.,Bowling Green,Zach Howell,"Zach Howell, foulon",72-71,player_event,2,13.5,foul_drawn,
+6631076,2nd Half,247,00:13:50,Bowling Green,Georgia St.,Georgia St.,Jacolb Fredson-Cole,"Jacolb Fredson-Cole, foul personal 2freethrow;",72-71,player_event,2,13.5,foul_committed,personal
+6631076,2nd Half,252,00:09:00,Bowling Green,Georgia St.,Georgia St.,Jacob Meyer,"Jacob Meyer, foulon",74-71,player_event,2,9.0,foul_drawn,
+6631076,2nd Half,253,00:09:00,Bowling Green,Georgia St.,Bowling Green,Trey Simmons,"Trey Simmons, foul personal 2freethrow;",74-71,player_event,2,9.0,foul_committed,personal
+6631076,2nd Half,263,00:08:90,Bowling Green,Georgia St.,Georgia St.,Orion Wilson,"Orion Wilson, foul personal 2freethrow;",74-73,player_event,2,8.9,foul_committed,personal
+6631076,2nd Half,264,00:08:90,Bowling Green,Georgia St.,Bowling Green,Josiah Shackelford,"Josiah Shackelford, foulon",74-73,player_event,2,8.9,foul_drawn,

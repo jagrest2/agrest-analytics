@@ -1,0 +1,85 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650667,1st Half,16,17:57,Southern U.,TCU,TCU,Micah Robinson,"Micah Robinson, foul shooting",6-0,player_event,17,Micah Robinson shooting foul (Duran Parish draws the foul),1,1077.0,foul_committed,shooting
+6650667,1st Half,17,17:57,Southern U.,TCU,Southern U.,Duran Parish,"Duran Parish, foulon",6-0,player_event,17,Micah Robinson shooting foul (Duran Parish draws the foul),1,1077.0,foul_drawn,
+6650667,1st Half,20,17:30,Southern U.,TCU,Southern U.,Joseph Hunter,"Joseph Hunter, foul shooting",7-0,player_event,21,Joseph Hunter shooting foul (DJ Thomas draws the foul),1,1050.0,foul_committed,shooting
+6650667,1st Half,21,17:30,Southern U.,TCU,TCU,DJ Thomas,"DJ Thomas, foulon",7-0,player_event,21,Joseph Hunter shooting foul (DJ Thomas draws the foul),1,1050.0,foul_drawn,
+6650667,1st Half,23,16:52,Southern U.,TCU,Southern U.,Lionel Larvadain,"Lionel Larvadain, foul personal",7-2,player_event,23,Lionel Larvadain personal foul (Brock Harding draws the foul),1,1012.0,foul_committed,personal
+6650667,1st Half,24,16:52,Southern U.,TCU,TCU,Brock Harding,"Brock Harding, foulon",7-2,player_event,23,Lionel Larvadain personal foul (Brock Harding draws the foul),1,1012.0,foul_drawn,
+6650667,1st Half,25,16:46,Southern U.,TCU,Southern U.,Lionel Bell,"Lionel Bell, foul shooting",7-2,player_event,24,Lionel Bell shooting foul (Xavier Edmonds draws the foul),1,1006.0,foul_committed,shooting
+6650667,1st Half,26,16:46,Southern U.,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foulon",7-2,player_event,24,Lionel Bell shooting foul (Xavier Edmonds draws the foul),1,1006.0,foul_drawn,
+6650667,1st Half,29,16:21,Southern U.,TCU,TCU,DJ Thomas,"DJ Thomas, foul shooting",7-4,player_event,28,DJ Thomas shooting foul (Lionel Bell draws the foul),1,981.0,foul_committed,shooting
+6650667,1st Half,30,16:21,Southern U.,TCU,Southern U.,Lionel Bell,"Lionel Bell, foulon",7-4,player_event,28,DJ Thomas shooting foul (Lionel Bell draws the foul),1,981.0,foul_drawn,
+6650667,1st Half,57,13:40,Southern U.,TCU,Southern U.,Julian Greer,"Julian Greer, foul personal",12-13,player_event,57,Julian Greer personal foul (Xavier Edmonds draws the foul),1,820.0,foul_committed,personal
+6650667,1st Half,58,13:40,Southern U.,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foulon",12-13,player_event,57,Julian Greer personal foul (Xavier Edmonds draws the foul),1,820.0,foul_drawn,
+6650667,1st Half,92,11:36,Southern U.,TCU,Southern U.,RChaun King,"RChaun King, foul personal",14-19,player_event,94,RChaun King personal foul (Xavier Edmonds draws the foul),1,696.0,foul_committed,personal
+6650667,1st Half,93,11:36,Southern U.,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foulon",14-19,player_event,94,RChaun King personal foul (Xavier Edmonds draws the foul),1,696.0,foul_drawn,
+6650667,1st Half,94,11:21,Southern U.,TCU,Southern U.,Cam Amboree,"Cam Amboree, foul personal",14-19,player_event,95,Cam Amboree personal foul (Micah Robinson draws the foul),1,681.0,foul_committed,personal
+6650667,1st Half,95,11:21,Southern U.,TCU,TCU,Micah Robinson,"Micah Robinson, foulon",14-19,player_event,95,Cam Amboree personal foul (Micah Robinson draws the foul),1,681.0,foul_drawn,
+6650667,1st Half,100,10:59,Southern U.,TCU,TCU,Gavin Sykes,"Gavin Sykes, foul shooting",16-21,player_event,101,Gavin Sykes shooting foul (Cam Amboree draws the foul),1,659.0,foul_committed,shooting
+6650667,1st Half,101,10:59,Southern U.,TCU,Southern U.,Cam Amboree,"Cam Amboree, foulon",16-21,player_event,101,Gavin Sykes shooting foul (Cam Amboree draws the foul),1,659.0,foul_drawn,
+6650667,1st Half,108,10:13,Southern U.,TCU,Southern U.,Daniel Dormu,"Daniel Dormu, foul personal",17-21,player_event,108,Daniel Dormu personal foul (DJ Thomas draws the foul),1,613.0,foul_committed,personal
+6650667,1st Half,109,10:13,Southern U.,TCU,TCU,DJ Thomas,"DJ Thomas, foulon",17-21,player_event,108,Daniel Dormu personal foul (DJ Thomas draws the foul),1,613.0,foul_drawn,
+6650667,1st Half,123,09:31,Southern U.,TCU,Southern U.,Noah Boyde,"Noah Boyde, foul personal",17-23,player_event,122,Noah Boyde personal foul (Trent Lincoln draws the foul),1,571.0,foul_committed,personal
+6650667,1st Half,124,09:31,Southern U.,TCU,TCU,Trent Lincoln,"Trent Lincoln, foulon",17-23,player_event,122,Noah Boyde personal foul (Trent Lincoln draws the foul),1,571.0,foul_drawn,
+6650667,1st Half,126,09:03,Southern U.,TCU,Southern U.,Justin Page,"Justin Page, foul personal",19-25,player_event,124,Justin Page personal foul (Tanner Toolson draws the foul),1,543.0,foul_committed,personal
+6650667,1st Half,127,09:03,Southern U.,TCU,TCU,Tanner Toolson,"Tanner Toolson, foulon",19-25,player_event,124,Justin Page personal foul (Tanner Toolson draws the foul),1,543.0,foul_drawn,
+6650667,1st Half,172,05:50,Southern U.,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foul shooting",19-34,player_event,175,Xavier Edmonds shooting foul (Aaron Hall draws the foul),1,350.0,foul_committed,shooting
+6650667,1st Half,173,05:50,Southern U.,TCU,Southern U.,Aaron Hall,"Aaron Hall, foulon",19-34,player_event,175,Xavier Edmonds shooting foul (Aaron Hall draws the foul),1,350.0,foul_drawn,
+6650667,1st Half,178,05:38,Southern U.,TCU,TCU,Micah Robinson,"Micah Robinson, foul personal",21-34,player_event,181,Micah Robinson personal foul (RChaun King draws the foul),1,338.0,foul_committed,personal
+6650667,1st Half,179,05:38,Southern U.,TCU,Southern U.,RChaun King,"RChaun King, foulon",21-34,player_event,181,Micah Robinson personal foul (RChaun King draws the foul),1,338.0,foul_drawn,
+6650667,1st Half,180,05:33,Southern U.,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foul personal",21-34,player_event,182,Xavier Edmonds personal foul (Cam Amboree draws the foul),1,333.0,foul_committed,personal
+6650667,1st Half,181,05:33,Southern U.,TCU,Southern U.,Cam Amboree,"Cam Amboree, foulon",21-34,player_event,182,Xavier Edmonds personal foul (Cam Amboree draws the foul),1,333.0,foul_drawn,
+6650667,1st Half,201,03:49,Southern U.,TCU,TCU,Gavin Sykes,"Gavin Sykes, foul shooting",23-36,player_event,207,Gavin Sykes shooting foul (Daniel Dormu draws the foul),1,229.0,foul_committed,shooting
+6650667,1st Half,202,03:49,Southern U.,TCU,Southern U.,Daniel Dormu,"Daniel Dormu, foulon",23-36,player_event,207,Gavin Sykes shooting foul (Daniel Dormu draws the foul),1,229.0,foul_drawn,
+6650667,1st Half,208,03:41,Southern U.,TCU,Southern U.,Cam Amboree,"Cam Amboree, foul personal",25-36,player_event,213,Cam Amboree personal foul (Micah Robinson draws the foul),1,221.0,foul_committed,personal
+6650667,1st Half,209,03:41,Southern U.,TCU,TCU,Micah Robinson,"Micah Robinson, foulon",25-36,player_event,213,Cam Amboree personal foul (Micah Robinson draws the foul),1,221.0,foul_drawn,
+6650667,1st Half,244,01:04,Southern U.,TCU,Southern U.,Malik Ferguson,"Malik Ferguson, foul shooting",28-44,player_event,253,Malik Ferguson shooting foul (Micah Robinson draws the foul),1,64.0,foul_committed,shooting
+6650667,1st Half,245,01:04,Southern U.,TCU,TCU,Micah Robinson,"Micah Robinson, foulon",28-44,player_event,253,Malik Ferguson shooting foul (Micah Robinson draws the foul),1,64.0,foul_drawn,
+6650667,1st Half,252,01:01,Southern U.,TCU,TCU,Milos Sojic,"Milos Sojic, foul personal",28-45,player_event,260,Milos Sojic personal foul (Daniel Dormu draws the foul),1,61.0,foul_committed,personal
+6650667,1st Half,253,01:01,Southern U.,TCU,Southern U.,Daniel Dormu,"Daniel Dormu, foulon",28-45,player_event,260,Milos Sojic personal foul (Daniel Dormu draws the foul),1,61.0,foul_drawn,
+6650667,1st Half,262,00:22,Southern U.,TCU,Southern U.,Duran Parish,"Duran Parish, foul shooting",28-45,player_event,271,Duran Parish shooting foul (Trent Lincoln draws the foul),1,22.0,foul_committed,shooting
+6650667,1st Half,263,00:22,Southern U.,TCU,TCU,Trent Lincoln,"Trent Lincoln, foulon",28-45,player_event,271,Duran Parish shooting foul (Trent Lincoln draws the foul),1,22.0,foul_drawn,
+6650667,2nd Half,24,17:48,Southern U.,TCU,Southern U.,Sean Van Dorn Jr.,"Sean Van Dorn Jr., foul shooting",30-53,player_event,25,Sean Van Dorn Jr. shooting foul (DJ Thomas draws the foul),2,1068.0,foul_committed,shooting
+6650667,2nd Half,25,17:48,Southern U.,TCU,TCU,DJ Thomas,"DJ Thomas, foulon",30-53,player_event,25,Sean Van Dorn Jr. shooting foul (DJ Thomas draws the foul),2,1068.0,foul_drawn,
+6650667,2nd Half,47,16:39,Southern U.,TCU,TCU,Tanner Toolson,"Tanner Toolson, foul personal",30-59,player_event,47,Tanner Toolson personal foul (Malik Ferguson draws the foul),2,999.0,foul_committed,personal
+6650667,2nd Half,48,16:39,Southern U.,TCU,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",30-59,player_event,47,Tanner Toolson personal foul (Malik Ferguson draws the foul),2,999.0,foul_drawn,
+6650667,2nd Half,53,16:26,Southern U.,TCU,Southern U.,Daniel Dormu,"Daniel Dormu, foul shooting",30-61,player_event,52,Daniel Dormu shooting foul (DJ Thomas draws the foul),2,986.0,foul_committed,shooting
+6650667,2nd Half,54,16:26,Southern U.,TCU,TCU,DJ Thomas,"DJ Thomas, foulon",30-61,player_event,52,Daniel Dormu shooting foul (DJ Thomas draws the foul),2,986.0,foul_drawn,
+6650667,2nd Half,57,16:02,Southern U.,TCU,TCU,Tanner Toolson,"Tanner Toolson, foul personal",30-62,player_event,55,Tanner Toolson personal foul (Malik Ferguson draws the foul),2,962.0,foul_committed,personal
+6650667,2nd Half,58,16:02,Southern U.,TCU,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",30-62,player_event,55,Tanner Toolson personal foul (Malik Ferguson draws the foul),2,962.0,foul_drawn,
+6650667,2nd Half,61,15:53,Southern U.,TCU,TCU,Gavin Sykes,"Gavin Sykes, foul shooting",30-62,player_event,58,Gavin Sykes shooting foul (Malik Ferguson draws the foul),2,953.0,foul_committed,shooting
+6650667,2nd Half,62,15:53,Southern U.,TCU,Southern U.,Malik Ferguson,"Malik Ferguson, foulon",30-62,player_event,58,Gavin Sykes shooting foul (Malik Ferguson draws the foul),2,953.0,foul_drawn,
+6650667,2nd Half,73,14:05,Southern U.,TCU,TCU,Micah Robinson,"Micah Robinson, foul personal",34-67,player_event,71,Micah Robinson personal foul (Justin Page draws the foul),2,845.0,foul_committed,personal
+6650667,2nd Half,74,14:05,Southern U.,TCU,Southern U.,Justin Page,"Justin Page, foulon",34-67,player_event,71,Micah Robinson personal foul (Justin Page draws the foul),2,845.0,foul_drawn,
+6650667,2nd Half,91,13:19,Southern U.,TCU,TCU,Micah Robinson,"Micah Robinson, foul personal",34-67,player_event,92,Micah Robinson personal foul (Julian Greer draws the foul),2,799.0,foul_committed,personal
+6650667,2nd Half,92,13:19,Southern U.,TCU,Southern U.,Julian Greer,"Julian Greer, foulon",34-67,player_event,92,Micah Robinson personal foul (Julian Greer draws the foul),2,799.0,foul_drawn,
+6650667,2nd Half,119,11:27,Southern U.,TCU,TCU,Micah Robinson,"Micah Robinson, foul shooting",36-75,player_event,122,Micah Robinson shooting foul (Sean Van Dorn Jr. draws the foul),2,687.0,foul_committed,shooting
+6650667,2nd Half,120,11:27,Southern U.,TCU,Southern U.,Sean Van Dorn Jr.,"Sean Van Dorn Jr., foulon",36-75,player_event,122,Micah Robinson shooting foul (Sean Van Dorn Jr. draws the foul),2,687.0,foul_drawn,
+6650667,2nd Half,137,09:49,Southern U.,TCU,Southern U.,Cam Amboree,"Cam Amboree, foul personal",39-78,player_event,141,Cam Amboree personal foul (Ricards Aizpurs draws the foul),2,589.0,foul_committed,personal
+6650667,2nd Half,138,09:49,Southern U.,TCU,TCU,Ricards Aizpurs,"Ricards Aizpurs, foulon",39-78,player_event,141,Cam Amboree personal foul (Ricards Aizpurs draws the foul),2,589.0,foul_drawn,
+6650667,2nd Half,145,09:06,Southern U.,TCU,Southern U.,Aaron Hall,"Aaron Hall, foul shooting",41-78,player_event,149,Aaron Hall shooting foul (Gavin Sykes draws the foul),2,546.0,foul_committed,shooting
+6650667,2nd Half,146,09:06,Southern U.,TCU,TCU,Gavin Sykes,"Gavin Sykes, foulon",41-78,player_event,149,Aaron Hall shooting foul (Gavin Sykes draws the foul),2,546.0,foul_drawn,
+6650667,2nd Half,153,08:38,Southern U.,TCU,TCU,DJ Thomas,"DJ Thomas, foul personal",41-81,player_event,157,DJ Thomas personal foul (Duran Parish draws the foul),2,518.0,foul_committed,personal
+6650667,2nd Half,154,08:38,Southern U.,TCU,Southern U.,Duran Parish,"Duran Parish, foulon",41-81,player_event,157,DJ Thomas personal foul (Duran Parish draws the foul),2,518.0,foul_drawn,
+6650667,2nd Half,159,08:38,Southern U.,TCU,Southern U.,Ibrahim Olajuwon,"Ibrahim Olajuwon, foul personal",41-81,player_event,162,Ibrahim Olajuwon personal foul (Milos Sojic draws the foul),2,518.0,foul_committed,personal
+6650667,2nd Half,160,08:38,Southern U.,TCU,TCU,Milos Sojic,"Milos Sojic, foulon",41-81,player_event,162,Ibrahim Olajuwon personal foul (Milos Sojic draws the foul),2,518.0,foul_drawn,
+6650667,2nd Half,173,06:52,Southern U.,TCU,TCU,Gavin Sykes,"Gavin Sykes, foul personal",41-86,player_event,177,Gavin Sykes personal foul (Karez Demory draws the foul),2,412.0,foul_committed,personal
+6650667,2nd Half,174,06:52,Southern U.,TCU,Southern U.,Karez Demory,"Karez Demory, foulon",41-86,player_event,177,Gavin Sykes personal foul (Karez Demory draws the foul),2,412.0,foul_drawn,
+6650667,2nd Half,182,06:31,Southern U.,TCU,Southern U.,Ibrahim Olajuwon,"Ibrahim Olajuwon, foul shooting",41-88,player_event,186,Ibrahim Olajuwon shooting foul (Milos Sojic draws the foul),2,391.0,foul_committed,shooting
+6650667,2nd Half,183,06:31,Southern U.,TCU,TCU,Milos Sojic,"Milos Sojic, foulon",41-88,player_event,186,Ibrahim Olajuwon shooting foul (Milos Sojic draws the foul),2,391.0,foul_drawn,
+6650667,2nd Half,196,06:30,Southern U.,TCU,TCU,Xavier Edmonds,"Xavier Edmonds, foul personal",41-88,player_event,199,Xavier Edmonds personal foul (Lionel Bell draws the foul),2,390.0,foul_committed,personal
+6650667,2nd Half,197,06:30,Southern U.,TCU,Southern U.,Lionel Bell,"Lionel Bell, foulon",41-88,player_event,199,Xavier Edmonds personal foul (Lionel Bell draws the foul),2,390.0,foul_drawn,
+6650667,2nd Half,212,05:27,Southern U.,TCU,Southern U.,Lionel Bell,"Lionel Bell, foul shooting",45-90,player_event,216,Lionel Bell shooting foul (Milos Sojic draws the foul),2,327.0,foul_committed,shooting
+6650667,2nd Half,213,05:27,Southern U.,TCU,TCU,Milos Sojic,"Milos Sojic, foulon",45-90,player_event,216,Lionel Bell shooting foul (Milos Sojic draws the foul),2,327.0,foul_drawn,
+6650667,2nd Half,229,03:24,Southern U.,TCU,Southern U.,Aaron Hall,"Aaron Hall, foul shooting",49-93,player_event,234,Aaron Hall shooting foul (Ricards Aizpurs draws the foul),2,204.0,foul_committed,shooting
+6650667,2nd Half,230,03:24,Southern U.,TCU,TCU,Ricards Aizpurs,"Ricards Aizpurs, foulon",49-93,player_event,234,Aaron Hall shooting foul (Ricards Aizpurs draws the foul),2,204.0,foul_drawn,
+6650667,2nd Half,251,02:29,Southern U.,TCU,Southern U.,Daniel Dormu,"Daniel Dormu, foul shooting",52-97,player_event,256,Daniel Dormu shooting foul (Ricards Aizpurs draws the foul),2,149.0,foul_committed,shooting
+6650667,2nd Half,252,02:29,Southern U.,TCU,TCU,Ricards Aizpurs,"Ricards Aizpurs, foulon",52-97,player_event,256,Daniel Dormu shooting foul (Ricards Aizpurs draws the foul),2,149.0,foul_drawn,
+6650667,2nd Half,257,01:56,Southern U.,TCU,Southern U.,Aaron Hall,"Aaron Hall, foul personal",52-98,player_event,263,Aaron Hall personal foul (Ryan Hunt draws the foul),2,116.0,foul_committed,personal
+6650667,2nd Half,258,01:56,Southern U.,TCU,TCU,Ryan Hunt,"Ryan Hunt, foulon",52-98,player_event,263,Aaron Hall personal foul (Ryan Hunt draws the foul),2,116.0,foul_drawn,
+6650667,2nd Half,265,01:23,Southern U.,TCU,Southern U.,Sean Van Dorn Jr.,"Sean Van Dorn Jr., foul shooting",52-99,player_event,271,Sean Van Dorn Jr. shooting foul (Gavin Sykes draws the foul),2,83.0,foul_committed,shooting
+6650667,2nd Half,266,01:23,Southern U.,TCU,TCU,Gavin Sykes,"Gavin Sykes, foulon",52-99,player_event,271,Sean Van Dorn Jr. shooting foul (Gavin Sykes draws the foul),2,83.0,foul_drawn,
+6650667,2nd Half,273,01:16,Southern U.,TCU,Southern U.,Karez Demory,"Karez Demory, foul personal",52-101,player_event,278,Karez Demory personal foul (Tanner Toolson draws the foul),2,76.0,foul_committed,personal
+6650667,2nd Half,274,01:16,Southern U.,TCU,TCU,Tanner Toolson,"Tanner Toolson, foulon",52-101,player_event,278,Karez Demory personal foul (Tanner Toolson draws the foul),2,76.0,foul_drawn,
+6650667,2nd Half,286,00:38,Southern U.,TCU,TCU,Trent Lincoln,"Trent Lincoln, foul personal",52-106,player_event,290,Trent Lincoln personal foul (Justin Page draws the foul),2,38.0,foul_committed,personal
+6650667,2nd Half,287,00:38,Southern U.,TCU,Southern U.,Justin Page,"Justin Page, foulon",52-106,player_event,290,Trent Lincoln personal foul (Justin Page draws the foul),2,38.0,foul_drawn,

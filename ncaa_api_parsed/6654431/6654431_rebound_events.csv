@@ -1,0 +1,67 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654431,1st Half,3,19:25,Eastern Wash.,Oregon,Eastern Wash.,Emmett Marquardt,"Emmett Marquardt, rebound defensive",0-0,player_event,4,Emmett Marquardt defensive rebound,1,1165.0,rebound,defensive,player,False
+6654431,1st Half,5,19:18,Eastern Wash.,Oregon,Oregon,Malique Ewin,"Malique Ewin, rebound defensive",0-0,player_event,7,Malique Ewin defensive rebound,1,1158.0,rebound,defensive,player,False
+6654431,1st Half,15,19:00,Eastern Wash.,Oregon,Oregon,Malique Ewin,"Malique Ewin, rebound defensive",2-3,player_event,16,Malique Ewin defensive rebound,1,1140.0,rebound,defensive,player,False
+6654431,1st Half,17,18:48,Eastern Wash.,Oregon,Eastern Wash.,Jamil Miller,"Jamil Miller, rebound defensive",2-3,player_event,19,Jamil Miller defensive rebound,1,1128.0,rebound,defensive,player,False
+6654431,1st Half,19,18:30,Eastern Wash.,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, rebound defensive",2-3,player_event,22,Taylor Bol Bowen defensive rebound,1,1110.0,rebound,defensive,player,False
+6654431,1st Half,21,18:17,Eastern Wash.,Oregon,Oregon,Malique Ewin,"Malique Ewin, rebound defensive",2-3,player_event,25,Malique Ewin defensive rebound,1,1097.0,rebound,defensive,player,False
+6654431,1st Half,27,17:28,Eastern Wash.,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, rebound defensive",4-7,player_event,32,Taylor Bol Bowen defensive rebound,1,1048.0,rebound,defensive,player,False
+6654431,1st Half,32,16:27,Eastern Wash.,Oregon,Oregon,Team,"Team, rebound defensive",6-7,player_event,38,Team defensive rebound,1,987.0,rebound,defensive,team,False
+6654431,1st Half,47,15:48,Eastern Wash.,Oregon,Eastern Wash.,Jamil Miller,"Jamil Miller, rebound defensive",8-10,player_event,52,Jamil Miller defensive rebound,1,948.0,rebound,defensive,player,False
+6654431,1st Half,53,15:35,Eastern Wash.,Oregon,Eastern Wash.,Isak Homelius,"Isak Homelius, rebound defensive",8-10,player_event,58,Isak Homelius defensive rebound,1,935.0,rebound,defensive,player,False
+6654431,1st Half,55,15:23,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, rebound defensive",8-10,player_event,61,Sean Stewart defensive rebound,1,923.0,rebound,defensive,player,False
+6654431,1st Half,93,12:23,Eastern Wash.,Oregon,Eastern Wash.,Malachi Richmond,"Malachi Richmond, rebound defensive",17-19,player_event,96,Malachi Richmond defensive rebound,1,743.0,rebound,defensive,player,False
+6654431,1st Half,113,11:08,Eastern Wash.,Oregon,Oregon,Team,"Team, rebound defensive",21-21,player_event,114,Team defensive rebound,1,668.0,rebound,defensive,team,False
+6654431,1st Half,119,10:41,Eastern Wash.,Oregon,Eastern Wash.,Alton Hamilton IV,"Alton Hamilton IV, rebound defensive",22-22,player_event,119,Alton Hamilton IV defensive rebound,1,641.0,rebound,defensive,player,False
+6654431,1st Half,121,10:39,Eastern Wash.,Oregon,Eastern Wash.,Team,"Team, rebound defensive",22-22,player_event,122,Team defensive rebound,1,639.0,rebound,defensive,team,False
+6654431,1st Half,131,10:26,Eastern Wash.,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, rebound defensive",22-22,player_event,133,Taylor Bol Bowen defensive rebound,1,626.0,rebound,defensive,player,False
+6654431,1st Half,133,10:15,Eastern Wash.,Oregon,Oregon,Team,"Team, rebound defensive",22-22,player_event,136,Team defensive rebound,1,615.0,rebound,defensive,team,False
+6654431,1st Half,135,10:11,Eastern Wash.,Oregon,Eastern Wash.,Alan Gballou,"Alan Gballou, rebound defensive",22-22,player_event,139,Alan Gballou defensive rebound,1,611.0,rebound,defensive,player,False
+6654431,1st Half,141,09:11,Eastern Wash.,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, rebound defensive",24-24,player_event,146,Taylor Bol Bowen defensive rebound,1,551.0,rebound,defensive,player,False
+6654431,1st Half,145,08:59,Eastern Wash.,Oregon,Oregon,Malique Ewin,"Malique Ewin, rebound defensive",24-24,player_event,151,Malique Ewin defensive rebound,1,539.0,rebound,defensive,player,False
+6654431,1st Half,155,08:26,Eastern Wash.,Oregon,Eastern Wash.,Zach Trezvant,"Zach Trezvant, rebound defensive",24-27,player_event,161,Zach Trezvant defensive rebound,1,506.0,rebound,defensive,player,False
+6654431,1st Half,157,08:20,Eastern Wash.,Oregon,Oregon,Malique Ewin,"Malique Ewin, rebound defensive",24-27,player_event,164,Malique Ewin defensive rebound,1,500.0,rebound,defensive,player,False
+6654431,1st Half,171,07:29,Eastern Wash.,Oregon,Eastern Wash.,Team,"Team, rebound defensive",27-29,player_event,177,Team defensive rebound,1,449.0,rebound,defensive,team,False
+6654431,1st Half,173,07:10,Eastern Wash.,Oregon,Oregon,Taylor Bol Bowen,"Taylor Bol Bowen, rebound defensive",28-29,player_event,180,Taylor Bol Bowen defensive rebound,1,430.0,rebound,defensive,player,False
+6654431,1st Half,177,07:10,Eastern Wash.,Oregon,Oregon,Team,"Team, rebound defensive",28-29,player_event,183,Team defensive rebound,1,430.0,rebound,defensive,team,False
+6654431,1st Half,179,06:45,Eastern Wash.,Oregon,Oregon,Malique Ewin,"Malique Ewin, rebound defensive",28-30,player_event,186,Malique Ewin defensive rebound,1,405.0,rebound,defensive,player,False
+6654431,1st Half,193,05:38,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, rebound defensive",31-34,player_event,199,Sean Stewart defensive rebound,1,338.0,rebound,defensive,player,False
+6654431,1st Half,218,03:51,Eastern Wash.,Oregon,Eastern Wash.,Malachi Richmond,"Malachi Richmond, rebound defensive",35-40,player_event,224,Malachi Richmond defensive rebound,1,231.0,rebound,defensive,player,False
+6654431,1st Half,225,03:34,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, rebound defensive",35-40,player_event,230,Sean Stewart defensive rebound,1,214.0,rebound,defensive,player,False
+6654431,1st Half,229,02:39,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, rebound defensive",35-42,player_event,234,Sean Stewart defensive rebound,1,159.0,rebound,defensive,player,False
+6654431,1st Half,234,02:03,Eastern Wash.,Oregon,Oregon,Seven Spurlock,"Seven Spurlock, rebound defensive",35-45,player_event,240,Seven Spurlock defensive rebound,1,123.0,rebound,defensive,player,False
+6654431,1st Half,236,02:02,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, rebound defensive",35-45,player_event,243,Sean Stewart defensive rebound,1,122.0,rebound,defensive,player,False
+6654431,1st Half,247,00:54,Eastern Wash.,Oregon,Eastern Wash.,Alton Hamilton IV,"Alton Hamilton IV, rebound defensive",37-50,player_event,254,Alton Hamilton IV defensive rebound,1,54.0,rebound,defensive,player,False
+6654431,2nd Half,14,19:21,Eastern Wash.,Oregon,Oregon,Malique Ewin,"Malique Ewin, rebound defensive",39-55,player_event,15,Malique Ewin defensive rebound,2,1161.0,rebound,defensive,player,False
+6654431,2nd Half,20,18:59,Eastern Wash.,Oregon,Eastern Wash.,Cole Scherer,"Cole Scherer, rebound defensive",39-55,player_event,22,Cole Scherer defensive rebound,2,1139.0,rebound,defensive,player,False
+6654431,2nd Half,26,17:53,Eastern Wash.,Oregon,Eastern Wash.,Emmett Marquardt,"Emmett Marquardt, rebound defensive",41-57,player_event,29,Emmett Marquardt defensive rebound,2,1073.0,rebound,defensive,player,False
+6654431,2nd Half,28,17:48,Eastern Wash.,Oregon,Eastern Wash.,Team,"Team, rebound defensive",41-57,player_event,32,Team defensive rebound,2,1068.0,rebound,defensive,team,False
+6654431,2nd Half,47,16:53,Eastern Wash.,Oregon,Oregon,Fred Payne,"Fred Payne, rebound defensive",41-59,player_event,50,Fred Payne defensive rebound,2,1013.0,rebound,defensive,player,False
+6654431,2nd Half,57,16:07,Eastern Wash.,Oregon,Eastern Wash.,Alan Gballou,"Alan Gballou, rebound defensive",43-62,player_event,61,Alan Gballou defensive rebound,2,967.0,rebound,defensive,player,False
+6654431,2nd Half,61,16:01,Eastern Wash.,Oregon,Eastern Wash.,Team,"Team, rebound defensive",43-62,player_event,64,Team defensive rebound,2,961.0,rebound,defensive,team,False
+6654431,2nd Half,65,15:39,Eastern Wash.,Oregon,Eastern Wash.,Jalen Griffith,"Jalen Griffith, rebound defensive",44-62,player_event,69,Jalen Griffith defensive rebound,2,939.0,rebound,defensive,player,False
+6654431,2nd Half,69,15:13,Eastern Wash.,Oregon,Eastern Wash.,Jalen Griffith,"Jalen Griffith, rebound defensive",46-62,player_event,74,Jalen Griffith defensive rebound,2,913.0,rebound,defensive,player,False
+6654431,2nd Half,93,13:28,Eastern Wash.,Oregon,Eastern Wash.,Team,"Team, rebound defensive",51-67,player_event,95,Team defensive rebound,2,808.0,rebound,defensive,team,False
+6654431,2nd Half,108,12:02,Eastern Wash.,Oregon,Oregon,Seven Spurlock,"Seven Spurlock, rebound defensive",54-72,player_event,110,Seven Spurlock defensive rebound,2,722.0,rebound,defensive,player,False
+6654431,2nd Half,110,11:54,Eastern Wash.,Oregon,Oregon,Seven Spurlock,"Seven Spurlock, rebound defensive",54-72,player_event,113,Seven Spurlock defensive rebound,2,714.0,rebound,defensive,player,False
+6654431,2nd Half,112,11:45,Eastern Wash.,Oregon,Eastern Wash.,Alton Hamilton IV,"Alton Hamilton IV, rebound defensive",54-72,player_event,116,Alton Hamilton IV defensive rebound,2,705.0,rebound,defensive,player,False
+6654431,2nd Half,122,11:03,Eastern Wash.,Oregon,Eastern Wash.,Team,"Team, rebound defensive",56-72,player_event,127,Team defensive rebound,2,663.0,rebound,defensive,team,False
+6654431,2nd Half,125,10:26,Eastern Wash.,Oregon,Oregon,Team,"Team, rebound defensive",58-72,player_event,131,Team defensive rebound,2,626.0,rebound,defensive,team,False
+6654431,2nd Half,133,09:36,Eastern Wash.,Oregon,Eastern Wash.,Alton Hamilton IV,"Alton Hamilton IV, rebound defensive",58-74,player_event,139,Alton Hamilton IV defensive rebound,2,576.0,rebound,defensive,player,False
+6654431,2nd Half,135,09:25,Eastern Wash.,Oregon,Oregon,Pharaoh Compton,"Pharaoh Compton, rebound defensive",58-74,player_event,142,Pharaoh Compton defensive rebound,2,565.0,rebound,defensive,player,False
+6654431,2nd Half,142,08:39,Eastern Wash.,Oregon,Oregon,Pharaoh Compton,"Pharaoh Compton, rebound defensive",58-76,player_event,150,Pharaoh Compton defensive rebound,2,519.0,rebound,defensive,player,False
+6654431,2nd Half,168,07:06,Eastern Wash.,Oregon,Oregon,Dwayne Aristode,"Dwayne Aristode, rebound defensive",60-83,player_event,174,Dwayne Aristode defensive rebound,2,426.0,rebound,defensive,player,False
+6654431,2nd Half,174,06:02,Eastern Wash.,Oregon,Oregon,Seven Spurlock,"Seven Spurlock, rebound defensive",60-87,player_event,181,Seven Spurlock defensive rebound,2,362.0,rebound,defensive,player,False
+6654431,2nd Half,176,05:53,Eastern Wash.,Oregon,Oregon,Dwayne Aristode,"Dwayne Aristode, rebound defensive",60-87,player_event,184,Dwayne Aristode defensive rebound,2,353.0,rebound,defensive,player,False
+6654431,2nd Half,199,04:47,Eastern Wash.,Oregon,Oregon,Pharaoh Compton,"Pharaoh Compton, rebound defensive",64-89,player_event,205,Pharaoh Compton defensive rebound,2,287.0,rebound,defensive,player,False
+6654431,2nd Half,207,03:48,Eastern Wash.,Oregon,Oregon,Pharaoh Compton,"Pharaoh Compton, rebound defensive",64-91,player_event,213,Pharaoh Compton defensive rebound,2,228.0,rebound,defensive,player,False
+6654431,2nd Half,216,03:24,Eastern Wash.,Oregon,Eastern Wash.,Team,"Team, rebound defensive",64-92,player_event,221,Team defensive rebound,2,204.0,rebound,defensive,team,False
+6654431,2nd Half,222,03:16,Eastern Wash.,Oregon,Oregon,Tajh Ariza,"Tajh Ariza, rebound defensive",66-92,player_event,226,Tajh Ariza defensive rebound,2,196.0,rebound,defensive,player,False
+6654431,2nd Half,227,02:34,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, rebound defensive",66-92,player_event,232,Sean Stewart defensive rebound,2,154.0,rebound,defensive,player,False
+6654431,2nd Half,231,02:25,Eastern Wash.,Oregon,Eastern Wash.,Zach Trezvant,"Zach Trezvant, rebound defensive",66-92,player_event,236,Zach Trezvant defensive rebound,2,145.0,rebound,defensive,player,False
+6654431,2nd Half,233,02:13,Eastern Wash.,Oregon,Oregon,Jerry Easter II,"Jerry Easter II, rebound defensive",66-92,player_event,239,Jerry Easter II defensive rebound,2,133.0,rebound,defensive,player,False
+6654431,2nd Half,242,01:08,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, rebound defensive",71-94,player_event,249,Sean Stewart defensive rebound,2,68.0,rebound,defensive,player,False
+6654431,2nd Half,244,01:03,Eastern Wash.,Oregon,Eastern Wash.,Lance Horntvedt Jr,"Lance Horntvedt Jr, rebound defensive",71-94,player_event,252,Lance Horntvedt Jr defensive rebound,2,63.0,rebound,defensive,player,False
+6654431,2nd Half,250,00:35,Eastern Wash.,Oregon,Oregon,Sean Stewart,"Sean Stewart, rebound defensive",71-96,player_event,259,Sean Stewart defensive rebound,2,35.0,rebound,defensive,player,False
+6654431,2nd Half,254,00:30,Eastern Wash.,Oregon,Oregon,Tajh Ariza,"Tajh Ariza, rebound defensive",71-96,player_event,262,Tajh Ariza defensive rebound,2,30.0,rebound,defensive,player,False
+6654431,2nd Half,260,00:03,Eastern Wash.,Oregon,Eastern Wash.,Team,"Team, rebound defensive",71-98,player_event,269,Team defensive rebound,2,3.0,rebound,defensive,team,False

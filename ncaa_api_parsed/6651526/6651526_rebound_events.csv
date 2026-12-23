@@ -1,0 +1,69 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651526,1st Half,6,19:11,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",0-2,player_event,6,Kevair Kennedy defensive rebound,1,1151.0,rebound,defensive,player,False
+6651526,1st Half,8,19:00,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",0-2,player_event,9,Team defensive rebound,1,1140.0,rebound,defensive,team,False
+6651526,1st Half,12,18:31,UMES,Wake Forest,UMES,Alvin Cole,"Alvin Cole, rebound defensive",0-2,player_event,13,Alvin Cole defensive rebound,1,1111.0,rebound,defensive,player,False
+6651526,1st Half,15,18:10,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",2-2,player_event,17,Lucius Gibson-Savadel defensive rebound,1,1090.0,rebound,defensive,player,False
+6651526,1st Half,17,17:59,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",2-2,player_event,20,Kevair Kennedy defensive rebound,1,1079.0,rebound,defensive,player,False
+6651526,1st Half,31,16:44,UMES,Wake Forest,Wake Forest,Isaac Carr,"Isaac Carr, rebound defensive",2-9,player_event,33,Isaac Carr defensive rebound,1,1004.0,rebound,defensive,player,False
+6651526,1st Half,33,16:43,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",2-9,player_event,36,Team defensive rebound,1,1003.0,rebound,defensive,team,False
+6651526,1st Half,45,15:45,UMES,Wake Forest,UMES,Saadiq Moore,"Saadiq Moore, rebound defensive",8-11,player_event,47,Saadiq Moore defensive rebound,1,945.0,rebound,defensive,player,False
+6651526,1st Half,48,15:04,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",10-11,player_event,51,Lucius Gibson-Savadel defensive rebound,1,904.0,rebound,defensive,player,False
+6651526,1st Half,50,14:58,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, rebound defensive",10-11,player_event,54,Gavin Placide defensive rebound,1,898.0,rebound,defensive,player,False
+6651526,1st Half,52,14:49,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",10-11,player_event,57,Team defensive rebound,1,889.0,rebound,defensive,team,False
+6651526,1st Half,63,14:23,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",10-11,player_event,68,Kevair Kennedy defensive rebound,1,863.0,rebound,defensive,player,False
+6651526,1st Half,82,13:21,UMES,Wake Forest,Wake Forest,Antonio Dorn,"Antonio Dorn, rebound defensive",10-16,player_event,86,Antonio Dorn defensive rebound,1,801.0,rebound,defensive,player,False
+6651526,1st Half,86,12:53,UMES,Wake Forest,UMES,Alvin Cole,"Alvin Cole, rebound defensive",10-19,player_event,91,Alvin Cole defensive rebound,1,773.0,rebound,defensive,player,False
+6651526,1st Half,106,11:20,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, rebound defensive",12-23,player_event,111,Gavin Placide defensive rebound,1,680.0,rebound,defensive,player,False
+6651526,1st Half,109,10:56,UMES,Wake Forest,Wake Forest,Team,"Team, rebound defensive",12-23,player_event,115,Team defensive rebound,1,656.0,rebound,defensive,team,False
+6651526,1st Half,116,10:11,UMES,Wake Forest,UMES,Levi Beckwith,"Levi Beckwith, rebound defensive",14-23,player_event,123,Levi Beckwith defensive rebound,1,611.0,rebound,defensive,player,False
+6651526,1st Half,127,09:18,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",14-23,player_event,135,Team defensive rebound,1,558.0,rebound,defensive,team,False
+6651526,1st Half,133,09:01,UMES,Wake Forest,Wake Forest,Ring Nyeri,"Ring Nyeri, rebound defensive",14-23,player_event,141,Ring Nyeri defensive rebound,1,541.0,rebound,defensive,player,False
+6651526,1st Half,143,07:46,UMES,Wake Forest,UMES,Souleymane Sylla,"Souleymane Sylla, rebound defensive",14-26,player_event,152,Souleymane Sylla defensive rebound,1,466.0,rebound,defensive,player,False
+6651526,1st Half,145,07:28,UMES,Wake Forest,Wake Forest,Justin Abson,"Justin Abson, rebound defensive",14-26,player_event,155,Justin Abson defensive rebound,1,448.0,rebound,defensive,player,False
+6651526,1st Half,169,06:08,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",16-30,player_event,178,Lucius Gibson-Savadel defensive rebound,1,368.0,rebound,defensive,player,False
+6651526,1st Half,171,05:47,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",16-30,player_event,181,Kevair Kennedy defensive rebound,1,347.0,rebound,defensive,player,False
+6651526,1st Half,186,03:02,UMES,Wake Forest,UMES,Isaiah Griffin,"Isaiah Griffin, rebound defensive",24-40,player_event,195,Isaiah Griffin defensive rebound,1,182.0,rebound,defensive,player,False
+6651526,1st Half,188,02:54,UMES,Wake Forest,UMES,Isaiah Griffin,"Isaiah Griffin, rebound defensive",24-40,player_event,198,Isaiah Griffin defensive rebound,1,174.0,rebound,defensive,player,False
+6651526,1st Half,201,02:26,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",26-40,player_event,211,Team defensive rebound,1,146.0,rebound,defensive,team,False
+6651526,1st Half,207,01:30,UMES,Wake Forest,Wake Forest,Xander Pintelon,"Xander Pintelon, rebound defensive",28-40,player_event,217,Xander Pintelon defensive rebound,1,90.0,rebound,defensive,player,False
+6651526,1st Half,209,01:19,UMES,Wake Forest,UMES,Victor Ezeh,"Victor Ezeh, rebound defensive",28-40,player_event,220,Victor Ezeh defensive rebound,1,79.0,rebound,defensive,player,False
+6651526,1st Half,217,00:44,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",30-40,player_event,229,Lucius Gibson-Savadel defensive rebound,1,44.0,rebound,defensive,player,False
+6651526,1st Half,228,00:00,UMES,Wake Forest,UMES,Victor Ezeh,"Victor Ezeh, rebound defensive",33-40,player_event,241,Victor Ezeh defensive rebound,1,0.0,rebound,defensive,player,False
+6651526,2nd Half,12,19:24,UMES,Wake Forest,UMES,Levi Beckwith,"Levi Beckwith, rebound defensive",36-40,player_event,13,Levi Beckwith defensive rebound,2,1164.0,rebound,defensive,player,False
+6651526,2nd Half,14,18:59,UMES,Wake Forest,Wake Forest,Team,"Team, rebound defensive",36-40,player_event,16,Team defensive rebound,2,1139.0,rebound,defensive,team,False
+6651526,2nd Half,23,17:11,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",36-44,player_event,25,Lucius Gibson-Savadel defensive rebound,2,1031.0,rebound,defensive,player,False
+6651526,2nd Half,31,16:18,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, rebound defensive",38-46,player_event,34,Gavin Placide defensive rebound,2,978.0,rebound,defensive,player,False
+6651526,2nd Half,49,15:31,UMES,Wake Forest,UMES,Gerlouis Tokody,"Gerlouis Tokody, rebound defensive",41-52,player_event,50,Gerlouis Tokody defensive rebound,2,931.0,rebound,defensive,player,False
+6651526,2nd Half,60,14:16,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",43-52,player_event,60,Kevair Kennedy defensive rebound,2,856.0,rebound,defensive,player,False
+6651526,2nd Half,64,14:12,UMES,Wake Forest,Wake Forest,Team,"Team, rebound defensive",43-52,player_event,63,Team defensive rebound,2,852.0,rebound,defensive,team,False
+6651526,2nd Half,68,14:12,UMES,Wake Forest,UMES,Souleymane Sylla,"Souleymane Sylla, rebound defensive",43-52,player_event,67,Souleymane Sylla defensive rebound,2,852.0,rebound,defensive,player,False
+6651526,2nd Half,74,12:53,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",46-55,player_event,74,Kevair Kennedy defensive rebound,2,773.0,rebound,defensive,player,False
+6651526,2nd Half,84,12:48,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",46-56,player_event,83,Kevair Kennedy defensive rebound,2,768.0,rebound,defensive,player,False
+6651526,2nd Half,92,12:12,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",46-56,player_event,91,Lucius Gibson-Savadel defensive rebound,2,732.0,rebound,defensive,player,False
+6651526,2nd Half,96,11:58,UMES,Wake Forest,Wake Forest,Isaac Carr,"Isaac Carr, rebound defensive",46-56,player_event,96,Isaac Carr defensive rebound,2,718.0,rebound,defensive,player,False
+6651526,2nd Half,98,11:52,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",46-56,player_event,99,Team defensive rebound,2,712.0,rebound,defensive,team,False
+6651526,2nd Half,109,11:27,UMES,Wake Forest,Wake Forest,Lukas Bojovic,"Lukas Bojovic, rebound defensive",46-56,player_event,109,Lukas Bojovic defensive rebound,2,687.0,rebound,defensive,player,False
+6651526,2nd Half,120,10:08,UMES,Wake Forest,Wake Forest,Team,"Team, rebound defensive",51-58,player_event,119,Team defensive rebound,2,608.0,rebound,defensive,team,False
+6651526,2nd Half,141,08:21,UMES,Wake Forest,UMES,Alvin Cole,"Alvin Cole, rebound defensive",51-66,player_event,140,Alvin Cole defensive rebound,2,501.0,rebound,defensive,player,False
+6651526,2nd Half,149,07:55,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, rebound defensive",51-66,player_event,149,Gavin Placide defensive rebound,2,475.0,rebound,defensive,player,False
+6651526,2nd Half,159,07:13,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",51-69,player_event,160,Lucius Gibson-Savadel defensive rebound,2,433.0,rebound,defensive,player,False
+6651526,2nd Half,161,06:56,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",51-69,player_event,163,Kevair Kennedy defensive rebound,2,416.0,rebound,defensive,player,False
+6651526,2nd Half,168,06:52,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, rebound defensive",51-69,player_event,169,Gavin Placide defensive rebound,2,412.0,rebound,defensive,player,False
+6651526,2nd Half,170,06:42,UMES,Wake Forest,Wake Forest,Gallagher Placide,"Gallagher Placide, rebound defensive",51-69,player_event,172,Gallagher Placide defensive rebound,2,402.0,rebound,defensive,player,False
+6651526,2nd Half,172,06:40,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",51-69,player_event,175,Team defensive rebound,2,400.0,rebound,defensive,team,False
+6651526,2nd Half,176,06:40,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, rebound defensive",51-69,player_event,178,Gavin Placide defensive rebound,2,400.0,rebound,defensive,player,False
+6651526,2nd Half,179,05:41,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",51-69,player_event,182,Team defensive rebound,2,341.0,rebound,defensive,team,False
+6651526,2nd Half,184,05:10,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",51-71,player_event,188,Team defensive rebound,2,310.0,rebound,defensive,team,False
+6651526,2nd Half,192,04:36,UMES,Wake Forest,UMES,Gerlouis Tokody,"Gerlouis Tokody, rebound defensive",51-73,player_event,197,Gerlouis Tokody defensive rebound,2,276.0,rebound,defensive,player,False
+6651526,2nd Half,194,04:36,UMES,Wake Forest,UMES,Gerlouis Tokody,"Gerlouis Tokody, rebound defensive",51-73,player_event,200,Gerlouis Tokody defensive rebound,2,276.0,rebound,defensive,player,False
+6651526,2nd Half,202,04:36,UMES,Wake Forest,Wake Forest,Kevair Kennedy,"Kevair Kennedy, rebound defensive",51-73,player_event,207,Kevair Kennedy defensive rebound,2,276.0,rebound,defensive,player,False
+6651526,2nd Half,209,03:09,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",51-78,player_event,215,Lucius Gibson-Savadel defensive rebound,2,189.0,rebound,defensive,player,False
+6651526,2nd Half,223,02:01,UMES,Wake Forest,UMES,Lucius Gibson-Savadel,"Lucius Gibson-Savadel, rebound defensive",55-80,player_event,228,Lucius Gibson-Savadel defensive rebound,2,121.0,rebound,defensive,player,False
+6651526,2nd Half,231,01:50,UMES,Wake Forest,UMES,Victor Ezeh,"Victor Ezeh, rebound defensive",57-82,player_event,235,Victor Ezeh defensive rebound,2,110.0,rebound,defensive,player,False
+6651526,2nd Half,233,01:18,UMES,Wake Forest,Wake Forest,Gavin Placide,"Gavin Placide, rebound defensive",57-82,player_event,238,Gavin Placide defensive rebound,2,78.0,rebound,defensive,player,False
+6651526,2nd Half,245,01:14,UMES,Wake Forest,Wake Forest,Team,"Team, rebound defensive",57-82,player_event,249,Team defensive rebound,2,74.0,rebound,defensive,team,False
+6651526,2nd Half,255,00:55,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",57-83,player_event,260,Team defensive rebound,2,55.0,rebound,defensive,team,False
+6651526,2nd Half,259,00:55,UMES,Wake Forest,UMES,Team,"Team, rebound defensive",57-83,player_event,263,Team defensive rebound,2,55.0,rebound,defensive,team,False
+6651526,2nd Half,261,00:55,UMES,Wake Forest,Wake Forest,Gallagher Placide,"Gallagher Placide, rebound defensive",57-83,player_event,265,Gallagher Placide defensive rebound,2,55.0,rebound,defensive,player,False
+6651526,2nd Half,263,00:44,UMES,Wake Forest,UMES,Isaiah Griffin,"Isaiah Griffin, rebound defensive",57-83,player_event,268,Isaiah Griffin defensive rebound,2,44.0,rebound,defensive,player,False
+6651526,2nd Half,268,00:20,UMES,Wake Forest,UMES,Isaiah Griffin,"Isaiah Griffin, rebound defensive",60-83,player_event,274,Isaiah Griffin defensive rebound,2,20.0,rebound,defensive,player,False

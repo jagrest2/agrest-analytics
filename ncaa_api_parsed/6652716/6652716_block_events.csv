@@ -1,0 +1,12 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6652716,1st Half,5,19:13,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, block",3-0,player_event,5,Joshua Dalton blocks Connor Igoe's two point layup,1,1153.0,block
+6652716,1st Half,15,17:32,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, block",7-2,player_event,17,Connor Igoe blocks Raúl Villar's two point layup,1,1052.0,block
+6652716,1st Half,27,16:54,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, block",7-2,player_event,30,Mason Ritter blocks Raúl Villar's two point layup,1,1014.0,block
+6652716,1st Half,105,11:29,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, block",21-11,player_event,108,Joshua Dalton blocks Josiah Cunningham's two point layup,1,689.0,block
+6652716,1st Half,203,04:46,Elon,Columbia,Columbia,Michael Madueme,"Michael Madueme, block",30-23,player_event,206,Michael Madueme blocks Raúl Villar's two point layup,1,286.0,block
+6652716,1st Half,205,04:41,Elon,Columbia,Elon,Caleb Zhu,"Caleb Zhu, block",30-23,player_event,208,Caleb Zhu blocks Gerard O'Keefe's two point layup,1,281.0,block
+6652716,1st Half,211,03:23,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, block",30-25,player_event,215,Mason Ritter blocks Caleb Zhu's two point layup,1,203.0,block
+6652716,1st Half,237,01:45,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, block",34-27,player_event,241,Hunter Harding blocks Gerard O'Keefe's two point jumpshot,1,105.0,block
+6652716,2nd Half,72,13:51,Elon,Columbia,Elon,Caleb Zhu,"Caleb Zhu, block",54-43,player_event,75,Caleb Zhu blocks Connor Igoe's two point layup,2,831.0,block
+6652716,2nd Half,211,02:56,Elon,Columbia,Elon,Caleb Zhu,"Caleb Zhu, block",79-65,player_event,214,Caleb Zhu blocks Josh Pratt's two point layup,2,176.0,block
+6652716,2nd Half,228,01:33,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, block",81-69,player_event,231,Mason Ritter blocks Bryson Cokley's two point layup,2,93.0,block

@@ -1,0 +1,99 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6657532,1st Half,7,19:41:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, rebound offensive",0-0,player_event,1,1181.0,rebound,offensive,player,False
+6657532,1st Half,9,19:33:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, rebound defensive",0-0,player_event,1,1173.0,rebound,defensive,player,False
+6657532,1st Half,11,19:17:00,St. Joseph's (L.I.),Hofstra,Hofstra,Trey Boyd III,"Trey Boyd III, rebound defensive",0-0,player_event,1,1157.0,rebound,defensive,player,False
+6657532,1st Half,13,19:06:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, rebound offensive",0-0,player_event,1,1146.0,rebound,offensive,player,False
+6657532,1st Half,18,18:33:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, rebound defensive",0-2,player_event,1,1113.0,rebound,defensive,player,False
+6657532,1st Half,20,18:23:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",0-2,player_event,1,1103.0,rebound,defensive,player,False
+6657532,1st Half,22,18:04:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, rebound defensive",0-2,player_event,1,1084.0,rebound,defensive,player,False
+6657532,1st Half,31,16:51:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),TayShaun Hawkins,"TayShaun Hawkins, rebound offensive",2-7,player_event,1,1011.0,rebound,offensive,player,False
+6657532,1st Half,33,16:48:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),TayShaun Hawkins,"TayShaun Hawkins, rebound offensive",2-7,player_event,1,1008.0,rebound,offensive,player,False
+6657532,1st Half,52,15:16:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound defensivedeadball",7-12,player_event,1,916.0,rebound,defensive,team,True
+6657532,1st Half,60,14:51:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound offensive team;",7-12,player_event,1,891.0,rebound,offensive,team,False
+6657532,1st Half,62,14:43:00,St. Joseph's (L.I.),Hofstra,Hofstra,Team,"Team, rebound defensive team;",7-12,player_event,1,883.0,rebound,defensive,team,False
+6657532,1st Half,66,14:08:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, rebound defensive",7-15,player_event,1,848.0,rebound,defensive,player,False
+6657532,1st Half,81,13:19:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Devon Carter,"Devon Carter, rebound defensive",7-17,player_event,1,799.0,rebound,defensive,player,False
+6657532,1st Half,92,12:52:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, rebound defensive",9-19,player_event,1,772.0,rebound,defensive,player,False
+6657532,1st Half,93,12:40:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound offensive team;",9-19,player_event,1,760.0,rebound,offensive,team,False
+6657532,1st Half,99,12:26:00,St. Joseph's (L.I.),Hofstra,Hofstra,Trey Boyd III,"Trey Boyd III, rebound defensive",9-19,player_event,1,746.0,rebound,defensive,player,False
+6657532,1st Half,102,12:19:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound offensivedeadball",9-19,player_event,1,739.0,rebound,offensive,team,True
+6657532,1st Half,107,12:16:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",9-19,player_event,1,736.0,rebound,defensive,player,False
+6657532,1st Half,109,12:00:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, rebound offensive",9-19,player_event,1,720.0,rebound,offensive,player,False
+6657532,1st Half,112,11:49:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",9-21,player_event,1,709.0,rebound,defensive,player,False
+6657532,1st Half,114,11:38:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound offensive",9-21,player_event,1,698.0,rebound,offensive,player,False
+6657532,1st Half,119,11:03:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Amir Reushell-Sanders,"Amir Reushell-Sanders, rebound defensive",12-23,player_event,1,663.0,rebound,defensive,player,False
+6657532,1st Half,134,10:33:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, rebound defensive",12-23,player_event,1,633.0,rebound,defensive,player,False
+6657532,1st Half,137,10:08:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Isaiah Gilliam,"Isaiah Gilliam, rebound defensive",12-23,player_event,1,608.0,rebound,defensive,player,False
+6657532,1st Half,142,09:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Team,"Team, rebound offensivedeadball",12-23,player_event,1,580.0,rebound,offensive,team,True
+6657532,1st Half,151,09:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, rebound offensive",12-23,player_event,1,580.0,rebound,offensive,player,False
+6657532,1st Half,155,09:28:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, rebound defensive",12-24,player_event,1,568.0,rebound,defensive,player,False
+6657532,1st Half,157,09:20:00,St. Joseph's (L.I.),Hofstra,Hofstra,Team,"Team, rebound offensivedeadball",12-24,player_event,1,560.0,rebound,offensive,team,True
+6657532,1st Half,159,09:20:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, rebound offensive",12-24,player_event,1,560.0,rebound,offensive,player,False
+6657532,1st Half,165,09:17:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, rebound defensive",12-24,player_event,1,557.0,rebound,defensive,player,False
+6657532,1st Half,173,08:48:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, rebound defensive",12-24,player_event,1,528.0,rebound,defensive,player,False
+6657532,1st Half,182,08:08:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, rebound offensive",12-24,player_event,1,488.0,rebound,offensive,player,False
+6657532,1st Half,188,08:07:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound offensivedeadball",12-24,player_event,1,487.0,rebound,offensive,team,True
+6657532,1st Half,190,08:04:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, rebound defensive",12-24,player_event,1,484.0,rebound,defensive,player,False
+6657532,1st Half,198,07:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, rebound defensive",12-24,player_event,1,460.0,rebound,defensive,player,False
+6657532,1st Half,200,07:30:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, rebound offensive",12-24,player_event,1,450.0,rebound,offensive,player,False
+6657532,1st Half,202,07:29:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, rebound defensive",12-24,player_event,1,449.0,rebound,defensive,player,False
+6657532,1st Half,204,07:20:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, rebound defensive",12-24,player_event,1,440.0,rebound,defensive,player,False
+6657532,1st Half,208,07:06:00,St. Joseph's (L.I.),Hofstra,Hofstra,Team,"Team, rebound offensivedeadball",12-24,player_event,1,426.0,rebound,offensive,team,True
+6657532,1st Half,214,06:35:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound offensivedeadball",12-25,player_event,1,395.0,rebound,offensive,team,True
+6657532,1st Half,223,05:42:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, rebound defensive",12-27,player_event,1,342.0,rebound,defensive,player,False
+6657532,1st Half,225,05:28:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, rebound offensive",12-27,player_event,1,328.0,rebound,offensive,player,False
+6657532,1st Half,236,04:55:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",14-27,player_event,1,295.0,rebound,defensive,player,False
+6657532,1st Half,241,04:21:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, rebound defensive",14-29,player_event,1,261.0,rebound,defensive,player,False
+6657532,1st Half,245,04:12:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, rebound offensive",14-29,player_event,1,252.0,rebound,offensive,player,False
+6657532,1st Half,247,04:03:00,St. Joseph's (L.I.),Hofstra,Hofstra,Trey Boyd III,"Trey Boyd III, rebound offensive",14-29,player_event,1,243.0,rebound,offensive,player,False
+6657532,1st Half,250,03:48:00,St. Joseph's (L.I.),Hofstra,Hofstra,Trey Boyd III,"Trey Boyd III, rebound defensive",14-31,player_event,1,228.0,rebound,defensive,player,False
+6657532,1st Half,252,03:29:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, rebound defensive",14-31,player_event,1,209.0,rebound,defensive,player,False
+6657532,1st Half,256,02:50:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound defensivedeadball",17-31,player_event,1,170.0,rebound,defensive,team,True
+6657532,1st Half,263,02:48:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, rebound defensive",18-31,player_event,1,168.0,rebound,defensive,player,False
+6657532,1st Half,266,02:08:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, rebound defensive",18-33,player_event,1,128.0,rebound,defensive,player,False
+6657532,1st Half,274,01:37:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound offensivedeadball",18-35,player_event,1,97.0,rebound,offensive,team,True
+6657532,1st Half,283,00:28:70,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, rebound offensive",21-38,player_event,1,28.7,rebound,offensive,player,False
+6657532,2nd Half,16,19:13:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, rebound defensive",23-42,player_event,2,1153.0,rebound,defensive,player,False
+6657532,2nd Half,24,18:53:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, rebound offensive",26-42,player_event,2,1133.0,rebound,offensive,player,False
+6657532,2nd Half,26,18:47:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, rebound offensive",26-42,player_event,2,1127.0,rebound,offensive,player,False
+6657532,2nd Half,30,18:21:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, rebound defensive",26-44,player_event,2,1101.0,rebound,defensive,player,False
+6657532,2nd Half,33,17:58:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, rebound defensive",26-46,player_event,2,1078.0,rebound,defensive,player,False
+6657532,2nd Half,52,15:48:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, rebound defensive",33-54,player_event,2,948.0,rebound,defensive,player,False
+6657532,2nd Half,54,15:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Spence Wewe,"Spence Wewe, rebound defensive",33-54,player_event,2,940.0,rebound,defensive,player,False
+6657532,2nd Half,56,15:26:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, rebound defensive",33-54,player_event,2,926.0,rebound,defensive,player,False
+6657532,2nd Half,58,15:10:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, rebound defensive",33-54,player_event,2,910.0,rebound,defensive,player,False
+6657532,2nd Half,75,14:18:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, rebound offensive",35-59,player_event,2,858.0,rebound,offensive,player,False
+6657532,2nd Half,78,13:57:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound offensive team;",35-59,player_event,2,837.0,rebound,offensive,team,False
+6657532,2nd Half,81,13:44:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound defensive",35-59,player_event,2,824.0,rebound,defensive,player,False
+6657532,2nd Half,83,13:41:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, rebound offensive",35-59,player_event,2,821.0,rebound,offensive,player,False
+6657532,2nd Half,88,13:38:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound offensive",35-61,player_event,2,818.0,rebound,offensive,player,False
+6657532,2nd Half,95,13:11:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound defensive",35-63,player_event,2,791.0,rebound,defensive,player,False
+6657532,2nd Half,97,12:59:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound offensive",35-63,player_event,2,779.0,rebound,offensive,player,False
+6657532,2nd Half,101,12:25:00,St. Joseph's (L.I.),Hofstra,Hofstra,Team,"Team, rebound offensivedeadball",38-65,player_event,2,745.0,rebound,offensive,team,True
+6657532,2nd Half,110,12:23:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, rebound defensive",38-65,player_event,2,743.0,rebound,defensive,player,False
+6657532,2nd Half,114,12:06:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, rebound offensive",38-65,player_event,2,726.0,rebound,offensive,player,False
+6657532,2nd Half,121,11:17:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, rebound defensive",38-70,player_event,2,677.0,rebound,defensive,player,False
+6657532,2nd Half,132,11:00:00,St. Joseph's (L.I.),Hofstra,Hofstra,Xavier Blake,"Xavier Blake, rebound defensive",38-70,player_event,2,660.0,rebound,defensive,player,False
+6657532,2nd Half,140,10:38:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound offensivedeadball",38-72,player_event,2,638.0,rebound,offensive,team,True
+6657532,2nd Half,147,10:25:00,St. Joseph's (L.I.),Hofstra,Hofstra,Team,"Team, rebound offensivedeadball",39-72,player_event,2,625.0,rebound,offensive,team,True
+6657532,2nd Half,166,09:04:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, rebound defensive",41-78,player_event,2,544.0,rebound,defensive,player,False
+6657532,2nd Half,171,08:51:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, rebound defensive",41-78,player_event,2,531.0,rebound,defensive,player,False
+6657532,2nd Half,173,08:44:00,St. Joseph's (L.I.),Hofstra,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, rebound offensive",41-78,player_event,2,524.0,rebound,offensive,player,False
+6657532,2nd Half,189,08:26:00,St. Joseph's (L.I.),Hofstra,Hofstra,Team,"Team, rebound offensive team;",43-78,player_event,2,506.0,rebound,offensive,team,False
+6657532,2nd Half,191,08:19:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Isaiah Gilliam,"Isaiah Gilliam, rebound defensive",43-78,player_event,2,499.0,rebound,defensive,player,False
+6657532,2nd Half,194,08:05:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, rebound defensive",43-78,player_event,2,485.0,rebound,defensive,player,False
+6657532,2nd Half,202,07:53:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Devon Carter,"Devon Carter, rebound defensive",43-80,player_event,2,473.0,rebound,defensive,player,False
+6657532,2nd Half,204,07:24:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, rebound defensive",43-80,player_event,2,444.0,rebound,defensive,player,False
+6657532,2nd Half,208,06:46:00,St. Joseph's (L.I.),Hofstra,Hofstra,Elijah Gelin,"Elijah Gelin, rebound defensive",43-83,player_event,2,406.0,rebound,defensive,player,False
+6657532,2nd Half,210,06:34:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Isaiah Gilliam,"Isaiah Gilliam, rebound defensive",43-83,player_event,2,394.0,rebound,defensive,player,False
+6657532,2nd Half,231,04:36:00,St. Joseph's (L.I.),Hofstra,Hofstra,Xavier Blake,"Xavier Blake, rebound defensive",43-90,player_event,2,276.0,rebound,defensive,player,False
+6657532,2nd Half,235,03:43:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Isaiah Gilliam,"Isaiah Gilliam, rebound defensive",46-93,player_event,2,223.0,rebound,defensive,player,False
+6657532,2nd Half,237,03:32:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, rebound defensive",46-93,player_event,2,212.0,rebound,defensive,player,False
+6657532,2nd Half,243,02:39:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Dylan Craig,"Dylan Craig, rebound defensive",48-95,player_event,2,159.0,rebound,defensive,player,False
+6657532,2nd Half,248,02:24:00,St. Joseph's (L.I.),Hofstra,Hofstra,Xavier Blake,"Xavier Blake, rebound defensive",48-95,player_event,2,144.0,rebound,defensive,player,False
+6657532,2nd Half,250,02:08:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Dylan Craig,"Dylan Craig, rebound defensive",48-95,player_event,2,128.0,rebound,defensive,player,False
+6657532,2nd Half,252,01:57:00,St. Joseph's (L.I.),Hofstra,Hofstra,Xavier Blake,"Xavier Blake, rebound defensive",48-95,player_event,2,117.0,rebound,defensive,player,False
+6657532,2nd Half,259,01:29:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, rebound defensive",48-95,player_event,2,89.0,rebound,defensive,player,False
+6657532,2nd Half,261,01:09:00,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, rebound offensive",48-95,player_event,2,69.0,rebound,offensive,player,False
+6657532,2nd Half,264,00:49:80,St. Joseph's (L.I.),Hofstra,Hofstra,Riley Dunn,"Riley Dunn, rebound defensive",48-97,player_event,2,49.8,rebound,defensive,player,False
+6657532,2nd Half,266,00:43:90,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, rebound defensive team;",48-97,player_event,2,43.9,rebound,defensive,team,False

@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651606,1st Half,4,19:13,CSUN,Wichita St.,Wichita St.,Bryce Heard,"Bryce Heard, foul shooting",0-0,player_event,5,Bryce Heard shooting foul (Jael Martin draws the foul),1,1153.0,foul_committed,shooting
+6651606,1st Half,5,19:13,CSUN,Wichita St.,CSUN,Jael Martin,"Jael Martin, foulon",0-0,player_event,5,Bryce Heard shooting foul (Jael Martin draws the foul),1,1153.0,foul_drawn,
+6651606,1st Half,50,14:28,CSUN,Wichita St.,CSUN,Emmanuel Stephen,"Emmanuel Stephen, foul personal",8-14,player_event,58,Emmanuel Stephen personal foul (Michael Gray Jr. draws the foul),1,868.0,foul_committed,personal
+6651606,1st Half,51,14:28,CSUN,Wichita St.,Wichita St.,Michael Gray Jr.,"Michael Gray Jr., foulon",8-14,player_event,58,Emmanuel Stephen personal foul (Michael Gray Jr. draws the foul),1,868.0,foul_drawn,
+6651606,1st Half,67,14:08,CSUN,Wichita St.,Wichita St.,Michael Gray Jr.,"Michael Gray Jr., foul shooting",8-14,player_event,75,Michael Gray Jr. shooting foul (Lamine Niang draws the foul),1,848.0,foul_committed,shooting
+6651606,1st Half,68,14:08,CSUN,Wichita St.,CSUN,Lamine Niang,"Lamine Niang, foulon",8-14,player_event,75,Michael Gray Jr. shooting foul (Lamine Niang draws the foul),1,848.0,foul_drawn,
+6651606,1st Half,75,13:34,CSUN,Wichita St.,Wichita St.,Michael Gray Jr.,"Michael Gray Jr., foul personal",9-14,player_event,84,Michael Gray Jr. personal foul (Brooklyn Hicks draws the foul),1,814.0,foul_committed,personal
+6651606,1st Half,76,13:34,CSUN,Wichita St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, foulon",9-14,player_event,84,Michael Gray Jr. personal foul (Brooklyn Hicks draws the foul),1,814.0,foul_drawn,
+6651606,1st Half,80,13:24,CSUN,Wichita St.,Wichita St.,Jaret Valencia,"Jaret Valencia, foul shooting",9-14,player_event,89,Jaret Valencia shooting foul (Caleb Smith draws the foul),1,804.0,foul_committed,shooting
+6651606,1st Half,81,13:24,CSUN,Wichita St.,CSUN,Caleb Smith,"Caleb Smith, foulon",9-14,player_event,89,Jaret Valencia shooting foul (Caleb Smith draws the foul),1,804.0,foul_drawn,
+6651606,1st Half,87,12:41,CSUN,Wichita St.,CSUN,Daniel Culberson,"Daniel Culberson, foul shooting",14-16,player_event,95,Daniel Culberson shooting foul (Jordan Frison draws the foul),1,761.0,foul_committed,shooting
+6651606,1st Half,88,12:41,CSUN,Wichita St.,Wichita St.,Jordan Frison,"Jordan Frison, foulon",14-16,player_event,95,Daniel Culberson shooting foul (Jordan Frison draws the foul),1,761.0,foul_drawn,
+6651606,1st Half,128,09:06,CSUN,Wichita St.,CSUN,Jael Martin,"Jael Martin, foul personal",21-26,player_event,140,Jael Martin personal foul (William Berg draws the foul),1,546.0,foul_committed,personal
+6651606,1st Half,129,09:06,CSUN,Wichita St.,Wichita St.,William Berg,"William Berg, foulon",21-26,player_event,140,Jael Martin personal foul (William Berg draws the foul),1,546.0,foul_drawn,
+6651606,1st Half,180,05:34,CSUN,Wichita St.,CSUN,Daniel Culberson,"Daniel Culberson, foul shooting",27-33,player_event,200,Daniel Culberson shooting foul (Emmanuel Okorafor draws the foul),1,334.0,foul_committed,shooting
+6651606,1st Half,181,05:34,CSUN,Wichita St.,Wichita St.,Emmanuel Okorafor,"Emmanuel Okorafor, foulon",27-33,player_event,200,Daniel Culberson shooting foul (Emmanuel Okorafor draws the foul),1,334.0,foul_drawn,
+6651606,1st Half,196,04:43,CSUN,Wichita St.,Wichita St.,Jahari Long,"Jahari Long, foul shooting",30-36,player_event,215,Jahari Long shooting foul (Josiah Davis draws the foul),1,283.0,foul_committed,shooting
+6651606,1st Half,197,04:43,CSUN,Wichita St.,CSUN,Josiah Davis,"Josiah Davis, foulon",30-36,player_event,215,Jahari Long shooting foul (Josiah Davis draws the foul),1,283.0,foul_drawn,
+6651606,1st Half,223,02:47,CSUN,Wichita St.,CSUN,Emmanuel Stephen,"Emmanuel Stephen, foul shooting",36-39,player_event,243,Emmanuel Stephen shooting foul (Jahari Long draws the foul),1,167.0,foul_committed,shooting
+6651606,1st Half,224,02:47,CSUN,Wichita St.,Wichita St.,Jahari Long,"Jahari Long, foulon",36-39,player_event,243,Emmanuel Stephen shooting foul (Jahari Long draws the foul),1,167.0,foul_drawn,
+6651606,1st Half,235,02:09,CSUN,Wichita St.,Wichita St.,William Berg,"William Berg, foul shooting",36-40,player_event,256,William Berg shooting foul (Josiah Davis draws the foul),1,129.0,foul_committed,shooting
+6651606,1st Half,236,02:09,CSUN,Wichita St.,CSUN,Josiah Davis,"Josiah Davis, foulon",36-40,player_event,256,William Berg shooting foul (Josiah Davis draws the foul),1,129.0,foul_drawn,
+6651606,2nd Half,11,18:43,CSUN,Wichita St.,Wichita St.,William Berg,"William Berg, foul shooting",42-49,player_event,13,William Berg shooting foul (Jael Martin draws the foul),2,1123.0,foul_committed,shooting
+6651606,2nd Half,12,18:43,CSUN,Wichita St.,CSUN,Jael Martin,"Jael Martin, foulon",42-49,player_event,13,William Berg shooting foul (Jael Martin draws the foul),2,1123.0,foul_drawn,
+6651606,2nd Half,24,17:04,CSUN,Wichita St.,CSUN,Mikah Ballew,"Mikah Ballew, foul personal",48-53,player_event,26,Mikah Ballew personal foul (William Berg draws the foul),2,1024.0,foul_committed,personal
+6651606,2nd Half,25,17:04,CSUN,Wichita St.,Wichita St.,William Berg,"William Berg, foulon",48-53,player_event,26,Mikah Ballew personal foul (William Berg draws the foul),2,1024.0,foul_drawn,
+6651606,2nd Half,42,15:06,CSUN,Wichita St.,Wichita St.,William Berg,"William Berg, foul personal",50-57,player_event,49,William Berg personal foul (Mikah Ballew draws the foul),2,906.0,foul_committed,personal
+6651606,2nd Half,43,15:06,CSUN,Wichita St.,CSUN,Mikah Ballew,"Mikah Ballew, foulon",50-57,player_event,49,William Berg personal foul (Mikah Ballew draws the foul),2,906.0,foul_drawn,
+6651606,2nd Half,55,14:47,CSUN,Wichita St.,Wichita St.,Jahari Long,"Jahari Long, foul personal",50-57,player_event,61,Jahari Long personal foul (BJ Omot draws the foul),2,887.0,foul_committed,personal
+6651606,2nd Half,56,14:47,CSUN,Wichita St.,CSUN,BJ Omot,"BJ Omot, foulon",50-57,player_event,61,Jahari Long personal foul (BJ Omot draws the foul),2,887.0,foul_drawn,
+6651606,2nd Half,63,14:21,CSUN,Wichita St.,Wichita St.,Cyr Malonga,"Cyr Malonga, foul shooting",50-57,player_event,70,Cyr Malonga shooting foul (Caleb Smith draws the foul),2,861.0,foul_committed,shooting
+6651606,2nd Half,64,14:21,CSUN,Wichita St.,CSUN,Caleb Smith,"Caleb Smith, foulon",50-57,player_event,70,Cyr Malonga shooting foul (Caleb Smith draws the foul),2,861.0,foul_drawn,
+6651606,2nd Half,79,13:25,CSUN,Wichita St.,CSUN,Emmanuel Stephen,"Emmanuel Stephen, foul shooting",51-57,player_event,89,Emmanuel Stephen shooting foul (Cyr Malonga draws the foul),2,805.0,foul_committed,shooting
+6651606,2nd Half,80,13:25,CSUN,Wichita St.,Wichita St.,Cyr Malonga,"Cyr Malonga, foulon",51-57,player_event,89,Emmanuel Stephen shooting foul (Cyr Malonga draws the foul),2,805.0,foul_drawn,
+6651606,2nd Half,93,13:00,CSUN,Wichita St.,CSUN,Emmanuel Stephen,"Emmanuel Stephen, foul personal",51-58,player_event,103,Emmanuel Stephen personal foul (Cyr Malonga draws the foul),2,780.0,foul_committed,personal
+6651606,2nd Half,94,13:00,CSUN,Wichita St.,Wichita St.,Cyr Malonga,"Cyr Malonga, foulon",51-58,player_event,103,Emmanuel Stephen personal foul (Cyr Malonga draws the foul),2,780.0,foul_drawn,
+6651606,2nd Half,99,12:52,CSUN,Wichita St.,Wichita St.,Michael Gray Jr.,"Michael Gray Jr., foul shooting",51-58,player_event,109,Michael Gray Jr. shooting foul (Mikah Ballew draws the foul),2,772.0,foul_committed,shooting
+6651606,2nd Half,100,12:52,CSUN,Wichita St.,CSUN,Mikah Ballew,"Mikah Ballew, foulon",51-58,player_event,109,Michael Gray Jr. shooting foul (Mikah Ballew draws the foul),2,772.0,foul_drawn,
+6651606,2nd Half,123,11:13,CSUN,Wichita St.,CSUN,Lamine Niang,"Lamine Niang, foul personal",58-60,player_event,134,Lamine Niang personal foul (Emmanuel Okorafor draws the foul),2,673.0,foul_committed,personal
+6651606,2nd Half,124,11:13,CSUN,Wichita St.,Wichita St.,Emmanuel Okorafor,"Emmanuel Okorafor, foulon",58-60,player_event,134,Lamine Niang personal foul (Emmanuel Okorafor draws the foul),2,673.0,foul_drawn,
+6651606,2nd Half,126,11:01,CSUN,Wichita St.,CSUN,Daniel Culberson,"Daniel Culberson, foul shooting",58-60,player_event,136,Daniel Culberson shooting foul (Kenyon Giles draws the foul),2,661.0,foul_committed,shooting
+6651606,2nd Half,127,11:01,CSUN,Wichita St.,Wichita St.,Kenyon Giles,"Kenyon Giles, foulon",58-60,player_event,136,Daniel Culberson shooting foul (Kenyon Giles draws the foul),2,661.0,foul_drawn,
+6651606,2nd Half,138,10:17,CSUN,Wichita St.,CSUN,Josiah Davis,"Josiah Davis, foul personal",58-61,player_event,149,Josiah Davis personal foul (Jordan Frison draws the foul),2,617.0,foul_committed,personal
+6651606,2nd Half,139,10:17,CSUN,Wichita St.,Wichita St.,Jordan Frison,"Jordan Frison, foulon",58-61,player_event,149,Josiah Davis personal foul (Jordan Frison draws the foul),2,617.0,foul_drawn,
+6651606,2nd Half,148,09:22,CSUN,Wichita St.,Wichita St.,Michael Gray Jr.,"Michael Gray Jr., foul personal",58-61,player_event,161,Michael Gray Jr. personal foul (BJ Omot draws the foul),2,562.0,foul_committed,personal
+6651606,2nd Half,149,09:22,CSUN,Wichita St.,CSUN,BJ Omot,"BJ Omot, foulon",58-61,player_event,161,Michael Gray Jr. personal foul (BJ Omot draws the foul),2,562.0,foul_drawn,
+6651606,2nd Half,178,07:28,CSUN,Wichita St.,CSUN,Daniel Culberson,"Daniel Culberson, foul personal",60-61,player_event,196,Daniel Culberson personal foul (William Berg draws the foul),2,448.0,foul_committed,personal
+6651606,2nd Half,179,07:28,CSUN,Wichita St.,Wichita St.,William Berg,"William Berg, foulon",60-61,player_event,196,Daniel Culberson personal foul (William Berg draws the foul),2,448.0,foul_drawn,
+6651606,2nd Half,187,07:04,CSUN,Wichita St.,Wichita St.,Bryce Heard,"Bryce Heard, foul shooting",60-63,player_event,205,Bryce Heard shooting foul (Caleb Smith draws the foul),2,424.0,foul_committed,shooting
+6651606,2nd Half,188,07:04,CSUN,Wichita St.,CSUN,Caleb Smith,"Caleb Smith, foulon",60-63,player_event,205,Bryce Heard shooting foul (Caleb Smith draws the foul),2,424.0,foul_drawn,
+6651606,2nd Half,200,06:23,CSUN,Wichita St.,Wichita St.,Bryce Heard,"Bryce Heard, foul shooting",60-63,player_event,218,Bryce Heard shooting foul (BJ Omot draws the foul),2,383.0,foul_committed,shooting
+6651606,2nd Half,201,06:23,CSUN,Wichita St.,CSUN,BJ Omot,"BJ Omot, foulon",60-63,player_event,218,Bryce Heard shooting foul (BJ Omot draws the foul),2,383.0,foul_drawn,
+6651606,2nd Half,206,05:32,CSUN,Wichita St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, foul shooting",62-63,player_event,224,Brooklyn Hicks shooting foul (Jahari Long draws the foul),2,332.0,foul_committed,shooting
+6651606,2nd Half,207,05:32,CSUN,Wichita St.,Wichita St.,Jahari Long,"Jahari Long, foulon",62-63,player_event,224,Brooklyn Hicks shooting foul (Jahari Long draws the foul),2,332.0,foul_drawn,
+6651606,2nd Half,214,03:53,CSUN,Wichita St.,Wichita St.,Jahari Long,"Jahari Long, foul personal",62-69,player_event,232,Jahari Long personal foul (Mikah Ballew draws the foul),2,233.0,foul_committed,personal
+6651606,2nd Half,215,03:53,CSUN,Wichita St.,CSUN,Mikah Ballew,"Mikah Ballew, foulon",62-69,player_event,232,Jahari Long personal foul (Mikah Ballew draws the foul),2,233.0,foul_drawn,
+6651606,2nd Half,226,02:35,CSUN,Wichita St.,CSUN,Brooklyn Hicks,"Brooklyn Hicks, foul shooting",63-71,player_event,245,Brooklyn Hicks shooting foul (Bryce Heard draws the foul),2,155.0,foul_committed,shooting
+6651606,2nd Half,227,02:35,CSUN,Wichita St.,Wichita St.,Bryce Heard,"Bryce Heard, foulon",63-71,player_event,245,Brooklyn Hicks shooting foul (Bryce Heard draws the foul),2,155.0,foul_drawn,
+6651606,2nd Half,243,01:01,CSUN,Wichita St.,CSUN,Caleb Smith,"Caleb Smith, foul personal",65-74,player_event,264,Caleb Smith personal foul (William Berg draws the foul),2,61.0,foul_committed,personal
+6651606,2nd Half,244,01:01,CSUN,Wichita St.,Wichita St.,William Berg,"William Berg, foulon",65-74,player_event,264,Caleb Smith personal foul (William Berg draws the foul),2,61.0,foul_drawn,
+6651606,2nd Half,251,00:43,CSUN,Wichita St.,CSUN,Josiah Davis,"Josiah Davis, foul personal",65-76,player_event,272,Josiah Davis personal foul (Michael Gray Jr. draws the foul),2,43.0,foul_committed,personal
+6651606,2nd Half,252,00:43,CSUN,Wichita St.,Wichita St.,Michael Gray Jr.,"Michael Gray Jr., foulon",65-76,player_event,272,Josiah Davis personal foul (Michael Gray Jr. draws the foul),2,43.0,foul_drawn,
+6651606,2nd Half,255,00:32,CSUN,Wichita St.,CSUN,BJ Omot,"BJ Omot, foul personal",65-78,player_event,275,BJ Omot personal foul (Jahari Long draws the foul),2,32.0,foul_committed,personal
+6651606,2nd Half,256,00:32,CSUN,Wichita St.,Wichita St.,Jahari Long,"Jahari Long, foulon",65-78,player_event,275,BJ Omot personal foul (Jahari Long draws the foul),2,32.0,foul_drawn,

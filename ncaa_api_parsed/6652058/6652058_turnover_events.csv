@@ -1,0 +1,34 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652058,1st Half,28,16:38,Colorado,San Diego St.,San Diego St.,Latrell Davis,"Latrell Davis, turnover lostball",2-7,player_event,32,Latrell Davis turnover (lost ball),1,998.0,turnover,player,lost_ball
+6652058,1st Half,33,15:57,Colorado,San Diego St.,Colorado,Noah Feddersen,"Noah Feddersen, turnover badpass",5-7,player_event,38,Noah Feddersen turnover (bad pass),1,957.0,turnover,player,bad_pass
+6652058,1st Half,39,15:41,Colorado,San Diego St.,San Diego St.,Luka Skoric,"Luka Skoric, turnover lostball",5-7,player_event,44,Luka Skoric turnover (lost ball),1,941.0,turnover,player,lost_ball
+6652058,1st Half,134,09:18,Colorado,San Diego St.,Colorado,Josiah Sanders,"Josiah Sanders, turnover lostball",7-18,player_event,140,Josiah Sanders turnover (lost ball),1,558.0,turnover,player,lost_ball
+6652058,1st Half,136,08:58,Colorado,San Diego St.,San Diego St.,Tae Simmons,"Tae Simmons, turnover lostball",7-18,player_event,142,Tae Simmons turnover (lost ball),1,538.0,turnover,player,lost_ball
+6652058,1st Half,152,07:51,Colorado,San Diego St.,Colorado,Josiah Sanders,"Josiah Sanders, turnover lostball",10-20,player_event,157,Josiah Sanders turnover (lost ball),1,471.0,turnover,player,lost_ball
+6652058,1st Half,177,05:44,Colorado,San Diego St.,Colorado,Justin Neely,"Justin Neely, turnover badpass",10-25,player_event,183,Justin Neely turnover (bad pass),1,344.0,turnover,player,bad_pass
+6652058,1st Half,197,04:26,Colorado,San Diego St.,San Diego St.,Aztecs,"Aztecs, turnover shot clock violation",12-28,player_event,203,Aztecs turnover (shot clock violation),1,266.0,turnover,player,other
+6652058,1st Half,207,03:32,Colorado,San Diego St.,San Diego St.,David Torresani,"David Torresani, turnover traveling",14-31,player_event,215,David Torresani turnover (traveling),1,212.0,turnover,player,travel
+6652058,1st Half,220,02:43,Colorado,San Diego St.,Colorado,Barrington Hargress,"Barrington Hargress, turnover badpass",14-32,player_event,227,Barrington Hargress turnover (bad pass),1,163.0,turnover,player,bad_pass
+6652058,1st Half,226,02:18,Colorado,San Diego St.,San Diego St.,Isaiah Sy,"Isaiah Sy, turnover traveling",14-32,player_event,235,Isaiah Sy turnover (traveling),1,138.0,turnover,player,travel
+6652058,1st Half,238,01:39,Colorado,San Diego St.,San Diego St.,Elzie Harrington,"Elzie Harrington, turnover lostball",17-33,player_event,246,Elzie Harrington turnover (lost ball),1,99.0,turnover,player,lost_ball
+6652058,1st Half,249,01:15,Colorado,San Diego St.,San Diego St.,Luca Vincini,"Luca Vincini, turnover offensive",17-33,player_event,257,Luca Vincini turnover (offensive foul),1,75.0,turnover,player,offensive
+6652058,1st Half,250,00:51,Colorado,San Diego St.,Colorado,Ian Inman,"Ian Inman, turnover badpass",17-33,player_event,258,Ian Inman turnover (bad pass),1,51.0,turnover,player,bad_pass
+6652058,1st Half,254,00:34,Colorado,San Diego St.,Colorado,Goc Malual,"Goc Malual, turnover traveling",17-33,player_event,263,Goc Malual turnover (traveling),1,34.0,turnover,player,travel
+6652058,2nd Half,11,19:49,Colorado,San Diego St.,San Diego St.,Elzie Harrington,"Elzie Harrington, turnover badpass",17-35,player_event,11,Elzie Harrington turnover (bad pass),2,1189.0,turnover,player,bad_pass
+6652058,2nd Half,26,17:25,Colorado,San Diego St.,San Diego St.,Jeremiah Cherry,"Jeremiah Cherry, turnover traveling",24-37,player_event,28,Jeremiah Cherry turnover (traveling),2,1045.0,turnover,player,travel
+6652058,2nd Half,31,16:33,Colorado,San Diego St.,San Diego St.,Tae Simmons,"Tae Simmons, turnover traveling",27-37,player_event,32,Tae Simmons turnover (traveling),2,993.0,turnover,player,travel
+6652058,2nd Half,43,15:10,Colorado,San Diego St.,Colorado,Ian Inman,"Ian Inman, turnover badpass",29-39,player_event,45,Ian Inman turnover (bad pass),2,910.0,turnover,player,bad_pass
+6652058,2nd Half,54,14:33,Colorado,San Diego St.,Colorado,Ian Inman,"Ian Inman, turnover traveling",29-42,player_event,55,Ian Inman turnover (traveling),2,873.0,turnover,player,travel
+6652058,2nd Half,66,13:04,Colorado,San Diego St.,San Diego St.,Elzie Harrington,"Elzie Harrington, turnover traveling",33-44,player_event,68,Elzie Harrington turnover (traveling),2,784.0,turnover,player,travel
+6652058,2nd Half,114,09:39,Colorado,San Diego St.,San Diego St.,Jeremiah Cherry,"Jeremiah Cherry, turnover lostball",39-53,player_event,117,Jeremiah Cherry turnover (lost ball),2,579.0,turnover,player,lost_ball
+6652058,2nd Half,133,08:20,Colorado,San Diego St.,San Diego St.,Luka Skoric,"Luka Skoric, turnover badpass",43-55,player_event,136,Luka Skoric turnover (bad pass),2,500.0,turnover,player,bad_pass
+6652058,2nd Half,135,08:16,Colorado,San Diego St.,Colorado,Noah Feddersen,"Noah Feddersen, turnover badpass",43-55,player_event,138,Noah Feddersen turnover (bad pass),2,496.0,turnover,player,bad_pass
+6652058,2nd Half,138,07:55,Colorado,San Diego St.,Colorado,Josiah Sanders,"Josiah Sanders, turnover traveling",43-57,player_event,141,Josiah Sanders turnover (traveling),2,475.0,turnover,player,travel
+6652058,2nd Half,148,07:24,Colorado,San Diego St.,San Diego St.,Latrell Davis,"Latrell Davis, turnover badpass",43-57,player_event,149,Latrell Davis turnover (bad pass),2,444.0,turnover,player,bad_pass
+6652058,2nd Half,176,05:19,Colorado,San Diego St.,Colorado,Justin Neely,"Justin Neely, turnover badpass",48-64,player_event,176,Justin Neely turnover (bad pass),2,319.0,turnover,player,bad_pass
+6652058,2nd Half,178,05:10,Colorado,San Diego St.,San Diego St.,Elzie Harrington,"Elzie Harrington, turnover badpass",48-64,player_event,178,Elzie Harrington turnover (bad pass),2,310.0,turnover,player,bad_pass
+6652058,2nd Half,180,05:05,Colorado,San Diego St.,Colorado,Barrington Hargress,"Barrington Hargress, turnover badpass",48-64,player_event,180,Barrington Hargress turnover (bad pass),2,305.0,turnover,player,bad_pass
+6652058,2nd Half,183,04:54,Colorado,San Diego St.,San Diego St.,Chance Gladden,"Chance Gladden, turnover lostball",48-64,player_event,183,Chance Gladden turnover (lost ball),2,294.0,turnover,player,lost_ball
+6652058,2nd Half,186,04:41,Colorado,San Diego St.,San Diego St.,Luca Vincini,"Luca Vincini, turnover offensive",50-64,player_event,186,Luca Vincini turnover (offensive foul),2,281.0,turnover,player,offensive
+6652058,2nd Half,199,03:28,Colorado,San Diego St.,San Diego St.,Elzie Harrington,"Elzie Harrington, turnover badpass",52-66,player_event,199,Elzie Harrington turnover (bad pass),2,208.0,turnover,player,bad_pass
+6652058,2nd Half,230,00:38,Colorado,San Diego St.,San Diego St.,Isaiah Sy,"Isaiah Sy, turnover lostball",61-75,player_event,230,Isaiah Sy turnover (lost ball),2,38.0,turnover,player,lost_ball

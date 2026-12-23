@@ -1,0 +1,102 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6651810,1st Half,10,19:32:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, rebound offensive",0-2,player_event,1,1172.0,rebound,offensive,player,False
+6651810,1st Half,12,19:05:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",2-2,player_event,1,1145.0,rebound,defensive,player,False
+6651810,1st Half,18,18:29:00,Illinois,Duke,Duke,Cayden Boozer,"Cayden Boozer, rebound defensive",2-4,player_event,1,1109.0,rebound,defensive,player,False
+6651810,1st Half,22,18:04:00,Illinois,Duke,Illinois,Team,"Team, rebound offensivedeadball",2-4,player_event,1,1084.0,rebound,offensive,team,True
+6651810,1st Half,31,17:30:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, rebound defensive",3-4,player_event,1,1050.0,rebound,defensive,player,False
+6651810,1st Half,33,17:27:00,Illinois,Duke,Duke,Team,"Team, rebound offensivedeadball",3-4,player_event,1,1047.0,rebound,offensive,team,True
+6651810,1st Half,39,16:52:00,Illinois,Duke,Illinois,Team,"Team, rebound defensive team;",5-5,player_event,1,1012.0,rebound,defensive,team,False
+6651810,1st Half,51,16:29:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",5-5,player_event,1,989.0,rebound,defensive,player,False
+6651810,1st Half,54,16:02:00,Illinois,Duke,Illinois,Team,"Team, rebound defensive team;",7-5,player_event,1,962.0,rebound,defensive,team,False
+6651810,1st Half,56,15:40:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, rebound offensive",7-5,player_event,1,940.0,rebound,offensive,player,False
+6651810,1st Half,59,15:36:00,Illinois,Duke,Duke,Cayden Boozer,"Cayden Boozer, rebound defensive",7-5,player_event,1,936.0,rebound,defensive,player,False
+6651810,1st Half,61,15:25:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",7-5,player_event,1,925.0,rebound,defensive,player,False
+6651810,1st Half,63,15:14:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, rebound offensive",7-5,player_event,1,914.0,rebound,offensive,player,False
+6651810,1st Half,66,15:09:00,Illinois,Duke,Duke,Dame Sarr,"Dame Sarr, rebound defensive",7-5,player_event,1,909.0,rebound,defensive,player,False
+6651810,1st Half,70,14:33:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, rebound defensive",7-8,player_event,1,873.0,rebound,defensive,player,False
+6651810,1st Half,74,14:11:00,Illinois,Duke,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound offensive",7-8,player_event,1,851.0,rebound,offensive,player,False
+6651810,1st Half,76,13:59:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound defensive",7-8,player_event,1,839.0,rebound,defensive,player,False
+6651810,1st Half,94,13:31:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",7-10,player_event,1,811.0,rebound,defensive,player,False
+6651810,1st Half,100,12:52:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound defensive",11-12,player_event,1,772.0,rebound,defensive,player,False
+6651810,1st Half,103,12:42:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound offensive",11-12,player_event,1,762.0,rebound,offensive,player,False
+6651810,1st Half,104,12:41:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, rebound defensive",11-12,player_event,1,761.0,rebound,defensive,player,False
+6651810,1st Half,130,11:23:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, rebound defensive",15-17,player_event,1,683.0,rebound,defensive,player,False
+6651810,1st Half,134,10:51:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, rebound defensive",17-17,player_event,1,651.0,rebound,defensive,player,False
+6651810,1st Half,141,10:36:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, rebound offensive",17-17,player_event,1,636.0,rebound,offensive,player,False
+6651810,1st Half,144,10:33:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, rebound defensive",17-17,player_event,1,633.0,rebound,defensive,player,False
+6651810,1st Half,152,09:56:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound offensive",17-20,player_event,1,596.0,rebound,offensive,player,False
+6651810,1st Half,159,09:34:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, rebound defensive",19-20,player_event,1,574.0,rebound,defensive,player,False
+6651810,1st Half,162,09:25:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, rebound defensive",19-20,player_event,1,565.0,rebound,defensive,player,False
+6651810,1st Half,164,09:22:00,Illinois,Duke,Duke,Team,"Team, rebound offensivedeadball",19-20,player_event,1,562.0,rebound,offensive,team,True
+6651810,1st Half,172,09:20:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, rebound defensive",19-20,player_event,1,560.0,rebound,defensive,player,False
+6651810,1st Half,175,09:01:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, rebound defensive",19-20,player_event,1,541.0,rebound,defensive,player,False
+6651810,1st Half,177,08:48:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound offensive",19-20,player_event,1,528.0,rebound,offensive,player,False
+6651810,1st Half,181,08:45:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, rebound offensive",19-20,player_event,1,525.0,rebound,offensive,player,False
+6651810,1st Half,198,07:28:00,Illinois,Duke,Duke,Team,"Team, rebound offensive team;",26-22,player_event,1,448.0,rebound,offensive,team,False
+6651810,1st Half,208,06:51:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, rebound defensive",29-24,player_event,1,411.0,rebound,defensive,player,False
+6651810,1st Half,221,05:35:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",34-24,player_event,1,335.0,rebound,defensive,player,False
+6651810,1st Half,223,05:26:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, rebound offensive",34-24,player_event,1,326.0,rebound,offensive,player,False
+6651810,1st Half,225,05:13:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, rebound defensive",34-24,player_event,1,313.0,rebound,defensive,player,False
+6651810,1st Half,233,04:37:00,Illinois,Duke,Duke,Team,"Team, rebound defensive team;",34-27,player_event,1,277.0,rebound,defensive,team,False
+6651810,1st Half,238,04:16:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",34-27,player_event,1,256.0,rebound,defensive,player,False
+6651810,1st Half,240,03:55:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, rebound defensive",34-27,player_event,1,235.0,rebound,defensive,player,False
+6651810,1st Half,244,03:49:00,Illinois,Duke,Duke,Team,"Team, rebound offensive team;",34-27,player_event,1,229.0,rebound,offensive,team,False
+6651810,1st Half,248,03:30:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, rebound defensive",34-27,player_event,1,210.0,rebound,defensive,player,False
+6651810,1st Half,250,03:03:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound defensive",34-27,player_event,1,183.0,rebound,defensive,player,False
+6651810,1st Half,252,02:44:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound offensive",34-27,player_event,1,164.0,rebound,offensive,player,False
+6651810,1st Half,254,02:44:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound offensive",34-27,player_event,1,164.0,rebound,offensive,player,False
+6651810,1st Half,264,02:23:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, rebound offensive",34-29,player_event,1,143.0,rebound,offensive,player,False
+6651810,1st Half,270,01:59:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound defensive",34-29,player_event,1,119.0,rebound,defensive,player,False
+6651810,1st Half,284,01:09:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound defensive",39-29,player_event,1,69.0,rebound,defensive,player,False
+6651810,1st Half,296,00:06:50,Illinois,Duke,Illinois,Team,"Team, rebound offensivedeadball",41-32,player_event,1,6.5,rebound,offensive,team,True
+6651810,1st Half,301,00:00:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, rebound defensive",42-32,player_event,1,0.0,rebound,defensive,player,False
+6651810,2nd Half,11,19:42:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",42-32,player_event,2,1182.0,rebound,defensive,player,False
+6651810,2nd Half,13,19:22:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, rebound defensive",42-32,player_event,2,1162.0,rebound,defensive,player,False
+6651810,2nd Half,26,18:47:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, rebound offensive",44-32,player_event,2,1127.0,rebound,offensive,player,False
+6651810,2nd Half,31,18:46:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, rebound defensive",44-34,player_event,2,1126.0,rebound,defensive,player,False
+6651810,2nd Half,36,18:27:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, rebound offensive",44-34,player_event,2,1107.0,rebound,offensive,player,False
+6651810,2nd Half,38,18:22:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",44-34,player_event,2,1102.0,rebound,defensive,player,False
+6651810,2nd Half,40,18:05:00,Illinois,Duke,Duke,Team,"Team, rebound defensive team;",44-34,player_event,2,1085.0,rebound,defensive,team,False
+6651810,2nd Half,48,17:44:00,Illinois,Duke,Duke,Team,"Team, rebound offensivedeadball",44-34,player_event,2,1064.0,rebound,offensive,team,True
+6651810,2nd Half,54,17:13:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound offensive",46-35,player_event,2,1033.0,rebound,offensive,player,False
+6651810,2nd Half,60,16:53:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, rebound defensive",49-35,player_event,2,1013.0,rebound,defensive,player,False
+6651810,2nd Half,69,16:08:00,Illinois,Duke,Illinois,Team,"Team, rebound offensive team;",51-37,player_event,2,968.0,rebound,offensive,team,False
+6651810,2nd Half,79,16:00:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, rebound defensive",53-37,player_event,2,960.0,rebound,defensive,player,False
+6651810,2nd Half,104,14:48:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound offensive",58-42,player_event,2,888.0,rebound,offensive,player,False
+6651810,2nd Half,117,14:00:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",64-44,player_event,2,840.0,rebound,defensive,player,False
+6651810,2nd Half,122,13:53:00,Illinois,Duke,Illinois,Team,"Team, rebound offensivedeadball",65-44,player_event,2,833.0,rebound,offensive,team,True
+6651810,2nd Half,146,13:42:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, rebound defensive",66-45,player_event,2,822.0,rebound,defensive,player,False
+6651810,2nd Half,153,13:27:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound offensive",66-45,player_event,2,807.0,rebound,offensive,player,False
+6651810,2nd Half,157,13:27:00,Illinois,Duke,Illinois,Team,"Team, rebound offensivedeadball",66-45,player_event,2,807.0,rebound,offensive,team,True
+6651810,2nd Half,158,13:25:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",67-45,player_event,2,805.0,rebound,defensive,player,False
+6651810,2nd Half,162,13:15:00,Illinois,Duke,Duke,Team,"Team, rebound offensivedeadball",67-45,player_event,2,795.0,rebound,offensive,team,True
+6651810,2nd Half,167,12:45:00,Illinois,Duke,Duke,Team,"Team, rebound offensivedeadball",69-46,player_event,2,765.0,rebound,offensive,team,True
+6651810,2nd Half,175,12:42:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, rebound defensive",69-46,player_event,2,762.0,rebound,defensive,player,False
+6651810,2nd Half,180,12:10:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, rebound offensive",69-48,player_event,2,730.0,rebound,offensive,player,False
+6651810,2nd Half,182,12:06:00,Illinois,Duke,Duke,Drew Scharnowski,"Drew Scharnowski, rebound defensive",69-48,player_event,2,726.0,rebound,defensive,player,False
+6651810,2nd Half,185,11:57:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",69-48,player_event,2,717.0,rebound,defensive,player,False
+6651810,2nd Half,200,11:15:00,Illinois,Duke,Illinois,Team,"Team, rebound offensivedeadball",71-51,player_event,2,675.0,rebound,offensive,team,True
+6651810,2nd Half,204,10:42:00,Illinois,Duke,Duke,Drew Scharnowski,"Drew Scharnowski, rebound defensive",72-54,player_event,2,642.0,rebound,defensive,player,False
+6651810,2nd Half,211,10:11:00,Illinois,Duke,Illinois,Jason Jakstys,"Jason Jakstys, rebound offensive",72-56,player_event,2,611.0,rebound,offensive,player,False
+6651810,2nd Half,213,10:04:00,Illinois,Duke,Duke,Team,"Team, rebound offensive team;",74-56,player_event,2,604.0,rebound,offensive,team,False
+6651810,2nd Half,214,10:04:00,Illinois,Duke,Duke,Team,"Team, rebound offensivedeadball",74-56,player_event,2,604.0,rebound,offensive,team,True
+6651810,2nd Half,223,09:50:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",74-57,player_event,2,590.0,rebound,defensive,player,False
+6651810,2nd Half,229,09:22:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",74-60,player_event,2,562.0,rebound,defensive,player,False
+6651810,2nd Half,237,09:18:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",74-62,player_event,2,558.0,rebound,defensive,player,False
+6651810,2nd Half,256,08:05:00,Illinois,Duke,Illinois,Team,"Team, rebound defensive team;",80-64,player_event,2,485.0,rebound,defensive,team,False
+6651810,2nd Half,259,07:52:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, rebound offensive",80-64,player_event,2,472.0,rebound,offensive,player,False
+6651810,2nd Half,265,07:50:00,Illinois,Duke,Illinois,Team,"Team, rebound offensivedeadball",80-64,player_event,2,470.0,rebound,offensive,team,True
+6651810,2nd Half,269,07:36:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",81-64,player_event,2,456.0,rebound,defensive,player,False
+6651810,2nd Half,273,07:21:00,Illinois,Duke,Illinois,Team,"Team, rebound offensive team;",81-64,player_event,2,441.0,rebound,offensive,team,False
+6651810,2nd Half,276,07:09:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",81-64,player_event,2,429.0,rebound,defensive,player,False
+6651810,2nd Half,278,06:46:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound offensive",81-64,player_event,2,406.0,rebound,offensive,player,False
+6651810,2nd Half,282,06:28:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",84-64,player_event,2,388.0,rebound,defensive,player,False
+6651810,2nd Half,297,05:24:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, rebound offensive",88-66,player_event,2,324.0,rebound,offensive,player,False
+6651810,2nd Half,301,05:00:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, rebound defensive",88-69,player_event,2,300.0,rebound,defensive,player,False
+6651810,2nd Half,312,04:20:00,Illinois,Duke,Duke,Team,"Team, rebound defensive team;",90-71,player_event,2,260.0,rebound,defensive,team,False
+6651810,2nd Half,314,04:10:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",90-71,player_event,2,250.0,rebound,defensive,player,False
+6651810,2nd Half,329,03:03:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, rebound defensive",92-73,player_event,2,183.0,rebound,defensive,player,False
+6651810,2nd Half,347,02:01:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",96-76,player_event,2,121.0,rebound,defensive,player,False
+6651810,2nd Half,351,01:47:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",98-76,player_event,2,107.0,rebound,defensive,player,False
+6651810,2nd Half,355,01:22:00,Illinois,Duke,Illinois,Team,"Team, rebound offensivedeadball",98-76,player_event,2,82.0,rebound,offensive,team,True
+6651810,2nd Half,370,00:00:00,Illinois,Duke,Illinois,Team,"Team, rebound defensive team;",99-78,player_event,2,0.0,rebound,defensive,team,False

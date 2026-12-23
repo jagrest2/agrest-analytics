@@ -1,0 +1,126 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,shot_value,shot_result,shot_fastbreak,shot_second_chance,shot_from_turnover,shot_in_paint,shot_blocked
+6650999,1st Half,19:20,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., 2pt layup fromturnover;pointsinthepaint;  made",0-2,player_event,5,1,1160.0,two_point_shot,2,made,False,False,True,True,False
+6650999,1st Half,19:10,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 3pt jumpshot   made",3-2,player_event,7,1,1150.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,18:41,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 3pt jumpshot   made",3-5,player_event,9,1,1121.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,18:15,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot fromturnover;  missed",3-5,player_event,12,1,1095.0,three_point_shot,3,missed,False,False,True,False,False
+6650999,1st Half,18:04,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 3pt jumpshot   made",6-5,player_event,14,1,1084.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,17:46,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, 3pt jumpshot   made",6-8,player_event,16,1,1066.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,17:39,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt layup pointsinthepaint;fastbreak;  made",8-8,player_event,17,1,1059.0,two_point_shot,2,made,True,False,False,True,False
+6650999,1st Half,17:29,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, 2pt jumpshot   made",8-10,player_event,19,1,1049.0,two_point_shot,2,made,False,False,False,False,False
+6650999,1st Half,17:18,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 3pt jumpshot   missed",8-10,player_event,21,1,1038.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,16:56,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 3pt jumpshot   missed",8-10,player_event,23,1,1016.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,16:08,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 2pt layup fromturnover;pointsinthepaint;  made",8-12,player_event,28,1,968.0,two_point_shot,2,made,False,False,True,True,False
+6650999,1st Half,15:56,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt jumpshot pointsinthepaint;  made",10-12,player_event,30,1,956.0,two_point_shot,2,made,False,False,False,True,False
+6650999,1st Half,15:32,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot   made",10-15,player_event,31,1,932.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,15:08,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt layup pointsinthepaint;  missed",10-15,player_event,36,1,908.0,two_point_shot,2,missed,False,False,False,True,False
+6650999,1st Half,14:58,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 2pt jumpshot 2ndchance;  missed",10-15,player_event,38,1,898.0,two_point_shot,2,missed,False,True,False,False,False
+6650999,1st Half,14:52,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 2pt jumpshot fastbreak;  made",10-17,player_event,40,1,892.0,two_point_shot,2,made,True,False,False,False,False
+6650999,1st Half,14:31,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 3pt jumpshot   missed",10-17,player_event,41,1,871.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,14:26,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 3pt jumpshot 2ndchance;  missed",10-17,player_event,53,1,866.0,three_point_shot,3,missed,False,True,False,False,False
+6650999,1st Half,13:56,Siena,Seton Hall,Seton Hall,Del Jones,"Del Jones, 2pt layup fromturnover;pointsinthepaint;  missed",10-17,player_event,57,1,836.0,two_point_shot,2,missed,False,False,True,True,False
+6650999,1st Half,13:28,Siena,Seton Hall,Seton Hall,Del Jones,"Del Jones, 3pt jumpshot fromturnover;  missed",10-17,player_event,62,1,808.0,three_point_shot,3,missed,False,False,True,False,False
+6650999,1st Half,13:11,Siena,Seton Hall,Seton Hall,Mayar Wol,"Mayar Wol, 3pt jumpshot fromturnover;  made",10-20,player_event,66,1,791.0,three_point_shot,3,made,False,False,True,False,False
+6650999,1st Half,12:46,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt layup pointsinthepaint;blocked;  missed",10-20,player_event,68,1,766.0,two_point_shot,2,missed,False,False,False,True,True
+6650999,1st Half,12:25,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., 2pt layup pointsinthepaint;  made",10-22,player_event,79,1,745.0,two_point_shot,2,made,False,False,False,True,False
+6650999,1st Half,12:04,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt layup pointsinthepaint;  made",12-22,player_event,81,1,724.0,two_point_shot,2,made,False,False,False,True,False
+6650999,1st Half,11:25,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 3pt jumpshot fromturnover;  made",15-22,player_event,90,1,685.0,three_point_shot,3,made,False,False,True,False,False
+6650999,1st Half,11:15,Siena,Seton Hall,Seton Hall,Rodney Brown Jr.,"Rodney Brown Jr., 3pt jumpshot   missed",15-22,player_event,92,1,675.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,11:09,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., 2pt layup pointsinthepaint;fastbreak;  made",17-22,player_event,94,1,669.0,two_point_shot,2,made,True,False,False,True,False
+6650999,1st Half,10:45,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., 2pt layup pointsinthepaint;  made",17-24,player_event,96,1,645.0,two_point_shot,2,made,False,False,False,True,False
+6650999,1st Half,10:30,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 3pt jumpshot   missed",17-24,player_event,104,1,630.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,10:11,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt jumpshot 2ndchance;pointsinthepaint;  made",19-24,player_event,106,1,611.0,two_point_shot,2,made,False,True,False,True,False
+6650999,1st Half,09:42,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot   made",19-27,player_event,116,1,582.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,09:29,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., 2pt layup pointsinthepaint;  made",21-27,player_event,118,1,569.0,two_point_shot,2,made,False,False,False,True,False
+6650999,1st Half,09:01,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, 2pt jumpshot   missed",21-27,player_event,120,1,541.0,two_point_shot,2,missed,False,False,False,False,False
+6650999,1st Half,08:56,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, 3pt jumpshot 2ndchance;  missed",21-27,player_event,122,1,536.0,three_point_shot,3,missed,False,True,False,False,False
+6650999,1st Half,08:25,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, 3pt jumpshot   missed",23-27,player_event,132,1,505.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,08:14,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 3pt jumpshot 2ndchance;  missed",23-27,player_event,134,1,494.0,three_point_shot,3,missed,False,True,False,False,False
+6650999,1st Half,08:06,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, 3pt jumpshot fromturnover;  missed",23-27,player_event,137,1,486.0,three_point_shot,3,missed,False,False,True,False,False
+6650999,1st Half,07:48,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, 2pt layup pointsinthepaint;  missed",23-27,player_event,139,1,468.0,two_point_shot,2,missed,False,False,False,True,False
+6650999,1st Half,07:32,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., 2pt alleyoop pointsinthepaint;  missed",23-27,player_event,141,1,452.0,two_point_shot,2,missed,False,False,False,True,False
+6650999,1st Half,07:20,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, 3pt jumpshot   made",23-30,player_event,143,1,440.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,06:59,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 2pt layup fromturnover;pointsinthepaint;  made",23-32,player_event,152,1,419.0,two_point_shot,2,made,False,False,True,True,False
+6650999,1st Half,06:40,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt turnaroundjumpshot pointsinthepaint;  made",25-32,player_event,154,1,400.0,two_point_shot,2,made,False,False,False,True,False
+6650999,1st Half,06:20,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, 3pt jumpshot   made",25-35,player_event,155,1,380.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,06:06,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 3pt jumpshot   missed",25-35,player_event,157,1,366.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,05:44,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 3pt jumpshot   missed",25-35,player_event,159,1,344.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,05:34,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 3pt jumpshot   made",28-35,player_event,161,1,334.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,05:16,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 2pt jumpshot pointsinthepaint;  missed",28-35,player_event,163,1,316.0,two_point_shot,2,missed,False,False,False,True,False
+6650999,1st Half,05:03,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt layup pointsinthepaint;  made",30-35,player_event,165,1,303.0,two_point_shot,2,made,False,False,False,True,False
+6650999,1st Half,04:49,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 2pt jumpshot   made",30-37,player_event,170,1,289.0,two_point_shot,2,made,False,False,False,False,False
+6650999,1st Half,04:37,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt layup pointsinthepaint;  made",32-37,player_event,172,1,277.0,two_point_shot,2,made,False,False,False,True,False
+6650999,1st Half,04:16,Siena,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, 3pt jumpshot   made",32-40,player_event,174,1,256.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,03:54,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 2pt layup pointsinthepaint;  missed",32-40,player_event,176,1,234.0,two_point_shot,2,missed,False,False,False,True,False
+6650999,1st Half,03:50,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",32-40,player_event,178,1,230.0,two_point_shot,2,missed,False,True,False,True,False
+6650999,1st Half,03:39,Siena,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, 3pt jumpshot   made",32-43,player_event,180,1,219.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,03:28,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 3pt jumpshot   made",35-43,player_event,182,1,208.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,02:55,Siena,Seton Hall,Seton Hall,Ilay Dolinski,"Ilay Dolinski, 2pt jumpshot   missed",35-43,player_event,189,1,175.0,two_point_shot,2,missed,False,False,False,False,False
+6650999,1st Half,02:47,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, 3pt jumpshot   made",38-43,player_event,191,1,167.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,02:09,Siena,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, 3pt jumpshot   missed",38-43,player_event,195,1,129.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,01:52,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, 3pt jumpshot   missed",38-43,player_event,203,1,112.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,00:50,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot   made",40-47,player_event,218,1,50.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,00:41,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 3pt jumpshot   made",43-47,player_event,220,1,41.0,three_point_shot,3,made,False,False,False,False,False
+6650999,1st Half,00:04,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot   missed",43-47,player_event,222,1,4.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,1st Half,00:00,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 3pt jumpshot   missed",43-47,player_event,224,1,0.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,19:27,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 2pt layup pointsinthepaint;  made",43-49,player_event,20,2,1167.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,19:04,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt hookshot pointsinthepaint;  made",45-49,player_event,22,2,1144.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,18:40,Siena,Seton Hall,Seton Hall,Del Jones,"Del Jones, 2pt jumpshot   made",45-51,player_event,23,2,1120.0,two_point_shot,2,made,False,False,False,False,False
+6650999,2nd Half,18:17,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt jumpshot pointsinthepaint;  missed",45-51,player_event,26,2,1097.0,two_point_shot,2,missed,False,False,False,True,False
+6650999,2nd Half,18:14,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt layup 2ndchance;pointsinthepaint;blocked;  missed",45-51,player_event,28,2,1094.0,two_point_shot,2,missed,False,True,False,True,True
+6650999,2nd Half,18:11,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 3pt jumpshot 2ndchance;  made",48-51,player_event,31,2,1091.0,three_point_shot,3,made,False,True,False,False,False
+6650999,2nd Half,17:35,Siena,Seton Hall,Seton Hall,Del Jones,"Del Jones, 2pt jumpshot   missed",48-51,player_event,37,2,1055.0,two_point_shot,2,missed,False,False,False,False,False
+6650999,2nd Half,17:29,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt layup pointsinthepaint;fastbreak;  made",50-51,player_event,39,2,1049.0,two_point_shot,2,made,True,False,False,True,False
+6650999,2nd Half,17:13,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot   missed",50-51,player_event,41,2,1033.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,16:49,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",54-51,player_event,51,2,1009.0,two_point_shot,2,made,True,False,True,True,False
+6650999,2nd Half,16:14,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 2pt layup pointsinthepaint;  made",56-55,player_event,63,2,974.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,15:49,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 3pt jumpshot fromturnover;  made",59-55,player_event,69,2,949.0,three_point_shot,3,made,False,False,True,False,False
+6650999,2nd Half,15:12,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 3pt jumpshot   missed",59-57,player_event,80,2,912.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,14:46,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, 3pt jumpshot fromturnover;  made",62-57,player_event,86,2,886.0,three_point_shot,3,made,False,False,True,False,False
+6650999,2nd Half,14:23,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, 2pt layup pointsinthepaint;  made",62-59,player_event,88,2,863.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,13:51,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 3pt jumpshot   missed",64-59,player_event,97,2,831.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,13:23,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, 3pt jumpshot   missed",64-59,player_event,99,2,803.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,13:08,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 2pt jumpshot   made",64-61,player_event,101,2,788.0,two_point_shot,2,made,False,False,False,False,False
+6650999,2nd Half,12:43,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt layup pointsinthepaint;blocked;  missed",64-61,player_event,102,2,763.0,two_point_shot,2,missed,False,False,False,True,True
+6650999,2nd Half,12:34,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt jumpshot 2ndchance;  missed",64-61,player_event,105,2,754.0,two_point_shot,2,missed,False,True,False,False,False
+6650999,2nd Half,12:07,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, 2pt drivinglayup pointsinthepaint;  made",64-63,player_event,115,2,727.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,12:01,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., 2pt layup pointsinthepaint;fastbreak;  made",66-63,player_event,117,2,721.0,two_point_shot,2,made,True,False,False,True,False
+6650999,2nd Half,11:33,Siena,Seton Hall,Seton Hall,Mayar Wol,"Mayar Wol, 3pt jumpshot   made",66-66,player_event,119,2,693.0,three_point_shot,3,made,False,False,False,False,False
+6650999,2nd Half,11:12,Siena,Seton Hall,Siena,Parrish Edmond,"Parrish Edmond, Jr., 2pt layup pointsinthepaint;  made",68-66,player_event,121,2,672.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,10:49,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot   missed",69-66,player_event,128,2,649.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,10:42,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 2pt layup 2ndchance;pointsinthepaint;  made",69-68,player_event,130,2,642.0,two_point_shot,2,made,False,True,False,True,False
+6650999,2nd Half,10:36,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 3pt jumpshot   missed",69-68,player_event,131,2,636.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,10:31,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",69-68,player_event,133,2,631.0,two_point_shot,2,missed,False,True,False,True,False
+6650999,2nd Half,10:07,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 3pt jumpshot   missed",69-68,player_event,141,2,607.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,09:57,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 2pt layup pointsinthepaint;  made",71-68,player_event,143,2,597.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,09:49,Siena,Seton Hall,Seton Hall,Mihailo Petrovic,"Mihailo Petrovic, 2pt layup pointsinthepaint;  made",71-70,player_event,144,2,589.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,09:32,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt layup pointsinthepaint;  made",73-70,player_event,145,2,572.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,08:58,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt jumpshot fromturnover;pointsinthepaint;  missed",73-70,player_event,149,2,538.0,two_point_shot,2,missed,False,False,True,True,False
+6650999,2nd Half,08:34,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",73-73,player_event,158,2,514.0,two_point_shot,2,made,True,False,True,True,False
+6650999,2nd Half,08:09,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 3pt jumpshot   missed",74-74,player_event,173,2,489.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,07:49,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot   missed",74-74,player_event,175,2,469.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,07:49,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 3pt jumpshot   missed",74-74,player_event,176,2,469.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,07:21,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 2pt jumpshot   made",76-75,player_event,184,2,441.0,two_point_shot,2,made,False,False,False,False,False
+6650999,2nd Half,07:08,Siena,Seton Hall,Seton Hall,Kareem Thomas,"Kareem Thomas, 3pt jumpshot   missed",76-75,player_event,185,2,428.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,06:56,Siena,Seton Hall,Siena,Trent Egbiremolen,"Trent Egbiremolen, 2pt dunk pointsinthepaint;  made",78-75,player_event,187,2,416.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,06:27,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 3pt jumpshot   missed",78-75,player_event,189,2,387.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,06:16,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 3pt jumpshot 2ndchance;  missed",78-75,player_event,191,2,376.0,three_point_shot,3,missed,False,True,False,False,False
+6650999,2nd Half,05:57,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 3pt jumpshot   missed",78-75,player_event,201,2,357.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,05:42,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 2pt layup pointsinthepaint;  missed",78-76,player_event,212,2,342.0,two_point_shot,2,missed,False,False,False,True,False
+6650999,2nd Half,05:38,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",80-76,player_event,214,2,338.0,two_point_shot,2,made,False,True,False,True,False
+6650999,2nd Half,05:15,Siena,Seton Hall,Seton Hall,Terry Copeland Jr.,"Terry Copeland Jr., 2pt layup pointsinthepaint;blocked;  missed",80-76,player_event,215,2,315.0,two_point_shot,2,missed,False,False,False,True,True
+6650999,2nd Half,05:06,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 2pt jumpshot 2ndchance;  missed",80-76,player_event,218,2,306.0,two_point_shot,2,missed,False,True,False,False,False
+6650999,2nd Half,04:49,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 2pt layup pointsinthepaint;  missed",80-76,player_event,226,2,289.0,two_point_shot,2,missed,False,False,False,True,False
+6650999,2nd Half,04:45,Siena,Seton Hall,Seton Hall,Elijah Fisher,"Elijah Fisher, 2pt layup 2ndchance;pointsinthepaint;  made",80-78,player_event,228,2,285.0,two_point_shot,2,made,False,True,False,True,False
+6650999,2nd Half,04:32,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 2pt drivinglayup pointsinthepaint;  made",82-78,player_event,233,2,272.0,two_point_shot,2,made,False,False,False,True,False
+6650999,2nd Half,04:11,Siena,Seton Hall,Seton Hall,Simeon Wilcher,"Simeon Wilcher, 2pt jumpshot   missed",82-78,player_event,235,2,251.0,two_point_shot,2,missed,False,False,False,False,False
+6650999,2nd Half,02:21,Siena,Seton Hall,Seton Hall,Devin Williams,"Devin Williams, 2pt layup fromturnover;pointsinthepaint;  made",82-83,player_event,254,2,141.0,two_point_shot,2,made,False,False,True,True,False
+6650999,2nd Half,02:06,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 2pt layup pointsinthepaint;blocked;  missed",82-83,player_event,257,2,126.0,two_point_shot,2,missed,False,False,False,True,True
+6650999,2nd Half,01:59,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made",82-85,player_event,261,2,119.0,two_point_shot,2,made,True,False,True,True,False
+6650999,2nd Half,01:41,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, 3pt jumpshot   missed",82-85,player_event,263,2,101.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,01:04,Siena,Seton Hall,Seton Hall,Roddie Anderson III,"Roddie Anderson III, 2pt jumpshot   missed",83-85,player_event,271,2,64.0,two_point_shot,2,missed,False,False,False,False,False
+6650999,2nd Half,00:45,Siena,Seton Hall,Seton Hall,Trey Parker,"Trey Parker, 2pt jumpshot 2ndchance;pointsinthepaint;  made",83-87,player_event,273,2,45.0,two_point_shot,2,made,False,True,False,True,False
+6650999,2nd Half,00:28,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 2pt layup pointsinthepaint;blocked;  missed",83-88,player_event,284,2,28.0,two_point_shot,2,missed,False,False,False,True,True
+6650999,2nd Half,00:28,Siena,Seton Hall,Siena,Reid Ducharme,"Reid Ducharme, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",85-88,player_event,286,2,28.0,two_point_shot,2,made,False,True,False,True,False
+6650999,2nd Half,00:19,Siena,Seton Hall,Siena,Pace Prosser,"Pace Prosser, 3pt jumpshot   missed",85-89,player_event,301,2,19.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,00:08,Siena,Seton Hall,Siena,Brendan Coyle,"Brendan Coyle, 3pt jumpshot   missed",85-91,player_event,307,2,8.0,three_point_shot,3,missed,False,False,False,False,False
+6650999,2nd Half,00:01,Siena,Seton Hall,Siena,Tim Ibukunoluwa,"Tim Ibukunoluwa, 3pt jumpshot   made",89-92,player_event,319,2,1.0,three_point_shot,3,made,False,False,False,False,False

@@ -1,0 +1,1963 @@
+
+import argparse
+import re
+import unicodedata
+from pathlib import Path
+
+import pandas as pd
+from bs4 import BeautifulSoup
+
+
+# --------------------------------------------------
+# SETTINGS
+# --------------------------------------------------
+
+GAME_ID = 6636461
+
+BASE_DIR = Path(__file__).resolve().parent
+INPUT_FILE = BASE_DIR / "ncaa_pbp_test" / f"{GAME_ID}_raw.html"
+OUTPUT_FILE = BASE_DIR / "ncaa_pbp_test" / f"{GAME_ID}_plays_parsed.csv"
+
+
+def get_period_number(period, base_periods=4):
+    period_lower = str(period).strip().lower()
+
+    period_map = {
+        "1st period": 1,
+        "2nd period": 2,
+        "3rd period": 3,
+        "4th period": 4,
+        "1st quarter": 1,
+        "2nd quarter": 2,
+        "3rd quarter": 3,
+        "4th quarter": 4,
+        "1st half": 1,
+        "2nd half": 2,
+    }
+
+    if period_lower in period_map:
+        return period_map[period_lower]
+
+    if period_lower in {"ot", "overtime"}:
+        return base_periods + 1
+
+    ot_match = re.search(r"(\d+)(?:st|nd|rd|th)?\s*(?:ot|overtime)", period_lower)
+
+    if ot_match:
+        return base_periods + int(ot_match.group(1))
+
+    return None
+
+
+def clock_to_seconds(clock):
+    """
+    Convert NCAA MM:SS:hundredths clock into seconds remaining.
+
+    Example:
+    09:56:00 = 596.00 seconds
+    00:49:70 = 49.70 seconds
+
+    Returns None for invalid or missing clocks.
+    """
+
+    if not clock:
+        return None
+
+    match = re.fullmatch(r"(\d+):(\d{2})(?:[:.](\d{1,2}))?", clock.strip())
+
+    if not match:
+        return None
+
+    minutes = int(match.group(1))
+    seconds = int(match.group(2))
+    hundredths = int((match.group(3) or "0").ljust(2, "0"))
+
+    if seconds >= 60 or hundredths >= 100:
+        return None
+
+    return minutes * 60 + seconds + hundredths / 100
+
+
+def classify_event(event_text, row_type):
+    text = event_text.lower()
+    if "substitution" in text or "subbing" in text:
+        return "substitution"
+    if row_type == "game_marker":
+        return "game_marker"
+
+    if "jumpball" in text:
+        return "jump_ball"
+
+    if "foulon" in text:
+        return "foul_drawn"
+
+    if "foul" in text:
+        return "foul_committed"
+
+    if "freethrow" in text:
+        return "free_throw"
+
+    if "3pt" in text or "3-point" in text:
+        return "three_point_shot"
+
+    if "2pt" in text or "2-point" in text:
+        return "two_point_shot"
+
+    if "rebound" in text:
+        return "rebound"
+
+    if "assist" in text:
+        return "assist"
+
+    if "turnover" in text:
+        return "turnover"
+
+    if "steal" in text:
+        return "steal"
+
+    if "block" in text:
+        return "block"
+
+
+    if "timeout" in text:
+        return "timeout"
+
+    if "violation" in text:
+        return "violation"
+
+    return "other"
+
+
+# --------------------------------------------------
+# LOAD HTML
+# --------------------------------------------------
+
+parser = argparse.ArgumentParser(description="Parse an NCAA play-by-play HTML file.")
+parser.add_argument("--game-id", type=int, default=GAME_ID)
+parser.add_argument("--input", type=Path, help="Path to saved NCAA play-by-play HTML.")
+parser.add_argument(
+    "--reference-minutes", type=Path,
+    help="Box-score CSV with team, player, and official_minutes (decimal minutes or MM:SS)."
+)
+parser.add_argument(
+    "--minutes-tolerance", type=float, default=1.0,
+    help="Maximum absolute difference in seconds for a match (default: 1)."
+)
+args = parser.parse_args()
+if not 0 <= args.minutes_tolerance < float("inf"):
+    parser.error("--minutes-tolerance must be finite and nonnegative")
+
+GAME_ID = args.game_id
+INPUT_FILE = args.input or BASE_DIR / "ncaa_pbp_test" / f"{GAME_ID}_raw.html"
+OUTPUT_FILE = INPUT_FILE.with_name(f"{GAME_ID}_plays_parsed.csv")
+
+with open(INPUT_FILE, "r", encoding="utf-8") as file:
+    soup = BeautifulSoup(file, "html.parser")
+
+
+# --------------------------------------------------
+# EXTRACT PERIOD CARDS
+# --------------------------------------------------
+
+for card in soup.find_all("div", class_="card"):
+    header = card.find("div", class_="card-header", recursive=False)
+
+    if header:
+        print(repr(header.get_text(" ", strip=True)))
+
+records = []
+
+for card in soup.find_all("div", class_="card"):
+
+    # Only accept direct children
+    header = card.find("div", class_="card-header", recursive=False)
+    body = card.find("div", class_="card-body", recursive=False)
+
+    if not header or not body:
+        continue
+
+    period = header.get_text(" ", strip=True)
+    period_lower = period.lower()
+
+    # Recognize men's halves, women's quarters, and overtime
+    is_game_period = bool(
+        re.search(r"(period|half|quarter|overtime|\bot\b)", period_lower, re.IGNORECASE)
+    )
+
+    if not is_game_period:
+        continue
+
+    table = body.find("table")
+
+    if not table:
+        continue
+
+    thead = table.find("thead", recursive=False)
+    tbody = table.find("tbody", recursive=False)
+
+    if not tbody:
+        continue
+
+    headers = thead.find_all("th") if thead else []
+
+    left_team = ""
+    right_team = ""
+
+    # Identify team names from table headers
+    if len(headers) >= 4:
+        left_team = headers[1].get_text(" ", strip=True)
+        right_team = headers[3].get_text(" ", strip=True)
+
+    # Process table rows
+    for row_number, row in enumerate(
+        tbody.find_all("tr", recursive=False), start=1
+    ):
+
+        cells = row.find_all("td", recursive=False)
+
+        if len(cells) < 2:
+            continue
+
+        clock = cells[0].get_text(" ", strip=True)
+
+        team = ""
+        player = ""
+        event_text = ""
+        score = ""
+
+        # Standard four-column play rows
+        if len(cells) >= 4:
+
+            home_cell = cells[1]
+            score_cell = cells[2]
+            away_cell = cells[3]
+
+            home_event = home_cell.get_text(" ", strip=True)
+            away_event = away_cell.get_text(" ", strip=True)
+
+            score = score_cell.get_text(" ", strip=True)
+
+            if home_event:
+                team = left_team
+                event_cell = home_cell
+
+            elif away_event:
+                team = right_team
+                event_cell = away_cell
+
+            else:
+                event_cell = None
+
+        # Game marker or alternate row structure
+        else:
+            event_cell = cells[1]
+
+        if event_cell:
+            event_text = event_cell.get_text(" ", strip=True)
+
+            bold = event_cell.find("b")
+
+            if bold:
+                player = bold.get_text(" ", strip=True).rstrip(",")
+
+        if player:
+            row_type = "player_event"
+        elif event_text:
+            row_type = "game_marker"
+        else:
+            row_type = "other"
+
+        records.append({
+            "game_id": GAME_ID,
+            "period": period,
+            "row_number": row_number,
+            "clock_raw": clock,
+            "left_team": left_team,
+            "right_team": right_team,
+            "team": team,
+            "player": player,
+            "event_text": event_text,
+            "score": score,
+            "row_type": row_type
+        })
+
+
+
+# --------------------------------------------------
+# EXPORT
+# --------------------------------------------------
+
+df = pd.DataFrame(records)
+
+# Add numeric period
+period_labels = " ".join(df["period"].dropna().astype(str)).lower()
+
+base_periods = 2 if re.search(r"\bhalf\b", period_labels) else 4
+
+df["period_number"] = df["period"].apply(
+    lambda period: get_period_number(period, base_periods)
+)
+
+# Convert original NCAA clock into seconds remaining
+df["clock_seconds_remaining"] = df["clock_raw"].apply(
+    clock_to_seconds
+)
+
+# Classify each event
+df["event_type"] = df.apply(
+    lambda row: classify_event(
+        row["event_text"],
+        row["row_type"]
+    ),
+    axis=1
+)
+
+# ==========================================
+# FOUL ANALYSIS
+# ==========================================
+
+# Keep all foul-related records, including both
+# the player committing the foul and the player
+# drawing the foul.
+foul_events = df[
+    df["event_type"].isin(["foul_committed", "foul_drawn"])
+].copy()
+
+
+# Identify the type of foul committed.
+def classify_foul_subtype(event_text):
+    text = event_text.lower()
+
+    if "flagrant" in text:
+        return "flagrant"
+    if "technical" in text:
+        return "technical"
+    if "offensive" in text:
+        return "offensive"
+    if "shooting" in text:
+        return "shooting"
+    if "personal" in text:
+        return "personal"
+
+    return "other"
+
+
+# Add subtype only to committed fouls.
+foul_events["foul_subtype"] = foul_events.apply(
+    lambda row: (
+        classify_foul_subtype(row["event_text"])
+        if row["event_type"] == "foul_committed"
+        else None
+    ),
+    axis=1
+)
+
+
+# Only count committed fouls when calculating
+# actual foul totals.
+committed_fouls = foul_events[
+    foul_events["event_type"] == "foul_committed"
+].copy()
+
+drawn_fouls = foul_events[
+    foul_events["event_type"] == "foul_drawn"
+].copy()
+
+
+# ==========================================
+# PLAYER FOUL TOTALS
+# ==========================================
+
+player_fouls = (
+    committed_fouls
+    .groupby(["team", "player"], as_index=False)
+    .agg(
+        fouls_committed=("event_type", "count"),
+        shooting_fouls=("foul_subtype",
+                        lambda x: (x == "shooting").sum()),
+        offensive_fouls=("foul_subtype",
+                         lambda x: (x == "offensive").sum()),
+        personal_fouls=("foul_subtype",
+                        lambda x: (x == "personal").sum())
+    )
+    .sort_values(
+        ["team", "fouls_committed"],
+        ascending=[True, False]
+    )
+)
+
+
+# ==========================================
+# TEAM FOUL TOTALS
+# ==========================================
+
+team_fouls = (
+    committed_fouls
+    .groupby("team", as_index=False)
+    .agg(
+        fouls_committed=("event_type", "count"),
+        shooting_fouls=("foul_subtype",
+                        lambda x: (x == "shooting").sum()),
+        offensive_fouls=("foul_subtype",
+                         lambda x: (x == "offensive").sum()),
+        personal_fouls=("foul_subtype",
+                        lambda x: (x == "personal").sum())
+    )
+)
+
+
+# ==========================================
+# FOUL OUTPUT FILES
+# ==========================================
+
+foul_events.to_csv(
+    OUTPUT_FILE.with_name("6626579_foul_events.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+player_fouls.to_csv(
+    OUTPUT_FILE.with_name("6626579_player_fouls.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+team_fouls.to_csv(
+    OUTPUT_FILE.with_name("6626579_team_fouls.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+
+# ==========================================
+# FREE THROW ANALYSIS
+# ==========================================
+
+import numpy as np
+
+free_throw_events = df[
+    df["event_type"] == "free_throw"
+].copy()
+
+# Extract attempt number and total attempts.
+free_throw_events["ft_attempt_number"] = (
+    free_throw_events["event_text"]
+    .str.extract(r"freethrow\s+(\d+)of")[0]
+    .astype("Int64")
+)
+
+free_throw_events["ft_total_attempts"] = (
+    free_throw_events["event_text"]
+    .str.extract(r"freethrow\s+\d+of(\d+)")[0]
+    .astype("Int64")
+)
+
+# Identify whether the shot was made or missed.
+free_throw_events["ft_result"] = np.select(
+    [
+        free_throw_events["event_text"].str.contains(
+            r"\bmade\b", case=False, na=False
+        ),
+        free_throw_events["event_text"].str.contains(
+            r"\bmissed\b", case=False, na=False
+        )
+    ],
+    ["made", "missed"],
+    default="unknown"
+)
+
+# Identify special free-throw situations.
+free_throw_events["ft_fastbreak"] = (
+    free_throw_events["event_text"].str.contains(
+        "fastbreak", case=False, na=False
+    )
+)
+
+free_throw_events["ft_second_chance"] = (
+    free_throw_events["event_text"].str.contains(
+        "2ndchance", case=False, na=False
+    )
+)
+
+free_throw_events["ft_from_turnover"] = (
+    free_throw_events["event_text"].str.contains(
+        "fromturnover", case=False, na=False
+    )
+)
+
+# ==========================================
+# PLAYER FREE THROW TOTALS
+# ==========================================
+
+player_free_throws = (
+    free_throw_events[
+        free_throw_events["ft_result"].isin(["made", "missed"])
+    ]
+    .groupby(["team", "player"], as_index=False)
+    .agg(
+        ft_attempts=("ft_result", "count"),
+        ft_made=("ft_result", lambda x: (x == "made").sum()),
+        ft_missed=("ft_result", lambda x: (x == "missed").sum())
+    )
+)
+
+player_free_throws["ft_percentage"] = (
+    player_free_throws["ft_made"]
+    / player_free_throws["ft_attempts"]
+    * 100
+).round(1)
+
+player_free_throws = player_free_throws.sort_values(
+    ["team", "ft_attempts"],
+    ascending=[True, False]
+)
+
+# ==========================================
+# TEAM FREE THROW TOTALS
+# ==========================================
+
+team_free_throws = (
+    free_throw_events[
+        free_throw_events["ft_result"].isin(["made", "missed"])
+    ]
+    .groupby("team", as_index=False)
+    .agg(
+        ft_attempts=("ft_result", "count"),
+        ft_made=("ft_result", lambda x: (x == "made").sum()),
+        ft_missed=("ft_result", lambda x: (x == "missed").sum())
+    )
+)
+
+team_free_throws["ft_percentage"] = (
+    team_free_throws["ft_made"]
+    / team_free_throws["ft_attempts"]
+    * 100
+).round(1)
+
+# ==========================================
+# FREE THROW OUTPUT FILES
+# ==========================================
+
+free_throw_events.to_csv(
+    OUTPUT_FILE.with_name("6626579_free_throw_events.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+player_free_throws.to_csv(
+    OUTPUT_FILE.with_name("6626579_player_free_throws.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+team_free_throws.to_csv(
+    OUTPUT_FILE.with_name("6626579_team_free_throws.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+# ==========================================
+# REBOUND ANALYSIS
+# ==========================================
+
+rebound_events = df[
+    df["event_type"] == "rebound"
+].copy()
+
+# Identify offensive vs. defensive rebounds.
+rebound_events["rebound_type"] = (
+    rebound_events["event_text"]
+    .str.extract(r"rebound\s+(offensive|defensive)", flags=2)[0]
+    .str.lower()
+)
+
+# Identify whether the rebound belongs to a player or the team.
+rebound_events["rebound_credit_type"] = np.where(
+    rebound_events["player"].str.lower() == "team",
+    "team",
+    "player"
+)
+
+# Identify dead-ball rebounds.
+rebound_events["rebound_deadball"] = (
+    rebound_events["event_text"]
+    .str.contains("deadball", case=False, na=False)
+)
+
+# ==========================================
+# PLAYER REBOUND TOTALS
+# ==========================================
+
+player_rebounds = (
+    rebound_events[
+        (rebound_events["rebound_credit_type"] == "player")
+        & (rebound_events["rebound_type"].isin(["offensive", "defensive"]))
+    ]
+    .groupby(["team", "player"], as_index=False)
+    .agg(
+        offensive_rebounds=(
+            "rebound_type",
+            lambda x: (x == "offensive").sum()
+        ),
+        defensive_rebounds=(
+            "rebound_type",
+            lambda x: (x == "defensive").sum()
+        )
+    )
+)
+
+player_rebounds["total_rebounds"] = (
+    player_rebounds["offensive_rebounds"]
+    + player_rebounds["defensive_rebounds"]
+)
+
+player_rebounds = player_rebounds.sort_values(
+    ["team", "total_rebounds", "offensive_rebounds"],
+    ascending=[True, False, False]
+)
+
+# ==========================================
+# TEAM REBOUND TOTALS
+# ==========================================
+
+# Exclude dead-ball team rebound markers.
+valid_team_rebounds = rebound_events[
+    ~(
+        (rebound_events["rebound_credit_type"] == "team")
+        & (rebound_events["rebound_deadball"])
+    )
+].copy()
+
+team_rebounds = (
+    valid_team_rebounds[
+        valid_team_rebounds["rebound_type"].isin(
+            ["offensive", "defensive"]
+        )
+    ]
+    .groupby("team", as_index=False)
+    .agg(
+        offensive_rebounds=(
+            "rebound_type",
+            lambda x: (x == "offensive").sum()
+        ),
+        defensive_rebounds=(
+            "rebound_type",
+            lambda x: (x == "defensive").sum()
+        ),
+        player_offensive_rebounds=(
+            "rebound_type",
+            lambda x: (
+                (x == "offensive")
+                & (
+                    valid_team_rebounds.loc[
+                        x.index, "rebound_credit_type"
+                    ] == "player"
+                )
+            ).sum()
+        ),
+        player_defensive_rebounds=(
+            "rebound_type",
+            lambda x: (
+                (x == "defensive")
+                & (
+                    valid_team_rebounds.loc[
+                        x.index, "rebound_credit_type"
+                    ] == "player"
+                )
+            ).sum()
+        ),
+        team_offensive_rebounds=(
+            "rebound_type",
+            lambda x: (
+                (x == "offensive")
+                & (
+                    valid_team_rebounds.loc[
+                        x.index, "rebound_credit_type"
+                    ] == "team"
+                )
+            ).sum()
+        ),
+        team_defensive_rebounds=(
+            "rebound_type",
+            lambda x: (
+                (x == "defensive")
+                & (
+                    valid_team_rebounds.loc[
+                        x.index, "rebound_credit_type"
+                    ] == "team"
+                )
+            ).sum()
+        )
+    )
+)
+
+team_rebounds["total_rebounds"] = (
+    team_rebounds["offensive_rebounds"]
+    + team_rebounds["defensive_rebounds"]
+)
+
+# ==========================================
+# REBOUND OUTPUT FILES
+# ==========================================
+
+rebound_events.to_csv(
+    OUTPUT_FILE.with_name("6626579_rebound_events.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+player_rebounds.to_csv(
+    OUTPUT_FILE.with_name("6626579_player_rebounds.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+team_rebounds.to_csv(
+    OUTPUT_FILE.with_name("6626579_team_rebounds.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+# ==========================================
+# ASSIST ANALYSIS
+# ==========================================
+
+assist_events = df[
+    df["event_type"] == "assist"
+].copy()
+
+# ==========================================
+# PLAYER ASSIST TOTALS
+# ==========================================
+
+player_assists = (
+    assist_events
+    .groupby(["team", "player"], as_index=False)
+    .agg(
+        assists=("event_type", "count")
+    )
+)
+
+player_assists = player_assists.sort_values(
+    ["team", "assists"],
+    ascending=[True, False]
+)
+
+# ==========================================
+# TEAM ASSIST TOTALS
+# ==========================================
+
+team_assists = (
+    assist_events
+    .groupby("team", as_index=False)
+    .agg(
+        assists=("event_type", "count")
+    )
+)
+
+# ==========================================
+# ASSIST OUTPUT FILES
+# ==========================================
+
+assist_events.to_csv(
+    OUTPUT_FILE.with_name("6626579_assist_events.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+player_assists.to_csv(
+    OUTPUT_FILE.with_name("6626579_player_assists.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+team_assists.to_csv(
+    OUTPUT_FILE.with_name("6626579_team_assists.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+# ==========================================
+# FIELD GOAL ANALYSIS
+# ==========================================
+
+field_goal_events = df[
+    df["event_type"].isin([
+        "two_point_shot",
+        "three_point_shot"
+    ])
+].copy()
+
+# Identify shot value.
+field_goal_events["shot_value"] = np.where(
+    field_goal_events["event_type"] == "three_point_shot",
+    3,
+    2
+)
+
+# Identify shot outcome.
+field_goal_events["shot_result"] = np.select(
+    [
+        field_goal_events["event_text"].str.contains(
+            r"\bmade\b", case=False, na=False
+        ),
+        field_goal_events["event_text"].str.contains(
+            r"\bmissed\b", case=False, na=False
+        )
+    ],
+    ["made", "missed"],
+    default="unknown"
+)
+
+# Identify special shot situations.
+field_goal_events["shot_fastbreak"] = (
+    field_goal_events["event_text"].str.contains(
+        "fastbreak", case=False, na=False
+    )
+)
+
+field_goal_events["shot_second_chance"] = (
+    field_goal_events["event_text"].str.contains(
+        "2ndchance", case=False, na=False
+    )
+)
+
+field_goal_events["shot_from_turnover"] = (
+    field_goal_events["event_text"].str.contains(
+        "fromturnover", case=False, na=False
+    )
+)
+
+field_goal_events["shot_in_paint"] = (
+    field_goal_events["event_text"].str.contains(
+        "pointsinthepaint", case=False, na=False
+    )
+)
+
+field_goal_events["shot_blocked"] = (
+    field_goal_events["event_text"].str.contains(
+        "blocked", case=False, na=False
+    )
+)
+
+# ==========================================
+# PLAYER FIELD GOAL TOTALS
+# ==========================================
+
+valid_shots = field_goal_events[
+    field_goal_events["shot_result"].isin(["made", "missed"])
+].copy()
+
+player_field_goals = (
+    valid_shots
+    .groupby(["team", "player"], as_index=False)
+    .agg(
+        fga=("shot_result", "count"),
+        fgm=("shot_result", lambda x: (x == "made").sum()),
+        fg3a=("shot_value", lambda x: (x == 3).sum()),
+        fg3m=("shot_value", lambda x: (
+            (x == 3) & (valid_shots.loc[x.index, "shot_result"] == "made")
+        ).sum()),
+        fg2a=("shot_value", lambda x: (x == 2).sum()),
+        fg2m=("shot_value", lambda x: (
+            (x == 2) & (valid_shots.loc[x.index, "shot_result"] == "made")
+        ).sum())
+    )
+)
+
+player_field_goals["fg_percentage"] = (
+    player_field_goals["fgm"] / player_field_goals["fga"] * 100
+).round(1)
+
+player_field_goals["fg2_percentage"] = (
+    player_field_goals["fg2m"] / player_field_goals["fg2a"] * 100
+).round(1)
+
+player_field_goals["fg3_percentage"] = (
+    player_field_goals["fg3m"] / player_field_goals["fg3a"] * 100
+).round(1)
+
+player_field_goals = player_field_goals.sort_values(
+    ["team", "fgm", "fga"],
+    ascending=[True, False, False]
+)
+
+# ==========================================
+# TEAM FIELD GOAL TOTALS
+# ==========================================
+
+team_field_goals = (
+    valid_shots
+    .groupby("team", as_index=False)
+    .agg(
+        fga=("shot_result", "count"),
+        fgm=("shot_result", lambda x: (x == "made").sum()),
+        fg3a=("shot_value", lambda x: (x == 3).sum()),
+        fg3m=("shot_value", lambda x: (
+            (x == 3) & (valid_shots.loc[x.index, "shot_result"] == "made")
+        ).sum()),
+        fg2a=("shot_value", lambda x: (x == 2).sum()),
+        fg2m=("shot_value", lambda x: (
+            (x == 2) & (valid_shots.loc[x.index, "shot_result"] == "made")
+        ).sum())
+    )
+)
+
+team_field_goals["fg_percentage"] = (
+    team_field_goals["fgm"] / team_field_goals["fga"] * 100
+).round(1)
+
+team_field_goals["fg2_percentage"] = (
+    team_field_goals["fg2m"] / team_field_goals["fg2a"] * 100
+).round(1)
+
+team_field_goals["fg3_percentage"] = (
+    team_field_goals["fg3m"] / team_field_goals["fg3a"] * 100
+).round(1)
+
+# ==========================================
+# FIELD GOAL OUTPUT FILES
+# ==========================================
+
+field_goal_events.to_csv(
+    OUTPUT_FILE.with_name("6626579_field_goal_events.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+player_field_goals.to_csv(
+    OUTPUT_FILE.with_name("6626579_player_field_goals.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+team_field_goals.to_csv(
+    OUTPUT_FILE.with_name("6626579_team_field_goals.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+# ==========================================
+# TURNOVER ANALYSIS
+# ==========================================
+
+turnover_events = df[
+    df["event_type"] == "turnover"
+].copy()
+
+# Identify whether the turnover is credited to a player or team.
+turnover_events["turnover_credit_type"] = np.where(
+    turnover_events["player"].str.lower() == "team",
+    "team",
+    "player"
+)
+
+# Classify turnover type.
+turnover_text = turnover_events["event_text"].str.lower()
+
+turnover_events["turnover_type"] = np.select(
+    [
+        turnover_text.str.contains("badpass", na=False),
+        turnover_text.str.contains("lostball", na=False),
+        turnover_text.str.contains("offensive", na=False),
+        turnover_text.str.contains("travel", na=False),
+        turnover_text.str.contains("dribbling", na=False),
+        turnover_text.str.contains("10sec", na=False)
+    ],
+    [
+        "bad_pass",
+        "lost_ball",
+        "offensive",
+        "travel",
+        "dribbling",
+        "10_second_violation"
+    ],
+    default="other"
+)
+
+# ==========================================
+# PLAYER TURNOVER TOTALS
+# ==========================================
+
+player_turnover_events = turnover_events[
+    turnover_events["turnover_credit_type"] == "player"
+].copy()
+
+player_turnovers = (
+    player_turnover_events
+    .groupby(["team", "player"], as_index=False)
+    .agg(
+        turnovers=("turnover_type", "count"),
+        bad_passes=("turnover_type", lambda x: (x == "bad_pass").sum()),
+        lost_balls=("turnover_type", lambda x: (x == "lost_ball").sum()),
+        offensive_turnovers=("turnover_type", lambda x: (x == "offensive").sum()),
+        travels=("turnover_type", lambda x: (x == "travel").sum()),
+        dribbling_violations=("turnover_type", lambda x: (x == "dribbling").sum()),
+        other_turnovers=("turnover_type", lambda x: (x == "other").sum())
+    )
+)
+
+player_turnovers = player_turnovers.sort_values(
+    ["team", "turnovers"],
+    ascending=[True, False]
+)
+
+# ==========================================
+# TEAM TURNOVER TOTALS
+# ==========================================
+
+team_turnovers = (
+    turnover_events
+    .groupby("team", as_index=False)
+    .agg(
+        total_turnovers=("turnover_type", "count"),
+        player_turnovers=("turnover_credit_type", lambda x: (x == "player").sum()),
+        team_credited_turnovers=("turnover_credit_type", lambda x: (x == "team").sum()),
+        bad_passes=("turnover_type", lambda x: (x == "bad_pass").sum()),
+        lost_balls=("turnover_type", lambda x: (x == "lost_ball").sum()),
+        offensive_turnovers=("turnover_type", lambda x: (x == "offensive").sum()),
+        travels=("turnover_type", lambda x: (x == "travel").sum()),
+        dribbling_violations=("turnover_type", lambda x: (x == "dribbling").sum()),
+        other_turnovers=("turnover_type", lambda x: (x == "other").sum())
+    )
+)
+
+# ==========================================
+# OUTPUT FILES
+# ==========================================
+
+turnover_events.to_csv(
+    OUTPUT_FILE.with_name("6626579_turnover_events.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+player_turnovers.to_csv(
+    OUTPUT_FILE.with_name("6626579_player_turnovers.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+team_turnovers.to_csv(
+    OUTPUT_FILE.with_name("6626579_team_turnovers.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+# ==========================================
+# STEALS AND BLOCKS ANALYSIS
+# ==========================================
+
+# Preserve raw event records.
+steal_events = df[
+    df["event_type"] == "steal"
+].copy()
+
+block_events = df[
+    df["event_type"] == "block"
+].copy()
+
+# ==========================================
+# PLAYER STEALS
+# ==========================================
+
+player_steals = (
+    steal_events
+    .groupby(["team", "player"], as_index=False)
+    .agg(
+        steals=("player", "count")
+    )
+)
+
+# ==========================================
+# PLAYER BLOCKS
+# ==========================================
+
+player_blocks = (
+    block_events
+    .groupby(["team", "player"], as_index=False)
+    .agg(
+        blocks=("player", "count")
+    )
+)
+
+# Combine player defensive statistics.
+player_defense = pd.merge(
+    player_steals,
+    player_blocks,
+    on=["team", "player"],
+    how="outer"
+)
+
+player_defense[["steals", "blocks"]] = (
+    player_defense[["steals", "blocks"]]
+    .fillna(0)
+    .astype(int)
+)
+
+player_defense = player_defense.sort_values(
+    ["team", "steals", "blocks"],
+    ascending=[True, False, False]
+)
+
+# ==========================================
+# TEAM DEFENSIVE TOTALS
+# ==========================================
+
+team_steals = (
+    steal_events
+    .groupby("team", as_index=False)
+    .agg(steals=("player", "count"))
+)
+
+team_blocks = (
+    block_events
+    .groupby("team", as_index=False)
+    .agg(blocks=("player", "count"))
+)
+
+team_defense = pd.merge(
+    team_steals,
+    team_blocks,
+    on="team",
+    how="outer"
+)
+
+team_defense[["steals", "blocks"]] = (
+    team_defense[["steals", "blocks"]]
+    .fillna(0)
+    .astype(int)
+)
+
+
+# ==========================================
+# OUTPUT FILES
+# ==========================================
+
+steal_events.to_csv(
+    OUTPUT_FILE.with_name("6626579_steal_events.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+block_events.to_csv(
+    OUTPUT_FILE.with_name("6626579_block_events.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+player_defense.to_csv(
+    OUTPUT_FILE.with_name("6626579_player_defense.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+team_defense.to_csv(
+    OUTPUT_FILE.with_name("6626579_team_defense.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+
+
+# ==========================================
+# PLAYER MINUTES FUNCTIONS
+# ==========================================
+
+def get_substitution_events(df):
+    """
+    Extract and organize all substitution records.
+    """
+
+    substitutions = df[
+        df["event_type"] == "substitution"
+    ].copy()
+
+    substitutions = substitutions.sort_values(
+        ["period_number", "clock_seconds_remaining", "row_number"],
+        ascending=[True, False, True]
+    )
+
+    substitutions["substitution_action"] = (
+        substitutions["event_text"].str.extract(
+            r"(?i)\b(?:substitution|subbing)\s+(in|out)\b", expand=False
+        ).str.lower()
+    )
+
+    return substitutions
+
+
+def period_opening_evidence(df, team, period_number, period_subs):
+    """Identify players known to be on court or on the bench at the opening."""
+    first_subs = period_subs.drop_duplicates("player").set_index("player")
+    on_court = set(first_subs.index[first_subs["substitution_action"].eq("out")])
+    bench = set(first_subs.index[first_subs["substitution_action"].eq("in")])
+    plays = df[
+        df["period_number"].eq(period_number) & df["team"].eq(team) &
+        df["clock_seconds_remaining"].notna() &
+        df["event_type"].isin({
+            "jump_ball", "two_point_shot", "three_point_shot", "free_throw",
+            "assist", "steal", "block", "turnover", "rebound"
+        }) & df["player"].fillna("").ne("") & df["player"].ne("Team")
+    ]
+    for play in plays.itertuples():
+        if play.player not in first_subs.index or (
+            play.clock_seconds_remaining > first_subs.at[play.player, "clock_seconds_remaining"]
+        ):
+            on_court.add(play.player)
+    return on_court, bench
+
+
+def infer_starting_lineups(df, substitutions):
+    """
+    Automatically infer starting lineups.
+
+    First substitution action:
+        out = starter
+        in  = bench player
+
+    Prefer a complete lineup supported by first-period events.
+    Otherwise, use first actions and players with no substitutions.
+
+    Returns starting lineups and diagnostics.
+    """
+
+    all_players = (
+        df[
+            (df["row_type"] != "game_marker") &
+            df["team"].fillna("").ne("") &
+            df["player"].fillna("").ne("") &
+            (df["player"] != "Team")
+        ][["team", "player"]]
+        .drop_duplicates()
+    )
+
+    starting_lineups = {}
+    diagnostics = []
+
+    for team in all_players["team"].unique():
+
+        team_subs = substitutions[
+            substitutions["team"] == team
+        ].copy()
+
+        team_players = set(
+            all_players.loc[
+                all_players["team"] == team,
+                "player"
+            ]
+        )
+
+        first_actions = (
+            team_subs
+            .drop_duplicates(
+                subset=["player"],
+                keep="first"
+            )
+        )
+
+        starters = set(
+            first_actions.loc[
+                first_actions["substitution_action"] == "out",
+                "player"
+            ]
+        )
+
+        bench_players = set(
+            first_actions.loc[
+                first_actions["substitution_action"] == "in",
+                "player"
+            ]
+        )
+
+        players_without_subs = (
+            team_players - starters - bench_players
+        )
+
+        opening_players, opening_bench = period_opening_evidence(
+            df, team, 1, team_subs[team_subs["period_number"].eq(1)]
+        )
+        if len(opening_players) == 5 and not opening_players & opening_bench:
+            starter_candidates = opening_players
+        else:
+            starter_candidates = starters | players_without_subs
+
+        if (len(starter_candidates) == 5 and opening_players <= starter_candidates
+                and not starter_candidates & opening_bench):
+            status = "PASS"
+            starting_lineups[team] = sorted(
+                starter_candidates
+            )
+        else:
+            status = "REVIEW"
+
+        diagnostics.append({
+            "team": team,
+            "first_action_out": len(starters),
+            "first_action_in": len(bench_players),
+            "no_substitution_records": len(players_without_subs),
+            "starter_candidates": len(starter_candidates),
+            "status": status,
+            "candidate_players": sorted(starter_candidates)
+        })
+
+    return starting_lineups, pd.DataFrame(
+        diagnostics,
+        columns=["team", "first_action_out", "first_action_in",
+                 "no_substitution_records", "starter_candidates", "status",
+                 "candidate_players"]
+    )
+
+
+def reconstruct_player_minutes(
+    df,
+    substitutions,
+    starting_lineups,
+    regulation_period_seconds=None,
+    overtime_period_seconds=300
+):
+    """
+    Reconstruct player seconds and minutes from substitutions.
+
+    Simultaneous substitutions are processed together.
+    Period openings use an inferred lineup when supported by the feed.
+    Otherwise, the previous lineup carries over.
+    """
+
+    player_seconds = {}
+    lineup_errors = []
+    lineup_history = []
+
+    periods = sorted(
+        df["period_number"].dropna().astype(int).unique()
+    )
+
+    period_labels = " ".join(
+        df["period"].dropna().astype(str)
+    ).lower()
+
+    regulation_period_count = 2 if re.search(r"\bhalf\b", period_labels) else 4
+    if regulation_period_seconds is None:
+        regulation_period_seconds = 2400 // regulation_period_count
+
+    for team, starters in starting_lineups.items():
+
+        active_players = set(starters)
+
+        for player in starters:
+            player_seconds[(team, player)] = 0.0
+
+        team_subs = substitutions[
+            substitutions["team"] == team
+        ].copy()
+
+        for period_number in periods:
+
+            period_length = (
+                regulation_period_seconds
+                if period_number <= regulation_period_count
+                else overtime_period_seconds
+            )
+
+            period_subs = team_subs[
+                team_subs["period_number"] == period_number
+            ].sort_values(
+                ["clock_seconds_remaining", "row_number"],
+                ascending=[False, True]
+            )
+
+            if period_number != 1:
+                on_court, bench = period_opening_evidence(df, team, period_number, period_subs)
+                if len(on_court) == 5 and not on_court & bench:
+                    active_players = on_court
+                    source = "period evidence"
+                else:
+                    source = "carryover"
+                    if not on_court <= active_players or active_players & bench:
+                        lineup_errors.append({
+                            "team": team, "period": period_number, "clock": period_length,
+                            "error": "Carryover conflicts with opening lineup evidence"
+                        })
+            else:
+                source = "inferred starters"
+
+            lineup_history.append({
+                "team": team, "period": period_number, "clock": period_length,
+                "active_players": sorted(active_players), "source": source
+            })
+            previous_clock = float(period_length)
+
+            for clock, group in period_subs.groupby("clock_seconds_remaining", sort=False):
+                clock = float(clock)
+                elapsed = previous_clock - clock
+                for player in active_players:
+                    key = (team, player)
+                    player_seconds[key] = player_seconds.get(key, 0.0) + elapsed
+
+                # A feed can list a same-clock exit and return in reverse.
+                # Require later play and a subsequent exit before retaining
+                # a player whose first action would otherwise be invalid.
+                retained_players = []
+                for player, player_group in group.groupby("player", sort=False):
+                    actions = player_group["substitution_action"].tolist()
+                    if player not in active_players or actions != ["in", "out"]:
+                        continue
+                    later_subs = period_subs[
+                        period_subs["player"].eq(player) &
+                        period_subs["clock_seconds_remaining"].lt(clock)
+                    ]
+                    if later_subs.empty:
+                        continue
+                    next_clock = later_subs["clock_seconds_remaining"].iloc[0]
+                    next_actions = later_subs.loc[
+                        later_subs["clock_seconds_remaining"].eq(next_clock),
+                        "substitution_action"
+                    ]
+                    if not next_actions.eq("out").all():
+                        continue
+                    has_later_play = (
+                        df["period_number"].eq(period_number) & df["team"].eq(team) &
+                        df["player"].eq(player) &
+                        df["clock_seconds_remaining"].between(next_clock, clock, inclusive="neither") &
+                        df["event_type"].isin({
+                            "two_point_shot", "three_point_shot", "assist",
+                            "steal", "block", "rebound", "turnover"
+                        })
+                    ).any()
+                    if has_later_play:
+                        retained_players.append(player)
+
+                # Apply actions in feed order, collapsing repeated identical
+                # actions for a player at this clock. Only the final lineup
+                # at this clock receives elapsed time.
+                last_action = {}
+                for row in group.itertuples():
+                    player = row.player
+                    action = row.substitution_action
+                    if player in retained_players or last_action.get(player) == action:
+                        continue
+                    last_action[player] = action
+                    if (player in active_players) == (action == "in"):
+                        state = "already active" if action == "in" else "not active"
+                        lineup_errors.append({
+                            "team": team, "period": period_number, "clock": clock,
+                            "error": f"{player} subbed {action} but was {state}"
+                        })
+                    if action == "in":
+                        active_players.add(player)
+                        player_seconds.setdefault((team, player), 0.0)
+                    else:
+                        active_players.discard(player)
+
+                if len(active_players) != 5:
+                    lineup_errors.append({
+                        "team": team,
+                        "period": period_number,
+                        "clock": clock,
+                        "error": f"Expected 5 players, found {len(active_players)}"
+                    })
+
+                lineup_history.append({
+                    "team": team,
+                    "period": period_number,
+                    "clock": clock,
+                    "active_players": sorted(active_players), "source": "substitution",
+                    "retained_after_reversed_pair": ", ".join(retained_players)
+                })
+
+                previous_clock = clock
+
+            # Credit time through end of period
+            for player in active_players:
+                player_seconds[(team, player)] = (
+                    player_seconds.get((team, player), 0.0)
+                    + previous_clock
+                )
+
+            if len(active_players) != 5:
+                lineup_errors.append({
+                    "team": team,
+                    "period": period_number,
+                    "clock": 0,
+                    "error": f"Period ended with {len(active_players)} players"
+                })
+
+    player_minutes = pd.DataFrame([
+        {
+            "team": team,
+            "player": player,
+            "seconds_played": seconds,
+            "minutes_played": seconds / 60
+        }
+        for (team, player), seconds in player_seconds.items()
+    ], columns=["team", "player", "seconds_played", "minutes_played"])
+
+    player_minutes = player_minutes.sort_values(
+        ["team", "minutes_played"],
+        ascending=[True, False]
+    ).reset_index(drop=True)
+
+    return player_minutes, lineup_errors, lineup_history
+
+
+
+def validate_player_minutes(
+    player_minutes,
+    lineup_errors,
+    regulation_period_count,
+    periods_played,
+    regulation_period_seconds=None,
+    overtime_period_seconds=300,
+    teams=None
+):
+    """
+    Validate total player-minutes and lineup reconstruction.
+    """
+
+    if regulation_period_seconds is None:
+        regulation_period_seconds = 2400 // regulation_period_count
+
+    game_seconds = (
+        regulation_period_seconds * regulation_period_count
+        + overtime_period_seconds * max(
+            periods_played - regulation_period_count, 0
+        )
+    )
+
+    expected_team_seconds = game_seconds * 5
+
+    team_validation = (
+        player_minutes
+        .groupby("team", as_index=False)
+        .agg(
+            total_seconds=("seconds_played", "sum"),
+            players=("player", "count")
+        )
+    )
+
+    if teams is not None:
+        team_validation = team_validation.set_index("team").reindex(teams).reset_index()
+    team_validation["expected_seconds"] = expected_team_seconds
+    team_validation["seconds_delta"] = team_validation["total_seconds"] - expected_team_seconds
+
+    team_validation["total_minutes"] = (
+        team_validation["total_seconds"] / 60
+    )
+
+    team_validation["validation"] = np.where(
+        np.isclose(
+            team_validation["total_seconds"].to_numpy(dtype=float),
+            expected_team_seconds,
+            rtol=0,
+            atol=0.01
+        ),
+        "PASS",
+        "FAIL"
+    )
+
+    lineup_validation = (
+        "PASS" if len(lineup_errors) == 0 else "FAIL"
+    )
+
+    return team_validation, lineup_validation
+
+
+
+def merge_player_minutes(player_box_score, player_minutes):
+    """
+    Merge reconstructed minutes into the master player box score.
+    """
+
+    result = player_box_score.merge(
+        player_minutes[
+            [
+                "team",
+                "player",
+                "seconds_played",
+                "minutes_played"
+            ]
+        ],
+        on=["team", "player"],
+        how="left",
+        validate="one_to_one"
+    )
+
+    return result
+
+
+def build_player_minutes(df, player_box_score=None):
+    """
+    Run the complete automatic player minutes workflow.
+    """
+
+    substitutions = get_substitution_events(df)
+    period_labels = " ".join(df["period"].dropna().unique()).lower()
+    regulation_period_count = 2 if re.search(r"\bhalf\b", period_labels) else 4
+    period_lengths = np.where(
+        substitutions["period_number"].le(regulation_period_count),
+        2400 // regulation_period_count, 300
+    )
+    valid = (
+        substitutions["substitution_action"].notna() &
+        substitutions["period_number"].notna() &
+        substitutions["clock_seconds_remaining"].ge(0) &
+        substitutions["clock_seconds_remaining"].le(period_lengths) &
+        substitutions["team"].fillna("").ne("") &
+        substitutions["player"].fillna("").ne("") &
+        substitutions["player"].ne("Team")
+    )
+    usable_subs = substitutions.loc[valid]
+    starting_lineups, lineup_diagnostics = infer_starting_lineups(df, usable_subs)
+    player_minutes, lineup_errors, lineup_history = reconstruct_player_minutes(
+        df, usable_subs, starting_lineups
+    )
+
+    for row in substitutions.loc[~valid].itertuples():
+        lineup_errors.append({
+            "team": row.team, "period": row.period, "clock": row.clock_seconds_remaining,
+            "error": f"Invalid substitution at row {row.row_number}: {row.event_text}"
+        })
+
+    teams = sorted({team for column in ("team", "left_team", "right_team")
+                    for team in df[column].dropna() if team})
+    for team in teams:
+        if team not in starting_lineups:
+            lineup_errors.append({
+                "team": team, "error": "Could not identify five starting players"
+            })
+
+    period_numbers = set(df["period_number"].dropna().astype(int))
+    periods_played = max(period_numbers, default=regulation_period_count)
+    expected_periods = set(range(1, max(periods_played, regulation_period_count) + 1))
+    missing_periods = expected_periods - period_numbers
+    if missing_periods:
+        lineup_errors.append({"error": f"Missing periods: {sorted(missing_periods)}"})
+    for period in df.loc[df["period_number"].isna(), "period"].unique():
+        lineup_errors.append({"period": period, "error": "Unrecognized period label"})
+
+    team_validation, lineup_validation = validate_player_minutes(
+        player_minutes, lineup_errors, regulation_period_count, periods_played, teams=teams
+    )
+
+    if player_box_score is not None:
+        player_box_score = merge_player_minutes(
+            player_box_score,
+            player_minutes
+        )
+
+    return {
+        "substitutions": substitutions,
+        "starting_lineups": starting_lineups,
+        "lineup_diagnostics": lineup_diagnostics,
+        "player_minutes": player_minutes,
+        "lineup_errors": lineup_errors,
+        "lineup_history": lineup_history,
+        "team_validation": team_validation,
+        "lineup_validation": lineup_validation,
+        "player_box_score": player_box_score
+    }
+
+
+def compare_player_minutes(player_minutes, reference_path, tolerance):
+    """Compare one game's reconstructed minutes against an independent CSV."""
+    reference = pd.read_csv(reference_path, dtype=str, keep_default_na=False)
+    required = {"team", "player", "official_minutes"}
+    if not required <= set(reference):
+        raise ValueError(f"Reference CSV requires columns: {', '.join(sorted(required))}")
+    reference = reference[["team", "player", "official_minutes"]].copy()
+
+    def reference_seconds(value):
+        value = value.strip()
+        if re.fullmatch(r"\d+:\d{2}", value):
+            minutes, seconds = map(int, value.split(":"))
+            if seconds < 60:
+                return minutes * 60 + seconds
+        elif re.fullmatch(r"\d+(?:\.\d+)?", value):
+            seconds = float(value) * 60
+            if np.isfinite(seconds):
+                return seconds
+        raise ValueError(f"Invalid official_minutes value: {value!r}. Use MM:SS or decimal minutes.")
+
+    reference["official_seconds"] = reference["official_minutes"].map(reference_seconds)
+    parsed = player_minutes[["team", "player", "seconds_played"]].copy()
+    keys = ["team_key", "player_key"]
+    for frame in (parsed, reference):
+        for name, key in zip(("team", "player"), keys):
+            frame[key] = frame[name].map(
+                lambda value: " ".join(unicodedata.normalize("NFKC", value).casefold().split())
+            )
+        if frame[keys].eq("").any().any() or frame.duplicated(keys).any():
+            raise ValueError("Minutes comparison requires unique, nonblank team/player pairs.")
+
+    comparison = parsed.merge(reference, on=keys, how="outer", indicator=True,
+                              suffixes=("", "_official"), validate="one_to_one")
+    for name in ("team", "player"):
+        comparison[name] = comparison[name].fillna(comparison[f"{name}_official"])
+    comparison["delta_seconds"] = comparison["seconds_played"] - comparison["official_seconds"]
+    comparison["absolute_error_seconds"] = comparison["delta_seconds"].abs()
+    comparison["status"] = np.select(
+        [comparison["_merge"].eq("right_only"), comparison["_merge"].eq("left_only"),
+         comparison["absolute_error_seconds"].le(tolerance + 1e-8)],
+        ["official_only", "parsed_only", "within_tolerance"], default="outside_tolerance"
+    )
+    return comparison.sort_values(
+        ["absolute_error_seconds", "team", "player"], ascending=[False, True, True]
+    )[["team", "player", "seconds_played", "official_minutes", "official_seconds",
+       "delta_seconds", "absolute_error_seconds", "status"]]
+
+
+# ==========================================
+# MASTER PLAYER BOX SCORE
+# ==========================================
+
+# Start with field goal statistics.
+player_box_score = player_field_goals.copy()
+
+# Merge free throws.
+player_box_score = player_box_score.merge(
+    player_free_throws,
+    on=["team", "player"],
+    how="outer"
+)
+
+# Merge rebounds.
+player_box_score = player_box_score.merge(
+    player_rebounds,
+    on=["team", "player"],
+    how="outer"
+)
+
+# Merge assists.
+player_box_score = player_box_score.merge(
+    player_assists,
+    on=["team", "player"],
+    how="outer"
+)
+
+# Merge turnovers.
+player_box_score = player_box_score.merge(
+    player_turnovers,
+    on=["team", "player"],
+    how="outer"
+)
+
+# Merge defensive statistics.
+player_box_score = player_box_score.merge(
+    player_defense,
+    on=["team", "player"],
+    how="outer"
+)
+
+# Merge fouls.
+player_box_score = player_box_score.merge(
+    player_fouls,
+    on=["team", "player"],
+    how="outer"
+)
+
+# Replace missing statistical values with zero.
+stat_columns = [
+    column for column in player_box_score.columns
+    if column not in ["team", "player"]
+]
+
+player_box_score[stat_columns] = (
+    player_box_score[stat_columns].fillna(0)
+)
+
+# Convert count statistics to integers.
+for column in stat_columns:
+    if column not in [
+        "fg_percentage",
+        "fg2_percentage",
+        "fg3_percentage",
+        "ft_percentage"
+    ]:
+        player_box_score[column] = (
+            player_box_score[column].astype(int)
+        )
+
+# Calculate points.
+player_box_score["points"] = (
+    player_box_score["fg2m"] * 2
+    + player_box_score["fg3m"] * 3
+    + player_box_score["ft_made"]
+)
+
+# Calculate total rebounds if not already present.
+player_box_score["total_rebounds"] = (
+    player_box_score["offensive_rebounds"]
+    + player_box_score["defensive_rebounds"]
+)
+
+# Calculate assist-to-turnover ratio.
+player_box_score["ast_to"] = np.where(
+    player_box_score["turnovers"] > 0,
+    player_box_score["assists"] / player_box_score["turnovers"],
+    np.nan
+).round(2)
+
+# Sort by team and points.
+player_box_score = player_box_score.sort_values(
+    ["team", "points"],
+    ascending=[True, False]
+)
+
+# ==========================================
+# OUTPUT
+# ==========================================
+
+player_box_score.to_csv(
+    OUTPUT_FILE.with_name("6626579_master_player_box_score.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+
+# ==========================================
+# TEAM BOX SCORE
+# ==========================================
+
+team_box_score = (
+    player_box_score
+    .groupby("team", as_index=False)
+    .agg(
+        points=("points", "sum"),
+        fgm=("fgm", "sum"),
+        fga=("fga", "sum"),
+        fg3m=("fg3m", "sum"),
+        fg3a=("fg3a", "sum"),
+        ft_made=("ft_made", "sum"),
+        ft_attempts=("ft_attempts", "sum"),
+        assists=("assists", "sum"),
+        steals=("steals", "sum"),
+        blocks=("blocks", "sum"),
+        fouls=("fouls_committed", "sum")
+    )
+)
+
+# Add official team rebound totals.
+team_box_score = team_box_score.merge(
+    team_rebounds[
+        ["team", "offensive_rebounds",
+         "defensive_rebounds", "total_rebounds"]
+    ],
+    on="team",
+    how="left"
+)
+
+# Add official team turnover totals.
+team_box_score = team_box_score.merge(
+    team_turnovers[
+        ["team", "total_turnovers"]
+    ].rename(columns={"total_turnovers": "turnovers"}),
+    on="team",
+    how="left"
+)
+
+# Arrange columns.
+team_box_score = team_box_score[
+    [
+        "team", "points", "fgm", "fga",
+        "fg3m", "fg3a", "ft_made", "ft_attempts",
+        "offensive_rebounds", "defensive_rebounds",
+        "total_rebounds", "assists", "steals",
+        "blocks", "turnovers", "fouls"
+    ]
+]
+
+team_box_score.to_csv(
+    OUTPUT_FILE.with_name("6626579_master_team_box_score.csv"),
+    index=False,
+    encoding="utf-8-sig"
+)
+
+# ==========================================
+# BUILD PLAYER MINUTES
+# ==========================================
+
+minutes_results = build_player_minutes(
+    df,
+    player_box_score=player_box_score
+)
+
+player_minutes = minutes_results["player_minutes"]
+
+player_box_score = minutes_results["player_box_score"]
+
+print("\nTEAM MINUTES VALIDATION")
+print(minutes_results["team_validation"].to_string(index=False))
+
+print("\nSTARTING LINEUP DIAGNOSTICS")
+print(minutes_results["lineup_diagnostics"].to_string(index=False))
+
+print("\nLINEUP VALIDATION")
+print(minutes_results["lineup_validation"])
+
+print("\nLINEUP ERRORS")
+print(pd.DataFrame(minutes_results["lineup_errors"]).to_string(index=False))
+
+# Save outputs
+player_minutes.to_csv(
+    OUTPUT_FILE.with_name("player_minutes.csv"),
+    index=False
+)
+
+minutes_results["team_validation"].to_csv(
+    OUTPUT_FILE.with_name("team_minutes_validation.csv"),
+    index=False
+)
+
+player_box_score.to_csv(
+    OUTPUT_FILE.with_name("player_box_score_with_minutes.csv"),
+    index=False
+)
+
+# PLAYER MINUTES OUTPUTS
+player_minutes.to_csv(
+    OUTPUT_FILE.with_name(f"{GAME_ID}_player_minutes.csv"),
+    index=False
+)
+
+pd.DataFrame(minutes_results["lineup_history"]).to_csv(
+    OUTPUT_FILE.with_name(f"{GAME_ID}_lineup_history.csv"),
+    index=False
+)
+
+pd.DataFrame(minutes_results["lineup_errors"]).to_csv(
+    OUTPUT_FILE.with_name(f"{GAME_ID}_lineup_errors.csv"),
+    index=False
+)
+
+# ==========================================
+# EXPORT ALL PLAY-BY-PLAY RECORDS
+# ==========================================
+df.to_csv(OUTPUT_FILE, index=False, encoding="utf-8-sig")
+
+
+print(f"Game ID: {GAME_ID}")
+print(f"Total records: {len(df)}")
+print(f"Periods found: {df['period'].nunique() if not df.empty else 0}")
+#print(f"Player events: {(df['row_type'] == 'player_event').sum()}")
+#print(f"Game markers: {(df['row_type'] == 'game_marker').sum()}")
+#print(f"Output: {OUTPUT_FILE}")
+
+
+
+
+
+
+
+
+if args.reference_minutes:
+    comparison = compare_player_minutes(player_minutes, args.reference_minutes, args.minutes_tolerance)
+    comparison_file = OUTPUT_FILE.with_name(f"{GAME_ID}_minutes_comparison.csv")
+    comparison.to_csv(comparison_file, index=False)
+    matched_errors = comparison["absolute_error_seconds"].dropna()
+    print("\nPLAYER MINUTES COMPARISON")
+    print(comparison["status"].value_counts().to_string())
+    print(f"Matched players: {len(matched_errors)} of {len(comparison)} player rows")
+    if not matched_errors.empty:
+        print(f"Mean absolute error: {matched_errors.mean():.2f} seconds")
+        print(f"Maximum absolute error: {matched_errors.max():.2f} seconds")
+    print(f"Comparison CSV: {comparison_file}")

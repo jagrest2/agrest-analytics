@@ -1,0 +1,79 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649657,1st Half,5,19:25,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, rebound defensive",0-0,player_event,6,Brigham Rogers defensive rebound,1,1165.0,rebound,defensive,player,False
+6649657,1st Half,14,18:31,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, rebound defensive",3-2,player_event,15,Roman Domon defensive rebound,1,1111.0,rebound,defensive,player,False
+6649657,1st Half,19,17:51,Tennessee St.,Murray St.,Murray St.,Brayden Shorter,"Brayden Shorter, rebound defensive",3-5,player_event,21,Brayden Shorter defensive rebound,1,1071.0,rebound,defensive,player,False
+6649657,1st Half,21,17:37,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, rebound defensive",3-5,player_event,24,Christian Alston defensive rebound,1,1057.0,rebound,defensive,player,False
+6649657,1st Half,23,17:24,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, rebound defensive",3-5,player_event,27,Brigham Rogers defensive rebound,1,1044.0,rebound,defensive,player,False
+6649657,1st Half,25,17:09,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",3-5,player_event,30,Team defensive rebound,1,1029.0,rebound,defensive,team,False
+6649657,1st Half,42,15:43,Tennessee St.,Murray St.,Murray St.,Ben Shtolzberg,"Ben Shtolzberg, rebound defensive",8-10,player_event,47,Ben Shtolzberg defensive rebound,1,943.0,rebound,defensive,player,False
+6649657,1st Half,51,15:14,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, rebound defensive",8-10,player_event,57,Brigham Rogers defensive rebound,1,914.0,rebound,defensive,player,False
+6649657,1st Half,53,14:57,Tennessee St.,Murray St.,Tennessee St.,Arterio Morris,"Arterio Morris, rebound defensive",8-10,player_event,60,Arterio Morris defensive rebound,1,897.0,rebound,defensive,player,False
+6649657,1st Half,57,14:33,Tennessee St.,Murray St.,Tennessee St.,Aaron Bradshaw,"Aaron Bradshaw, rebound defensive",10-10,player_event,65,Aaron Bradshaw defensive rebound,1,873.0,rebound,defensive,player,False
+6649657,1st Half,59,14:17,Tennessee St.,Murray St.,Murray St.,Ben Shtolzberg,"Ben Shtolzberg, rebound defensive",10-10,player_event,68,Ben Shtolzberg defensive rebound,1,857.0,rebound,defensive,player,False
+6649657,1st Half,71,13:50,Tennessee St.,Murray St.,Tennessee St.,Jayden Jones,"Jayden Jones, rebound defensive",10-12,player_event,80,Jayden Jones defensive rebound,1,830.0,rebound,defensive,player,False
+6649657,1st Half,81,13:13,Tennessee St.,Murray St.,Murray St.,Lachlan Crate,"Lachlan Crate, rebound defensive",12-14,player_event,90,Lachlan Crate defensive rebound,1,793.0,rebound,defensive,player,False
+6649657,1st Half,87,12:33,Tennessee St.,Murray St.,Murray St.,Jonas Boulefaa,"Jonas Boulefaa, rebound defensive",12-17,player_event,96,Jonas Boulefaa defensive rebound,1,753.0,rebound,defensive,player,False
+6649657,1st Half,97,12:01,Tennessee St.,Murray St.,Murray St.,Jonas Boulefaa,"Jonas Boulefaa, rebound defensive",12-20,player_event,105,Jonas Boulefaa defensive rebound,1,721.0,rebound,defensive,player,False
+6649657,1st Half,106,11:38,Tennessee St.,Murray St.,Murray St.,Team,"Team, rebound defensive",12-20,player_event,114,Team defensive rebound,1,698.0,rebound,defensive,team,False
+6649657,1st Half,118,10:51,Tennessee St.,Murray St.,Tennessee St.,Aaron Bradshaw,"Aaron Bradshaw, rebound defensive",15-22,player_event,127,Aaron Bradshaw defensive rebound,1,651.0,rebound,defensive,player,False
+6649657,1st Half,159,07:40,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, rebound defensive",21-31,player_event,163,Ty-Laur Johnson defensive rebound,1,460.0,rebound,defensive,player,False
+6649657,1st Half,164,07:12,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",21-31,player_event,169,Team defensive rebound,1,432.0,rebound,defensive,team,False
+6649657,1st Half,174,06:21,Tennessee St.,Murray St.,Tennessee St.,Jayden Jones,"Jayden Jones, rebound defensive",21-33,player_event,179,Jayden Jones defensive rebound,1,381.0,rebound,defensive,player,False
+6649657,1st Half,178,06:18,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",21-33,player_event,182,Team defensive rebound,1,378.0,rebound,defensive,team,False
+6649657,1st Half,183,05:41,Tennessee St.,Murray St.,Tennessee St.,Deondrea Lindsey,"Deondrea Lindsey, rebound defensive",22-35,player_event,188,Deondrea Lindsey defensive rebound,1,341.0,rebound,defensive,player,False
+6649657,1st Half,191,05:05,Tennessee St.,Murray St.,Murray St.,Team,"Team, rebound defensive",24-36,player_event,197,Team defensive rebound,1,305.0,rebound,defensive,team,False
+6649657,1st Half,201,04:36,Tennessee St.,Murray St.,Tennessee St.,Aaron Bradshaw,"Aaron Bradshaw, rebound defensive",24-36,player_event,208,Aaron Bradshaw defensive rebound,1,276.0,rebound,defensive,player,False
+6649657,1st Half,207,04:09,Tennessee St.,Murray St.,Tennessee St.,Kavien Jones,"Kavien Jones, rebound defensive",24-36,player_event,215,Kavien Jones defensive rebound,1,249.0,rebound,defensive,player,False
+6649657,1st Half,209,04:05,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, rebound defensive",24-36,player_event,218,Roman Domon defensive rebound,1,245.0,rebound,defensive,player,False
+6649657,1st Half,214,03:41,Tennessee St.,Murray St.,Murray St.,Pavle Nikolic,"Pavle Nikolic, rebound defensive",27-36,player_event,224,Pavle Nikolic defensive rebound,1,221.0,rebound,defensive,player,False
+6649657,1st Half,218,03:34,Tennessee St.,Murray St.,Tennessee St.,Jayden Jones,"Jayden Jones, rebound defensive",27-36,player_event,229,Jayden Jones defensive rebound,1,214.0,rebound,defensive,player,False
+6649657,1st Half,222,03:20,Tennessee St.,Murray St.,Murray St.,Pavle Nikolic,"Pavle Nikolic, rebound defensive",27-36,player_event,234,Pavle Nikolic defensive rebound,1,200.0,rebound,defensive,player,False
+6649657,1st Half,228,03:13,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",27-38,player_event,239,Team defensive rebound,1,193.0,rebound,defensive,team,False
+6649657,1st Half,236,02:52,Tennessee St.,Murray St.,Tennessee St.,Jayden Jones,"Jayden Jones, rebound defensive",28-38,player_event,248,Jayden Jones defensive rebound,1,172.0,rebound,defensive,player,False
+6649657,1st Half,240,02:50,Tennessee St.,Murray St.,Murray St.,Brayden Shorter,"Brayden Shorter, rebound defensive",29-38,player_event,251,Brayden Shorter defensive rebound,1,170.0,rebound,defensive,player,False
+6649657,1st Half,242,02:33,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, rebound defensive",29-38,player_event,254,Brigham Rogers defensive rebound,1,153.0,rebound,defensive,player,False
+6649657,1st Half,244,02:33,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",29-38,player_event,257,Team defensive rebound,1,153.0,rebound,defensive,team,False
+6649657,1st Half,250,01:55,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",31-40,player_event,264,Team defensive rebound,1,115.0,rebound,defensive,team,False
+6649657,1st Half,272,00:13,Tennessee St.,Murray St.,Tennessee St.,Daniel Vieira-Tuck,"Daniel Vieira-Tuck, rebound defensive",35-46,player_event,284,Daniel Vieira-Tuck defensive rebound,1,13.0,rebound,defensive,player,False
+6649657,1st Half,285,00:00,Tennessee St.,Murray St.,Murray St.,Team,"Team, rebound defensive",35-46,player_event,298,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6649657,2nd Half,19,19:08,Tennessee St.,Murray St.,Tennessee St.,Aaron Bradshaw,"Aaron Bradshaw, rebound defensive",35-48,player_event,20,Aaron Bradshaw defensive rebound,2,1148.0,rebound,defensive,player,False
+6649657,2nd Half,21,19:01,Tennessee St.,Murray St.,Murray St.,Lachlan Crate,"Lachlan Crate, rebound defensive",35-48,player_event,23,Lachlan Crate defensive rebound,2,1141.0,rebound,defensive,player,False
+6649657,2nd Half,23,18:48,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, rebound defensive",35-48,player_event,26,Christian Alston defensive rebound,2,1128.0,rebound,defensive,player,False
+6649657,2nd Half,34,17:58,Tennessee St.,Murray St.,Murray St.,Lachlan Crate,"Lachlan Crate, rebound defensive",37-50,player_event,36,Lachlan Crate defensive rebound,2,1078.0,rebound,defensive,player,False
+6649657,2nd Half,40,17:45,Tennessee St.,Murray St.,Murray St.,Team,"Team, rebound defensive",37-50,player_event,40,Team defensive rebound,2,1065.0,rebound,defensive,team,False
+6649657,2nd Half,52,16:35,Tennessee St.,Murray St.,Murray St.,Team,"Team, rebound defensive",39-54,player_event,50,Team defensive rebound,2,995.0,rebound,defensive,team,False
+6649657,2nd Half,59,15:41,Tennessee St.,Murray St.,Murray St.,Christian Jones,"Christian Jones, rebound defensive",41-57,player_event,58,Christian Jones defensive rebound,2,941.0,rebound,defensive,player,False
+6649657,2nd Half,71,15:06,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",41-60,player_event,69,Team defensive rebound,2,906.0,rebound,defensive,team,False
+6649657,2nd Half,73,15:04,Tennessee St.,Murray St.,Murray St.,Ben Shtolzberg,"Ben Shtolzberg, rebound defensive",41-60,player_event,71,Ben Shtolzberg defensive rebound,2,904.0,rebound,defensive,player,False
+6649657,2nd Half,78,14:19,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",43-62,player_event,76,Team defensive rebound,2,859.0,rebound,defensive,team,False
+6649657,2nd Half,84,14:03,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, rebound defensive",43-62,player_event,83,Roman Domon defensive rebound,2,843.0,rebound,defensive,player,False
+6649657,2nd Half,93,13:28,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",43-62,player_event,91,Team defensive rebound,2,808.0,rebound,defensive,team,False
+6649657,2nd Half,97,13:22,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",44-62,player_event,94,Team defensive rebound,2,802.0,rebound,defensive,team,False
+6649657,2nd Half,100,12:45,Tennessee St.,Murray St.,Tennessee St.,Kavien Jones,"Kavien Jones, rebound defensive",46-64,player_event,98,Kavien Jones defensive rebound,2,765.0,rebound,defensive,player,False
+6649657,2nd Half,102,12:44,Tennessee St.,Murray St.,Murray St.,Kaden Magwood,"Kaden Magwood, rebound defensive",46-64,player_event,101,Kaden Magwood defensive rebound,2,764.0,rebound,defensive,player,False
+6649657,2nd Half,104,12:30,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",46-64,player_event,104,Team defensive rebound,2,750.0,rebound,defensive,team,False
+6649657,2nd Half,138,10:11,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, rebound defensive",50-68,player_event,138,Talis Soulhac defensive rebound,2,611.0,rebound,defensive,player,False
+6649657,2nd Half,149,09:46,Tennessee St.,Murray St.,Murray St.,Pavle Nikolic,"Pavle Nikolic, rebound defensive",50-70,player_event,149,Pavle Nikolic defensive rebound,2,586.0,rebound,defensive,player,False
+6649657,2nd Half,165,07:58,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, rebound defensive",52-78,player_event,165,Ty-Laur Johnson defensive rebound,2,478.0,rebound,defensive,player,False
+6649657,2nd Half,176,07:31,Tennessee St.,Murray St.,Murray St.,Roman Domon,"Roman Domon, rebound defensive",52-80,player_event,175,Roman Domon defensive rebound,2,451.0,rebound,defensive,player,False
+6649657,2nd Half,183,06:40,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, rebound defensive",52-82,player_event,182,Christian Alston defensive rebound,2,400.0,rebound,defensive,player,False
+6649657,2nd Half,185,06:35,Tennessee St.,Murray St.,Tennessee St.,Kavien Jones,"Kavien Jones, rebound defensive",52-82,player_event,185,Kavien Jones defensive rebound,2,395.0,rebound,defensive,player,False
+6649657,2nd Half,187,06:31,Tennessee St.,Murray St.,Tennessee St.,Ty-Laur Johnson,"Ty-Laur Johnson, rebound defensive",52-82,player_event,188,Ty-Laur Johnson defensive rebound,2,391.0,rebound,defensive,player,False
+6649657,2nd Half,195,05:57,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, rebound defensive",54-84,player_event,197,Christian Alston defensive rebound,2,357.0,rebound,defensive,player,False
+6649657,2nd Half,199,05:55,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",54-84,player_event,200,Team defensive rebound,2,355.0,rebound,defensive,team,False
+6649657,2nd Half,218,04:45,Tennessee St.,Murray St.,Tennessee St.,Christian Alston,"Christian Alston, rebound defensive",60-86,player_event,218,Christian Alston defensive rebound,2,285.0,rebound,defensive,player,False
+6649657,2nd Half,220,04:35,Tennessee St.,Murray St.,Murray St.,Brigham Rogers,"Brigham Rogers, rebound defensive",60-86,player_event,221,Brigham Rogers defensive rebound,2,275.0,rebound,defensive,player,False
+6649657,2nd Half,225,03:42,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",62-88,player_event,227,Team defensive rebound,2,222.0,rebound,defensive,team,False
+6649657,2nd Half,244,02:42,Tennessee St.,Murray St.,Tennessee St.,Ajayi Simmons,"Ajayi Simmons, rebound defensive",64-90,player_event,245,Ajayi Simmons defensive rebound,2,162.0,rebound,defensive,player,False
+6649657,2nd Half,246,02:36,Tennessee St.,Murray St.,Murray St.,Kaden Magwood,"Kaden Magwood, rebound defensive",64-90,player_event,248,Kaden Magwood defensive rebound,2,156.0,rebound,defensive,player,False
+6649657,2nd Half,254,02:20,Tennessee St.,Murray St.,Murray St.,Team,"Team, rebound defensive",64-90,player_event,255,Team defensive rebound,2,140.0,rebound,defensive,team,False
+6649657,2nd Half,256,02:17,Tennessee St.,Murray St.,Tennessee St.,Kavien Jones,"Kavien Jones, rebound defensive",64-90,player_event,257,Kavien Jones defensive rebound,2,137.0,rebound,defensive,player,False
+6649657,2nd Half,258,01:51,Tennessee St.,Murray St.,Murray St.,Talis Soulhac,"Talis Soulhac, rebound defensive",64-90,player_event,260,Talis Soulhac defensive rebound,2,111.0,rebound,defensive,player,False
+6649657,2nd Half,264,01:30,Tennessee St.,Murray St.,Murray St.,Team,"Team, rebound defensive",64-92,player_event,266,Team defensive rebound,2,90.0,rebound,defensive,team,False
+6649657,2nd Half,268,01:00,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",64-92,player_event,271,Team defensive rebound,2,60.0,rebound,defensive,team,False
+6649657,2nd Half,270,00:53,Tennessee St.,Murray St.,Murray St.,Shon Tupuola,"Shon Tupuola, rebound defensive",64-92,player_event,274,Shon Tupuola defensive rebound,2,53.0,rebound,defensive,player,False
+6649657,2nd Half,273,00:43,Tennessee St.,Murray St.,Tennessee St.,Ajayi Simmons,"Ajayi Simmons, rebound defensive",64-94,player_event,278,Ajayi Simmons defensive rebound,2,43.0,rebound,defensive,player,False
+6649657,2nd Half,277,00:43,Tennessee St.,Murray St.,Tennessee St.,Team,"Team, rebound defensive",64-94,player_event,281,Team defensive rebound,2,43.0,rebound,defensive,team,False
+6649657,2nd Half,279,00:40,Tennessee St.,Murray St.,Murray St.,Jonas Boulefaa,"Jonas Boulefaa, rebound defensive",64-94,player_event,283,Jonas Boulefaa defensive rebound,2,40.0,rebound,defensive,player,False
+6649657,2nd Half,281,00:10,Tennessee St.,Murray St.,Tennessee St.,Ajayi Simmons,"Ajayi Simmons, rebound defensive",64-94,player_event,285,Ajayi Simmons defensive rebound,2,10.0,rebound,defensive,player,False
+6649657,2nd Half,283,00:05,Tennessee St.,Murray St.,Murray St.,Navon Shabazz,"Navon Shabazz, rebound defensive",64-94,player_event,288,Navon Shabazz defensive rebound,2,5.0,rebound,defensive,player,False

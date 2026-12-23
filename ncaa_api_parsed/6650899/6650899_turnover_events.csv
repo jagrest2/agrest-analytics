@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650899,1st Half,2,19:41,Monmouth,Rhode Island,Rhode Island,Matas Deniusas,"Matas Deniusas, turnover lostball",0-0,player_event,2,Matas Deniusas turnover (lost ball),1,1181.0,turnover,player,lost_ball
+6650899,1st Half,13,18:46,Monmouth,Rhode Island,Monmouth,Stefanos Spartalis,"Stefanos Spartalis, turnover lostball",2-2,player_event,16,Stefanos Spartalis turnover (lost ball),1,1126.0,turnover,player,lost_ball
+6650899,1st Half,16,18:07,Monmouth,Rhode Island,Monmouth,Lureon Walker,"Lureon Walker, turnover lostball",2-5,player_event,19,Lureon Walker turnover (lost ball),1,1087.0,turnover,player,lost_ball
+6650899,1st Half,31,16:58,Monmouth,Rhode Island,Monmouth,Jakai Sanders,"Jakai Sanders, turnover lostball",4-8,player_event,35,Jakai Sanders turnover (lost ball),1,1018.0,turnover,player,lost_ball
+6650899,1st Half,51,15:11,Monmouth,Rhode Island,Monmouth,Hawks,"Hawks, turnover shot clock violation",8-13,player_event,56,Hawks turnover (shot clock violation),1,911.0,turnover,player,other
+6650899,1st Half,52,14:59,Monmouth,Rhode Island,Rhode Island,Dylan Williamson,"Dylan Williamson, turnover badpass",8-13,player_event,57,Dylan Williamson turnover (bad pass),1,899.0,turnover,player,bad_pass
+6650899,1st Half,80,12:23,Monmouth,Rhode Island,Rhode Island,Jalen Harper,"Jalen Harper, turnover traveling",14-16,player_event,88,Jalen Harper turnover (traveling),1,743.0,turnover,player,travel
+6650899,1st Half,85,11:58,Monmouth,Rhode Island,Rhode Island,Matas Deniusas,"Matas Deniusas, turnover offensive",14-16,player_event,95,Matas Deniusas turnover (offensive foul),1,718.0,turnover,player,offensive
+6650899,1st Half,99,10:20,Monmouth,Rhode Island,Monmouth,Torrey Brooks Jr,"Torrey Brooks Jr, turnover badpass",16-19,player_event,109,Torrey Brooks Jr turnover (bad pass),1,620.0,turnover,player,bad_pass
+6650899,1st Half,131,08:18,Monmouth,Rhode Island,Monmouth,O'Marion Harvey,"O'Marion Harvey, turnover offensive",17-25,player_event,141,O'Marion Harvey turnover (offensive foul),1,498.0,turnover,player,offensive
+6650899,1st Half,144,07:22,Monmouth,Rhode Island,Monmouth,Stefanos Spartalis,"Stefanos Spartalis, turnover lostball",17-25,player_event,155,Stefanos Spartalis turnover (lost ball),1,442.0,turnover,player,lost_ball
+6650899,1st Half,181,04:36,Monmouth,Rhode Island,Monmouth,Jakai Sanders,"Jakai Sanders, turnover badpass",21-33,player_event,196,Jakai Sanders turnover (bad pass),1,276.0,turnover,player,bad_pass
+6650899,1st Half,198,02:50,Monmouth,Rhode Island,Rhode Island,Jonah Hinton,"Jonah Hinton, turnover lostball",21-33,player_event,213,Jonah Hinton turnover (lost ball),1,170.0,turnover,player,lost_ball
+6650899,2nd Half,15,19:46,Monmouth,Rhode Island,Monmouth,Stephen Osei,"Stephen Osei, turnover out of bounds",22-36,player_event,16,Stephen Osei turnover (out of bounds),2,1186.0,turnover,player,other
+6650899,2nd Half,16,19:25,Monmouth,Rhode Island,Rhode Island,Jahmere Tripp,"Jahmere Tripp, turnover badpass",22-36,player_event,17,Jahmere Tripp turnover (bad pass),2,1165.0,turnover,player,bad_pass
+6650899,2nd Half,18,19:13,Monmouth,Rhode Island,Monmouth,Stefanos Spartalis,"Stefanos Spartalis, turnover out of bounds",22-36,player_event,19,Stefanos Spartalis turnover (out of bounds),2,1153.0,turnover,player,other
+6650899,2nd Half,115,11:10,Monmouth,Rhode Island,Monmouth,Stefanos Spartalis,"Stefanos Spartalis, turnover out of bounds",40-59,player_event,118,Stefanos Spartalis turnover (out of bounds),2,670.0,turnover,player,other
+6650899,2nd Half,116,10:49,Monmouth,Rhode Island,Rhode Island,Mouhamed Sow,"Mouhamed Sow, turnover lostball",40-59,player_event,119,Mouhamed Sow turnover (lost ball),2,649.0,turnover,player,lost_ball
+6650899,2nd Half,142,08:56,Monmouth,Rhode Island,Rhode Island,Dylan Williamson,"Dylan Williamson, turnover offensive",50-59,player_event,144,Dylan Williamson turnover (offensive foul),2,536.0,turnover,player,offensive
+6650899,2nd Half,143,08:43,Monmouth,Rhode Island,Monmouth,Torrey Brooks Jr,"Torrey Brooks Jr, turnover badpass",50-59,player_event,145,Torrey Brooks Jr turnover (bad pass),2,523.0,turnover,player,bad_pass
+6650899,2nd Half,145,08:40,Monmouth,Rhode Island,Rhode Island,Jason Fontenet II,"Jason Fontenet II, turnover lostball",50-59,player_event,147,Jason Fontenet II turnover (lost ball),2,520.0,turnover,player,lost_ball
+6650899,2nd Half,179,05:12,Monmouth,Rhode Island,Monmouth,Ashton Walker,"Ashton Walker, turnover lostball",54-69,player_event,184,Ashton Walker turnover (lost ball),2,312.0,turnover,player,lost_ball
+6650899,2nd Half,221,00:34,Monmouth,Rhode Island,Rhode Island,Jason Fontenet II,"Jason Fontenet II, turnover lostball",62-82,player_event,230,Jason Fontenet II turnover (lost ball),2,34.0,turnover,player,lost_ball

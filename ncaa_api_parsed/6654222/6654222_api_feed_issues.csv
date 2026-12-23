@@ -1,0 +1,108 @@
+period,source_row,clock,team,issue,detail,api_text
+1st Half,3,19:47,Furman,duplicate_missed_field_goal,,Charles Johnston misses two point layup
+1st Half,10,19:10,Bob Jones,invalid_or_out_of_order_clock,,Braxton Murraymisses three point jump shot
+1st Half,12,19:01,Furman,duplicate_missed_field_goal,,Tom Housemisses three point jump shot
+1st Half,15,18:56,Furman,duplicate_missed_field_goal,,Abijah Franklin misses two point layup
+1st Half,21,18:00,Bob Jones,invalid_or_out_of_order_clock,,Landon Sullivanmisses three point jump shot
+1st Half,23,17:49,Furman,duplicate_missed_field_goal,,Luka Toewsmisses three point jump shot
+1st Half,26,17:29,Bob Jones,score_change_differs_from_play,"score change (3, 2); play points (3, 0)",Braxton Murray makes three point jump shot
+1st Half,33,16:54,Furman,duplicate_missed_field_goal,,Tom Housemisses three point jump shot
+1st Half,39,16:26,Bob Jones,invalid_or_out_of_order_clock,,Lewis Robertsonmisses three point jump shot
+1st Half,58,15:36,Bob Jones,invalid_or_out_of_order_clock,,Brandon Wilkinsmisses three point jump shot
+1st Half,62,15:02,Bob Jones,invalid_or_out_of_order_clock,,Brandon Wilkinsmisses three point jump shot
+1st Half,69,14:20,Bob Jones,invalid_or_out_of_order_clock,,Carter McCarnmisses three point jump shot
+1st Half,76,14:07,Furman,duplicate_missed_field_goal,,Cameron Elwermisses three point jump shot
+1st Half,79,13:31,Bob Jones,unmapped_event,,turnover (shot clock violation)
+1st Half,99,11:57,Furman,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Subbing out for Furman-Davis Molnar
+1st Half,101,11:57,Furman,score_change_differs_from_play,"score change (0, -2); play points (0, 0)",Subbing out for Furman-Cameron Elwer
+1st Half,107,11:46,Bob Jones,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Amari McCalope turnover (bad pass)
+1st Half,112,11:41,Furman,duplicate_missed_field_goal,,Abijah Franklinmisses three point jump shot
+1st Half,115,11:25,Bob Jones,duplicate_missed_field_goal,,Trevor Gearhart misses two point layup
+1st Half,120,10:54,Bob Jones,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Trevor Gearhart turnover (bad pass)
+1st Half,124,10:35,Bob Jones,duplicate_missed_field_goal,,MJ Littlejohnmisses three point jump shot
+1st Half,130,09:32,Bob Jones,score_change_differs_from_play,"score change (0, 3); play points (0, 0)",Trevor Gearhart turnover (bad pass)
+1st Half,136,09:01,Bob Jones,duplicate_missed_field_goal,,MJ Littlejohnmisses two point jump shot
+1st Half,141,08:35,Bob Jones,invalid_or_out_of_order_clock,,Nick Cooremanmisses three point jump shot
+1st Half,147,07:55,Bob Jones,score_change_differs_from_play,"score change (3, 0); play points (0, 0)",TV timeout
+1st Half,156,07:55,Bob Jones,score_change_differs_from_play,"score change (-3, 0); play points (0, 0)",Abijah Franklin shooting foul (Lewis Robertson draws the foul)
+1st Half,157,07:55,Furman,score_change_differs_from_play,"score change (3, 0); play points (0, 0)",Subbing out for Furman-Charles Johnston
+1st Half,165,07:43,Furman,invalid_or_out_of_order_clock,,Cameron Elwermisses three point jump shot
+1st Half,168,07:20,Bob Jones,invalid_or_out_of_order_clock,,Lewis Robertsonmisses three point jump shot
+1st Half,170,07:05,Furman,duplicate_missed_field_goal,,Collin O'Nealmisses three point jump shot
+1st Half,173,06:46,Bob Jones,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Brandon Wilkins misses two point layup
+1st Half,175,06:46,Bob Jones,invalid_or_out_of_order_clock,,Brandon Wilkins misses two point layup
+1st Half,181,05:59,Furman,duplicate_missed_field_goal,,Collin O'Nealmisses two point jump shot
+1st Half,186,05:24,Bob Jones,score_change_differs_from_play,"score change (2, 2); play points (2, 0)",MJ Littlejohn makes two point jump shot
+1st Half,188,05:16,Furman,duplicate_missed_field_goal,,Jordan Butlermisses three point jump shot
+1st Half,192,04:57,Bob Jones,invalid_or_out_of_order_clock,,Lewis Robertsonmisses two point jump shot
+1st Half,215,03:58,Bob Jones,invalid_or_out_of_order_clock,,Nick Cooremanmisses three point jump shot
+1st Half,217,03:48,Furman,duplicate_missed_field_goal,,Marcus Kell misses two point layup
+1st Half,221,03:39,Bob Jones,invalid_or_out_of_order_clock,,Lewis Robertsonmisses three point jump shot
+1st Half,226,02:41,Furman,duplicate_missed_field_goal,,Jaxson Bell misses two point layup
+1st Half,231,02:17,Bob Jones,invalid_or_out_of_order_clock,,Braxton Murraymisses three point jump shot
+1st Half,235,01:41,Bob Jones,invalid_or_out_of_order_clock,,MJ Littlejohnmisses three point jump shot
+1st Half,243,01:17,Bob Jones,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Nick Cooreman misses three point jump shot
+1st Half,244,01:17,Bob Jones,duplicate_missed_field_goal,,Nick Cooremanmisses three point jump shot
+1st Half,252,00:37,Bob Jones,invalid_or_out_of_order_clock,,Lewis Robertsonmisses two point jump shot
+1st Half,254,00:31,Furman,duplicate_missed_field_goal,,Jordan Butlermisses three point jump shot
+1st Half,259,00:04,Bob Jones,invalid_or_out_of_order_clock,,Carter McCarnmisses two point jump shot
+1st Half,261,00:00,Furman,duplicate_missed_field_goal,,Luka Toewsmisses three point jump shot
+2nd Half,12,19:26,Furman,duplicate_missed_field_goal,,Marcus Kellmisses three point jump shot
+2nd Half,17,19:02,Furman,duplicate_missed_field_goal,,Abijah Franklinmisses three point jump shot
+2nd Half,24,18:24,Furman,duplicate_missed_field_goal,,Marcus Kellmisses three point jump shot
+2nd Half,32,17:26,Bob Jones,duplicate_missed_field_goal,,Lewis Robertsonmisses three point jump shot
+2nd Half,38,17:02,Bob Jones,invalid_or_out_of_order_clock,,Landon Sullivanmisses two point jump shot
+2nd Half,39,16:56,Furman,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Abijah Franklin makes two point dunk (Luka Toews assists)
+2nd Half,42,16:43,Bob Jones,invalid_or_out_of_order_clock,,Brandon Wilkinsmisses three point jump shot
+2nd Half,55,15:58,Furman,score_change_differs_from_play,"score change (2, 3); play points (0, 3)",Marcus Kell makes three point jump shot
+2nd Half,58,15:33,Bob Jones,duplicate_missed_field_goal,,Lewis Robertson misses two point layup
+2nd Half,62,15:27,Bob Jones,invalid_or_out_of_order_clock,,Trevor Gearhart misses two point layup
+2nd Half,73,15:10,Furman,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Braxton Murray turnover (lost ball) (Jordan Butler steals)
+2nd Half,76,15:05,Furman,duplicate_missed_field_goal,,Cameron Elwer misses two point layup
+2nd Half,80,14:47,Bob Jones,invalid_or_out_of_order_clock,,Brandon Wilkinsmisses three point jump shot
+2nd Half,84,14:23,Bob Jones,duplicate_missed_field_goal,,MJ Littlejohnmisses three point jump shot
+2nd Half,87,14:13,Furman,duplicate_missed_field_goal,,Jerrin Samuelmisses three point jump shot
+2nd Half,91,14:03,Bob Jones,invalid_or_out_of_order_clock,,Carter McCarnmisses three point jump shot
+2nd Half,93,13:54,Furman,duplicate_missed_field_goal,,Jordan Butlermisses three point jump shot
+2nd Half,100,13:09,Furman,duplicate_missed_field_goal,,Cameron Elwermisses three point jump shot
+2nd Half,119,12:28,Bob Jones,invalid_or_out_of_order_clock,,Amari McCalopemisses three point jump shot
+2nd Half,121,12:18,Furman,duplicate_missed_field_goal,,Jaxson Bell misses two point layup
+2nd Half,124,12:12,Bob Jones,duplicate_missed_field_goal,,MJ Littlejohn misses two point layup
+2nd Half,127,12:00,Bob Jones,duplicate_missed_field_goal,,Braxton Murraymisses three point jump shot
+2nd Half,135,11:06,Bob Jones,invalid_or_out_of_order_clock,,Landon Sullivan misses two point layup
+2nd Half,139,10:30,Bob Jones,invalid_or_out_of_order_clock,,MJ Littlejohnmisses two point jump shot
+2nd Half,143,10:01,Bob Jones,duplicate_missed_field_goal,,Braxton Murraymisses two point jump shot
+2nd Half,147,09:56,Bob Jones,invalid_or_out_of_order_clock,,Nick Cooremanmisses three point jump shot
+2nd Half,151,09:35,Furman,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Cameron Elwer makes two point layup (Davis Molnar assists)
+2nd Half,152,09:35,Furman,score_change_differs_from_play,"score change (0, 0); play points (0, 2)",Cameron Elwer makes two point layup
+2nd Half,159,09:05,Bob Jones,invalid_or_out_of_order_clock,,Nick Cooremanmisses three point jump shot
+2nd Half,161,08:54,Furman,duplicate_missed_field_goal,,Nikos Koulisianismisses three point jump shot
+2nd Half,163,08:49,Furman,score_change_differs_from_play,"score change (0, 2); play points (0, 0)",Cameron Elwer makes two point layup (Davis Molnar assists)
+2nd Half,164,08:49,Furman,score_change_differs_from_play,"score change (0, 0); play points (0, 2)",Cameron Elwer makes two point layup
+2nd Half,166,08:49,Bob Jones,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Subbing out for Bob Jones-Amari McCalope
+2nd Half,170,08:37,Bob Jones,invalid_or_out_of_order_clock,,Nick Cooremanmisses three point jump shot
+2nd Half,175,08:07,Bob Jones,invalid_or_out_of_order_clock,,Braxton Murraymisses two point jump shot
+2nd Half,184,07:50,Furman,invalid_or_out_of_order_clock,,Cameron Elwermisses three point jump shot
+2nd Half,192,07:04,Bob Jones,duplicate_missed_field_goal,,Landon Sullivanmisses three point jump shot
+2nd Half,195,06:56,Furman,duplicate_missed_field_goal,,Jaxson Bell misses two point layup
+2nd Half,201,06:24,Bob Jones,duplicate_missed_field_goal,,Nick Cooremanmisses two point jump shot
+2nd Half,205,06:14,Furman,duplicate_missed_field_goal,,Jordan Butlermisses three point jump shot
+2nd Half,211,05:33,Bob Jones,invalid_or_out_of_order_clock,,Lewis Robertsonmisses two point jump shot
+2nd Half,216,05:15,Bob Jones,duplicate_missed_field_goal,,Nick Cooremanmisses three point jump shot
+2nd Half,219,05:08,Furman,duplicate_missed_field_goal,,Nikos Koulisianismisses three point jump shot
+2nd Half,229,04:27,Bob Jones,duplicate_missed_field_goal,,Nick Cooremanmisses three point jump shot
+2nd Half,233,04:20,Bob Jones,invalid_or_out_of_order_clock,,Zachary Ladnermisses two point jump shot
+2nd Half,241,03:45,Bob Jones,invalid_or_out_of_order_clock,,Brandon Wilkinsmisses three point jump shot
+2nd Half,243,03:25,Furman,duplicate_missed_field_goal,,Jaxson Bellmisses three point jump shot
+2nd Half,249,02:42,Bob Jones,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Subbing out for Bob Jones-Lewis Robertson
+2nd Half,252,02:42,Bob Jones,invalid_or_out_of_order_clock,,Brandon Wilkins misses regular free throw 2 of 2
+2nd Half,254,02:29,Furman,duplicate_missed_field_goal,,Jordan Butlermisses three point jump shot
+2nd Half,258,02:23,Furman,invalid_or_out_of_order_clock,,Cameron Elwermisses three point jump shot
+2nd Half,262,01:46,Furman,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",MJ Littlejohn shooting foul (Nikos Koulisianis draws the foul)
+2nd Half,265,01:29,Bob Jones,score_change_differs_from_play,"score change (0, 1); play points (0, 0)",Carter McCarn misses three point jump shot
+2nd Half,267,01:29,Bob Jones,invalid_or_out_of_order_clock,,Carter McCarnmisses three point jump shot
+2nd Half,270,01:01,Furman,score_change_differs_from_play,"score change (1, 0); play points (0, 0)",Subbing out for Furman-Jaxson Bell
+2nd Half,272,01:01,Bob Jones,score_change_differs_from_play,"score change (-1, 0); play points (0, 0)",Jaxson Bell personal foul (Brandon Wilkins draws the foul)
+2nd Half,273,01:01,Bob Jones,score_change_differs_from_play,"score change (2, 0); play points (0, 0)",Subbing out for Bob Jones-Brandon Wilkins
+2nd Half,276,00:39,Furman,duplicate_missed_field_goal,,Nikos Koulisianis misses two point layup
+2nd Half,281,00:25,Bob Jones,invalid_or_out_of_order_clock,,Carter McCarnmisses two point jump shot

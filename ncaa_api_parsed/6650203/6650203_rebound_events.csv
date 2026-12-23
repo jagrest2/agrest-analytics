@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650203,1st Half,8,18:48,Purdue,Gonzaga,Gonzaga,Isiah Harwell,"Isiah Harwell, rebound defensive",2-0,player_event,9,Isiah Harwell defensive rebound,1,1128.0,rebound,defensive,player,False
+6650203,1st Half,14,18:26,Purdue,Gonzaga,Gonzaga,Massamba Diop,"Massamba Diop, rebound defensive",2-3,player_event,15,Massamba Diop defensive rebound,1,1106.0,rebound,defensive,player,False
+6650203,1st Half,16,18:15,Purdue,Gonzaga,Purdue,Caden Pierce,"Caden Pierce, rebound defensive",2-3,player_event,18,Caden Pierce defensive rebound,1,1095.0,rebound,defensive,player,False
+6650203,1st Half,29,16:43,Purdue,Gonzaga,Purdue,Daniel Jacobsen,"Daniel Jacobsen, rebound defensive",6-6,player_event,30,Daniel Jacobsen defensive rebound,1,1003.0,rebound,defensive,player,False
+6650203,1st Half,31,16:21,Purdue,Gonzaga,Purdue,C.J. Cox,"C.J. Cox, rebound defensive",6-6,player_event,33,C.J. Cox defensive rebound,1,981.0,rebound,defensive,player,False
+6650203,1st Half,35,16:09,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",6-6,player_event,38,Team defensive rebound,1,969.0,rebound,defensive,team,False
+6650203,1st Half,46,15:31,Purdue,Gonzaga,Gonzaga,Davis Fogle,"Davis Fogle, rebound defensive",6-8,player_event,50,Davis Fogle defensive rebound,1,931.0,rebound,defensive,player,False
+6650203,1st Half,50,14:55,Purdue,Gonzaga,Gonzaga,Xaivian Lee,"Xaivian Lee, rebound defensive",6-10,player_event,55,Xaivian Lee defensive rebound,1,895.0,rebound,defensive,player,False
+6650203,1st Half,54,14:15,Purdue,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, rebound defensive",8-10,player_event,60,Braden Huff defensive rebound,1,855.0,rebound,defensive,player,False
+6650203,1st Half,69,13:29,Purdue,Gonzaga,Purdue,Jack Benter,"Jack Benter, rebound defensive",10-12,player_event,75,Jack Benter defensive rebound,1,809.0,rebound,defensive,player,False
+6650203,1st Half,72,12:59,Purdue,Gonzaga,Purdue,Jack Benter,"Jack Benter, rebound defensive",12-12,player_event,79,Jack Benter defensive rebound,1,779.0,rebound,defensive,player,False
+6650203,1st Half,89,11:43,Purdue,Gonzaga,Purdue,Team,"Team, rebound defensive",14-16,player_event,95,Team defensive rebound,1,703.0,rebound,defensive,team,False
+6650203,1st Half,93,10:58,Purdue,Gonzaga,Gonzaga,Izan Almansa,"Izan Almansa, rebound defensive",15-19,player_event,100,Izan Almansa defensive rebound,1,658.0,rebound,defensive,player,False
+6650203,1st Half,95,10:48,Purdue,Gonzaga,Purdue,Gicarri Harris,"Gicarri Harris, rebound defensive",15-19,player_event,103,Gicarri Harris defensive rebound,1,648.0,rebound,defensive,player,False
+6650203,1st Half,97,10:37,Purdue,Gonzaga,Purdue,Caden Pierce,"Caden Pierce, rebound defensive",15-19,player_event,106,Caden Pierce defensive rebound,1,637.0,rebound,defensive,player,False
+6650203,1st Half,119,07:51,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",23-26,player_event,129,Team defensive rebound,1,471.0,rebound,defensive,team,False
+6650203,1st Half,125,07:04,Purdue,Gonzaga,Purdue,Daniel Jacobsen,"Daniel Jacobsen, rebound defensive",25-28,player_event,136,Daniel Jacobsen defensive rebound,1,424.0,rebound,defensive,player,False
+6650203,1st Half,127,06:38,Purdue,Gonzaga,Gonzaga,Izan Almansa,"Izan Almansa, rebound defensive",25-28,player_event,139,Izan Almansa defensive rebound,1,398.0,rebound,defensive,player,False
+6650203,1st Half,129,06:27,Purdue,Gonzaga,Purdue,C.J. Cox,"C.J. Cox, rebound defensive",25-28,player_event,142,C.J. Cox defensive rebound,1,387.0,rebound,defensive,player,False
+6650203,1st Half,143,04:56,Purdue,Gonzaga,Gonzaga,Massamba Diop,"Massamba Diop, rebound defensive",30-31,player_event,157,Massamba Diop defensive rebound,1,296.0,rebound,defensive,player,False
+6650203,1st Half,146,04:40,Purdue,Gonzaga,Gonzaga,Javon Bennett,"Javon Bennett, rebound defensive",30-31,player_event,161,Javon Bennett defensive rebound,1,280.0,rebound,defensive,player,False
+6650203,1st Half,150,04:33,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",30-31,player_event,164,Team defensive rebound,1,273.0,rebound,defensive,team,False
+6650203,1st Half,152,04:31,Purdue,Gonzaga,Purdue,Daniel Jacobsen,"Daniel Jacobsen, rebound defensive",30-31,player_event,166,Daniel Jacobsen defensive rebound,1,271.0,rebound,defensive,player,False
+6650203,1st Half,158,03:52,Purdue,Gonzaga,Gonzaga,Izan Almansa,"Izan Almansa, rebound defensive",30-31,player_event,172,Izan Almansa defensive rebound,1,232.0,rebound,defensive,player,False
+6650203,1st Half,160,03:29,Purdue,Gonzaga,Purdue,Caden Pierce,"Caden Pierce, rebound defensive",30-31,player_event,175,Caden Pierce defensive rebound,1,209.0,rebound,defensive,player,False
+6650203,1st Half,164,02:48,Purdue,Gonzaga,Purdue,Caden Pierce,"Caden Pierce, rebound defensive",33-31,player_event,180,Caden Pierce defensive rebound,1,168.0,rebound,defensive,player,False
+6650203,1st Half,166,02:32,Purdue,Gonzaga,Gonzaga,Javon Bennett,"Javon Bennett, rebound defensive",33-31,player_event,183,Javon Bennett defensive rebound,1,152.0,rebound,defensive,player,False
+6650203,1st Half,169,01:51,Purdue,Gonzaga,Purdue,Omer Mayer,"Omer Mayer, rebound defensive",33-34,player_event,187,Omer Mayer defensive rebound,1,111.0,rebound,defensive,player,False
+6650203,1st Half,183,01:13,Purdue,Gonzaga,Purdue,Jack Benter,"Jack Benter, rebound defensive",33-34,player_event,201,Jack Benter defensive rebound,1,73.0,rebound,defensive,player,False
+6650203,1st Half,187,00:55,Purdue,Gonzaga,Purdue,Enzo Shahrvin,"Enzo Shahrvin, rebound defensive",33-34,player_event,205,Enzo Shahrvin defensive rebound,1,55.0,rebound,defensive,player,False
+6650203,1st Half,191,00:02,Purdue,Gonzaga,Gonzaga,Davis Fogle,"Davis Fogle, rebound defensive",33-36,player_event,210,Davis Fogle defensive rebound,1,2.0,rebound,defensive,player,False
+6650203,1st Half,193,00:00,Purdue,Gonzaga,Purdue,Team,"Team, rebound defensive",33-36,player_event,213,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6650203,2nd Half,14,19:32,Purdue,Gonzaga,Purdue,Team,"Team, rebound defensive",33-38,player_event,12,Team defensive rebound,2,1172.0,rebound,defensive,team,False
+6650203,2nd Half,16,19:15,Purdue,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, rebound defensive",34-38,player_event,15,Braden Huff defensive rebound,2,1155.0,rebound,defensive,player,False
+6650203,2nd Half,23,17:58,Purdue,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, rebound defensive",38-40,player_event,23,Braden Huff defensive rebound,2,1078.0,rebound,defensive,player,False
+6650203,2nd Half,28,17:17,Purdue,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, rebound defensive",38-40,player_event,29,Braden Huff defensive rebound,2,1037.0,rebound,defensive,player,False
+6650203,2nd Half,32,17:14,Purdue,Gonzaga,Purdue,Daniel Jacobsen,"Daniel Jacobsen, rebound defensive",38-41,player_event,32,Daniel Jacobsen defensive rebound,2,1034.0,rebound,defensive,player,False
+6650203,2nd Half,56,14:57,Purdue,Gonzaga,Gonzaga,Xaivian Lee,"Xaivian Lee, rebound defensive",42-48,player_event,54,Xaivian Lee defensive rebound,2,897.0,rebound,defensive,player,False
+6650203,2nd Half,68,13:58,Purdue,Gonzaga,Purdue,Daniel Jacobsen,"Daniel Jacobsen, rebound defensive",44-51,player_event,67,Daniel Jacobsen defensive rebound,2,838.0,rebound,defensive,player,False
+6650203,2nd Half,80,12:59,Purdue,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, rebound defensive",46-53,player_event,79,Braden Huff defensive rebound,2,779.0,rebound,defensive,player,False
+6650203,2nd Half,104,11:15,Purdue,Gonzaga,Purdue,Omer Mayer,"Omer Mayer, rebound defensive",50-56,player_event,100,Omer Mayer defensive rebound,2,675.0,rebound,defensive,player,False
+6650203,2nd Half,110,10:51,Purdue,Gonzaga,Purdue,Jack Benter,"Jack Benter, rebound defensive",52-56,player_event,106,Jack Benter defensive rebound,2,651.0,rebound,defensive,player,False
+6650203,2nd Half,112,10:37,Purdue,Gonzaga,Purdue,Team,"Team, rebound defensive",52-56,player_event,109,Team defensive rebound,2,637.0,rebound,defensive,team,False
+6650203,2nd Half,116,10:37,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",52-56,player_event,114,Team defensive rebound,2,637.0,rebound,defensive,team,False
+6650203,2nd Half,124,10:11,Purdue,Gonzaga,Purdue,Caden Pierce,"Caden Pierce, rebound defensive",52-57,player_event,121,Caden Pierce defensive rebound,2,611.0,rebound,defensive,player,False
+6650203,2nd Half,130,09:13,Purdue,Gonzaga,Gonzaga,Xaivian Lee,"Xaivian Lee, rebound defensive",52-59,player_event,127,Xaivian Lee defensive rebound,2,553.0,rebound,defensive,player,False
+6650203,2nd Half,150,07:56,Purdue,Gonzaga,Gonzaga,Davis Fogle,"Davis Fogle, rebound defensive",54-63,player_event,144,Davis Fogle defensive rebound,2,476.0,rebound,defensive,player,False
+6650203,2nd Half,152,07:26,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",54-63,player_event,147,Team defensive rebound,2,446.0,rebound,defensive,team,False
+6650203,2nd Half,161,06:48,Purdue,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, rebound defensive",56-63,player_event,156,Braden Huff defensive rebound,2,408.0,rebound,defensive,player,False
+6650203,2nd Half,164,06:26,Purdue,Gonzaga,Gonzaga,Davis Fogle,"Davis Fogle, rebound defensive",56-65,player_event,160,Davis Fogle defensive rebound,2,386.0,rebound,defensive,player,False
+6650203,2nd Half,166,06:03,Purdue,Gonzaga,Purdue,Luke Ertel,"Luke Ertel, rebound defensive",56-65,player_event,163,Luke Ertel defensive rebound,2,363.0,rebound,defensive,player,False
+6650203,2nd Half,172,06:01,Purdue,Gonzaga,Gonzaga,Braden Huff,"Braden Huff, rebound defensive",56-65,player_event,168,Braden Huff defensive rebound,2,361.0,rebound,defensive,player,False
+6650203,2nd Half,183,05:03,Purdue,Gonzaga,Purdue,Gicarri Harris,"Gicarri Harris, rebound defensive",60-67,player_event,179,Gicarri Harris defensive rebound,2,303.0,rebound,defensive,player,False
+6650203,2nd Half,189,04:28,Purdue,Gonzaga,Purdue,Gicarri Harris,"Gicarri Harris, rebound defensive",62-67,player_event,185,Gicarri Harris defensive rebound,2,268.0,rebound,defensive,player,False
+6650203,2nd Half,191,04:11,Purdue,Gonzaga,Gonzaga,Nathan De Sousa,"Nathan De Sousa, rebound defensive",62-67,player_event,188,Nathan De Sousa defensive rebound,2,251.0,rebound,defensive,player,False
+6650203,2nd Half,193,04:04,Purdue,Gonzaga,Gonzaga,Izan Almansa,"Izan Almansa, rebound defensive",62-67,player_event,191,Izan Almansa defensive rebound,2,244.0,rebound,defensive,player,False
+6650203,2nd Half,198,03:56,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",62-67,player_event,195,Team defensive rebound,2,236.0,rebound,defensive,team,False
+6650203,2nd Half,204,03:26,Purdue,Gonzaga,Gonzaga,Davis Fogle,"Davis Fogle, rebound defensive",64-68,player_event,201,Davis Fogle defensive rebound,2,206.0,rebound,defensive,player,False
+6650203,2nd Half,206,03:25,Purdue,Gonzaga,Purdue,Daniel Jacobsen,"Daniel Jacobsen, rebound defensive",64-68,player_event,203,Daniel Jacobsen defensive rebound,2,205.0,rebound,defensive,player,False
+6650203,2nd Half,209,02:51,Purdue,Gonzaga,Purdue,Gicarri Harris,"Gicarri Harris, rebound defensive",66-68,player_event,207,Gicarri Harris defensive rebound,2,171.0,rebound,defensive,player,False
+6650203,2nd Half,211,02:44,Purdue,Gonzaga,Gonzaga,Isiah Harwell,"Isiah Harwell, rebound defensive",66-68,player_event,210,Isiah Harwell defensive rebound,2,164.0,rebound,defensive,player,False
+6650203,2nd Half,215,02:01,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",66-70,player_event,215,Team defensive rebound,2,121.0,rebound,defensive,team,False
+6650203,2nd Half,219,01:51,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",66-70,player_event,218,Team defensive rebound,2,111.0,rebound,defensive,team,False
+6650203,2nd Half,221,01:33,Purdue,Gonzaga,Gonzaga,Team,"Team, rebound defensive",66-71,player_event,221,Team defensive rebound,2,93.0,rebound,defensive,team,False
+6650203,2nd Half,227,01:20,Purdue,Gonzaga,Purdue,Daniel Jacobsen,"Daniel Jacobsen, rebound defensive",66-72,player_event,226,Daniel Jacobsen defensive rebound,2,80.0,rebound,defensive,player,False
+6650203,2nd Half,231,01:09,Purdue,Gonzaga,Purdue,Team,"Team, rebound defensive",66-72,player_event,229,Team defensive rebound,2,69.0,rebound,defensive,team,False
+6650203,2nd Half,233,00:47,Purdue,Gonzaga,Purdue,Antione West,"Antione West, rebound defensive",67-72,player_event,232,Antione West defensive rebound,2,47.0,rebound,defensive,player,False
+6650203,2nd Half,235,00:32,Purdue,Gonzaga,Purdue,Caden Pierce,"Caden Pierce, rebound defensive",67-72,player_event,235,Caden Pierce defensive rebound,2,32.0,rebound,defensive,player,False
+6650203,2nd Half,249,00:08,Purdue,Gonzaga,Gonzaga,Xaivian Lee,"Xaivian Lee, rebound defensive",71-76,player_event,247,Xaivian Lee defensive rebound,2,8.0,rebound,defensive,player,False
+6650203,2nd Half,255,00:03,Purdue,Gonzaga,Purdue,Team,"Team, rebound defensive",71-78,player_event,251,Team defensive rebound,2,3.0,rebound,defensive,team,False

@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652637,1st Half,10,18:21,Iona,St. John's (NY),Iona,Gaels,"Gaels, turnover shot clock violation",3-6,player_event,10,Gaels turnover (shot clock violation),1,1101.0,turnover,player,other
+6652637,1st Half,14,17:37,Iona,St. John's (NY),Iona,Kosy Akametu,"Kosy Akametu, turnover lostball",3-6,player_event,15,Kosy Akametu turnover (lost ball),1,1057.0,turnover,player,lost_ball
+6652637,1st Half,43,15:11,Iona,St. John's (NY),Iona,Kevon Vanderhorst,"Kevon Vanderhorst, turnover badpass",3-14,player_event,48,Kevon Vanderhorst turnover (bad pass),1,911.0,turnover,player,bad_pass
+6652637,1st Half,59,14:15,Iona,St. John's (NY),Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, turnover badpass",5-18,player_event,63,Sadiku Ibine Ayo turnover (bad pass),1,855.0,turnover,player,bad_pass
+6652637,1st Half,73,13:40,Iona,St. John's (NY),Iona,Martin Kheil,"Martin Kheil, turnover badpass",7-22,player_event,76,Martin Kheil turnover (bad pass),1,820.0,turnover,player,bad_pass
+6652637,1st Half,84,12:42,Iona,St. John's (NY),St. John's (NY),Red Storm,"Red Storm, turnover shot clock violation",9-24,player_event,88,Red Storm turnover (shot clock violation),1,762.0,turnover,player,other
+6652637,1st Half,103,10:47,Iona,St. John's (NY),Iona,Kosy Akametu,"Kosy Akametu, turnover traveling",14-27,player_event,109,Kosy Akametu turnover (traveling),1,647.0,turnover,player,travel
+6652637,1st Half,108,10:15,Iona,St. John's (NY),Iona,Ore Odutayo,"Ore Odutayo, turnover badpass",14-29,player_event,114,Ore Odutayo turnover (bad pass),1,615.0,turnover,player,bad_pass
+6652637,1st Half,122,09:27,Iona,St. John's (NY),St. John's (NY),Rubén Prey,"Rubén Prey, turnover badpass",16-31,player_event,127,Rubén Prey turnover (bad pass),1,567.0,turnover,player,bad_pass
+6652637,1st Half,129,08:41,Iona,St. John's (NY),Iona,Kevon Vanderhorst,"Kevon Vanderhorst, turnover badpass",16-31,player_event,137,Kevon Vanderhorst turnover (bad pass),1,521.0,turnover,player,bad_pass
+6652637,1st Half,132,08:20,Iona,St. John's (NY),Iona,Keyshawn Mitchell,"Keyshawn Mitchell, turnover offensive",16-33,player_event,140,Keyshawn Mitchell turnover (offensive foul),1,500.0,turnover,player,offensive
+6652637,1st Half,155,06:58,Iona,St. John's (NY),Iona,Aiden Disu,"Aiden Disu, turnover lostball",19-33,player_event,164,Aiden Disu turnover (lost ball),1,418.0,turnover,player,lost_ball
+6652637,1st Half,182,05:16,Iona,St. John's (NY),Iona,Kevon Vanderhorst,"Kevon Vanderhorst, turnover lostball",19-39,player_event,192,Kevon Vanderhorst turnover (lost ball),1,316.0,turnover,player,lost_ball
+6652637,1st Half,200,04:23,Iona,St. John's (NY),Iona,Oliver Sassella,"Oliver Sassella, turnover badpass",19-42,player_event,211,Oliver Sassella turnover (bad pass),1,263.0,turnover,player,bad_pass
+6652637,1st Half,219,02:50,Iona,St. John's (NY),Iona,Oliver Sassella,"Oliver Sassella, turnover lostball",21-48,player_event,231,Oliver Sassella turnover (lost ball),1,170.0,turnover,player,lost_ball
+6652637,1st Half,227,02:36,Iona,St. John's (NY),Iona,Keyshawn Mitchell,"Keyshawn Mitchell, turnover offensive",21-50,player_event,239,Keyshawn Mitchell turnover (offensive foul),1,156.0,turnover,player,offensive
+6652637,1st Half,236,02:20,Iona,St. John's (NY),Iona,Sadiku Ibine Ayo,"Sadiku Ibine Ayo, turnover lostball",21-52,player_event,247,Sadiku Ibine Ayo turnover (lost ball),1,140.0,turnover,player,lost_ball
+6652637,2nd Half,61,14:36,Iona,St. John's (NY),St. John's (NY),Quinn Ellis,"Quinn Ellis, turnover badpass",33-70,player_event,64,Quinn Ellis turnover (bad pass),2,876.0,turnover,player,bad_pass
+6652637,2nd Half,74,12:35,Iona,St. John's (NY),Iona,Kosy Akametu,"Kosy Akametu, turnover traveling",38-77,player_event,79,Kosy Akametu turnover (traveling),2,755.0,turnover,player,travel
+6652637,2nd Half,104,10:35,Iona,St. John's (NY),Iona,Oliver Sassella,"Oliver Sassella, turnover badpass",40-83,player_event,110,Oliver Sassella turnover (bad pass),2,635.0,turnover,player,bad_pass
+6652637,2nd Half,129,08:45,Iona,St. John's (NY),Iona,Gaels,"Gaels, turnover shot clock violation",43-85,player_event,136,Gaels turnover (shot clock violation),2,525.0,turnover,player,other
+6652637,2nd Half,201,03:26,Iona,St. John's (NY),St. John's (NY),Kyle Cuffe Jr.,"Kyle Cuffe Jr., turnover badpass",58-95,player_event,207,Kyle Cuffe Jr. turnover (bad pass),2,206.0,turnover,player,bad_pass
+6652637,2nd Half,202,03:05,Iona,St. John's (NY),Iona,Oliver Sassella,"Oliver Sassella, turnover lostball",58-95,player_event,208,Oliver Sassella turnover (lost ball),2,185.0,turnover,player,lost_ball

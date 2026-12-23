@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652429,1st Half,7,19:23,Grace (CA),Utah Tech,Grace (CA),Caleb Palmer,"Caleb Palmer, turnover out of bounds",0-0,player_event,8,Caleb Palmer turnover (out of bounds),1,1163.0,turnover,player,other
+6652429,1st Half,37,16:34,Grace (CA),Utah Tech,Grace (CA),Noah Charles,"Noah Charles, turnover lostball",0-7,player_event,40,Noah Charles turnover (lost ball),1,994.0,turnover,player,lost_ball
+6652429,1st Half,71,14:01,Grace (CA),Utah Tech,Utah Tech,Boston Harker,"Boston Harker, turnover badpass",4-10,player_event,73,Boston Harker turnover (bad pass),1,841.0,turnover,player,bad_pass
+6652429,1st Half,91,13:15,Grace (CA),Utah Tech,Grace (CA),Caleb Palmer,"Caleb Palmer, turnover badpass",6-11,player_event,94,Caleb Palmer turnover (bad pass),1,795.0,turnover,player,bad_pass
+6652429,1st Half,118,10:56,Grace (CA),Utah Tech,Grace (CA),Caleb Palmer,"Caleb Palmer, turnover lostball",11-16,player_event,120,Caleb Palmer turnover (lost ball),1,656.0,turnover,player,lost_ball
+6652429,1st Half,152,08:25,Grace (CA),Utah Tech,Grace (CA),Tiyere Martin,"Tiyere Martin, turnover badpass",13-24,player_event,153,Tiyere Martin turnover (bad pass),1,505.0,turnover,player,bad_pass
+6652429,1st Half,156,08:02,Grace (CA),Utah Tech,Grace (CA),Ante Topic,"Ante Topic, turnover badpass",13-26,player_event,157,Ante Topic turnover (bad pass),1,482.0,turnover,player,bad_pass
+6652429,1st Half,168,07:25,Grace (CA),Utah Tech,Grace (CA),Noah Charles,"Noah Charles, turnover badpass",13-29,player_event,168,Noah Charles turnover (bad pass),1,445.0,turnover,player,bad_pass
+6652429,1st Half,171,07:11,Grace (CA),Utah Tech,Grace (CA),Nehemiah Johnson,"Nehemiah Johnson, turnover lostball",13-31,player_event,171,Nehemiah Johnson turnover (lost ball),1,431.0,turnover,player,lost_ball
+6652429,1st Half,183,05:58,Grace (CA),Utah Tech,Grace (CA),Makism Aliakseyeu,"Makism Aliakseyeu, turnover badpass",13-36,player_event,184,Makism Aliakseyeu turnover (bad pass),1,358.0,turnover,player,bad_pass
+6652429,1st Half,214,03:38,Grace (CA),Utah Tech,Grace (CA),Thibault Merino,"Thibault Merino, turnover badpass",16-46,player_event,215,Thibault Merino turnover (bad pass),1,218.0,turnover,player,bad_pass
+6652429,1st Half,246,02:08,Grace (CA),Utah Tech,Grace (CA),Makism Aliakseyeu,"Makism Aliakseyeu, turnover lostball",19-53,player_event,246,Makism Aliakseyeu turnover (lost ball),1,128.0,turnover,player,lost_ball
+6652429,1st Half,261,00:49,Grace (CA),Utah Tech,Grace (CA),Oliver Merks,"Oliver Merks, turnover out of bounds",23-55,player_event,262,Oliver Merks turnover (out of bounds),1,49.0,turnover,player,other
+6652429,2nd Half,12,19:42,Grace (CA),Utah Tech,Grace (CA),Tiyere Martin,"Tiyere Martin, turnover badpass",25-57,player_event,12,Tiyere Martin turnover (bad pass),2,1182.0,turnover,player,bad_pass
+6652429,2nd Half,14,19:06,Grace (CA),Utah Tech,Grace (CA),Noah Charles,"Noah Charles, turnover out of bounds",25-57,player_event,14,Noah Charles turnover (out of bounds),2,1146.0,turnover,player,other
+6652429,2nd Half,44,16:04,Grace (CA),Utah Tech,Utah Tech,Aris Rodriguez,"Aris Rodriguez, turnover lostball",34-64,player_event,45,Aris Rodriguez turnover (lost ball),2,964.0,turnover,player,lost_ball
+6652429,2nd Half,49,15:33,Grace (CA),Utah Tech,Grace (CA),Noah Charles,"Noah Charles, turnover lostball",34-64,player_event,49,Noah Charles turnover (lost ball),2,933.0,turnover,player,lost_ball
+6652429,2nd Half,58,15:11,Grace (CA),Utah Tech,Grace (CA),Hannes Bregmann,"Hannes Bregmann, turnover out of bounds",34-65,player_event,57,Hannes Bregmann turnover (out of bounds),2,911.0,turnover,player,other
+6652429,2nd Half,111,11:45,Grace (CA),Utah Tech,Utah Tech,Mark Brown,"Mark Brown, turnover lostball",36-71,player_event,108,Mark Brown turnover (lost ball),2,705.0,turnover,player,lost_ball
+6652429,2nd Half,137,10:05,Grace (CA),Utah Tech,Grace (CA),Caleb Palmer,"Caleb Palmer, turnover lostball",36-73,player_event,131,Caleb Palmer turnover (lost ball),2,605.0,turnover,player,lost_ball
+6652429,2nd Half,155,09:02,Grace (CA),Utah Tech,Grace (CA),Sparsh Kaydan,"Sparsh Kaydan, turnover badpass",38-76,player_event,149,Sparsh Kaydan turnover (bad pass),2,542.0,turnover,player,bad_pass
+6652429,2nd Half,205,05:27,Grace (CA),Utah Tech,Grace (CA),Ante Topic,"Ante Topic, turnover badpass",42-88,player_event,202,Ante Topic turnover (bad pass),2,327.0,turnover,player,bad_pass

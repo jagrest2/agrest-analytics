@@ -1,0 +1,32 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652857,1st Half,4,19:29,East Texas A&M,Oklahoma,East Texas A&M,Mohamed Diakite,"Mohamed Diakite, turnover offensive",0-3,player_event,4,Mohamed Diakite turnover (offensive foul),1,1169.0,turnover,player,offensive
+6652857,1st Half,23,17:27,East Texas A&M,Oklahoma,Oklahoma,Duke Brennan,"Duke Brennan, turnover lostball",3-7,player_event,25,Duke Brennan turnover (lost ball),1,1047.0,turnover,player,lost_ball
+6652857,1st Half,41,15:32,East Texas A&M,Oklahoma,East Texas A&M,Alonzo Dodd,"Alonzo Dodd, turnover badpass",10-10,player_event,45,Alonzo Dodd turnover (bad pass),1,932.0,turnover,player,bad_pass
+6652857,1st Half,43,15:29,East Texas A&M,Oklahoma,Oklahoma,Dayton Forsythe,"Dayton Forsythe, turnover badpass",10-10,player_event,47,Dayton Forsythe turnover (bad pass),1,929.0,turnover,player,bad_pass
+6652857,1st Half,71,13:25,East Texas A&M,Oklahoma,Oklahoma,Kai Rogers,"Kai Rogers, turnover badpass",10-12,player_event,78,Kai Rogers turnover (bad pass),1,805.0,turnover,player,bad_pass
+6652857,1st Half,82,12:40,East Texas A&M,Oklahoma,East Texas A&M,Bo Aldridge,"Bo Aldridge, turnover badpass",13-12,player_event,89,Bo Aldridge turnover (bad pass),1,760.0,turnover,player,bad_pass
+6652857,1st Half,87,12:23,East Texas A&M,Oklahoma,Oklahoma,Pop Isaacs,"Pop Isaacs, turnover badpass",13-12,player_event,94,Pop Isaacs turnover (bad pass),1,743.0,turnover,player,bad_pass
+6652857,1st Half,112,10:10,East Texas A&M,Oklahoma,East Texas A&M,Thomas Duchamp,"Thomas Duchamp, turnover lostball",19-16,player_event,118,Thomas Duchamp turnover (lost ball),1,610.0,turnover,player,lost_ball
+6652857,1st Half,146,08:43,East Texas A&M,Oklahoma,Oklahoma,Gage Mayfield,"Gage Mayfield, turnover badpass",22-18,player_event,152,Gage Mayfield turnover (bad pass),1,523.0,turnover,player,bad_pass
+6652857,1st Half,147,08:22,East Texas A&M,Oklahoma,East Texas A&M,Mohamed Diakite,"Mohamed Diakite, turnover lostball",22-18,player_event,153,Mohamed Diakite turnover (lost ball),1,502.0,turnover,player,lost_ball
+6652857,1st Half,212,04:55,East Texas A&M,Oklahoma,Oklahoma,Dayton Forsythe,"Dayton Forsythe, turnover badpass",26-21,player_event,224,Dayton Forsythe turnover (bad pass),1,295.0,turnover,player,bad_pass
+6652857,1st Half,246,02:29,East Texas A&M,Oklahoma,East Texas A&M,Alonzo Dodd,"Alonzo Dodd, turnover lostball",34-25,player_event,256,Alonzo Dodd turnover (lost ball),1,149.0,turnover,player,lost_ball
+6652857,1st Half,254,01:55,East Texas A&M,Oklahoma,Oklahoma,Duke Brennan,"Duke Brennan, turnover offensive",34-25,player_event,267,Duke Brennan turnover (offensive foul),1,115.0,turnover,player,offensive
+6652857,2nd Half,10,18:31,East Texas A&M,Oklahoma,Oklahoma,Dayton Forsythe,"Dayton Forsythe, turnover badpass",40-27,player_event,10,Dayton Forsythe turnover (bad pass),2,1111.0,turnover,player,bad_pass
+6652857,2nd Half,62,15:21,East Texas A&M,Oklahoma,East Texas A&M,Kollin Tolbert,"Kollin Tolbert, turnover lostball",43-35,player_event,61,Kollin Tolbert turnover (lost ball),2,921.0,turnover,player,lost_ball
+6652857,2nd Half,79,14:13,East Texas A&M,Oklahoma,Oklahoma,Pop Isaacs,"Pop Isaacs, turnover badpass",43-38,player_event,78,Pop Isaacs turnover (bad pass),2,853.0,turnover,player,bad_pass
+6652857,2nd Half,81,13:55,East Texas A&M,Oklahoma,East Texas A&M,Jaxson Ford,"Jaxson Ford, turnover lostball",43-38,player_event,80,Jaxson Ford turnover (lost ball),2,835.0,turnover,player,lost_ball
+6652857,2nd Half,100,13:09,East Texas A&M,Oklahoma,East Texas A&M,Gasper Skorjanc,"Gasper Skorjanc, turnover offensive",46-40,player_event,99,Gasper Skorjanc turnover (offensive foul),2,789.0,turnover,player,offensive
+6652857,2nd Half,103,12:44,East Texas A&M,Oklahoma,East Texas A&M,Maxime Carrio,"Maxime Carrio, turnover badpass",46-40,player_event,103,Maxime Carrio turnover (bad pass),2,764.0,turnover,player,bad_pass
+6652857,2nd Half,105,12:35,East Texas A&M,Oklahoma,Oklahoma,Duke Brennan,"Duke Brennan, turnover badpass",46-40,player_event,105,Duke Brennan turnover (bad pass),2,755.0,turnover,player,bad_pass
+6652857,2nd Half,115,12:08,East Texas A&M,Oklahoma,Oklahoma,Dayton Forsythe,"Dayton Forsythe, turnover badpass",46-40,player_event,115,Dayton Forsythe turnover (bad pass),2,728.0,turnover,player,bad_pass
+6652857,2nd Half,126,11:32,East Texas A&M,Oklahoma,Oklahoma,Sooners,"Sooners, turnover shot clock violation",48-40,player_event,127,Sooners turnover (shot clock violation),2,692.0,turnover,player,other
+6652857,2nd Half,142,10:23,East Texas A&M,Oklahoma,Oklahoma,Khani Rooths,"Khani Rooths, turnover lostball",50-42,player_event,142,Khani Rooths turnover (lost ball),2,623.0,turnover,player,lost_ball
+6652857,2nd Half,144,10:11,East Texas A&M,Oklahoma,East Texas A&M,Gasper Skorjanc,"Gasper Skorjanc, turnover lostball",50-42,player_event,144,Gasper Skorjanc turnover (lost ball),2,611.0,turnover,player,lost_ball
+6652857,2nd Half,157,09:01,East Texas A&M,Oklahoma,East Texas A&M,Kollin Tolbert,"Kollin Tolbert, turnover lostball",51-44,player_event,157,Kollin Tolbert turnover (lost ball),2,541.0,turnover,player,lost_ball
+6652857,2nd Half,162,08:12,East Texas A&M,Oklahoma,Oklahoma,Khani Rooths,"Khani Rooths, turnover badpass",53-47,player_event,162,Khani Rooths turnover (bad pass),2,492.0,turnover,player,bad_pass
+6652857,2nd Half,164,08:04,East Texas A&M,Oklahoma,East Texas A&M,Mohamed Diakite,"Mohamed Diakite, turnover lostball",53-47,player_event,164,Mohamed Diakite turnover (lost ball),2,484.0,turnover,player,lost_ball
+6652857,2nd Half,231,04:59,East Texas A&M,Oklahoma,East Texas A&M,Bo Aldridge,"Bo Aldridge, turnover lostball",58-56,player_event,228,Bo Aldridge turnover (lost ball),2,299.0,turnover,player,lost_ball
+6652857,2nd Half,293,00:55,East Texas A&M,Oklahoma,East Texas A&M,Thomas Duchamp,"Thomas Duchamp, turnover badpass",66-61,player_event,291,Thomas Duchamp turnover (bad pass),2,55.0,turnover,player,bad_pass
+6652857,2nd Half,298,00:34,East Texas A&M,Oklahoma,Oklahoma,Sooners,"Sooners, turnover shot clock violation",66-61,player_event,297,Sooners turnover (shot clock violation),2,34.0,turnover,player,other
+6652857,2nd Half,301,00:34,East Texas A&M,Oklahoma,East Texas A&M,Maxime Carrio,"Maxime Carrio, turnover badpass",66-61,player_event,300,Maxime Carrio turnover (bad pass),2,34.0,turnover,player,bad_pass

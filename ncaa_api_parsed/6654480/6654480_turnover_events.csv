@@ -1,0 +1,22 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654480,1st Half,2,19:45,VCU,Memphis,VCU,Michael Belle,"Michael Belle, turnover badpass",0-0,player_event,2,Michael Belle turnover (bad pass),1,1185.0,turnover,player,bad_pass
+6654480,1st Half,10,19:16,VCU,Memphis,VCU,Michael Belle,"Michael Belle, turnover lostball",0-0,player_event,9,Michael Belle turnover (lost ball),1,1156.0,turnover,player,lost_ball
+6654480,1st Half,24,17:33,VCU,Memphis,VCU,Lazar Djokovic,"Lazar Djokovic, turnover badpass",3-4,player_event,25,Lazar Djokovic turnover (bad pass),1,1053.0,turnover,player,bad_pass
+6654480,1st Half,58,14:37,VCU,Memphis,VCU,Brandon Jennings,"Brandon Jennings, turnover lostball",8-14,player_event,63,Brandon Jennings turnover (lost ball),1,877.0,turnover,player,lost_ball
+6654480,1st Half,110,11:36,VCU,Memphis,VCU,Rams,"Rams, turnover shot clock violation",17-15,player_event,118,Rams turnover (shot clock violation),1,696.0,turnover,player,other
+6654480,1st Half,128,10:38,VCU,Memphis,Memphis,Josh Holloway,"Josh Holloway, turnover badpass",19-16,player_event,138,Josh Holloway turnover (bad pass),1,638.0,turnover,player,bad_pass
+6654480,1st Half,133,10:18,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, turnover badpass",22-16,player_event,143,Jayden Reid turnover (bad pass),1,618.0,turnover,player,bad_pass
+6654480,1st Half,159,07:24,VCU,Memphis,VCU,Brandon Jennings,"Brandon Jennings, turnover lostball",31-25,player_event,167,Brandon Jennings turnover (lost ball),1,444.0,turnover,player,lost_ball
+6654480,1st Half,184,04:55,VCU,Memphis,VCU,Michael Belle,"Michael Belle, turnover lostball",33-32,player_event,193,Michael Belle turnover (lost ball),1,295.0,turnover,player,lost_ball
+6654480,1st Half,230,01:00,VCU,Memphis,Memphis,Cello Jackson Jr,"Cello Jackson Jr, turnover lostball",45-44,player_event,238,Cello Jackson Jr turnover (lost ball),1,60.0,turnover,player,lost_ball
+6654480,2nd Half,16,19:08,VCU,Memphis,Memphis,Luke Almodovar,"Luke Almodovar, turnover lostball",50-44,player_event,14,Luke Almodovar turnover (lost ball),2,1148.0,turnover,player,lost_ball
+6654480,2nd Half,20,18:52,VCU,Memphis,Memphis,Jayden Reid,"Jayden Reid, turnover lostball",52-44,player_event,18,Jayden Reid turnover (lost ball),2,1132.0,turnover,player,lost_ball
+6654480,2nd Half,28,18:32,VCU,Memphis,Memphis,Rihards Vavers,"Rihards Vavers, turnover lostball",54-44,player_event,26,Rihards Vavers turnover (lost ball),2,1112.0,turnover,player,lost_ball
+6654480,2nd Half,70,14:41,VCU,Memphis,VCU,Ahmad Nowell,"Ahmad Nowell, turnover traveling",61-58,player_event,62,Ahmad Nowell turnover (traveling),2,881.0,turnover,player,travel
+6654480,2nd Half,77,13:30,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, turnover badpass",64-60,player_event,70,Nyk Lewis turnover (bad pass),2,810.0,turnover,player,bad_pass
+6654480,2nd Half,149,09:13,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, turnover traveling",74-69,player_event,144,Tylik Weeks turnover (traveling),2,553.0,turnover,player,travel
+6654480,2nd Half,152,08:38,VCU,Memphis,Memphis,Tylik Weeks,"Tylik Weeks, turnover offensive",74-69,player_event,148,Tylik Weeks turnover (offensive foul),2,518.0,turnover,player,offensive
+6654480,2nd Half,157,08:38,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, turnover offensive",74-69,player_event,153,Nyk Lewis turnover (offensive foul),2,518.0,turnover,player,offensive
+6654480,2nd Half,175,07:45,VCU,Memphis,VCU,Nyk Lewis,"Nyk Lewis, turnover lostball",76-73,player_event,169,Nyk Lewis turnover (lost ball),2,465.0,turnover,player,lost_ball
+6654480,2nd Half,192,05:33,VCU,Memphis,VCU,Blake Harper,"Blake Harper, turnover offensive",81-78,player_event,186,Blake Harper turnover (offensive foul),2,333.0,turnover,player,offensive
+6654480,2nd Half,243,01:37,VCU,Memphis,VCU,Blake Harper,"Blake Harper, turnover offensive",87-84,player_event,235,Blake Harper turnover (offensive foul),2,97.0,turnover,player,offensive

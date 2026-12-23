@@ -1,0 +1,69 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654461,1st Half,22,17:00,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, foul personal",3-5,player_event,29,Kenneth Chime personal foul (Layden Blocker draws the foul),1,1020.0,foul_committed,personal
+6654461,1st Half,23,17:00,West Ga.,DePaul,DePaul,Layden Blocker,"Layden Blocker, foulon",3-5,player_event,29,Kenneth Chime personal foul (Layden Blocker draws the foul),1,1020.0,foul_drawn,
+6654461,1st Half,25,16:28,West Ga.,DePaul,DePaul,Ade Popoola,"Ade Popoola, foul personal",3-5,player_event,31,Ade Popoola personal foul (Chas Lewless draws the foul),1,988.0,foul_committed,personal
+6654461,1st Half,26,16:28,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, foulon",3-5,player_event,31,Ade Popoola personal foul (Chas Lewless draws the foul),1,988.0,foul_drawn,
+6654461,1st Half,31,16:25,West Ga.,DePaul,DePaul,Kruz McClure,"Kruz McClure, foul personal",3-5,player_event,36,Kruz McClure personal foul (David Simon draws the foul),1,985.0,foul_committed,personal
+6654461,1st Half,32,16:25,West Ga.,DePaul,West Ga.,David Simon,"David Simon, foulon",3-5,player_event,36,Kruz McClure personal foul (David Simon draws the foul),1,985.0,foul_drawn,
+6654461,1st Half,33,16:25,West Ga.,DePaul,DePaul,Noah Meeusen,"Noah Meeusen, foul personal",3-5,player_event,37,Noah Meeusen personal foul (Kenneth Chime draws the foul),1,985.0,foul_committed,personal
+6654461,1st Half,34,16:25,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, foulon",3-5,player_event,37,Noah Meeusen personal foul (Kenneth Chime draws the foul),1,985.0,foul_drawn,
+6654461,1st Half,48,14:37,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, foul personal",7-7,player_event,55,Chas Lewless personal foul (Layden Blocker draws the foul),1,877.0,foul_committed,personal
+6654461,1st Half,49,14:37,West Ga.,DePaul,DePaul,Layden Blocker,"Layden Blocker, foulon",7-7,player_event,55,Chas Lewless personal foul (Layden Blocker draws the foul),1,877.0,foul_drawn,
+6654461,1st Half,68,12:54,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, foul personal",11-9,player_event,76,Chas Lewless personal foul (Noah Meeusen draws the foul),1,774.0,foul_committed,personal
+6654461,1st Half,69,12:54,West Ga.,DePaul,DePaul,Noah Meeusen,"Noah Meeusen, foulon",11-9,player_event,76,Chas Lewless personal foul (Noah Meeusen draws the foul),1,774.0,foul_drawn,
+6654461,1st Half,82,12:32,West Ga.,DePaul,West Ga.,Aleix Sempere,"Aleix Sempere, foul personal",11-11,player_event,90,Aleix Sempere personal foul (Noah Meeusen draws the foul),1,752.0,foul_committed,personal
+6654461,1st Half,83,12:32,West Ga.,DePaul,DePaul,Noah Meeusen,"Noah Meeusen, foulon",11-11,player_event,90,Aleix Sempere personal foul (Noah Meeusen draws the foul),1,752.0,foul_drawn,
+6654461,1st Half,118,08:58,West Ga.,DePaul,West Ga.,Aleix Sempere,"Aleix Sempere, foul shooting",18-11,player_event,131,Aleix Sempere shooting foul (Koree Cotton draws the foul),1,538.0,foul_committed,shooting
+6654461,1st Half,119,08:58,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foulon",18-11,player_event,131,Aleix Sempere shooting foul (Koree Cotton draws the foul),1,538.0,foul_drawn,
+6654461,1st Half,128,08:11,West Ga.,DePaul,DePaul,Kruz McClure,"Kruz McClure, foul personal",21-13,player_event,141,Kruz McClure personal foul (Marshal Destremau draws the foul),1,491.0,foul_committed,personal
+6654461,1st Half,129,08:11,West Ga.,DePaul,West Ga.,Marshal Destremau,"Marshal Destremau, foulon",21-13,player_event,141,Kruz McClure personal foul (Marshal Destremau draws the foul),1,491.0,foul_drawn,
+6654461,1st Half,136,07:48,West Ga.,DePaul,West Ga.,Marshal Destremau,"Marshal Destremau, foul shooting",21-13,player_event,149,Marshal Destremau shooting foul (Koree Cotton draws the foul),1,468.0,foul_committed,shooting
+6654461,1st Half,137,07:48,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foulon",21-13,player_event,149,Marshal Destremau shooting foul (Koree Cotton draws the foul),1,468.0,foul_drawn,
+6654461,1st Half,153,06:43,West Ga.,DePaul,West Ga.,David Simon,"David Simon, foul shooting",26-17,player_event,167,David Simon shooting foul (Koree Cotton draws the foul),1,403.0,foul_committed,shooting
+6654461,1st Half,154,06:43,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foulon",26-17,player_event,167,David Simon shooting foul (Koree Cotton draws the foul),1,403.0,foul_drawn,
+6654461,1st Half,159,06:13,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, foul personal",28-18,player_event,173,Kenneth Chime personal foul (Wilson Jacques draws the foul),1,373.0,foul_committed,personal
+6654461,1st Half,160,06:13,West Ga.,DePaul,DePaul,Wilson Jacques,"Wilson Jacques, foulon",28-18,player_event,173,Kenneth Chime personal foul (Wilson Jacques draws the foul),1,373.0,foul_drawn,
+6654461,1st Half,166,05:51,West Ga.,DePaul,West Ga.,David Simon,"David Simon, foul shooting",28-20,player_event,179,David Simon shooting foul (Koree Cotton draws the foul),1,351.0,foul_committed,shooting
+6654461,1st Half,167,05:51,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foulon",28-20,player_event,179,David Simon shooting foul (Koree Cotton draws the foul),1,351.0,foul_drawn,
+6654461,1st Half,176,05:25,West Ga.,DePaul,DePaul,Ade Popoola,"Ade Popoola, foul personal",28-21,player_event,189,Ade Popoola personal foul (Xavier Shegog draws the foul),1,325.0,foul_committed,personal
+6654461,1st Half,177,05:25,West Ga.,DePaul,West Ga.,Xavier Shegog,"Xavier Shegog, foulon",28-21,player_event,189,Ade Popoola personal foul (Xavier Shegog draws the foul),1,325.0,foul_drawn,
+6654461,1st Half,191,04:23,West Ga.,DePaul,West Ga.,Marshal Destremau,"Marshal Destremau, foul personal",28-21,player_event,205,Marshal Destremau personal foul (Magoon Gwath draws the foul),1,263.0,foul_committed,personal
+6654461,1st Half,192,04:23,West Ga.,DePaul,DePaul,Magoon Gwath,"Magoon Gwath, foulon",28-21,player_event,205,Marshal Destremau personal foul (Magoon Gwath draws the foul),1,263.0,foul_drawn,
+6654461,1st Half,220,01:52,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, foul shooting",28-25,player_event,239,Chas Lewless shooting foul (Noah Meeusen draws the foul),1,112.0,foul_committed,shooting
+6654461,1st Half,221,01:52,West Ga.,DePaul,DePaul,Noah Meeusen,"Noah Meeusen, foulon",28-25,player_event,239,Chas Lewless shooting foul (Noah Meeusen draws the foul),1,112.0,foul_drawn,
+6654461,2nd Half,25,17:22,West Ga.,DePaul,West Ga.,David Simon,"David Simon, foul personal",33-33,player_event,28,David Simon personal foul (Noah Meeusen draws the foul),2,1042.0,foul_committed,personal
+6654461,2nd Half,26,17:22,West Ga.,DePaul,DePaul,Noah Meeusen,"Noah Meeusen, foulon",33-33,player_event,28,David Simon personal foul (Noah Meeusen draws the foul),2,1042.0,foul_drawn,
+6654461,2nd Half,33,17:20,West Ga.,DePaul,West Ga.,Aleix Sempere,"Aleix Sempere, foul shooting",33-35,player_event,35,Aleix Sempere shooting foul (Magoon Gwath draws the foul),2,1040.0,foul_committed,shooting
+6654461,2nd Half,34,17:20,West Ga.,DePaul,DePaul,Magoon Gwath,"Magoon Gwath, foulon",33-35,player_event,35,Aleix Sempere shooting foul (Magoon Gwath draws the foul),2,1040.0,foul_drawn,
+6654461,2nd Half,39,17:07,West Ga.,DePaul,DePaul,Layden Blocker,"Layden Blocker, foul personal",33-35,player_event,41,Layden Blocker personal foul (Chas Lewless draws the foul),2,1027.0,foul_committed,personal
+6654461,2nd Half,40,17:07,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, foulon",33-35,player_event,41,Layden Blocker personal foul (Chas Lewless draws the foul),2,1027.0,foul_drawn,
+6654461,2nd Half,41,17:01,West Ga.,DePaul,DePaul,Noah Meeusen,"Noah Meeusen, foul personal",33-35,player_event,42,Noah Meeusen personal foul (Chas Lewless draws the foul),2,1021.0,foul_committed,personal
+6654461,2nd Half,42,17:01,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, foulon",33-35,player_event,42,Noah Meeusen personal foul (Chas Lewless draws the foul),2,1021.0,foul_drawn,
+6654461,2nd Half,47,16:57,West Ga.,DePaul,DePaul,Kruz McClure,"Kruz McClure, foul shooting",35-35,player_event,47,Kruz McClure shooting foul (Aleix Sempere draws the foul),2,1017.0,foul_committed,shooting
+6654461,2nd Half,48,16:57,West Ga.,DePaul,West Ga.,Aleix Sempere,"Aleix Sempere, foulon",35-35,player_event,47,Kruz McClure shooting foul (Aleix Sempere draws the foul),2,1017.0,foul_drawn,
+6654461,2nd Half,55,16:36,West Ga.,DePaul,West Ga.,Aleix Sempere,"Aleix Sempere, foul personal",35-35,player_event,55,Aleix Sempere personal foul (Fabian Flores draws the foul),2,996.0,foul_committed,personal
+6654461,2nd Half,56,16:36,West Ga.,DePaul,DePaul,Fabian Flores,"Fabian Flores, foulon",35-35,player_event,55,Aleix Sempere personal foul (Fabian Flores draws the foul),2,996.0,foul_drawn,
+6654461,2nd Half,67,16:03,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foul shooting",35-35,player_event,66,Koree Cotton shooting foul (Juaquin Dixon draws the foul),2,963.0,foul_committed,shooting
+6654461,2nd Half,68,16:03,West Ga.,DePaul,West Ga.,Juaquin Dixon,"Juaquin Dixon, foulon",35-35,player_event,66,Koree Cotton shooting foul (Juaquin Dixon draws the foul),2,963.0,foul_drawn,
+6654461,2nd Half,71,15:47,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, foul shooting",36-35,player_event,69,Kenneth Chime shooting foul (Koree Cotton draws the foul),2,947.0,foul_committed,shooting
+6654461,2nd Half,72,15:47,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foulon",36-35,player_event,69,Kenneth Chime shooting foul (Koree Cotton draws the foul),2,947.0,foul_drawn,
+6654461,2nd Half,78,14:50,West Ga.,DePaul,West Ga.,Xavier Shegog,"Xavier Shegog, foul shooting",38-39,player_event,75,Xavier Shegog shooting foul (Koree Cotton draws the foul),2,890.0,foul_committed,shooting
+6654461,2nd Half,79,14:50,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foulon",38-39,player_event,75,Xavier Shegog shooting foul (Koree Cotton draws the foul),2,890.0,foul_drawn,
+6654461,2nd Half,101,12:55,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foul personal",38-46,player_event,101,Koree Cotton personal foul (Chas Lewless draws the foul),2,775.0,foul_committed,personal
+6654461,2nd Half,102,12:55,West Ga.,DePaul,West Ga.,Chas Lewless,"Chas Lewless, foulon",38-46,player_event,101,Koree Cotton personal foul (Chas Lewless draws the foul),2,775.0,foul_drawn,
+6654461,2nd Half,114,12:02,West Ga.,DePaul,West Ga.,David Simon,"David Simon, foul shooting",38-49,player_event,115,David Simon shooting foul (Koree Cotton draws the foul),2,722.0,foul_committed,shooting
+6654461,2nd Half,115,12:02,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foulon",38-49,player_event,115,David Simon shooting foul (Koree Cotton draws the foul),2,722.0,foul_drawn,
+6654461,2nd Half,139,09:58,West Ga.,DePaul,DePaul,Ade Popoola,"Ade Popoola, foul shooting",38-51,player_event,143,Ade Popoola shooting foul (Louis Hutchinson draws the foul),2,598.0,foul_committed,shooting
+6654461,2nd Half,140,09:58,West Ga.,DePaul,West Ga.,Louis Hutchinson,"Louis Hutchinson, foulon",38-51,player_event,143,Ade Popoola shooting foul (Louis Hutchinson draws the foul),2,598.0,foul_drawn,
+6654461,2nd Half,154,08:53,West Ga.,DePaul,DePaul,Koree Cotton,"Koree Cotton, foul personal",39-54,player_event,161,Koree Cotton personal foul (Aleix Sempere draws the foul),2,533.0,foul_committed,personal
+6654461,2nd Half,155,08:53,West Ga.,DePaul,West Ga.,Aleix Sempere,"Aleix Sempere, foulon",39-54,player_event,161,Koree Cotton personal foul (Aleix Sempere draws the foul),2,533.0,foul_drawn,
+6654461,2nd Half,174,07:09,West Ga.,DePaul,West Ga.,Aleix Sempere,"Aleix Sempere, foul shooting",44-58,player_event,181,Aleix Sempere shooting foul (Magoon Gwath draws the foul),2,429.0,foul_committed,shooting
+6654461,2nd Half,175,07:09,West Ga.,DePaul,DePaul,Magoon Gwath,"Magoon Gwath, foulon",44-58,player_event,181,Aleix Sempere shooting foul (Magoon Gwath draws the foul),2,429.0,foul_drawn,
+6654461,2nd Half,182,06:33,West Ga.,DePaul,West Ga.,Justin Redmond,"Justin Redmond, foul shooting",44-60,player_event,190,Justin Redmond shooting foul (Magoon Gwath draws the foul),2,393.0,foul_committed,shooting
+6654461,2nd Half,183,06:33,West Ga.,DePaul,DePaul,Magoon Gwath,"Magoon Gwath, foulon",44-60,player_event,190,Justin Redmond shooting foul (Magoon Gwath draws the foul),2,393.0,foul_drawn,
+6654461,2nd Half,194,05:20,West Ga.,DePaul,West Ga.,David Simon,"David Simon, foul shooting",50-61,player_event,203,David Simon shooting foul (Noah Meeusen draws the foul),2,320.0,foul_committed,shooting
+6654461,2nd Half,195,05:20,West Ga.,DePaul,DePaul,Noah Meeusen,"Noah Meeusen, foulon",50-61,player_event,203,David Simon shooting foul (Noah Meeusen draws the foul),2,320.0,foul_drawn,
+6654461,2nd Half,205,04:33,West Ga.,DePaul,West Ga.,Kenneth Chime,"Kenneth Chime, foul personal",50-63,player_event,216,Kenneth Chime personal foul (Kruz McClure draws the foul),2,273.0,foul_committed,personal
+6654461,2nd Half,206,04:33,West Ga.,DePaul,DePaul,Kruz McClure,"Kruz McClure, foulon",50-63,player_event,216,Kenneth Chime personal foul (Kruz McClure draws the foul),2,273.0,foul_drawn,
+6654461,2nd Half,221,03:52,West Ga.,DePaul,West Ga.,Amir Williams,"Amir Williams, foul personal",50-67,player_event,233,Amir Williams personal foul (Kahmare Holmes draws the foul),2,232.0,foul_committed,personal
+6654461,2nd Half,222,03:52,West Ga.,DePaul,DePaul,Kahmare Holmes,"Kahmare Holmes, foulon",50-67,player_event,233,Amir Williams personal foul (Kahmare Holmes draws the foul),2,232.0,foul_drawn,

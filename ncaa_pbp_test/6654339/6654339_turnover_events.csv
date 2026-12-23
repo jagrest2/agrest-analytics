@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654339,1st Half,28,17:30:00,Central Conn. St.,Temple,Central Conn. St.,Matthew Goodwin,"Matthew Goodwin, turnover badpass",0-9,player_event,1,1050.0,turnover,player,bad_pass
+6654339,1st Half,36,17:02:00,Central Conn. St.,Temple,Central Conn. St.,Matthew Goodwin,"Matthew Goodwin, turnover badpass",0-11,player_event,1,1022.0,turnover,player,bad_pass
+6654339,1st Half,42,16:50:00,Central Conn. St.,Temple,Central Conn. St.,James Jones,"James Jones, turnover badpass",0-11,player_event,1,1010.0,turnover,player,bad_pass
+6654339,1st Half,58,15:24:00,Central Conn. St.,Temple,Temple,Gavin Griffiths,"Gavin Griffiths, turnover badpass",0-17,player_event,1,924.0,turnover,player,bad_pass
+6654339,1st Half,71,15:03:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, turnover lostball",0-17,player_event,1,903.0,turnover,player,lost_ball
+6654339,1st Half,77,14:35:00,Central Conn. St.,Temple,Temple,Baboucarr Njie,"Baboucarr Njie, turnover lostball",0-17,player_event,1,875.0,turnover,player,lost_ball
+6654339,1st Half,141,10:45:00,Central Conn. St.,Temple,Central Conn. St.,James Jones,"James Jones, turnover badpass",10-21,player_event,1,645.0,turnover,player,bad_pass
+6654339,1st Half,144,10:14:00,Central Conn. St.,Temple,Central Conn. St.,Matthew Goodwin,"Matthew Goodwin, turnover lostball",10-23,player_event,1,614.0,turnover,player,lost_ball
+6654339,1st Half,156,08:57:00,Central Conn. St.,Temple,Temple,Deuce Drake,"Deuce Drake, turnover badpass",12-25,player_event,1,537.0,turnover,player,bad_pass
+6654339,1st Half,186,06:28:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, turnover badpass",14-29,player_event,1,388.0,turnover,player,bad_pass
+6654339,1st Half,211,03:35:00,Central Conn. St.,Temple,Temple,Dez White,"Dez White, turnover lostball",16-33,player_event,1,215.0,turnover,player,lost_ball
+6654339,1st Half,218,02:49:00,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, turnover badpass",16-33,player_event,1,169.0,turnover,player,bad_pass
+6654339,2nd Half,14,18:56:00,Central Conn. St.,Temple,Central Conn. St.,Raphel Laurent,"Raphel Laurent, turnover lostball",16-36,player_event,2,1136.0,turnover,player,lost_ball
+6654339,2nd Half,22,18:19:00,Central Conn. St.,Temple,Temple,Cam Scott,"Cam Scott, turnover badpass",18-36,player_event,2,1099.0,turnover,player,bad_pass
+6654339,2nd Half,64,15:46:00,Central Conn. St.,Temple,Central Conn. St.,Ashton Reynolds,"Ashton Reynolds, turnover badpass",20-38,player_event,2,946.0,turnover,player,bad_pass
+6654339,2nd Half,81,14:31:00,Central Conn. St.,Temple,Central Conn. St.,Jayden Mott,"Jayden Mott, turnover badpass",20-43,player_event,2,871.0,turnover,player,bad_pass
+6654339,2nd Half,126,10:23:00,Central Conn. St.,Temple,Temple,Deuce Drake,"Deuce Drake, turnover badpass",30-49,player_event,2,623.0,turnover,player,bad_pass
+6654339,2nd Half,174,06:13:00,Central Conn. St.,Temple,Central Conn. St.,Team,"Team, turnover shotclock team;",41-56,player_event,2,373.0,turnover,team,other
+6654339,2nd Half,180,05:45:00,Central Conn. St.,Temple,Central Conn. St.,James Jones,"James Jones, turnover badpass",41-56,player_event,2,345.0,turnover,player,bad_pass
+6654339,2nd Half,183,05:20:00,Central Conn. St.,Temple,Central Conn. St.,Jhace Johnson,"Jhace Johnson, turnover badpass",41-59,player_event,2,320.0,turnover,player,bad_pass
+6654339,2nd Half,220,01:06:00,Central Conn. St.,Temple,Temple,Jordan Marsh,"Jordan Marsh, turnover badpass",53-64,player_event,2,66.0,turnover,player,bad_pass
+6654339,2nd Half,230,00:13:20,Central Conn. St.,Temple,Temple,Derrian Ford,"Derrian Ford, turnover badpass",53-66,player_event,2,13.2,turnover,player,bad_pass

@@ -1,0 +1,31 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649928,1st Half,10,18:23,Alma,Central Mich.,Central Mich.,Conrad Luczynski,"Conrad Luczynski, turnover lostball",2-5,player_event,10,Conrad Luczynski turnover (lost ball),1,1103.0,turnover,player,lost_ball
+6649928,1st Half,25,16:55,Alma,Central Mich.,Central Mich.,Conrad Luczynski,"Conrad Luczynski, turnover lostball",4-5,player_event,31,Conrad Luczynski turnover (lost ball),1,1015.0,turnover,player,lost_ball
+6649928,1st Half,29,16:19,Alma,Central Mich.,Central Mich.,Jaxson Whitaker,"Jaxson Whitaker, turnover badpass",4-5,player_event,36,Jaxson Whitaker turnover (bad pass),1,979.0,turnover,player,bad_pass
+6649928,1st Half,67,13:23,Alma,Central Mich.,Central Mich.,Jayson Petty,"Jayson Petty, turnover badpass",7-11,player_event,78,Jayson Petty turnover (bad pass),1,803.0,turnover,player,bad_pass
+6649928,1st Half,72,13:06,Alma,Central Mich.,Central Mich.,Jayden Hackett,"Jayden Hackett, turnover badpass",7-11,player_event,84,Jayden Hackett turnover (bad pass),1,786.0,turnover,player,bad_pass
+6649928,1st Half,87,12:04,Alma,Central Mich.,Central Mich.,Jacob Bascom,"Jacob Bascom, turnover lostball",12-13,player_event,98,Jacob Bascom turnover (lost ball),1,724.0,turnover,player,lost_ball
+6649928,1st Half,118,09:10,Alma,Central Mich.,Central Mich.,Jacob Bascom,"Jacob Bascom, turnover traveling",12-18,player_event,133,Jacob Bascom turnover (traveling),1,550.0,turnover,player,travel
+6649928,1st Half,129,08:43,Alma,Central Mich.,Alma,Elijah Sykes,"Elijah Sykes, turnover badpass",12-18,player_event,144,Elijah Sykes turnover (bad pass),1,523.0,turnover,player,bad_pass
+6649928,1st Half,140,08:07,Alma,Central Mich.,Central Mich.,Jalen Kampen,"Jalen Kampen, turnover out of bounds",12-20,player_event,155,Jalen Kampen turnover (out of bounds),1,487.0,turnover,player,other
+6649928,1st Half,141,07:50,Alma,Central Mich.,Alma,Donovan Collins,"Donovan Collins, turnover badpass",12-20,player_event,156,Donovan Collins turnover (bad pass),1,470.0,turnover,player,bad_pass
+6649928,1st Half,161,06:20,Alma,Central Mich.,Alma,Adam Dugener,"Adam Dugener, turnover badpass",14-26,player_event,178,Adam Dugener turnover (bad pass),1,380.0,turnover,player,bad_pass
+6649928,1st Half,166,05:40,Alma,Central Mich.,Alma,Joss Bradley,"Joss Bradley, turnover badpass",14-29,player_event,183,Joss Bradley turnover (bad pass),1,340.0,turnover,player,bad_pass
+6649928,1st Half,199,03:19,Alma,Central Mich.,Alma,Scots,"Scots, turnover shot clock violation",16-34,player_event,216,Scots turnover (shot clock violation),1,199.0,turnover,player,other
+6649928,2nd Half,15,19:31,Alma,Central Mich.,Alma,Joss Bradley,"Joss Bradley, turnover badpass",23-45,player_event,14,Joss Bradley turnover (bad pass),2,1171.0,turnover,player,bad_pass
+6649928,2nd Half,40,16:55,Alma,Central Mich.,Alma,Korbin Heitzman,"Korbin Heitzman, turnover badpass",25-54,player_event,42,Korbin Heitzman turnover (bad pass),2,1015.0,turnover,player,bad_pass
+6649928,2nd Half,42,16:47,Alma,Central Mich.,Central Mich.,Uchenna Amene,"Uchenna Amene, turnover offensive",25-54,player_event,44,Uchenna Amene turnover (offensive foul),2,1007.0,turnover,player,offensive
+6649928,2nd Half,43,16:26,Alma,Central Mich.,Alma,Joss Bradley,"Joss Bradley, turnover badpass",25-54,player_event,45,Joss Bradley turnover (bad pass),2,986.0,turnover,player,bad_pass
+6649928,2nd Half,47,16:20,Alma,Central Mich.,Central Mich.,Keenan Garner,"Keenan Garner, turnover lostball",25-54,player_event,48,Keenan Garner turnover (lost ball),2,980.0,turnover,player,lost_ball
+6649928,2nd Half,68,15:20,Alma,Central Mich.,Central Mich.,Jalen Kampen,"Jalen Kampen, turnover lostball",27-57,player_event,67,Jalen Kampen turnover (lost ball),2,920.0,turnover,player,lost_ball
+6649928,2nd Half,70,15:14,Alma,Central Mich.,Alma,Adam Dugener,"Adam Dugener, turnover out of bounds",27-57,player_event,69,Adam Dugener turnover (out of bounds),2,914.0,turnover,player,other
+6649928,2nd Half,81,14:50,Alma,Central Mich.,Alma,Joss Bradley,"Joss Bradley, turnover lostball",27-58,player_event,79,Joss Bradley turnover (lost ball),2,890.0,turnover,player,lost_ball
+6649928,2nd Half,137,10:32,Alma,Central Mich.,Alma,Elijah Sykes,"Elijah Sykes, turnover out of bounds",34-69,player_event,136,Elijah Sykes turnover (out of bounds),2,632.0,turnover,player,other
+6649928,2nd Half,151,09:29,Alma,Central Mich.,Central Mich.,Conrad Luczynski,"Conrad Luczynski, turnover badpass",36-71,player_event,152,Conrad Luczynski turnover (bad pass),2,569.0,turnover,player,bad_pass
+6649928,2nd Half,215,05:13,Alma,Central Mich.,Alma,Elijah Sykes,"Elijah Sykes, turnover lostball",46-78,player_event,224,Elijah Sykes turnover (lost ball),2,313.0,turnover,player,lost_ball
+6649928,2nd Half,247,03:52,Alma,Central Mich.,Alma,Derian Williams,"Derian Williams, turnover lostball",46-83,player_event,258,Derian Williams turnover (lost ball),2,232.0,turnover,player,lost_ball
+6649928,2nd Half,255,03:06,Alma,Central Mich.,Alma,Geo Cannon,"Geo Cannon, turnover lostball",46-86,player_event,268,Geo Cannon turnover (lost ball),2,186.0,turnover,player,lost_ball
+6649928,2nd Half,261,02:35,Alma,Central Mich.,Central Mich.,Jacob Bascom,"Jacob Bascom, turnover lostball",46-88,player_event,275,Jacob Bascom turnover (lost ball),2,155.0,turnover,player,lost_ball
+6649928,2nd Half,266,02:24,Alma,Central Mich.,Alma,Jody Jackson,"Jody Jackson, turnover lostball",46-88,player_event,280,Jody Jackson turnover (lost ball),2,144.0,turnover,player,lost_ball
+6649928,2nd Half,270,01:57,Alma,Central Mich.,Alma,Carlos Williams,"Carlos Williams, turnover badpass",46-91,player_event,284,Carlos Williams turnover (bad pass),2,117.0,turnover,player,bad_pass
+6649928,2nd Half,284,01:12,Alma,Central Mich.,Alma,Liam Adams,"Liam Adams, turnover badpass",48-93,player_event,298,Liam Adams turnover (bad pass),2,72.0,turnover,player,bad_pass

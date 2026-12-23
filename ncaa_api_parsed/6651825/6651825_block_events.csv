@@ -1,0 +1,4 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6651825,1st Half,186,05:07,Buffalo,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, block",34-26,player_event,188,Chase Foster blocks Dylan Ducommun's three point jumpshot,1,307.0,block
+6651825,2nd Half,216,04:03,Buffalo,Pittsburgh,Buffalo,Jalen Pitre,"Jalen Pitre, block",58-65,player_event,228,Jalen Pitre blocks Chase Foster's two point layup,2,243.0,block
+6651825,2nd Half,240,02:02,Buffalo,Pittsburgh,Pittsburgh,Chase Foster,"Chase Foster, block",58-74,player_event,253,Chase Foster blocks Mikkel Tyne's three point jumpshot,2,122.0,block

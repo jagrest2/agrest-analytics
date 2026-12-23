@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652323,1st Half,8,19:04,Eastern Ill.,Iowa,Eastern Ill.,Jaden Miller,"Jaden Miller, foul shooting",2-0,player_event,10,Jaden Miller shooting foul (Kael Combs draws the foul),1,1144.0,foul_committed,shooting
+6652323,1st Half,9,19:04,Eastern Ill.,Iowa,Iowa,Kael Combs,"Kael Combs, foulon",2-0,player_event,10,Jaden Miller shooting foul (Kael Combs draws the foul),1,1144.0,foul_drawn,
+6652323,1st Half,18,17:58,Eastern Ill.,Iowa,Eastern Ill.,Demar Burton,"Demar Burton, foul shooting",4-6,player_event,20,Demar Burton shooting foul (Cam Manyawu draws the foul),1,1078.0,foul_committed,shooting
+6652323,1st Half,19,17:58,Eastern Ill.,Iowa,Iowa,Cam Manyawu,"Cam Manyawu, foulon",4-6,player_event,20,Demar Burton shooting foul (Cam Manyawu draws the foul),1,1078.0,foul_drawn,
+6652323,1st Half,29,17:03,Eastern Ill.,Iowa,Eastern Ill.,Demar Burton,"Demar Burton, foul personal",6-11,player_event,31,Demar Burton personal foul (Cooper Koch draws the foul),1,1023.0,foul_committed,personal
+6652323,1st Half,30,17:03,Eastern Ill.,Iowa,Iowa,Cooper Koch,"Cooper Koch, foulon",6-11,player_event,31,Demar Burton personal foul (Cooper Koch draws the foul),1,1023.0,foul_drawn,
+6652323,1st Half,47,15:45,Eastern Ill.,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foul shooting",6-14,player_event,50,Trevin Jirak shooting foul (Andrew Austin draws the foul),1,945.0,foul_committed,shooting
+6652323,1st Half,48,15:45,Eastern Ill.,Iowa,Eastern Ill.,Andrew Austin,"Andrew Austin, foulon",6-14,player_event,50,Trevin Jirak shooting foul (Andrew Austin draws the foul),1,945.0,foul_drawn,
+6652323,1st Half,91,10:50,Eastern Ill.,Iowa,Eastern Ill.,Jayden Wright,"Jayden Wright, foul personal",14-22,player_event,100,Jayden Wright personal foul (Jaidyn Coon draws the foul),1,650.0,foul_committed,personal
+6652323,1st Half,92,10:50,Eastern Ill.,Iowa,Iowa,Jaidyn Coon,"Jaidyn Coon, foulon",14-22,player_event,100,Jayden Wright personal foul (Jaidyn Coon draws the foul),1,650.0,foul_drawn,
+6652323,1st Half,112,09:32,Eastern Ill.,Iowa,Eastern Ill.,Andrew Austin,"Andrew Austin, foul personal",14-24,player_event,122,Andrew Austin personal foul (Ty'Reek Coleman draws the foul),1,572.0,foul_committed,personal
+6652323,1st Half,113,09:32,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",14-24,player_event,122,Andrew Austin personal foul (Ty'Reek Coleman draws the foul),1,572.0,foul_drawn,
+6652323,1st Half,122,09:18,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foul personal",14-24,player_event,132,Tanner Vogel personal foul (Joey Matteoni draws the foul),1,558.0,foul_committed,personal
+6652323,1st Half,123,09:18,Eastern Ill.,Iowa,Iowa,Joey Matteoni,"Joey Matteoni, foulon",14-24,player_event,132,Tanner Vogel personal foul (Joey Matteoni draws the foul),1,558.0,foul_drawn,
+6652323,1st Half,140,07:10,Eastern Ill.,Iowa,Iowa,Joey Matteoni,"Joey Matteoni, foul personal",16-27,player_event,151,Joey Matteoni personal foul (Tanner Vogel draws the foul),1,430.0,foul_committed,personal
+6652323,1st Half,141,07:10,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foulon",16-27,player_event,151,Joey Matteoni personal foul (Tanner Vogel draws the foul),1,430.0,foul_drawn,
+6652323,1st Half,166,04:23,Eastern Ill.,Iowa,Eastern Ill.,Jalen Calloway,"Jalen Calloway, foul personal",16-32,player_event,179,Jalen Calloway personal foul (Tate Sage draws the foul),1,263.0,foul_committed,personal
+6652323,1st Half,167,04:23,Eastern Ill.,Iowa,Iowa,Tate Sage,"Tate Sage, foulon",16-32,player_event,179,Jalen Calloway personal foul (Tate Sage draws the foul),1,263.0,foul_drawn,
+6652323,1st Half,192,03:05,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foul shooting",16-36,player_event,206,Tanner Vogel shooting foul (Trevin Jirak draws the foul),1,185.0,foul_committed,shooting
+6652323,1st Half,193,03:05,Eastern Ill.,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foulon",16-36,player_event,206,Tanner Vogel shooting foul (Trevin Jirak draws the foul),1,185.0,foul_drawn,
+6652323,2nd Half,15,19:24,Eastern Ill.,Iowa,Eastern Ill.,Demar Burton,"Demar Burton, foul shooting",20-41,player_event,15,Demar Burton shooting foul (Cooper Koch draws the foul),2,1164.0,foul_committed,shooting
+6652323,2nd Half,16,19:24,Eastern Ill.,Iowa,Iowa,Cooper Koch,"Cooper Koch, foulon",20-41,player_event,15,Demar Burton shooting foul (Cooper Koch draws the foul),2,1164.0,foul_drawn,
+6652323,2nd Half,27,18:19,Eastern Ill.,Iowa,Eastern Ill.,JT Elder,"JT Elder, foul personal",20-42,player_event,29,JT Elder personal foul (Cam Manyawu draws the foul),2,1099.0,foul_committed,personal
+6652323,2nd Half,28,18:19,Eastern Ill.,Iowa,Iowa,Cam Manyawu,"Cam Manyawu, foulon",20-42,player_event,29,JT Elder personal foul (Cam Manyawu draws the foul),2,1099.0,foul_drawn,
+6652323,2nd Half,36,17:41,Eastern Ill.,Iowa,Eastern Ill.,Gavin Welch,"Gavin Welch, foul shooting",20-42,player_event,37,Gavin Welch shooting foul (Cam Manyawu draws the foul),2,1061.0,foul_committed,shooting
+6652323,2nd Half,37,17:41,Eastern Ill.,Iowa,Iowa,Cam Manyawu,"Cam Manyawu, foulon",20-42,player_event,37,Gavin Welch shooting foul (Cam Manyawu draws the foul),2,1061.0,foul_drawn,
+6652323,2nd Half,40,17:32,Eastern Ill.,Iowa,Iowa,Kael Combs,"Kael Combs, foul personal",20-43,player_event,40,Kael Combs personal foul (Jaden Miller draws the foul),2,1052.0,foul_committed,personal
+6652323,2nd Half,41,17:32,Eastern Ill.,Iowa,Eastern Ill.,Jaden Miller,"Jaden Miller, foulon",20-43,player_event,40,Kael Combs personal foul (Jaden Miller draws the foul),2,1052.0,foul_drawn,
+6652323,2nd Half,49,16:42,Eastern Ill.,Iowa,Iowa,Cooper Koch,"Cooper Koch, foul personal",20-43,player_event,49,Cooper Koch personal foul (Jayden Wright draws the foul),2,1002.0,foul_committed,personal
+6652323,2nd Half,50,16:42,Eastern Ill.,Iowa,Eastern Ill.,Jayden Wright,"Jayden Wright, foulon",20-43,player_event,49,Cooper Koch personal foul (Jayden Wright draws the foul),2,1002.0,foul_drawn,
+6652323,2nd Half,57,16:02,Eastern Ill.,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foul personal",22-45,player_event,57,Trevin Jirak personal foul (Tanner Vogel draws the foul),2,962.0,foul_committed,personal
+6652323,2nd Half,58,16:02,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foulon",22-45,player_event,57,Trevin Jirak personal foul (Tanner Vogel draws the foul),2,962.0,foul_drawn,
+6652323,2nd Half,65,15:35,Eastern Ill.,Iowa,Eastern Ill.,Shia Francis,"Shia Francis, foul shooting",24-47,player_event,66,Shia Francis shooting foul (Trevin Jirak draws the foul),2,935.0,foul_committed,shooting
+6652323,2nd Half,66,15:35,Eastern Ill.,Iowa,Iowa,Trevin Jirak,"Trevin Jirak, foulon",24-47,player_event,66,Shia Francis shooting foul (Trevin Jirak draws the foul),2,935.0,foul_drawn,
+6652323,2nd Half,74,15:18,Eastern Ill.,Iowa,Iowa,Isaia Howard,"Isaia Howard, foul shooting",24-48,player_event,74,Isaia Howard shooting foul (JT Elder draws the foul),2,918.0,foul_committed,shooting
+6652323,2nd Half,75,15:18,Eastern Ill.,Iowa,Eastern Ill.,JT Elder,"JT Elder, foulon",24-48,player_event,74,Isaia Howard shooting foul (JT Elder draws the foul),2,918.0,foul_drawn,
+6652323,2nd Half,80,15:09,Eastern Ill.,Iowa,Eastern Ill.,Shia Francis,"Shia Francis, foul personal",25-48,player_event,79,Shia Francis personal foul (Ty'Reek Coleman draws the foul),2,909.0,foul_committed,personal
+6652323,2nd Half,81,15:09,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",25-48,player_event,79,Shia Francis personal foul (Ty'Reek Coleman draws the foul),2,909.0,foul_drawn,
+6652323,2nd Half,88,14:18,Eastern Ill.,Iowa,Iowa,Peyton McCollum,"Peyton McCollum, foul shooting",27-51,player_event,86,Peyton McCollum shooting foul (JT Elder draws the foul),2,858.0,foul_committed,shooting
+6652323,2nd Half,89,14:18,Eastern Ill.,Iowa,Eastern Ill.,JT Elder,"JT Elder, foulon",27-51,player_event,86,Peyton McCollum shooting foul (JT Elder draws the foul),2,858.0,foul_drawn,
+6652323,2nd Half,98,13:10,Eastern Ill.,Iowa,Eastern Ill.,Andrew Austin,"Andrew Austin, foul shooting",28-51,player_event,97,Andrew Austin shooting foul (Ty'Reek Coleman draws the foul),2,790.0,foul_committed,shooting
+6652323,2nd Half,99,13:10,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",28-51,player_event,97,Andrew Austin shooting foul (Ty'Reek Coleman draws the foul),2,790.0,foul_drawn,
+6652323,2nd Half,104,13:02,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foul shooting",28-53,player_event,102,Ty'Reek Coleman shooting foul (Jaden Miller draws the foul),2,782.0,foul_committed,shooting
+6652323,2nd Half,105,13:02,Eastern Ill.,Iowa,Eastern Ill.,Jaden Miller,"Jaden Miller, foulon",28-53,player_event,102,Ty'Reek Coleman shooting foul (Jaden Miller draws the foul),2,782.0,foul_drawn,
+6652323,2nd Half,118,11:44,Eastern Ill.,Iowa,Iowa,Jaidyn Coon,"Jaidyn Coon, foul personal",30-59,player_event,115,Jaidyn Coon personal foul (Jalen Calloway draws the foul),2,704.0,foul_committed,personal
+6652323,2nd Half,119,11:44,Eastern Ill.,Iowa,Eastern Ill.,Jalen Calloway,"Jalen Calloway, foulon",30-59,player_event,115,Jaidyn Coon personal foul (Jalen Calloway draws the foul),2,704.0,foul_drawn,
+6652323,2nd Half,140,08:34,Eastern Ill.,Iowa,Eastern Ill.,Markus Blackwell,"Markus Blackwell, foul personal",36-64,player_event,139,Markus Blackwell personal foul (Ty'Reek Coleman draws the foul),2,514.0,foul_committed,personal
+6652323,2nd Half,141,08:34,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foulon",36-64,player_event,139,Markus Blackwell personal foul (Ty'Reek Coleman draws the foul),2,514.0,foul_drawn,
+6652323,2nd Half,154,08:20,Eastern Ill.,Iowa,Iowa,Jaidyn Coon,"Jaidyn Coon, foul personal",36-64,player_event,153,Jaidyn Coon personal foul (Tanner Vogel draws the foul),2,500.0,foul_committed,personal
+6652323,2nd Half,155,08:20,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foulon",36-64,player_event,153,Jaidyn Coon personal foul (Tanner Vogel draws the foul),2,500.0,foul_drawn,
+6652323,2nd Half,164,07:38,Eastern Ill.,Iowa,Iowa,Trey Thompson,"Trey Thompson, foul personal",36-67,player_event,163,Trey Thompson personal foul (Tanner Vogel draws the foul),2,458.0,foul_committed,personal
+6652323,2nd Half,165,07:38,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foulon",36-67,player_event,163,Trey Thompson personal foul (Tanner Vogel draws the foul),2,458.0,foul_drawn,
+6652323,2nd Half,173,06:56,Eastern Ill.,Iowa,Iowa,Tate Sage,"Tate Sage, foul personal",36-69,player_event,172,Tate Sage personal foul (Tanner Vogel draws the foul),2,416.0,foul_committed,personal
+6652323,2nd Half,174,06:56,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foulon",36-69,player_event,172,Tate Sage personal foul (Tanner Vogel draws the foul),2,416.0,foul_drawn,
+6652323,2nd Half,181,06:16,Eastern Ill.,Iowa,Iowa,Tate Sage,"Tate Sage, foul personal",37-72,player_event,180,Tate Sage personal foul (Tanner Vogel draws the foul),2,376.0,foul_committed,personal
+6652323,2nd Half,182,06:16,Eastern Ill.,Iowa,Eastern Ill.,Tanner Vogel,"Tanner Vogel, foulon",37-72,player_event,180,Tate Sage personal foul (Tanner Vogel draws the foul),2,376.0,foul_drawn,
+6652323,2nd Half,205,05:03,Eastern Ill.,Iowa,Iowa,Ethan Harris,"Ethan Harris, foul personal",39-78,player_event,204,Ethan Harris personal foul (Demar Burton draws the foul),2,303.0,foul_committed,personal
+6652323,2nd Half,206,05:03,Eastern Ill.,Iowa,Eastern Ill.,Demar Burton,"Demar Burton, foulon",39-78,player_event,204,Ethan Harris personal foul (Demar Burton draws the foul),2,303.0,foul_drawn,
+6652323,2nd Half,215,03:58,Eastern Ill.,Iowa,Iowa,Ty'Reek Coleman,"Ty'Reek Coleman, foul shooting",40-83,player_event,213,Ty'Reek Coleman shooting foul (Markus Blackwell draws the foul),2,238.0,foul_committed,shooting
+6652323,2nd Half,216,03:58,Eastern Ill.,Iowa,Eastern Ill.,Markus Blackwell,"Markus Blackwell, foulon",40-83,player_event,213,Ty'Reek Coleman shooting foul (Markus Blackwell draws the foul),2,238.0,foul_drawn,
+6652323,2nd Half,226,03:37,Eastern Ill.,Iowa,Eastern Ill.,Demar Burton,"Demar Burton, foul shooting",42-83,player_event,223,Demar Burton shooting foul (Jaidyn Coon draws the foul),2,217.0,foul_committed,shooting
+6652323,2nd Half,227,03:37,Eastern Ill.,Iowa,Iowa,Jaidyn Coon,"Jaidyn Coon, foulon",42-83,player_event,223,Demar Burton shooting foul (Jaidyn Coon draws the foul),2,217.0,foul_drawn,
+6652323,2nd Half,254,01:15,Eastern Ill.,Iowa,Iowa,Jacob Koch,"Jacob Koch, foul shooting",46-86,player_event,255,Jacob Koch shooting foul (JT Elder draws the foul),2,75.0,foul_committed,shooting
+6652323,2nd Half,255,01:15,Eastern Ill.,Iowa,Eastern Ill.,JT Elder,"JT Elder, foulon",46-86,player_event,255,Jacob Koch shooting foul (JT Elder draws the foul),2,75.0,foul_drawn,

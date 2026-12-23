@@ -1,0 +1,37 @@
+Reading ncaa_html_backfill\6651453\6651453_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+        team  points  est_possessions  off_eff  def_eff
+        Fisk      73             77.1     94.7    149.1
+Middle Tenn.     117             78.5    149.1     94.7
+
+TEAM MINUTES VALIDATION
+        team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+        Fisk        12000.0       15             12000            0.0          200.0       PASS
+Middle Tenn.        12000.0       13             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 09:55:00 (54-81)
+Sustained analytically final: 2nd Half 09:07:00 (56-81)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 09:55:00 (54-81) — Jax Howard, 3pt jumpshot 2ndchance;  missed
+Left analytically final: 2nd Half 09:42:00 (56-81) — K JONES, 2pt dunk pointsinthepaint;  made
+Entered analytically final: 2nd Half 09:07:00 (56-81) — Ofri Naveh, substitution out
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+        team  points est_possessions  off_eff  def_eff
+        Fisk      54          57.850     93.3    138.2
+Middle Tenn.      81          58.600    138.2     93.3
+Game ID: 6651453
+Total records: 588
+Periods found: 2

@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654767,1st Half,5,19:27,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, rebound defensive",0-0,player_event,5,Daquan Davis defensive rebound,1,1167.0,rebound,defensive,player,False
+6654767,1st Half,7,19:22,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, rebound defensive",0-0,player_event,8,Rob Dockery defensive rebound,1,1162.0,rebound,defensive,player,False
+6654767,1st Half,11,19:18,LIU,La Salle,La Salle,Team,"Team, rebound defensive",0-0,player_event,11,Team defensive rebound,1,1158.0,rebound,defensive,team,False
+6654767,1st Half,15,18:54,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, rebound defensive",0-1,player_event,16,Anthony Finkley defensive rebound,1,1134.0,rebound,defensive,player,False
+6654767,1st Half,31,18:08,LIU,La Salle,La Salle,Trey Moss,"Trey Moss, rebound defensive",4-4,player_event,30,Trey Moss defensive rebound,1,1088.0,rebound,defensive,player,False
+6654767,1st Half,37,17:07,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",7-6,player_event,37,Ryan Bewley defensive rebound,1,1027.0,rebound,defensive,player,False
+6654767,1st Half,39,16:41,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",7-6,player_event,40,Ryan Bewley defensive rebound,1,1001.0,rebound,defensive,player,False
+6654767,1st Half,41,16:37,LIU,La Salle,La Salle,Noah Collier,"Noah Collier, rebound defensive",7-6,player_event,43,Noah Collier defensive rebound,1,997.0,rebound,defensive,player,False
+6654767,1st Half,43,16:30,LIU,La Salle,La Salle,Noah Collier,"Noah Collier, rebound defensive",7-6,player_event,46,Noah Collier defensive rebound,1,990.0,rebound,defensive,player,False
+6654767,1st Half,45,16:21,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",7-6,player_event,49,Ryan Bewley defensive rebound,1,981.0,rebound,defensive,player,False
+6654767,1st Half,49,15:44,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",9-6,player_event,54,Tyrell Bowles defensive rebound,1,944.0,rebound,defensive,player,False
+6654767,1st Half,64,15:18,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",11-6,player_event,69,Bowyn Beatty defensive rebound,1,918.0,rebound,defensive,player,False
+6654767,1st Half,73,14:23,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, rebound defensive",16-8,player_event,79,Kam Burton defensive rebound,1,863.0,rebound,defensive,player,False
+6654767,1st Half,83,14:01,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, rebound defensive",16-8,player_event,89,Rob Dockery defensive rebound,1,841.0,rebound,defensive,player,False
+6654767,1st Half,87,13:29,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",16-11,player_event,94,Bowyn Beatty defensive rebound,1,809.0,rebound,defensive,player,False
+6654767,1st Half,96,12:52,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",18-13,player_event,103,Tyrell Bowles defensive rebound,1,772.0,rebound,defensive,player,False
+6654767,1st Half,100,12:36,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",18-13,player_event,108,Tyrell Bowles defensive rebound,1,756.0,rebound,defensive,player,False
+6654767,1st Half,102,12:30,LIU,La Salle,La Salle,Vice Zanki,"Vice Zanki, rebound defensive",18-13,player_event,111,Vice Zanki defensive rebound,1,750.0,rebound,defensive,player,False
+6654767,1st Half,104,12:21,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, rebound defensive",18-13,player_event,114,Rob Dockery defensive rebound,1,741.0,rebound,defensive,player,False
+6654767,1st Half,106,12:17,LIU,La Salle,LIU,Xinyi Li,"Xinyi Li, rebound defensive",18-13,player_event,117,Xinyi Li defensive rebound,1,737.0,rebound,defensive,player,False
+6654767,1st Half,112,12:04,LIU,La Salle,La Salle,Team,"Team, rebound defensive",18-13,player_event,122,Team defensive rebound,1,724.0,rebound,defensive,team,False
+6654767,1st Half,126,11:31,LIU,La Salle,La Salle,Devin Booker,"Devin Booker, rebound defensive",18-14,player_event,137,Devin Booker defensive rebound,1,691.0,rebound,defensive,player,False
+6654767,1st Half,130,11:11,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",18-16,player_event,142,Ryan Bewley defensive rebound,1,671.0,rebound,defensive,player,False
+6654767,1st Half,134,11:01,LIU,La Salle,LIU,Team,"Team, rebound defensive",18-16,player_event,147,Team defensive rebound,1,661.0,rebound,defensive,team,False
+6654767,1st Half,154,10:07,LIU,La Salle,La Salle,Team,"Team, rebound defensive",18-16,player_event,167,Team defensive rebound,1,607.0,rebound,defensive,team,False
+6654767,1st Half,160,10:07,LIU,La Salle,LIU,Team,"Team, rebound defensive",18-16,player_event,172,Team defensive rebound,1,607.0,rebound,defensive,team,False
+6654767,1st Half,166,09:25,LIU,La Salle,LIU,Justin Johnson,"Justin Johnson, rebound defensive",18-16,player_event,179,Justin Johnson defensive rebound,1,565.0,rebound,defensive,player,False
+6654767,1st Half,173,08:31,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, rebound defensive",23-19,player_event,187,Kam Burton defensive rebound,1,511.0,rebound,defensive,player,False
+6654767,1st Half,175,08:31,LIU,La Salle,La Salle,Team,"Team, rebound defensive",23-19,player_event,190,Team defensive rebound,1,511.0,rebound,defensive,team,False
+6654767,1st Half,181,08:09,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",23-19,player_event,197,Bowyn Beatty defensive rebound,1,489.0,rebound,defensive,player,False
+6654767,1st Half,206,06:04,LIU,La Salle,La Salle,Francois Nkoy-Eale,"Francois Nkoy-Eale, rebound defensive",25-28,player_event,222,Francois Nkoy-Eale defensive rebound,1,364.0,rebound,defensive,player,False
+6654767,1st Half,210,05:26,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, rebound defensive",25-28,player_event,227,Anthony Finkley defensive rebound,1,326.0,rebound,defensive,player,False
+6654767,1st Half,212,05:14,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, rebound defensive",25-28,player_event,230,Joshua Skinner defensive rebound,1,314.0,rebound,defensive,player,False
+6654767,1st Half,214,04:47,LIU,La Salle,La Salle,Anthony Finkley,"Anthony Finkley, rebound defensive",25-28,player_event,233,Anthony Finkley defensive rebound,1,287.0,rebound,defensive,player,False
+6654767,1st Half,227,04:19,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, rebound defensive",27-31,player_event,247,Kam Burton defensive rebound,1,259.0,rebound,defensive,player,False
+6654767,1st Half,235,03:26,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, rebound defensive",27-33,player_event,256,Joshua Skinner defensive rebound,1,206.0,rebound,defensive,player,False
+6654767,1st Half,243,03:12,LIU,La Salle,LIU,Xinyi Li,"Xinyi Li, rebound defensive",27-33,player_event,263,Xinyi Li defensive rebound,1,192.0,rebound,defensive,player,False
+6654767,1st Half,246,02:27,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",29-33,player_event,267,Bowyn Beatty defensive rebound,1,147.0,rebound,defensive,player,False
+6654767,1st Half,248,02:26,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",29-33,player_event,270,Bowyn Beatty defensive rebound,1,146.0,rebound,defensive,player,False
+6654767,1st Half,253,02:26,LIU,La Salle,La Salle,Team,"Team, rebound defensive",29-33,player_event,274,Team defensive rebound,1,146.0,rebound,defensive,team,False
+6654767,1st Half,257,02:25,LIU,La Salle,La Salle,RJ Smith,"RJ Smith, rebound defensive",29-34,player_event,278,RJ Smith defensive rebound,1,145.0,rebound,defensive,player,False
+6654767,1st Half,263,01:44,LIU,La Salle,La Salle,Team,"Team, rebound defensive",31-34,player_event,283,Team defensive rebound,1,104.0,rebound,defensive,team,False
+6654767,1st Half,285,00:20,LIU,La Salle,La Salle,Vice Zanki,"Vice Zanki, rebound defensive",36-38,player_event,304,Vice Zanki defensive rebound,1,20.0,rebound,defensive,player,False
+6654767,1st Half,290,00:04,LIU,La Salle,La Salle,Team,"Team, rebound defensive",36-38,player_event,308,Team defensive rebound,1,4.0,rebound,defensive,team,False
+6654767,1st Half,296,00:00,LIU,La Salle,LIU,Team,"Team, rebound defensive",36-39,player_event,313,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6654767,2nd Half,22,18:51,LIU,La Salle,La Salle,Rob Dockery,"Rob Dockery, rebound defensive",37-43,player_event,22,Rob Dockery defensive rebound,2,1131.0,rebound,defensive,player,False
+6654767,2nd Half,28,18:42,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",37-44,player_event,27,Tyrell Bowles defensive rebound,2,1122.0,rebound,defensive,player,False
+6654767,2nd Half,31,18:07,LIU,La Salle,La Salle,Kam Burton,"Kam Burton, rebound defensive",39-44,player_event,31,Kam Burton defensive rebound,2,1087.0,rebound,defensive,player,False
+6654767,2nd Half,36,17:21,LIU,La Salle,La Salle,Noah Collier,"Noah Collier, rebound defensive",39-46,player_event,37,Noah Collier defensive rebound,2,1041.0,rebound,defensive,player,False
+6654767,2nd Half,47,15:59,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, rebound defensive",42-48,player_event,49,Joshua Skinner defensive rebound,2,959.0,rebound,defensive,player,False
+6654767,2nd Half,61,15:13,LIU,La Salle,La Salle,Devin Booker,"Devin Booker, rebound defensive",44-51,player_event,63,Devin Booker defensive rebound,2,913.0,rebound,defensive,player,False
+6654767,2nd Half,65,14:40,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",44-51,player_event,67,Bowyn Beatty defensive rebound,2,880.0,rebound,defensive,player,False
+6654767,2nd Half,74,14:26,LIU,La Salle,La Salle,Bowyn Beatty,"Bowyn Beatty, rebound defensive",45-51,player_event,75,Bowyn Beatty defensive rebound,2,866.0,rebound,defensive,player,False
+6654767,2nd Half,76,14:19,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, rebound defensive",45-51,player_event,78,Joshua Skinner defensive rebound,2,859.0,rebound,defensive,player,False
+6654767,2nd Half,96,13:29,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, rebound defensive",50-51,player_event,99,Daquan Davis defensive rebound,2,809.0,rebound,defensive,player,False
+6654767,2nd Half,108,12:10,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, rebound defensive",50-55,player_event,111,Joshua Skinner defensive rebound,2,730.0,rebound,defensive,player,False
+6654767,2nd Half,111,11:51,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, rebound defensive",52-55,player_event,115,Daquan Davis defensive rebound,2,711.0,rebound,defensive,player,False
+6654767,2nd Half,113,11:41,LIU,La Salle,LIU,Joshua Skinner,"Joshua Skinner, rebound defensive",52-55,player_event,118,Joshua Skinner defensive rebound,2,701.0,rebound,defensive,player,False
+6654767,2nd Half,115,11:40,LIU,La Salle,LIU,Team,"Team, rebound defensive",52-55,player_event,121,Team defensive rebound,2,700.0,rebound,defensive,team,False
+6654767,2nd Half,122,11:13,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",54-55,player_event,129,Ryan Bewley defensive rebound,2,673.0,rebound,defensive,player,False
+6654767,2nd Half,135,10:23,LIU,La Salle,La Salle,Team,"Team, rebound defensive",57-57,player_event,142,Team defensive rebound,2,623.0,rebound,defensive,team,False
+6654767,2nd Half,148,09:33,LIU,La Salle,La Salle,Noah Collier,"Noah Collier, rebound defensive",57-62,player_event,156,Noah Collier defensive rebound,2,573.0,rebound,defensive,player,False
+6654767,2nd Half,161,07:56,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",59-67,player_event,168,Tyrell Bowles defensive rebound,2,476.0,rebound,defensive,player,False
+6654767,2nd Half,172,06:39,LIU,La Salle,La Salle,Vice Zanki,"Vice Zanki, rebound defensive",61-70,player_event,180,Vice Zanki defensive rebound,2,399.0,rebound,defensive,player,False
+6654767,2nd Half,183,05:32,LIU,La Salle,LIU,Ryan Bewley,"Ryan Bewley, rebound defensive",63-72,player_event,191,Ryan Bewley defensive rebound,2,332.0,rebound,defensive,player,False
+6654767,2nd Half,195,04:16,LIU,La Salle,La Salle,Team,"Team, rebound defensive",67-77,player_event,204,Team defensive rebound,2,256.0,rebound,defensive,team,False
+6654767,2nd Half,200,03:49,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, rebound defensive",67-77,player_event,210,Daquan Davis defensive rebound,2,229.0,rebound,defensive,player,False
+6654767,2nd Half,208,03:16,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",69-77,player_event,218,Tyrell Bowles defensive rebound,2,196.0,rebound,defensive,player,False
+6654767,2nd Half,217,02:20,LIU,La Salle,LIU,Daquan Davis,"Daquan Davis, rebound defensive",71-79,player_event,227,Daquan Davis defensive rebound,2,140.0,rebound,defensive,player,False
+6654767,2nd Half,227,01:37,LIU,La Salle,LIU,Tyrell Bowles,"Tyrell Bowles, rebound defensive",73-81,player_event,237,Tyrell Bowles defensive rebound,2,97.0,rebound,defensive,player,False
+6654767,2nd Half,247,00:36,LIU,La Salle,La Salle,Team,"Team, rebound defensive",80-85,player_event,254,Team defensive rebound,2,36.0,rebound,defensive,team,False
+6654767,2nd Half,251,00:24,LIU,La Salle,La Salle,Team,"Team, rebound defensive",80-86,player_event,259,Team defensive rebound,2,24.0,rebound,defensive,team,False

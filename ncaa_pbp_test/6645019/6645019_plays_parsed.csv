@@ -1,0 +1,736 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,analytical_seconds_left,analytical_score_margin,trailing_team,trailing_ppp,trailing_est_possessions_left,trailing_projected_points,analytically_final
+6645019,1st Half,1,20:00:00,UT Martin,Tulane,,,game start,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6645019,1st Half,2,20:00:00,UT Martin,Tulane,,,jumpball startperiod,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6645019,1st Half,3,20:00:00,UT Martin,Tulane,,,period start,,game_marker,1,1200.0,game_marker,2400.0,0,,,,,False
+6645019,1st Half,4,19:59:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, jumpball lost",0-0,player_event,1,1199.0,jump_ball,2399.0,0,,,,,False
+6645019,1st Half,5,19:59:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, jumpball won",0-0,player_event,1,1199.0,jump_ball,2399.0,0,,,,,False
+6645019,1st Half,6,19:42:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, assist",0-2,player_event,1,1182.0,assist,2382.0,0,,,,,False
+6645019,1st Half,7,19:42:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt layup pointsinthepaint;  made",0-2,player_event,1,1182.0,two_point_shot,2382.0,2,UT Martin,,,,False
+6645019,1st Half,8,19:26:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, 2pt jumpshot pointsinthepaint;  missed",0-2,player_event,1,1166.0,two_point_shot,2366.0,2,UT Martin,,,,False
+6645019,1st Half,9,19:21:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",0-2,player_event,1,1161.0,rebound,2361.0,2,UT Martin,,,,False
+6645019,1st Half,10,19:11:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 2pt pullupjumpshot   missed",0-2,player_event,1,1151.0,two_point_shot,2351.0,2,UT Martin,,,,False
+6645019,1st Half,11,19:08:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",0-2,player_event,1,1148.0,rebound,2348.0,2,UT Martin,,,,False
+6645019,1st Half,12,19:02:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, turnover outofbounds",0-2,player_event,1,1142.0,turnover,2342.0,2,UT Martin,,,,False
+6645019,1st Half,13,18:48:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 3pt jumpshot fromturnover;  missed",0-2,player_event,1,1128.0,three_point_shot,2328.0,2,UT Martin,,,,False
+6645019,1st Half,14,18:45:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",0-2,player_event,1,1125.0,rebound,2325.0,2,UT Martin,,,,False
+6645019,1st Half,15,18:31:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",3-2,player_event,1,1111.0,three_point_shot,2311.0,1,Tulane,,,,False
+6645019,1st Half,16,18:31:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, assist",3-2,player_event,1,1111.0,assist,2311.0,1,Tulane,,,,False
+6645019,1st Half,17,18:05:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt jumpshot   missed",3-2,player_event,1,1085.0,three_point_shot,2285.0,1,Tulane,,,,False
+6645019,1st Half,18,18:02:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",3-2,player_event,1,1082.0,rebound,2282.0,1,Tulane,,,,False
+6645019,1st Half,19,17:53:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, 3pt jumpshot   missed",3-2,player_event,1,1073.0,three_point_shot,2273.0,1,Tulane,,,,False
+6645019,1st Half,20,17:49:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",3-2,player_event,1,1069.0,rebound,2269.0,1,Tulane,,,,False
+6645019,1st Half,21,17:43:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",3-4,player_event,1,1063.0,free_throw,2263.0,0,,,,,False
+6645019,1st Half,22,17:43:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul personal shooting;2freethrow;",3-2,player_event,1,1063.0,foul_committed,2263.0,0,,,,,False
+6645019,1st Half,23,17:43:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",3-2,player_event,1,1063.0,foul_drawn,2263.0,0,,,,,False
+6645019,1st Half,24,17:43:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   made",3-3,player_event,1,1063.0,free_throw,2263.0,1,UT Martin,,,,False
+6645019,1st Half,25,17:26:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, foulon",3-4,player_event,1,1046.0,foul_drawn,2246.0,1,UT Martin,,,,False
+6645019,1st Half,26,17:26:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, foul personal shooting;2freethrow;",3-4,player_event,1,1046.0,foul_committed,2246.0,1,UT Martin,,,,False
+6645019,1st Half,27,17:26:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",5-4,player_event,1,1046.0,substitution,2246.0,1,UT Martin,,,,False
+6645019,1st Half,28,17:26:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, freethrow 2of2   made",5-4,player_event,1,1046.0,free_throw,2246.0,0,,,,,False
+6645019,1st Half,29,17:26:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",5-4,player_event,1,1046.0,substitution,2246.0,0,,,,,False
+6645019,1st Half,30,17:26:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, freethrow 1of2   made",4-4,player_event,1,1046.0,free_throw,2246.0,1,Tulane,,,,False
+6645019,1st Half,31,17:13:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt jumpshot   missed",5-4,player_event,1,1033.0,three_point_shot,2233.0,1,Tulane,,,,False
+6645019,1st Half,32,17:10:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",5-4,player_event,1,1030.0,rebound,2230.0,1,Tulane,,,,False
+6645019,1st Half,33,17:01:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, 2pt jumpshot pointsinthepaint;  missed",5-4,player_event,1,1021.0,two_point_shot,2221.0,1,Tulane,,,,False
+6645019,1st Half,34,16:54:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, rebound offensive",5-4,player_event,1,1014.0,rebound,2214.0,1,Tulane,,,,False
+6645019,1st Half,35,16:54:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",5-4,player_event,1,1014.0,two_point_shot,2214.0,1,Tulane,,,,False
+6645019,1st Half,36,16:52:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",5-4,player_event,1,1012.0,rebound,2212.0,1,Tulane,,,,False
+6645019,1st Half,37,16:50:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul personal shooting;2freethrow;",5-4,player_event,1,1010.0,foul_committed,2210.0,1,Tulane,,,,False
+6645019,1st Half,38,16:50:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",5-4,player_event,1,1010.0,foul_drawn,2210.0,1,Tulane,,,,False
+6645019,1st Half,39,16:50:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 1of2 fastbreak;  made",5-5,player_event,1,1010.0,free_throw,2210.0,0,,,,,False
+6645019,1st Half,40,16:50:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 2of2 fastbreak;  made",5-6,player_event,1,1010.0,free_throw,2210.0,1,UT Martin,,,,False
+6645019,1st Half,41,16:35:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, 2pt layup pointsinthepaint;  missed",5-6,player_event,1,995.0,two_point_shot,2195.0,1,UT Martin,,,,False
+6645019,1st Half,42,16:33:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",5-6,player_event,1,993.0,rebound,2193.0,1,UT Martin,,,,False
+6645019,1st Half,43,16:19:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, 3pt jumpshot   missed",5-6,player_event,1,979.0,three_point_shot,2179.0,1,UT Martin,,,,False
+6645019,1st Half,44,16:16:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound offensive",5-6,player_event,1,976.0,rebound,2176.0,1,UT Martin,,,,False
+6645019,1st Half,45,16:14:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt jumpshot 2ndchance;pointsinthepaint;  missed",5-6,player_event,1,974.0,two_point_shot,2174.0,1,UT Martin,,,,False
+6645019,1st Half,46,16:11:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, rebound defensive",5-6,player_event,1,971.0,rebound,2171.0,1,UT Martin,,,,False
+6645019,1st Half,47,15:57:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, substitution in",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,48,15:57:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, substitution in",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,49,15:57:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, substitution in",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,50,15:57:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution in",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,51,15:57:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution in",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,52,15:57:00,UT Martin,Tulane,,,timeout commercial,,game_marker,1,957.0,game_marker,2157.0,1,UT Martin,,,,False
+6645019,1st Half,53,15:57:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, substitution out",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,54,15:57:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution out",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,55,15:57:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,56,15:57:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, substitution out",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,57,15:57:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, substitution out",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,58,15:57:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, substitution out",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,59,15:57:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, substitution out",5-6,player_event,1,957.0,substitution,2157.0,1,UT Martin,,,,False
+6645019,1st Half,60,15:48:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 3pt jumpshot   missed",5-6,player_event,1,948.0,three_point_shot,2148.0,1,UT Martin,,,,False
+6645019,1st Half,61,15:45:00,UT Martin,Tulane,Tulane,Team,"Team, rebound defensive team;",5-6,player_event,1,945.0,rebound,2145.0,1,UT Martin,,,,False
+6645019,1st Half,62,15:30:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt layup pointsinthepaint;  missed",5-6,player_event,1,930.0,two_point_shot,2130.0,1,UT Martin,,,,False
+6645019,1st Half,63,15:27:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, rebound defensive",5-6,player_event,1,927.0,rebound,2127.0,1,UT Martin,,,,False
+6645019,1st Half,64,15:02:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 3pt jumpshot   missed",5-6,player_event,1,902.0,three_point_shot,2102.0,1,UT Martin,,,,False
+6645019,1st Half,65,14:56:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",5-6,player_event,1,896.0,rebound,2096.0,1,UT Martin,,,,False
+6645019,1st Half,66,14:50:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, substitution out",5-6,player_event,1,890.0,substitution,2090.0,1,UT Martin,,,,False
+6645019,1st Half,67,14:50:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover badpass",5-6,player_event,1,890.0,turnover,2090.0,1,UT Martin,,,,False
+6645019,1st Half,68,14:50:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution in",5-6,player_event,1,890.0,substitution,2090.0,1,UT Martin,,,,False
+6645019,1st Half,69,14:26:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, 2pt jumpshot fromturnover;  missed",5-6,player_event,1,866.0,two_point_shot,2066.0,1,UT Martin,,,,False
+6645019,1st Half,70,14:22:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",5-6,player_event,1,862.0,rebound,2062.0,1,UT Martin,,,,False
+6645019,1st Half,71,14:07:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 2pt pullupjumpshot pointsinthepaint;  missed",5-6,player_event,1,847.0,two_point_shot,2047.0,1,UT Martin,,,,False
+6645019,1st Half,72,14:03:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound defensive",5-6,player_event,1,843.0,rebound,2043.0,1,UT Martin,,,,False
+6645019,1st Half,73,13:48:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, turnover lostball",5-6,player_event,1,828.0,turnover,2028.0,1,UT Martin,,,,False
+6645019,1st Half,74,13:48:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, steal",5-6,player_event,1,828.0,steal,2028.0,1,UT Martin,,,,False
+6645019,1st Half,75,13:34:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, steal",5-6,player_event,1,814.0,steal,2014.0,1,UT Martin,,,,False
+6645019,1st Half,76,13:34:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, turnover lostball",5-6,player_event,1,814.0,turnover,2014.0,1,UT Martin,,,,False
+6645019,1st Half,77,13:30:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, 2pt drivinglayup fromturnover;pointsinthepaint;fastbreak;  made",7-6,player_event,1,810.0,two_point_shot,2010.0,1,Tulane,,,,False
+6645019,1st Half,78,13:30:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, freethrow 1of1 fastbreak;fromturnover;  missed",7-6,player_event,1,810.0,free_throw,2010.0,1,Tulane,,,,False
+6645019,1st Half,79,13:30:00,UT Martin,Tulane,Tulane,Noah Mister,"Noah Mister, substitution in",7-6,player_event,1,810.0,substitution,2010.0,1,Tulane,,,,False
+6645019,1st Half,80,13:30:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",7-6,player_event,1,810.0,substitution,2010.0,1,Tulane,,,,False
+6645019,1st Half,81,13:30:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, assist",7-6,player_event,1,810.0,assist,2010.0,1,Tulane,,,,False
+6645019,1st Half,82,13:30:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, foul personal shooting;1freethrow;",7-6,player_event,1,810.0,foul_committed,2010.0,1,Tulane,,,,False
+6645019,1st Half,83,13:30:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, foulon",7-6,player_event,1,810.0,foul_drawn,2010.0,1,Tulane,,,,False
+6645019,1st Half,84,13:30:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, substitution in",7-6,player_event,1,810.0,substitution,2010.0,1,Tulane,,,,False
+6645019,1st Half,85,13:30:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, substitution out",7-6,player_event,1,810.0,substitution,2010.0,1,Tulane,,,,False
+6645019,1st Half,86,13:30:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution out",7-6,player_event,1,810.0,substitution,2010.0,1,Tulane,,,,False
+6645019,1st Half,87,13:30:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution in",7-6,player_event,1,810.0,substitution,2010.0,1,Tulane,,,,False
+6645019,1st Half,88,13:28:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",7-6,player_event,1,808.0,rebound,2008.0,1,Tulane,,,,False
+6645019,1st Half,89,13:03:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt stepbackjumpshot   missed",7-6,player_event,1,783.0,two_point_shot,1983.0,1,Tulane,,,,False
+6645019,1st Half,90,13:00:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, rebound defensive",7-6,player_event,1,780.0,rebound,1980.0,1,Tulane,,,,False
+6645019,1st Half,91,12:54:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 2pt drivinglayup pointsinthepaint;  made",9-6,player_event,1,774.0,two_point_shot,1974.0,3,Tulane,,,,False
+6645019,1st Half,92,12:36:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foul personal shooting;1freethrow;",9-8,player_event,1,756.0,foul_committed,1956.0,3,Tulane,,,,False
+6645019,1st Half,93,12:36:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt layup pointsinthepaint;  made",9-8,player_event,1,756.0,two_point_shot,1956.0,1,Tulane,,,,False
+6645019,1st Half,94,12:36:00,UT Martin,Tulane,Tulane,Noah Mister,"Noah Mister, assist",9-8,player_event,1,756.0,assist,1956.0,1,Tulane,,,,False
+6645019,1st Half,95,12:36:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",9-8,player_event,1,756.0,foul_drawn,1956.0,1,Tulane,,,,False
+6645019,1st Half,96,12:35:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of1   missed",9-8,player_event,1,755.0,free_throw,1955.0,1,Tulane,,,,False
+6645019,1st Half,97,12:34:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, rebound defensive",9-8,player_event,1,754.0,rebound,1954.0,1,Tulane,,,,False
+6645019,1st Half,98,12:19:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution in",10-8,player_event,1,739.0,substitution,1939.0,1,Tulane,,,,False
+6645019,1st Half,99,12:19:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",9-8,player_event,1,739.0,foul_drawn,1939.0,1,Tulane,,,,False
+6645019,1st Half,100,12:19:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of2   made",10-8,player_event,1,739.0,free_throw,1939.0,2,Tulane,,,,False
+6645019,1st Half,101,12:19:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution out",10-8,player_event,1,739.0,substitution,1939.0,2,Tulane,,,,False
+6645019,1st Half,102,12:19:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 2of2   missed",10-8,player_event,1,739.0,free_throw,1939.0,2,Tulane,,,,False
+6645019,1st Half,103,12:19:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foul personal shooting;2freethrow;",9-8,player_event,1,739.0,foul_committed,1939.0,2,Tulane,,,,False
+6645019,1st Half,104,12:18:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound defensive",10-8,player_event,1,738.0,rebound,1938.0,2,Tulane,,,,False
+6645019,1st Half,105,11:58:00,UT Martin,Tulane,Tulane,Noah Mister,"Noah Mister, substitution out",10-8,player_event,1,718.0,substitution,1918.0,2,Tulane,,,,False
+6645019,1st Half,106,11:58:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, substitution in",10-8,player_event,1,718.0,substitution,1918.0,2,Tulane,,,,False
+6645019,1st Half,107,11:58:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, substitution in",10-8,player_event,1,718.0,substitution,1918.0,2,Tulane,,,,False
+6645019,1st Half,108,11:58:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, substitution in",10-8,player_event,1,718.0,substitution,1918.0,2,Tulane,,,,False
+6645019,1st Half,109,11:58:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, freethrow 2of2   made",10-9,player_event,1,718.0,free_throw,1918.0,1,Tulane,,,,False
+6645019,1st Half,110,11:58:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foulon",10-8,player_event,1,718.0,foul_drawn,1918.0,1,Tulane,,,,False
+6645019,1st Half,111,11:58:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foul personal shooting;2freethrow;",10-8,player_event,1,718.0,foul_committed,1918.0,1,Tulane,,,,False
+6645019,1st Half,112,11:58:00,UT Martin,Tulane,,,timeout commercial,,game_marker,1,718.0,game_marker,1918.0,1,Tulane,,,,False
+6645019,1st Half,113,11:58:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, substitution in",10-8,player_event,1,718.0,substitution,1918.0,1,Tulane,,,,False
+6645019,1st Half,114,11:58:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",10-8,player_event,1,718.0,substitution,1918.0,1,Tulane,,,,False
+6645019,1st Half,115,11:58:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",10-8,player_event,1,718.0,rebound,1918.0,1,Tulane,,,,False
+6645019,1st Half,116,11:58:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution in",10-8,player_event,1,718.0,substitution,1918.0,1,Tulane,,,,False
+6645019,1st Half,117,11:58:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, substitution out",10-8,player_event,1,718.0,substitution,1918.0,1,Tulane,,,,False
+6645019,1st Half,118,11:58:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, substitution out",10-8,player_event,1,718.0,substitution,1918.0,1,Tulane,,,,False
+6645019,1st Half,119,11:58:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution out",10-8,player_event,1,718.0,substitution,1918.0,1,Tulane,,,,False
+6645019,1st Half,120,11:58:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution out",10-8,player_event,1,718.0,substitution,1918.0,1,Tulane,,,,False
+6645019,1st Half,121,11:58:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, substitution in",10-8,player_event,1,718.0,substitution,1918.0,1,Tulane,,,,False
+6645019,1st Half,122,11:58:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, freethrow 1of2   missed",10-8,player_event,1,718.0,free_throw,1918.0,1,Tulane,,,,False
+6645019,1st Half,123,11:41:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foul personal",10-9,player_event,1,701.0,foul_committed,1901.0,1,Tulane,,,,False
+6645019,1st Half,124,11:41:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",10-9,player_event,1,701.0,foul_drawn,1901.0,1,Tulane,,,,False
+6645019,1st Half,125,11:41:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, substitution in",10-9,player_event,1,701.0,substitution,1901.0,1,Tulane,,,,False
+6645019,1st Half,126,11:41:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, substitution out",10-9,player_event,1,701.0,substitution,1901.0,1,Tulane,,,,False
+6645019,1st Half,127,11:36:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 2of2   made",12-9,player_event,1,696.0,free_throw,1896.0,2,Tulane,,,,False
+6645019,1st Half,128,11:36:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, foul personal shooting;2freethrow;",10-9,player_event,1,696.0,foul_committed,1896.0,2,Tulane,,,,False
+6645019,1st Half,129,11:36:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",10-9,player_event,1,696.0,foul_drawn,1896.0,2,Tulane,,,,False
+6645019,1st Half,130,11:36:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 1of2   made",11-9,player_event,1,696.0,free_throw,1896.0,3,Tulane,,,,False
+6645019,1st Half,131,11:12:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 3pt jumpshot   made",12-12,player_event,1,672.0,three_point_shot,1872.0,0,,,,,False
+6645019,1st Half,132,11:12:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, assist",12-12,player_event,1,672.0,assist,1872.0,0,,,,,False
+6645019,1st Half,133,11:11:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foul personal",12-12,player_event,1,671.0,foul_committed,1871.0,0,,,,,False
+6645019,1st Half,134,11:11:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",12-12,player_event,1,671.0,foul_drawn,1871.0,0,,,,,False
+6645019,1st Half,135,10:58:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, 2pt layup pointsinthepaint;  missed",12-12,player_event,1,658.0,two_point_shot,1858.0,0,,,,,False
+6645019,1st Half,136,10:58:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensive team;",12-12,player_event,1,658.0,rebound,1858.0,0,,,,,False
+6645019,1st Half,137,10:46:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, foul personal oneandone;",12-12,player_event,1,646.0,foul_committed,1846.0,0,,,,,False
+6645019,1st Half,138,10:46:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foulon",12-12,player_event,1,646.0,foul_drawn,1846.0,0,,,,,False
+6645019,1st Half,139,10:46:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, freethrow 2of2 2ndchance;  made",14-12,player_event,1,646.0,free_throw,1846.0,1,Tulane,,,,False
+6645019,1st Half,140,10:46:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, substitution out",12-12,player_event,1,646.0,substitution,1846.0,1,Tulane,,,,False
+6645019,1st Half,141,10:46:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, substitution in",12-12,player_event,1,646.0,substitution,1846.0,1,Tulane,,,,False
+6645019,1st Half,142,10:46:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, freethrow 1of2 2ndchance;  made",13-12,player_event,1,646.0,free_throw,1846.0,2,Tulane,,,,False
+6645019,1st Half,143,10:29:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 3pt jumpshot   made",14-15,player_event,1,629.0,three_point_shot,1829.0,1,UT Martin,,,,False
+6645019,1st Half,144,10:29:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, assist",14-15,player_event,1,629.0,assist,1829.0,1,UT Martin,,,,False
+6645019,1st Half,145,10:23:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, turnover lostball",14-15,player_event,1,623.0,turnover,1823.0,1,UT Martin,,,,False
+6645019,1st Half,146,10:13:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 1of2 fromturnover;  missed",14-15,player_event,1,613.0,free_throw,1813.0,1,UT Martin,,,,False
+6645019,1st Half,147,10:13:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution in",14-15,player_event,1,613.0,substitution,1813.0,1,UT Martin,,,,False
+6645019,1st Half,148,10:13:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, substitution out",14-15,player_event,1,613.0,substitution,1813.0,1,UT Martin,,,,False
+6645019,1st Half,149,10:13:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",14-15,player_event,1,613.0,foul_drawn,1813.0,1,UT Martin,,,,False
+6645019,1st Half,150,10:13:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, foul personal shooting;2freethrow;",14-15,player_event,1,613.0,foul_committed,1813.0,1,UT Martin,,,,False
+6645019,1st Half,151,10:13:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",14-15,player_event,1,613.0,rebound,1813.0,1,UT Martin,,,,False
+6645019,1st Half,152,10:12:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 2of2 fromturnover;  missed",14-15,player_event,1,612.0,free_throw,1812.0,1,UT Martin,,,,False
+6645019,1st Half,153,10:11:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",14-15,player_event,1,611.0,rebound,1811.0,1,UT Martin,,,,False
+6645019,1st Half,154,09:52:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt turnaroundjumpshot pointsinthepaint;  missed",14-15,player_event,1,592.0,two_point_shot,1792.0,1,UT Martin,,,,False
+6645019,1st Half,155,09:49:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",14-15,player_event,1,589.0,rebound,1789.0,1,UT Martin,,,,False
+6645019,1st Half,156,09:40:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot   missed",14-15,player_event,1,580.0,two_point_shot,1780.0,1,UT Martin,,,,False
+6645019,1st Half,157,09:36:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, rebound defensive",14-15,player_event,1,576.0,rebound,1776.0,1,UT Martin,,,,False
+6645019,1st Half,158,09:22:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, assist",17-15,player_event,1,562.0,assist,1762.0,1,UT Martin,,,,False
+6645019,1st Half,159,09:22:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot   made",17-15,player_event,1,562.0,three_point_shot,1762.0,2,Tulane,,,,False
+6645019,1st Half,160,09:06:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",17-15,player_event,1,546.0,substitution,1746.0,2,Tulane,,,,False
+6645019,1st Half,161,09:06:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover badpass",17-15,player_event,1,546.0,turnover,1746.0,2,Tulane,,,,False
+6645019,1st Half,162,09:06:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, substitution out",17-15,player_event,1,546.0,substitution,1746.0,2,Tulane,,,,False
+6645019,1st Half,163,09:06:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, substitution in",17-15,player_event,1,546.0,substitution,1746.0,2,Tulane,,,,False
+6645019,1st Half,164,09:06:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",17-15,player_event,1,546.0,substitution,1746.0,2,Tulane,,,,False
+6645019,1st Half,165,08:55:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, assist",20-15,player_event,1,535.0,assist,1735.0,2,Tulane,,,,False
+6645019,1st Half,166,08:55:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, 3pt jumpshot fromturnover;  made",20-15,player_event,1,535.0,three_point_shot,1735.0,5,Tulane,,,,False
+6645019,1st Half,167,08:22:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",20-15,player_event,1,502.0,foul_drawn,1702.0,5,Tulane,,,,False
+6645019,1st Half,168,08:22:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",20-15,player_event,1,502.0,substitution,1702.0,5,Tulane,,,,False
+6645019,1st Half,169,08:22:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution out",20-15,player_event,1,502.0,substitution,1702.0,5,Tulane,,,,False
+6645019,1st Half,170,08:22:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",20-15,player_event,1,502.0,substitution,1702.0,5,Tulane,,,,False
+6645019,1st Half,171,08:22:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul personal",20-15,player_event,1,502.0,foul_committed,1702.0,5,Tulane,,,,False
+6645019,1st Half,172,08:22:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, substitution in",20-15,player_event,1,502.0,substitution,1702.0,5,Tulane,,,,False
+6645019,1st Half,173,08:15:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, turnover badpass",20-15,player_event,1,495.0,turnover,1695.0,5,Tulane,,,,False
+6645019,1st Half,174,08:15:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, steal",20-15,player_event,1,495.0,steal,1695.0,5,Tulane,,,,False
+6645019,1st Half,175,08:11:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 2of2 fastbreak;fromturnover;  missed",21-15,player_event,1,491.0,free_throw,1691.0,5,Tulane,,,,False
+6645019,1st Half,176,08:11:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",20-15,player_event,1,491.0,foul_drawn,1691.0,5,Tulane,,,,False
+6645019,1st Half,177,08:11:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foul personal shooting;2freethrow;",20-15,player_event,1,491.0,foul_committed,1691.0,5,Tulane,,,,False
+6645019,1st Half,178,08:11:00,UT Martin,Tulane,Tulane,Noah Mister,"Noah Mister, substitution in",21-15,player_event,1,491.0,substitution,1691.0,5,Tulane,,,,False
+6645019,1st Half,179,08:11:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of2 fastbreak;fromturnover;  made",21-15,player_event,1,491.0,free_throw,1691.0,6,Tulane,,,,False
+6645019,1st Half,180,08:11:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, substitution out",21-15,player_event,1,491.0,substitution,1691.0,6,Tulane,,,,False
+6645019,1st Half,181,08:10:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",21-15,player_event,1,490.0,rebound,1690.0,6,Tulane,,,,False
+6645019,1st Half,182,07:57:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",21-17,player_event,1,477.0,foul_drawn,1677.0,6,Tulane,,,,False
+6645019,1st Half,183,07:57:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt floatingjumpshot pointsinthepaint;  made",21-17,player_event,1,477.0,two_point_shot,1677.0,4,Tulane,,,,False
+6645019,1st Half,184,07:57:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution in",21-18,player_event,1,477.0,substitution,1677.0,4,Tulane,,,,False
+6645019,1st Half,185,07:57:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution in",21-18,player_event,1,477.0,substitution,1677.0,4,Tulane,,,,False
+6645019,1st Half,186,07:57:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, substitution out",21-18,player_event,1,477.0,substitution,1677.0,4,Tulane,,,,False
+6645019,1st Half,187,07:57:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of1   made",21-18,player_event,1,477.0,free_throw,1677.0,3,Tulane,,,,False
+6645019,1st Half,188,07:57:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, substitution out",21-18,player_event,1,477.0,substitution,1677.0,3,Tulane,,,,False
+6645019,1st Half,189,07:57:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, substitution out",21-17,player_event,1,477.0,substitution,1677.0,3,Tulane,,,,False
+6645019,1st Half,190,07:57:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution in",21-17,player_event,1,477.0,substitution,1677.0,3,Tulane,,,,False
+6645019,1st Half,191,07:57:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul personal shooting;1freethrow;",21-17,player_event,1,477.0,foul_committed,1677.0,3,Tulane,,,,False
+6645019,1st Half,192,07:57:00,UT Martin,Tulane,,,timeout commercial,,game_marker,1,477.0,game_marker,1677.0,3,Tulane,,,,False
+6645019,1st Half,193,07:57:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, substitution in",21-17,player_event,1,477.0,substitution,1677.0,3,Tulane,,,,False
+6645019,1st Half,194,07:57:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",21-17,player_event,1,477.0,substitution,1677.0,3,Tulane,,,,False
+6645019,1st Half,195,07:35:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",21-18,player_event,1,455.0,three_point_shot,1655.0,3,Tulane,,,,False
+6645019,1st Half,196,07:32:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",21-18,player_event,1,452.0,rebound,1652.0,3,Tulane,,,,False
+6645019,1st Half,197,07:11:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of1   made",21-21,player_event,1,431.0,free_throw,1631.0,2,Tulane,,,,False
+6645019,1st Half,198,07:11:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt drivinglayup pointsinthepaint;  made",21-20,player_event,1,431.0,two_point_shot,1631.0,0,,,,,False
+6645019,1st Half,199,07:11:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",21-20,player_event,1,431.0,foul_drawn,1631.0,0,,,,,False
+6645019,1st Half,200,07:11:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, foul personal shooting;1freethrow;",21-20,player_event,1,431.0,foul_committed,1631.0,0,,,,,False
+6645019,1st Half,201,07:04:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 2pt dunk pointsinthepaint;fastbreak;  made",23-21,player_event,1,424.0,two_point_shot,1624.0,2,Tulane,,,,False
+6645019,1st Half,202,07:04:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, assist",23-21,player_event,1,424.0,assist,1624.0,2,Tulane,,,,False
+6645019,1st Half,203,06:53:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, assist",23-23,player_event,1,413.0,assist,1613.0,2,Tulane,,,,False
+6645019,1st Half,204,06:53:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 2pt layup pointsinthepaint;  made",23-23,player_event,1,413.0,two_point_shot,1613.0,0,,,,,False
+6645019,1st Half,205,06:29:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, turnover badpass",23-23,player_event,1,389.0,turnover,1589.0,0,,,,,False
+6645019,1st Half,206,06:29:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, steal",23-23,player_event,1,389.0,steal,1589.0,0,,,,,False
+6645019,1st Half,207,06:18:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 3pt jumpshot fromturnover;  missed",23-23,player_event,1,378.0,three_point_shot,1578.0,0,,,,,False
+6645019,1st Half,208,06:15:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",23-23,player_event,1,375.0,rebound,1575.0,0,,,,,False
+6645019,1st Half,209,06:01:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt drivinglayup pointsinthepaint;  made",25-23,player_event,1,361.0,two_point_shot,1561.0,2,Tulane,,,,False
+6645019,1st Half,210,05:46:00,UT Martin,Tulane,Tulane,Noah Mister,"Noah Mister, 3pt jumpshot   missed",25-23,player_event,1,346.0,three_point_shot,1546.0,2,Tulane,,,,False
+6645019,1st Half,211,05:40:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound offensive",25-23,player_event,1,340.0,rebound,1540.0,2,Tulane,,,,False
+6645019,1st Half,212,05:30:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution out",25-23,player_event,1,330.0,substitution,1530.0,2,Tulane,,,,False
+6645019,1st Half,213,05:30:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of2 2ndchance;  missed",25-23,player_event,1,330.0,free_throw,1530.0,2,Tulane,,,,False
+6645019,1st Half,214,05:30:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",25-23,player_event,1,330.0,rebound,1530.0,2,Tulane,,,,False
+6645019,1st Half,215,05:30:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul personal shooting;2freethrow;",25-23,player_event,1,330.0,foul_committed,1530.0,2,Tulane,,,,False
+6645019,1st Half,216,05:30:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",25-23,player_event,1,330.0,foul_drawn,1530.0,2,Tulane,,,,False
+6645019,1st Half,217,05:30:00,UT Martin,Tulane,Tulane,Noah Mister,"Noah Mister, substitution out",25-23,player_event,1,330.0,substitution,1530.0,2,Tulane,,,,False
+6645019,1st Half,218,05:30:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution in",25-23,player_event,1,330.0,substitution,1530.0,2,Tulane,,,,False
+6645019,1st Half,219,05:30:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, substitution out",25-23,player_event,1,330.0,substitution,1530.0,2,Tulane,,,,False
+6645019,1st Half,220,05:30:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution in",25-23,player_event,1,330.0,substitution,1530.0,2,Tulane,,,,False
+6645019,1st Half,221,05:30:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, substitution in",25-23,player_event,1,330.0,substitution,1530.0,2,Tulane,,,,False
+6645019,1st Half,222,05:29:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 2of2 2ndchance;  missed",25-23,player_event,1,329.0,free_throw,1529.0,2,Tulane,,,,False
+6645019,1st Half,223,05:28:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, rebound defensive",25-23,player_event,1,328.0,rebound,1528.0,2,Tulane,,,,False
+6645019,1st Half,224,05:06:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 3pt jumpshot   missed",25-23,player_event,1,306.0,three_point_shot,1506.0,2,Tulane,,,,False
+6645019,1st Half,225,05:03:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound defensive",25-23,player_event,1,303.0,rebound,1503.0,2,Tulane,,,,False
+6645019,1st Half,226,04:46:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul personal 2freethrow;",25-23,player_event,1,286.0,foul_committed,1486.0,2,Tulane,0.8463661453541858,44.18167396061269,56.09080962800875,False
+6645019,1st Half,227,04:46:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution in",25-24,player_event,1,286.0,substitution,1486.0,2,Tulane,0.8463661453541858,44.18167396061269,56.09080962800875,False
+6645019,1st Half,228,04:46:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 2of2   made",25-25,player_event,1,286.0,free_throw,1486.0,1,Tulane,0.8679927667269438,44.9539387308534,58.52954048140044,False
+6645019,1st Half,229,04:46:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, substitution in",25-24,player_event,1,286.0,substitution,1486.0,1,Tulane,0.8679927667269438,44.9539387308534,58.52954048140044,False
+6645019,1st Half,230,04:46:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, substitution out",25-24,player_event,1,286.0,substitution,1486.0,1,Tulane,0.8679927667269438,44.9539387308534,58.52954048140044,False
+6645019,1st Half,231,04:46:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",25-24,player_event,1,286.0,substitution,1486.0,1,Tulane,0.8679927667269438,44.9539387308534,58.52954048140044,False
+6645019,1st Half,232,04:46:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, freethrow 1of2   made",25-24,player_event,1,286.0,free_throw,1486.0,0,,,,,False
+6645019,1st Half,233,04:46:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",25-23,player_event,1,286.0,foul_drawn,1486.0,0,,,,,False
+6645019,1st Half,234,04:15:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, assist",28-25,player_event,1,255.0,assist,1455.0,0,,,,,False
+6645019,1st Half,235,04:15:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",28-25,player_event,1,255.0,three_point_shot,1455.0,3,Tulane,0.8888888888888886,43.30357142857144,57.73809523809524,False
+6645019,1st Half,236,04:14:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, substitution in",28-25,player_event,1,254.0,substitution,1454.0,3,Tulane,0.8888888888888886,43.22806553911206,57.63742071881607,False
+6645019,1st Half,237,04:14:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution out",28-25,player_event,1,254.0,substitution,1454.0,3,Tulane,0.8888888888888886,43.22806553911206,57.63742071881607,False
+6645019,1st Half,238,04:14:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution out",28-25,player_event,1,254.0,substitution,1454.0,3,Tulane,0.8888888888888886,43.22806553911206,57.63742071881607,False
+6645019,1st Half,239,04:14:00,UT Martin,Tulane,,,timeout commercial,,game_marker,1,254.0,game_marker,1454.0,3,Tulane,0.8888888888888886,43.22806553911206,57.63742071881607,False
+6645019,1st Half,240,04:14:00,UT Martin,Tulane,UT Martin,Team,"Team, timeout short",28-25,player_event,1,254.0,timeout,1454.0,3,Tulane,0.8888888888888886,43.22806553911206,57.63742071881607,False
+6645019,1st Half,241,04:14:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",28-25,player_event,1,254.0,substitution,1454.0,3,Tulane,0.8888888888888886,43.22806553911206,57.63742071881607,False
+6645019,1st Half,242,04:14:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",28-25,player_event,1,254.0,substitution,1454.0,3,Tulane,0.8888888888888886,43.22806553911206,57.63742071881607,False
+6645019,1st Half,243,04:14:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, substitution in",28-25,player_event,1,254.0,substitution,1454.0,3,Tulane,0.8888888888888886,43.22806553911206,57.63742071881607,False
+6645019,1st Half,244,03:58:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt drivinglayup pointsinthepaint;  made",28-27,player_event,1,238.0,two_point_shot,1438.0,1,Tulane,0.9270386266094418,43.53612266112267,60.53950103950103,False
+6645019,1st Half,245,03:30:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, 2pt jumpshot pointsinthepaint;  missed",28-27,player_event,1,210.0,two_point_shot,1410.0,1,Tulane,0.9270386266094418,41.481060606060616,57.68181818181818,False
+6645019,1st Half,246,03:27:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound defensive",28-27,player_event,1,207.0,rebound,1407.0,1,Tulane,0.9270386266094418,41.267749244712995,57.385196374622346,False
+6645019,1st Half,247,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt layup pointsinthepaint;  made",28-29,player_event,1,188.0,two_point_shot,1388.0,1,UT Martin,0.992028343666962,38.71175889328063,57.60474308300396,False
+6645019,1st Half,248,03:08:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, foul personal shooting;1freethrow;",28-29,player_event,1,188.0,foul_committed,1388.0,1,UT Martin,0.992028343666962,38.71175889328063,57.60474308300396,False
+6645019,1st Half,249,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",28-29,player_event,1,188.0,foul_drawn,1388.0,1,UT Martin,0.992028343666962,38.71175889328063,57.60474308300396,False
+6645019,1st Half,250,03:08:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",28-29,player_event,1,188.0,substitution,1388.0,1,UT Martin,0.992028343666962,38.71175889328063,57.60474308300396,False
+6645019,1st Half,251,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of1   made",28-30,player_event,1,188.0,free_throw,1388.0,2,UT Martin,0.992028343666962,38.71175889328063,57.60474308300396,False
+6645019,1st Half,252,03:08:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution in",28-29,player_event,1,188.0,substitution,1388.0,2,UT Martin,0.992028343666962,38.71175889328063,57.60474308300396,False
+6645019,1st Half,253,02:55:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",31-30,player_event,1,175.0,three_point_shot,1375.0,1,Tulane,0.9803921568627448,41.04878048780489,60.36585365853659,False
+6645019,1st Half,254,02:55:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, assist",31-30,player_event,1,175.0,assist,1375.0,1,Tulane,0.9803921568627448,41.04878048780489,60.36585365853659,False
+6645019,1st Half,255,02:35:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 3pt jumpshot   missed",31-30,player_event,1,155.0,three_point_shot,1355.0,1,Tulane,0.9493670886075947,40.97416267942585,58.34928229665072,False
+6645019,1st Half,256,02:33:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, rebound defensive",31-30,player_event,1,153.0,rebound,1353.0,1,Tulane,0.9493670886075947,40.835530085959896,58.15186246418338,False
+6645019,1st Half,257,02:19:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",31-30,player_event,1,139.0,three_point_shot,1339.0,1,Tulane,0.9493670886075947,39.87973609802074,56.790763430725725,False
+6645019,1st Half,258,02:17:00,UT Martin,Tulane,Tulane,Team,"Team, rebound defensive team;",31-30,player_event,1,137.0,rebound,1337.0,1,Tulane,0.9493670886075947,39.74524929444968,56.59924741298212,False
+6645019,1st Half,259,02:17:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",31-30,player_event,1,137.0,substitution,1337.0,1,Tulane,0.9493670886075947,39.74524929444968,56.59924741298212,False
+6645019,1st Half,260,02:17:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",31-30,player_event,1,137.0,substitution,1337.0,1,Tulane,0.9493670886075947,39.74524929444968,56.59924741298212,False
+6645019,1st Half,261,01:58:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt turnaroundjumpshot pointsinthepaint;  made",31-32,player_event,1,118.0,two_point_shot,1318.0,1,UT Martin,1.0256410256410258,36.81751386321626,56.642329020332724,False
+6645019,1st Half,262,01:37:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 3pt jumpshot   missed",31-32,player_event,1,97.0,three_point_shot,1297.0,1,UT Martin,0.9927942353883107,36.71697642792384,54.67860380779692,False
+6645019,1st Half,263,01:35:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, rebound offensive",31-32,player_event,1,95.0,rebound,1295.0,1,UT Martin,1.0256410256410258,35.42205882352941,54.49547511312218,False
+6645019,1st Half,264,01:35:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, substitution out",31-32,player_event,1,95.0,substitution,1295.0,1,UT Martin,1.0256410256410258,35.42205882352941,54.49547511312218,False
+6645019,1st Half,265,01:35:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, substitution in",31-32,player_event,1,95.0,substitution,1295.0,1,UT Martin,1.0256410256410258,35.42205882352941,54.49547511312218,False
+6645019,1st Half,266,01:35:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",31-32,player_event,1,95.0,substitution,1295.0,1,UT Martin,1.0256410256410258,35.42205882352941,54.49547511312218,False
+6645019,1st Half,267,01:35:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",31-32,player_event,1,95.0,substitution,1295.0,1,UT Martin,1.0256410256410258,35.42205882352941,54.49547511312218,False
+6645019,1st Half,268,01:25:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot 2ndchance;  missed",31-32,player_event,1,85.0,three_point_shot,1285.0,1,UT Martin,0.9927942353883107,35.985762331838565,53.58968609865471,False
+6645019,1st Half,269,01:22:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",31-32,player_event,1,82.0,rebound,1282.0,1,UT Martin,0.9927942353883107,35.8054114490161,53.32110912343471,False
+6645019,1st Half,270,01:19:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover lostball",31-32,player_event,1,79.0,turnover,1279.0,1,UT Martin,0.9927942353883107,35.62602586975914,53.05396966993755,False
+6645019,1st Half,271,01:08:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, assist",33-32,player_event,1,68.0,assist,1268.0,1,UT Martin,0.9927942353883107,34.97641342756183,52.086572438162534,False
+6645019,1st Half,272,01:08:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 2pt dunk fromturnover;pointsinthepaint;  made",33-32,player_event,1,68.0,two_point_shot,1268.0,1,Tulane,0.9523809523809521,37.63674911660778,53.76678445229682,False
+6645019,1st Half,273,00:59:70,UT Martin,Tulane,Tulane,Team,"Team, timeout short",33-32,player_event,1,59.7,timeout,1259.7,1,Tulane,0.9523809523809521,37.118232044198905,53.026045777426994,False
+6645019,1st Half,274,00:59:70,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",33-32,player_event,1,59.7,substitution,1259.7,1,Tulane,0.9523809523809521,37.118232044198905,53.026045777426994,False
+6645019,1st Half,275,00:59:70,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",33-32,player_event,1,59.7,substitution,1259.7,1,Tulane,0.9523809523809521,37.118232044198905,53.026045777426994,False
+6645019,1st Half,276,00:49:60,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt jumpshot   missed",33-32,player_event,1,49.6,three_point_shot,1249.6,1,Tulane,0.9248554913294795,37.5835883171071,52.139082058414466,False
+6645019,1st Half,277,00:46:90,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",33-32,player_event,1,46.9,rebound,1246.9,1,Tulane,0.9248554913294795,37.414569421559285,51.904604977885704,False
+6645019,1st Half,278,00:41:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt drivinglayup pointsinthepaint;  made",35-32,player_event,1,41.0,two_point_shot,1241.0,3,Tulane,0.9248554913294795,37.047972389991386,51.39603106125972,False
+6645019,1st Half,279,00:16:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 3pt jumpshot   made",35-35,player_event,1,16.0,three_point_shot,1216.0,0,,,,,False
+6645019,1st Half,280,00:16:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, assist",35-35,player_event,1,16.0,assist,1216.0,0,,,,,False
+6645019,1st Half,281,00:00:10,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt drivinglayup pointsinthepaint;  made",37-35,player_event,1,0.1,two_point_shot,1200.1,2,Tulane,0.9831460674157301,35.60593382781899,52.50875072922743,False
+6645019,1st Half,282,00:00:00,UT Martin,Tulane,,,period end confirmed;,,game_marker,1,0.0,game_marker,1200.0,2,Tulane,0.9831460674157301,35.60000000000001,52.5,False
+6645019,2nd Half,1,20:00:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, substitution in",37-35,player_event,2,1200.0,substitution,1200.0,2,Tulane,0.9831460674157301,35.60000000000001,52.5,False
+6645019,2nd Half,2,20:00:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution out",37-35,player_event,2,1200.0,substitution,1200.0,2,Tulane,0.9831460674157301,35.60000000000001,52.5,False
+6645019,2nd Half,3,20:00:00,UT Martin,Tulane,,,period start,,game_marker,2,1200.0,game_marker,1200.0,2,Tulane,0.9831460674157301,35.60000000000001,52.5,False
+6645019,2nd Half,4,20:00:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, substitution in",37-35,player_event,2,1200.0,substitution,1200.0,2,Tulane,0.9831460674157301,35.60000000000001,52.5,False
+6645019,2nd Half,5,20:00:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, substitution out",37-35,player_event,2,1200.0,substitution,1200.0,2,Tulane,0.9831460674157301,35.60000000000001,52.5,False
+6645019,2nd Half,6,19:51:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",37-35,player_event,2,1191.0,turnover,1191.0,2,Tulane,0.9831460674157301,35.06997518610423,51.71836228287842,False
+6645019,2nd Half,7,19:37:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt drivinglayup fromturnover;pointsinthepaint;  made",37-37,player_event,2,1177.0,two_point_shot,1177.0,0,,,,,False
+6645019,2nd Half,8,19:28:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, turnover offensive",37-37,player_event,2,1168.0,turnover,1168.0,0,,,,,False
+6645019,2nd Half,9,19:28:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, foul offensive",37-37,player_event,2,1168.0,foul_committed,1168.0,0,,,,,False
+6645019,2nd Half,10,19:28:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, substitution out",37-37,player_event,2,1168.0,substitution,1168.0,0,,,,,False
+6645019,2nd Half,11,19:28:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, substitution in",37-37,player_event,2,1168.0,substitution,1168.0,0,,,,,False
+6645019,2nd Half,12,19:28:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",37-37,player_event,2,1168.0,foul_drawn,1168.0,0,,,,,False
+6645019,2nd Half,13,19:15:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt layup fromturnover;pointsinthepaint;  made",37-39,player_event,2,1155.0,two_point_shot,1155.0,2,UT Martin,1.0213940648723259,33.60632530120481,51.48795180722891,False
+6645019,2nd Half,14,19:07:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, freethrow 1of2 fastbreak;  missed",37-39,player_event,2,1147.0,free_throw,1147.0,2,UT Martin,1.008174386920981,33.59529130087789,50.80486831604149,False
+6645019,2nd Half,15,19:07:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",37-39,player_event,2,1147.0,rebound,1147.0,2,UT Martin,1.008174386920981,33.59529130087789,50.80486831604149,False
+6645019,2nd Half,16,19:07:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, foul personal shooting;2freethrow;",37-39,player_event,2,1147.0,foul_committed,1147.0,2,UT Martin,1.008174386920981,33.59529130087789,50.80486831604149,False
+6645019,2nd Half,17,19:07:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, freethrow 2of2 fastbreak;  made",38-39,player_event,2,1147.0,free_throw,1147.0,1,UT Martin,1.0221923335574985,34.030107741420586,52.17797286512371,False
+6645019,2nd Half,18,19:07:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foulon",37-39,player_event,2,1147.0,foul_drawn,1147.0,1,UT Martin,1.0221923335574985,34.030107741420586,52.17797286512371,False
+6645019,2nd Half,19,18:40:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 3pt jumpshot   made",38-42,player_event,2,1120.0,three_point_shot,1120.0,4,UT Martin,1.0221923335574985,32.528125,49.875000000000014,False
+6645019,2nd Half,20,18:40:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, assist",38-42,player_event,2,1120.0,assist,1120.0,4,UT Martin,1.0221923335574985,32.528125,49.875000000000014,False
+6645019,2nd Half,21,18:18:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, turnover badpass",38-42,player_event,2,1098.0,turnover,1098.0,4,UT Martin,0.9954158480681075,32.19366359447004,48.069124423963125,False
+6645019,2nd Half,22,18:18:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, steal",38-42,player_event,2,1098.0,steal,1098.0,4,UT Martin,0.9954158480681075,32.19366359447004,48.069124423963125,False
+6645019,2nd Half,23,18:13:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 2of2 fastbreak;fromturnover;  missed",38-42,player_event,2,1093.0,free_throw,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,24,18:13:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of2 fastbreak;fromturnover;  missed",38-42,player_event,2,1093.0,free_throw,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,25,18:13:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",38-42,player_event,2,1093.0,rebound,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,26,18:13:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",38-42,player_event,2,1093.0,foul_drawn,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,27,18:13:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, substitution out",38-42,player_event,2,1093.0,substitution,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,28,18:13:00,UT Martin,Tulane,,,timeout commercial,,game_marker,2,1093.0,game_marker,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,29,18:13:00,UT Martin,Tulane,UT Martin,Team,"Team, timeout short",38-42,player_event,2,1093.0,timeout,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,30,18:13:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul personal shooting;2freethrow;",38-42,player_event,2,1093.0,foul_committed,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,31,18:13:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, substitution in",38-42,player_event,2,1093.0,substitution,1093.0,4,UT Martin,0.9954158480681075,31.924464422341234,47.66717674062738,False
+6645019,2nd Half,32,18:12:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",38-42,player_event,2,1092.0,rebound,1092.0,4,UT Martin,0.9954158480681075,31.870871559633027,47.58715596330275,False
+6645019,2nd Half,33,17:57:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 2pt layup pointsinthepaint;  made",40-42,player_event,2,1077.0,two_point_shot,1077.0,2,UT Martin,1.0210593490746651,31.890759637188207,48.843537414965986,False
+6645019,2nd Half,34,17:45:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of2   missed",40-42,player_event,2,1065.0,free_throw,1065.0,2,UT Martin,1.0210593490746651,31.25196629213483,47.86516853932584,False
+6645019,2nd Half,35,17:45:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foul personal shooting;2freethrow;",40-42,player_event,2,1065.0,foul_committed,1065.0,2,UT Martin,1.0210593490746651,31.25196629213483,47.86516853932584,False
+6645019,2nd Half,36,17:45:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",40-42,player_event,2,1065.0,foul_drawn,1065.0,2,UT Martin,1.0210593490746651,31.25196629213483,47.86516853932584,False
+6645019,2nd Half,37,17:45:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",40-42,player_event,2,1065.0,rebound,1065.0,2,UT Martin,1.0210593490746651,31.25196629213483,47.86516853932584,False
+6645019,2nd Half,38,17:45:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 2of2   missed",40-42,player_event,2,1065.0,free_throw,1065.0,2,UT Martin,1.0210593490746651,31.25196629213483,47.86516853932584,False
+6645019,2nd Half,39,17:41:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",40-42,player_event,2,1061.0,rebound,1061.0,2,UT Martin,1.0210593490746651,31.041579536967884,47.54294249439881,False
+6645019,2nd Half,40,17:22:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, assist",42-42,player_event,2,1042.0,assist,1042.0,2,UT Martin,1.0210593490746651,30.059167893961707,46.038291605301914,False
+6645019,2nd Half,41,17:22:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 2pt dunk pointsinthepaint;  made",42-42,player_event,2,1042.0,two_point_shot,1042.0,0,,,,,False
+6645019,2nd Half,42,17:03:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, 3pt jumpshot   made",42-45,player_event,2,1023.0,three_point_shot,1023.0,3,UT Martin,1.0454262601120101,29.846786492374722,46.80392156862745,False
+6645019,2nd Half,43,17:03:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, assist",42-45,player_event,2,1023.0,assist,1023.0,3,UT Martin,1.0454262601120101,29.846786492374722,46.80392156862745,False
+6645019,2nd Half,44,16:40:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt drivinglayup pointsinthepaint;  made",44-45,player_event,2,1000.0,two_point_shot,1000.0,1,UT Martin,1.0686095931997572,29.410714285714285,47.142857142857146,False
+6645019,2nd Half,45,16:12:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt pullupjumpshot   made",44-47,player_event,2,972.0,two_point_shot,972.0,3,UT Martin,1.0686095931997572,28.026680672268906,44.92436974789916,False
+6645019,2nd Half,46,15:58:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   made",47-47,player_event,2,958.0,three_point_shot,958.0,0,,,,,False
+6645019,2nd Half,47,15:58:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, assist",47-47,player_event,2,958.0,assist,958.0,0,,,,,False
+6645019,2nd Half,48,15:41:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot   missed",47-47,player_event,2,941.0,two_point_shot,941.0,0,,,,,False
+6645019,2nd Half,49,15:37:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",47-47,player_event,2,937.0,rebound,937.0,0,,,,,False
+6645019,2nd Half,50,15:32:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, 3pt jumpshot   made",50-47,player_event,2,932.0,three_point_shot,932.0,3,Tulane,1.080459770114942,27.61716621253407,44.758855585831064,False
+6645019,2nd Half,51,15:32:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, assist",50-47,player_event,2,932.0,assist,932.0,3,Tulane,1.080459770114942,27.61716621253407,44.758855585831064,False
+6645019,2nd Half,52,15:24:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",50-47,player_event,2,924.0,substitution,924.0,3,Tulane,1.080459770114942,27.23170731707318,44.13414634146341,False
+6645019,2nd Half,53,15:24:00,UT Martin,Tulane,Tulane,Team,"Team, timeout short",50-47,player_event,2,924.0,timeout,924.0,3,Tulane,1.080459770114942,27.23170731707318,44.13414634146341,False
+6645019,2nd Half,54,15:24:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution out",50-47,player_event,2,924.0,substitution,924.0,3,Tulane,1.080459770114942,27.23170731707318,44.13414634146341,False
+6645019,2nd Half,55,15:24:00,UT Martin,Tulane,,,timeout commercial,,game_marker,2,924.0,game_marker,924.0,3,Tulane,1.080459770114942,27.23170731707318,44.13414634146341,False
+6645019,2nd Half,56,15:15:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt stepbackjumpshot   made",50-49,player_event,2,915.0,two_point_shot,915.0,1,Tulane,1.1011235955056176,27.419191919191928,45.28787878787878,False
+6645019,2nd Half,57,14:56:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",50-49,player_event,2,896.0,three_point_shot,896.0,1,Tulane,1.1011235955056176,26.51063829787235,43.787234042553195,False
+6645019,2nd Half,58,14:53:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound offensive",50-49,player_event,2,893.0,rebound,893.0,1,Tulane,1.1011235955056176,26.369276708692777,43.55374917053749,False
+6645019,2nd Half,59,14:50:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot 2ndchance;  missed",50-49,player_event,2,890.0,three_point_shot,890.0,1,Tulane,1.1011235955056176,26.228476821192064,43.32119205298014,False
+6645019,2nd Half,60,14:46:00,UT Martin,Tulane,Tulane,Team,"Team, rebound defensive team;",50-49,player_event,2,886.0,rebound,886.0,1,Tulane,1.1011235955056176,26.041611624834886,43.01254953764862,False
+6645019,2nd Half,61,14:33:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",50-49,player_event,2,873.0,foul_drawn,873.0,1,Tulane,1.1011235955056176,25.44106090373282,42.020628683693516,False
+6645019,2nd Half,62,14:33:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul personal",50-49,player_event,2,873.0,foul_committed,873.0,1,Tulane,1.1011235955056176,25.44106090373282,42.020628683693516,False
+6645019,2nd Half,63,14:17:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot blocked;  missed",50-49,player_event,2,857.0,two_point_shot,857.0,1,Tulane,1.0769230769230766,25.271224886584584,40.82274789371355,False
+6645019,2nd Half,64,14:17:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, block",50-49,player_event,2,857.0,block,857.0,1,Tulane,1.0769230769230766,25.271224886584584,40.82274789371355,False
+6645019,2nd Half,65,14:13:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound offensive",50-49,player_event,2,853.0,rebound,853.0,1,Tulane,1.1011235955056176,24.536845507433753,40.52714932126697,False
+6645019,2nd Half,66,14:12:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot 2ndchance;  missed",50-49,player_event,2,852.0,two_point_shot,852.0,1,Tulane,1.0769230769230766,25.042635658914737,40.45348837209303,False
+6645019,2nd Half,67,14:09:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",50-49,player_event,2,849.0,rebound,849.0,1,Tulane,1.0769230769230766,24.906189555125735,40.2330754352031,False
+6645019,2nd Half,68,13:50:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   made",53-49,player_event,2,830.0,three_point_shot,830.0,4,Tulane,1.0769230769230766,24.054140127388543,38.85668789808918,False
+6645019,2nd Half,69,13:27:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot pointsinthepaint;  missed",53-49,player_event,2,807.0,two_point_shot,807.0,4,Tulane,1.0537634408602148,23.556497175141253,37.23446327683616,False
+6645019,2nd Half,70,13:25:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution in",53-49,player_event,2,805.0,substitution,805.0,4,Tulane,1.0537634408602148,23.468652037617563,37.09561128526646,False
+6645019,2nd Half,71,13:25:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensive team;",53-49,player_event,2,805.0,rebound,805.0,4,Tulane,1.0769230769230766,22.9639498432602,37.095611285266465,False
+6645019,2nd Half,72,13:25:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, substitution out",53-49,player_event,2,805.0,substitution,805.0,4,Tulane,1.0769230769230766,22.9639498432602,37.095611285266465,False
+6645019,2nd Half,73,13:25:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, substitution out",53-49,player_event,2,805.0,substitution,805.0,4,Tulane,1.0769230769230766,22.9639498432602,37.095611285266465,False
+6645019,2nd Half,74,13:25:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound offensive",53-49,player_event,2,805.0,rebound,805.0,4,Tulane,1.1011235955056176,22.45924764890283,37.09561128526646,False
+6645019,2nd Half,75,13:25:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",53-49,player_event,2,805.0,two_point_shot,805.0,4,Tulane,1.0769230769230766,22.9639498432602,37.095611285266465,False
+6645019,2nd Half,76,13:25:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution in",53-49,player_event,2,805.0,substitution,805.0,4,Tulane,1.0769230769230766,22.9639498432602,37.095611285266465,False
+6645019,2nd Half,77,13:12:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot 2ndchance;  missed",53-49,player_event,2,792.0,two_point_shot,792.0,4,Tulane,1.0537634408602148,22.902985074626876,36.201492537313435,False
+6645019,2nd Half,78,13:09:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt tipindunk 2ndchance;pointsinthepaint;  made",53-51,player_event,2,789.0,two_point_shot,789.0,2,Tulane,1.0736842105263156,23.263500931098704,37.46648044692738,False
+6645019,2nd Half,79,13:09:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound offensive",53-49,player_event,2,789.0,rebound,789.0,2,Tulane,1.0967741935483868,22.773743016759784,37.46648044692738,False
+6645019,2nd Half,80,13:00:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",56-51,player_event,2,780.0,foul_drawn,780.0,2,Tulane,1.0967741935483868,22.388888888888896,36.833333333333336,False
+6645019,2nd Half,81,13:00:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",56-51,player_event,2,780.0,substitution,780.0,2,Tulane,1.0967741935483868,22.388888888888896,36.833333333333336,False
+6645019,2nd Half,82,13:00:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, foul personal shooting;1freethrow;",56-51,player_event,2,780.0,foul_committed,780.0,2,Tulane,1.0967741935483868,22.388888888888896,36.833333333333336,False
+6645019,2nd Half,83,13:00:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of1   made",57-51,player_event,2,780.0,free_throw,780.0,3,Tulane,1.0967741935483868,22.388888888888896,36.833333333333336,False
+6645019,2nd Half,84,13:00:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   made",56-51,player_event,2,780.0,three_point_shot,780.0,6,Tulane,1.0967741935483868,22.388888888888896,36.833333333333336,False
+6645019,2nd Half,85,13:00:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution in",56-51,player_event,2,780.0,substitution,780.0,6,Tulane,1.0967741935483868,22.388888888888896,36.833333333333336,False
+6645019,2nd Half,86,12:45:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, 2pt drivinglayup pointsinthepaint;  made",57-53,player_event,2,765.0,two_point_shot,765.0,4,Tulane,1.1157894736842102,22.22477064220184,37.19724770642201,False
+6645019,2nd Half,87,12:26:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, foul personal shooting;2freethrow;",57-53,player_event,2,746.0,foul_committed,746.0,4,Tulane,1.1157894736842102,21.42382103990327,35.85671100362757,False
+6645019,2nd Half,88,12:26:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution out",57-53,player_event,2,746.0,substitution,746.0,4,Tulane,1.1157894736842102,21.42382103990327,35.85671100362757,False
+6645019,2nd Half,89,12:26:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foulon",57-53,player_event,2,746.0,foul_drawn,746.0,4,Tulane,1.1157894736842102,21.42382103990327,35.85671100362757,False
+6645019,2nd Half,90,12:26:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, freethrow 2of2   missed",57-53,player_event,2,746.0,free_throw,746.0,4,Tulane,1.1157894736842102,21.42382103990327,35.85671100362757,False
+6645019,2nd Half,91,12:26:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution in",57-53,player_event,2,746.0,substitution,746.0,4,Tulane,1.1157894736842102,21.42382103990327,35.85671100362757,False
+6645019,2nd Half,92,12:26:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, freethrow 1of2   missed",57-53,player_event,2,746.0,free_throw,746.0,4,Tulane,1.1157894736842102,21.42382103990327,35.85671100362757,False
+6645019,2nd Half,93,12:26:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",57-53,player_event,2,746.0,rebound,746.0,4,Tulane,1.1157894736842102,21.42382103990327,35.85671100362757,False
+6645019,2nd Half,94,12:24:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",57-53,player_event,2,744.0,rebound,744.0,4,Tulane,1.1157894736842102,21.340579710144933,35.71739130434782,False
+6645019,2nd Half,95,12:07:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 2pt pullupjumpshot pointsinthepaint;  made",57-55,player_event,2,727.0,two_point_shot,727.0,2,Tulane,1.1340206185567008,21.075612671846987,35.85026897788404,False
+6645019,2nd Half,96,11:50:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, turnover lostball",57-55,player_event,2,710.0,turnover,710.0,2,Tulane,1.1340206185567008,20.37573964497042,34.659763313609474,False
+6645019,2nd Half,97,11:50:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, steal",57-55,player_event,2,710.0,steal,710.0,2,Tulane,1.1340206185567008,20.37573964497042,34.659763313609474,False
+6645019,2nd Half,98,11:37:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, 3pt jumpshot fromturnover;  missed",57-55,player_event,2,697.0,three_point_shot,697.0,2,Tulane,1.1111111111111107,20.25924838520259,33.76541397533764,False
+6645019,2nd Half,99,11:34:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound defensive",57-55,player_event,2,694.0,rebound,694.0,2,Tulane,1.1111111111111107,20.13657678780774,33.56096131301289,False
+6645019,2nd Half,100,11:18:00,UT Martin,Tulane,,,timeout commercial,,game_marker,2,678.0,game_marker,678.0,2,Tulane,1.1111111111111107,19.48954703832753,32.482578397212535,False
+6645019,2nd Half,101,11:18:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foul personal",57-55,player_event,2,678.0,foul_committed,678.0,2,Tulane,1.1111111111111107,19.48954703832753,32.482578397212535,False
+6645019,2nd Half,102,11:18:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, foulon",57-55,player_event,2,678.0,foul_drawn,678.0,2,Tulane,1.1111111111111107,19.48954703832753,32.482578397212535,False
+6645019,2nd Half,103,11:18:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution in",57-55,player_event,2,678.0,substitution,678.0,2,Tulane,1.1111111111111107,19.48954703832753,32.482578397212535,False
+6645019,2nd Half,104,11:18:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution in",57-55,player_event,2,678.0,substitution,678.0,2,Tulane,1.1111111111111107,19.48954703832753,32.482578397212535,False
+6645019,2nd Half,105,11:18:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution out",57-55,player_event,2,678.0,substitution,678.0,2,Tulane,1.1111111111111107,19.48954703832753,32.482578397212535,False
+6645019,2nd Half,106,11:18:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",57-55,player_event,2,678.0,substitution,678.0,2,Tulane,1.1111111111111107,19.48954703832753,32.482578397212535,False
+6645019,2nd Half,107,11:05:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foul personal shooting;1freethrow;",60-55,player_event,2,665.0,foul_committed,665.0,2,Tulane,1.1111111111111107,18.97262247838617,31.62103746397694,False
+6645019,2nd Half,108,11:05:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   made",60-55,player_event,2,665.0,three_point_shot,665.0,5,Tulane,1.1111111111111107,18.97262247838617,31.62103746397694,False
+6645019,2nd Half,109,11:05:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of1   made",61-55,player_event,2,665.0,free_throw,665.0,6,Tulane,1.1111111111111107,18.97262247838617,31.62103746397694,False
+6645019,2nd Half,110,11:05:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",60-55,player_event,2,665.0,foul_drawn,665.0,6,Tulane,1.1111111111111107,18.97262247838617,31.62103746397694,False
+6645019,2nd Half,111,10:46:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt layup pointsinthepaint;  missed",61-55,player_event,2,646.0,two_point_shot,646.0,6,Tulane,1.0891089108910887,18.599201824401373,30.384834663625995,False
+6645019,2nd Half,112,10:43:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound offensive",61-55,player_event,2,643.0,rebound,643.0,6,Tulane,1.1111111111111107,18.115253272623796,30.192088787706318,False
+6645019,2nd Half,113,10:43:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt tipinlayup 2ndchance;pointsinthepaint;  missed",61-55,player_event,2,643.0,two_point_shot,643.0,6,Tulane,1.0891089108910887,18.481217985202054,30.192088787706314,False
+6645019,2nd Half,114,10:42:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound defensive",61-55,player_event,2,642.0,rebound,642.0,6,Tulane,1.0891089108910887,18.441979522184308,30.12798634812287,False
+6645019,2nd Half,115,10:37:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, assist",64-55,player_event,2,637.0,assist,637.0,6,Tulane,1.0891089108910887,18.246454906409532,29.808564946114572,False
+6645019,2nd Half,116,10:37:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot fastbreak;  made",64-55,player_event,2,637.0,three_point_shot,637.0,9,Tulane,1.0891089108910887,18.246454906409532,29.808564946114572,False
+6645019,2nd Half,117,10:20:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foul personal",64-55,player_event,2,620.0,foul_committed,620.0,9,Tulane,1.0891089108910887,17.589887640449444,28.735955056179776,False
+6645019,2nd Half,118,10:20:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, substitution out",64-55,player_event,2,620.0,substitution,620.0,9,Tulane,1.0891089108910887,17.589887640449444,28.735955056179776,False
+6645019,2nd Half,119,10:20:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",64-55,player_event,2,620.0,substitution,620.0,9,Tulane,1.0891089108910887,17.589887640449444,28.735955056179776,False
+6645019,2nd Half,120,10:20:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",64-55,player_event,2,620.0,foul_drawn,620.0,9,Tulane,1.0891089108910887,17.589887640449444,28.735955056179776,False
+6645019,2nd Half,121,10:12:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt jumpshot   missed",64-55,player_event,2,612.0,two_point_shot,612.0,9,Tulane,1.0679611650485434,17.627516778523493,28.238255033557046,False
+6645019,2nd Half,122,10:09:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",64-55,player_event,2,609.0,rebound,609.0,9,Tulane,1.0679611650485434,17.511725293132333,28.05276381909548,False
+6645019,2nd Half,123,10:06:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   missed",64-55,player_event,2,606.0,three_point_shot,606.0,9,Tulane,1.0679611650485434,17.39632107023412,27.86789297658863,False
+6645019,2nd Half,124,10:03:00,UT Martin,Tulane,Tulane,Team,"Team, rebound defensive team;",64-55,player_event,2,603.0,rebound,603.0,9,Tulane,1.0679611650485434,17.281302170283812,27.683639398998334,False
+6645019,2nd Half,125,09:40:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt turnaroundjumpshot   made",64-57,player_event,2,580.0,two_point_shot,580.0,7,Tulane,1.0857142857142854,16.730769230769234,27.247252747252745,False
+6645019,2nd Half,126,09:15:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, 2pt layup pointsinthepaint;blocked;  missed",64-57,player_event,2,555.0,two_point_shot,555.0,7,Tulane,1.0857142857142854,15.792682926829272,25.71951219512195,False
+6645019,2nd Half,127,09:15:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, block",64-57,player_event,2,555.0,block,555.0,7,Tulane,1.0857142857142854,15.792682926829272,25.71951219512195,False
+6645019,2nd Half,128,09:10:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",66-57,player_event,2,550.0,two_point_shot,550.0,9,Tulane,1.0857142857142854,15.608108108108112,25.41891891891892,False
+6645019,2nd Half,129,09:10:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound offensive",64-57,player_event,2,550.0,rebound,550.0,9,Tulane,1.0857142857142854,15.608108108108112,25.41891891891892,False
+6645019,2nd Half,130,09:02:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of2 fastbreak;  made",66-58,player_event,2,542.0,free_throw,542.0,8,Tulane,1.0948560641812173,15.453417653390748,25.378902045209905,False
+6645019,2nd Half,131,09:02:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution out",66-58,player_event,2,542.0,substitution,542.0,8,Tulane,1.0948560641812173,15.453417653390748,25.378902045209905,False
+6645019,2nd Half,132,09:02:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",66-58,player_event,2,542.0,substitution,542.0,8,Tulane,1.0948560641812173,15.453417653390748,25.378902045209905,False
+6645019,2nd Half,133,09:02:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, substitution in",66-58,player_event,2,542.0,substitution,542.0,8,Tulane,1.0948560641812173,15.453417653390748,25.378902045209905,False
+6645019,2nd Half,134,09:02:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution in",66-58,player_event,2,542.0,substitution,542.0,8,Tulane,1.0948560641812173,15.453417653390748,25.378902045209905,False
+6645019,2nd Half,135,09:02:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution out",66-58,player_event,2,542.0,substitution,542.0,8,Tulane,1.0948560641812173,15.453417653390748,25.378902045209905,False
+6645019,2nd Half,136,09:02:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, substitution out",66-58,player_event,2,542.0,substitution,542.0,8,Tulane,1.0948560641812173,15.453417653390748,25.378902045209905,False
+6645019,2nd Half,137,09:02:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, substitution in",66-58,player_event,2,542.0,substitution,542.0,8,Tulane,1.0948560641812173,15.453417653390748,25.378902045209905,False
+6645019,2nd Half,138,09:02:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 2of2 fastbreak;  made",66-59,player_event,2,542.0,free_throw,542.0,7,Tulane,1.1038353601496722,15.591980624327238,25.816469321851454,False
+6645019,2nd Half,139,09:02:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",66-57,player_event,2,542.0,foul_drawn,542.0,7,Tulane,1.1038353601496722,15.591980624327238,25.816469321851454,False
+6645019,2nd Half,140,09:02:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foul personal shooting;2freethrow;",66-57,player_event,2,542.0,foul_committed,542.0,7,Tulane,1.1038353601496722,15.591980624327238,25.816469321851454,False
+6645019,2nd Half,141,09:02:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, substitution in",66-58,player_event,2,542.0,substitution,542.0,7,Tulane,1.1038353601496722,15.591980624327238,25.816469321851454,False
+6645019,2nd Half,142,08:43:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 2pt jumpshot   missed",66-59,player_event,2,523.0,two_point_shot,523.0,7,Tulane,1.1038353601496722,14.89310069259457,24.65929675013319,False
+6645019,2nd Half,143,08:41:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound defensive",66-59,player_event,2,521.0,rebound,521.0,7,Tulane,1.1038353601496722,14.820356572645029,24.538850452368283,False
+6645019,2nd Half,144,08:31:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt jumpshot pointsinthepaint;blocked;  missed",66-59,player_event,2,511.0,two_point_shot,511.0,7,Tulane,1.0835629017447197,14.729460031762843,23.940444679724727,False
+6645019,2nd Half,145,08:31:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, block",66-59,player_event,2,511.0,block,511.0,7,Tulane,1.0835629017447197,14.729460031762843,23.940444679724727,False
+6645019,2nd Half,146,08:26:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, rebound offensive",66-59,player_event,2,506.0,rebound,506.0,7,Tulane,1.1038353601496722,14.27967265047519,23.64361140443506,False
+6645019,2nd Half,147,08:26:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, 2pt tipinlayup 2ndchance;pointsinthepaint;  made",66-61,player_event,2,506.0,two_point_shot,506.0,5,Tulane,1.1202938475665745,14.546832101372761,24.44508975712777,False
+6645019,2nd Half,148,08:05:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   missed",66-61,player_event,2,485.0,three_point_shot,485.0,5,Tulane,1.1202938475665745,13.790208877284599,23.173629242819842,False
+6645019,2nd Half,149,08:02:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, rebound defensive",66-61,player_event,2,482.0,rebound,482.0,5,Tulane,1.1202938475665745,13.683472367049013,22.994264859228362,False
+6645019,2nd Half,150,07:56:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",66-61,player_event,2,476.0,foul_drawn,476.0,5,Tulane,1.1202938475665745,13.470997920997926,22.637214137214137,False
+6645019,2nd Half,151,07:56:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul personal oneandone;",66-61,player_event,2,476.0,foul_committed,476.0,5,Tulane,1.1202938475665745,13.470997920997926,22.637214137214137,False
+6645019,2nd Half,152,07:56:00,UT Martin,Tulane,,,timeout commercial,,game_marker,2,476.0,game_marker,476.0,5,Tulane,1.1202938475665745,13.470997920997926,22.637214137214137,False
+6645019,2nd Half,153,07:56:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of1   missed",66-61,player_event,2,476.0,free_throw,476.0,5,Tulane,1.1106053709604002,13.588513513513519,22.63721413721414,False
+6645019,2nd Half,154,07:56:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, substitution in",66-61,player_event,2,476.0,substitution,476.0,5,Tulane,1.1106053709604002,13.588513513513519,22.63721413721414,False
+6645019,2nd Half,155,07:56:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution out",66-61,player_event,2,476.0,substitution,476.0,5,Tulane,1.1106053709604002,13.588513513513519,22.63721413721414,False
+6645019,2nd Half,156,07:54:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",66-61,player_event,2,474.0,rebound,474.0,5,Tulane,1.1106053709604002,13.51736760124611,22.51869158878505,False
+6645019,2nd Half,157,07:44:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",66-61,player_event,2,464.0,turnover,464.0,5,Tulane,1.1106053709604002,13.163842975206615,21.9297520661157,False
+6645019,2nd Half,158,07:44:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, steal",66-61,player_event,2,464.0,steal,464.0,5,Tulane,1.1106053709604002,13.163842975206615,21.9297520661157,False
+6645019,2nd Half,159,07:39:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2 fastbreak;fromturnover;  made",66-63,player_event,2,459.0,free_throw,459.0,4,Tulane,1.11913357400722,13.100772797527053,21.992272024729523,False
+6645019,2nd Half,160,07:39:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",66-61,player_event,2,459.0,foul_drawn,459.0,4,Tulane,1.11913357400722,13.100772797527053,21.992272024729523,False
+6645019,2nd Half,161,07:39:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul personal shooting;2freethrow;",66-61,player_event,2,459.0,foul_committed,459.0,4,Tulane,1.11913357400722,13.100772797527053,21.992272024729523,False
+6645019,2nd Half,162,07:39:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2 fastbreak;fromturnover;  made",66-62,player_event,2,459.0,free_throw,459.0,3,Tulane,1.1275167785234894,13.213098918083467,22.346986089644513,False
+6645019,2nd Half,163,07:23:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 3pt jumpshot   missed",66-63,player_event,2,443.0,three_point_shot,443.0,3,Tulane,1.1275167785234894,12.648249872253455,21.39167092488503,False
+6645019,2nd Half,164,07:21:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",66-63,player_event,2,441.0,rebound,441.0,3,Tulane,1.1275167785234894,12.578292496171521,21.273353751914243,False
+6645019,2nd Half,165,07:02:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution in",66-63,player_event,2,422.0,substitution,422.0,3,Tulane,1.1275167785234894,11.920753286147628,20.161274014155712,False
+6645019,2nd Half,166,07:02:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul personal shooting;2freethrow;",66-63,player_event,2,422.0,foul_committed,422.0,3,Tulane,1.1275167785234894,11.920753286147628,20.161274014155712,False
+6645019,2nd Half,167,07:02:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",66-63,player_event,2,422.0,foul_drawn,422.0,3,Tulane,1.1275167785234894,11.920753286147628,20.161274014155712,False
+6645019,2nd Half,168,07:02:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, substitution out",66-63,player_event,2,422.0,substitution,422.0,3,Tulane,1.1275167785234894,11.920753286147628,20.161274014155712,False
+6645019,2nd Half,169,07:02:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 2of2   made",66-65,player_event,2,422.0,free_throw,422.0,2,Tulane,1.1357586512866011,12.022093023255819,20.48129423660263,False
+6645019,2nd Half,170,07:02:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of2   made",66-64,player_event,2,422.0,free_throw,422.0,1,Tulane,1.143862736471623,12.12343276036401,20.801314459049546,False
+6645019,2nd Half,171,07:02:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, substitution out",66-64,player_event,2,422.0,substitution,422.0,1,Tulane,1.143862736471623,12.12343276036401,20.801314459049546,False
+6645019,2nd Half,172,07:02:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, substitution in",66-64,player_event,2,422.0,substitution,422.0,1,Tulane,1.143862736471623,12.12343276036401,20.801314459049546,False
+6645019,2nd Half,173,06:44:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",66-65,player_event,2,404.0,turnover,404.0,1,Tulane,1.143862736471623,11.501653306613232,19.734468937875754,False
+6645019,2nd Half,174,06:44:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, steal",66-65,player_event,2,404.0,steal,404.0,1,Tulane,1.143862736471623,11.501653306613232,19.734468937875754,False
+6645019,2nd Half,175,06:32:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, steal",66-65,player_event,2,392.0,steal,392.0,1,Tulane,1.143862736471623,11.093326693227096,19.03386454183267,False
+6645019,2nd Half,176,06:32:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, turnover lostball",66-65,player_event,2,392.0,turnover,392.0,1,Tulane,1.1240812797233026,11.288545816733071,19.033864541832667,False
+6645019,2nd Half,177,06:27:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot fromturnover;fastbreak;  made",69-65,player_event,2,387.0,three_point_shot,387.0,4,Tulane,1.1240812797233026,11.116877794336816,18.74441132637854,False
+6645019,2nd Half,178,06:27:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, assist",69-65,player_event,2,387.0,assist,387.0,4,Tulane,1.1240812797233026,11.116877794336816,18.74441132637854,False
+6645019,2nd Half,179,06:25:00,UT Martin,Tulane,UT Martin,Team,"Team, timeout short",69-65,player_event,2,385.0,timeout,385.0,4,Tulane,1.1240812797233026,11.048449131513653,18.62903225806452,False
+6645019,2nd Half,180,06:14:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",69-67,player_event,2,374.0,foul_drawn,374.0,4,Tulane,1.1240812797233026,10.674506416584407,17.99851924975321,False
+6645019,2nd Half,181,06:14:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul personal shooting;1freethrow;",69-67,player_event,2,374.0,foul_committed,374.0,4,Tulane,1.1240812797233026,10.674506416584407,17.99851924975321,False
+6645019,2nd Half,182,06:14:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of1   made",69-68,player_event,2,374.0,free_throw,374.0,3,Tulane,1.1320754716981127,10.762191510365255,18.275419545903254,False
+6645019,2nd Half,183,06:14:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt drivinglayup pointsinthepaint;  made",69-67,player_event,2,374.0,two_point_shot,374.0,1,Tulane,1.146711635750421,10.946791707798623,18.829220138203354,False
+6645019,2nd Half,184,05:51:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",69-68,player_event,2,351.0,three_point_shot,351.0,1,Tulane,1.146711635750421,10.158272327964866,17.472913616398245,False
+6645019,2nd Half,185,05:47:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",69-68,player_event,2,347.0,rebound,347.0,1,Tulane,1.146711635750421,10.022942036044817,17.24013638577691,False
+6645019,2nd Half,186,05:36:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of2   made",69-69,player_event,2,336.0,free_throw,336.0,0,,,,,False
+6645019,2nd Half,187,05:36:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, substitution in",69-69,player_event,2,336.0,substitution,336.0,0,,,,,False
+6645019,2nd Half,188,05:36:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution out",69-69,player_event,2,336.0,substitution,336.0,0,,,,,False
+6645019,2nd Half,189,05:36:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",69-68,player_event,2,336.0,foul_drawn,336.0,0,,,,,False
+6645019,2nd Half,190,05:36:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foul personal shooting;2freethrow;",69-68,player_event,2,336.0,foul_committed,336.0,0,,,,,False
+6645019,2nd Half,191,05:36:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 2of2   made",69-70,player_event,2,336.0,free_throw,336.0,1,UT Martin,1.1485642946317103,9.779651162790698,16.848837209302324,False
+6645019,2nd Half,192,05:27:00,UT Martin,Tulane,Tulane,Team,"Team, jumpball heldball",69-70,player_event,2,327.0,jump_ball,327.0,1,UT Martin,1.1485642946317103,9.47637481910275,16.326338639652676,False
+6645019,2nd Half,193,05:27:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",69-70,player_event,2,327.0,substitution,327.0,1,UT Martin,1.1485642946317103,9.47637481910275,16.326338639652676,False
+6645019,2nd Half,194,05:27:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",69-70,player_event,2,327.0,substitution,327.0,1,UT Martin,1.1485642946317103,9.47637481910275,16.326338639652676,False
+6645019,2nd Half,195,05:27:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, steal",69-70,player_event,2,327.0,steal,327.0,1,UT Martin,1.1485642946317103,9.47637481910275,16.326338639652676,False
+6645019,2nd Half,196,05:27:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, turnover lostball",69-70,player_event,2,327.0,turnover,327.0,1,UT Martin,1.1297584936553418,9.634117221418235,16.326338639652676,False
+6645019,2nd Half,197,05:14:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, steal",69-70,player_event,2,314.0,steal,314.0,1,UT Martin,1.1297584936553418,9.193456375838926,15.579578139980823,False
+6645019,2nd Half,198,05:14:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, turnover lostball",69-70,player_event,2,314.0,turnover,314.0,1,UT Martin,1.1297584936553418,9.193456375838926,15.579578139980823,False
+6645019,2nd Half,199,05:13:00,UT Martin,Tulane,UT Martin,Team,"Team, jumpball heldball",69-70,player_event,2,313.0,jump_ball,313.0,1,UT Martin,1.1297584936553418,9.159786775275515,15.52252036415908,False
+6645019,2nd Half,200,05:13:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution in",69-70,player_event,2,313.0,substitution,313.0,1,UT Martin,1.1297584936553418,9.159786775275515,15.52252036415908,False
+6645019,2nd Half,201,05:13:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, substitution out",69-70,player_event,2,313.0,substitution,313.0,1,UT Martin,1.1297584936553418,9.159786775275515,15.52252036415908,False
+6645019,2nd Half,202,05:13:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",69-70,player_event,2,313.0,substitution,313.0,1,UT Martin,1.1297584936553418,9.159786775275515,15.52252036415908,False
+6645019,2nd Half,203,05:13:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",69-70,player_event,2,313.0,substitution,313.0,1,UT Martin,1.1297584936553418,9.159786775275515,15.52252036415908,False
+6645019,2nd Half,204,04:55:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, steal",69-70,player_event,2,295.0,steal,295.0,1,UT Martin,1.1297584936553418,8.559204275534443,14.504750593824228,False
+6645019,2nd Half,205,04:55:00,UT Martin,Tulane,Tulane,Team,"Team, jumpball heldball",69-70,player_event,2,295.0,jump_ball,295.0,1,UT Martin,1.1297584936553418,8.559204275534443,14.504750593824228,False
+6645019,2nd Half,206,04:55:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",69-70,player_event,2,295.0,turnover,295.0,1,UT Martin,1.1115585984695933,8.699346793349168,14.504750593824227,False
+6645019,2nd Half,207,04:55:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",69-70,player_event,2,295.0,substitution,295.0,1,UT Martin,1.1115585984695933,8.699346793349168,14.504750593824227,False
+6645019,2nd Half,208,04:55:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",69-70,player_event,2,295.0,substitution,295.0,1,UT Martin,1.1115585984695933,8.699346793349168,14.504750593824227,False
+6645019,2nd Half,209,04:41:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, 2pt pullupjumpshot fromturnover;  made",69-72,player_event,2,281.0,two_point_shot,281.0,3,UT Martin,1.1115585984695933,8.231748466257669,13.725106182161396,False
+6645019,2nd Half,210,04:41:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, assist",69-72,player_event,2,281.0,assist,281.0,3,UT Martin,1.1115585984695933,8.231748466257669,13.725106182161396,False
+6645019,2nd Half,211,04:27:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution in",69-72,player_event,2,267.0,substitution,267.0,3,UT Martin,1.1115585984695933,7.770288326300985,12.955696202531646,False
+6645019,2nd Half,212,04:27:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, foulon",69-72,player_event,2,267.0,foul_drawn,267.0,3,UT Martin,1.1115585984695933,7.770288326300985,12.955696202531646,False
+6645019,2nd Half,213,04:27:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",69-72,player_event,2,267.0,substitution,267.0,3,UT Martin,1.1115585984695933,7.770288326300985,12.955696202531646,False
+6645019,2nd Half,214,04:27:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foul personal",69-72,player_event,2,267.0,foul_committed,267.0,3,UT Martin,1.1115585984695933,7.770288326300985,12.955696202531646,False
+6645019,2nd Half,215,04:17:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 2pt drivinglayup pointsinthepaint;  made",71-72,player_event,2,257.0,two_point_shot,257.0,1,UT Martin,1.125644074514467,7.564290713952404,12.772048530097994,False
+6645019,2nd Half,216,03:47:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, 2pt layup pointsinthepaint;blocked;  missed",71-72,player_event,2,227.0,two_point_shot,227.0,1,UT Martin,1.125644074514467,6.589058904739992,11.125402669121033,False
+6645019,2nd Half,217,03:47:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, block",71-72,player_event,2,227.0,block,227.0,1,UT Martin,1.125644074514467,6.589058904739992,11.125402669121033,False
+6645019,2nd Half,218,03:44:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",71-72,player_event,2,224.0,rebound,224.0,1,UT Martin,1.125644074514467,6.493014705882353,10.963235294117647,False
+6645019,2nd Half,219,03:34:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 2pt jumpshot   missed",71-72,player_event,2,214.0,two_point_shot,214.0,1,UT Martin,1.1080764728833399,6.272666971637695,10.425892040256176,False
+6645019,2nd Half,220,03:31:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound offensive",71-72,player_event,2,211.0,rebound,211.0,1,UT Martin,1.125644074514467,6.0798652352672455,10.26564641388762,False
+6645019,2nd Half,221,03:22:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot 2ndchance;  missed",71-72,player_event,2,202.0,three_point_shot,202.0,1,UT Martin,1.1080764728833399,5.888603275705187,9.787534121929028,False
+6645019,2nd Half,222,03:18:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",71-72,player_event,2,198.0,rebound,198.0,1,UT Martin,1.1080764728833399,5.761512261580382,9.576294277929156,False
+6645019,2nd Half,223,03:02:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",71-74,player_event,2,182.0,free_throw,182.0,2,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,224,03:02:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, substitution in",71-72,player_event,2,182.0,substitution,182.0,2,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,225,03:02:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",71-72,player_event,2,182.0,foul_drawn,182.0,2,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,226,03:02:00,UT Martin,Tulane,,,timeout commercial,,game_marker,2,182.0,game_marker,182.0,2,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,227,03:02:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foul personal shooting;2freethrow;",71-72,player_event,2,182.0,foul_committed,182.0,2,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,228,03:02:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, substitution out",71-72,player_event,2,182.0,substitution,182.0,2,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,229,03:02:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, substitution in",71-72,player_event,2,182.0,substitution,182.0,2,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,230,03:02:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   made",71-73,player_event,2,182.0,free_throw,182.0,3,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,231,03:02:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",71-72,player_event,2,182.0,substitution,182.0,3,UT Martin,1.1080764728833399,5.25773219116321,8.738954012623985,False
+6645019,2nd Half,232,02:40:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, 3pt jumpshot   made",74-74,player_event,2,160.0,three_point_shot,160.0,0,,,,,False
+6645019,2nd Half,233,02:40:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, assist",74-74,player_event,2,160.0,assist,160.0,0,,,,,False
+6645019,2nd Half,234,02:15:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, 2pt drivinglayup pointsinthepaint;  made",74-76,player_event,2,135.0,two_point_shot,135.0,2,UT Martin,1.1371494429504418,3.87864238410596,6.6158940397351,False
+6645019,2nd Half,235,01:56:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, 3pt jumpshot   made",77-76,player_event,2,116.0,three_point_shot,116.0,1,Tulane,1.1656441717791406,3.3113835376532412,5.78984238178634,False
+6645019,2nd Half,236,01:56:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, assist",77-76,player_event,2,116.0,assist,116.0,1,Tulane,1.1656441717791406,3.3113835376532412,5.78984238178634,False
+6645019,2nd Half,237,01:38:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",77-76,player_event,2,98.0,foul_drawn,98.0,1,Tulane,1.1656441717791406,2.77567332754127,4.853171155516942,False
+6645019,2nd Half,238,01:38:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, substitution out",77-76,player_event,2,98.0,substitution,98.0,1,Tulane,1.1656441717791406,2.77567332754127,4.853171155516942,False
+6645019,2nd Half,239,01:38:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",77-78,player_event,2,98.0,free_throw,98.0,0,,,,,False
+6645019,2nd Half,240,01:38:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul personal 2freethrow;",77-76,player_event,2,98.0,foul_committed,98.0,0,,,,,False
+6645019,2nd Half,241,01:38:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, substitution in",77-76,player_event,2,98.0,substitution,98.0,0,,,,,False
+6645019,2nd Half,242,01:38:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   made",77-77,player_event,2,98.0,free_throw,98.0,1,UT Martin,1.1653424139235717,2.8129235447437013,4.917028670721113,False
+6645019,2nd Half,243,01:38:00,UT Martin,Tulane,Tulane,Team,"Team, timeout full",77-78,player_event,2,98.0,timeout,98.0,1,UT Martin,1.1653424139235717,2.8129235447437013,4.917028670721113,False
+6645019,2nd Half,244,01:38:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution in",77-77,player_event,2,98.0,substitution,98.0,1,UT Martin,1.1653424139235717,2.8129235447437013,4.917028670721113,False
+6645019,2nd Half,245,01:38:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution out",77-77,player_event,2,98.0,substitution,98.0,1,UT Martin,1.1653424139235717,2.8129235447437013,4.917028670721113,False
+6645019,2nd Half,246,01:11:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, assist",80-78,player_event,2,71.0,assist,71.0,1,UT Martin,1.1653424139235717,2.014308716187205,3.5210390725633323,False
+6645019,2nd Half,247,01:11:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",80-78,player_event,2,71.0,three_point_shot,71.0,2,Tulane,1.1791383219954645,2.0165951051953632,3.566766852726492,False
+6645019,2nd Half,248,01:02:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",80-78,player_event,2,62.0,substitution,62.0,2,Tulane,1.1791383219954645,1.7541916167664675,3.1026518391787854,False
+6645019,2nd Half,249,01:02:00,UT Martin,Tulane,Tulane,Team,"Team, timeout short",80-78,player_event,2,62.0,timeout,62.0,2,Tulane,1.1791383219954645,1.7541916167664675,3.1026518391787854,False
+6645019,2nd Half,250,01:02:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",80-78,player_event,2,62.0,substitution,62.0,2,Tulane,1.1791383219954645,1.7541916167664675,3.1026518391787854,False
+6645019,2nd Half,251,00:43:60,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot pointsinthepaint;  missed",80-78,player_event,2,43.6,two_point_shot,43.6,2,Tulane,1.1615785554728217,1.2424630792734686,2.1648277032761842,False
+6645019,2nd Half,252,00:38:90,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",80-78,player_event,2,38.9,rebound,38.9,2,Tulane,1.1615785554728217,1.1063212062174415,1.9276184829105079,False
+6645019,2nd Half,253,00:23:90,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",80-78,player_event,2,23.9,three_point_shot,23.9,2,Tulane,1.1615785554728217,0.6754282227178993,1.1768444089053491,False
+6645019,2nd Half,254,00:20:10,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",80-78,player_event,2,20.1,rebound,20.1,2,Tulane,1.1615785554728217,0.5671309718895754,0.9881507626370857,False
+6645019,2nd Half,255,00:09:10,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt stepbackjumpshot pointsinthepaint;  made",80-80,player_event,2,9.1,two_point_shot,9.1,0,,,,,False
+6645019,2nd Half,256,00:07:80,UT Martin,Tulane,UT Martin,Team,"Team, timeout full",80-80,player_event,2,7.8,timeout,7.8,0,,,,,False
+6645019,2nd Half,257,00:07:80,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",80-80,player_event,2,7.8,substitution,7.8,0,,,,,False
+6645019,2nd Half,258,00:07:80,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",80-80,player_event,2,7.8,substitution,7.8,0,,,,,False
+6645019,2nd Half,259,00:01:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt pullupjumpshot pointsinthepaint;  missed",80-80,player_event,2,1.0,two_point_shot,1.0,0,,,,,False
+6645019,2nd Half,260,00:00:00,UT Martin,Tulane,,,period end confirmed;,,game_marker,2,0.0,game_marker,0.0,0,,,,,False
+6645019,2nd Half,261,00:00:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensive team;",80-80,player_event,2,0.0,rebound,0.0,0,,,,,False
+6645019,1st OT,1,05:00:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",80-80,player_event,3,300.0,substitution,300.0,0,,,,,False
+6645019,1st OT,2,05:00:00,UT Martin,Tulane,,,period start,,game_marker,3,300.0,game_marker,300.0,0,,,,,False
+6645019,1st OT,3,05:00:00,UT Martin,Tulane,,,jumpball startperiod,,game_marker,3,300.0,game_marker,300.0,0,,,,,False
+6645019,1st OT,4,05:00:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution out",80-80,player_event,3,300.0,substitution,300.0,0,,,,,False
+6645019,1st OT,5,04:59:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, jumpball won",80-80,player_event,3,299.0,jump_ball,299.0,0,,,,,False
+6645019,1st OT,6,04:59:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, jumpball lost",80-80,player_event,3,299.0,jump_ball,299.0,0,,,,,False
+6645019,1st OT,7,04:38:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, 2pt pullupjumpshot   made",82-80,player_event,3,278.0,two_point_shot,278.0,2,Tulane,1.1738811445341155,7.822336911643272,13.773740710156893,False
+6645019,1st OT,8,04:09:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot   made",82-82,player_event,3,249.0,two_point_shot,249.0,0,,,,,False
+6645019,1st OT,9,03:45:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",85-82,player_event,3,225.0,three_point_shot,225.0,3,Tulane,1.1858279103398406,6.286363636363638,11.181818181818182,False
+6645019,1st OT,10,03:45:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, assist",85-82,player_event,3,225.0,assist,225.0,3,Tulane,1.1858279103398406,6.286363636363638,11.181818181818182,False
+6645019,1st OT,11,03:30:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 1of2   missed",85-82,player_event,3,210.0,free_throw,210.0,3,Tulane,1.1777378815080788,5.87198795180723,10.373493975903616,False
+6645019,1st OT,12,03:30:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, foul personal shooting;2freethrow;",85-82,player_event,3,210.0,foul_committed,210.0,3,Tulane,1.1777378815080788,5.87198795180723,10.373493975903616,False
+6645019,1st OT,13,03:30:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",85-82,player_event,3,210.0,foul_drawn,210.0,3,Tulane,1.1777378815080788,5.87198795180723,10.373493975903616,False
+6645019,1st OT,14,03:30:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",85-82,player_event,3,210.0,rebound,210.0,3,Tulane,1.1777378815080788,5.87198795180723,10.373493975903616,False
+6645019,1st OT,15,03:30:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, freethrow 2of2   missed",85-82,player_event,3,210.0,free_throw,210.0,3,Tulane,1.1697574893009983,5.912048192771085,10.373493975903612,False
+6645019,1st OT,16,03:29:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, rebound defensive",85-82,player_event,3,209.0,rebound,209.0,3,Tulane,1.1697574893009983,5.881533520674428,10.31995182657567,False
+6645019,1st OT,17,03:13:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",85-82,player_event,3,193.0,three_point_shot,193.0,3,Tulane,1.1697574893009983,5.3966094934184285,9.46908655763861,False
+6645019,1st OT,18,03:11:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",85-82,player_event,3,191.0,rebound,191.0,3,Tulane,1.1697574893009983,5.336428856117976,9.363491430848942,False
+6645019,1st OT,19,03:11:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul personal 2freethrow;",85-82,player_event,3,191.0,foul_committed,191.0,3,Tulane,1.1697574893009983,5.336428856117976,9.363491430848942,False
+6645019,1st OT,20,03:11:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",85-82,player_event,3,191.0,rebound,191.0,3,Tulane,1.1697574893009983,5.336428856117976,9.363491430848942,False
+6645019,1st OT,21,03:11:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   missed",85-82,player_event,3,191.0,free_throw,191.0,3,Tulane,1.1618845200141692,5.372588680749303,9.363491430848944,False
+6645019,1st OT,22,03:11:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",85-82,player_event,3,191.0,substitution,191.0,3,Tulane,1.1618845200141692,5.372588680749303,9.363491430848944,False
+6645019,1st OT,23,03:11:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution in",85-82,player_event,3,191.0,substitution,191.0,3,Tulane,1.1618845200141692,5.372588680749303,9.363491430848944,False
+6645019,1st OT,24,03:11:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",85-83,player_event,3,191.0,free_throw,191.0,2,Tulane,1.1681914144968333,5.408748505380629,9.477680350737344,False
+6645019,1st OT,25,03:11:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",85-82,player_event,3,191.0,foul_drawn,191.0,2,Tulane,1.1681914144968333,5.408748505380629,9.477680350737344,False
+6645019,1st OT,26,02:54:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",85-83,player_event,3,174.0,foul_drawn,174.0,2,Tulane,1.1681914144968333,4.89418052256532,8.576009501187647,False
+6645019,1st OT,27,02:54:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, foul personal shooting;2freethrow;",85-83,player_event,3,174.0,foul_committed,174.0,2,Tulane,1.1681914144968333,4.89418052256532,8.576009501187647,False
+6645019,1st OT,28,02:54:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution in",86-83,player_event,3,174.0,substitution,174.0,2,Tulane,1.1681914144968333,4.89418052256532,8.576009501187647,False
+6645019,1st OT,29,02:54:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 1of2   made",86-83,player_event,3,174.0,free_throw,174.0,3,Tulane,1.1681914144968333,4.89418052256532,8.576009501187647,False
+6645019,1st OT,30,02:54:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, substitution out",86-83,player_event,3,174.0,substitution,174.0,3,Tulane,1.1681914144968333,4.89418052256532,8.576009501187647,False
+6645019,1st OT,31,02:54:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",86-83,player_event,3,174.0,substitution,174.0,3,Tulane,1.1681914144968333,4.89418052256532,8.576009501187647,False
+6645019,1st OT,32,02:54:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",86-83,player_event,3,174.0,substitution,174.0,3,Tulane,1.1681914144968333,4.89418052256532,8.576009501187647,False
+6645019,1st OT,33,02:52:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, freethrow 2of2   missed",86-83,player_event,3,172.0,free_throw,172.0,3,Tulane,1.1681914144968333,4.834098101265823,8.470727848101266,False
+6645019,1st OT,34,02:51:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound offensive",86-83,player_event,3,171.0,rebound,171.0,3,Tulane,1.1681914144968333,4.8040925266903916,8.41814946619217,False
+6645019,1st OT,35,02:38:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot 2ndchance;  missed",86-83,player_event,3,158.0,three_point_shot,158.0,3,Tulane,1.1681914144968333,4.416168371361133,7.738394964594807,False
+6645019,1st OT,36,02:34:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",86-83,player_event,3,154.0,rebound,154.0,3,Tulane,1.1681914144968333,4.297604084838962,7.530636292223093,False
+6645019,1st OT,37,02:21:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot pointsinthepaint;  missed",86-83,player_event,3,141.0,two_point_shot,141.0,3,Tulane,1.1519777931991673,3.969929660023446,6.859906213364595,False
+6645019,1st OT,38,02:20:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound offensive",86-83,player_event,3,140.0,rebound,140.0,3,Tulane,1.1681914144968333,3.885546875,6.80859375,False
+6645019,1st OT,39,02:20:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, substitution out",86-83,player_event,3,140.0,substitution,140.0,3,Tulane,1.1681914144968333,3.885546875,6.80859375,False
+6645019,1st OT,40,02:20:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",86-83,player_event,3,140.0,foul_drawn,140.0,3,Tulane,1.1681914144968333,3.885546875,6.80859375,False
+6645019,1st OT,41,02:20:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul personal shooting;2freethrow;",86-83,player_event,3,140.0,foul_committed,140.0,3,Tulane,1.1681914144968333,3.885546875,6.80859375,False
+6645019,1st OT,42,02:20:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",86-83,player_event,3,140.0,substitution,140.0,3,Tulane,1.1681914144968333,3.885546875,6.80859375,False
+6645019,1st OT,43,02:20:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution in",86-84,player_event,3,140.0,substitution,140.0,3,Tulane,1.1681914144968333,3.885546875,6.80859375,False
+6645019,1st OT,44,02:20:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, substitution in",86-83,player_event,3,140.0,substitution,140.0,3,Tulane,1.1681914144968333,3.885546875,6.80859375,False
+6645019,1st OT,45,02:20:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 1of2 2ndchance;  made",86-84,player_event,3,140.0,free_throw,140.0,2,Tulane,1.1744145403705,3.911523437499999,6.890624999999999,False
+6645019,1st OT,46,02:20:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",86-84,player_event,3,140.0,substitution,140.0,2,Tulane,1.1744145403705,3.911523437499999,6.890624999999999,False
+6645019,1st OT,47,02:20:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, freethrow 2of2 2ndchance;  made",86-85,player_event,3,140.0,free_throw,140.0,1,Tulane,1.1805555555555558,3.937499999999999,6.97265625,False
+6645019,1st OT,48,02:20:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution out",86-83,player_event,3,140.0,substitution,140.0,1,Tulane,1.1805555555555558,3.937499999999999,6.97265625,False
+6645019,1st OT,49,01:51:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",86-85,player_event,3,111.0,substitution,111.0,1,Tulane,1.1805555555555558,3.0869061413673227,5.466396292004635,False
+6645019,1st OT,50,01:51:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution in",87-85,player_event,3,111.0,substitution,111.0,1,Tulane,1.1805555555555558,3.0869061413673227,5.466396292004635,False
+6645019,1st OT,51,01:51:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",86-85,player_event,3,111.0,foul_drawn,111.0,1,Tulane,1.1805555555555558,3.0869061413673227,5.466396292004635,False
+6645019,1st OT,52,01:51:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foul personal 2freethrow;",86-85,player_event,3,111.0,foul_committed,111.0,1,Tulane,1.1805555555555558,3.0869061413673227,5.466396292004635,False
+6645019,1st OT,53,01:51:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 2of2   made",88-85,player_event,3,111.0,free_throw,111.0,2,Tulane,1.1805555555555558,3.0869061413673227,5.466396292004635,False
+6645019,1st OT,54,01:51:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",86-85,player_event,3,111.0,substitution,111.0,2,Tulane,1.1805555555555558,3.0869061413673227,5.466396292004635,False
+6645019,1st OT,55,01:51:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, substitution out",87-85,player_event,3,111.0,substitution,111.0,2,Tulane,1.1805555555555558,3.0869061413673227,5.466396292004635,False
+6645019,1st OT,56,01:51:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 1of2   made",87-85,player_event,3,111.0,free_throw,111.0,3,Tulane,1.1805555555555558,3.0869061413673227,5.466396292004635,False
+6645019,1st OT,57,01:41:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",88-87,player_event,3,101.0,substitution,101.0,3,Tulane,1.1805555555555558,2.797999230473258,4.954790303963063,False
+6645019,1st OT,58,01:41:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, substitution in",88-87,player_event,3,101.0,substitution,101.0,3,Tulane,1.1805555555555558,2.797999230473258,4.954790303963063,False
+6645019,1st OT,59,01:41:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foul personal shooting;1freethrow;",88-87,player_event,3,101.0,foul_committed,101.0,3,Tulane,1.1805555555555558,2.797999230473258,4.954790303963063,False
+6645019,1st OT,60,01:41:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt drivinglayup pointsinthepaint;  made",88-87,player_event,3,101.0,two_point_shot,101.0,1,Tulane,1.1917808219178085,2.836860330896498,5.071373605232782,False
+6645019,1st OT,61,01:41:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",88-87,player_event,3,101.0,foul_drawn,101.0,1,Tulane,1.1917808219178085,2.836860330896498,5.071373605232782,False
+6645019,1st OT,62,01:41:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",88-87,player_event,3,101.0,substitution,101.0,1,Tulane,1.1917808219178085,2.836860330896498,5.071373605232782,False
+6645019,1st OT,63,01:41:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of1   made",88-88,player_event,3,101.0,free_throw,101.0,0,,,,,False
+6645019,1st OT,64,01:41:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution out",88-87,player_event,3,101.0,substitution,101.0,0,,,,,False
+6645019,1st OT,65,01:10:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, 2pt jumpshot   made",90-88,player_event,3,70.0,two_point_shot,70.0,2,Tulane,1.1976862878530115,1.9556083650190108,3.513307984790874,False
+6645019,1st OT,66,01:09:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",90-88,player_event,3,69.0,substitution,69.0,2,Tulane,1.1976862878530115,1.9269384264538194,3.4618015963511968,False
+6645019,1st OT,67,01:09:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, substitution out",90-88,player_event,3,69.0,substitution,69.0,2,Tulane,1.1976862878530115,1.9269384264538194,3.4618015963511968,False
+6645019,1st OT,68,01:09:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",90-88,player_event,3,69.0,substitution,69.0,2,Tulane,1.1976862878530115,1.9269384264538194,3.4618015963511968,False
+6645019,1st OT,69,01:09:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, substitution in",90-88,player_event,3,69.0,substitution,69.0,2,Tulane,1.1976862878530115,1.9269384264538194,3.4618015963511968,False
+6645019,1st OT,70,00:58:10,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt pullupjumpshot   made",90-91,player_event,3,58.1,three_point_shot,58.1,1,UT Martin,1.216627238932072,1.626839585147053,2.9688860289942847,False
+6645019,1st OT,71,00:39:10,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 2pt jumpshot pointsinthepaint;blocked;  missed",90-91,player_event,3,39.1,two_point_shot,39.1,1,UT Martin,1.200400133377793,1.1017033710398734,1.9837273103085422,False
+6645019,1st OT,72,00:39:10,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, block",90-91,player_event,3,39.1,block,39.1,1,UT Martin,1.200400133377793,1.1017033710398734,1.9837273103085422,False
+6645019,1st OT,73,00:35:40,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, rebound defensive",90-91,player_event,3,35.4,rebound,35.4,1,UT Martin,1.200400133377793,0.9960650754334607,1.7935149741049314,False
+6645019,1st OT,74,00:14:80,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, steal",90-91,player_event,3,14.8,steal,14.8,1,UT Martin,1.200400133377793,0.4132392373007596,0.7440786533591539,False
+6645019,1st OT,75,00:14:80,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, turnover lostball",90-91,player_event,3,14.8,turnover,14.8,1,UT Martin,1.200400133377793,0.4132392373007596,0.7440786533591539,False
+6645019,1st OT,76,00:06:20,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",91-91,player_event,3,6.2,substitution,6.2,1,UT Martin,1.200400133377793,0.17256106615190434,0.3107134902368402,False
+6645019,1st OT,77,00:06:20,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, freethrow 2of2 fromturnover;  made",91-91,player_event,3,6.2,free_throw,6.2,0,,,,,False
+6645019,1st OT,78,00:06:20,UT Martin,Tulane,Tulane,Team,"Team, timeout short",91-91,player_event,3,6.2,timeout,6.2,0,,,,,False
+6645019,1st OT,79,00:06:20,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",91-91,player_event,3,6.2,substitution,6.2,0,,,,,False
+6645019,1st OT,80,00:06:20,UT Martin,Tulane,UT Martin,Team,"Team, headcoachchallenge outofbounds rejected;",91-91,player_event,3,6.2,other,6.2,0,,,,,False
+6645019,1st OT,81,00:06:20,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",90-91,player_event,3,6.2,substitution,6.2,0,,,,,False
+6645019,1st OT,82,00:06:20,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",90-91,player_event,3,6.2,substitution,6.2,0,,,,,False
+6645019,1st OT,83,00:06:20,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",90-91,player_event,3,6.2,rebound,6.2,0,,,,,False
+6645019,1st OT,84,00:06:20,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, freethrow 1of2 fromturnover;  missed",90-91,player_event,3,6.2,free_throw,6.2,0,,,,,False
+6645019,1st OT,85,00:06:20,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foulon",90-91,player_event,3,6.2,foul_drawn,6.2,0,,,,,False
+6645019,1st OT,86,00:06:20,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foul personal 2freethrow;",90-91,player_event,3,6.2,foul_committed,6.2,0,,,,,False
+6645019,1st OT,87,00:00:40,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, 3pt jumpshot   missed",91-91,player_event,3,0.4,three_point_shot,0.4,0,,,,,False
+6645019,1st OT,88,00:00:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",91-91,player_event,3,0.0,rebound,0.0,0,,,,,False
+6645019,1st OT,89,00:00:00,UT Martin,Tulane,,,period end confirmed;,,game_marker,3,0.0,game_marker,0.0,0,,,,,False
+6645019,2nd OT,1,05:00:00,UT Martin,Tulane,,,jumpball startperiod,,game_marker,4,300.0,game_marker,300.0,0,,,,,False
+6645019,2nd OT,2,05:00:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution out",91-91,player_event,4,300.0,substitution,300.0,0,,,,,False
+6645019,2nd OT,3,05:00:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",91-91,player_event,4,300.0,substitution,300.0,0,,,,,False
+6645019,2nd OT,4,05:00:00,UT Martin,Tulane,,,period start,,game_marker,4,300.0,game_marker,300.0,0,,,,,False
+6645019,2nd OT,5,04:58:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, jumpball won",91-91,player_event,4,298.0,jump_ball,298.0,0,,,,,False
+6645019,2nd OT,6,04:58:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, jumpball lost",91-91,player_event,4,298.0,jump_ball,298.0,0,,,,,False
+6645019,2nd OT,7,04:44:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, steal",91-91,player_event,4,284.0,steal,284.0,0,,,,,False
+6645019,2nd OT,8,04:44:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",91-91,player_event,4,284.0,turnover,284.0,0,,,,,False
+6645019,2nd OT,9,04:40:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt layup fromturnover;pointsinthepaint;  missed",91-91,player_event,4,280.0,two_point_shot,280.0,0,,,,,False
+6645019,2nd OT,10,04:38:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensive team;",91-91,player_event,4,278.0,rebound,278.0,0,,,,,False
+6645019,2nd OT,11,04:36:00,UT Martin,Tulane,Tulane,Team,"Team, headcoachchallenge outofbounds accepted;",91-91,player_event,4,276.0,other,276.0,0,,,,,False
+6645019,2nd OT,12,04:26:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt drivinglayup 2ndchance;fromturnover;pointsinthepaint;  made",91-93,player_event,4,266.0,two_point_shot,266.0,2,UT Martin,1.182970425739357,7.484290416971468,13.28054133138259,False
+6645019,2nd OT,13,04:05:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, 2pt layup pointsinthepaint;  missed",91-93,player_event,4,245.0,two_point_shot,245.0,2,UT Martin,1.167789541225538,6.9298094373865675,12.138838475499092,False
+6645019,2nd OT,14,04:04:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foulon",91-93,player_event,4,244.0,foul_drawn,244.0,2,UT Martin,1.167789541225538,6.899020319303336,12.084905660377359,False
+6645019,2nd OT,15,04:04:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, freethrow 2of2 2ndchance;  missed",91-93,player_event,4,244.0,free_throw,244.0,2,UT Martin,1.1607142857142863,6.9410740203193,12.084905660377359,False
+6645019,2nd OT,16,04:04:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",91-93,player_event,4,244.0,rebound,244.0,2,UT Martin,1.1607142857142863,6.9410740203193,12.084905660377359,False
+6645019,2nd OT,17,04:04:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foul personal shooting;2freethrow;",91-93,player_event,4,244.0,foul_committed,244.0,2,UT Martin,1.1607142857142863,6.9410740203193,12.084905660377359,False
+6645019,2nd OT,18,04:04:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound offensive",91-93,player_event,4,244.0,rebound,244.0,2,UT Martin,1.175710594315246,6.852539912917268,12.084905660377357,False
+6645019,2nd OT,19,04:04:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, freethrow 1of2 2ndchance;  missed",91-93,player_event,4,244.0,free_throw,244.0,2,UT Martin,1.1685393258426973,6.894593613933233,12.084905660377359,False
+6645019,2nd OT,20,04:04:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution out",91-93,player_event,4,244.0,substitution,244.0,2,UT Martin,1.1685393258426973,6.894593613933233,12.084905660377359,False
+6645019,2nd OT,21,04:04:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution in",91-93,player_event,4,244.0,substitution,244.0,2,UT Martin,1.1685393258426973,6.894593613933233,12.084905660377359,False
+6645019,2nd OT,22,04:03:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",91-93,player_event,4,243.0,rebound,243.0,2,UT Martin,1.1685393258426973,6.8638465723612585,12.0310119695321,False
+6645019,2nd OT,23,03:52:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 3pt jumpshot   missed",91-93,player_event,4,232.0,three_point_shot,232.0,2,UT Martin,1.1685393258426973,6.527095375722539,11.440751445086704,False
+6645019,2nd OT,24,03:48:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",91-93,player_event,4,228.0,rebound,228.0,2,UT Martin,1.1685393258426973,6.405303030303027,11.227272727272727,False
+6645019,2nd OT,25,03:25:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, assist",94-93,player_event,4,205.0,assist,205.0,2,UT Martin,1.1685393258426973,5.711762075134165,10.011627906976743,False
+6645019,2nd OT,26,03:25:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   made",94-93,player_event,4,205.0,three_point_shot,205.0,1,Tulane,1.185090793246257,5.755769230769229,10.231663685152059,False
+6645019,2nd OT,27,03:08:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution in",94-95,player_event,4,188.0,substitution,188.0,1,Tulane,1.185090793246257,5.246550497866286,9.326458036984354,False
+6645019,2nd OT,28,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",94-95,player_event,4,188.0,foul_drawn,188.0,1,Tulane,1.185090793246257,5.246550497866286,9.326458036984354,False
+6645019,2nd OT,29,03:08:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",94-95,player_event,4,188.0,substitution,188.0,1,Tulane,1.185090793246257,5.246550497866286,9.326458036984354,False
+6645019,2nd OT,30,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt floatingjumpshot pointsinthepaint;  made",94-95,player_event,4,188.0,two_point_shot,188.0,1,UT Martin,1.1917591125198104,5.273293029871975,9.42674253200569,False
+6645019,2nd OT,31,03:08:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",94-95,player_event,4,188.0,substitution,188.0,1,UT Martin,1.1917591125198104,5.273293029871975,9.42674253200569,False
+6645019,2nd OT,32,03:08:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution in",94-95,player_event,4,188.0,substitution,188.0,1,UT Martin,1.1917591125198104,5.273293029871975,9.42674253200569,False
+6645019,2nd OT,33,03:08:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of1   made",94-96,player_event,4,188.0,free_throw,188.0,2,UT Martin,1.1917591125198104,5.273293029871975,9.42674253200569,False
+6645019,2nd OT,34,03:08:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foul personal shooting;1freethrow;",94-95,player_event,4,188.0,foul_committed,188.0,2,UT Martin,1.1917591125198104,5.273293029871975,9.42674253200569,False
+6645019,2nd OT,35,02:44:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",95-96,player_event,4,164.0,substitution,164.0,2,UT Martin,1.1917591125198104,4.5611777150916755,8.153737658674187,False
+6645019,2nd OT,36,02:44:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foul personal shooting;2freethrow;",94-96,player_event,4,164.0,foul_committed,164.0,2,UT Martin,1.1917591125198104,4.5611777150916755,8.153737658674187,False
+6645019,2nd OT,37,02:44:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foulon",94-96,player_event,4,164.0,foul_drawn,164.0,2,UT Martin,1.1917591125198104,4.5611777150916755,8.153737658674187,False
+6645019,2nd OT,38,02:44:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 2of2   made",96-96,player_event,4,164.0,free_throw,164.0,1,UT Martin,1.1972274732199124,4.588645980253876,8.240479548660083,False
+6645019,2nd OT,39,02:44:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution out",95-96,player_event,4,164.0,substitution,164.0,1,UT Martin,1.1972274732199124,4.588645980253876,8.240479548660083,False
+6645019,2nd OT,40,02:44:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 1of2   made",95-96,player_event,4,164.0,free_throw,164.0,0,,,,,False
+6645019,2nd OT,41,02:29:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, substitution out",96-97,player_event,4,149.0,substitution,149.0,0,,,,,False
+6645019,2nd OT,42,02:29:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, substitution in",96-97,player_event,4,149.0,substitution,149.0,0,,,,,False
+6645019,2nd OT,43,02:29:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foul personal 2freethrow;",96-96,player_event,4,149.0,foul_committed,149.0,0,,,,,False
+6645019,2nd OT,44,02:29:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",96-96,player_event,4,149.0,foul_drawn,149.0,0,,,,,False
+6645019,2nd OT,45,02:29:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",96-97,player_event,4,149.0,substitution,149.0,0,,,,,False
+6645019,2nd OT,46,02:29:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",96-97,player_event,4,149.0,substitution,149.0,0,,,,,False
+6645019,2nd OT,47,02:29:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2   made",96-97,player_event,4,149.0,free_throw,149.0,1,UT Martin,1.2026307547760735,4.171843212907749,7.525780427920028,False
+6645019,2nd OT,48,02:29:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2   made",96-98,player_event,4,149.0,free_throw,149.0,2,UT Martin,1.2026307547760735,4.171843212907749,7.525780427920028,False
+6645019,2nd OT,49,02:11:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot   missed",96-98,player_event,4,131.0,three_point_shot,131.0,2,UT Martin,1.187751314568513,3.690510630881838,6.5751132798884635,False
+6645019,2nd OT,50,02:08:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound offensive",96-98,player_event,4,128.0,rebound,128.0,2,UT Martin,1.2026307547760735,3.557660167130917,6.417827298050139,False
+6645019,2nd OT,51,02:04:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, steal",96-98,player_event,4,124.0,steal,124.0,2,UT Martin,1.2026307547760735,3.4416898470097337,6.208623087621697,False
+6645019,2nd OT,52,02:04:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",96-98,player_event,4,124.0,substitution,124.0,2,UT Martin,1.2026307547760735,3.4416898470097337,6.208623087621697,False
+6645019,2nd OT,53,02:04:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",96-98,player_event,4,124.0,substitution,124.0,2,UT Martin,1.2026307547760735,3.4416898470097337,6.208623087621697,False
+6645019,2nd OT,54,02:04:00,UT Martin,Tulane,Tulane,Team,"Team, jumpball heldball",96-98,player_event,4,124.0,jump_ball,124.0,2,UT Martin,1.2026307547760735,3.4416898470097337,6.208623087621697,False
+6645019,2nd OT,55,02:04:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, turnover lostball",96-98,player_event,4,124.0,turnover,124.0,2,UT Martin,1.187751314568513,3.4848052851182176,6.208623087621697,False
+6645019,2nd OT,56,01:41:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, 2pt jumpshot fromturnover;pointsinthepaint;  missed",96-98,player_event,4,101.0,two_point_shot,101.0,2,UT Martin,1.187751314568513,2.815910658847877,5.01690238013108,False
+6645019,2nd OT,57,01:38:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",96-98,player_event,4,98.0,rebound,98.0,2,UT Martin,1.187751314568513,2.7294452101998603,4.862853204686423,False
+6645019,2nd OT,58,01:32:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, 3pt jumpshot   missed",96-98,player_event,4,92.0,three_point_shot,92.0,2,UT Martin,1.1732355637030256,2.5886863823933957,4.555708390646492,False
+6645019,2nd OT,59,01:29:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, rebound offensive",96-98,player_event,4,89.0,rebound,89.0,2,UT Martin,1.187751314568513,2.4711181724493287,4.402610786671247,False
+6645019,2nd OT,60,01:29:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foul personal 2freethrow;",96-98,player_event,4,89.0,foul_committed,89.0,2,UT Martin,1.187751314568513,2.4711181724493287,4.402610786671247,False
+6645019,2nd OT,61,01:29:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, freethrow 1of2 2ndchance;  made",97-98,player_event,4,89.0,free_throw,89.0,1,UT Martin,1.1931119311193121,2.4856406733081395,4.448471315699072,False
+6645019,2nd OT,62,01:29:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foulon",96-98,player_event,4,89.0,foul_drawn,89.0,1,UT Martin,1.1931119311193121,2.4856406733081395,4.448471315699072,False
+6645019,2nd OT,63,01:28:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, freethrow 2of2 2ndchance;  missed",97-98,player_event,4,88.0,free_throw,88.0,1,UT Martin,1.186181595842251,2.4712225274725257,4.396978021978022,False
+6645019,2nd OT,64,01:27:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound offensive",97-98,player_event,4,87.0,rebound,87.0,1,UT Martin,1.2008666047663272,2.4124356333676604,4.34552008238929,False
+6645019,2nd OT,65,01:26:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, turnover lostball",97-98,player_event,4,86.0,turnover,86.0,1,UT Martin,1.186181595842251,2.413400823610156,4.294097460535347,False
+6645019,2nd OT,66,01:26:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, steal",97-98,player_event,4,86.0,steal,86.0,1,UT Martin,1.186181595842251,2.413400823610156,4.294097460535347,False
+6645019,2nd OT,67,01:03:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, 3pt jumpshot fromturnover;  missed",97-98,player_event,4,63.0,three_point_shot,63.0,1,UT Martin,1.186181595842251,1.7541113381001008,3.1210418794688457,False
+6645019,2nd OT,68,01:01:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",97-98,player_event,4,61.0,rebound,61.0,1,UT Martin,1.186181595842251,1.6972694794147656,3.01990472949983,False
+6645019,2nd OT,69,00:51:60,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, 3pt jumpshot   missed",97-98,player_event,4,51.6,three_point_shot,51.6,1,UT Martin,1.171851404409545,1.4486467236467226,2.5463980463980467,False
+6645019,2nd OT,70,00:48:40,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",97-98,player_event,4,48.4,rebound,48.4,1,UT Martin,1.171851404409545,1.3573350047431891,2.3858923973438135,False
+6645019,2nd OT,71,00:28:50,UT Martin,Tulane,,,timeout commercial,,game_marker,4,28.5,game_marker,28.5,1,UT Martin,1.171851404409545,0.7939045936395754,1.3955073195355883,False
+6645019,2nd OT,72,00:28:50,UT Martin,Tulane,Tulane,Team,"Team, timeout short",97-98,player_event,4,28.5,timeout,28.5,1,UT Martin,1.171851404409545,0.7939045936395754,1.3955073195355883,False
+6645019,2nd OT,73,00:21:50,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, 2pt layup pointsinthepaint;blocked;  missed",97-98,player_event,4,21.5,two_point_shot,21.5,1,UT Martin,1.171851404409545,0.5975029377203286,1.0502769850595939,False
+6645019,2nd OT,74,00:21:50,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, block",97-98,player_event,4,21.5,block,21.5,1,UT Martin,1.171851404409545,0.5975029377203286,1.0502769850595939,False
+6645019,2nd OT,75,00:19:80,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, block",97-98,player_event,4,19.8,block,19.8,1,UT Martin,1.171851404409545,0.5499446345882822,0.9666800885846588,False
+6645019,2nd OT,76,00:19:80,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, 2pt tipinlayup 2ndchance;pointsinthepaint;blocked;  missed",97-98,player_event,4,19.8,two_point_shot,19.8,1,UT Martin,1.171851404409545,0.5499446345882822,0.9666800885846588,False
+6645019,2nd OT,77,00:19:70,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",97-98,player_event,4,19.7,rebound,19.7,1,UT Martin,1.171851404409545,0.5471487769687611,0.9617655940677112,False
+6645019,2nd OT,78,00:18:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",97-98,player_event,4,18.0,substitution,18.0,1,UT Martin,1.171851404409545,0.4996478873239433,0.8782696177062375,False
+6645019,2nd OT,79,00:18:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution in",97-98,player_event,4,18.0,substitution,18.0,1,UT Martin,1.171851404409545,0.4996478873239433,0.8782696177062375,False
+6645019,2nd OT,80,00:18:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",97-98,player_event,4,18.0,substitution,18.0,1,UT Martin,1.171851404409545,0.4996478873239433,0.8782696177062375,False
+6645019,2nd OT,81,00:18:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution out",97-98,player_event,4,18.0,substitution,18.0,1,UT Martin,1.171851404409545,0.4996478873239433,0.8782696177062375,False
+6645019,2nd OT,82,00:18:00,UT Martin,Tulane,Tulane,Team,"Team, turnover shotclock team;",97-98,player_event,4,18.0,turnover,18.0,1,UT Martin,1.171851404409545,0.4996478873239433,0.8782696177062375,False
+6645019,2nd OT,83,00:17:10,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, rebound offensive",97-98,player_event,4,17.1,rebound,17.1,1,UT Martin,1.171851404409545,0.4745222769787787,0.8341043950517952,False
+6645019,2nd OT,84,00:05:90,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",97-98,player_event,4,5.9,rebound,5.9,1,UT Martin,1.171851404409545,0.16311161951838604,0.28671387061220405,False
+6645019,2nd OT,85,00:05:90,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 2of2 fromturnover;  made",98-98,player_event,4,5.9,free_throw,5.9,0,,,,,False
+6645019,2nd OT,86,00:05:90,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foul personal shooting;2freethrow;",97-98,player_event,4,5.9,foul_committed,5.9,0,,,,,False
+6645019,2nd OT,87,00:05:90,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",97-98,player_event,4,5.9,foul_drawn,5.9,0,,,,,False
+6645019,2nd OT,88,00:05:90,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, freethrow 1of2 fromturnover;  missed",97-98,player_event,4,5.9,free_throw,5.9,0,,,,,False
+6645019,2nd OT,89,00:05:90,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution out",97-98,player_event,4,5.9,substitution,5.9,0,,,,,False
+6645019,2nd OT,90,00:05:90,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution in",97-98,player_event,4,5.9,substitution,5.9,0,,,,,False
+6645019,2nd OT,91,00:00:70,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foul personal shooting;2freethrow;",98-98,player_event,4,0.7,foul_committed,0.7,0,,,,,False
+6645019,2nd OT,92,00:00:70,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",98-98,player_event,4,0.7,foul_drawn,0.7,0,,,,,False
+6645019,2nd OT,93,00:00:70,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, substitution out",98-100,player_event,4,0.7,substitution,0.7,0,,,,,False
+6645019,2nd OT,94,00:00:70,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, substitution in",98-100,player_event,4,0.7,substitution,0.7,0,,,,,False
+6645019,2nd OT,95,00:00:70,UT Martin,Tulane,Tulane,Dame Salane,"Dame Salane, substitution in",98-100,player_event,4,0.7,substitution,0.7,0,,,,,False
+6645019,2nd OT,96,00:00:70,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, substitution out",98-100,player_event,4,0.7,substitution,0.7,0,,,,,False
+6645019,2nd OT,97,00:00:70,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 1of2 fastbreak;  made",98-99,player_event,4,0.7,free_throw,0.7,1,UT Martin,1.170498656315319,0.01954039275831025,0.03430800520121361,False
+6645019,2nd OT,98,00:00:70,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, freethrow 2of2 fastbreak;  made",98-100,player_event,4,0.7,free_throw,0.7,2,UT Martin,1.170498656315319,0.01954039275831025,0.03430800520121361,False
+6645019,2nd OT,99,00:00:70,UT Martin,Tulane,UT Martin,Team,"Team, timeout short",98-100,player_event,4,0.7,timeout,0.7,2,UT Martin,1.170498656315319,0.01954039275831025,0.03430800520121361,False
+6645019,2nd OT,100,00:00:20,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, turnover badpass",98-100,player_event,4,0.2,turnover,0.2,2,UT Martin,1.1566833874299214,0.005648709913994261,0.009800653376891793,False
+6645019,2nd OT,101,00:00:20,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, steal",98-100,player_event,4,0.2,steal,0.2,2,UT Martin,1.1566833874299214,0.005648709913994261,0.009800653376891793,False
+6645019,2nd OT,102,00:00:00,UT Martin,Tulane,,,game end confirmed;,,game_marker,4,0.0,game_marker,0.0,2,UT Martin,1.1566833874299214,0.0,0.0,False
+6645019,2nd OT,103,00:00:00,UT Martin,Tulane,,,period end confirmed;,,game_marker,4,0.0,game_marker,0.0,2,UT Martin,1.1566833874299214,0.0,0.0,False

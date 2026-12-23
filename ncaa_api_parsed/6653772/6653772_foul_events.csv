@@ -1,0 +1,55 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653772,1st Half,83,12:26,Texas Lutheran,SFA,SFA,Marcus Scurry,"Marcus Scurry, foul shooting",9-16,player_event,100,Marcus Scurry shooting foul (Aaron Garcia draws the foul),1,746.0,foul_committed,shooting
+6653772,1st Half,84,12:26,Texas Lutheran,SFA,Texas Lutheran,Aaron Garcia,"Aaron Garcia, foulon",9-16,player_event,100,Marcus Scurry shooting foul (Aaron Garcia draws the foul),1,746.0,foul_drawn,
+6653772,1st Half,91,12:15,Texas Lutheran,SFA,Texas Lutheran,Colin Schulze,"Colin Schulze, foul shooting",10-16,player_event,107,Colin Schulze shooting foul (Marcus Scurry draws the foul),1,735.0,foul_committed,shooting
+6653772,1st Half,92,12:15,Texas Lutheran,SFA,SFA,Marcus Scurry,"Marcus Scurry, foulon",10-16,player_event,107,Colin Schulze shooting foul (Marcus Scurry draws the foul),1,735.0,foul_drawn,
+6653772,1st Half,95,12:07,Texas Lutheran,SFA,SFA,Marcus Scurry,"Marcus Scurry, foul personal",10-17,player_event,110,Marcus Scurry personal foul (Kris Jones draws the foul),1,727.0,foul_committed,personal
+6653772,1st Half,96,12:07,Texas Lutheran,SFA,Texas Lutheran,Kris Jones,"Kris Jones, foulon",10-17,player_event,110,Marcus Scurry personal foul (Kris Jones draws the foul),1,727.0,foul_drawn,
+6653772,1st Half,121,10:23,Texas Lutheran,SFA,SFA,Erik Makke,"Erik Makke, foul shooting",13-17,player_event,136,Erik Makke shooting foul (Kolin Polk draws the foul),1,623.0,foul_committed,shooting
+6653772,1st Half,122,10:23,Texas Lutheran,SFA,Texas Lutheran,Kolin Polk,"Kolin Polk, foulon",13-17,player_event,136,Erik Makke shooting foul (Kolin Polk draws the foul),1,623.0,foul_drawn,
+6653772,1st Half,157,08:30,Texas Lutheran,SFA,Texas Lutheran,Julian Garcia,"Julian Garcia, foul personal",14-23,player_event,174,Julian Garcia personal foul (MJ Russell draws the foul),1,510.0,foul_committed,personal
+6653772,1st Half,158,08:30,Texas Lutheran,SFA,SFA,MJ Russell,"MJ Russell, foulon",14-23,player_event,174,Julian Garcia personal foul (MJ Russell draws the foul),1,510.0,foul_drawn,
+6653772,1st Half,163,08:14,Texas Lutheran,SFA,Texas Lutheran,Julian Garcia,"Julian Garcia, foul personal",14-23,player_event,180,Julian Garcia personal foul (Kobi Pearson draws the foul),1,494.0,foul_committed,personal
+6653772,1st Half,164,08:14,Texas Lutheran,SFA,SFA,Kobi Pearson,"Kobi Pearson, foulon",14-23,player_event,180,Julian Garcia personal foul (Kobi Pearson draws the foul),1,494.0,foul_drawn,
+6653772,1st Half,195,06:15,Texas Lutheran,SFA,SFA,Gediminas Alisas,"Gediminas Alisas, foul personal",14-30,player_event,213,Gediminas Alisas personal foul (Teddy Tapken draws the foul),1,375.0,foul_committed,personal
+6653772,1st Half,196,06:15,Texas Lutheran,SFA,Texas Lutheran,Teddy Tapken,"Teddy Tapken, foulon",14-30,player_event,213,Gediminas Alisas personal foul (Teddy Tapken draws the foul),1,375.0,foul_drawn,
+6653772,1st Half,202,05:14,Texas Lutheran,SFA,SFA,Kobi Pearson,"Kobi Pearson, foul personal",14-32,player_event,220,Kobi Pearson personal foul (Carter Lewis draws the foul),1,314.0,foul_committed,personal
+6653772,1st Half,203,05:14,Texas Lutheran,SFA,Texas Lutheran,Carter Lewis,"Carter Lewis, foulon",14-32,player_event,220,Kobi Pearson personal foul (Carter Lewis draws the foul),1,314.0,foul_drawn,
+6653772,1st Half,237,02:57,Texas Lutheran,SFA,SFA,Ashton Simmons,"Ashton Simmons, foul personal",17-39,player_event,255,Ashton Simmons personal foul (Kolin Polk draws the foul),1,177.0,foul_committed,personal
+6653772,1st Half,238,02:57,Texas Lutheran,SFA,Texas Lutheran,Kolin Polk,"Kolin Polk, foulon",17-39,player_event,255,Ashton Simmons personal foul (Kolin Polk draws the foul),1,177.0,foul_drawn,
+6653772,1st Half,250,02:10,Texas Lutheran,SFA,Texas Lutheran,Darius Hedspeth,"Darius Hedspeth, foul personal",17-39,player_event,270,Darius Hedspeth personal foul (Ashton Simmons draws the foul),1,130.0,foul_committed,personal
+6653772,1st Half,251,02:10,Texas Lutheran,SFA,SFA,Ashton Simmons,"Ashton Simmons, foulon",17-39,player_event,270,Darius Hedspeth personal foul (Ashton Simmons draws the foul),1,130.0,foul_drawn,
+6653772,1st Half,270,00:17,Texas Lutheran,SFA,Texas Lutheran,Brady Sansano,"Brady Sansano, foul personal",17-46,player_event,291,Brady Sansano personal foul (Courterius Scott draws the foul),1,17.0,foul_committed,personal
+6653772,1st Half,271,00:17,Texas Lutheran,SFA,SFA,Courterius Scott,"Courterius Scott, foulon",17-46,player_event,291,Brady Sansano personal foul (Courterius Scott draws the foul),1,17.0,foul_drawn,
+6653772,2nd Half,21,19:28,Texas Lutheran,SFA,Texas Lutheran,Chris Jarrett,"Chris Jarrett, foul shooting",17-46,player_event,24,Chris Jarrett shooting foul (Edwin Daniel draws the foul),2,1168.0,foul_committed,shooting
+6653772,2nd Half,22,19:28,Texas Lutheran,SFA,SFA,Edwin Daniel,"Edwin Daniel, foulon",17-46,player_event,24,Chris Jarrett shooting foul (Edwin Daniel draws the foul),2,1168.0,foul_drawn,
+6653772,2nd Half,50,15:45,Texas Lutheran,SFA,Texas Lutheran,Alex Jaurrieta,"Alex Jaurrieta, foul shooting",19-54,player_event,55,Alex Jaurrieta shooting foul (Erik Makke draws the foul),2,945.0,foul_committed,shooting
+6653772,2nd Half,51,15:45,Texas Lutheran,SFA,SFA,Erik Makke,"Erik Makke, foulon",19-54,player_event,55,Alex Jaurrieta shooting foul (Erik Makke draws the foul),2,945.0,foul_drawn,
+6653772,2nd Half,70,14:55,Texas Lutheran,SFA,Texas Lutheran,Carter Lewis,"Carter Lewis, foul shooting",19-58,player_event,75,Carter Lewis shooting foul (Kobi Pearson draws the foul),2,895.0,foul_committed,shooting
+6653772,2nd Half,71,14:55,Texas Lutheran,SFA,SFA,Kobi Pearson,"Kobi Pearson, foulon",19-58,player_event,75,Carter Lewis shooting foul (Kobi Pearson draws the foul),2,895.0,foul_drawn,
+6653772,2nd Half,107,11:55,Texas Lutheran,SFA,SFA,Ashton Simmons,"Ashton Simmons, foul personal",21-68,player_event,116,Ashton Simmons personal foul (Tate Tapken draws the foul),2,715.0,foul_committed,personal
+6653772,2nd Half,108,11:55,Texas Lutheran,SFA,Texas Lutheran,Tate Tapken,"Tate Tapken, foulon",21-68,player_event,116,Ashton Simmons personal foul (Tate Tapken draws the foul),2,715.0,foul_drawn,
+6653772,2nd Half,110,11:44,Texas Lutheran,SFA,SFA,Gediminas Alisas,"Gediminas Alisas, foul personal",21-68,player_event,118,Gediminas Alisas personal foul (Colin Schulze draws the foul),2,704.0,foul_committed,personal
+6653772,2nd Half,111,11:44,Texas Lutheran,SFA,Texas Lutheran,Colin Schulze,"Colin Schulze, foulon",21-68,player_event,118,Gediminas Alisas personal foul (Colin Schulze draws the foul),2,704.0,foul_drawn,
+6653772,2nd Half,116,10:57,Texas Lutheran,SFA,SFA,Kobi Pearson,"Kobi Pearson, foul shooting",21-68,player_event,125,Kobi Pearson shooting foul (Micah Kidney draws the foul),2,657.0,foul_committed,shooting
+6653772,2nd Half,117,10:57,Texas Lutheran,SFA,Texas Lutheran,Micah Kidney,"Micah Kidney, foulon",21-68,player_event,125,Kobi Pearson shooting foul (Micah Kidney draws the foul),2,657.0,foul_drawn,
+6653772,2nd Half,128,10:42,Texas Lutheran,SFA,SFA,Kobi Pearson,"Kobi Pearson, foul personal",23-68,player_event,137,Kobi Pearson personal foul (Micah Kidney draws the foul),2,642.0,foul_committed,personal
+6653772,2nd Half,129,10:42,Texas Lutheran,SFA,Texas Lutheran,Micah Kidney,"Micah Kidney, foulon",23-68,player_event,137,Kobi Pearson personal foul (Micah Kidney draws the foul),2,642.0,foul_drawn,
+6653772,2nd Half,136,09:55,Texas Lutheran,SFA,Texas Lutheran,Colin Schulze,"Colin Schulze, foul shooting",23-68,player_event,146,Colin Schulze shooting foul (Gediminas Alisas draws the foul),2,595.0,foul_committed,shooting
+6653772,2nd Half,137,09:55,Texas Lutheran,SFA,SFA,Gediminas Alisas,"Gediminas Alisas, foulon",23-68,player_event,146,Colin Schulze shooting foul (Gediminas Alisas draws the foul),2,595.0,foul_drawn,
+6653772,2nd Half,150,08:29,Texas Lutheran,SFA,Texas Lutheran,Colin Schulze,"Colin Schulze, foul shooting",23-71,player_event,161,Colin Schulze shooting foul (MJ Russell draws the foul),2,509.0,foul_committed,shooting
+6653772,2nd Half,151,08:29,Texas Lutheran,SFA,SFA,MJ Russell,"MJ Russell, foulon",23-71,player_event,161,Colin Schulze shooting foul (MJ Russell draws the foul),2,509.0,foul_drawn,
+6653772,2nd Half,172,07:36,Texas Lutheran,SFA,SFA,Christian Green,"Christian Green, foul shooting",23-71,player_event,186,Christian Green shooting foul (Micah Kidney draws the foul),2,456.0,foul_committed,shooting
+6653772,2nd Half,173,07:36,Texas Lutheran,SFA,Texas Lutheran,Micah Kidney,"Micah Kidney, foulon",23-71,player_event,186,Christian Green shooting foul (Micah Kidney draws the foul),2,456.0,foul_drawn,
+6653772,2nd Half,179,07:15,Texas Lutheran,SFA,Texas Lutheran,Kris Jones,"Kris Jones, foul shooting",25-71,player_event,192,Kris Jones shooting foul (MJ Russell draws the foul),2,435.0,foul_committed,shooting
+6653772,2nd Half,180,07:15,Texas Lutheran,SFA,SFA,MJ Russell,"MJ Russell, foulon",25-71,player_event,192,Kris Jones shooting foul (MJ Russell draws the foul),2,435.0,foul_drawn,
+6653772,2nd Half,201,05:13,Texas Lutheran,SFA,SFA,Amari Reed,"Amari Reed, foul personal",27-76,player_event,215,Amari Reed personal foul (Kevin Juarez draws the foul),2,313.0,foul_committed,personal
+6653772,2nd Half,202,05:13,Texas Lutheran,SFA,Texas Lutheran,Kevin Juarez,"Kevin Juarez, foulon",27-76,player_event,215,Amari Reed personal foul (Kevin Juarez draws the foul),2,313.0,foul_drawn,
+6653772,2nd Half,212,04:32,Texas Lutheran,SFA,SFA,Easton Hupp,"Easton Hupp, foul personal",29-78,player_event,225,Easton Hupp personal foul (Julian Garcia draws the foul),2,272.0,foul_committed,personal
+6653772,2nd Half,213,04:32,Texas Lutheran,SFA,Texas Lutheran,Julian Garcia,"Julian Garcia, foulon",29-78,player_event,225,Easton Hupp personal foul (Julian Garcia draws the foul),2,272.0,foul_drawn,
+6653772,2nd Half,218,04:23,Texas Lutheran,SFA,Texas Lutheran,Kevin Juarez,"Kevin Juarez, foul shooting",29-78,player_event,230,Kevin Juarez shooting foul (Amari Reed draws the foul),2,263.0,foul_committed,shooting
+6653772,2nd Half,219,04:23,Texas Lutheran,SFA,SFA,Amari Reed,"Amari Reed, foulon",29-78,player_event,230,Kevin Juarez shooting foul (Amari Reed draws the foul),2,263.0,foul_drawn,
+6653772,2nd Half,232,03:09,Texas Lutheran,SFA,Texas Lutheran,Darius Hedspeth,"Darius Hedspeth, foul shooting",29-83,player_event,246,Darius Hedspeth shooting foul (Kensington Candler draws the foul),2,189.0,foul_committed,shooting
+6653772,2nd Half,233,03:09,Texas Lutheran,SFA,SFA,Kensington Candler,"Kensington Candler, foulon",29-83,player_event,246,Darius Hedspeth shooting foul (Kensington Candler draws the foul),2,189.0,foul_drawn,
+6653772,2nd Half,263,00:21,Texas Lutheran,SFA,Texas Lutheran,Tommy Adams,"Tommy Adams, foul shooting",32-87,player_event,284,Tommy Adams shooting foul (Amari Reed draws the foul),2,21.0,foul_committed,shooting
+6653772,2nd Half,264,00:21,Texas Lutheran,SFA,SFA,Amari Reed,"Amari Reed, foulon",32-87,player_event,284,Tommy Adams shooting foul (Amari Reed draws the foul),2,21.0,foul_drawn,

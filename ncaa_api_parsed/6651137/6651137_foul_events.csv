@@ -1,0 +1,73 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651137,1st Half,40,15:33,VMI,SMU,SMU,Jakub Szumert,"Jakub Szumert, foul shooting",4-13,player_event,45,Jakub Szumert shooting foul (Rickey Bradley draws the foul),1,933.0,foul_committed,shooting
+6651137,1st Half,41,15:33,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, foulon",4-13,player_event,45,Jakub Szumert shooting foul (Rickey Bradley draws the foul),1,933.0,foul_drawn,
+6651137,1st Half,57,14:59,VMI,SMU,SMU,David Terrell Jr.,"David Terrell Jr., foul personal",5-13,player_event,62,David Terrell Jr. personal foul (Trap Johnson draws the foul),1,899.0,foul_committed,personal
+6651137,1st Half,58,14:59,VMI,SMU,VMI,Trap Johnson,"Trap Johnson, foulon",5-13,player_event,62,David Terrell Jr. personal foul (Trap Johnson draws the foul),1,899.0,foul_drawn,
+6651137,1st Half,59,14:54,VMI,SMU,SMU,David Terrell Jr.,"David Terrell Jr., foul shooting",5-13,player_event,63,David Terrell Jr. shooting foul (Rickey Bradley draws the foul),1,894.0,foul_committed,shooting
+6651137,1st Half,60,14:54,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, foulon",5-13,player_event,63,David Terrell Jr. shooting foul (Rickey Bradley draws the foul),1,894.0,foul_drawn,
+6651137,1st Half,68,13:47,VMI,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foul shooting",7-18,player_event,71,Rowan Brumbaugh shooting foul (TJ Johnson draws the foul),1,827.0,foul_committed,shooting
+6651137,1st Half,69,13:47,VMI,SMU,VMI,TJ Johnson,"TJ Johnson, foulon",7-18,player_event,71,Rowan Brumbaugh shooting foul (TJ Johnson draws the foul),1,827.0,foul_drawn,
+6651137,1st Half,112,10:27,VMI,SMU,SMU,Jakub Szumert,"Jakub Szumert, foul shooting",13-23,player_event,119,Jakub Szumert shooting foul (Trap Johnson draws the foul),1,627.0,foul_committed,shooting
+6651137,1st Half,113,10:27,VMI,SMU,VMI,Trap Johnson,"Trap Johnson, foulon",13-23,player_event,119,Jakub Szumert shooting foul (Trap Johnson draws the foul),1,627.0,foul_drawn,
+6651137,1st Half,147,08:13,VMI,SMU,SMU,Nic Codie,"Nic Codie, foul personal",17-23,player_event,159,Nic Codie personal foul (Paulius Narvilas draws the foul),1,493.0,foul_committed,personal
+6651137,1st Half,148,08:13,VMI,SMU,VMI,Paulius Narvilas,"Paulius Narvilas, foulon",17-23,player_event,159,Nic Codie personal foul (Paulius Narvilas draws the foul),1,493.0,foul_drawn,
+6651137,1st Half,153,08:00,VMI,SMU,VMI,Rokas Zilys,"Rokas Zilys, foul personal",19-23,player_event,164,Rokas Zilys personal foul (Oziyah Sellers draws the foul),1,480.0,foul_committed,personal
+6651137,1st Half,154,08:00,VMI,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",19-23,player_event,164,Rokas Zilys personal foul (Oziyah Sellers draws the foul),1,480.0,foul_drawn,
+6651137,1st Half,168,07:09,VMI,SMU,VMI,Rokas Zilys,"Rokas Zilys, foul personal",19-26,player_event,180,Rokas Zilys personal foul (Oziyah Sellers draws the foul),1,429.0,foul_committed,personal
+6651137,1st Half,169,07:09,VMI,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",19-26,player_event,180,Rokas Zilys personal foul (Oziyah Sellers draws the foul),1,429.0,foul_drawn,
+6651137,1st Half,180,05:44,VMI,SMU,VMI,Joao Panzo,"Joao Panzo, foul shooting",19-32,player_event,193,Joao Panzo shooting foul (Johan Munch draws the foul),1,344.0,foul_committed,shooting
+6651137,1st Half,181,05:44,VMI,SMU,SMU,Johan Munch,"Johan Munch, foulon",19-32,player_event,193,Joao Panzo shooting foul (Johan Munch draws the foul),1,344.0,foul_drawn,
+6651137,1st Half,188,05:26,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, foul personal",19-32,player_event,201,Rickey Bradley personal foul (David Terrell Jr. draws the foul),1,326.0,foul_committed,personal
+6651137,1st Half,189,05:26,VMI,SMU,SMU,David Terrell Jr.,"David Terrell Jr., foulon",19-32,player_event,201,Rickey Bradley personal foul (David Terrell Jr. draws the foul),1,326.0,foul_drawn,
+6651137,1st Half,192,05:23,VMI,SMU,VMI,TJ Johnson,"TJ Johnson, foul shooting",19-32,player_event,205,TJ Johnson shooting foul (David Terrell Jr. draws the foul),1,323.0,foul_committed,shooting
+6651137,1st Half,193,05:23,VMI,SMU,SMU,David Terrell Jr.,"David Terrell Jr., foulon",19-32,player_event,205,TJ Johnson shooting foul (David Terrell Jr. draws the foul),1,323.0,foul_drawn,
+6651137,1st Half,231,02:59,VMI,SMU,SMU,Gehrig Normand,"Gehrig Normand, foul shooting",21-36,player_event,248,Gehrig Normand shooting foul (TJ Johnson draws the foul),1,179.0,foul_committed,shooting
+6651137,1st Half,232,02:59,VMI,SMU,VMI,TJ Johnson,"TJ Johnson, foulon",21-36,player_event,248,Gehrig Normand shooting foul (TJ Johnson draws the foul),1,179.0,foul_drawn,
+6651137,1st Half,237,02:51,VMI,SMU,VMI,Alexander Daushvili,"Alexander Daushvili, foul shooting",22-38,player_event,253,Alexander Daushvili shooting foul (Jaden Toombs draws the foul),1,171.0,foul_committed,shooting
+6651137,1st Half,238,02:51,VMI,SMU,SMU,Jaden Toombs,"Jaden Toombs, foulon",22-38,player_event,253,Alexander Daushvili shooting foul (Jaden Toombs draws the foul),1,171.0,foul_drawn,
+6651137,1st Half,243,02:11,VMI,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., foul personal",25-41,player_event,258,Jermaine O'Neal Jr. personal foul (TJ Johnson draws the foul),1,131.0,foul_committed,personal
+6651137,1st Half,244,02:11,VMI,SMU,VMI,TJ Johnson,"TJ Johnson, foulon",25-41,player_event,258,Jermaine O'Neal Jr. personal foul (TJ Johnson draws the foul),1,131.0,foul_drawn,
+6651137,1st Half,249,01:47,VMI,SMU,SMU,Gehrig Normand,"Gehrig Normand, foul shooting",27-41,player_event,264,Gehrig Normand shooting foul (Rickey Bradley draws the foul),1,107.0,foul_committed,shooting
+6651137,1st Half,250,01:47,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, foulon",27-41,player_event,264,Gehrig Normand shooting foul (Rickey Bradley draws the foul),1,107.0,foul_drawn,
+6651137,2nd Half,15,18:56,VMI,SMU,SMU,Jaden Toombs,"Jaden Toombs, foul shooting",28-49,player_event,17,Jaden Toombs shooting foul (AJ Clark draws the foul),2,1136.0,foul_committed,shooting
+6651137,2nd Half,16,18:56,VMI,SMU,VMI,AJ Clark,"AJ Clark, foulon",28-49,player_event,17,Jaden Toombs shooting foul (AJ Clark draws the foul),2,1136.0,foul_drawn,
+6651137,2nd Half,21,18:17,VMI,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., foul shooting",29-51,player_event,22,Jermaine O'Neal Jr. shooting foul (TJ Johnson draws the foul),2,1097.0,foul_committed,shooting
+6651137,2nd Half,22,18:17,VMI,SMU,VMI,TJ Johnson,"TJ Johnson, foulon",29-51,player_event,22,Jermaine O'Neal Jr. shooting foul (TJ Johnson draws the foul),2,1097.0,foul_drawn,
+6651137,2nd Half,29,17:43,VMI,SMU,VMI,AJ Clark,"AJ Clark, foul personal",32-51,player_event,31,AJ Clark personal foul (Oziyah Sellers draws the foul),2,1063.0,foul_committed,personal
+6651137,2nd Half,30,17:43,VMI,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",32-51,player_event,31,AJ Clark personal foul (Oziyah Sellers draws the foul),2,1063.0,foul_drawn,
+6651137,2nd Half,35,17:18,VMI,SMU,SMU,Jaden Toombs,"Jaden Toombs, foul personal",32-51,player_event,37,Jaden Toombs personal foul (Rickey Bradley draws the foul),2,1038.0,foul_committed,personal
+6651137,2nd Half,36,17:18,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, foulon",32-51,player_event,37,Jaden Toombs personal foul (Rickey Bradley draws the foul),2,1038.0,foul_drawn,
+6651137,2nd Half,37,17:14,VMI,SMU,SMU,Billy White III,"Billy White III, foul personal",32-51,player_event,38,Billy White III personal foul (TJ Johnson draws the foul),2,1034.0,foul_committed,personal
+6651137,2nd Half,38,17:14,VMI,SMU,VMI,TJ Johnson,"TJ Johnson, foulon",32-51,player_event,38,Billy White III personal foul (TJ Johnson draws the foul),2,1034.0,foul_drawn,
+6651137,2nd Half,39,17:03,VMI,SMU,SMU,Jakub Szumert,"Jakub Szumert, foul shooting",32-51,player_event,39,Jakub Szumert shooting foul (AJ Clark draws the foul),2,1023.0,foul_committed,shooting
+6651137,2nd Half,40,17:03,VMI,SMU,VMI,AJ Clark,"AJ Clark, foulon",32-51,player_event,39,Jakub Szumert shooting foul (AJ Clark draws the foul),2,1023.0,foul_drawn,
+6651137,2nd Half,43,16:54,VMI,SMU,VMI,Alexander Daushvili,"Alexander Daushvili, foul shooting",34-51,player_event,43,Alexander Daushvili shooting foul (Jakub Szumert draws the foul),2,1014.0,foul_committed,shooting
+6651137,2nd Half,44,16:54,VMI,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",34-51,player_event,43,Alexander Daushvili shooting foul (Jakub Szumert draws the foul),2,1014.0,foul_drawn,
+6651137,2nd Half,54,16:24,VMI,SMU,VMI,Trap Johnson,"Trap Johnson, foul shooting",34-57,player_event,53,Trap Johnson shooting foul (Rowan Brumbaugh draws the foul),2,984.0,foul_committed,shooting
+6651137,2nd Half,55,16:24,VMI,SMU,SMU,Rowan Brumbaugh,"Rowan Brumbaugh, foulon",34-57,player_event,53,Trap Johnson shooting foul (Rowan Brumbaugh draws the foul),2,984.0,foul_drawn,
+6651137,2nd Half,67,15:24,VMI,SMU,SMU,Jakub Szumert,"Jakub Szumert, foul shooting",36-58,player_event,66,Jakub Szumert shooting foul (Alexander Daushvili draws the foul),2,924.0,foul_committed,shooting
+6651137,2nd Half,68,15:24,VMI,SMU,VMI,Alexander Daushvili,"Alexander Daushvili, foulon",36-58,player_event,66,Jakub Szumert shooting foul (Alexander Daushvili draws the foul),2,924.0,foul_drawn,
+6651137,2nd Half,83,14:29,VMI,SMU,VMI,Trap Johnson,"Trap Johnson, foul shooting",38-60,player_event,82,Trap Johnson shooting foul (Oziyah Sellers draws the foul),2,869.0,foul_committed,shooting
+6651137,2nd Half,84,14:29,VMI,SMU,SMU,Oziyah Sellers,"Oziyah Sellers, foulon",38-60,player_event,82,Trap Johnson shooting foul (Oziyah Sellers draws the foul),2,869.0,foul_drawn,
+6651137,2nd Half,101,12:20,VMI,SMU,VMI,Joao Panzo,"Joao Panzo, foul personal",42-64,player_event,102,Joao Panzo personal foul (David Terrell Jr. draws the foul),2,740.0,foul_committed,personal
+6651137,2nd Half,102,12:20,VMI,SMU,SMU,David Terrell Jr.,"David Terrell Jr., foulon",42-64,player_event,102,Joao Panzo personal foul (David Terrell Jr. draws the foul),2,740.0,foul_drawn,
+6651137,2nd Half,132,11:04,VMI,SMU,SMU,Jermaine O'Neal Jr.,"Jermaine O'Neal Jr., foul shooting",44-64,player_event,135,Jermaine O'Neal Jr. shooting foul (Rickey Bradley draws the foul),2,664.0,foul_committed,shooting
+6651137,2nd Half,133,11:04,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, foulon",44-64,player_event,135,Jermaine O'Neal Jr. shooting foul (Rickey Bradley draws the foul),2,664.0,foul_drawn,
+6651137,2nd Half,155,09:36,VMI,SMU,VMI,Rickey Bradley,"Rickey Bradley, foul personal",49-66,player_event,160,Rickey Bradley personal foul (Cameron Lomax draws the foul),2,576.0,foul_committed,personal
+6651137,2nd Half,156,09:36,VMI,SMU,SMU,Cameron Lomax,"Cameron Lomax, foulon",49-66,player_event,160,Rickey Bradley personal foul (Cameron Lomax draws the foul),2,576.0,foul_drawn,
+6651137,2nd Half,163,08:29,VMI,SMU,VMI,Cal Liston,"Cal Liston, foul personal",53-71,player_event,168,Cal Liston personal foul (Jakub Szumert draws the foul),2,509.0,foul_committed,personal
+6651137,2nd Half,164,08:29,VMI,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",53-71,player_event,168,Cal Liston personal foul (Jakub Szumert draws the foul),2,509.0,foul_drawn,
+6651137,2nd Half,195,06:48,VMI,SMU,VMI,Trap Johnson,"Trap Johnson, foul shooting",53-75,player_event,201,Trap Johnson shooting foul (Cameron Lomax draws the foul),2,408.0,foul_committed,shooting
+6651137,2nd Half,196,06:48,VMI,SMU,SMU,Cameron Lomax,"Cameron Lomax, foulon",53-75,player_event,201,Trap Johnson shooting foul (Cameron Lomax draws the foul),2,408.0,foul_drawn,
+6651137,2nd Half,200,06:32,VMI,SMU,SMU,Jacob Patrick,"Jacob Patrick, foul shooting",53-77,player_event,205,Jacob Patrick shooting foul (Rokas Zilys draws the foul),2,392.0,foul_committed,shooting
+6651137,2nd Half,201,06:32,VMI,SMU,VMI,Rokas Zilys,"Rokas Zilys, foulon",53-77,player_event,205,Jacob Patrick shooting foul (Rokas Zilys draws the foul),2,392.0,foul_drawn,
+6651137,2nd Half,225,04:08,VMI,SMU,VMI,Zion Vaamonde,"Zion Vaamonde, foul personal",58-83,player_event,233,Zion Vaamonde personal foul (Jakub Szumert draws the foul),2,248.0,foul_committed,personal
+6651137,2nd Half,226,04:08,VMI,SMU,SMU,Jakub Szumert,"Jakub Szumert, foulon",58-83,player_event,233,Zion Vaamonde personal foul (Jakub Szumert draws the foul),2,248.0,foul_drawn,
+6651137,2nd Half,260,02:40,VMI,SMU,SMU,Nigel Walls,"Nigel Walls, foul shooting",62-87,player_event,270,Nigel Walls shooting foul (Zion Vaamonde draws the foul),2,160.0,foul_committed,shooting
+6651137,2nd Half,261,02:40,VMI,SMU,VMI,Zion Vaamonde,"Zion Vaamonde, foulon",62-87,player_event,270,Nigel Walls shooting foul (Zion Vaamonde draws the foul),2,160.0,foul_drawn,
+6651137,2nd Half,267,01:16,VMI,SMU,SMU,Gehrig Normand,"Gehrig Normand, foul shooting",65-93,player_event,276,Gehrig Normand shooting foul (Rokas Zilys draws the foul),2,76.0,foul_committed,shooting
+6651137,2nd Half,268,01:16,VMI,SMU,VMI,Rokas Zilys,"Rokas Zilys, foulon",65-93,player_event,276,Gehrig Normand shooting foul (Rokas Zilys draws the foul),2,76.0,foul_drawn,
+6651137,2nd Half,271,01:03,VMI,SMU,VMI,Zion Vaamonde,"Zion Vaamonde, foul shooting",67-93,player_event,279,Zion Vaamonde shooting foul (Niccolo Kalischer-Stork draws the foul),2,63.0,foul_committed,shooting
+6651137,2nd Half,272,01:03,VMI,SMU,SMU,Niccolo Kalischer-Stork,"Niccolo Kalischer-Stork, foulon",67-93,player_event,279,Zion Vaamonde shooting foul (Niccolo Kalischer-Stork draws the foul),2,63.0,foul_drawn,
+6651137,2nd Half,286,00:01,VMI,SMU,VMI,Cal Liston,"Cal Liston, foul personal",70-93,player_event,295,Cal Liston personal foul (Niccolo Kalischer-Stork draws the foul),2,1.0,foul_committed,personal
+6651137,2nd Half,287,00:01,VMI,SMU,SMU,Niccolo Kalischer-Stork,"Niccolo Kalischer-Stork, foulon",70-93,player_event,295,Cal Liston personal foul (Niccolo Kalischer-Stork draws the foul),2,1.0,foul_drawn,

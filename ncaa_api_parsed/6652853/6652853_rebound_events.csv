@@ -1,0 +1,63 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652853,1st Half,6,19:12,UIW,Oklahoma St.,Oklahoma St.,Anthony Felesi,"Anthony Felesi, rebound defensive",0-3,player_event,7,Anthony Felesi defensive rebound,1,1152.0,rebound,defensive,player,False
+6652853,1st Half,14,18:38,UIW,Oklahoma St.,UIW,Team,"Team, rebound defensive",0-5,player_event,16,Team defensive rebound,1,1118.0,rebound,defensive,team,False
+6652853,1st Half,17,17:49,UIW,Oklahoma St.,UIW,Godswill Erheriene,"Godswill Erheriene, rebound defensive",0-5,player_event,20,Godswill Erheriene defensive rebound,1,1069.0,rebound,defensive,player,False
+6652853,1st Half,34,16:14,UIW,Oklahoma St.,Oklahoma St.,Team,"Team, rebound defensive",2-12,player_event,37,Team defensive rebound,1,974.0,rebound,defensive,team,False
+6652853,1st Half,43,15:22,UIW,Oklahoma St.,Oklahoma St.,Jacob Walker,"Jacob Walker, rebound defensive",2-14,player_event,45,Jacob Walker defensive rebound,1,922.0,rebound,defensive,player,False
+6652853,1st Half,45,15:09,UIW,Oklahoma St.,Oklahoma St.,Julius Halaifonua,"Julius Halaifonua, rebound defensive",2-14,player_event,48,Julius Halaifonua defensive rebound,1,909.0,rebound,defensive,player,False
+6652853,1st Half,53,14:43,UIW,Oklahoma St.,Oklahoma St.,Jordan Burks,"Jordan Burks, rebound defensive",2-16,player_event,56,Jordan Burks defensive rebound,1,883.0,rebound,defensive,player,False
+6652853,1st Half,63,14:34,UIW,Oklahoma St.,UIW,Christophe Pare,"Christophe Pare, rebound defensive",2-17,player_event,65,Christophe Pare defensive rebound,1,874.0,rebound,defensive,player,False
+6652853,1st Half,76,13:12,UIW,Oklahoma St.,UIW,Krisnan-Cole Ioane,"Krisnan-Cole Ioane, rebound defensive",7-17,player_event,78,Krisnan-Cole Ioane defensive rebound,1,792.0,rebound,defensive,player,False
+6652853,1st Half,82,12:42,UIW,Oklahoma St.,UIW,Team,"Team, rebound defensive",7-17,player_event,85,Team defensive rebound,1,762.0,rebound,defensive,team,False
+6652853,1st Half,85,12:17,UIW,Oklahoma St.,Oklahoma St.,Benjamin Ahmed,"Benjamin Ahmed, rebound defensive",7-17,player_event,89,Benjamin Ahmed defensive rebound,1,737.0,rebound,defensive,player,False
+6652853,1st Half,89,12:08,UIW,Oklahoma St.,Oklahoma St.,Luka Bogavac,"Luka Bogavac, rebound defensive",7-17,player_event,94,Luka Bogavac defensive rebound,1,728.0,rebound,defensive,player,False
+6652853,1st Half,102,10:50,UIW,Oklahoma St.,UIW,Team,"Team, rebound defensive",9-22,player_event,107,Team defensive rebound,1,650.0,rebound,defensive,team,False
+6652853,1st Half,105,10:31,UIW,Oklahoma St.,Oklahoma St.,Benjamin Ahmed,"Benjamin Ahmed, rebound defensive",9-22,player_event,111,Benjamin Ahmed defensive rebound,1,631.0,rebound,defensive,player,False
+6652853,1st Half,109,10:31,UIW,Oklahoma St.,Oklahoma St.,Team,"Team, rebound defensive",9-22,player_event,114,Team defensive rebound,1,631.0,rebound,defensive,team,False
+6652853,1st Half,115,10:02,UIW,Oklahoma St.,Oklahoma St.,Team,"Team, rebound defensive",9-23,player_event,121,Team defensive rebound,1,602.0,rebound,defensive,team,False
+6652853,1st Half,129,09:14,UIW,Oklahoma St.,UIW,Christophe Pare,"Christophe Pare, rebound defensive",9-28,player_event,135,Christophe Pare defensive rebound,1,554.0,rebound,defensive,player,False
+6652853,1st Half,131,09:10,UIW,Oklahoma St.,Oklahoma St.,Latrell Allmond,"Latrell Allmond, rebound defensive",9-28,player_event,138,Latrell Allmond defensive rebound,1,550.0,rebound,defensive,player,False
+6652853,1st Half,135,08:48,UIW,Oklahoma St.,Oklahoma St.,Ryan Crotty,"Ryan Crotty, rebound defensive",9-28,player_event,143,Ryan Crotty defensive rebound,1,528.0,rebound,defensive,player,False
+6652853,1st Half,137,08:43,UIW,Oklahoma St.,Oklahoma St.,Latrell Allmond,"Latrell Allmond, rebound defensive",9-28,player_event,146,Latrell Allmond defensive rebound,1,523.0,rebound,defensive,player,False
+6652853,1st Half,143,08:42,UIW,Oklahoma St.,UIW,Darrae Goodwin,"Darrae Goodwin, rebound defensive",9-28,player_event,151,Darrae Goodwin defensive rebound,1,522.0,rebound,defensive,player,False
+6652853,1st Half,145,08:24,UIW,Oklahoma St.,Oklahoma St.,Luka Bogavac,"Luka Bogavac, rebound defensive",9-28,player_event,154,Luka Bogavac defensive rebound,1,504.0,rebound,defensive,player,False
+6652853,1st Half,149,07:43,UIW,Oklahoma St.,Oklahoma St.,Ryan Crotty,"Ryan Crotty, rebound defensive",9-31,player_event,159,Ryan Crotty defensive rebound,1,463.0,rebound,defensive,player,False
+6652853,1st Half,156,07:15,UIW,Oklahoma St.,Oklahoma St.,Latrell Allmond,"Latrell Allmond, rebound defensive",9-31,player_event,167,Latrell Allmond defensive rebound,1,435.0,rebound,defensive,player,False
+6652853,1st Half,169,05:31,UIW,Oklahoma St.,Oklahoma St.,Ryan Crotty,"Ryan Crotty, rebound defensive",12-38,player_event,181,Ryan Crotty defensive rebound,1,331.0,rebound,defensive,player,False
+6652853,1st Half,173,05:11,UIW,Oklahoma St.,Oklahoma St.,Kashie Natt,"Kashie Natt, rebound defensive",12-41,player_event,186,Kashie Natt defensive rebound,1,311.0,rebound,defensive,player,False
+6652853,1st Half,176,04:26,UIW,Oklahoma St.,Oklahoma St.,Jacob Walker,"Jacob Walker, rebound defensive",12-43,player_event,190,Jacob Walker defensive rebound,1,266.0,rebound,defensive,player,False
+6652853,1st Half,178,04:04,UIW,Oklahoma St.,UIW,Godswill Erheriene,"Godswill Erheriene, rebound defensive",12-43,player_event,193,Godswill Erheriene defensive rebound,1,244.0,rebound,defensive,player,False
+6652853,1st Half,182,03:30,UIW,Oklahoma St.,UIW,Krisnan-Cole Ioane,"Krisnan-Cole Ioane, rebound defensive",14-43,player_event,198,Krisnan-Cole Ioane defensive rebound,1,210.0,rebound,defensive,player,False
+6652853,1st Half,205,02:43,UIW,Oklahoma St.,UIW,Max Garcia-Plata,"Max Garcia-Plata, rebound defensive",17-43,player_event,221,Max Garcia-Plata defensive rebound,1,163.0,rebound,defensive,player,False
+6652853,1st Half,210,02:04,UIW,Oklahoma St.,UIW,Max Garcia-Plata,"Max Garcia-Plata, rebound defensive",17-43,player_event,227,Max Garcia-Plata defensive rebound,1,124.0,rebound,defensive,player,False
+6652853,1st Half,222,01:21,UIW,Oklahoma St.,Oklahoma St.,Julius Halaifonua,"Julius Halaifonua, rebound defensive",17-45,player_event,238,Julius Halaifonua defensive rebound,1,81.0,rebound,defensive,player,False
+6652853,1st Half,226,00:57,UIW,Oklahoma St.,Oklahoma St.,Luka Bogavac,"Luka Bogavac, rebound defensive",17-47,player_event,242,Luka Bogavac defensive rebound,1,57.0,rebound,defensive,player,False
+6652853,1st Half,236,00:08,UIW,Oklahoma St.,Oklahoma St.,Parker Robinson,"Parker Robinson, rebound defensive",17-51,player_event,252,Parker Robinson defensive rebound,1,8.0,rebound,defensive,player,False
+6652853,1st Half,238,00:02,UIW,Oklahoma St.,Oklahoma St.,Benjamin Ahmed,"Benjamin Ahmed, rebound defensive",17-51,player_event,255,Benjamin Ahmed defensive rebound,1,2.0,rebound,defensive,player,False
+6652853,2nd Half,20,19:12,UIW,Oklahoma St.,UIW,Godswill Erheriene,"Godswill Erheriene, rebound defensive",17-56,player_event,21,Godswill Erheriene defensive rebound,2,1152.0,rebound,defensive,player,False
+6652853,2nd Half,26,18:39,UIW,Oklahoma St.,UIW,Darrae Goodwin,"Darrae Goodwin, rebound defensive",20-56,player_event,27,Darrae Goodwin defensive rebound,2,1119.0,rebound,defensive,player,False
+6652853,2nd Half,29,18:18,UIW,Oklahoma St.,Oklahoma St.,Julius Halaifonua,"Julius Halaifonua, rebound defensive",20-56,player_event,31,Julius Halaifonua defensive rebound,2,1098.0,rebound,defensive,player,False
+6652853,2nd Half,33,18:14,UIW,Oklahoma St.,Oklahoma St.,Team,"Team, rebound defensive",20-56,player_event,34,Team defensive rebound,2,1094.0,rebound,defensive,team,False
+6652853,2nd Half,37,17:34,UIW,Oklahoma St.,UIW,Darrae Goodwin,"Darrae Goodwin, rebound defensive",22-57,player_event,39,Darrae Goodwin defensive rebound,2,1054.0,rebound,defensive,player,False
+6652853,2nd Half,63,15:08,UIW,Oklahoma St.,Oklahoma St.,Kashie Natt,"Kashie Natt, rebound defensive",28-64,player_event,65,Kashie Natt defensive rebound,2,908.0,rebound,defensive,player,False
+6652853,2nd Half,69,14:52,UIW,Oklahoma St.,UIW,Team,"Team, rebound defensive",28-64,player_event,70,Team defensive rebound,2,892.0,rebound,defensive,team,False
+6652853,2nd Half,73,14:50,UIW,Oklahoma St.,Oklahoma St.,Andrija Grbovic,"Andrija Grbovic, rebound defensive",28-64,player_event,74,Andrija Grbovic defensive rebound,2,890.0,rebound,defensive,player,False
+6652853,2nd Half,76,14:20,UIW,Oklahoma St.,Oklahoma St.,Julius Halaifonua,"Julius Halaifonua, rebound defensive",28-64,player_event,78,Julius Halaifonua defensive rebound,2,860.0,rebound,defensive,player,False
+6652853,2nd Half,88,13:38,UIW,Oklahoma St.,UIW,Team,"Team, rebound defensive",30-64,player_event,90,Team defensive rebound,2,818.0,rebound,defensive,team,False
+6652853,2nd Half,91,12:53,UIW,Oklahoma St.,Oklahoma St.,Andrija Grbovic,"Andrija Grbovic, rebound defensive",30-64,player_event,94,Andrija Grbovic defensive rebound,2,773.0,rebound,defensive,player,False
+6652853,2nd Half,114,11:07,UIW,Oklahoma St.,UIW,Max Garcia-Plata,"Max Garcia-Plata, rebound defensive",34-69,player_event,115,Max Garcia-Plata defensive rebound,2,667.0,rebound,defensive,player,False
+6652853,2nd Half,124,11:06,UIW,Oklahoma St.,UIW,Team,"Team, rebound defensive",34-69,player_event,124,Team defensive rebound,2,666.0,rebound,defensive,team,False
+6652853,2nd Half,126,11:06,UIW,Oklahoma St.,UIW,Team,"Team, rebound defensive",34-69,player_event,126,Team defensive rebound,2,666.0,rebound,defensive,team,False
+6652853,2nd Half,133,10:10,UIW,Oklahoma St.,Oklahoma St.,Andrija Grbovic,"Andrija Grbovic, rebound defensive",34-69,player_event,134,Andrija Grbovic defensive rebound,2,610.0,rebound,defensive,player,False
+6652853,2nd Half,140,09:51,UIW,Oklahoma St.,Oklahoma St.,Kashie Natt,"Kashie Natt, rebound defensive",34-69,player_event,142,Kashie Natt defensive rebound,2,591.0,rebound,defensive,player,False
+6652853,2nd Half,155,09:03,UIW,Oklahoma St.,Oklahoma St.,Team,"Team, rebound defensive",36-72,player_event,153,Team defensive rebound,2,543.0,rebound,defensive,team,False
+6652853,2nd Half,168,07:14,UIW,Oklahoma St.,Oklahoma St.,Jacob Walker,"Jacob Walker, rebound defensive",40-77,player_event,166,Jacob Walker defensive rebound,2,434.0,rebound,defensive,player,False
+6652853,2nd Half,190,06:24,UIW,Oklahoma St.,UIW,Max Garcia-Plata,"Max Garcia-Plata, rebound defensive",45-79,player_event,185,Max Garcia-Plata defensive rebound,2,384.0,rebound,defensive,player,False
+6652853,2nd Half,192,06:09,UIW,Oklahoma St.,Oklahoma St.,Jalen Montonati,"Jalen Montonati, rebound defensive",45-79,player_event,188,Jalen Montonati defensive rebound,2,369.0,rebound,defensive,player,False
+6652853,2nd Half,196,06:09,UIW,Oklahoma St.,Oklahoma St.,Team,"Team, rebound defensive",45-79,player_event,191,Team defensive rebound,2,369.0,rebound,defensive,team,False
+6652853,2nd Half,200,05:50,UIW,Oklahoma St.,UIW,Team,"Team, rebound defensive",45-80,player_event,194,Team defensive rebound,2,350.0,rebound,defensive,team,False
+6652853,2nd Half,202,05:30,UIW,Oklahoma St.,UIW,Godswill Erheriene,"Godswill Erheriene, rebound defensive",46-80,player_event,197,Godswill Erheriene defensive rebound,2,330.0,rebound,defensive,player,False
+6652853,2nd Half,204,05:17,UIW,Oklahoma St.,Oklahoma St.,Ryan Crotty,"Ryan Crotty, rebound defensive",46-80,player_event,200,Ryan Crotty defensive rebound,2,317.0,rebound,defensive,player,False
+6652853,2nd Half,221,04:01,UIW,Oklahoma St.,Oklahoma St.,Luka Bogavac,"Luka Bogavac, rebound defensive",48-83,player_event,218,Luka Bogavac defensive rebound,2,241.0,rebound,defensive,player,False
+6652853,2nd Half,255,00:55,UIW,Oklahoma St.,UIW,Krisnan-Cole Ioane,"Krisnan-Cole Ioane, rebound defensive",56-91,player_event,252,Krisnan-Cole Ioane defensive rebound,2,55.0,rebound,defensive,player,False
+6652853,2nd Half,258,00:13,UIW,Oklahoma St.,UIW,Ismail Habib,"Ismail Habib, rebound defensive",58-91,player_event,256,Ismail Habib defensive rebound,2,13.0,rebound,defensive,player,False

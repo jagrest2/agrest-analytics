@@ -1,0 +1,70 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6659140,1st Half,10,19:15:00,UTSA,San Jose St.,UTSA,Isaiah Watts,"Isaiah Watts, foul personal",3-0,player_event,1,1155.0,foul_committed,personal
+6659140,1st Half,11,19:15:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, foulon",3-0,player_event,1,1155.0,foul_drawn,
+6659140,1st Half,12,19:07:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foulon",3-0,player_event,1,1147.0,foul_drawn,
+6659140,1st Half,13,19:07:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, foul personal shooting;2freethrow;",3-0,player_event,1,1147.0,foul_committed,shooting
+6659140,1st Half,20,18:09:00,UTSA,San Jose St.,UTSA,KJ Tenner,"KJ Tenner, foul personal",5-2,player_event,1,1089.0,foul_committed,personal
+6659140,1st Half,21,18:09:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foulon",5-2,player_event,1,1089.0,foul_drawn,
+6659140,1st Half,43,16:04:00,UTSA,San Jose St.,San Jose St.,JaVaughn Hannah,"JaVaughn Hannah, foul personal 2freethrow;",5-6,player_event,1,964.0,foul_committed,personal
+6659140,1st Half,51,16:04:00,UTSA,San Jose St.,UTSA,Isaiah Watts,"Isaiah Watts, foulon",5-6,player_event,1,964.0,foul_drawn,
+6659140,1st Half,72,14:28:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foulon",9-11,player_event,1,868.0,foul_drawn,
+6659140,1st Half,75,14:28:00,UTSA,San Jose St.,UTSA,Isaiah Coleman,"Isaiah Coleman, foul personal shooting;2freethrow;",9-11,player_event,1,868.0,foul_committed,shooting
+6659140,1st Half,83,13:29:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foul personal",12-16,player_event,1,809.0,foul_committed,personal
+6659140,1st Half,85,13:29:00,UTSA,San Jose St.,UTSA,Josiah LeGree,"Josiah LeGree, foulon",12-16,player_event,1,809.0,foul_drawn,
+6659140,1st Half,95,13:20:00,UTSA,San Jose St.,UTSA,Isaiah Coleman,"Isaiah Coleman, foulon",12-16,player_event,1,800.0,foul_drawn,
+6659140,1st Half,97,13:20:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, foul personal shooting;2freethrow;",12-16,player_event,1,800.0,foul_committed,shooting
+6659140,1st Half,110,11:49:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, foul personal shooting;2freethrow;",14-19,player_event,1,709.0,foul_committed,shooting
+6659140,1st Half,112,11:49:00,UTSA,San Jose St.,UTSA,Josiah LeGree,"Josiah LeGree, foulon",14-19,player_event,1,709.0,foul_drawn,
+6659140,1st Half,148,09:18:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foulon",19-24,player_event,1,558.0,foul_drawn,
+6659140,1st Half,150,09:18:00,UTSA,San Jose St.,UTSA,JJ Kelly,"JJ Kelly, foul personal shooting;2freethrow;",19-24,player_event,1,558.0,foul_committed,shooting
+6659140,1st Half,171,07:13:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foul personal shooting;2freethrow;",21-28,player_event,1,433.0,foul_committed,shooting
+6659140,1st Half,172,07:13:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, foulon",21-28,player_event,1,433.0,foul_drawn,
+6659140,1st Half,186,06:05:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, foul offensive",22-28,player_event,1,365.0,foul_committed,offensive
+6659140,1st Half,191,06:05:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, foulon",22-28,player_event,1,365.0,foul_drawn,
+6659140,1st Half,258,00:48:50,UTSA,San Jose St.,UTSA,JJ Kelly,"JJ Kelly, foul personal",27-42,player_event,1,48.5,foul_committed,personal
+6659140,1st Half,260,00:48:50,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foulon",27-42,player_event,1,48.5,foul_drawn,
+6659140,1st Half,265,00:25:30,UTSA,San Jose St.,UTSA,Isaiah Watts,"Isaiah Watts, foulon",27-45,player_event,1,25.3,foul_drawn,
+6659140,1st Half,266,00:25:30,UTSA,San Jose St.,San Jose St.,KJ Martin Jr.,"KJ Martin Jr., foul personal oneandone;",27-45,player_event,1,25.3,foul_committed,personal
+6659140,2nd Half,13,19:15:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, foulon",29-45,player_event,2,1155.0,foul_drawn,
+6659140,2nd Half,14,19:15:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, foul personal shooting;2freethrow;",29-45,player_event,2,1155.0,foul_committed,shooting
+6659140,2nd Half,66,14:33:00,UTSA,San Jose St.,UTSA,Mike Broxton jr,"Mike Broxton jr, foul personal",38-57,player_event,2,873.0,foul_committed,personal
+6659140,2nd Half,67,14:33:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, foulon",38-57,player_event,2,873.0,foul_drawn,
+6659140,2nd Half,74,14:25:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, foul personal flagrant1;2freethrow;",38-57,player_event,2,865.0,foul_committed,flagrant
+6659140,2nd Half,75,14:25:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, foulon",38-57,player_event,2,865.0,foul_drawn,
+6659140,2nd Half,87,13:24:00,UTSA,San Jose St.,UTSA,Mike Broxton jr,"Mike Broxton jr, foulon",40-61,player_event,2,804.0,foul_drawn,
+6659140,2nd Half,93,13:24:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, foul personal",40-61,player_event,2,804.0,foul_committed,personal
+6659140,2nd Half,95,13:21:00,UTSA,San Jose St.,UTSA,Jayson Peterson,"Jayson Peterson, foulon",40-61,player_event,2,801.0,foul_drawn,
+6659140,2nd Half,100,13:21:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foul personal",40-61,player_event,2,801.0,foul_committed,personal
+6659140,2nd Half,108,12:39:00,UTSA,San Jose St.,UTSA,Isaiah Coleman,"Isaiah Coleman, foul personal",40-61,player_event,2,759.0,foul_committed,personal
+6659140,2nd Half,109,12:39:00,UTSA,San Jose St.,San Jose St.,KJ Martin Jr.,"KJ Martin Jr., foulon",40-61,player_event,2,759.0,foul_drawn,
+6659140,2nd Half,138,10:19:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, foul personal shooting;2freethrow;",49-69,player_event,2,619.0,foul_committed,shooting
+6659140,2nd Half,139,10:19:00,UTSA,San Jose St.,San Jose St.,Oliver Kullamäe,"Oliver Kullamäe, foulon",49-69,player_event,2,619.0,foul_drawn,
+6659140,2nd Half,151,08:26:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, foul personal",54-70,player_event,2,506.0,foul_committed,personal
+6659140,2nd Half,156,08:26:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foulon",54-70,player_event,2,506.0,foul_drawn,
+6659140,2nd Half,160,08:11:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foulon",56-70,player_event,2,491.0,foul_drawn,
+6659140,2nd Half,161,08:11:00,UTSA,San Jose St.,UTSA,Isaiah Watts,"Isaiah Watts, foul personal",56-70,player_event,2,491.0,foul_committed,personal
+6659140,2nd Half,166,07:48:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, foulon",56-70,player_event,2,468.0,foul_drawn,
+6659140,2nd Half,167,07:48:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foul personal",56-70,player_event,2,468.0,foul_committed,personal
+6659140,2nd Half,174,07:40:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, foul personal oneandone;",56-70,player_event,2,460.0,foul_committed,personal
+6659140,2nd Half,178,07:40:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foulon",56-70,player_event,2,460.0,foul_drawn,
+6659140,2nd Half,182,07:29:00,UTSA,San Jose St.,UTSA,Jayson Peterson,"Jayson Peterson, foul offensive",56-72,player_event,2,449.0,foul_committed,offensive
+6659140,2nd Half,183,07:29:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foulon",56-72,player_event,2,449.0,foul_drawn,
+6659140,2nd Half,185,07:15:00,UTSA,San Jose St.,UTSA,KJ Tenner,"KJ Tenner, foulon",56-72,player_event,2,435.0,foul_drawn,
+6659140,2nd Half,186,07:15:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foul offensive",56-72,player_event,2,435.0,foul_committed,offensive
+6659140,2nd Half,189,07:11:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foul personal",56-72,player_event,2,431.0,foul_committed,personal
+6659140,2nd Half,190,07:11:00,UTSA,San Jose St.,UTSA,KJ Tenner,"KJ Tenner, foulon",56-72,player_event,2,431.0,foul_drawn,
+6659140,2nd Half,194,06:53:00,UTSA,San Jose St.,UTSA,Demari Williams,"Demari Williams, foul personal shooting;2freethrow;",58-72,player_event,2,413.0,foul_committed,shooting
+6659140,2nd Half,196,06:53:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foulon",58-72,player_event,2,413.0,foul_drawn,
+6659140,2nd Half,209,05:23:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foulon",62-76,player_event,2,323.0,foul_drawn,
+6659140,2nd Half,210,05:23:00,UTSA,San Jose St.,UTSA,KJ Tenner,"KJ Tenner, foul personal 2freethrow;",62-76,player_event,2,323.0,foul_committed,personal
+6659140,2nd Half,211,05:23:00,UTSA,San Jose St.,UTSA,Team,"Team, headcoachchallenge foul rejected;",62-76,player_event,2,323.0,foul_committed,other
+6659140,2nd Half,213,05:02:00,UTSA,San Jose St.,San Jose St.,Mookie Cook,"Mookie Cook, foul personal shooting;2freethrow;",62-78,player_event,2,302.0,foul_committed,shooting
+6659140,2nd Half,214,05:02:00,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, foulon",62-78,player_event,2,302.0,foul_drawn,
+6659140,2nd Half,235,03:39:00,UTSA,San Jose St.,San Jose St.,Joey Chammaa,"Joey Chammaa, foulon",65-80,player_event,2,219.0,foul_drawn,
+6659140,2nd Half,236,03:39:00,UTSA,San Jose St.,UTSA,Preston Turner,"Preston Turner, foul personal 2freethrow;",65-80,player_event,2,219.0,foul_committed,personal
+6659140,2nd Half,247,02:48:00,UTSA,San Jose St.,UTSA,Jayson Peterson,"Jayson Peterson, foulon",67-84,player_event,2,168.0,foul_drawn,
+6659140,2nd Half,251,02:48:00,UTSA,San Jose St.,San Jose St.,Robert Vaihola,"Robert Vaihola, foul personal oneandone;",67-84,player_event,2,168.0,foul_committed,personal
+6659140,2nd Half,253,02:39:00,UTSA,San Jose St.,UTSA,Jayson Peterson,"Jayson Peterson, foul personal 2freethrow;",69-84,player_event,2,159.0,foul_committed,personal
+6659140,2nd Half,254,02:39:00,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foulon",69-84,player_event,2,159.0,foul_drawn,
+6659140,2nd Half,268,00:42:10,UTSA,San Jose St.,UTSA,Shey Eberwein,"Shey Eberwein, foul personal 2freethrow;",74-93,player_event,2,42.1,foul_committed,personal
+6659140,2nd Half,271,00:42:10,UTSA,San Jose St.,San Jose St.,Mekhi Mason,"Mekhi Mason, foulon",74-93,player_event,2,42.1,foul_drawn,

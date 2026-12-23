@@ -1,0 +1,72 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652058,1st Half,7,18:47,Colorado,San Diego St.,San Diego St.,Jeremiah Cherry,"Jeremiah Cherry, rebound defensive",2-2,player_event,7,Jeremiah Cherry defensive rebound,1,1127.0,rebound,defensive,player,False
+6652058,1st Half,9,18:38,Colorado,San Diego St.,Colorado,Justin Neely,"Justin Neely, rebound defensive",2-2,player_event,10,Justin Neely defensive rebound,1,1118.0,rebound,defensive,player,False
+6652058,1st Half,11,18:26,Colorado,San Diego St.,Colorado,Noah Feddersen,"Noah Feddersen, rebound defensive",2-2,player_event,13,Noah Feddersen defensive rebound,1,1106.0,rebound,defensive,player,False
+6652058,1st Half,13,18:20,Colorado,San Diego St.,San Diego St.,Elzie Harrington,"Elzie Harrington, rebound defensive",2-2,player_event,16,Elzie Harrington defensive rebound,1,1100.0,rebound,defensive,player,False
+6652058,1st Half,19,17:40,Colorado,San Diego St.,San Diego St.,Elzie Harrington,"Elzie Harrington, rebound defensive",2-5,player_event,22,Elzie Harrington defensive rebound,1,1060.0,rebound,defensive,player,False
+6652058,1st Half,23,17:09,Colorado,San Diego St.,Colorado,Barrington Hargress,"Barrington Hargress, rebound defensive",2-7,player_event,26,Barrington Hargress defensive rebound,1,1029.0,rebound,defensive,player,False
+6652058,1st Half,27,16:47,Colorado,San Diego St.,San Diego St.,Luka Skoric,"Luka Skoric, rebound defensive",2-7,player_event,31,Luka Skoric defensive rebound,1,1007.0,rebound,defensive,player,False
+6652058,1st Half,32,16:03,Colorado,San Diego St.,Colorado,Noah Feddersen,"Noah Feddersen, rebound defensive",5-7,player_event,37,Noah Feddersen defensive rebound,1,963.0,rebound,defensive,player,False
+6652058,1st Half,46,15:10,Colorado,San Diego St.,San Diego St.,Isaiah Sy,"Isaiah Sy, rebound defensive",5-7,player_event,52,Isaiah Sy defensive rebound,1,910.0,rebound,defensive,player,False
+6652058,1st Half,52,14:34,Colorado,San Diego St.,Colorado,Team,"Team, rebound defensive",5-10,player_event,57,Team defensive rebound,1,874.0,rebound,defensive,team,False
+6652058,1st Half,58,14:33,Colorado,San Diego St.,San Diego St.,Luca Vincini,"Luca Vincini, rebound defensive",5-10,player_event,63,Luca Vincini defensive rebound,1,873.0,rebound,defensive,player,False
+6652058,1st Half,68,13:37,Colorado,San Diego St.,San Diego St.,Luka Skoric,"Luka Skoric, rebound defensive",5-12,player_event,72,Luka Skoric defensive rebound,1,817.0,rebound,defensive,player,False
+6652058,1st Half,70,13:25,Colorado,San Diego St.,Colorado,Alex Dickeson,"Alex Dickeson, rebound defensive",5-12,player_event,75,Alex Dickeson defensive rebound,1,805.0,rebound,defensive,player,False
+6652058,1st Half,80,12:28,Colorado,San Diego St.,San Diego St.,Luka Skoric,"Luka Skoric, rebound defensive",5-15,player_event,85,Luka Skoric defensive rebound,1,748.0,rebound,defensive,player,False
+6652058,1st Half,82,12:14,Colorado,San Diego St.,Colorado,Goc Malual,"Goc Malual, rebound defensive",5-15,player_event,88,Goc Malual defensive rebound,1,734.0,rebound,defensive,player,False
+6652058,1st Half,84,11:59,Colorado,San Diego St.,San Diego St.,Luca Vincini,"Luca Vincini, rebound defensive",5-15,player_event,91,Luca Vincini defensive rebound,1,719.0,rebound,defensive,player,False
+6652058,1st Half,86,11:51,Colorado,San Diego St.,Colorado,Alex Dickeson,"Alex Dickeson, rebound defensive",5-15,player_event,94,Alex Dickeson defensive rebound,1,711.0,rebound,defensive,player,False
+6652058,1st Half,88,11:45,Colorado,San Diego St.,Colorado,David Gomez,"David Gomez, rebound defensive",5-15,player_event,97,David Gomez defensive rebound,1,705.0,rebound,defensive,player,False
+6652058,1st Half,105,11:30,Colorado,San Diego St.,San Diego St.,Tae Simmons,"Tae Simmons, rebound defensive",5-15,player_event,113,Tae Simmons defensive rebound,1,690.0,rebound,defensive,player,False
+6652058,1st Half,113,11:10,Colorado,San Diego St.,San Diego St.,Team,"Team, rebound defensive",5-15,player_event,119,Team defensive rebound,1,670.0,rebound,defensive,team,False
+6652058,1st Half,115,11:08,Colorado,San Diego St.,Colorado,Josiah Sanders,"Josiah Sanders, rebound defensive",5-15,player_event,121,Josiah Sanders defensive rebound,1,668.0,rebound,defensive,player,False
+6652058,1st Half,117,10:45,Colorado,San Diego St.,San Diego St.,Isaiah Sy,"Isaiah Sy, rebound defensive",5-15,player_event,124,Isaiah Sy defensive rebound,1,645.0,rebound,defensive,player,False
+6652058,1st Half,119,10:38,Colorado,San Diego St.,San Diego St.,Tae Simmons,"Tae Simmons, rebound defensive",5-15,player_event,127,Tae Simmons defensive rebound,1,638.0,rebound,defensive,player,False
+6652058,1st Half,127,10:37,Colorado,San Diego St.,Colorado,Team,"Team, rebound defensive",5-16,player_event,134,Team defensive rebound,1,637.0,rebound,defensive,team,False
+6652058,1st Half,149,08:17,Colorado,San Diego St.,Colorado,Team,"Team, rebound defensive",9-20,player_event,153,Team defensive rebound,1,497.0,rebound,defensive,team,False
+6652058,1st Half,151,08:01,Colorado,San Diego St.,Colorado,Josiah Sanders,"Josiah Sanders, rebound defensive",10-20,player_event,156,Josiah Sanders defensive rebound,1,481.0,rebound,defensive,player,False
+6652058,1st Half,160,06:45,Colorado,San Diego St.,Colorado,Ian Inman,"Ian Inman, rebound defensive",10-22,player_event,166,Ian Inman defensive rebound,1,405.0,rebound,defensive,player,False
+6652058,1st Half,162,06:28,Colorado,San Diego St.,San Diego St.,Chance Gladden,"Chance Gladden, rebound defensive",10-22,player_event,169,Chance Gladden defensive rebound,1,388.0,rebound,defensive,player,False
+6652058,1st Half,170,06:01,Colorado,San Diego St.,San Diego St.,Luka Skoric,"Luka Skoric, rebound defensive",10-24,player_event,177,Luka Skoric defensive rebound,1,361.0,rebound,defensive,player,False
+6652058,1st Half,176,05:57,Colorado,San Diego St.,Colorado,Jalin Holland,"Jalin Holland, rebound defensive",10-25,player_event,182,Jalin Holland defensive rebound,1,357.0,rebound,defensive,player,False
+6652058,1st Half,182,05:14,Colorado,San Diego St.,San Diego St.,Tae Simmons,"Tae Simmons, rebound defensive",10-27,player_event,189,Tae Simmons defensive rebound,1,314.0,rebound,defensive,player,False
+6652058,1st Half,186,05:08,Colorado,San Diego St.,San Diego St.,Team,"Team, rebound defensive",10-27,player_event,192,Team defensive rebound,1,308.0,rebound,defensive,team,False
+6652058,1st Half,196,04:29,Colorado,San Diego St.,San Diego St.,Luca Vincini,"Luca Vincini, rebound defensive",12-28,player_event,202,Luca Vincini defensive rebound,1,269.0,rebound,defensive,player,False
+6652058,1st Half,202,03:44,Colorado,San Diego St.,Colorado,Justin Neely,"Justin Neely, rebound defensive",14-31,player_event,209,Justin Neely defensive rebound,1,224.0,rebound,defensive,player,False
+6652058,1st Half,206,03:34,Colorado,San Diego St.,San Diego St.,Luca Vincini,"Luca Vincini, rebound defensive",14-31,player_event,214,Luca Vincini defensive rebound,1,214.0,rebound,defensive,player,False
+6652058,1st Half,217,03:03,Colorado,San Diego St.,San Diego St.,Team,"Team, rebound defensive",14-31,player_event,224,Team defensive rebound,1,183.0,rebound,defensive,team,False
+6652058,1st Half,223,02:32,Colorado,San Diego St.,Colorado,Barrington Hargress,"Barrington Hargress, rebound defensive",14-32,player_event,231,Barrington Hargress defensive rebound,1,152.0,rebound,defensive,player,False
+6652058,1st Half,225,02:24,Colorado,San Diego St.,San Diego St.,Tae Simmons,"Tae Simmons, rebound defensive",14-32,player_event,234,Tae Simmons defensive rebound,1,144.0,rebound,defensive,player,False
+6652058,1st Half,232,02:00,Colorado,San Diego St.,Colorado,Ian Inman,"Ian Inman, rebound defensive",15-32,player_event,240,Ian Inman defensive rebound,1,120.0,rebound,defensive,player,False
+6652058,1st Half,235,01:51,Colorado,San Diego St.,San Diego St.,Team,"Team, rebound defensive",17-32,player_event,243,Team defensive rebound,1,111.0,rebound,defensive,team,False
+6652058,1st Half,243,01:36,Colorado,San Diego St.,Colorado,Team,"Team, rebound defensive",17-33,player_event,250,Team defensive rebound,1,96.0,rebound,defensive,team,False
+6652058,1st Half,245,01:33,Colorado,San Diego St.,San Diego St.,Elzie Harrington,"Elzie Harrington, rebound defensive",17-33,player_event,252,Elzie Harrington defensive rebound,1,93.0,rebound,defensive,player,False
+6652058,1st Half,247,01:21,Colorado,San Diego St.,San Diego St.,Team,"Team, rebound defensive",17-33,player_event,255,Team defensive rebound,1,81.0,rebound,defensive,team,False
+6652058,1st Half,253,00:39,Colorado,San Diego St.,Colorado,Ian Inman,"Ian Inman, rebound defensive",17-33,player_event,262,Ian Inman defensive rebound,1,39.0,rebound,defensive,player,False
+6652058,1st Half,257,00:00,Colorado,San Diego St.,San Diego St.,Isaiah Sy,"Isaiah Sy, rebound defensive",17-35,player_event,267,Isaiah Sy defensive rebound,1,0.0,rebound,defensive,player,False
+6652058,2nd Half,15,19:04,Colorado,San Diego St.,Colorado,Noah Feddersen,"Noah Feddersen, rebound defensive",19-35,player_event,16,Noah Feddersen defensive rebound,2,1144.0,rebound,defensive,player,False
+6652058,2nd Half,23,17:45,Colorado,San Diego St.,Colorado,Justin Neely,"Justin Neely, rebound defensive",24-37,player_event,24,Justin Neely defensive rebound,2,1065.0,rebound,defensive,player,False
+6652058,2nd Half,25,17:40,Colorado,San Diego St.,San Diego St.,Team,"Team, rebound defensive",24-37,player_event,27,Team defensive rebound,2,1060.0,rebound,defensive,team,False
+6652058,2nd Half,39,15:45,Colorado,San Diego St.,Colorado,Ian Inman,"Ian Inman, rebound defensive",29-37,player_event,40,Ian Inman defensive rebound,2,945.0,rebound,defensive,player,False
+6652058,2nd Half,41,15:37,Colorado,San Diego St.,San Diego St.,Luca Vincini,"Luca Vincini, rebound defensive",29-37,player_event,43,Luca Vincini defensive rebound,2,937.0,rebound,defensive,player,False
+6652058,2nd Half,56,14:16,Colorado,San Diego St.,San Diego St.,Luca Vincini,"Luca Vincini, rebound defensive",29-42,player_event,58,Luca Vincini defensive rebound,2,856.0,rebound,defensive,player,False
+6652058,2nd Half,61,13:30,Colorado,San Diego St.,Colorado,Alex Dickeson,"Alex Dickeson, rebound defensive",32-44,player_event,64,Alex Dickeson defensive rebound,2,810.0,rebound,defensive,player,False
+6652058,2nd Half,65,13:20,Colorado,San Diego St.,Colorado,Team,"Team, rebound defensive",32-44,player_event,67,Team defensive rebound,2,800.0,rebound,defensive,team,False
+6652058,2nd Half,78,12:18,Colorado,San Diego St.,Colorado,Alex Dickeson,"Alex Dickeson, rebound defensive",35-45,player_event,78,Alex Dickeson defensive rebound,2,738.0,rebound,defensive,player,False
+6652058,2nd Half,82,12:01,Colorado,San Diego St.,Colorado,Team,"Team, rebound defensive",35-45,player_event,81,Team defensive rebound,2,721.0,rebound,defensive,team,False
+6652058,2nd Half,84,12:00,Colorado,San Diego St.,San Diego St.,Team,"Team, rebound defensive",35-45,player_event,83,Team defensive rebound,2,720.0,rebound,defensive,team,False
+6652058,2nd Half,93,11:40,Colorado,San Diego St.,San Diego St.,Jeremiah Cherry,"Jeremiah Cherry, rebound defensive",35-45,player_event,93,Jeremiah Cherry defensive rebound,2,700.0,rebound,defensive,player,False
+6652058,2nd Half,98,11:02,Colorado,San Diego St.,Colorado,Justin Neely,"Justin Neely, rebound defensive",35-47,player_event,98,Justin Neely defensive rebound,2,662.0,rebound,defensive,player,False
+6652058,2nd Half,100,11:00,Colorado,San Diego St.,Colorado,Team,"Team, rebound defensive",35-47,player_event,101,Team defensive rebound,2,660.0,rebound,defensive,team,False
+6652058,2nd Half,104,10:50,Colorado,San Diego St.,Colorado,Josiah Sanders,"Josiah Sanders, rebound defensive",35-47,player_event,105,Josiah Sanders defensive rebound,2,650.0,rebound,defensive,player,False
+6652058,2nd Half,109,10:22,Colorado,San Diego St.,San Diego St.,Isaiah Sy,"Isaiah Sy, rebound defensive",37-50,player_event,111,Isaiah Sy defensive rebound,2,622.0,rebound,defensive,player,False
+6652058,2nd Half,113,09:40,Colorado,San Diego St.,San Diego St.,Jeremiah Cherry,"Jeremiah Cherry, rebound defensive",39-53,player_event,116,Jeremiah Cherry defensive rebound,2,580.0,rebound,defensive,player,False
+6652058,2nd Half,128,08:50,Colorado,San Diego St.,Colorado,Noah Feddersen,"Noah Feddersen, rebound defensive",41-55,player_event,132,Noah Feddersen defensive rebound,2,530.0,rebound,defensive,player,False
+6652058,2nd Half,153,06:54,Colorado,San Diego St.,Colorado,Alex Dickeson,"Alex Dickeson, rebound defensive",46-57,player_event,155,Alex Dickeson defensive rebound,2,414.0,rebound,defensive,player,False
+6652058,2nd Half,155,06:44,Colorado,San Diego St.,San Diego St.,Isaiah Sy,"Isaiah Sy, rebound defensive",46-57,player_event,158,Isaiah Sy defensive rebound,2,404.0,rebound,defensive,player,False
+6652058,2nd Half,173,05:44,Colorado,San Diego St.,San Diego St.,Latrell Davis,"Latrell Davis, rebound defensive",48-61,player_event,173,Latrell Davis defensive rebound,2,344.0,rebound,defensive,player,False
+6652058,2nd Half,196,03:54,Colorado,San Diego St.,San Diego St.,Chance Gladden,"Chance Gladden, rebound defensive",52-66,player_event,195,Chance Gladden defensive rebound,2,234.0,rebound,defensive,player,False
+6652058,2nd Half,198,03:46,Colorado,San Diego St.,San Diego St.,Tae Simmons,"Tae Simmons, rebound defensive",52-66,player_event,198,Tae Simmons defensive rebound,2,226.0,rebound,defensive,player,False
+6652058,2nd Half,202,03:21,Colorado,San Diego St.,San Diego St.,Team,"Team, rebound defensive",52-66,player_event,203,Team defensive rebound,2,201.0,rebound,defensive,team,False
+6652058,2nd Half,216,01:59,Colorado,San Diego St.,San Diego St.,Jeremiah Cherry,"Jeremiah Cherry, rebound defensive",55-70,player_event,217,Jeremiah Cherry defensive rebound,2,119.0,rebound,defensive,player,False
+6652058,2nd Half,237,00:20,Colorado,San Diego St.,San Diego St.,Chance Gladden,"Chance Gladden, rebound defensive",63-75,player_event,238,Chance Gladden defensive rebound,2,20.0,rebound,defensive,player,False

@@ -1,0 +1,50 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652716,1st Half,10,18:26,Elon,Columbia,Elon,Team,"Team, rebound defensive",5-2,player_event,11,Team defensive rebound,1,1106.0,rebound,defensive,team,False
+6652716,1st Half,13,17:38,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, rebound defensive",7-2,player_event,15,Hunter Harding defensive rebound,1,1058.0,rebound,defensive,player,False
+6652716,1st Half,17,17:22,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, rebound defensive",7-2,player_event,20,Joshua Dalton defensive rebound,1,1042.0,rebound,defensive,player,False
+6652716,1st Half,33,16:09,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, rebound defensive",7-4,player_event,36,Joshua Dalton defensive rebound,1,969.0,rebound,defensive,player,False
+6652716,1st Half,39,15:52,Elon,Columbia,Elon,Caleb Zhu,"Caleb Zhu, rebound defensive",9-4,player_event,42,Caleb Zhu defensive rebound,1,952.0,rebound,defensive,player,False
+6652716,1st Half,41,15:36,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",9-4,player_event,45,Connor Igoe defensive rebound,1,936.0,rebound,defensive,player,False
+6652716,1st Half,50,15:21,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, rebound defensive",9-4,player_event,55,Joshua Dalton defensive rebound,1,921.0,rebound,defensive,player,False
+6652716,1st Half,83,13:05,Elon,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",17-8,player_event,88,Douglas Langford defensive rebound,1,785.0,rebound,defensive,player,False
+6652716,1st Half,112,11:12,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, rebound defensive",21-11,player_event,116,Hunter Harding defensive rebound,1,672.0,rebound,defensive,player,False
+6652716,1st Half,114,11:03,Elon,Columbia,Columbia,Richard Nweke,"Richard Nweke, rebound defensive",21-11,player_event,119,Richard Nweke defensive rebound,1,663.0,rebound,defensive,player,False
+6652716,1st Half,128,10:26,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",21-11,player_event,133,Connor Igoe defensive rebound,1,626.0,rebound,defensive,player,False
+6652716,1st Half,130,10:04,Elon,Columbia,Elon,Isaiah Mbeng,"Isaiah Mbeng, rebound defensive",21-11,player_event,136,Isaiah Mbeng defensive rebound,1,604.0,rebound,defensive,player,False
+6652716,1st Half,136,09:25,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",21-11,player_event,142,Connor Igoe defensive rebound,1,565.0,rebound,defensive,player,False
+6652716,1st Half,162,07:55,Elon,Columbia,Columbia,Team,"Team, rebound defensive",23-15,player_event,167,Team defensive rebound,1,475.0,rebound,defensive,team,False
+6652716,1st Half,174,06:23,Elon,Columbia,Elon,Raúl Villar,"Raúl Villar, rebound defensive",28-18,player_event,179,Raúl Villar defensive rebound,1,383.0,rebound,defensive,player,False
+6652716,1st Half,208,04:15,Elon,Columbia,Columbia,Team,"Team, rebound defensive",30-23,player_event,212,Team defensive rebound,1,255.0,rebound,defensive,team,False
+6652716,1st Half,213,03:17,Elon,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, rebound defensive",30-25,player_event,218,Hampton Sanders defensive rebound,1,197.0,rebound,defensive,player,False
+6652716,1st Half,235,01:50,Elon,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, rebound defensive",34-27,player_event,239,Hampton Sanders defensive rebound,1,110.0,rebound,defensive,player,False
+6652716,1st Half,241,01:12,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, rebound defensive",36-27,player_event,246,Joshua Dalton defensive rebound,1,72.0,rebound,defensive,player,False
+6652716,1st Half,254,00:33,Elon,Columbia,Elon,Team,"Team, rebound defensive",38-28,player_event,258,Team defensive rebound,1,33.0,rebound,defensive,team,False
+6652716,2nd Half,15,19:22,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",42-30,player_event,16,Connor Igoe defensive rebound,2,1162.0,rebound,defensive,player,False
+6652716,2nd Half,17,19:14,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, rebound defensive",42-30,player_event,19,Hunter Harding defensive rebound,2,1154.0,rebound,defensive,player,False
+6652716,2nd Half,24,17:34,Elon,Columbia,Elon,Team,"Team, rebound defensive",47-34,player_event,27,Team defensive rebound,2,1054.0,rebound,defensive,team,False
+6652716,2nd Half,27,17:18,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",47-34,player_event,31,Connor Igoe defensive rebound,2,1038.0,rebound,defensive,player,False
+6652716,2nd Half,30,17:01,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",47-36,player_event,35,Connor Igoe defensive rebound,2,1021.0,rebound,defensive,player,False
+6652716,2nd Half,43,16:10,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, rebound defensive",49-38,player_event,48,Joshua Dalton defensive rebound,2,970.0,rebound,defensive,player,False
+6652716,2nd Half,59,15:05,Elon,Columbia,Elon,Cam Thrower,"Cam Thrower, rebound defensive",52-41,player_event,63,Cam Thrower defensive rebound,2,905.0,rebound,defensive,player,False
+6652716,2nd Half,61,14:42,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, rebound defensive",52-41,player_event,66,Mason Ritter defensive rebound,2,882.0,rebound,defensive,player,False
+6652716,2nd Half,74,13:45,Elon,Columbia,Elon,Caleb Zhu,"Caleb Zhu, rebound defensive",54-43,player_event,78,Caleb Zhu defensive rebound,2,825.0,rebound,defensive,player,False
+6652716,2nd Half,86,12:19,Elon,Columbia,Columbia,Gerard O'Keefe,"Gerard O'Keefe, rebound defensive",58-45,player_event,90,Gerard O'Keefe defensive rebound,2,739.0,rebound,defensive,player,False
+6652716,2nd Half,104,10:30,Elon,Columbia,Elon,Iker Garmendia,"Iker Garmendia, rebound defensive",60-50,player_event,109,Iker Garmendia defensive rebound,2,630.0,rebound,defensive,player,False
+6652716,2nd Half,124,08:44,Elon,Columbia,Elon,Cam Thrower,"Cam Thrower, rebound defensive",64-54,player_event,127,Cam Thrower defensive rebound,2,524.0,rebound,defensive,player,False
+6652716,2nd Half,128,08:05,Elon,Columbia,Columbia,Mason Ritter,"Mason Ritter, rebound defensive",67-54,player_event,132,Mason Ritter defensive rebound,2,485.0,rebound,defensive,player,False
+6652716,2nd Half,134,08:04,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, rebound defensive",67-54,player_event,137,Joshua Dalton defensive rebound,2,484.0,rebound,defensive,player,False
+6652716,2nd Half,154,06:51,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",71-57,player_event,156,Connor Igoe defensive rebound,2,411.0,rebound,defensive,player,False
+6652716,2nd Half,156,06:45,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",71-57,player_event,159,Connor Igoe defensive rebound,2,405.0,rebound,defensive,player,False
+6652716,2nd Half,160,06:17,Elon,Columbia,Columbia,Hampton Sanders,"Hampton Sanders, rebound defensive",71-59,player_event,163,Hampton Sanders defensive rebound,2,377.0,rebound,defensive,player,False
+6652716,2nd Half,168,05:46,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, rebound defensive",71-59,player_event,171,Hunter Harding defensive rebound,2,346.0,rebound,defensive,player,False
+6652716,2nd Half,170,05:46,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, rebound defensive",71-59,player_event,174,Hunter Harding defensive rebound,2,346.0,rebound,defensive,player,False
+6652716,2nd Half,174,05:43,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, rebound defensive",71-59,player_event,178,Joshua Dalton defensive rebound,2,343.0,rebound,defensive,player,False
+6652716,2nd Half,191,04:05,Elon,Columbia,Elon,Caleb Zhu,"Caleb Zhu, rebound defensive",77-61,player_event,195,Caleb Zhu defensive rebound,2,245.0,rebound,defensive,player,False
+6652716,2nd Half,209,02:59,Elon,Columbia,Columbia,Josh Pratt,"Josh Pratt, rebound defensive",79-65,player_event,212,Josh Pratt defensive rebound,2,179.0,rebound,defensive,player,False
+6652716,2nd Half,224,02:07,Elon,Columbia,Columbia,Connor Igoe,"Connor Igoe, rebound defensive",81-67,player_event,227,Connor Igoe defensive rebound,2,127.0,rebound,defensive,player,False
+6652716,2nd Half,230,01:22,Elon,Columbia,Elon,Bryson Cokley,"Bryson Cokley, rebound defensive",81-69,player_event,234,Bryson Cokley defensive rebound,2,82.0,rebound,defensive,player,False
+6652716,2nd Half,232,01:19,Elon,Columbia,Columbia,Michael Madueme,"Michael Madueme, rebound defensive",81-69,player_event,237,Michael Madueme defensive rebound,2,79.0,rebound,defensive,player,False
+6652716,2nd Half,242,00:43,Elon,Columbia,Elon,Hunter Harding,"Hunter Harding, rebound defensive",81-69,player_event,247,Hunter Harding defensive rebound,2,43.0,rebound,defensive,player,False
+6652716,2nd Half,245,00:31,Elon,Columbia,Columbia,Josiah Cunningham,"Josiah Cunningham, rebound defensive",83-69,player_event,251,Josiah Cunningham defensive rebound,2,31.0,rebound,defensive,player,False
+6652716,2nd Half,252,00:27,Elon,Columbia,Columbia,Douglas Langford,"Douglas Langford, rebound defensive",84-71,player_event,257,Douglas Langford defensive rebound,2,27.0,rebound,defensive,player,False
+6652716,2nd Half,254,00:18,Elon,Columbia,Elon,Joshua Dalton,"Joshua Dalton, rebound defensive",84-71,player_event,260,Joshua Dalton defensive rebound,2,18.0,rebound,defensive,player,False

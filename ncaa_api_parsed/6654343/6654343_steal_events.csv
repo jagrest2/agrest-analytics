@@ -1,0 +1,14 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654343,1st Half,5,19:17,Bellarmine,Miami (OH),Bellarmine,Sam Donald,"Sam Donald, steal",0-0,player_event,6,Antwone Woolfolk turnover (bad pass) (Sam Donald steals),1,1157.0,steal
+6654343,1st Half,13,17:47,Bellarmine,Miami (OH),Miami (OH),Evan Ipsaro,"Evan Ipsaro, steal",2-2,player_event,14,Jacob Wassler turnover (bad pass) (Evan Ipsaro steals),1,1067.0,steal
+6654343,1st Half,79,12:20,Bellarmine,Miami (OH),Bellarmine,Tyler Doyle,"Tyler Doyle, steal",14-12,player_event,83,Antwone Woolfolk turnover (bad pass) (Tyler Doyle steals),1,740.0,steal
+6654343,1st Half,104,09:51,Bellarmine,Miami (OH),Miami (OH),Antwone Woolfolk,"Antwone Woolfolk, steal",14-17,player_event,110,Sam Donald turnover (bad pass) (Antwone Woolfolk steals),1,591.0,steal
+6654343,1st Half,120,09:28,Bellarmine,Miami (OH),Miami (OH),Stevie Elam,"Stevie Elam, steal",14-17,player_event,126,Evan Harrell turnover (lost ball) (Stevie Elam steals),1,568.0,steal
+6654343,1st Half,182,04:05,Bellarmine,Miami (OH),Miami (OH),Evan Ipsaro,"Evan Ipsaro, steal",19-31,player_event,197,DeMarcus Surratt turnover (lost ball) (Evan Ipsaro steals),1,245.0,steal
+6654343,1st Half,211,01:37,Bellarmine,Miami (OH),Bellarmine,Kenyon Goodin,"Kenyon Goodin, steal",23-33,player_event,231,Leshawn Stowers turnover (bad pass) (Kenyon Goodin steals),1,97.0,steal
+6654343,2nd Half,98,12:34,Bellarmine,Miami (OH),Miami (OH),Almar Atlason,"Almar Atlason, steal",47-54,player_event,103,Evan Harrell turnover (lost ball) (Almar Atlason steals),2,754.0,steal
+6654343,2nd Half,116,10:51,Bellarmine,Miami (OH),Miami (OH),Antwone Woolfolk,"Antwone Woolfolk, steal",51-57,player_event,122,Evan Harrell turnover (lost ball) (Antwone Woolfolk steals),2,651.0,steal
+6654343,2nd Half,172,06:01,Bellarmine,Miami (OH),Bellarmine,Julius Gizzi,"Julius Gizzi, steal",60-66,player_event,182,Evan Ipsaro turnover (bad pass) (Julius Gizzi steals),2,361.0,steal
+6654343,2nd Half,174,05:50,Bellarmine,Miami (OH),Miami (OH),Evan Ipsaro,"Evan Ipsaro, steal",60-66,player_event,184,Kenyon Goodin turnover (bad pass) (Evan Ipsaro steals),2,350.0,steal
+6654343,2nd Half,231,00:29,Bellarmine,Miami (OH),Bellarmine,Tyler Doyle,"Tyler Doyle, steal",71-78,player_event,242,Kyle Waltz turnover (lost ball) (Tyler Doyle steals),2,29.0,steal
+6654343,2nd Half,251,00:10,Bellarmine,Miami (OH),Bellarmine,Jacob Wassler,"Jacob Wassler, steal",73-80,player_event,262,Antwone Woolfolk turnover (bad pass) (Jacob Wassler steals),2,10.0,steal

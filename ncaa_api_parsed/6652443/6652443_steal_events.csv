@@ -1,0 +1,16 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6652443,1st Half,48,16:05,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, steal",6-2,player_event,53,Dimitri Clerc turnover (lost ball) (Donovan Oday steals),1,965.0,steal
+6652443,1st Half,53,15:38,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, steal",6-5,player_event,57,Jordan Clayton turnover (lost ball) (Donovan Oday steals),1,938.0,steal
+6652443,1st Half,71,14:19,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, steal",6-9,player_event,75,Heimir Helgason turnover (lost ball) (Donovan Oday steals),1,859.0,steal
+6652443,1st Half,202,03:13,Massachusetts,Troy,Massachusetts,Cheick Sylla,"Cheick Sylla, steal",32-27,player_event,217,Donovan Oday turnover (lost ball) (Cheick Sylla steals),1,193.0,steal
+6652443,1st Half,233,00:01,Massachusetts,Troy,Massachusetts,Dimitri Clerc,"Dimitri Clerc, steal",38-28,player_event,249,Cauã Pacheco turnover (lost ball) (Dimitri Clerc steals),1,1.0,steal
+6652443,2nd Half,16,19:21,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, steal",41-28,player_event,16,Jacoi Hutchinson turnover (bad pass) (Danny Carbuccia steals),2,1161.0,steal
+6652443,2nd Half,31,17:59,Massachusetts,Troy,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, steal",45-28,player_event,32,Danny Carbuccia turnover (lost ball) (Mobi Ikegwuruka steals),2,1079.0,steal
+6652443,2nd Half,33,17:56,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, steal",45-28,player_event,34,Mobi Ikegwuruka turnover (lost ball) (Danny Carbuccia steals),2,1076.0,steal
+6652443,2nd Half,91,12:50,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, steal",56-36,player_event,101,Junjie Wang turnover (lost ball) (Donovan Oday steals),2,770.0,steal
+6652443,2nd Half,94,12:38,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, steal",56-38,player_event,104,Danny Carbuccia turnover (lost ball) (Donovan Oday steals),2,758.0,steal
+6652443,2nd Half,137,08:52,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, steal",63-46,player_event,147,"Dwayne Wimbley, Jr. turnover (bad pass) (Cauã Pacheco steals)",2,532.0,steal
+6652443,2nd Half,149,08:18,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., steal",65-46,player_event,160,"Evan Griffin turnover (bad pass) (Dwayne Wimbley, Jr. steals)",2,498.0,steal
+6652443,2nd Half,153,07:50,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, steal",65-46,player_event,164,Junjie Wang turnover (lost ball) (Cauã Pacheco steals),2,470.0,steal
+6652443,2nd Half,182,05:33,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, steal",65-52,player_event,195,Junjie Wang turnover (bad pass) (Donovan Oday steals),2,333.0,steal
+6652443,2nd Half,213,01:52,Massachusetts,Troy,Troy,Sam Walters,"Sam Walters, steal",67-57,player_event,233,Junjie Wang turnover (lost ball) (Sam Walters steals),2,112.0,steal

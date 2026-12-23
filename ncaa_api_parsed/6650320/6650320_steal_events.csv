@@ -1,0 +1,15 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650320,1st Half,14,18:46,Oakland,Stanford,Oakland,Belal El Shakery,"Belal El Shakery, steal",0-2,player_event,15,Julius Price turnover (lost ball) (Belal El Shakery steals),1,1126.0,steal
+6650320,1st Half,34,16:53,Oakland,Stanford,Oakland,Chris Fields Jr.,"Chris Fields Jr., steal",6-5,player_event,38,Julius Price turnover (lost ball) (Chris Fields Jr. steals),1,1013.0,steal
+6650320,1st Half,44,15:05,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, steal",8-7,player_event,51,Chris Fields Jr. turnover (lost ball) (Nick Townsend steals),1,905.0,steal
+6650320,1st Half,112,09:56,Oakland,Stanford,Oakland,Chris Fields Jr.,"Chris Fields Jr., steal",15-17,player_event,127,Christian Bliss turnover (bad pass) (Chris Fields Jr. steals),1,596.0,steal
+6650320,1st Half,148,06:23,Oakland,Stanford,Stanford,Aidan Cammann,"Aidan Cammann, steal",20-25,player_event,168,Belal El Shakery turnover (lost ball) (Aidan Cammann steals),1,383.0,steal
+6650320,1st Half,164,05:11,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, steal",20-29,player_event,184,Chris Fields Jr. turnover (lost ball) (Nick Townsend steals),1,311.0,steal
+6650320,1st Half,166,05:04,Oakland,Stanford,Oakland,RJ Taylor,"RJ Taylor, steal",20-29,player_event,186,Nick Townsend turnover (lost ball) (RJ Taylor steals),1,304.0,steal
+6650320,1st Half,207,01:30,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, steal",31-36,player_event,228,William Kassi turnover (lost ball) (Nick Townsend steals),1,90.0,steal
+6650320,2nd Half,22,17:52,Oakland,Stanford,Oakland,Nassim Mashhour,"Nassim Mashhour, steal",37-40,player_event,25,Aziz Olajuwon turnover (bad pass) (Nassim Mashhour steals),2,1072.0,steal
+6650320,2nd Half,71,12:23,Oakland,Stanford,Stanford,Isaiah Rogers,"Isaiah Rogers, steal",43-51,player_event,75,Belal El Shakery turnover (lost ball) (Isaiah Rogers steals),2,743.0,steal
+6650320,2nd Half,123,07:41,Oakland,Stanford,Oakland,Warren Marshall IV,"Warren Marshall IV, steal",53-64,player_event,127,Julius Price turnover (lost ball) (Warren Marshall IV steals),2,461.0,steal
+6650320,2nd Half,137,06:57,Oakland,Stanford,Stanford,Aidan Cammann,"Aidan Cammann, steal",53-64,player_event,140,Nassim Mashhour turnover (lost ball) (Aidan Cammann steals),2,417.0,steal
+6650320,2nd Half,181,04:08,Oakland,Stanford,Stanford,Christian Bliss,"Christian Bliss, steal",61-71,player_event,181,Chris Fields Jr. turnover (bad pass) (Christian Bliss steals),2,248.0,steal
+6650320,2nd Half,219,01:13,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, steal",62-77,player_event,220,Belal El Shakery turnover (lost ball) (Nick Townsend steals),2,73.0,steal

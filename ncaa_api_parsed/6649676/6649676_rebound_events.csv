@@ -1,0 +1,87 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6649676,1st Half,14,17:55,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, rebound defensive",6-4,player_event,14,Gasper Kocevar defensive rebound,1,1075.0,rebound,defensive,player,False
+6649676,1st Half,17,17:18,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, rebound defensive",9-4,player_event,18,Cedric Taylor III defensive rebound,1,1038.0,rebound,defensive,player,False
+6649676,1st Half,22,16:40,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",9-4,player_event,24,Jack Sullivan defensive rebound,1,1000.0,rebound,defensive,player,False
+6649676,1st Half,29,16:10,Howard,Yale,Howard,Team,"Team, rebound defensive",9-6,player_event,30,Team defensive rebound,1,970.0,rebound,defensive,team,False
+6649676,1st Half,33,15:43,Howard,Yale,Howard,Drew Harris,"Drew Harris, rebound defensive",10-6,player_event,35,Drew Harris defensive rebound,1,943.0,rebound,defensive,player,False
+6649676,1st Half,35,15:33,Howard,Yale,Yale,Riley Fox,"Riley Fox, rebound defensive",10-6,player_event,38,Riley Fox defensive rebound,1,933.0,rebound,defensive,player,False
+6649676,1st Half,39,14:59,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, rebound defensive",10-8,player_event,43,Gasper Kocevar defensive rebound,1,899.0,rebound,defensive,player,False
+6649676,1st Half,46,14:36,Howard,Yale,Howard,Drew Harris,"Drew Harris, rebound defensive",10-8,player_event,51,Drew Harris defensive rebound,1,876.0,rebound,defensive,player,False
+6649676,1st Half,52,13:37,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",10-11,player_event,58,Daniel Ogunyemi defensive rebound,1,817.0,rebound,defensive,player,False
+6649676,1st Half,71,12:29,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, rebound defensive",10-13,player_event,76,Trevor Mullin defensive rebound,1,749.0,rebound,defensive,player,False
+6649676,1st Half,73,12:19,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",10-13,player_event,79,Jack Sullivan defensive rebound,1,739.0,rebound,defensive,player,False
+6649676,1st Half,77,11:47,Howard,Yale,Howard,Drew Harris,"Drew Harris, rebound defensive",10-16,player_event,84,Drew Harris defensive rebound,1,707.0,rebound,defensive,player,False
+6649676,1st Half,79,11:46,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",10-16,player_event,87,Courtney Wallace defensive rebound,1,706.0,rebound,defensive,player,False
+6649676,1st Half,96,10:28,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, rebound defensive",13-21,player_event,105,Trevor Mullin defensive rebound,1,628.0,rebound,defensive,player,False
+6649676,1st Half,98,10:18,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, rebound defensive",13-21,player_event,108,Cedric Taylor III defensive rebound,1,618.0,rebound,defensive,player,False
+6649676,1st Half,100,10:02,Howard,Yale,Howard,James Brown,"James Brown, rebound defensive",13-21,player_event,111,James Brown defensive rebound,1,602.0,rebound,defensive,player,False
+6649676,1st Half,120,08:12,Howard,Yale,Howard,James Brown,"James Brown, rebound defensive",17-23,player_event,131,James Brown defensive rebound,1,492.0,rebound,defensive,player,False
+6649676,1st Half,124,07:58,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, rebound defensive",17-23,player_event,136,Trevor Mullin defensive rebound,1,478.0,rebound,defensive,player,False
+6649676,1st Half,135,07:24,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",17-25,player_event,147,Daniel Ogunyemi defensive rebound,1,444.0,rebound,defensive,player,False
+6649676,1st Half,139,07:02,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",17-25,player_event,151,Daniel Ogunyemi defensive rebound,1,422.0,rebound,defensive,player,False
+6649676,1st Half,141,06:45,Howard,Yale,Howard,Josiah Lawson,"Josiah Lawson, rebound defensive",17-25,player_event,154,Josiah Lawson defensive rebound,1,405.0,rebound,defensive,player,False
+6649676,1st Half,143,06:34,Howard,Yale,Howard,Team,"Team, rebound defensive",17-25,player_event,157,Team defensive rebound,1,394.0,rebound,defensive,team,False
+6649676,1st Half,147,06:18,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",17-25,player_event,162,Courtney Wallace defensive rebound,1,378.0,rebound,defensive,player,False
+6649676,1st Half,149,06:11,Howard,Yale,Howard,Alex Cotton,"Alex Cotton, rebound defensive",17-25,player_event,165,Alex Cotton defensive rebound,1,371.0,rebound,defensive,player,False
+6649676,1st Half,153,05:37,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",20-25,player_event,170,Jack Sullivan defensive rebound,1,337.0,rebound,defensive,player,False
+6649676,1st Half,166,04:39,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",20-30,player_event,182,Courtney Wallace defensive rebound,1,279.0,rebound,defensive,player,False
+6649676,1st Half,168,04:25,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",20-30,player_event,185,Daniel Ogunyemi defensive rebound,1,265.0,rebound,defensive,player,False
+6649676,1st Half,170,04:24,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",20-30,player_event,188,Courtney Wallace defensive rebound,1,264.0,rebound,defensive,player,False
+6649676,1st Half,174,04:05,Howard,Yale,Howard,Jeremiah Johnson,"Jeremiah Johnson, rebound defensive",20-33,player_event,193,Jeremiah Johnson defensive rebound,1,245.0,rebound,defensive,player,False
+6649676,1st Half,183,02:24,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",26-38,player_event,203,Courtney Wallace defensive rebound,1,144.0,rebound,defensive,player,False
+6649676,1st Half,194,02:14,Howard,Yale,Yale,Jonas Oware,"Jonas Oware, rebound defensive",26-38,player_event,215,Jonas Oware defensive rebound,1,134.0,rebound,defensive,player,False
+6649676,1st Half,196,01:43,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, rebound defensive",26-38,player_event,218,Cedric Taylor III defensive rebound,1,103.0,rebound,defensive,player,False
+6649676,1st Half,198,01:31,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, rebound defensive",26-38,player_event,221,Cedric Taylor III defensive rebound,1,91.0,rebound,defensive,player,False
+6649676,1st Half,200,01:30,Howard,Yale,Yale,Jonas Oware,"Jonas Oware, rebound defensive",26-38,player_event,224,Jonas Oware defensive rebound,1,90.0,rebound,defensive,player,False
+6649676,1st Half,202,01:23,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",26-38,player_event,227,Jack Sullivan defensive rebound,1,83.0,rebound,defensive,player,False
+6649676,1st Half,204,01:18,Howard,Yale,Howard,Cedric Taylor III,"Cedric Taylor III, rebound defensive",26-38,player_event,230,Cedric Taylor III defensive rebound,1,78.0,rebound,defensive,player,False
+6649676,1st Half,210,00:44,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",28-38,player_event,237,Daniel Ogunyemi defensive rebound,1,44.0,rebound,defensive,player,False
+6649676,2nd Half,14,18:37,Howard,Yale,Howard,James Brown,"James Brown, rebound defensive",30-42,player_event,13,James Brown defensive rebound,2,1117.0,rebound,defensive,player,False
+6649676,2nd Half,16,18:24,Howard,Yale,Howard,James Brown,"James Brown, rebound defensive",30-42,player_event,16,James Brown defensive rebound,2,1104.0,rebound,defensive,player,False
+6649676,2nd Half,18,18:20,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",30-42,player_event,19,Jack Sullivan defensive rebound,2,1100.0,rebound,defensive,player,False
+6649676,2nd Half,30,16:22,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, rebound defensive",35-44,player_event,31,Cam Gillus defensive rebound,2,982.0,rebound,defensive,player,False
+6649676,2nd Half,37,15:46,Howard,Yale,Howard,Team,"Team, rebound defensive",35-44,player_event,39,Team defensive rebound,2,946.0,rebound,defensive,team,False
+6649676,2nd Half,49,14:54,Howard,Yale,Howard,Alex Cotton,"Alex Cotton, rebound defensive",39-44,player_event,51,Alex Cotton defensive rebound,2,894.0,rebound,defensive,player,False
+6649676,2nd Half,51,14:34,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",39-44,player_event,54,Courtney Wallace defensive rebound,2,874.0,rebound,defensive,player,False
+6649676,2nd Half,57,14:17,Howard,Yale,Howard,Team,"Team, rebound defensive",39-47,player_event,59,Team defensive rebound,2,857.0,rebound,defensive,team,False
+6649676,2nd Half,67,14:15,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",39-47,player_event,69,Courtney Wallace defensive rebound,2,855.0,rebound,defensive,player,False
+6649676,2nd Half,78,13:16,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",39-47,player_event,79,Daniel Ogunyemi defensive rebound,2,796.0,rebound,defensive,player,False
+6649676,2nd Half,80,13:16,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",39-47,player_event,82,Courtney Wallace defensive rebound,2,796.0,rebound,defensive,player,False
+6649676,2nd Half,86,12:55,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",39-47,player_event,88,Courtney Wallace defensive rebound,2,775.0,rebound,defensive,player,False
+6649676,2nd Half,96,12:15,Howard,Yale,Howard,James Brown,"James Brown, rebound defensive",41-50,player_event,98,James Brown defensive rebound,2,735.0,rebound,defensive,player,False
+6649676,2nd Half,102,11:58,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, rebound defensive",41-50,player_event,105,Jordan Brathwaite defensive rebound,2,718.0,rebound,defensive,player,False
+6649676,2nd Half,106,11:25,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, rebound defensive",41-52,player_event,110,Gasper Kocevar defensive rebound,2,685.0,rebound,defensive,player,False
+6649676,2nd Half,110,10:59,Howard,Yale,Yale,Connor May,"Connor May, rebound defensive",41-52,player_event,115,Connor May defensive rebound,2,659.0,rebound,defensive,player,False
+6649676,2nd Half,112,10:58,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, rebound defensive",41-52,player_event,118,Cam Gillus defensive rebound,2,658.0,rebound,defensive,player,False
+6649676,2nd Half,116,10:45,Howard,Yale,Yale,Riley Fox,"Riley Fox, rebound defensive",41-52,player_event,123,Riley Fox defensive rebound,2,645.0,rebound,defensive,player,False
+6649676,2nd Half,118,10:40,Howard,Yale,Yale,Team,"Team, rebound defensive",41-52,player_event,126,Team defensive rebound,2,640.0,rebound,defensive,team,False
+6649676,2nd Half,126,10:15,Howard,Yale,Howard,Jeremiah Johnson,"Jeremiah Johnson, rebound defensive",41-52,player_event,135,Jeremiah Johnson defensive rebound,2,615.0,rebound,defensive,player,False
+6649676,2nd Half,135,09:19,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, rebound defensive",41-55,player_event,144,Trevor Mullin defensive rebound,2,559.0,rebound,defensive,player,False
+6649676,2nd Half,137,08:49,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, rebound defensive",41-55,player_event,147,Gasper Kocevar defensive rebound,2,529.0,rebound,defensive,player,False
+6649676,2nd Half,142,08:27,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",41-55,player_event,153,Daniel Ogunyemi defensive rebound,2,507.0,rebound,defensive,player,False
+6649676,2nd Half,144,08:22,Howard,Yale,Yale,Jeannot Basima,"Jeannot Basima, rebound defensive",41-55,player_event,156,Jeannot Basima defensive rebound,2,502.0,rebound,defensive,player,False
+6649676,2nd Half,150,08:21,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, rebound defensive",41-56,player_event,161,Gasper Kocevar defensive rebound,2,501.0,rebound,defensive,player,False
+6649676,2nd Half,154,08:12,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",41-56,player_event,164,Jack Sullivan defensive rebound,2,492.0,rebound,defensive,player,False
+6649676,2nd Half,156,07:48,Howard,Yale,Howard,Gasper Kocevar,"Gasper Kocevar, rebound defensive",41-56,player_event,167,Gasper Kocevar defensive rebound,2,468.0,rebound,defensive,player,False
+6649676,2nd Half,168,06:32,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, rebound defensive",46-60,player_event,179,Trevor Mullin defensive rebound,2,392.0,rebound,defensive,player,False
+6649676,2nd Half,181,06:12,Howard,Yale,Yale,Courtney Wallace,"Courtney Wallace, rebound defensive",48-60,player_event,191,Courtney Wallace defensive rebound,2,372.0,rebound,defensive,player,False
+6649676,2nd Half,183,05:41,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, rebound defensive",48-60,player_event,194,Jordan Brathwaite defensive rebound,2,341.0,rebound,defensive,player,False
+6649676,2nd Half,199,04:38,Howard,Yale,Howard,Calvin Robins Jr.,"Calvin Robins Jr., rebound defensive",51-62,player_event,210,Calvin Robins Jr. defensive rebound,2,278.0,rebound,defensive,player,False
+6649676,2nd Half,201,04:28,Howard,Yale,Howard,Drew Harris,"Drew Harris, rebound defensive",51-62,player_event,213,Drew Harris defensive rebound,2,268.0,rebound,defensive,player,False
+6649676,2nd Half,219,03:44,Howard,Yale,Howard,Cam Gillus,"Cam Gillus, rebound defensive",54-64,player_event,230,Cam Gillus defensive rebound,2,224.0,rebound,defensive,player,False
+6649676,2nd Half,221,03:41,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",54-64,player_event,232,Jack Sullivan defensive rebound,2,221.0,rebound,defensive,player,False
+6649676,2nd Half,227,03:18,Howard,Yale,Howard,Team,"Team, rebound defensive",54-66,player_event,236,Team defensive rebound,2,198.0,rebound,defensive,team,False
+6649676,2nd Half,233,03:17,Howard,Yale,Yale,Jack Sullivan,"Jack Sullivan, rebound defensive",54-66,player_event,242,Jack Sullivan defensive rebound,2,197.0,rebound,defensive,player,False
+6649676,2nd Half,243,02:43,Howard,Yale,Howard,Drew Harris,"Drew Harris, rebound defensive",54-66,player_event,253,Drew Harris defensive rebound,2,163.0,rebound,defensive,player,False
+6649676,2nd Half,252,02:42,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, rebound defensive",56-66,player_event,261,Jordan Brathwaite defensive rebound,2,162.0,rebound,defensive,player,False
+6649676,2nd Half,254,02:15,Howard,Yale,Howard,Alex Cotton,"Alex Cotton, rebound defensive",56-66,player_event,264,Alex Cotton defensive rebound,2,135.0,rebound,defensive,player,False
+6649676,2nd Half,256,02:11,Howard,Yale,Howard,Team,"Team, rebound defensive",56-66,player_event,267,Team defensive rebound,2,131.0,rebound,defensive,team,False
+6649676,2nd Half,262,01:59,Howard,Yale,Yale,Riley Fox,"Riley Fox, rebound defensive",56-66,player_event,274,Riley Fox defensive rebound,2,119.0,rebound,defensive,player,False
+6649676,2nd Half,280,01:28,Howard,Yale,Yale,Jordan Brathwaite,"Jordan Brathwaite, rebound defensive",58-68,player_event,292,Jordan Brathwaite defensive rebound,2,88.0,rebound,defensive,player,False
+6649676,2nd Half,284,01:24,Howard,Yale,Yale,Team,"Team, rebound defensive",58-68,player_event,295,Team defensive rebound,2,84.0,rebound,defensive,team,False
+6649676,2nd Half,286,01:10,Howard,Yale,Howard,Drew Harris,"Drew Harris, rebound defensive",58-69,player_event,298,Drew Harris defensive rebound,2,70.0,rebound,defensive,player,False
+6649676,2nd Half,304,00:31,Howard,Yale,Yale,Trevor Mullin,"Trevor Mullin, rebound defensive",60-71,player_event,315,Trevor Mullin defensive rebound,2,31.0,rebound,defensive,player,False
+6649676,2nd Half,306,00:24,Howard,Yale,Howard,James Brown,"James Brown, rebound defensive",60-71,player_event,318,James Brown defensive rebound,2,24.0,rebound,defensive,player,False
+6649676,2nd Half,318,00:15,Howard,Yale,Yale,Team,"Team, rebound defensive",62-71,player_event,329,Team defensive rebound,2,15.0,rebound,defensive,team,False
+6649676,2nd Half,322,00:07,Howard,Yale,Howard,Drew Harris,"Drew Harris, rebound defensive",62-72,player_event,334,Drew Harris defensive rebound,2,7.0,rebound,defensive,player,False
+6649676,2nd Half,324,00:01,Howard,Yale,Yale,Daniel Ogunyemi,"Daniel Ogunyemi, rebound defensive",62-72,player_event,337,Daniel Ogunyemi defensive rebound,2,1.0,rebound,defensive,player,False

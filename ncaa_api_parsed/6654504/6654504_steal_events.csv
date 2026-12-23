@@ -1,0 +1,15 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654504,1st Half,86,11:16,Hofstra,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, steal",11-14,player_event,95,Nick Jefferson turnover (bad pass) (Ethan Sabec steals),1,676.0,steal
+6654504,1st Half,103,09:24,Hofstra,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, steal",13-16,player_event,112,Joshua DeCady turnover (lost ball) (Jackson Hicke steals),1,564.0,steal
+6654504,1st Half,126,07:47,Hofstra,Princeton,Princeton,Jacob Huggins,"Jacob Huggins, steal",13-18,player_event,138,Tanner Thomas turnover (bad pass) (Jacob Huggins steals),1,467.0,steal
+6654504,1st Half,135,07:27,Hofstra,Princeton,Hofstra,Spence Wewe,"Spence Wewe, steal",13-18,player_event,147,Malik Abdullahi turnover (bad pass) (Spence Wewe steals),1,447.0,steal
+6654504,1st Half,201,00:47,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, steal",28-23,player_event,221,Justin Moore turnover (bad pass) (Dalen Davis steals),1,47.0,steal
+6654504,2nd Half,37,16:43,Hofstra,Princeton,Hofstra,Tanner Thomas,"Tanner Thomas, steal",32-28,player_event,40,Jackson Hicke turnover (lost ball) (Tanner Thomas steals),2,1003.0,steal
+6654504,2nd Half,49,15:45,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, steal",35-28,player_event,53,Trey Boyd III turnover (bad pass) (Landon Clark steals),2,945.0,steal
+6654504,2nd Half,102,13:04,Hofstra,Princeton,Hofstra,Imanuel Zorgvol,"Imanuel Zorgvol, steal",43-31,player_event,108,Dalen Davis turnover (lost ball) (Imanuel Zorgvol steals),2,784.0,steal
+6654504,2nd Half,104,12:42,Hofstra,Princeton,Princeton,Christopher Kirkpatrick,"Christopher Kirkpatrick, steal",43-31,player_event,110,Tanner Thomas turnover (bad pass) (Christopher Kirkpatrick steals),2,762.0,steal
+6654504,2nd Half,132,09:27,Hofstra,Princeton,Hofstra,Trey Boyd III,"Trey Boyd III, steal",47-39,player_event,142,Landon Clark turnover (bad pass) (Trey Boyd III steals),2,567.0,steal
+6654504,2nd Half,151,07:41,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, steal",49-44,player_event,161,Justin Moore turnover (lost ball) (Landon Clark steals),2,461.0,steal
+6654504,2nd Half,231,01:19,Hofstra,Princeton,Princeton,Dalen Davis,"Dalen Davis, steal",55-47,player_event,248,Tanner Thomas turnover (bad pass) (Dalen Davis steals),2,79.0,steal
+6654504,2nd Half,251,00:48,Hofstra,Princeton,Princeton,Landon Clark,"Landon Clark, steal",57-53,player_event,269,Justin Moore turnover (lost ball) (Landon Clark steals),2,48.0,steal
+6654504,2nd Half,255,00:36,Hofstra,Princeton,Princeton,Jack Stanton,"Jack Stanton, steal",57-55,player_event,273,Joshua DeCady turnover (lost ball) (Jack Stanton steals),2,36.0,steal

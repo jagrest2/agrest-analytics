@@ -1,0 +1,41 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654822,1st Half,6,18:54,Chicago St.,UIW,Chicago St.,Malek Robinson,"Malek Robinson, turnover badpass",0-3,player_event,7,Malek Robinson turnover (bad pass),1,1134.0,turnover,player,bad_pass
+6654822,1st Half,10,18:37,Chicago St.,UIW,UIW,Darrae Goodwin,"Darrae Goodwin, turnover badpass",0-3,player_event,12,Darrae Goodwin turnover (bad pass),1,1117.0,turnover,player,bad_pass
+6654822,1st Half,14,18:09,Chicago St.,UIW,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover badpass",0-3,player_event,17,Will Lovings-Watts turnover (bad pass),1,1089.0,turnover,player,bad_pass
+6654822,1st Half,18,18:02,Chicago St.,UIW,UIW,Godswill Erheriene,"Godswill Erheriene, turnover offensive",0-3,player_event,22,Godswill Erheriene turnover (offensive foul),1,1082.0,turnover,player,offensive
+6654822,1st Half,29,17:11,Chicago St.,UIW,Chicago St.,Najee Graham,"Najee Graham, turnover out of bounds",0-3,player_event,32,Najee Graham turnover (out of bounds),1,1031.0,turnover,player,other
+6654822,1st Half,37,16:06,Chicago St.,UIW,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, turnover offensive",2-3,player_event,42,Lohan Stephane Djiya turnover (offensive foul),1,966.0,turnover,player,offensive
+6654822,1st Half,42,15:43,Chicago St.,UIW,UIW,Darrae Goodwin,"Darrae Goodwin, turnover out of bounds",2-3,player_event,48,Darrae Goodwin turnover (out of bounds),1,943.0,turnover,player,other
+6654822,1st Half,50,15:32,Chicago St.,UIW,Chicago St.,Davius Loury,"Davius Loury, turnover badpass",2-3,player_event,56,Davius Loury turnover (bad pass),1,932.0,turnover,player,bad_pass
+6654822,1st Half,64,14:46,Chicago St.,UIW,UIW,Team,"Team, turnover offensive",4-5,player_event,69,Team turnover (offensive foul),1,886.0,turnover,team,offensive
+6654822,1st Half,73,14:18,Chicago St.,UIW,Chicago St.,Davius Loury,"Davius Loury, turnover lostball",5-7,player_event,78,Davius Loury turnover (lost ball),1,858.0,turnover,player,lost_ball
+6654822,1st Half,77,14:11,Chicago St.,UIW,Chicago St.,Bryan Akanmu,"Bryan Akanmu, turnover lostball",5-7,player_event,83,Bryan Akanmu turnover (lost ball),1,851.0,turnover,player,lost_ball
+6654822,1st Half,96,13:13,Chicago St.,UIW,UIW,Mekhi Connor,"Mekhi Connor, turnover badpass",7-11,player_event,101,Mekhi Connor turnover (bad pass),1,793.0,turnover,player,bad_pass
+6654822,1st Half,119,11:03,Chicago St.,UIW,Chicago St.,Kaleb Popotte,"Kaleb Popotte, turnover badpass",11-11,player_event,128,Kaleb Popotte turnover (bad pass),1,663.0,turnover,player,bad_pass
+6654822,1st Half,134,10:33,Chicago St.,UIW,UIW,Godswill Erheriene,"Godswill Erheriene, turnover lostball",11-12,player_event,143,Godswill Erheriene turnover (lost ball),1,633.0,turnover,player,lost_ball
+6654822,1st Half,166,06:56,Chicago St.,UIW,UIW,Krisnan-Cole Ioane,"Krisnan-Cole Ioane, turnover badpass",20-17,player_event,179,Krisnan-Cole Ioane turnover (bad pass),1,416.0,turnover,player,bad_pass
+6654822,1st Half,230,02:51,Chicago St.,UIW,UIW,Max Garcia-Plata,"Max Garcia-Plata, turnover lostball",29-19,player_event,247,Max Garcia-Plata turnover (lost ball),1,171.0,turnover,player,lost_ball
+6654822,1st Half,245,01:53,Chicago St.,UIW,Chicago St.,Najee Graham,"Najee Graham, turnover lostball",31-19,player_event,264,Najee Graham turnover (lost ball),1,113.0,turnover,player,lost_ball
+6654822,1st Half,274,00:04,Chicago St.,UIW,UIW,Cardinals,"Cardinals, turnover shot clock violation",34-22,player_event,293,Cardinals turnover (shot clock violation),1,4.0,turnover,player,other
+6654822,2nd Half,16,18:40,Chicago St.,UIW,Chicago St.,Malek Robinson,"Malek Robinson, turnover badpass",36-24,player_event,15,Malek Robinson turnover (bad pass),2,1120.0,turnover,player,bad_pass
+6654822,2nd Half,20,18:07,Chicago St.,UIW,Chicago St.,Mike Price,"Mike Price, turnover badpass",36-26,player_event,19,Mike Price turnover (bad pass),2,1087.0,turnover,player,bad_pass
+6654822,2nd Half,36,17:03,Chicago St.,UIW,Chicago St.,Malek Robinson,"Malek Robinson, turnover badpass",36-28,player_event,35,Malek Robinson turnover (bad pass),2,1023.0,turnover,player,bad_pass
+6654822,2nd Half,37,16:23,Chicago St.,UIW,UIW,Mekhi Connor,"Mekhi Connor, turnover lostball",36-28,player_event,36,Mekhi Connor turnover (lost ball),2,983.0,turnover,player,lost_ball
+6654822,2nd Half,40,16:00,Chicago St.,UIW,UIW,Darrae Goodwin,"Darrae Goodwin, turnover lostball",36-28,player_event,40,Darrae Goodwin turnover (lost ball),2,960.0,turnover,player,lost_ball
+6654822,2nd Half,48,15:04,Chicago St.,UIW,Chicago St.,Kaleb Popotte,"Kaleb Popotte, turnover badpass",38-31,player_event,48,Kaleb Popotte turnover (bad pass),2,904.0,turnover,player,bad_pass
+6654822,2nd Half,54,14:49,Chicago St.,UIW,Chicago St.,Malik Olafioye,"Malik Olafioye, turnover lostball",38-33,player_event,53,Malik Olafioye turnover (lost ball),2,889.0,turnover,player,lost_ball
+6654822,2nd Half,58,14:34,Chicago St.,UIW,UIW,Brandon McCreesh,"Brandon McCreesh, turnover offensive",38-33,player_event,56,Brandon McCreesh turnover (offensive foul),2,874.0,turnover,player,offensive
+6654822,2nd Half,67,14:13,Chicago St.,UIW,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover badpass",38-36,player_event,64,Will Lovings-Watts turnover (bad pass),2,853.0,turnover,player,bad_pass
+6654822,2nd Half,69,14:07,Chicago St.,UIW,UIW,Ismail Habib,"Ismail Habib, turnover out of bounds",38-36,player_event,66,Ismail Habib turnover (out of bounds),2,847.0,turnover,player,other
+6654822,2nd Half,72,13:40,Chicago St.,UIW,Chicago St.,Cougars,"Cougars, turnover shot clock violation",38-36,player_event,69,Cougars turnover (shot clock violation),2,820.0,turnover,player,other
+6654822,2nd Half,93,11:53,Chicago St.,UIW,UIW,Mekhi Connor,"Mekhi Connor, turnover badpass",38-38,player_event,89,Mekhi Connor turnover (bad pass),2,713.0,turnover,player,bad_pass
+6654822,2nd Half,111,10:00,Chicago St.,UIW,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover out of bounds",43-39,player_event,108,Will Lovings-Watts turnover (out of bounds),2,600.0,turnover,player,other
+6654822,2nd Half,112,09:58,Chicago St.,UIW,UIW,Brandon McCreesh,"Brandon McCreesh, turnover badpass",43-39,player_event,109,Brandon McCreesh turnover (bad pass),2,598.0,turnover,player,bad_pass
+6654822,2nd Half,117,09:33,Chicago St.,UIW,UIW,DJ Cason,"DJ Cason, turnover lostball",45-39,player_event,115,DJ Cason turnover (lost ball),2,573.0,turnover,player,lost_ball
+6654822,2nd Half,127,08:50,Chicago St.,UIW,UIW,Godswill Erheriene,"Godswill Erheriene, turnover badpass",47-39,player_event,125,Godswill Erheriene turnover (bad pass),2,530.0,turnover,player,bad_pass
+6654822,2nd Half,154,07:28,Chicago St.,UIW,UIW,Mekhi Connor,"Mekhi Connor, turnover out of bounds",51-41,player_event,153,Mekhi Connor turnover (out of bounds),2,448.0,turnover,player,other
+6654822,2nd Half,187,06:46,Chicago St.,UIW,Chicago St.,Kameron Foman,"Kameron Foman, turnover badpass",54-45,player_event,182,Kameron Foman turnover (bad pass),2,406.0,turnover,player,bad_pass
+6654822,2nd Half,197,05:59,Chicago St.,UIW,Chicago St.,Malik Olafioye,"Malik Olafioye, turnover lostball",54-49,player_event,194,Malik Olafioye turnover (lost ball),2,359.0,turnover,player,lost_ball
+6654822,2nd Half,230,03:33,Chicago St.,UIW,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover badpass",58-49,player_event,233,Will Lovings-Watts turnover (bad pass),2,213.0,turnover,player,bad_pass
+6654822,2nd Half,238,03:08,Chicago St.,UIW,Chicago St.,Mike Price,"Mike Price, turnover badpass",58-51,player_event,240,Mike Price turnover (bad pass),2,188.0,turnover,player,bad_pass
+6654822,2nd Half,252,02:21,Chicago St.,UIW,UIW,Max Garcia-Plata,"Max Garcia-Plata, turnover lostball",60-52,player_event,253,Max Garcia-Plata turnover (lost ball),2,141.0,turnover,player,lost_ball

@@ -1,0 +1,14 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6652400,1st Half,95,11:23,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, steal",18-12,player_event,100,Trey Lewis turnover (lost ball) (Duce Paschal steals),1,683.0,steal
+6652400,1st Half,129,08:35,Indiana St.,Ball St.,Indiana St.,EJ McQuillan,"EJ McQuillan, steal",22-17,player_event,135,Aaron Fine turnover (bad pass) (EJ McQuillan steals),1,515.0,steal
+6652400,1st Half,131,08:35,Indiana St.,Ball St.,Ball St.,Kai McGrew,"Kai McGrew, steal",22-17,player_event,137,EJ McQuillan turnover (lost ball) (Kai McGrew steals),1,515.0,steal
+6652400,1st Half,148,07:37,Indiana St.,Ball St.,Ball St.,Kai McGrew,"Kai McGrew, steal",24-17,player_event,154,Karmani Gregory turnover (bad pass) (Kai McGrew steals),1,457.0,steal
+6652400,1st Half,159,06:43,Indiana St.,Ball St.,Ball St.,Mason Jones,"Mason Jones, steal",26-19,player_event,165,Maguire Mitchell turnover (bad pass) (Mason Jones steals),1,403.0,steal
+6652400,1st Half,178,05:26,Indiana St.,Ball St.,Indiana St.,Maguire Mitchell,"Maguire Mitchell, steal",26-23,player_event,186,Sean Blake turnover (lost ball) (Maguire Mitchell steals),1,326.0,steal
+6652400,2nd Half,16,19:14,Indiana St.,Ball St.,Ball St.,Sean Blake,"Sean Blake, steal",32-39,player_event,17,Jackson Cooper turnover (bad pass) (Sean Blake steals),2,1154.0,steal
+6652400,2nd Half,71,14:22,Indiana St.,Ball St.,Indiana St.,Kade Speckman,"Kade Speckman, steal",36-51,player_event,78,Mason Jones turnover (lost ball) (Kade Speckman steals),2,862.0,steal
+6652400,2nd Half,74,13:55,Indiana St.,Ball St.,Indiana St.,Chance Puryear,"Chance Puryear, steal",38-51,player_event,81,Jazz Henderson turnover (bad pass) (Chance Puryear steals),2,835.0,steal
+6652400,2nd Half,92,12:14,Indiana St.,Ball St.,Indiana St.,Jackson Cooper,"Jackson Cooper, steal",43-53,player_event,99,Sean Blake turnover (bad pass) (Jackson Cooper steals),2,734.0,steal
+6652400,2nd Half,135,08:35,Indiana St.,Ball St.,Ball St.,Kai McGrew,"Kai McGrew, steal",50-60,player_event,141,Karmani Gregory turnover (lost ball) (Kai McGrew steals),2,515.0,steal
+6652400,2nd Half,152,07:35,Indiana St.,Ball St.,Indiana St.,Duce Paschal,"Duce Paschal, steal",52-60,player_event,159,Kai McGrew turnover (bad pass) (Duce Paschal steals),2,455.0,steal
+6652400,2nd Half,185,04:53,Indiana St.,Ball St.,Ball St.,Sean Blake,"Sean Blake, steal",60-62,player_event,192,Karmani Gregory turnover (bad pass) (Sean Blake steals),2,293.0,steal

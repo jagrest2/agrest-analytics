@@ -1,0 +1,3 @@
+team,total_seconds,players,expected_seconds,seconds_delta,total_minutes,validation
+Northwestern,12000.0,8.0,12000,0.0,200.0,PASS
+Stony Brook,,,12000,,,FAIL

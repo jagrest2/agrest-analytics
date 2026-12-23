@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650390,1st Half,73,13:31,Southeastern La.,Auburn,Auburn,Kevin Overton,"Kevin Overton, turnover lostball",10-13,player_event,79,Kevin Overton turnover (lost ball),1,811.0,turnover,player,lost_ball
+6650390,1st Half,81,13:22,Southeastern La.,Auburn,Auburn,Bukky Oboye,"Bukky Oboye, turnover out of bounds",12-13,player_event,87,Bukky Oboye turnover (out of bounds),1,802.0,turnover,player,other
+6650390,1st Half,83,12:34,Southeastern La.,Auburn,Auburn,George Kimble III,"George Kimble III, turnover lostball",14-13,player_event,89,George Kimble III turnover (lost ball),1,754.0,turnover,player,lost_ball
+6650390,1st Half,125,10:39,Southeastern La.,Auburn,Southeastern La.,"Ashley Sims, II","Ashley Sims, II, turnover lostball",14-18,player_event,131,"Ashley Sims, II turnover (lost ball)",1,639.0,turnover,player,lost_ball
+6650390,1st Half,134,10:33,Southeastern La.,Auburn,Auburn,Kolby King,"Kolby King, turnover lostball",14-18,player_event,140,Kolby King turnover (lost ball),1,633.0,turnover,player,lost_ball
+6650390,1st Half,147,09:13,Southeastern La.,Auburn,Auburn,Bukky Oboye,"Bukky Oboye, turnover offensive",17-21,player_event,154,Bukky Oboye turnover (offensive foul),1,553.0,turnover,player,offensive
+6650390,1st Half,156,07:58,Southeastern La.,Auburn,Southeastern La.,Quincy Allen,"Quincy Allen, turnover lostball",17-21,player_event,165,Quincy Allen turnover (lost ball),1,478.0,turnover,player,lost_ball
+6650390,1st Half,193,06:06,Southeastern La.,Auburn,Auburn,Kevin Overton,"Kevin Overton, turnover lostball",17-25,player_event,203,Kevin Overton turnover (lost ball),1,366.0,turnover,player,lost_ball
+6650390,1st Half,204,04:57,Southeastern La.,Auburn,Auburn,Owen Freeman,"Owen Freeman, turnover offensive",21-27,player_event,215,Owen Freeman turnover (offensive foul),1,297.0,turnover,player,offensive
+6650390,1st Half,225,03:12,Southeastern La.,Auburn,Auburn,Kevin Overton,"Kevin Overton, turnover lostball",23-31,player_event,237,Kevin Overton turnover (lost ball),1,192.0,turnover,player,lost_ball
+6650390,1st Half,227,03:10,Southeastern La.,Auburn,Southeastern La.,Tybo Bailey,"Tybo Bailey, turnover offensive",23-31,player_event,239,Tybo Bailey turnover (offensive foul),1,190.0,turnover,player,offensive
+6650390,1st Half,242,02:10,Southeastern La.,Auburn,Auburn,Kevin Overton,"Kevin Overton, turnover lostball",25-31,player_event,255,Kevin Overton turnover (lost ball),1,130.0,turnover,player,lost_ball
+6650390,1st Half,243,01:58,Southeastern La.,Auburn,Southeastern La.,Gio Sanford,"Gio Sanford, turnover lostball",25-31,player_event,256,Gio Sanford turnover (lost ball),1,118.0,turnover,player,lost_ball
+6650390,1st Half,257,01:24,Southeastern La.,Auburn,Southeastern La.,Daniel Akoue,"Daniel Akoue, turnover offensive",25-31,player_event,270,Daniel Akoue turnover (offensive foul),1,84.0,turnover,player,offensive
+6650390,2nd Half,12,19:07,Southeastern La.,Auburn,Southeastern La.,Yanis Ndjonga,"Yanis Ndjonga, turnover lostball",27-44,player_event,12,Yanis Ndjonga turnover (lost ball),2,1147.0,turnover,player,lost_ball
+6650390,2nd Half,44,16:07,Southeastern La.,Auburn,Auburn,Caleb Williams,"Caleb Williams, turnover offensive",34-52,player_event,43,Caleb Williams turnover (offensive foul),2,967.0,turnover,player,offensive
+6650390,2nd Half,62,14:33,Southeastern La.,Auburn,Southeastern La.,Tyler Rolison,"Tyler Rolison, turnover lostball",38-54,player_event,59,Tyler Rolison turnover (lost ball),2,873.0,turnover,player,lost_ball
+6650390,2nd Half,66,14:28,Southeastern La.,Auburn,Auburn,Bukky Oboye,"Bukky Oboye, turnover lostball",38-54,player_event,64,Bukky Oboye turnover (lost ball),2,868.0,turnover,player,lost_ball
+6650390,2nd Half,98,11:31,Southeastern La.,Auburn,Auburn,Kevin Overton,"Kevin Overton, turnover badpass",40-59,player_event,101,Kevin Overton turnover (bad pass),2,691.0,turnover,player,bad_pass
+6650390,2nd Half,111,11:24,Southeastern La.,Auburn,Southeastern La.,"Ashley Sims, II","Ashley Sims, II, turnover lostball",40-59,player_event,114,"Ashley Sims, II turnover (lost ball)",2,684.0,turnover,player,lost_ball
+6650390,2nd Half,118,10:26,Southeastern La.,Auburn,Southeastern La.,Tybo Bailey,"Tybo Bailey, turnover lostball",40-64,player_event,122,Tybo Bailey turnover (lost ball),2,626.0,turnover,player,lost_ball
+6650390,2nd Half,141,09:29,Southeastern La.,Auburn,Southeastern La.,Quincy Allen,"Quincy Allen, turnover lostball",40-66,player_event,143,Quincy Allen turnover (lost ball),2,569.0,turnover,player,lost_ball
+6650390,2nd Half,167,08:12,Southeastern La.,Auburn,Southeastern La.,Tyler Rolison,"Tyler Rolison, turnover lostball",42-69,player_event,169,Tyler Rolison turnover (lost ball),2,492.0,turnover,player,lost_ball
+6650390,2nd Half,191,05:51,Southeastern La.,Auburn,Southeastern La.,Lions,"Lions, turnover shot clock violation",46-76,player_event,194,Lions turnover (shot clock violation),2,351.0,turnover,player,other
+6650390,2nd Half,192,05:45,Southeastern La.,Auburn,Auburn,Kolby King,"Kolby King, turnover lostball",46-76,player_event,195,Kolby King turnover (lost ball),2,345.0,turnover,player,lost_ball
+6650390,2nd Half,195,05:23,Southeastern La.,Auburn,Auburn,Kolby King,"Kolby King, turnover lostball",48-76,player_event,198,Kolby King turnover (lost ball),2,323.0,turnover,player,lost_ball
+6650390,2nd Half,211,04:40,Southeastern La.,Auburn,Southeastern La.,Gio Sanford,"Gio Sanford, turnover lostball",51-78,player_event,215,Gio Sanford turnover (lost ball),2,280.0,turnover,player,lost_ball
+6650390,2nd Half,262,01:01,Southeastern La.,Auburn,Southeastern La.,Jackson Furman,"Jackson Furman, turnover lostball",59-90,player_event,269,Jackson Furman turnover (lost ball),2,61.0,turnover,player,lost_ball

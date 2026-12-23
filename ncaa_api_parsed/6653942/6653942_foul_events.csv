@@ -1,0 +1,103 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653942,1st Half,17,17:43,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul shooting",3-2,player_event,22,Vladimir Khryapa shooting foul (Krystian Lewis draws the foul),1,1063.0,foul_committed,shooting
+6653942,1st Half,18,17:43,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",3-2,player_event,22,Vladimir Khryapa shooting foul (Krystian Lewis draws the foul),1,1063.0,foul_drawn,
+6653942,1st Half,19,17:26,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, foul shooting",3-4,player_event,23,Josiah Moore shooting foul (Ousseynou Sambe draws the foul),1,1046.0,foul_committed,shooting
+6653942,1st Half,20,17:26,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, foulon",3-4,player_event,23,Josiah Moore shooting foul (Ousseynou Sambe draws the foul),1,1046.0,foul_drawn,
+6653942,1st Half,29,16:50,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul shooting",5-4,player_event,35,Filip Petkovski shooting foul (KJ Greene draws the foul),1,1010.0,foul_committed,shooting
+6653942,1st Half,30,16:50,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",5-4,player_event,35,Filip Petkovski shooting foul (KJ Greene draws the foul),1,1010.0,foul_drawn,
+6653942,1st Half,69,13:30,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, foul shooting",7-6,player_event,82,Josiah Moore shooting foul (Nikola Janicic draws the foul),1,810.0,foul_committed,shooting
+6653942,1st Half,70,13:30,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, foulon",7-6,player_event,82,Josiah Moore shooting foul (Nikola Janicic draws the foul),1,810.0,foul_drawn,
+6653942,1st Half,84,12:36,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foul shooting",9-8,player_event,97,Armandas Bancevicius shooting foul (Joah Chappelle draws the foul),1,756.0,foul_committed,shooting
+6653942,1st Half,85,12:36,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",9-8,player_event,97,Armandas Bancevicius shooting foul (Joah Chappelle draws the foul),1,756.0,foul_drawn,
+6653942,1st Half,88,12:19,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foul shooting",9-8,player_event,100,Krystian Lewis shooting foul (Davi Remagen draws the foul),1,739.0,foul_committed,shooting
+6653942,1st Half,89,12:19,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",9-8,player_event,100,Krystian Lewis shooting foul (Davi Remagen draws the foul),1,739.0,foul_drawn,
+6653942,1st Half,94,11:58,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foul shooting",10-8,player_event,105,Arminas Vilkas shooting foul (Ryan Blount draws the foul),1,718.0,foul_committed,shooting
+6653942,1st Half,95,11:58,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foulon",10-8,player_event,105,Arminas Vilkas shooting foul (Ryan Blount draws the foul),1,718.0,foul_drawn,
+6653942,1st Half,111,11:41,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foul personal",10-9,player_event,121,Krystian Lewis personal foul (Kaan Onat draws the foul),1,701.0,foul_committed,personal
+6653942,1st Half,112,11:41,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",10-9,player_event,121,Krystian Lewis personal foul (Kaan Onat draws the foul),1,701.0,foul_drawn,
+6653942,1st Half,115,11:36,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, foul shooting",10-9,player_event,124,TJ Nadeau shooting foul (Kaan Onat draws the foul),1,696.0,foul_committed,shooting
+6653942,1st Half,116,11:36,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",10-9,player_event,124,TJ Nadeau shooting foul (Kaan Onat draws the foul),1,696.0,foul_drawn,
+6653942,1st Half,119,11:11,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foul personal",12-12,player_event,127,Ryan Blount personal foul (Kaan Onat draws the foul),1,671.0,foul_committed,personal
+6653942,1st Half,120,11:11,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",12-12,player_event,127,Ryan Blount personal foul (Kaan Onat draws the foul),1,671.0,foul_drawn,
+6653942,1st Half,123,10:46,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, foul personal",12-12,player_event,131,TJ Nadeau personal foul (Filip Petkovski draws the foul),1,646.0,foul_committed,personal
+6653942,1st Half,124,10:46,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foulon",12-12,player_event,131,TJ Nadeau personal foul (Filip Petkovski draws the foul),1,646.0,foul_drawn,
+6653942,1st Half,130,10:13,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, foul shooting",14-15,player_event,137,Ousseynou Sambe shooting foul (KJ Greene draws the foul),1,613.0,foul_committed,shooting
+6653942,1st Half,131,10:13,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",14-15,player_event,137,Ousseynou Sambe shooting foul (KJ Greene draws the foul),1,613.0,foul_drawn,
+6653942,1st Half,151,08:22,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul personal",20-15,player_event,159,Davi Remagen personal foul (KJ Greene draws the foul),1,502.0,foul_committed,personal
+6653942,1st Half,152,08:22,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",20-15,player_event,159,Davi Remagen personal foul (KJ Greene draws the foul),1,502.0,foul_drawn,
+6653942,1st Half,159,08:11,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foul shooting",20-15,player_event,166,KJ Greene shooting foul (Davi Remagen draws the foul),1,491.0,foul_committed,shooting
+6653942,1st Half,160,08:11,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",20-15,player_event,166,KJ Greene shooting foul (Davi Remagen draws the foul),1,491.0,foul_drawn,
+6653942,1st Half,166,07:57,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul shooting",21-17,player_event,172,Davi Remagen shooting foul (Krystian Lewis draws the foul),1,477.0,foul_committed,shooting
+6653942,1st Half,167,07:57,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",21-17,player_event,172,Davi Remagen shooting foul (Krystian Lewis draws the foul),1,477.0,foul_drawn,
+6653942,1st Half,180,07:11,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, foul shooting",21-20,player_event,186,Sasha Savkov shooting foul (Tyler Ringgold draws the foul),1,431.0,foul_committed,shooting
+6653942,1st Half,181,07:11,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",21-20,player_event,186,Sasha Savkov shooting foul (Tyler Ringgold draws the foul),1,431.0,foul_drawn,
+6653942,1st Half,193,05:30,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul shooting",25-23,player_event,200,Filip Petkovski shooting foul (Joah Chappelle draws the foul),1,330.0,foul_committed,shooting
+6653942,1st Half,194,05:30,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",25-23,player_event,200,Filip Petkovski shooting foul (Joah Chappelle draws the foul),1,330.0,foul_drawn,
+6653942,1st Half,207,04:46,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul personal",25-23,player_event,214,Vladimir Khryapa personal foul (KJ Greene draws the foul),1,286.0,foul_committed,personal
+6653942,1st Half,208,04:46,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",25-23,player_event,214,Vladimir Khryapa personal foul (KJ Greene draws the foul),1,286.0,foul_drawn,
+6653942,1st Half,227,03:08,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, foul shooting",28-29,player_event,234,Nikas Stuknys shooting foul (Krystian Lewis draws the foul),1,188.0,foul_committed,shooting
+6653942,1st Half,228,03:08,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",28-29,player_event,234,Nikas Stuknys shooting foul (Krystian Lewis draws the foul),1,188.0,foul_drawn,
+6653942,2nd Half,11,19:07,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, foul shooting",37-39,player_event,11,TJ Nadeau shooting foul (Vladimir Khryapa draws the foul),2,1147.0,foul_committed,shooting
+6653942,2nd Half,12,19:07,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foulon",37-39,player_event,11,TJ Nadeau shooting foul (Vladimir Khryapa draws the foul),2,1147.0,foul_drawn,
+6653942,2nd Half,19,18:13,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul shooting",38-42,player_event,18,Vladimir Khryapa shooting foul (Tyler Ringgold draws the foul),2,1093.0,foul_committed,shooting
+6653942,2nd Half,20,18:13,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",38-42,player_event,18,Vladimir Khryapa shooting foul (Tyler Ringgold draws the foul),2,1093.0,foul_drawn,
+6653942,2nd Half,30,17:45,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foul shooting",40-42,player_event,28,Arminas Vilkas shooting foul (Tyler Ringgold draws the foul),2,1065.0,foul_committed,shooting
+6653942,2nd Half,31,17:45,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",40-42,player_event,28,Arminas Vilkas shooting foul (Tyler Ringgold draws the foul),2,1065.0,foul_drawn,
+6653942,2nd Half,57,14:33,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul personal",50-49,player_event,57,Filip Petkovski personal foul (KJ Greene draws the foul),2,873.0,foul_committed,personal
+6653942,2nd Half,58,14:33,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foulon",50-49,player_event,57,Filip Petkovski personal foul (KJ Greene draws the foul),2,873.0,foul_drawn,
+6653942,2nd Half,76,13:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, foul shooting",56-51,player_event,79,TJ Nadeau shooting foul (Davi Remagen draws the foul),2,780.0,foul_committed,shooting
+6653942,2nd Half,77,13:00,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",56-51,player_event,79,TJ Nadeau shooting foul (Davi Remagen draws the foul),2,780.0,foul_drawn,
+6653942,2nd Half,81,12:26,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, foul shooting",57-53,player_event,83,Carson Schwieger shooting foul (Arminas Vilkas draws the foul),2,746.0,foul_committed,shooting
+6653942,2nd Half,82,12:26,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foulon",57-53,player_event,83,Carson Schwieger shooting foul (Arminas Vilkas draws the foul),2,746.0,foul_drawn,
+6653942,2nd Half,94,11:18,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foul personal",57-55,player_event,96,KJ Greene personal foul (Nikas Stuknys draws the foul),2,678.0,foul_committed,personal
+6653942,2nd Half,95,11:18,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, foulon",57-55,player_event,96,KJ Greene personal foul (Nikas Stuknys draws the foul),2,678.0,foul_drawn,
+6653942,2nd Half,102,11:05,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foul shooting",60-55,player_event,103,KJ Greene shooting foul (Davi Remagen draws the foul),2,665.0,foul_committed,shooting
+6653942,2nd Half,103,11:05,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",60-55,player_event,103,KJ Greene shooting foul (Davi Remagen draws the foul),2,665.0,foul_drawn,
+6653942,2nd Half,110,10:20,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foul personal",64-55,player_event,112,Armandas Bancevicius personal foul (Krystian Lewis draws the foul),2,620.0,foul_committed,personal
+6653942,2nd Half,111,10:20,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",64-55,player_event,112,Armandas Bancevicius personal foul (Krystian Lewis draws the foul),2,620.0,foul_drawn,
+6653942,2nd Half,122,09:02,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foul shooting",66-57,player_event,125,Kaan Onat shooting foul (Joah Chappelle draws the foul),2,542.0,foul_committed,shooting
+6653942,2nd Half,123,09:02,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",66-57,player_event,125,Kaan Onat shooting foul (Joah Chappelle draws the foul),2,542.0,foul_drawn,
+6653942,2nd Half,139,07:56,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul personal",66-61,player_event,143,Filip Petkovski personal foul (Tyler Ringgold draws the foul),2,476.0,foul_committed,personal
+6653942,2nd Half,140,07:56,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",66-61,player_event,143,Filip Petkovski personal foul (Tyler Ringgold draws the foul),2,476.0,foul_drawn,
+6653942,2nd Half,148,07:39,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul shooting",66-61,player_event,151,Davi Remagen shooting foul (Krystian Lewis draws the foul),2,459.0,foul_committed,shooting
+6653942,2nd Half,149,07:39,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",66-61,player_event,151,Davi Remagen shooting foul (Krystian Lewis draws the foul),2,459.0,foul_drawn,
+6653942,2nd Half,152,07:02,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, foul shooting",66-63,player_event,155,Filip Petkovski shooting foul (Tyler Ringgold draws the foul),2,422.0,foul_committed,shooting
+6653942,2nd Half,153,07:02,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",66-63,player_event,155,Filip Petkovski shooting foul (Tyler Ringgold draws the foul),2,422.0,foul_drawn,
+6653942,2nd Half,166,06:14,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul shooting",69-67,player_event,168,Vladimir Khryapa shooting foul (Joah Chappelle draws the foul),2,374.0,foul_committed,shooting
+6653942,2nd Half,167,06:14,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",69-67,player_event,168,Vladimir Khryapa shooting foul (Joah Chappelle draws the foul),2,374.0,foul_drawn,
+6653942,2nd Half,170,05:36,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foul shooting",69-68,player_event,172,Kaan Onat shooting foul (Joah Chappelle draws the foul),2,336.0,foul_committed,shooting
+6653942,2nd Half,171,05:36,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",69-68,player_event,172,Kaan Onat shooting foul (Joah Chappelle draws the foul),2,336.0,foul_drawn,
+6653942,2nd Half,190,04:27,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foul personal",69-72,player_event,191,Ryan Blount personal foul (Sasha Savkov draws the foul),2,267.0,foul_committed,personal
+6653942,2nd Half,191,04:27,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, foulon",69-72,player_event,191,Ryan Blount personal foul (Sasha Savkov draws the foul),2,267.0,foul_drawn,
+6653942,2nd Half,201,03:02,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foul shooting",71-72,player_event,203,Arminas Vilkas shooting foul (Krystian Lewis draws the foul),2,182.0,foul_committed,shooting
+6653942,2nd Half,202,03:02,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",71-72,player_event,203,Arminas Vilkas shooting foul (Krystian Lewis draws the foul),2,182.0,foul_drawn,
+6653942,2nd Half,213,01:38,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, foul personal",77-76,player_event,214,Vladimir Khryapa personal foul (Krystian Lewis draws the foul),2,98.0,foul_committed,personal
+6653942,2nd Half,214,01:38,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",77-76,player_event,214,Vladimir Khryapa personal foul (Krystian Lewis draws the foul),2,98.0,foul_drawn,
+6653942,1 OT,8,03:30,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, foul shooting",85-82,player_event,8,Sasha Savkov shooting foul (Joah Chappelle draws the foul),3,210.0,foul_committed,shooting
+6653942,1 OT,9,03:30,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, foulon",85-82,player_event,8,Sasha Savkov shooting foul (Joah Chappelle draws the foul),3,210.0,foul_drawn,
+6653942,1 OT,16,03:11,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul personal",85-82,player_event,16,Davi Remagen personal foul (Krystian Lewis draws the foul),3,191.0,foul_committed,personal
+6653942,1 OT,17,03:11,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",85-82,player_event,16,Davi Remagen personal foul (Krystian Lewis draws the foul),3,191.0,foul_drawn,
+6653942,1 OT,22,02:54,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, foul shooting",85-83,player_event,21,Josiah Moore shooting foul (Davi Remagen draws the foul),3,174.0,foul_committed,shooting
+6653942,1 OT,23,02:54,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foulon",85-83,player_event,21,Josiah Moore shooting foul (Davi Remagen draws the foul),3,174.0,foul_drawn,
+6653942,1 OT,34,02:20,UT Martin,Tulane,UT Martin,Davi Remagen,"Davi Remagen, foul shooting",86-83,player_event,34,Davi Remagen shooting foul (Tyler Ringgold draws the foul),3,140.0,foul_committed,shooting
+6653942,1 OT,35,02:20,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foulon",86-83,player_event,34,Davi Remagen shooting foul (Tyler Ringgold draws the foul),3,140.0,foul_drawn,
+6653942,1 OT,42,01:51,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, foul personal",86-85,player_event,41,KJ Greene personal foul (Kaan Onat draws the foul),3,111.0,foul_committed,personal
+6653942,1 OT,43,01:51,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",86-85,player_event,41,KJ Greene personal foul (Kaan Onat draws the foul),3,111.0,foul_drawn,
+6653942,1 OT,49,01:41,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foul shooting",88-87,player_event,47,Armandas Bancevicius shooting foul (Krystian Lewis draws the foul),3,101.0,foul_committed,shooting
+6653942,1 OT,50,01:41,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",88-87,player_event,47,Armandas Bancevicius shooting foul (Krystian Lewis draws the foul),3,101.0,foul_drawn,
+6653942,1 OT,65,00:06,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foul personal",90-91,player_event,62,Tyler Ringgold personal foul (Armandas Bancevicius draws the foul),3,6.0,foul_committed,personal
+6653942,1 OT,66,00:06,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foulon",90-91,player_event,62,Tyler Ringgold personal foul (Armandas Bancevicius draws the foul),3,6.0,foul_drawn,
+6653942,2 OT,11,04:04,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foul shooting",91-93,player_event,13,Krystian Lewis shooting foul (Arminas Vilkas draws the foul),4,244.0,foul_committed,shooting
+6653942,2 OT,12,04:04,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foulon",91-93,player_event,13,Krystian Lewis shooting foul (Arminas Vilkas draws the foul),4,244.0,foul_drawn,
+6653942,2 OT,24,03:08,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foul shooting",94-95,player_event,26,Kaan Onat shooting foul (Krystian Lewis draws the foul),4,188.0,foul_committed,shooting
+6653942,2 OT,25,03:08,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",94-95,player_event,26,Kaan Onat shooting foul (Krystian Lewis draws the foul),4,188.0,foul_drawn,
+6653942,2 OT,30,02:44,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, foul shooting",94-96,player_event,31,Tyler Ringgold shooting foul (Arminas Vilkas draws the foul),4,164.0,foul_committed,shooting
+6653942,2 OT,31,02:44,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foulon",94-96,player_event,31,Tyler Ringgold shooting foul (Arminas Vilkas draws the foul),4,164.0,foul_drawn,
+6653942,2 OT,34,02:29,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, foul personal",96-96,player_event,34,Arminas Vilkas personal foul (Krystian Lewis draws the foul),4,149.0,foul_committed,personal
+6653942,2 OT,35,02:29,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",96-96,player_event,34,Arminas Vilkas personal foul (Krystian Lewis draws the foul),4,149.0,foul_drawn,
+6653942,2 OT,50,01:29,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foul personal",96-98,player_event,52,Ryan Blount personal foul (Armandas Bancevicius draws the foul),4,89.0,foul_committed,personal
+6653942,2 OT,51,01:29,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foulon",96-98,player_event,52,Ryan Blount personal foul (Armandas Bancevicius draws the foul),4,89.0,foul_drawn,
+6653942,2 OT,71,00:05,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, foul shooting",97-98,player_event,74,Ryan Blount shooting foul (Kaan Onat draws the foul),4,5.0,foul_committed,shooting
+6653942,2 OT,72,00:05,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, foulon",97-98,player_event,74,Ryan Blount shooting foul (Kaan Onat draws the foul),4,5.0,foul_drawn,
+6653942,2 OT,77,00:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, foul shooting",98-98,player_event,79,Armandas Bancevicius shooting foul (Krystian Lewis draws the foul),4,0.0,foul_committed,shooting
+6653942,2 OT,78,00:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, foulon",98-98,player_event,79,Armandas Bancevicius shooting foul (Krystian Lewis draws the foul),4,0.0,foul_drawn,

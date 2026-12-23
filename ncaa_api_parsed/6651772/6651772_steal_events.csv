@@ -1,0 +1,14 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6651772,1st Half,5,19:15,Milwaukee,Santa Clara,Santa Clara,Chris Tadjo,"Chris Tadjo, steal",0-3,player_event,5,Nate Malosa turnover (bad pass) (Chris Tadjo steals),1,1155.0,steal
+6651772,1st Half,21,17:36,Milwaukee,Santa Clara,Santa Clara,Fedor Zugic,"Fedor Zugic, steal",0-8,player_event,23,Tre Norman turnover (lost ball) (Fedor Zugic steals),1,1056.0,steal
+6651772,1st Half,29,16:52,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, steal",0-10,player_event,33,Isaiah Dorceus turnover (bad pass) (Jake Ensminger steals),1,1012.0,steal
+6651772,1st Half,37,16:23,Milwaukee,Santa Clara,Santa Clara,Jake Ensminger,"Jake Ensminger, steal",0-10,player_event,41,Tre Norman turnover (bad pass) (Jake Ensminger steals),1,983.0,steal
+6651772,1st Half,43,16:01,Milwaukee,Santa Clara,Santa Clara,Brad Longcor III,"Brad Longcor III, steal",0-12,player_event,47,Tre Norman turnover (bad pass) (Brad Longcor III steals),1,961.0,steal
+6651772,1st Half,55,15:37,Milwaukee,Santa Clara,Santa Clara,Sash Gavalyugov,"Sash Gavalyugov, steal",0-12,player_event,59,Danilo Jovanovich turnover (lost ball) (Sash Gavalyugov steals),1,937.0,steal
+6651772,1st Half,58,15:05,Milwaukee,Santa Clara,Santa Clara,David Castillo,"David Castillo, steal",0-12,player_event,62,Tre Norman turnover (bad pass) (David Castillo steals),1,905.0,steal
+6651772,1st Half,83,13:15,Milwaukee,Santa Clara,Milwaukee,Danilo Jovanovich,"Danilo Jovanovich, steal",3-14,player_event,92,Brad Longcor III turnover (bad pass) (Danilo Jovanovich steals),1,795.0,steal
+6651772,1st Half,85,13:11,Milwaukee,Santa Clara,Santa Clara,David Castillo,"David Castillo, steal",3-14,player_event,94,Danilo Jovanovich turnover (lost ball) (David Castillo steals),1,791.0,steal
+6651772,1st Half,123,10:25,Milwaukee,Santa Clara,Santa Clara,Fedor Zugic,"Fedor Zugic, steal",7-20,player_event,132,Danilo Jovanovich turnover (lost ball) (Fedor Zugic steals),1,625.0,steal
+6651772,1st Half,146,08:34,Milwaukee,Santa Clara,Santa Clara,Thierry Darlan,"Thierry Darlan, steal",12-23,player_event,153,Dylan Omweno turnover (bad pass) (Thierry Darlan steals),1,514.0,steal
+6651772,1st Half,221,03:31,Milwaukee,Santa Clara,Santa Clara,Thierry Darlan,"Thierry Darlan, steal",20-43,player_event,230,Nate Malosa turnover (lost ball) (Thierry Darlan steals),1,211.0,steal
+6651772,2nd Half,88,13:29,Milwaukee,Santa Clara,Santa Clara,David Castillo,"David Castillo, steal",40-65,player_event,96,Isaiah Dorceus turnover (lost ball) (David Castillo steals),2,809.0,steal

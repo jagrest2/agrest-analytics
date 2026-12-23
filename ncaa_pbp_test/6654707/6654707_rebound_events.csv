@@ -1,0 +1,94 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6654707,1st Half,7,19:35:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",0-0,player_event,1,1175.0,rebound,defensive,player,False
+6654707,1st Half,10,19:18:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",0-0,player_event,1,1158.0,rebound,defensive,player,False
+6654707,1st Half,20,18:35:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",0-4,player_event,1,1115.0,rebound,defensive,player,False
+6654707,1st Half,26,17:53:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",0-7,player_event,1,1073.0,rebound,defensive,player,False
+6654707,1st Half,30,17:43:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, rebound offensive",0-7,player_event,1,1063.0,rebound,offensive,player,False
+6654707,1st Half,36,17:24:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",0-9,player_event,1,1044.0,rebound,defensive,player,False
+6654707,1st Half,50,16:29:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound offensive",2-11,player_event,1,989.0,rebound,offensive,player,False
+6654707,1st Half,57,15:39:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound defensive",2-16,player_event,1,939.0,rebound,defensive,player,False
+6654707,1st Half,61,15:10:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",2-19,player_event,1,910.0,rebound,defensive,player,False
+6654707,1st Half,63,14:53:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",2-19,player_event,1,893.0,rebound,defensive,player,False
+6654707,1st Half,69,14:42:00,FDU,Illinois,Illinois,Team,"Team, rebound defensive team;",2-19,player_event,1,882.0,rebound,defensive,team,False
+6654707,1st Half,74,14:20:00,FDU,Illinois,FDU,Vophcy Prophete,"Vophcy Prophete, rebound defensive",2-19,player_event,1,860.0,rebound,defensive,player,False
+6654707,1st Half,76,14:13:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",2-19,player_event,1,853.0,rebound,defensive,player,False
+6654707,1st Half,95,13:08:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",6-24,player_event,1,788.0,rebound,defensive,player,False
+6654707,1st Half,97,12:42:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, rebound offensive",6-24,player_event,1,762.0,rebound,offensive,player,False
+6654707,1st Half,101,12:20:00,FDU,Illinois,Illinois,Jake Davis,"Jake Davis, rebound defensive",6-27,player_event,1,740.0,rebound,defensive,player,False
+6654707,1st Half,109,12:08:00,FDU,Illinois,FDU,Team,"Team, rebound defensive team;",6-27,player_event,1,728.0,rebound,defensive,team,False
+6654707,1st Half,116,11:21:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound offensive",8-27,player_event,1,681.0,rebound,offensive,player,False
+6654707,1st Half,120,11:05:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound defensive",8-29,player_event,1,665.0,rebound,defensive,player,False
+6654707,1st Half,128,10:51:00,FDU,Illinois,FDU,JR Jacobs,"JR Jacobs, rebound defensive",8-29,player_event,1,651.0,rebound,defensive,player,False
+6654707,1st Half,132,10:30:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound offensive",8-29,player_event,1,630.0,rebound,offensive,player,False
+6654707,1st Half,134,10:22:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, rebound defensive",8-29,player_event,1,622.0,rebound,defensive,player,False
+6654707,1st Half,151,09:22:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",12-33,player_event,1,562.0,rebound,defensive,player,False
+6654707,1st Half,159,09:05:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",12-33,player_event,1,545.0,rebound,defensive,player,False
+6654707,1st Half,163,08:37:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",12-36,player_event,1,517.0,rebound,defensive,player,False
+6654707,1st Half,175,08:05:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound defensive",12-38,player_event,1,485.0,rebound,defensive,player,False
+6654707,1st Half,177,07:53:00,FDU,Illinois,FDU,Team,"Team, rebound defensivedeadball",12-38,player_event,1,473.0,rebound,defensive,team,True
+6654707,1st Half,187,07:36:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",15-38,player_event,1,456.0,rebound,defensive,player,False
+6654707,1st Half,191,07:18:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, rebound offensive",15-38,player_event,1,438.0,rebound,offensive,player,False
+6654707,1st Half,193,07:13:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",15-38,player_event,1,433.0,rebound,defensive,player,False
+6654707,1st Half,196,06:55:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound offensive",17-38,player_event,1,415.0,rebound,offensive,player,False
+6654707,1st Half,213,05:51:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",17-44,player_event,1,351.0,rebound,defensive,player,False
+6654707,1st Half,215,05:41:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, rebound offensive",17-44,player_event,1,341.0,rebound,offensive,player,False
+6654707,1st Half,217,05:29:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound offensive",17-44,player_event,1,329.0,rebound,offensive,player,False
+6654707,1st Half,221,05:08:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",17-47,player_event,1,308.0,rebound,defensive,player,False
+6654707,1st Half,235,04:31:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",17-50,player_event,1,271.0,rebound,defensive,player,False
+6654707,1st Half,239,04:23:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",17-52,player_event,1,263.0,rebound,defensive,player,False
+6654707,1st Half,244,03:48:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",17-52,player_event,1,228.0,rebound,defensive,player,False
+6654707,1st Half,246,03:40:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound offensive",17-52,player_event,1,220.0,rebound,offensive,player,False
+6654707,1st Half,249,03:21:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",17-54,player_event,1,201.0,rebound,defensive,player,False
+6654707,1st Half,253,02:44:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",17-57,player_event,1,164.0,rebound,defensive,player,False
+6654707,1st Half,256,02:14:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",17-59,player_event,1,134.0,rebound,defensive,player,False
+6654707,1st Half,258,02:00:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, rebound defensive",17-59,player_event,1,120.0,rebound,defensive,player,False
+6654707,1st Half,260,01:48:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",17-59,player_event,1,108.0,rebound,defensive,player,False
+6654707,1st Half,284,00:39:70,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",19-62,player_event,1,39.7,rebound,defensive,player,False
+6654707,1st Half,293,00:24:70,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, rebound defensive",20-64,player_event,1,24.7,rebound,defensive,player,False
+6654707,2nd Half,22,19:33:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound offensive",20-67,player_event,2,1173.0,rebound,offensive,player,False
+6654707,2nd Half,32,18:49:00,FDU,Illinois,Illinois,Andrej Stojakovic,"Andrej Stojakovic, rebound defensive",20-72,player_event,2,1129.0,rebound,defensive,player,False
+6654707,2nd Half,42,17:54:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, rebound offensive",23-75,player_event,2,1074.0,rebound,offensive,player,False
+6654707,2nd Half,44,17:35:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound offensive",23-75,player_event,2,1055.0,rebound,offensive,player,False
+6654707,2nd Half,46,17:30:00,FDU,Illinois,Illinois,Tomislav Ivisic,"Tomislav Ivisic, rebound offensive",23-75,player_event,2,1050.0,rebound,offensive,player,False
+6654707,2nd Half,50,17:18:00,FDU,Illinois,Illinois,Ethan Brown,"Ethan Brown, rebound defensive",23-75,player_event,2,1038.0,rebound,defensive,player,False
+6654707,2nd Half,57,16:37:00,FDU,Illinois,Illinois,Team,"Team, rebound defensivedeadball",23-79,player_event,2,997.0,rebound,defensive,team,True
+6654707,2nd Half,74,16:18:00,FDU,Illinois,FDU,Team,"Team, rebound defensive team;",23-80,player_event,2,978.0,rebound,defensive,team,False
+6654707,2nd Half,76,16:06:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound offensive",23-80,player_event,2,966.0,rebound,offensive,player,False
+6654707,2nd Half,93,15:38:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, rebound defensive",26-84,player_event,2,938.0,rebound,defensive,player,False
+6654707,2nd Half,96,15:03:00,FDU,Illinois,FDU,David Jevtic,"David Jevtic, rebound defensive",26-84,player_event,2,903.0,rebound,defensive,player,False
+6654707,2nd Half,100,14:39:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",26-84,player_event,2,879.0,rebound,defensive,player,False
+6654707,2nd Half,117,13:42:00,FDU,Illinois,FDU,Bol Agu,"Bol Agu, rebound offensive",28-87,player_event,2,822.0,rebound,offensive,player,False
+6654707,2nd Half,119,13:31:00,FDU,Illinois,FDU,Devin Wright,"Devin Wright, rebound defensive",30-87,player_event,2,811.0,rebound,defensive,player,False
+6654707,2nd Half,128,12:53:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",30-90,player_event,2,773.0,rebound,defensive,player,False
+6654707,2nd Half,130,12:46:00,FDU,Illinois,Illinois,Team,"Team, rebound offensive team;",30-90,player_event,2,766.0,rebound,offensive,team,False
+6654707,2nd Half,136,12:13:00,FDU,Illinois,FDU,Team,"Team, rebound offensivedeadball",30-92,player_event,2,733.0,rebound,offensive,team,True
+6654707,2nd Half,141,11:53:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",30-92,player_event,2,713.0,rebound,defensive,player,False
+6654707,2nd Half,143,11:42:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, rebound defensive",30-92,player_event,2,702.0,rebound,defensive,player,False
+6654707,2nd Half,145,11:24:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",30-92,player_event,2,684.0,rebound,defensive,player,False
+6654707,2nd Half,149,11:02:00,FDU,Illinois,Illinois,Quentin Coleman,"Quentin Coleman, rebound defensive",30-94,player_event,2,662.0,rebound,defensive,player,False
+6654707,2nd Half,151,10:49:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, rebound offensive",30-94,player_event,2,649.0,rebound,offensive,player,False
+6654707,2nd Half,170,10:16:00,FDU,Illinois,FDU,Team,"Team, rebound offensivedeadball",30-96,player_event,2,616.0,rebound,offensive,team,True
+6654707,2nd Half,176,09:24:00,FDU,Illinois,Illinois,Team,"Team, rebound defensive team;",31-98,player_event,2,564.0,rebound,defensive,team,False
+6654707,2nd Half,184,08:16:00,FDU,Illinois,Illinois,Stefan Vaaks,"Stefan Vaaks, rebound defensive",33-104,player_event,2,496.0,rebound,defensive,player,False
+6654707,2nd Half,187,08:06:00,FDU,Illinois,Illinois,Team,"Team, rebound offensivedeadball",33-104,player_event,2,486.0,rebound,offensive,team,True
+6654707,2nd Half,192,08:04:00,FDU,Illinois,FDU,Pavle Stosic,"Pavle Stosic, rebound defensive",33-104,player_event,2,484.0,rebound,defensive,player,False
+6654707,2nd Half,199,07:25:00,FDU,Illinois,Illinois,Team,"Team, rebound offensivedeadball",36-104,player_event,2,445.0,rebound,offensive,team,True
+6654707,2nd Half,210,07:23:00,FDU,Illinois,FDU,Travis Torain,"Travis Torain, rebound defensive",36-105,player_event,2,443.0,rebound,defensive,player,False
+6654707,2nd Half,212,07:04:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",36-105,player_event,2,424.0,rebound,defensive,player,False
+6654707,2nd Half,214,06:49:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound offensive",36-105,player_event,2,409.0,rebound,offensive,player,False
+6654707,2nd Half,232,05:34:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound defensive",41-109,player_event,2,334.0,rebound,defensive,player,False
+6654707,2nd Half,240,05:26:00,FDU,Illinois,Illinois,Zavier Zens,"Zavier Zens, rebound offensive",41-109,player_event,2,326.0,rebound,offensive,player,False
+6654707,2nd Half,247,04:42:00,FDU,Illinois,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, rebound offensive",43-111,player_event,2,282.0,rebound,offensive,player,False
+6654707,2nd Half,249,04:31:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, rebound offensive",43-111,player_event,2,271.0,rebound,offensive,player,False
+6654707,2nd Half,253,04:19:00,FDU,Illinois,Illinois,Team,"Team, rebound defensive team;",43-111,player_event,2,259.0,rebound,defensive,team,False
+6654707,2nd Half,257,04:02:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, rebound offensive",43-111,player_event,2,242.0,rebound,offensive,player,False
+6654707,2nd Half,259,03:56:00,FDU,Illinois,Illinois,Blake Fagbemi,"Blake Fagbemi, rebound offensive",43-111,player_event,2,236.0,rebound,offensive,player,False
+6654707,2nd Half,262,03:23:00,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",43-113,player_event,2,203.0,rebound,defensive,player,False
+6654707,2nd Half,265,02:41:00,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, rebound defensive",43-115,player_event,2,161.0,rebound,defensive,player,False
+6654707,2nd Half,270,02:07:00,FDU,Illinois,FDU,Ras Elijah Godbolt,"Ras Elijah Godbolt, rebound defensive",45-115,player_event,2,127.0,rebound,defensive,player,False
+6654707,2nd Half,272,01:51:00,FDU,Illinois,Illinois,Jason Jakstys,"Jason Jakstys, rebound defensive",45-115,player_event,2,111.0,rebound,defensive,player,False
+6654707,2nd Half,284,01:08:00,FDU,Illinois,Illinois,Team,"Team, rebound offensivedeadball",45-118,player_event,2,68.0,rebound,offensive,team,True
+6654707,2nd Half,289,01:07:00,FDU,Illinois,FDU,Team,"Team, rebound defensive team;",45-118,player_event,2,67.0,rebound,defensive,team,False
+6654707,2nd Half,291,00:54:10,FDU,Illinois,FDU,Bol Agu,"Bol Agu, rebound offensive",45-118,player_event,2,54.1,rebound,offensive,player,False
+6654707,2nd Half,293,00:48:50,FDU,Illinois,Illinois,Lucas Morillo,"Lucas Morillo, rebound defensive",45-118,player_event,2,48.5,rebound,defensive,player,False
+6654707,2nd Half,298,00:13:40,FDU,Illinois,Illinois,Landon Davis,"Landon Davis, rebound defensive",45-120,player_event,2,13.4,rebound,defensive,player,False

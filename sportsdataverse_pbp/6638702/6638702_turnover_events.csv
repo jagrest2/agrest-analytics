@@ -1,0 +1,33 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6638702,1st Half,19:15,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, turnover travel",0-0,player_event,5,1,1155.0,turnover,player,travel
+6638702,1st Half,16:47,Chicago St.,Bradley,Bradley,Timoty van der Knaap,"Timoty van der Knaap, turnover travel",3-2,player_event,23,1,1007.0,turnover,player,travel
+6638702,1st Half,15:33,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, turnover dribbling",4-2,player_event,40,1,933.0,turnover,player,dribbling
+6638702,1st Half,14:19,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, turnover badpass",4-2,player_event,59,1,859.0,turnover,player,bad_pass
+6638702,1st Half,13:58,Chicago St.,Bradley,Chicago St.,Mike Price,"Mike Price, turnover lostball",4-2,player_event,65,1,838.0,turnover,player,lost_ball
+6638702,1st Half,12:45,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, turnover lostball",7-4,player_event,82,1,765.0,turnover,player,lost_ball
+6638702,1st Half,12:15,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, turnover badpass",9-4,player_event,91,1,735.0,turnover,player,bad_pass
+6638702,1st Half,12:13,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover travel",9-4,player_event,92,1,733.0,turnover,player,travel
+6638702,1st Half,12:13,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, turnover badpass",9-4,player_event,93,1,733.0,turnover,player,bad_pass
+6638702,1st Half,11:21,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, turnover badpass",12-4,player_event,107,1,681.0,turnover,player,bad_pass
+6638702,1st Half,09:50,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover lostball",15-6,player_event,128,1,590.0,turnover,player,lost_ball
+6638702,1st Half,08:44,Chicago St.,Bradley,Bradley,Jackson Seastrunk,"Jackson Seastrunk, turnover badpass",17-6,player_event,137,1,524.0,turnover,player,bad_pass
+6638702,1st Half,06:56,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, turnover outofbounds",19-8,player_event,166,1,416.0,turnover,player,other
+6638702,1st Half,05:56,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, turnover badpass",19-8,player_event,182,1,356.0,turnover,player,bad_pass
+6638702,1st Half,04:38,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, turnover lostball",20-11,player_event,207,1,278.0,turnover,player,lost_ball
+6638702,1st Half,02:20,Chicago St.,Bradley,Chicago St.,Ben Kalonji,"Ben Kalonji, turnover badpass",22-19,player_event,241,1,140.0,turnover,player,bad_pass
+6638702,1st Half,00:28,Chicago St.,Bradley,Chicago St.,Kaleb Popotte,"Kaleb Popotte, turnover outofbounds",24-22,player_event,273,1,28.0,turnover,player,other
+6638702,2nd Half,17:43,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, turnover badpass",24-27,player_event,27,2,1063.0,turnover,player,bad_pass
+6638702,2nd Half,16:45,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, turnover badpass",26-27,player_event,32,2,1005.0,turnover,player,bad_pass
+6638702,2nd Half,15:06,Chicago St.,Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, turnover badpass",29-27,player_event,56,2,906.0,turnover,player,bad_pass
+6638702,2nd Half,14:48,Chicago St.,Bradley,Chicago St.,Kaleb Popotte,"Kaleb Popotte, turnover badpass",29-27,player_event,60,2,888.0,turnover,player,bad_pass
+6638702,2nd Half,14:40,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, turnover badpass",29-27,player_event,65,2,880.0,turnover,player,bad_pass
+6638702,2nd Half,13:59,Chicago St.,Bradley,Bradley,Gus Rugaard,"Gus Rugaard, turnover lostball",29-27,player_event,71,2,839.0,turnover,player,lost_ball
+6638702,2nd Half,12:20,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover badpass",31-30,player_event,97,2,740.0,turnover,player,bad_pass
+6638702,2nd Half,11:03,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, turnover offensive",31-33,player_event,111,2,663.0,turnover,player,offensive
+6638702,2nd Half,09:47,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, turnover outofbounds",31-36,player_event,127,2,587.0,turnover,player,other
+6638702,2nd Half,08:17,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover travel",33-36,player_event,141,2,497.0,turnover,player,travel
+6638702,2nd Half,07:50,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, turnover lostball",33-36,player_event,153,2,470.0,turnover,player,lost_ball
+6638702,2nd Half,06:08,Chicago St.,Bradley,Bradley,Timoty van der Knaap,"Timoty van der Knaap, turnover lostball",33-38,player_event,166,2,368.0,turnover,player,lost_ball
+6638702,2nd Half,03:22,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, turnover lostball",42-42,player_event,203,2,202.0,turnover,player,lost_ball
+6638702,2nd Half,02:24,Chicago St.,Bradley,Bradley,Team,"Team, turnover shotclock team;",44-42,player_event,219,2,144.0,turnover,team,other
+6638702,2nd Half,01:15,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, turnover lostball",48-43,player_event,250,2,75.0,turnover,player,lost_ball

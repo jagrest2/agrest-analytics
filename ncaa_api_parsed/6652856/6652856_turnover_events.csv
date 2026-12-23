@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652856,1st Half,2,19:43,LSU New Orleans ,LSU,LSU,Saliou Niang,"Saliou Niang, turnover badpass",0-0,player_event,2,Saliou Niang turnover (bad pass),1,1183.0,turnover,player,bad_pass
+6652856,1st Half,8,19:03,LSU New Orleans ,LSU,LSU New Orleans ,Ezenwa Nwakamma,"Ezenwa Nwakamma, turnover lostball",0-0,player_event,10,Ezenwa Nwakamma turnover (lost ball),1,1143.0,turnover,player,lost_ball
+6652856,1st Half,25,17:57,LSU New Orleans ,LSU,LSU New Orleans ,Cham Okey,"Cham Okey, turnover badpass",0-3,player_event,30,Cham Okey turnover (bad pass),1,1077.0,turnover,player,bad_pass
+6652856,1st Half,28,17:18,LSU New Orleans ,LSU,LSU New Orleans ,Nick Jones,"Nick Jones, turnover badpass",0-3,player_event,34,Nick Jones turnover (bad pass),1,1038.0,turnover,player,bad_pass
+6652856,1st Half,46,16:05,LSU New Orleans ,LSU,LSU New Orleans ,Nick Jones,"Nick Jones, turnover badpass",0-6,player_event,55,Nick Jones turnover (bad pass),1,965.0,turnover,player,bad_pass
+6652856,1st Half,56,15:52,LSU New Orleans ,LSU,LSU New Orleans ,Cham Okey,"Cham Okey, turnover lostball",0-8,player_event,65,Cham Okey turnover (lost ball),1,952.0,turnover,player,lost_ball
+6652856,1st Half,87,12:57,LSU New Orleans ,LSU,LSU New Orleans ,Ezenwa Nwakamma,"Ezenwa Nwakamma, turnover offensive",3-14,player_event,97,Ezenwa Nwakamma turnover (offensive foul),1,777.0,turnover,player,offensive
+6652856,1st Half,163,07:51,LSU New Orleans ,LSU,LSU New Orleans ,Marcus McDonald,"Marcus McDonald, turnover lostball",8-29,player_event,173,Marcus McDonald turnover (lost ball),1,471.0,turnover,player,lost_ball
+6652856,1st Half,169,07:29,LSU New Orleans ,LSU,LSU New Orleans ,Yohandry Ortiz,"Yohandry Ortiz, turnover lostball",8-29,player_event,180,Yohandry Ortiz turnover (lost ball),1,449.0,turnover,player,lost_ball
+6652856,1st Half,172,07:01,LSU New Orleans ,LSU,LSU New Orleans ,Nick Jones,"Nick Jones, turnover badpass",8-31,player_event,183,Nick Jones turnover (bad pass),1,421.0,turnover,player,bad_pass
+6652856,1st Half,179,06:18,LSU New Orleans ,LSU,LSU New Orleans ,Cham Okey,"Cham Okey, turnover lostball",8-35,player_event,191,Cham Okey turnover (lost ball),1,378.0,turnover,player,lost_ball
+6652856,1st Half,197,04:40,LSU New Orleans ,LSU,LSU,Brice Dessert,"Brice Dessert, turnover traveling",11-40,player_event,211,Brice Dessert turnover (traveling),1,280.0,turnover,player,travel
+6652856,1st Half,202,04:06,LSU New Orleans ,LSU,LSU New Orleans ,Kedrick Osby,"Kedrick Osby, turnover lostball",11-42,player_event,216,Kedrick Osby turnover (lost ball),1,246.0,turnover,player,lost_ball
+6652856,1st Half,207,03:36,LSU New Orleans ,LSU,LSU,Brice Dessert,"Brice Dessert, turnover lostball",11-44,player_event,222,Brice Dessert turnover (lost ball),1,216.0,turnover,player,lost_ball
+6652856,1st Half,253,00:31,LSU New Orleans ,LSU,LSU,Divine Ugochukwu,"Divine Ugochukwu, turnover badpass",15-51,player_event,268,Divine Ugochukwu turnover (bad pass),1,31.0,turnover,player,bad_pass
+6652856,2nd Half,41,17:42,LSU New Orleans ,LSU,LSU New Orleans ,Nick Jones,"Nick Jones, turnover badpass",17-56,player_event,46,Nick Jones turnover (bad pass),2,1062.0,turnover,player,bad_pass
+6652856,2nd Half,45,16:57,LSU New Orleans ,LSU,LSU New Orleans ,Ezenwa Nwakamma,"Ezenwa Nwakamma, turnover out of bounds",17-58,player_event,50,Ezenwa Nwakamma turnover (out of bounds),2,1017.0,turnover,player,other
+6652856,2nd Half,55,16:34,LSU New Orleans ,LSU,LSU New Orleans ,Ezenwa Nwakamma,"Ezenwa Nwakamma, turnover lostball",17-61,player_event,60,Ezenwa Nwakamma turnover (lost ball),2,994.0,turnover,player,lost_ball
+6652856,2nd Half,66,15:41,LSU New Orleans ,LSU,LSU,Brice Dessert,"Brice Dessert, turnover lostball",17-64,player_event,71,Brice Dessert turnover (lost ball),2,941.0,turnover,player,lost_ball
+6652856,2nd Half,95,14:05,LSU New Orleans ,LSU,LSU,Abdi Bashir Jr.,"Abdi Bashir Jr., turnover badpass",18-68,player_event,102,Abdi Bashir Jr. turnover (bad pass),2,845.0,turnover,player,bad_pass
+6652856,2nd Half,103,13:54,LSU New Orleans ,LSU,LSU New Orleans ,Team,"Team, turnover offensive",18-68,player_event,110,Team turnover (offensive foul),2,834.0,turnover,team,offensive
+6652856,2nd Half,106,13:31,LSU New Orleans ,LSU,LSU,Michael Ruzic,"Michael Ruzic, turnover lostball",18-68,player_event,112,Michael Ruzic turnover (lost ball),2,811.0,turnover,player,lost_ball
+6652856,2nd Half,110,13:16,LSU New Orleans ,LSU,LSU,Divine Ugochukwu,"Divine Ugochukwu, turnover offensive",20-68,player_event,115,Divine Ugochukwu turnover (offensive foul),2,796.0,turnover,player,offensive
+6652856,2nd Half,133,10:47,LSU New Orleans ,LSU,LSU,Divine Ugochukwu,"Divine Ugochukwu, turnover lostball",27-74,player_event,138,Divine Ugochukwu turnover (lost ball),2,647.0,turnover,player,lost_ball
+6652856,2nd Half,184,07:47,LSU New Orleans ,LSU,LSU,Brice Dessert,"Brice Dessert, turnover lostball",35-84,player_event,194,Brice Dessert turnover (lost ball),2,467.0,turnover,player,lost_ball
+6652856,2nd Half,228,04:48,LSU New Orleans ,LSU,LSU,Team,"Team, turnover offensive",43-88,player_event,241,Team turnover (offensive foul),2,288.0,turnover,team,offensive
+6652856,2nd Half,237,04:34,LSU New Orleans ,LSU,LSU New Orleans ,Marcus McDonald,"Marcus McDonald, turnover badpass",44-89,player_event,250,Marcus McDonald turnover (bad pass),2,274.0,turnover,player,bad_pass
+6652856,2nd Half,277,02:06,LSU New Orleans ,LSU,LSU,Gilad Levy,"Gilad Levy, turnover lostball",51-94,player_event,293,Gilad Levy turnover (lost ball),2,126.0,turnover,player,lost_ball

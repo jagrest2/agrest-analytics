@@ -1,0 +1,35 @@
+Reading ncaa_html_backfill\6657532\6657532_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+               team  points  est_possessions  off_eff  def_eff
+            Hofstra      97             76.9    126.2     65.8
+St. Joseph's (L.I.)      51             77.5     65.8    126.2
+
+TEAM MINUTES VALIDATION
+               team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+            Hofstra        12000.0       13             12000            0.0          200.0       PASS
+St. Joseph's (L.I.)        12000.0       16             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 13:33:00 (35-63)
+Sustained analytically final: 2nd Half 13:33:00 (35-63)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 13:33:00 (35-63) — Imanuel Zorgvol, 2pt layup 2ndchance;pointsinthepaint;  made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+               team  points est_possessions  off_eff  def_eff
+            Hofstra      63          49.125    128.2     70.5
+St. Joseph's (L.I.)      35          49.650     70.5    128.2
+Game ID: 6657532
+Total records: 559
+Periods found: 2

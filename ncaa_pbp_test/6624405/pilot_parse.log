@@ -1,0 +1,37 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6624405\6624405_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+        team  points  est_possessions  off_eff  def_eff
+Northern Ky.      84             72.7    115.6    102.2
+        UTEP      76             74.4    102.2    115.6
+
+TEAM MINUTES VALIDATION
+        team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Northern Ky.        12000.0        9             12000   0.000000e+00          200.0       PASS
+        UTEP        12000.0       10             12000  -1.818989e-12          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 02:34:00 (74-66)
+Sustained analytically final: 2nd Half 01:51:00 (74-68)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 02:34:00 (74-66) — Noah Pagotto, 2pt layup pointsinthepaint;  made
+Left analytically final: 2nd Half 02:18:00 (74-68) — Jace Whiting, freethrow 2of2   made
+Entered analytically final: 2nd Half 01:51:00 (74-68) — Eric Acker, 2pt layup pointsinthepaint;  missed
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+        team  points est_possessions  off_eff  def_eff
+Northern Ky.      74          67.925    108.9     97.8
+        UTEP      66          67.500     97.8    108.9
+Game ID: 6624405
+Total records: 583
+Periods found: 2

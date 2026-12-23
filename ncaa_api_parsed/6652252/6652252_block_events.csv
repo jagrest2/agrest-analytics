@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6652252,1st Half,20,18:07,Troy,Florida St.,Florida St.,Sebastian Rancik,"Sebastian Rancik, block",2-8,player_event,17,Sebastian Rancik blocks Mobi Ikegwuruka's two point dunk,1,1087.0,block
+6652252,1st Half,130,09:21,Troy,Florida St.,Troy,Donovan Oday,"Donovan Oday, block",12-17,player_event,137,Donovan Oday blocks Kameron Taylor's two point jumpshot,1,561.0,block
+6652252,1st Half,165,07:13,Troy,Florida St.,Troy,Sam Walters,"Sam Walters, block",14-23,player_event,174,Sam Walters blocks Shon Abaev's two point layup,1,433.0,block
+6652252,2nd Half,63,14:51,Troy,Florida St.,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, block",33-47,player_event,70,Mobi Ikegwuruka blocks Anthony Robinson II's two point layup,2,891.0,block

@@ -1,0 +1,68 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650557,1st Half,10,18:51,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",0-5,player_event,11,Eli Sancomb defensive rebound,1,1131.0,rebound,defensive,player,False
+6650557,1st Half,17,17:57,Boyce,Liberty,Liberty,Cooper Campbell,"Cooper Campbell, rebound defensive",0-8,player_event,19,Cooper Campbell defensive rebound,1,1077.0,rebound,defensive,player,False
+6650557,1st Half,20,17:41,Boyce,Liberty,Liberty,Team,"Team, rebound defensive",0-8,player_event,23,Team defensive rebound,1,1061.0,rebound,defensive,team,False
+6650557,1st Half,22,17:19,Boyce,Liberty,Boyce,Garrett Hatcher,"Garrett Hatcher, rebound defensive",0-8,player_event,26,Garrett Hatcher defensive rebound,1,1039.0,rebound,defensive,player,False
+6650557,1st Half,29,16:35,Boyce,Liberty,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., rebound defensive",0-8,player_event,34,Ryan Jones Jr. defensive rebound,1,995.0,rebound,defensive,player,False
+6650557,1st Half,33,16:18,Boyce,Liberty,Boyce,Team,"Team, rebound defensive",0-8,player_event,39,Team defensive rebound,1,978.0,rebound,defensive,team,False
+6650557,1st Half,37,15:59,Boyce,Liberty,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., rebound defensive",0-8,player_event,44,Ryan Jones Jr. defensive rebound,1,959.0,rebound,defensive,player,False
+6650557,1st Half,45,15:17,Boyce,Liberty,Boyce,Boston Boike,"Boston Boike, rebound defensive",0-10,player_event,52,Boston Boike defensive rebound,1,917.0,rebound,defensive,player,False
+6650557,1st Half,52,14:30,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, rebound defensive",0-10,player_event,60,Zander Carter defensive rebound,1,870.0,rebound,defensive,player,False
+6650557,1st Half,66,13:05,Boyce,Liberty,Liberty,Reece Davidson,"Reece Davidson, rebound defensive",2-15,player_event,75,Reece Davidson defensive rebound,1,785.0,rebound,defensive,player,False
+6650557,1st Half,72,12:18,Boyce,Liberty,Liberty,Matthew Shelton,"Matthew Shelton, rebound defensive",2-18,player_event,82,Matthew Shelton defensive rebound,1,738.0,rebound,defensive,player,False
+6650557,1st Half,74,12:07,Boyce,Liberty,Boyce,Seth Corbett,"Seth Corbett, rebound defensive",2-18,player_event,85,Seth Corbett defensive rebound,1,727.0,rebound,defensive,player,False
+6650557,1st Half,76,11:41,Boyce,Liberty,Liberty,Eli Herbert,"Eli Herbert, rebound defensive",2-18,player_event,88,Eli Herbert defensive rebound,1,701.0,rebound,defensive,player,False
+6650557,1st Half,100,10:35,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",5-20,player_event,112,Andrew Thomas defensive rebound,1,635.0,rebound,defensive,player,False
+6650557,1st Half,106,09:19,Boyce,Liberty,Liberty,Drew Grimes,"Drew Grimes, rebound defensive",7-24,player_event,119,Drew Grimes defensive rebound,1,559.0,rebound,defensive,player,False
+6650557,1st Half,108,09:12,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",7-24,player_event,122,Andrew Thomas defensive rebound,1,552.0,rebound,defensive,player,False
+6650557,1st Half,114,08:27,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, rebound defensive",7-26,player_event,129,Zander Carter defensive rebound,1,507.0,rebound,defensive,player,False
+6650557,1st Half,118,08:25,Boyce,Liberty,Liberty,Team,"Team, rebound defensive",7-26,player_event,132,Team defensive rebound,1,505.0,rebound,defensive,team,False
+6650557,1st Half,130,08:05,Boyce,Liberty,Boyce,Garrett Hatcher,"Garrett Hatcher, rebound defensive",7-27,player_event,145,Garrett Hatcher defensive rebound,1,485.0,rebound,defensive,player,False
+6650557,1st Half,132,08:05,Boyce,Liberty,Boyce,Team,"Team, rebound defensive",7-27,player_event,148,Team defensive rebound,1,485.0,rebound,defensive,team,False
+6650557,1st Half,141,07:08,Boyce,Liberty,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., rebound defensive",7-29,player_event,158,Ryan Jones Jr. defensive rebound,1,428.0,rebound,defensive,player,False
+6650557,1st Half,143,06:58,Boyce,Liberty,Boyce,Team,"Team, rebound defensive",7-29,player_event,161,Team defensive rebound,1,418.0,rebound,defensive,team,False
+6650557,1st Half,152,06:35,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",7-29,player_event,171,Eli Sancomb defensive rebound,1,395.0,rebound,defensive,player,False
+6650557,1st Half,154,06:14,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",7-29,player_event,174,Andrew Thomas defensive rebound,1,374.0,rebound,defensive,player,False
+6650557,1st Half,156,05:56,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",7-29,player_event,177,Eli Sancomb defensive rebound,1,356.0,rebound,defensive,player,False
+6650557,1st Half,160,05:53,Boyce,Liberty,Boyce,Josh Sangalli,"Josh Sangalli, rebound defensive",7-30,player_event,180,Josh Sangalli defensive rebound,1,353.0,rebound,defensive,player,False
+6650557,1st Half,166,05:27,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",7-30,player_event,187,Eli Sancomb defensive rebound,1,327.0,rebound,defensive,player,False
+6650557,1st Half,182,04:34,Boyce,Liberty,Liberty,Reece Davidson,"Reece Davidson, rebound defensive",9-35,player_event,202,Reece Davidson defensive rebound,1,274.0,rebound,defensive,player,False
+6650557,1st Half,187,03:56,Boyce,Liberty,Boyce,Louis Monroe,"Louis Monroe, rebound defensive",11-35,player_event,208,Louis Monroe defensive rebound,1,236.0,rebound,defensive,player,False
+6650557,1st Half,189,03:36,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",11-35,player_event,211,Eli Sancomb defensive rebound,1,216.0,rebound,defensive,player,False
+6650557,1st Half,210,02:53,Boyce,Liberty,Boyce,Team,"Team, rebound defensive",11-40,player_event,231,Team defensive rebound,1,173.0,rebound,defensive,team,False
+6650557,1st Half,220,01:53,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, rebound defensive",14-42,player_event,242,Zander Carter defensive rebound,1,113.0,rebound,defensive,player,False
+6650557,1st Half,236,00:47,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",17-47,player_event,258,Andrew Thomas defensive rebound,1,47.0,rebound,defensive,player,False
+6650557,1st Half,238,00:35,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",17-47,player_event,261,Andrew Thomas defensive rebound,1,35.0,rebound,defensive,player,False
+6650557,2nd Half,12,19:41,Boyce,Liberty,Liberty,Eli Herbert,"Eli Herbert, rebound defensive",19-51,player_event,13,Eli Herbert defensive rebound,2,1181.0,rebound,defensive,player,False
+6650557,2nd Half,16,19:06,Boyce,Liberty,Liberty,Cooper Campbell,"Cooper Campbell, rebound defensive",19-54,player_event,18,Cooper Campbell defensive rebound,2,1146.0,rebound,defensive,player,False
+6650557,2nd Half,18,19:02,Boyce,Liberty,Boyce,Team,"Team, rebound defensive",19-54,player_event,21,Team defensive rebound,2,1142.0,rebound,defensive,team,False
+6650557,2nd Half,22,18:19,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",22-54,player_event,26,Andrew Thomas defensive rebound,2,1099.0,rebound,defensive,player,False
+6650557,2nd Half,24,18:01,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, rebound defensive",22-54,player_event,29,Zander Carter defensive rebound,2,1081.0,rebound,defensive,player,False
+6650557,2nd Half,28,17:37,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, rebound defensive",22-56,player_event,34,Zander Carter defensive rebound,2,1057.0,rebound,defensive,player,False
+6650557,2nd Half,30,17:26,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",22-56,player_event,37,Andrew Thomas defensive rebound,2,1046.0,rebound,defensive,player,False
+6650557,2nd Half,32,17:09,Boyce,Liberty,Liberty,Team,"Team, rebound defensive",22-56,player_event,40,Team defensive rebound,2,1029.0,rebound,defensive,team,False
+6650557,2nd Half,38,16:36,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",22-56,player_event,47,Andrew Thomas defensive rebound,2,996.0,rebound,defensive,player,False
+6650557,2nd Half,41,16:17,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",22-56,player_event,51,Eli Sancomb defensive rebound,2,977.0,rebound,defensive,player,False
+6650557,2nd Half,43,16:10,Boyce,Liberty,Liberty,Ryan Jones Jr.,"Ryan Jones Jr., rebound defensive",22-56,player_event,54,Ryan Jones Jr. defensive rebound,2,970.0,rebound,defensive,player,False
+6650557,2nd Half,52,15:46,Boyce,Liberty,Boyce,Team,"Team, rebound defensive",22-59,player_event,62,Team defensive rebound,2,946.0,rebound,defensive,team,False
+6650557,2nd Half,54,15:46,Boyce,Liberty,Boyce,Team,"Team, rebound defensive",22-59,player_event,64,Team defensive rebound,2,946.0,rebound,defensive,team,False
+6650557,2nd Half,58,14:59,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, rebound defensive",23-62,player_event,69,Zander Carter defensive rebound,2,899.0,rebound,defensive,player,False
+6650557,2nd Half,78,13:19,Boyce,Liberty,Liberty,Zander Carter,"Zander Carter, rebound defensive",29-69,player_event,89,Zander Carter defensive rebound,2,799.0,rebound,defensive,player,False
+6650557,2nd Half,93,12:22,Boyce,Liberty,Boyce,Josh Sangalli,"Josh Sangalli, rebound defensive",31-73,player_event,104,Josh Sangalli defensive rebound,2,742.0,rebound,defensive,player,False
+6650557,2nd Half,99,11:53,Boyce,Liberty,Liberty,Matthew Shelton,"Matthew Shelton, rebound defensive",34-73,player_event,110,Matthew Shelton defensive rebound,2,713.0,rebound,defensive,player,False
+6650557,2nd Half,101,11:46,Boyce,Liberty,Liberty,Reece Davidson,"Reece Davidson, rebound defensive",34-73,player_event,113,Reece Davidson defensive rebound,2,706.0,rebound,defensive,player,False
+6650557,2nd Half,112,10:54,Boyce,Liberty,Liberty,Eli Sancomb,"Eli Sancomb, rebound defensive",38-78,player_event,123,Eli Sancomb defensive rebound,2,654.0,rebound,defensive,player,False
+6650557,2nd Half,114,10:44,Boyce,Liberty,Boyce,Andrew Thomas,"Andrew Thomas, rebound defensive",38-78,player_event,126,Andrew Thomas defensive rebound,2,644.0,rebound,defensive,player,False
+6650557,2nd Half,119,10:08,Boyce,Liberty,Boyce,Luke Bee,"Luke Bee, rebound defensive",38-80,player_event,132,Luke Bee defensive rebound,2,608.0,rebound,defensive,player,False
+6650557,2nd Half,145,08:40,Boyce,Liberty,Boyce,Seth Corbett,"Seth Corbett, rebound defensive",43-80,player_event,158,Seth Corbett defensive rebound,2,520.0,rebound,defensive,player,False
+6650557,2nd Half,155,07:19,Boyce,Liberty,Liberty,Cooper Campbell,"Cooper Campbell, rebound defensive",45-82,player_event,169,Cooper Campbell defensive rebound,2,439.0,rebound,defensive,player,False
+6650557,2nd Half,157,07:04,Boyce,Liberty,Boyce,Seth Corbett,"Seth Corbett, rebound defensive",45-82,player_event,172,Seth Corbett defensive rebound,2,424.0,rebound,defensive,player,False
+6650557,2nd Half,163,06:27,Boyce,Liberty,Liberty,Eli Herbert,"Eli Herbert, rebound defensive",45-85,player_event,179,Eli Herbert defensive rebound,2,387.0,rebound,defensive,player,False
+6650557,2nd Half,184,05:13,Boyce,Liberty,Liberty,Reece Davidson,"Reece Davidson, rebound defensive",48-88,player_event,200,Reece Davidson defensive rebound,2,313.0,rebound,defensive,player,False
+6650557,2nd Half,188,04:41,Boyce,Liberty,Liberty,Team,"Team, rebound defensive",48-91,player_event,205,Team defensive rebound,2,281.0,rebound,defensive,team,False
+6650557,2nd Half,224,03:32,Boyce,Liberty,Liberty,Matthew Shelton,"Matthew Shelton, rebound defensive",48-99,player_event,239,Matthew Shelton defensive rebound,2,212.0,rebound,defensive,player,False
+6650557,2nd Half,246,02:27,Boyce,Liberty,Boyce,Seth Corbett,"Seth Corbett, rebound defensive",51-105,player_event,262,Seth Corbett defensive rebound,2,147.0,rebound,defensive,player,False
+6650557,2nd Half,248,02:18,Boyce,Liberty,Liberty,TJ Drain,"TJ Drain, rebound defensive",51-105,player_event,265,TJ Drain defensive rebound,2,138.0,rebound,defensive,player,False
+6650557,2nd Half,253,00:58,Boyce,Liberty,Liberty,Torr Sorensen,"Torr Sorensen, rebound defensive",54-109,player_event,271,Torr Sorensen defensive rebound,2,58.0,rebound,defensive,player,False
+6650557,2nd Half,263,00:06,Boyce,Liberty,Liberty,Brady Kester,"Brady Kester, rebound defensive",54-111,player_event,281,Brady Kester defensive rebound,2,6.0,rebound,defensive,player,False
+6650557,2nd Half,266,00:00,Boyce,Liberty,Liberty,Drew Grimes,"Drew Grimes, rebound defensive",54-113,player_event,285,Drew Grimes defensive rebound,2,0.0,rebound,defensive,player,False

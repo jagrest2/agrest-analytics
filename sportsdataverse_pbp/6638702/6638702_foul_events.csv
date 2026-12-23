@@ -1,0 +1,70 @@
+﻿game_id,period,clock_raw,left_team,right_team,team,player,event_text,score,row_type,row_number,period_number,clock_seconds_remaining,event_type,foul_subtype
+6638702,1st Half,17:41,Chicago St.,Bradley,Bradley,Timoty van der Knaap,"Timoty van der Knaap, foul personal shooting;1freethrow;",2-0,player_event,16,1,1061.0,foul_committed,shooting
+6638702,1st Half,17:41,Chicago St.,Bradley,Chicago St.,Mike Price,"Mike Price, foulon",2-0,player_event,17,1,1061.0,foul_drawn,
+6638702,1st Half,15:50,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foul personal shooting;2freethrow;",3-2,player_event,33,1,950.0,foul_committed,shooting
+6638702,1st Half,15:50,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, foulon",3-2,player_event,34,1,950.0,foul_drawn,
+6638702,1st Half,14:56,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foulon",4-2,player_event,43,1,896.0,foul_drawn,
+6638702,1st Half,14:56,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, foul personal",4-2,player_event,44,1,896.0,foul_committed,personal
+6638702,1st Half,14:31,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, foul personal",4-2,player_event,51,1,871.0,foul_committed,personal
+6638702,1st Half,14:31,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, foulon",4-2,player_event,52,1,871.0,foul_drawn,
+6638702,1st Half,13:19,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foul personal",4-4,player_event,70,1,799.0,foul_committed,personal
+6638702,1st Half,13:19,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foulon",4-4,player_event,71,1,799.0,foul_drawn,
+6638702,1st Half,12:19,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, foulon",9-4,player_event,87,1,739.0,foul_drawn,
+6638702,1st Half,12:19,Chicago St.,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, foul personal",9-4,player_event,88,1,739.0,foul_committed,personal
+6638702,1st Half,11:33,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, foulon",11-4,player_event,100,1,693.0,foul_drawn,
+6638702,1st Half,11:33,Chicago St.,Bradley,Bradley,Timoty van der Knaap,"Timoty van der Knaap, foul personal shooting;1freethrow;",11-4,player_event,101,1,693.0,foul_committed,shooting
+6638702,1st Half,11:16,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, foulon",12-4,player_event,109,1,676.0,foul_drawn,
+6638702,1st Half,11:16,Chicago St.,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, foul personal",12-4,player_event,110,1,676.0,foul_committed,personal
+6638702,1st Half,10:23,Chicago St.,Bradley,Bradley,Noah Williams,"Noah Williams, foulon",15-4,player_event,117,1,623.0,foul_drawn,
+6638702,1st Half,10:23,Chicago St.,Bradley,Chicago St.,Mike Price,"Mike Price, foul personal",15-4,player_event,118,1,623.0,foul_committed,personal
+6638702,1st Half,09:33,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foul personal",15-6,player_event,132,1,573.0,foul_committed,personal
+6638702,1st Half,09:33,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, foulon",15-6,player_event,133,1,573.0,foul_drawn,
+6638702,1st Half,08:23,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, foulon",17-6,player_event,142,1,503.0,foul_drawn,
+6638702,1st Half,08:23,Chicago St.,Bradley,Chicago St.,Ben Kalonji,"Ben Kalonji, foul personal",17-6,player_event,143,1,503.0,foul_committed,personal
+6638702,1st Half,07:22,Chicago St.,Bradley,Bradley,Benjamin Thornbrue,"Benjamin Thornbrue, foulon",19-6,player_event,152,1,442.0,foul_drawn,
+6638702,1st Half,07:22,Chicago St.,Bradley,Chicago St.,Kameron Foman,"Kameron Foman, foul personal shooting;2freethrow;",19-6,player_event,153,1,442.0,foul_committed,shooting
+6638702,1st Half,05:11,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, foul personal shooting;2freethrow;",19-11,player_event,188,1,311.0,foul_committed,shooting
+6638702,1st Half,05:11,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foulon",19-11,player_event,189,1,311.0,foul_drawn,
+6638702,1st Half,04:50,Chicago St.,Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, foulon",20-11,player_event,204,1,290.0,foul_drawn,
+6638702,1st Half,04:50,Chicago St.,Bradley,Chicago St.,Kaleb Popotte,"Kaleb Popotte, foul personal oneandone;",20-11,player_event,205,1,290.0,foul_committed,personal
+6638702,1st Half,01:57,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, foulon",22-19,player_event,245,1,117.0,foul_drawn,
+6638702,1st Half,01:57,Chicago St.,Bradley,Chicago St.,Mike Price,"Mike Price, foul personal 1freethrow;",22-19,player_event,247,1,117.0,foul_committed,personal
+6638702,1st Half,01:56,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, foul personal 1freethrow;",22-19,player_event,257,1,116.0,foul_committed,personal
+6638702,1st Half,01:56,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, foulon",22-19,player_event,258,1,116.0,foul_drawn,
+6638702,2nd Half,18:03,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foulon",24-27,player_event,16,2,1083.0,foul_drawn,
+6638702,2nd Half,18:03,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, foul personal",24-27,player_event,17,2,1083.0,foul_committed,personal
+6638702,2nd Half,15:06,Chicago St.,Bradley,Chicago St.,Jaylen Pazon,"Jaylen Pazon, foulon",29-27,player_event,54,2,906.0,foul_drawn,
+6638702,2nd Half,15:06,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, foul personal",29-27,player_event,55,2,906.0,foul_committed,personal
+6638702,2nd Half,12:45,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foulon",31-29,player_event,84,2,765.0,foul_drawn,
+6638702,2nd Half,12:45,Chicago St.,Bradley,Chicago St.,Ben Kalonji,"Ben Kalonji, foul personal shooting;1freethrow;",31-29,player_event,85,2,765.0,foul_committed,shooting
+6638702,2nd Half,12:22,Chicago St.,Bradley,Bradley,Timoty van der Knaap,"Timoty van der Knaap, foul personal",31-30,player_event,93,2,742.0,foul_committed,personal
+6638702,2nd Half,12:22,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, foulon",31-30,player_event,94,2,742.0,foul_drawn,
+6638702,2nd Half,11:03,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foul offensive",31-33,player_event,110,2,663.0,foul_committed,offensive
+6638702,2nd Half,11:03,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, foulon",31-33,player_event,112,2,663.0,foul_drawn,
+6638702,2nd Half,10:24,Chicago St.,Bradley,Bradley,Gustavo Guimaraes,"Gustavo Guimaraes, foulon",31-33,player_event,120,2,624.0,foul_drawn,
+6638702,2nd Half,10:24,Chicago St.,Bradley,Chicago St.,Ben Kalonji,"Ben Kalonji, foul personal",31-33,player_event,122,2,624.0,foul_committed,personal
+6638702,2nd Half,08:58,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, foul personal shooting;2freethrow;",31-36,player_event,135,2,538.0,foul_committed,shooting
+6638702,2nd Half,08:58,Chicago St.,Bradley,Chicago St.,Jaylen Pazon,"Jaylen Pazon, foulon",31-36,player_event,136,2,538.0,foul_drawn,
+6638702,2nd Half,03:30,Chicago St.,Bradley,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, foulon",40-42,player_event,194,2,210.0,foul_drawn,
+6638702,2nd Half,03:30,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, foul personal shooting;2freethrow;",40-42,player_event,195,2,210.0,foul_committed,shooting
+6638702,2nd Half,03:22,Chicago St.,Bradley,Chicago St.,Jaylen Pazon,"Jaylen Pazon, foulon",42-42,player_event,202,2,202.0,foul_drawn,
+6638702,2nd Half,03:22,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, foul personal",42-42,player_event,204,2,202.0,foul_committed,personal
+6638702,2nd Half,02:56,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, foul personal shooting;2freethrow;",42-42,player_event,211,2,176.0,foul_committed,shooting
+6638702,2nd Half,02:56,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foulon",42-42,player_event,212,2,176.0,foul_drawn,
+6638702,2nd Half,02:24,Chicago St.,Bradley,Bradley,Team,"Team, foul adminTechnical administrative;2freethrow;",44-42,player_event,220,2,144.0,foul_committed,technical
+6638702,2nd Half,02:21,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, foul personal oneandone;",46-42,player_event,225,2,141.0,foul_committed,personal
+6638702,2nd Half,02:21,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foulon",46-42,player_event,226,2,141.0,foul_drawn,
+6638702,2nd Half,01:58,Chicago St.,Bradley,Bradley,Xander Alarie,"Xander Alarie, foulon",48-42,player_event,235,2,118.0,foul_drawn,
+6638702,2nd Half,01:58,Chicago St.,Bradley,Chicago St.,Jaylen Pazon,"Jaylen Pazon, foul personal",48-42,player_event,236,2,118.0,foul_committed,personal
+6638702,2nd Half,01:48,Chicago St.,Bradley,Chicago St.,Jaylen Pazon,"Jaylen Pazon, foul personal shooting;2freethrow;",48-42,player_event,238,2,108.0,foul_committed,shooting
+6638702,2nd Half,01:48,Chicago St.,Bradley,Bradley,Kyle Grill,"Kyle Grill, foulon",48-42,player_event,239,2,108.0,foul_drawn,
+6638702,2nd Half,01:38,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, foul personal oneandone;",48-43,player_event,246,2,98.0,foul_committed,personal
+6638702,2nd Half,01:38,Chicago St.,Bradley,Chicago St.,Foday Sheriff,"Foday Sheriff, foulon",48-43,player_event,247,2,98.0,foul_drawn,
+6638702,2nd Half,01:01,Chicago St.,Bradley,Bradley,Trevon Payton,"Trevon Payton, foul personal oneandone;",48-43,player_event,257,2,61.0,foul_committed,personal
+6638702,2nd Half,01:01,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foulon",48-43,player_event,258,2,61.0,foul_drawn,
+6638702,2nd Half,00:58,Chicago St.,Bradley,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, foulon",49-43,player_event,272,2,58.0,foul_drawn,
+6638702,2nd Half,00:58,Chicago St.,Bradley,Bradley,Josh Ibukunoluwa,"Josh Ibukunoluwa, foul personal 2freethrow;",49-43,player_event,273,2,58.0,foul_committed,personal
+6638702,2nd Half,00:38,Chicago St.,Bradley,Bradley,Gus Rugaard,"Gus Rugaard, foul personal 2freethrow;",51-43,player_event,278,2,38.0,foul_committed,personal
+6638702,2nd Half,00:38,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foulon",51-43,player_event,279,2,38.0,foul_drawn,
+6638702,2nd Half,00:30,Chicago St.,Bradley,Bradley,Max Gaspa,"Max Gaspa, foul personal 2freethrow;",53-46,player_event,289,2,30.0,foul_committed,personal
+6638702,2nd Half,00:30,Chicago St.,Bradley,Chicago St.,Malek Robinson,"Malek Robinson, foulon",53-46,player_event,290,2,30.0,foul_drawn,

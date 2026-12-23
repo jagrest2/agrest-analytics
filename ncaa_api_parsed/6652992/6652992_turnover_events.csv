@@ -1,0 +1,38 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652992,1st Half,4,19:28,Southern U.,Drake,Southern U.,Cam Amboree,"Cam Amboree, turnover badpass",0-3,player_event,4,Cam Amboree turnover (bad pass),1,1168.0,turnover,player,bad_pass
+6652992,1st Half,10,18:55,Southern U.,Drake,Southern U.,Justin Page,"Justin Page, turnover lostball",0-3,player_event,12,Justin Page turnover (lost ball),1,1135.0,turnover,player,lost_ball
+6652992,1st Half,17,18:06,Southern U.,Drake,Southern U.,Jaguars,"Jaguars, turnover shot clock violation",0-3,player_event,20,Jaguars turnover (shot clock violation),1,1086.0,turnover,player,other
+6652992,1st Half,44,14:50,Southern U.,Drake,Southern U.,Ibrahim Olajuwon,"Ibrahim Olajuwon, turnover offensive",7-13,player_event,47,Ibrahim Olajuwon turnover (offensive foul),1,890.0,turnover,player,offensive
+6652992,1st Half,66,13:55,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, turnover lostball",7-16,player_event,69,RChaun King turnover (lost ball),1,835.0,turnover,player,lost_ball
+6652992,1st Half,74,13:34,Southern U.,Drake,Southern U.,Sean Van Dorn Jr.,"Sean Van Dorn Jr., turnover lostball",7-16,player_event,77,Sean Van Dorn Jr. turnover (lost ball),1,814.0,turnover,player,lost_ball
+6652992,1st Half,86,13:14,Southern U.,Drake,Drake,Bryson Bahl,"Bryson Bahl, turnover lostball",9-16,player_event,89,Bryson Bahl turnover (lost ball),1,794.0,turnover,player,lost_ball
+6652992,1st Half,114,11:05,Southern U.,Drake,Southern U.,Daniel Dormu,"Daniel Dormu, turnover offensive",15-16,player_event,117,Daniel Dormu turnover (offensive foul),1,665.0,turnover,player,offensive
+6652992,1st Half,115,10:42,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, turnover traveling",15-16,player_event,118,Jon Carroll turnover (traveling),1,642.0,turnover,player,travel
+6652992,1st Half,124,10:00,Southern U.,Drake,Drake,Justin Burns,"Justin Burns, turnover lostball",18-16,player_event,126,Justin Burns turnover (lost ball),1,600.0,turnover,player,lost_ball
+6652992,1st Half,162,07:36,Southern U.,Drake,Southern U.,Duran Parish,"Duran Parish, turnover lostball",22-21,player_event,162,Duran Parish turnover (lost ball),1,456.0,turnover,player,lost_ball
+6652992,1st Half,164,07:31,Southern U.,Drake,Drake,Owen Larson,"Owen Larson, turnover badpass",22-21,player_event,164,Owen Larson turnover (bad pass),1,451.0,turnover,player,bad_pass
+6652992,1st Half,165,07:20,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, turnover badpass",22-21,player_event,165,RChaun King turnover (bad pass),1,440.0,turnover,player,bad_pass
+6652992,1st Half,166,07:06,Southern U.,Drake,Drake,Griffen Goodbary,"Griffen Goodbary, turnover badpass",22-21,player_event,166,Griffen Goodbary turnover (bad pass),1,426.0,turnover,player,bad_pass
+6652992,1st Half,168,06:55,Southern U.,Drake,Southern U.,Aaron Hall,"Aaron Hall, turnover traveling",22-21,player_event,168,Aaron Hall turnover (traveling),1,415.0,turnover,player,travel
+6652992,1st Half,173,06:06,Southern U.,Drake,Drake,LJ Rush,"LJ Rush, turnover badpass",25-23,player_event,173,LJ Rush turnover (bad pass),1,366.0,turnover,player,bad_pass
+6652992,1st Half,186,05:33,Southern U.,Drake,Drake,Owen Larson,"Owen Larson, turnover out of bounds",27-23,player_event,186,Owen Larson turnover (out of bounds),1,333.0,turnover,player,other
+6652992,1st Half,189,04:49,Southern U.,Drake,Drake,Andrew Alia,"Andrew Alia, turnover badpass",27-23,player_event,189,Andrew Alia turnover (bad pass),1,289.0,turnover,player,bad_pass
+6652992,1st Half,205,03:52,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, turnover lostball",27-26,player_event,206,Jon Carroll turnover (lost ball),1,232.0,turnover,player,lost_ball
+6652992,1st Half,210,03:14,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, turnover badpass",27-28,player_event,212,RChaun King turnover (bad pass),1,194.0,turnover,player,bad_pass
+6652992,1st Half,217,02:40,Southern U.,Drake,Southern U.,Daniel Dormu,"Daniel Dormu, turnover badpass",27-28,player_event,220,Daniel Dormu turnover (bad pass),1,160.0,turnover,player,bad_pass
+6652992,1st Half,226,02:22,Southern U.,Drake,Southern U.,Lionel Larvadain,"Lionel Larvadain, turnover lostball",27-30,player_event,229,Lionel Larvadain turnover (lost ball),1,142.0,turnover,player,lost_ball
+6652992,1st Half,246,01:03,Southern U.,Drake,Southern U.,RChaun King,"RChaun King, turnover traveling",27-33,player_event,250,RChaun King turnover (traveling),1,63.0,turnover,player,travel
+6652992,1st Half,249,00:29,Southern U.,Drake,Southern U.,Lionel Larvadain,"Lionel Larvadain, turnover traveling",27-33,player_event,254,Lionel Larvadain turnover (traveling),1,29.0,turnover,player,travel
+6652992,2nd Half,9,19:49,Southern U.,Drake,Southern U.,Lionel Larvadain,"Lionel Larvadain, turnover out of bounds",27-33,player_event,9,Lionel Larvadain turnover (out of bounds),2,1189.0,turnover,player,other
+6652992,2nd Half,12,19:20,Southern U.,Drake,Drake,Andrew Alia,"Andrew Alia, turnover traveling",27-33,player_event,13,Andrew Alia turnover (traveling),2,1160.0,turnover,player,travel
+6652992,2nd Half,13,19:01,Southern U.,Drake,Southern U.,Team,"Team, turnover offensive",27-33,player_event,14,Team turnover (offensive foul),2,1141.0,turnover,team,offensive
+6652992,2nd Half,40,15:57,Southern U.,Drake,Drake,Dre Kindell,"Dre Kindell, turnover badpass",34-42,player_event,40,Dre Kindell turnover (bad pass),2,957.0,turnover,player,bad_pass
+6652992,2nd Half,42,15:53,Southern U.,Drake,Southern U.,Joseph Hunter,"Joseph Hunter, turnover lostball",34-42,player_event,42,Joseph Hunter turnover (lost ball),2,953.0,turnover,player,lost_ball
+6652992,2nd Half,164,08:19,Southern U.,Drake,Southern U.,Aaron Hall,"Aaron Hall, turnover lostball",49-60,player_event,157,Aaron Hall turnover (lost ball),2,499.0,turnover,player,lost_ball
+6652992,2nd Half,183,06:28,Southern U.,Drake,Drake,Dre Kindell,"Dre Kindell, turnover badpass",53-63,player_event,177,Dre Kindell turnover (bad pass),2,388.0,turnover,player,bad_pass
+6652992,2nd Half,185,06:19,Southern U.,Drake,Southern U.,Malik Ferguson,"Malik Ferguson, turnover traveling",53-63,player_event,179,Malik Ferguson turnover (traveling),2,379.0,turnover,player,travel
+6652992,2nd Half,186,06:03,Southern U.,Drake,Drake,Owen Larson,"Owen Larson, turnover lostball",53-63,player_event,180,Owen Larson turnover (lost ball),2,363.0,turnover,player,lost_ball
+6652992,2nd Half,229,02:07,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, turnover badpass",61-71,player_event,225,Jon Carroll turnover (bad pass),2,127.0,turnover,player,bad_pass
+6652992,2nd Half,231,02:02,Southern U.,Drake,Southern U.,Duran Parish,"Duran Parish, turnover lostball",61-71,player_event,227,Duran Parish turnover (lost ball),2,122.0,turnover,player,lost_ball
+6652992,2nd Half,233,01:55,Southern U.,Drake,Drake,Jon Carroll,"Jon Carroll, turnover traveling",61-71,player_event,229,Jon Carroll turnover (traveling),2,115.0,turnover,player,travel
+6652992,2nd Half,248,01:04,Southern U.,Drake,Drake,Owen Larson,"Owen Larson, turnover badpass",64-73,player_event,244,Owen Larson turnover (bad pass),2,64.0,turnover,player,bad_pass

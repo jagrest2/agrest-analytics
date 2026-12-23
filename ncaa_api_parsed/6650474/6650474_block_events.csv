@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6650474,1st Half,122,10:12,Centre,Belmont,Belmont,Aleksa Ristic,"Aleksa Ristic, block",9-14,player_event,138,Aleksa Ristic blocks Nolan Wahl's two point layup,1,612.0,block
+6650474,1st Half,165,07:48,Centre,Belmont,Centre,Kalib Thomas,"Kalib Thomas, block",11-17,player_event,181,Kalib Thomas blocks Cooper Haynes's two point layup,1,468.0,block
+6650474,2nd Half,119,11:24,Centre,Belmont,Belmont,Jack Smiley,"Jack Smiley, block",39-49,player_event,125,Jack Smiley blocks Drake Ingram's two point layup,2,684.0,block
+6650474,2nd Half,246,01:24,Centre,Belmont,Belmont,Cooper Knowles,"Cooper Knowles, block",41-73,player_event,262,Cooper Knowles blocks Tyler Hunt's two point layup,2,84.0,block

@@ -1,0 +1,74 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6653289,1st Half,20,17:02,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",8-4,player_event,18,Ivan Juric defensive rebound,1,1022.0,rebound,defensive,player,False
+6653289,1st Half,26,16:25,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",10-6,player_event,24,Akir Souare defensive rebound,1,985.0,rebound,defensive,player,False
+6653289,1st Half,39,16:09,Pittsburgh,Penn St.,Pittsburgh,Team,"Team, rebound defensive",10-6,player_event,35,Team defensive rebound,1,969.0,rebound,defensive,team,False
+6653289,1st Half,41,15:50,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",10-6,player_event,38,Baye Ndongo defensive rebound,1,950.0,rebound,defensive,player,False
+6653289,1st Half,56,14:47,Pittsburgh,Penn St.,Penn St.,Tim Oboh,"Tim Oboh, rebound defensive",14-11,player_event,53,Tim Oboh defensive rebound,1,887.0,rebound,defensive,player,False
+6653289,1st Half,58,14:39,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",14-11,player_event,56,Chase Foster defensive rebound,1,879.0,rebound,defensive,player,False
+6653289,1st Half,60,14:23,Pittsburgh,Penn St.,Pittsburgh,Team,"Team, rebound defensive",14-11,player_event,59,Team defensive rebound,1,863.0,rebound,defensive,team,False
+6653289,1st Half,70,14:04,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",14-11,player_event,69,Chase Foster defensive rebound,1,844.0,rebound,defensive,player,False
+6653289,1st Half,72,13:57,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",14-11,player_event,72,Team defensive rebound,1,837.0,rebound,defensive,team,False
+6653289,1st Half,81,13:24,Pittsburgh,Penn St.,Penn St.,François Wibaut,"François Wibaut, rebound defensive",14-11,player_event,81,François Wibaut defensive rebound,1,804.0,rebound,defensive,player,False
+6653289,1st Half,90,12:50,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",15-13,player_event,89,Josh Reed defensive rebound,1,770.0,rebound,defensive,player,False
+6653289,1st Half,94,12:26,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",15-13,player_event,92,Team defensive rebound,1,746.0,rebound,defensive,team,False
+6653289,1st Half,98,12:05,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",15-14,player_event,97,Baye Ndongo defensive rebound,1,725.0,rebound,defensive,player,False
+6653289,1st Half,109,11:20,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",17-18,player_event,107,Baye Ndongo defensive rebound,1,680.0,rebound,defensive,player,False
+6653289,1st Half,115,10:51,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",19-18,player_event,113,Josh Reed defensive rebound,1,651.0,rebound,defensive,player,False
+6653289,1st Half,117,10:50,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",19-18,player_event,116,Baye Ndongo defensive rebound,1,650.0,rebound,defensive,player,False
+6653289,1st Half,123,10:13,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",19-18,player_event,121,Team defensive rebound,1,613.0,rebound,defensive,team,False
+6653289,1st Half,147,08:08,Pittsburgh,Penn St.,Penn St.,François Wibaut,"François Wibaut, rebound defensive",26-25,player_event,144,François Wibaut defensive rebound,1,488.0,rebound,defensive,player,False
+6653289,1st Half,160,07:55,Pittsburgh,Penn St.,Pittsburgh,Team,"Team, rebound defensive",26-27,player_event,155,Team defensive rebound,1,475.0,rebound,defensive,team,False
+6653289,1st Half,162,07:55,Pittsburgh,Penn St.,Pittsburgh,Team,"Team, rebound defensive",26-27,player_event,157,Team defensive rebound,1,475.0,rebound,defensive,team,False
+6653289,1st Half,168,07:34,Pittsburgh,Penn St.,Pittsburgh,Macari Moore,"Macari Moore, rebound defensive",27-27,player_event,164,Macari Moore defensive rebound,1,454.0,rebound,defensive,player,False
+6653289,1st Half,170,07:18,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",27-27,player_event,167,Chase Foster defensive rebound,1,438.0,rebound,defensive,player,False
+6653289,1st Half,174,07:18,Pittsburgh,Penn St.,Pittsburgh,Team,"Team, rebound defensive",27-27,player_event,170,Team defensive rebound,1,438.0,rebound,defensive,team,False
+6653289,1st Half,179,06:30,Pittsburgh,Penn St.,Penn St.,Brant Byers,"Brant Byers, rebound defensive",28-29,player_event,176,Brant Byers defensive rebound,1,390.0,rebound,defensive,player,False
+6653289,1st Half,188,05:35,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",28-32,player_event,186,Chase Foster defensive rebound,1,335.0,rebound,defensive,player,False
+6653289,1st Half,190,05:17,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",28-32,player_event,189,Josh Reed defensive rebound,1,317.0,rebound,defensive,player,False
+6653289,1st Half,195,04:28,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",30-35,player_event,195,Baye Ndongo defensive rebound,1,268.0,rebound,defensive,player,False
+6653289,1st Half,206,03:57,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",31-35,player_event,205,Josh Reed defensive rebound,1,237.0,rebound,defensive,player,False
+6653289,1st Half,208,03:38,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",31-35,player_event,208,Baye Ndongo defensive rebound,1,218.0,rebound,defensive,player,False
+6653289,1st Half,215,02:51,Pittsburgh,Penn St.,Pittsburgh,Team,"Team, rebound defensive",33-37,player_event,216,Team defensive rebound,1,171.0,rebound,defensive,team,False
+6653289,1st Half,230,01:56,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",37-37,player_event,230,Team defensive rebound,1,116.0,rebound,defensive,team,False
+6653289,1st Half,234,01:44,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",37-38,player_event,235,Roko Prkačin defensive rebound,1,104.0,rebound,defensive,player,False
+6653289,1st Half,239,01:07,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",39-38,player_event,241,Akir Souare defensive rebound,1,67.0,rebound,defensive,player,False
+6653289,1st Half,242,00:32,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",41-38,player_event,245,Akir Souare defensive rebound,1,32.0,rebound,defensive,player,False
+6653289,1st Half,244,00:05,Pittsburgh,Penn St.,Pittsburgh,Akir Souare,"Akir Souare, rebound defensive",41-38,player_event,248,Akir Souare defensive rebound,1,5.0,rebound,defensive,player,False
+6653289,1st Half,252,00:04,Pittsburgh,Penn St.,Penn St.,Brant Byers,"Brant Byers, rebound defensive",42-38,player_event,255,Brant Byers defensive rebound,1,4.0,rebound,defensive,player,False
+6653289,1st Half,254,00:00,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",42-38,player_event,258,Team defensive rebound,1,0.0,rebound,defensive,team,False
+6653289,2nd Half,15,18:44,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",45-41,player_event,15,Roko Prkačin defensive rebound,2,1124.0,rebound,defensive,player,False
+6653289,2nd Half,17,18:36,Pittsburgh,Penn St.,Pittsburgh,Naithan George,"Naithan George, rebound defensive",45-41,player_event,18,Naithan George defensive rebound,2,1116.0,rebound,defensive,player,False
+6653289,2nd Half,19,18:20,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",45-41,player_event,21,Team defensive rebound,2,1100.0,rebound,defensive,team,False
+6653289,2nd Half,35,17:39,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",45-41,player_event,35,Ivan Juric defensive rebound,2,1059.0,rebound,defensive,player,False
+6653289,2nd Half,37,17:25,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",45-41,player_event,38,Baye Ndongo defensive rebound,2,1045.0,rebound,defensive,player,False
+6653289,2nd Half,50,16:22,Pittsburgh,Penn St.,Penn St.,Brant Byers,"Brant Byers, rebound defensive",48-46,player_event,50,Brant Byers defensive rebound,2,982.0,rebound,defensive,player,False
+6653289,2nd Half,56,16:18,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",48-47,player_event,55,Chase Foster defensive rebound,2,978.0,rebound,defensive,player,False
+6653289,2nd Half,58,15:50,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",48-47,player_event,58,Roko Prkačin defensive rebound,2,950.0,rebound,defensive,player,False
+6653289,2nd Half,78,14:02,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",53-49,player_event,78,Roko Prkačin defensive rebound,2,842.0,rebound,defensive,player,False
+6653289,2nd Half,84,13:25,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",53-51,player_event,84,Roko Prkačin defensive rebound,2,805.0,rebound,defensive,player,False
+6653289,2nd Half,86,13:18,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",53-51,player_event,87,Josh Reed defensive rebound,2,798.0,rebound,defensive,player,False
+6653289,2nd Half,88,12:57,Pittsburgh,Penn St.,Pittsburgh,Chase Foster,"Chase Foster, rebound defensive",53-51,player_event,90,Chase Foster defensive rebound,2,777.0,rebound,defensive,player,False
+6653289,2nd Half,101,11:50,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",55-53,player_event,102,Ivan Juric defensive rebound,2,710.0,rebound,defensive,player,False
+6653289,2nd Half,103,11:40,Pittsburgh,Penn St.,Pittsburgh,Jonathan Powell,"Jonathan Powell, rebound defensive",55-53,player_event,105,Jonathan Powell defensive rebound,2,700.0,rebound,defensive,player,False
+6653289,2nd Half,121,10:19,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",60-55,player_event,120,Team defensive rebound,2,619.0,rebound,defensive,team,False
+6653289,2nd Half,125,10:01,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",60-56,player_event,125,Ivan Juric defensive rebound,2,601.0,rebound,defensive,player,False
+6653289,2nd Half,127,09:50,Pittsburgh,Penn St.,Pittsburgh,Armani Mighty,"Armani Mighty, rebound defensive",60-56,player_event,128,Armani Mighty defensive rebound,2,590.0,rebound,defensive,player,False
+6653289,2nd Half,134,09:20,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",63-56,player_event,135,Ivan Juric defensive rebound,2,560.0,rebound,defensive,player,False
+6653289,2nd Half,136,09:18,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",63-56,player_event,138,Ivan Juric defensive rebound,2,558.0,rebound,defensive,player,False
+6653289,2nd Half,140,08:49,Pittsburgh,Penn St.,Pittsburgh,Armani Mighty,"Armani Mighty, rebound defensive",63-58,player_event,142,Armani Mighty defensive rebound,2,529.0,rebound,defensive,player,False
+6653289,2nd Half,144,07:51,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",65-60,player_event,147,Ivan Juric defensive rebound,2,471.0,rebound,defensive,player,False
+6653289,2nd Half,146,07:40,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",65-60,player_event,150,Josh Reed defensive rebound,2,460.0,rebound,defensive,player,False
+6653289,2nd Half,155,06:42,Pittsburgh,Penn St.,Penn St.,Thomas Allard,"Thomas Allard, rebound defensive",67-60,player_event,160,Thomas Allard defensive rebound,2,402.0,rebound,defensive,player,False
+6653289,2nd Half,157,06:27,Pittsburgh,Penn St.,Penn St.,Roko Prkačin,"Roko Prkačin, rebound defensive",67-60,player_event,163,Roko Prkačin defensive rebound,2,387.0,rebound,defensive,player,False
+6653289,2nd Half,168,05:05,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",70-64,player_event,174,Ivan Juric defensive rebound,2,305.0,rebound,defensive,player,False
+6653289,2nd Half,170,05:01,Pittsburgh,Penn St.,Pittsburgh,Jalil Bethea,"Jalil Bethea, rebound defensive",70-64,player_event,177,Jalil Bethea defensive rebound,2,301.0,rebound,defensive,player,False
+6653289,2nd Half,172,04:39,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",70-64,player_event,180,Ivan Juric defensive rebound,2,279.0,rebound,defensive,player,False
+6653289,2nd Half,185,03:33,Pittsburgh,Penn St.,Pittsburgh,Baye Ndongo,"Baye Ndongo, rebound defensive",73-68,player_event,193,Baye Ndongo defensive rebound,2,213.0,rebound,defensive,player,False
+6653289,2nd Half,192,03:06,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",75-68,player_event,201,Ivan Juric defensive rebound,2,186.0,rebound,defensive,player,False
+6653289,2nd Half,195,02:37,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",75-68,player_event,205,Ivan Juric defensive rebound,2,157.0,rebound,defensive,player,False
+6653289,2nd Half,199,02:23,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",75-68,player_event,208,Team defensive rebound,2,143.0,rebound,defensive,team,False
+6653289,2nd Half,205,01:37,Pittsburgh,Penn St.,Pittsburgh,Team,"Team, rebound defensive",77-69,player_event,215,Team defensive rebound,2,97.0,rebound,defensive,team,False
+6653289,2nd Half,207,01:06,Pittsburgh,Penn St.,Penn St.,Ivan Juric,"Ivan Juric, rebound defensive",77-69,player_event,218,Ivan Juric defensive rebound,2,66.0,rebound,defensive,player,False
+6653289,2nd Half,211,00:58,Pittsburgh,Penn St.,Penn St.,Josh Reed,"Josh Reed, rebound defensive",77-69,player_event,223,Josh Reed defensive rebound,2,58.0,rebound,defensive,player,False
+6653289,2nd Half,223,00:31,Pittsburgh,Penn St.,Pittsburgh,Team,"Team, rebound defensive",77-74,player_event,234,Team defensive rebound,2,31.0,rebound,defensive,team,False
+6653289,2nd Half,240,00:06,Pittsburgh,Penn St.,Penn St.,Team,"Team, rebound defensive",80-76,player_event,250,Team defensive rebound,2,6.0,rebound,defensive,team,False

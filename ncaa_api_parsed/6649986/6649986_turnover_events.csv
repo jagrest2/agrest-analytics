@@ -1,0 +1,32 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649986,1st Half,40,16:42,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, turnover badpass",0-7,player_event,43,Debrion Broomfield turnover (bad pass),1,1002.0,turnover,player,bad_pass
+6649986,1st Half,56,15:12,Lane,Austin Peay,Lane,Israel Welton,"Israel Welton, turnover badpass",2-14,player_event,60,Israel Welton turnover (bad pass),1,912.0,turnover,player,bad_pass
+6649986,1st Half,58,15:08,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, turnover badpass",2-14,player_event,62,Zyree Collins turnover (bad pass),1,908.0,turnover,player,bad_pass
+6649986,1st Half,60,15:01,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, turnover badpass",2-14,player_event,64,Debrion Broomfield turnover (bad pass),1,901.0,turnover,player,bad_pass
+6649986,1st Half,77,14:05,Lane,Austin Peay,Austin Peay,Talon Todd,"Talon Todd, turnover badpass",4-16,player_event,83,Talon Todd turnover (bad pass),1,845.0,turnover,player,bad_pass
+6649986,1st Half,96,12:25,Lane,Austin Peay,Lane,Israel Welton,"Israel Welton, turnover badpass",8-20,player_event,103,Israel Welton turnover (bad pass),1,745.0,turnover,player,bad_pass
+6649986,1st Half,130,09:55,Lane,Austin Peay,Lane,Jordan Franklin,"Jordan Franklin, turnover badpass",8-30,player_event,140,Jordan Franklin turnover (bad pass),1,595.0,turnover,player,bad_pass
+6649986,1st Half,146,08:28,Lane,Austin Peay,Lane,Z'von King,"Z'von King, turnover badpass",11-34,player_event,155,Z'von King turnover (bad pass),1,508.0,turnover,player,bad_pass
+6649986,1st Half,150,08:12,Lane,Austin Peay,Lane,Jordan Franklin,"Jordan Franklin, turnover lostball",11-36,player_event,159,Jordan Franklin turnover (lost ball),1,492.0,turnover,player,lost_ball
+6649986,1st Half,165,07:02,Lane,Austin Peay,Lane,Randy Emerson,"Randy Emerson, turnover badpass",13-40,player_event,174,Randy Emerson turnover (bad pass),1,422.0,turnover,player,bad_pass
+6649986,1st Half,215,04:13,Lane,Austin Peay,Lane,Princeton Davis,"Princeton Davis, turnover badpass",19-44,player_event,227,Princeton Davis turnover (bad pass),1,253.0,turnover,player,bad_pass
+6649986,1st Half,225,03:19,Lane,Austin Peay,Lane,Dragons,"Dragons, turnover shot clock violation",21-49,player_event,238,Dragons turnover (shot clock violation),1,199.0,turnover,player,other
+6649986,1st Half,238,02:16,Lane,Austin Peay,Lane,Randy Emerson,"Randy Emerson, turnover badpass",23-51,player_event,252,Randy Emerson turnover (bad pass),1,136.0,turnover,player,bad_pass
+6649986,1st Half,242,02:02,Lane,Austin Peay,Lane,Princeton Davis,"Princeton Davis, turnover badpass",23-53,player_event,256,Princeton Davis turnover (bad pass),1,122.0,turnover,player,bad_pass
+6649986,2nd Half,21,18:58,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, turnover badpass",27-65,player_event,21,Zyree Collins turnover (bad pass),2,1138.0,turnover,player,bad_pass
+6649986,2nd Half,38,17:36,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, turnover badpass",29-65,player_event,43,Debrion Broomfield turnover (bad pass),2,1056.0,turnover,player,bad_pass
+6649986,2nd Half,56,16:09,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, turnover badpass",32-71,player_event,60,Debrion Broomfield turnover (bad pass),2,969.0,turnover,player,bad_pass
+6649986,2nd Half,71,15:36,Lane,Austin Peay,Lane,Xavier Bell,"Xavier Bell, turnover lostball",35-71,player_event,76,Xavier Bell turnover (lost ball),2,936.0,turnover,player,lost_ball
+6649986,2nd Half,74,15:18,Lane,Austin Peay,Austin Peay,Rashaud Marshall,"Rashaud Marshall, turnover badpass",35-71,player_event,80,Rashaud Marshall turnover (bad pass),2,918.0,turnover,player,bad_pass
+6649986,2nd Half,76,15:13,Lane,Austin Peay,Lane,Jerome Beya,"Jerome Beya, turnover badpass",35-71,player_event,82,Jerome Beya turnover (bad pass),2,913.0,turnover,player,bad_pass
+6649986,2nd Half,77,14:51,Lane,Austin Peay,Austin Peay,Felipe Minzer,"Felipe Minzer, turnover offensive",35-71,player_event,83,Felipe Minzer turnover (offensive foul),2,891.0,turnover,player,offensive
+6649986,2nd Half,96,13:38,Lane,Austin Peay,Lane,Azavier Zanders,"Azavier Zanders, turnover lostball",40-73,player_event,100,Azavier Zanders turnover (lost ball),2,818.0,turnover,player,lost_ball
+6649986,2nd Half,138,10:38,Lane,Austin Peay,Austin Peay,Talon Todd,"Talon Todd, turnover badpass",46-81,player_event,138,Talon Todd turnover (bad pass),2,638.0,turnover,player,bad_pass
+6649986,2nd Half,150,09:49,Lane,Austin Peay,Lane,Azavier Zanders,"Azavier Zanders, turnover lostball",48-82,player_event,149,Azavier Zanders turnover (lost ball),2,589.0,turnover,player,lost_ball
+6649986,2nd Half,165,07:55,Lane,Austin Peay,Lane,Azavier Zanders,"Azavier Zanders, turnover lostball",55-89,player_event,165,Azavier Zanders turnover (lost ball),2,475.0,turnover,player,lost_ball
+6649986,2nd Half,189,06:33,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, turnover offensive",60-93,player_event,189,Zyree Collins turnover (offensive foul),2,393.0,turnover,player,offensive
+6649986,2nd Half,201,05:40,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, turnover lostball",60-94,player_event,202,Zyree Collins turnover (lost ball),2,340.0,turnover,player,lost_ball
+6649986,2nd Half,202,05:28,Lane,Austin Peay,Lane,Debrion Broomfield,"Debrion Broomfield, turnover badpass",60-94,player_event,203,Debrion Broomfield turnover (bad pass),2,328.0,turnover,player,bad_pass
+6649986,2nd Half,217,04:45,Lane,Austin Peay,Lane,Dragons,"Dragons, turnover shot clock violation",60-98,player_event,217,Dragons turnover (shot clock violation),2,285.0,turnover,player,other
+6649986,2nd Half,227,03:58,Lane,Austin Peay,Austin Peay,Zyree Collins,"Zyree Collins, turnover lostball",62-100,player_event,226,Zyree Collins turnover (lost ball),2,238.0,turnover,player,lost_ball
+6649986,2nd Half,278,00:39,Lane,Austin Peay,Lane,Xavier Bell,"Xavier Bell, turnover lostball",65-107,player_event,277,Xavier Bell turnover (lost ball),2,39.0,turnover,player,lost_ball

@@ -1,0 +1,29 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6657532,1st Half,15,18:45:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),TayShaun Hawkins,"TayShaun Hawkins, turnover badpass",0-2,player_event,1,1125.0,turnover,player,bad_pass
+6657532,1st Half,28,17:21:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Nathaniel Gordon,"Nathaniel Gordon, turnover lostball",2-5,player_event,1,1041.0,turnover,player,lost_ball
+6657532,1st Half,45,15:37:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, turnover badpass",7-12,player_event,1,937.0,turnover,player,bad_pass
+6657532,1st Half,73,13:43:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, turnover lostball",7-17,player_event,1,823.0,turnover,player,lost_ball
+6657532,1st Half,75,13:37:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, turnover badpass",7-17,player_event,1,817.0,turnover,player,bad_pass
+6657532,1st Half,78,13:30:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Moose McLaurin,"Moose McLaurin, turnover lostball",7-17,player_event,1,810.0,turnover,player,lost_ball
+6657532,1st Half,98,12:26:00,St. Joseph's (L.I.),Hofstra,Hofstra,Trey Boyd III,"Trey Boyd III, turnover lostball",9-19,player_event,1,746.0,turnover,player,lost_ball
+6657532,1st Half,139,09:57:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, turnover lostball",12-23,player_event,1,597.0,turnover,player,lost_ball
+6657532,1st Half,174,08:46:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, turnover lostball",12-24,player_event,1,526.0,turnover,player,lost_ball
+6657532,1st Half,175,08:25:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, turnover badpass",12-24,player_event,1,505.0,turnover,player,bad_pass
+6657532,1st Half,178,08:21:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, turnover offensive",12-24,player_event,1,501.0,turnover,player,offensive
+6657532,1st Half,194,07:56:00,St. Joseph's (L.I.),Hofstra,Hofstra,Justin Moore,"Justin Moore, turnover offensive",12-24,player_event,1,476.0,turnover,player,offensive
+6657532,1st Half,215,06:35:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Team,"Team, turnover shotclock team;",12-25,player_event,1,395.0,turnover,team,other
+6657532,1st Half,221,05:50:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, turnover lostball",12-27,player_event,1,350.0,turnover,player,lost_ball
+6657532,1st Half,233,05:12:00,St. Joseph's (L.I.),Hofstra,Hofstra,Tanner Thomas,"Tanner Thomas, turnover offensive",14-27,player_event,1,312.0,turnover,player,offensive
+6657532,2nd Half,14,19:28:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),AJ Esposito,"AJ Esposito, turnover travel",23-42,player_event,2,1168.0,turnover,player,travel
+6657532,2nd Half,111,12:15:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Kenny Rodriguez,"Kenny Rodriguez, turnover badpass",38-65,player_event,2,735.0,turnover,player,bad_pass
+6657532,2nd Half,117,11:40:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Dylan Craig,"Dylan Craig, turnover lostball",38-68,player_event,2,700.0,turnover,player,lost_ball
+6657532,2nd Half,129,11:07:00,St. Joseph's (L.I.),Hofstra,Hofstra,Nick Jefferson,"Nick Jefferson, turnover lostball",38-70,player_event,2,667.0,turnover,player,lost_ball
+6657532,2nd Half,157,09:45:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Corey Sommervil,"Corey Sommervil, turnover outofbounds",41-76,player_event,2,585.0,turnover,player,other
+6657532,2nd Half,168,09:02:00,St. Joseph's (L.I.),Hofstra,Hofstra,Joshua DeCady,"Joshua DeCady, turnover badpass",41-78,player_event,2,542.0,turnover,player,bad_pass
+6657532,2nd Half,174,08:40:00,St. Joseph's (L.I.),Hofstra,Hofstra,Deywilk Tavarez,"Deywilk Tavarez, turnover badpass",41-78,player_event,2,520.0,turnover,player,bad_pass
+6657532,2nd Half,215,06:19:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Amir Reushell-Sanders,"Amir Reushell-Sanders, turnover badpass",43-83,player_event,2,379.0,turnover,player,bad_pass
+6657532,2nd Half,218,06:05:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Isaiah Gilliam,"Isaiah Gilliam, turnover outofbounds",43-85,player_event,2,365.0,turnover,player,other
+6657532,2nd Half,222,05:25:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Isaiah Gilliam,"Isaiah Gilliam, turnover badpass",43-88,player_event,2,325.0,turnover,player,bad_pass
+6657532,2nd Half,225,05:21:00,St. Joseph's (L.I.),Hofstra,Hofstra,Xavier Blake,"Xavier Blake, turnover badpass",43-88,player_event,2,321.0,turnover,player,bad_pass
+6657532,2nd Half,226,05:02:00,St. Joseph's (L.I.),Hofstra,St. Joseph's (L.I.),Dylan Craig,"Dylan Craig, turnover lostball",43-88,player_event,2,302.0,turnover,player,lost_ball
+6657532,2nd Half,253,01:47:00,St. Joseph's (L.I.),Hofstra,Hofstra,Elijah Gelin,"Elijah Gelin, turnover travel",48-95,player_event,2,107.0,turnover,player,travel

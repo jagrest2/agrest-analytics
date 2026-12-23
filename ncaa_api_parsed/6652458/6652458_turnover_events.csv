@@ -1,0 +1,21 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652458,1st Half,5,19:09,Stetson,West Virginia,West Virginia,Miles Sadler,"Miles Sadler, turnover offensive",2-2,player_event,5,Miles Sadler turnover (offensive foul),1,1149.0,turnover,player,offensive
+6652458,1st Half,14,17:38,Stetson,West Virginia,Stetson,Thiago Sucatzky,"Thiago Sucatzky, turnover lostball",2-4,player_event,17,Thiago Sucatzky turnover (lost ball),1,1058.0,turnover,player,lost_ball
+6652458,1st Half,33,16:18,Stetson,West Virginia,Stetson,Collin Kuhl,"Collin Kuhl, turnover offensive",5-9,player_event,37,Collin Kuhl turnover (offensive foul),1,978.0,turnover,player,offensive
+6652458,1st Half,38,15:22,Stetson,West Virginia,West Virginia,Miles Sadler,"Miles Sadler, turnover badpass",7-12,player_event,42,Miles Sadler turnover (bad pass),1,922.0,turnover,player,bad_pass
+6652458,1st Half,51,14:39,Stetson,West Virginia,Stetson,Hatters,"Hatters, turnover shot clock violation",7-13,player_event,55,Hatters turnover (shot clock violation),1,879.0,turnover,player,other
+6652458,1st Half,61,13:42,Stetson,West Virginia,West Virginia,Martin Somerville,"Martin Somerville, turnover badpass",9-15,player_event,63,Martin Somerville turnover (bad pass),1,822.0,turnover,player,bad_pass
+6652458,1st Half,81,10:09,Stetson,West Virginia,Stetson,Sean Morgan,"Sean Morgan, turnover out of bounds",16-28,player_event,86,Sean Morgan turnover (out of bounds),1,609.0,turnover,player,other
+6652458,1st Half,188,02:06,Stetson,West Virginia,Stetson,Finley Sheridan,"Finley Sheridan, turnover traveling",27-41,player_event,199,Finley Sheridan turnover (traveling),1,126.0,turnover,player,travel
+6652458,1st Half,191,01:51,Stetson,West Virginia,West Virginia,Javan Buchanan,"Javan Buchanan, turnover lostball",27-41,player_event,202,Javan Buchanan turnover (lost ball),1,111.0,turnover,player,lost_ball
+6652458,2nd Half,50,16:26,Stetson,West Virginia,Stetson,Thiago Sucatzky,"Thiago Sucatzky, turnover badpass",33-54,player_event,54,Thiago Sucatzky turnover (bad pass),2,986.0,turnover,player,bad_pass
+6652458,2nd Half,85,13:35,Stetson,West Virginia,Stetson,Roman Miller,"Roman Miller, turnover traveling",37-59,player_event,91,Roman Miller turnover (traveling),2,815.0,turnover,player,travel
+6652458,2nd Half,131,09:17,Stetson,West Virginia,Stetson,Magnus Entenmann,"Magnus Entenmann, turnover out of bounds",44-70,player_event,143,Magnus Entenmann turnover (out of bounds),2,557.0,turnover,player,other
+6652458,2nd Half,142,08:38,Stetson,West Virginia,Stetson,Daniel Macgregor,"Daniel Macgregor, turnover lostball",44-71,player_event,154,Daniel Macgregor turnover (lost ball),2,518.0,turnover,player,lost_ball
+6652458,2nd Half,198,04:45,Stetson,West Virginia,Stetson,Roman Miller,"Roman Miller, turnover offensive",53-83,player_event,213,Roman Miller turnover (offensive foul),2,285.0,turnover,player,offensive
+6652458,2nd Half,246,02:31,Stetson,West Virginia,Stetson,Isaac Jones,"Isaac Jones, turnover traveling",53-89,player_event,264,Isaac Jones turnover (traveling),2,151.0,turnover,player,travel
+6652458,2nd Half,283,00:58,Stetson,West Virginia,West Virginia,Max Olejasz,"Max Olejasz, turnover out of bounds",53-91,player_event,299,Max Olejasz turnover (out of bounds),2,58.0,turnover,player,other
+6652458,2nd Half,284,00:49,Stetson,West Virginia,Stetson,Isaac Jones,"Isaac Jones, turnover out of bounds",53-91,player_event,300,Isaac Jones turnover (out of bounds),2,49.0,turnover,player,other
+6652458,2nd Half,285,00:34,Stetson,West Virginia,West Virginia,Aliou Dioum,"Aliou Dioum, turnover badpass",53-91,player_event,301,Aliou Dioum turnover (bad pass),2,34.0,turnover,player,bad_pass
+6652458,2nd Half,286,00:23,Stetson,West Virginia,Stetson,Bankston Pourchier,"Bankston Pourchier, turnover lostball",53-91,player_event,302,Bankston Pourchier turnover (lost ball),2,23.0,turnover,player,lost_ball
+6652458,2nd Half,288,00:15,Stetson,West Virginia,West Virginia,Keonte Greybear,"Keonte Greybear, turnover lostball",53-91,player_event,304,Keonte Greybear turnover (lost ball),2,15.0,turnover,player,lost_ball

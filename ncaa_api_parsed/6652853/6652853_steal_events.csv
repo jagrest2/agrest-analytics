@@ -1,0 +1,12 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6652853,1st Half,4,19:22,UIW,Oklahoma St.,Oklahoma St.,Julius Halaifonua,"Julius Halaifonua, steal",0-3,player_event,4,Mekhi Connor turnover (lost ball) (Julius Halaifonua steals),1,1162.0,steal
+6652853,1st Half,9,18:59,UIW,Oklahoma St.,Oklahoma St.,Kashie Natt,"Kashie Natt, steal",0-5,player_event,10,Mekhi Connor turnover (lost ball) (Kashie Natt steals),1,1139.0,steal
+6652853,1st Half,21,17:05,UIW,Oklahoma St.,Oklahoma St.,Jacob Walker,"Jacob Walker, steal",0-8,player_event,24,Mekhi Connor turnover (bad pass) (Jacob Walker steals),1,1025.0,steal
+6652853,1st Half,24,16:41,UIW,Oklahoma St.,Oklahoma St.,Jacob Walker,"Jacob Walker, steal",0-10,player_event,27,Brandon McCreesh turnover (lost ball) (Jacob Walker steals),1,1001.0,steal
+6652853,1st Half,162,06:04,UIW,Oklahoma St.,Oklahoma St.,Jacob Walker,"Jacob Walker, steal",12-36,player_event,173,Brandon McCreesh turnover (bad pass) (Jacob Walker steals),1,364.0,steal
+6652853,1st Half,212,01:45,UIW,Oklahoma St.,Oklahoma St.,Parker Robinson,"Parker Robinson, steal",17-43,player_event,229,Max Garcia-Plata turnover (lost ball) (Parker Robinson steals),1,105.0,steal
+6652853,1st Half,229,00:35,UIW,Oklahoma St.,Oklahoma St.,Parker Robinson,"Parker Robinson, steal",17-49,player_event,245,DJ Cason turnover (bad pass) (Parker Robinson steals),1,35.0,steal
+6652853,2nd Half,50,16:01,UIW,Oklahoma St.,Oklahoma St.,Julius Halaifonua,"Julius Halaifonua, steal",25-62,player_event,51,Godswill Erheriene turnover (bad pass) (Julius Halaifonua steals),2,961.0,steal
+6652853,2nd Half,157,08:31,UIW,Oklahoma St.,Oklahoma St.,Kashie Natt,"Kashie Natt, steal",36-73,player_event,155,Mekhi Connor turnover (bad pass) (Kashie Natt steals),2,511.0,steal
+6652853,2nd Half,208,04:54,UIW,Oklahoma St.,Oklahoma St.,Jacob Walker,"Jacob Walker, steal",46-83,player_event,204,Mekhi Connor turnover (lost ball) (Jacob Walker steals),2,294.0,steal
+6652853,2nd Half,210,04:48,UIW,Oklahoma St.,UIW,Godswill Erheriene,"Godswill Erheriene, steal",46-83,player_event,206,Jacob Walker turnover (lost ball) (Godswill Erheriene steals),2,288.0,steal

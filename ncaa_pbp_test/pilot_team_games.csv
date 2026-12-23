@@ -1,0 +1,47 @@
+team,full_points,full_possessions,competitive_points,competitive_possessions,regulation_periods,game_id,date,opponent,venue,d1_vs_d1
+Notre Dame,74,70.875,74,70.875,2,6630685,2026-11-01,Villanova,unknown,True
+Villanova,72,70.55,72,70.55,2,6630685,2026-11-01,Notre Dame,unknown,True
+High Point,72,66.7,63,58.225,2,6624354,2026-11-02,Liberty,unknown,True
+Liberty,57,65.125,48,55.275,2,6624354,2026-11-02,High Point,unknown,True
+Grambling,89,67.775,89,67.775,2,6624355,2026-11-02,NIU,unknown,True
+NIU,87,68.45,82,66.45,2,6624355,2026-11-02,Grambling,unknown,True
+App State,63,57.5,55,41.125,2,6624357,2026-11-02,Merrimack,unknown,True
+Merrimack,49,56.7,32,40.8,2,6624357,2026-11-02,App State,unknown,True
+Queens (NC),103,80.35,93,76.075,2,6624360,2026-11-02,Winthrop,unknown,True
+Winthrop,98,79.225,88,73.8,2,6624360,2026-11-02,Queens (NC),unknown,True
+Murray St.,94,83.775,76,66.025,2,6624398,2026-11-02,Tennessee St.,unknown,True
+Tennessee St.,64,84.625,50,65.35,2,6624398,2026-11-02,Murray St.,unknown,True
+Northern Ky.,84,72.675,74,67.925,2,6624405,2026-11-02,UTEP,unknown,True
+UTEP,76,74.4,66,67.5,2,6624405,2026-11-02,Northern Ky.,unknown,True
+San Jose St.,95,74.45,77,64.125,2,6659140,2026-11-02,UTSA,unknown,True
+UTSA,74,74.175,59,63.275,2,6659140,2026-11-02,San Jose St.,unknown,True
+George Mason,82,71.45,60,53.225,2,6653555,2026-11-02,UMBC,unknown,True
+UMBC,54,72.325,35,51.475,2,6653555,2026-11-02,George Mason,unknown,True
+McNeese,99,70.125,82,61.125,2,6624363,2026-11-02,UAB,unknown,True
+UAB,78,71.25,62,61.4,2,6624363,2026-11-02,McNeese,unknown,True
+Cornell,86,73.75,86,73.75,2,6647305,2026-11-02,Pepperdine,unknown,True
+Pepperdine,85,74.3,85,74.3,2,6647305,2026-11-02,Cornell,unknown,True
+Michigan,84,73.5,72,63.55,2,6621246,2026-11-02,Oakland,unknown,True
+Oakland,68,71.25,55,59.45,2,6621246,2026-11-02,Michigan,unknown,True
+Florida,77,69.625,71,61.825,2,6627314,2026-11-02,Miami (FL),unknown,True
+Miami (FL),67,72.25,62,64.825,2,6627314,2026-11-02,Florida,unknown,True
+Bowling Green,76,69.35,70,64.6,2,6631076,2026-11-02,Georgia St.,unknown,True
+Georgia St.,73,72.7,62,66.8,2,6631076,2026-11-02,Bowling Green,unknown,True
+Central Conn. St.,56,68.175,20,41.75,2,6654339,2026-11-02,Temple,unknown,True
+Temple,68,65.75,44,43.9,2,6654339,2026-11-02,Central Conn. St.,unknown,True
+Army West Point,50,70.275,28,47.9,2,6624387,2026-11-02,Duke,unknown,True
+Duke,84,70.35,53,49.45,2,6624387,2026-11-02,Army West Point,unknown,True
+Monmouth,63,75.65,48,62.8,2,6631943,2026-11-02,St. John's (NY),unknown,True
+St. John's (NY),78,74.875,64,62.4,2,6631943,2026-11-02,Monmouth,unknown,True
+Georgetown,80,69.075,62,53.375,2,6612138,2026-11-02,Loyola Maryland,unknown,True
+Loyola Maryland,58,65.95,45,50.95,2,6612138,2026-11-02,Georgetown,unknown,True
+Iowa St.,76,70.2,71,67.3,2,6654138,2026-11-02,Memphis,unknown,True
+Memphis,80,71.675,75,68.775,2,6654138,2026-11-02,Iowa St.,unknown,True
+Jackson St.,42,71.65,20,38.8,2,6653004,2026-11-02,Texas Tech,unknown,True
+Texas Tech,76,69.725,44,39.075,2,6653004,2026-11-02,Jackson St.,unknown,True
+Bellarmine,47,69.175,17,29.375,2,6658734,2026-11-02,Vanderbilt,unknown,True
+Vanderbilt,93,69.875,44,32.175,2,6658734,2026-11-02,Bellarmine,unknown,True
+Coastal Carolina,70,67.6,70,67.6,2,6626536,2026-11-02,Eastern Mich.,unknown,True
+Eastern Mich.,71,65.775,71,65.775,2,6626536,2026-11-02,Coastal Carolina,unknown,True
+Butler,96,78.075,75,57.125,2,6616882,2026-11-02,Lafayette,unknown,True
+Lafayette,60,77.7,45,56.75,2,6616882,2026-11-02,Butler,unknown,True

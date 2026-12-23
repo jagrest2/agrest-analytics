@@ -1,0 +1,37 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6638003,1st Half,8,19:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, turnover lostball",0-2,player_event,1,1166.0,turnover,player,lost_ball
+6638003,1st Half,16,18:47:00,Miami-Middletown,IU Indy,IU Indy,Gus Etchison,"Gus Etchison, turnover travel",2-4,player_event,1,1127.0,turnover,player,travel
+6638003,1st Half,60,16:27:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, turnover badpass",7-11,player_event,1,987.0,turnover,player,bad_pass
+6638003,1st Half,99,13:44:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, turnover badpass",7-18,player_event,1,824.0,turnover,player,bad_pass
+6638003,1st Half,107,13:12:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, turnover badpass",8-21,player_event,1,792.0,turnover,player,bad_pass
+6638003,1st Half,147,10:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, turnover badpass",11-27,player_event,1,647.0,turnover,player,bad_pass
+6638003,1st Half,214,07:34:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, turnover badpass",17-34,player_event,1,454.0,turnover,player,bad_pass
+6638003,1st Half,224,07:32:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, turnover outofbounds",17-34,player_event,1,452.0,turnover,player,other
+6638003,1st Half,230,06:44:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, turnover offensive",19-37,player_event,1,404.0,turnover,player,offensive
+6638003,1st Half,238,06:13:00,Miami-Middletown,IU Indy,Miami-Middletown,Team,"Team, turnover shotclock team;",19-37,player_event,1,373.0,turnover,team,other
+6638003,1st Half,293,03:36:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, turnover lostball",29-42,player_event,1,216.0,turnover,player,lost_ball
+6638003,1st Half,311,02:06:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, turnover badpass",33-44,player_event,1,126.0,turnover,player,bad_pass
+6638003,1st Half,325,01:22:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, turnover badpass",37-48,player_event,1,82.0,turnover,player,bad_pass
+6638003,1st Half,332,01:05:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, turnover lostball",37-48,player_event,1,65.0,turnover,player,lost_ball
+6638003,1st Half,352,00:13:40,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, turnover lostball",37-52,player_event,1,13.4,turnover,player,lost_ball
+6638003,1st Half,354,00:13:40,Miami-Middletown,IU Indy,Miami-Middletown,Nate Besingi,"Nate Besingi, turnover badpass",37-52,player_event,1,13.4,turnover,player,bad_pass
+6638003,2nd Half,20,19:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, turnover badpass",37-56,player_event,2,1187.0,turnover,player,bad_pass
+6638003,2nd Half,30,19:18:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, turnover badpass",37-59,player_event,2,1158.0,turnover,player,bad_pass
+6638003,2nd Half,35,18:48:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, turnover offensive",37-62,player_event,2,1128.0,turnover,player,offensive
+6638003,2nd Half,38,18:41:00,Miami-Middletown,IU Indy,IU Indy,Kaloyan Kolev,"Kaloyan Kolev, turnover offensive",37-62,player_event,2,1121.0,turnover,player,offensive
+6638003,2nd Half,64,17:37:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, turnover badpass",39-64,player_event,2,1057.0,turnover,player,bad_pass
+6638003,2nd Half,70,17:08:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, turnover travel",39-64,player_event,2,1028.0,turnover,player,travel
+6638003,2nd Half,71,17:05:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, turnover offensive",39-64,player_event,2,1025.0,turnover,player,offensive
+6638003,2nd Half,81,16:38:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, turnover badpass",39-64,player_event,2,998.0,turnover,player,bad_pass
+6638003,2nd Half,98,15:53:00,Miami-Middletown,IU Indy,IU Indy,Jason Clarke Jr.,"Jason Clarke Jr., turnover offensive",40-69,player_event,2,953.0,turnover,player,offensive
+6638003,2nd Half,120,15:04:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, turnover badpass",41-69,player_event,2,904.0,turnover,player,bad_pass
+6638003,2nd Half,126,14:29:00,Miami-Middletown,IU Indy,IU Indy,Tarik Fadel Mula,"Tarik Fadel Mula, turnover lostball",43-69,player_event,2,869.0,turnover,player,lost_ball
+6638003,2nd Half,130,13:50:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, turnover badpass",45-72,player_event,2,830.0,turnover,player,bad_pass
+6638003,2nd Half,284,06:07:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, turnover lostball",66-99,player_event,2,367.0,turnover,player,lost_ball
+6638003,2nd Half,287,05:58:00,Miami-Middletown,IU Indy,IU Indy,Gus Etchison,"Gus Etchison, turnover lostball",66-99,player_event,2,358.0,turnover,player,lost_ball
+6638003,2nd Half,314,03:57:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, turnover badpass",71-106,player_event,2,237.0,turnover,player,bad_pass
+6638003,2nd Half,353,02:11:00,Miami-Middletown,IU Indy,Miami-Middletown,Nate Besingi,"Nate Besingi, turnover lostball",76-113,player_event,2,131.0,turnover,player,lost_ball
+6638003,2nd Half,368,00:52:00,Miami-Middletown,IU Indy,Miami-Middletown,Hakeem Smith,"Hakeem Smith, turnover badpass",76-113,player_event,2,52.0,turnover,player,bad_pass
+6638003,2nd Half,369,00:48:80,Miami-Middletown,IU Indy,IU Indy,Tarik Fadel Mula,"Tarik Fadel Mula, turnover badpass",76-113,player_event,2,48.8,turnover,player,bad_pass
+6638003,2nd Half,371,00:37:30,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, turnover badpass",76-113,player_event,2,37.3,turnover,player,bad_pass
+6638003,2nd Half,376,00:20:10,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, turnover badpass",76-113,player_event,2,20.1,turnover,player,bad_pass

@@ -1,0 +1,34 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652720,1st Half,8,19:10,Northeastern,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, turnover lostball",0-0,player_event,10,Thijs De Ridder turnover (lost ball),1,1150.0,turnover,player,lost_ball
+6652720,1st Half,10,19:04,Northeastern,Virginia,Northeastern,Louis Bond,"Louis Bond, turnover lostball",0-0,player_event,12,Louis Bond turnover (lost ball),1,1144.0,turnover,player,lost_ball
+6652720,1st Half,18,18:04,Northeastern,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, turnover lostball",0-0,player_event,21,Johann Grünloh turnover (lost ball),1,1084.0,turnover,player,lost_ball
+6652720,1st Half,33,16:27,Northeastern,Virginia,Northeastern,Mike Loughnane,"Mike Loughnane, turnover badpass",2-2,player_event,39,Mike Loughnane turnover (bad pass),1,987.0,turnover,player,bad_pass
+6652720,1st Half,48,15:22,Northeastern,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, turnover lostball",4-2,player_event,55,Thijs De Ridder turnover (lost ball),1,922.0,turnover,player,lost_ball
+6652720,1st Half,52,15:03,Northeastern,Virginia,Virginia,Sam Lewis,"Sam Lewis, turnover badpass",7-2,player_event,59,Sam Lewis turnover (bad pass),1,903.0,turnover,player,bad_pass
+6652720,1st Half,55,14:50,Northeastern,Virginia,Northeastern,Ryan Williams,"Ryan Williams, turnover traveling",7-2,player_event,62,Ryan Williams turnover (traveling),1,890.0,turnover,player,travel
+6652720,1st Half,85,11:33,Northeastern,Virginia,Virginia,Elijah Gertrude,"Elijah Gertrude, turnover badpass",12-9,player_event,94,Elijah Gertrude turnover (bad pass),1,693.0,turnover,player,bad_pass
+6652720,1st Half,112,10:12,Northeastern,Virginia,Northeastern,Dorian Grosber,"Dorian Grosber, turnover badpass",16-12,player_event,121,Dorian Grosber turnover (bad pass),1,612.0,turnover,player,bad_pass
+6652720,1st Half,118,09:31,Northeastern,Virginia,Northeastern,Mike Loughnane,"Mike Loughnane, turnover badpass",16-14,player_event,126,Mike Loughnane turnover (bad pass),1,571.0,turnover,player,bad_pass
+6652720,1st Half,132,08:28,Northeastern,Virginia,Northeastern,Rashad King,"Rashad King, turnover lostball",18-18,player_event,139,Rashad King turnover (lost ball),1,508.0,turnover,player,lost_ball
+6652720,1st Half,150,07:00,Northeastern,Virginia,Northeastern,Ryan Williams,"Ryan Williams, turnover lostball",20-25,player_event,157,Ryan Williams turnover (lost ball),1,420.0,turnover,player,lost_ball
+6652720,1st Half,166,05:41,Northeastern,Virginia,Northeastern,Rashad King,"Rashad King, turnover offensive",23-27,player_event,175,Rashad King turnover (offensive foul),1,341.0,turnover,player,offensive
+6652720,1st Half,175,04:36,Northeastern,Virginia,Northeastern,Rashad King,"Rashad King, turnover lostball",25-30,player_event,184,Rashad King turnover (lost ball),1,276.0,turnover,player,lost_ball
+6652720,1st Half,177,04:16,Northeastern,Virginia,Virginia,Sam Lewis,"Sam Lewis, turnover badpass",25-30,player_event,186,Sam Lewis turnover (bad pass),1,256.0,turnover,player,bad_pass
+6652720,1st Half,180,03:55,Northeastern,Virginia,Northeastern,Dorian Grosber,"Dorian Grosber, turnover lostball",25-30,player_event,189,Dorian Grosber turnover (lost ball),1,235.0,turnover,player,lost_ball
+6652720,1st Half,191,03:13,Northeastern,Virginia,Northeastern,Huskies,"Huskies, turnover shot clock violation",25-33,player_event,200,Huskies turnover (shot clock violation),1,193.0,turnover,player,other
+6652720,1st Half,219,00:32,Northeastern,Virginia,Virginia,Sam Lewis,"Sam Lewis, turnover badpass",29-38,player_event,231,Sam Lewis turnover (bad pass),1,32.0,turnover,player,bad_pass
+6652720,2nd Half,25,17:07,Northeastern,Virginia,Northeastern,Brayden Young,"Brayden Young, turnover badpass",38-48,player_event,22,Brayden Young turnover (bad pass),2,1027.0,turnover,player,bad_pass
+6652720,2nd Half,32,16:47,Northeastern,Virginia,Virginia,Chance Mallory,"Chance Mallory, turnover badpass",40-50,player_event,29,Chance Mallory turnover (bad pass),2,1007.0,turnover,player,bad_pass
+6652720,2nd Half,33,16:30,Northeastern,Virginia,Northeastern,Brayden Young,"Brayden Young, turnover badpass",40-50,player_event,30,Brayden Young turnover (bad pass),2,990.0,turnover,player,bad_pass
+6652720,2nd Half,71,14:41,Northeastern,Virginia,Northeastern,Huskies,"Huskies, turnover shot clock violation",42-56,player_event,65,Huskies turnover (shot clock violation),2,881.0,turnover,player,other
+6652720,2nd Half,72,14:26,Northeastern,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, turnover badpass",42-56,player_event,66,Johann Grünloh turnover (bad pass),2,866.0,turnover,player,bad_pass
+6652720,2nd Half,78,13:51,Northeastern,Virginia,Northeastern,Mike Loughnane,"Mike Loughnane, turnover offensive",44-59,player_event,72,Mike Loughnane turnover (offensive foul),2,831.0,turnover,player,offensive
+6652720,2nd Half,79,13:50,Northeastern,Virginia,Virginia,Sam Lewis,"Sam Lewis, turnover offensive",44-59,player_event,73,Sam Lewis turnover (offensive foul),2,830.0,turnover,player,offensive
+6652720,2nd Half,92,13:04,Northeastern,Virginia,Northeastern,Louis Bond,"Louis Bond, turnover badpass",44-61,player_event,85,Louis Bond turnover (bad pass),2,784.0,turnover,player,bad_pass
+6652720,2nd Half,115,11:13,Northeastern,Virginia,Northeastern,Dorian Grosber,"Dorian Grosber, turnover lostball",49-66,player_event,109,Dorian Grosber turnover (lost ball),2,673.0,turnover,player,lost_ball
+6652720,2nd Half,143,09:41,Northeastern,Virginia,Virginia,Sam Lewis,"Sam Lewis, turnover badpass",53-72,player_event,132,Sam Lewis turnover (bad pass),2,581.0,turnover,player,bad_pass
+6652720,2nd Half,145,09:36,Northeastern,Virginia,Northeastern,Dorian Grosber,"Dorian Grosber, turnover lostball",53-72,player_event,134,Dorian Grosber turnover (lost ball),2,576.0,turnover,player,lost_ball
+6652720,2nd Half,167,08:02,Northeastern,Virginia,Virginia,Sam Lewis,"Sam Lewis, turnover badpass",55-78,player_event,157,Sam Lewis turnover (bad pass),2,482.0,turnover,player,bad_pass
+6652720,2nd Half,178,06:57,Northeastern,Virginia,Northeastern,Rashad King,"Rashad King, turnover lostball",57-83,player_event,170,Rashad King turnover (lost ball),2,417.0,turnover,player,lost_ball
+6652720,2nd Half,225,03:54,Northeastern,Virginia,Virginia,Jurian Dixon,"Jurian Dixon, turnover lostball",64-89,player_event,219,Jurian Dixon turnover (lost ball),2,234.0,turnover,player,lost_ball
+6652720,2nd Half,264,00:53,Northeastern,Virginia,Virginia,Christian Harmon,"Christian Harmon, turnover badpass",70-95,player_event,262,Christian Harmon turnover (bad pass),2,53.0,turnover,player,bad_pass

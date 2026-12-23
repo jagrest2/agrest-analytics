@@ -1,0 +1,59 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652975,1st Half,8,19:15,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, foul shooting",0-0,player_event,10,Eric Wentz shooting foul (Robert Hinton draws the foul),1,1155.0,foul_committed,shooting
+6652975,1st Half,9,19:15,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, foulon",0-0,player_event,10,Eric Wentz shooting foul (Robert Hinton draws the foul),1,1155.0,foul_drawn,
+6652975,1st Half,26,17:49,MIT,Harvard,Harvard,Kenan Parrish,"Kenan Parrish, foul personal",2-4,player_event,30,Kenan Parrish personal foul (Parker Spann draws the foul),1,1069.0,foul_committed,personal
+6652975,1st Half,27,17:49,MIT,Harvard,MIT,Parker Spann,"Parker Spann, foulon",2-4,player_event,30,Kenan Parrish personal foul (Parker Spann draws the foul),1,1069.0,foul_drawn,
+6652975,1st Half,35,17:06,MIT,Harvard,MIT,Steele Labagh,"Steele Labagh, foul shooting",4-4,player_event,40,Steele Labagh shooting foul (Robert Hinton draws the foul),1,1026.0,foul_committed,shooting
+6652975,1st Half,36,17:06,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, foulon",4-4,player_event,40,Steele Labagh shooting foul (Robert Hinton draws the foul),1,1026.0,foul_drawn,
+6652975,1st Half,55,16:28,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, foul personal",4-7,player_event,59,Ben Eisendrath personal foul (Aiden Li draws the foul),1,988.0,foul_committed,personal
+6652975,1st Half,56,16:28,MIT,Harvard,MIT,Aiden Li,"Aiden Li, foulon",4-7,player_event,59,Ben Eisendrath personal foul (Aiden Li draws the foul),1,988.0,foul_drawn,
+6652975,1st Half,87,13:27,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, foul personal",6-11,player_event,94,Isaac Dobie personal foul (Robert Hinton draws the foul),1,807.0,foul_committed,personal
+6652975,1st Half,88,13:27,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, foulon",6-11,player_event,94,Isaac Dobie personal foul (Robert Hinton draws the foul),1,807.0,foul_drawn,
+6652975,1st Half,96,12:52,MIT,Harvard,MIT,Parker Spann,"Parker Spann, foul shooting",6-13,player_event,103,Parker Spann shooting foul (Robert Hinton draws the foul),1,772.0,foul_committed,shooting
+6652975,1st Half,97,12:52,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, foulon",6-13,player_event,103,Parker Spann shooting foul (Robert Hinton draws the foul),1,772.0,foul_drawn,
+6652975,1st Half,106,12:29,MIT,Harvard,MIT,Parker Spann,"Parker Spann, foul personal",6-15,player_event,112,Parker Spann personal foul (Luca Ace-Nasteski draws the foul),1,749.0,foul_committed,personal
+6652975,1st Half,107,12:29,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, foulon",6-15,player_event,112,Parker Spann personal foul (Luca Ace-Nasteski draws the foul),1,749.0,foul_drawn,
+6652975,1st Half,151,08:21,MIT,Harvard,MIT,Steele Labagh,"Steele Labagh, foul personal",9-26,player_event,165,Steele Labagh personal foul (Robert Hinton draws the foul),1,501.0,foul_committed,personal
+6652975,1st Half,152,08:21,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, foulon",9-26,player_event,165,Steele Labagh personal foul (Robert Hinton draws the foul),1,501.0,foul_drawn,
+6652975,1st Half,171,06:45,MIT,Harvard,Harvard,Julian Adigun,"Julian Adigun, foul shooting",9-28,player_event,186,Julian Adigun shooting foul (Isaac Dobie draws the foul),1,405.0,foul_committed,shooting
+6652975,1st Half,172,06:45,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, foulon",9-28,player_event,186,Julian Adigun shooting foul (Isaac Dobie draws the foul),1,405.0,foul_drawn,
+6652975,1st Half,179,05:34,MIT,Harvard,Harvard,Thomas Batties II,"Thomas Batties II, foul shooting",11-30,player_event,194,Thomas Batties II shooting foul (Isaac Dobie draws the foul),1,334.0,foul_committed,shooting
+6652975,1st Half,180,05:34,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, foulon",11-30,player_event,194,Thomas Batties II shooting foul (Isaac Dobie draws the foul),1,334.0,foul_drawn,
+6652975,1st Half,190,05:07,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, foul shooting",12-30,player_event,204,Isaac Dobie shooting foul (Thomas Batties II draws the foul),1,307.0,foul_committed,shooting
+6652975,1st Half,191,05:07,MIT,Harvard,Harvard,Thomas Batties II,"Thomas Batties II, foulon",12-30,player_event,204,Isaac Dobie shooting foul (Thomas Batties II draws the foul),1,307.0,foul_drawn,
+6652975,1st Half,228,01:33,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, foul personal",19-37,player_event,249,Luca Ace-Nasteski personal foul (Wyatt Mowery draws the foul),1,93.0,foul_committed,personal
+6652975,1st Half,229,01:33,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, foulon",19-37,player_event,249,Luca Ace-Nasteski personal foul (Wyatt Mowery draws the foul),1,93.0,foul_drawn,
+6652975,1st Half,238,00:56,MIT,Harvard,MIT,Noah Hicks,"Noah Hicks, foul personal",19-37,player_event,260,Noah Hicks personal foul (Ben Eisendrath draws the foul),1,56.0,foul_committed,personal
+6652975,1st Half,239,00:56,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, foulon",19-37,player_event,260,Noah Hicks personal foul (Ben Eisendrath draws the foul),1,56.0,foul_drawn,
+6652975,2nd Half,7,19:52,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, foul personal",22-39,player_event,7,Wyatt Mowery personal foul (Kenan Parrish draws the foul),2,1192.0,foul_committed,personal
+6652975,2nd Half,8,19:52,MIT,Harvard,Harvard,Kenan Parrish,"Kenan Parrish, foulon",22-39,player_event,7,Wyatt Mowery personal foul (Kenan Parrish draws the foul),2,1192.0,foul_drawn,
+6652975,2nd Half,20,17:25,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, foul shooting",25-47,player_event,20,Wyatt Mowery shooting foul (Kenan Parrish draws the foul),2,1045.0,foul_committed,shooting
+6652975,2nd Half,21,17:25,MIT,Harvard,Harvard,Kenan Parrish,"Kenan Parrish, foulon",25-47,player_event,20,Wyatt Mowery shooting foul (Kenan Parrish draws the foul),2,1045.0,foul_drawn,
+6652975,2nd Half,26,17:13,MIT,Harvard,Harvard,Kenan Parrish,"Kenan Parrish, foul shooting",28-49,player_event,25,Kenan Parrish shooting foul (Wyatt Mowery draws the foul),2,1033.0,foul_committed,shooting
+6652975,2nd Half,27,17:13,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, foulon",28-49,player_event,25,Kenan Parrish shooting foul (Wyatt Mowery draws the foul),2,1033.0,foul_drawn,
+6652975,2nd Half,34,16:40,MIT,Harvard,MIT,Steele Labagh,"Steele Labagh, foul personal",28-49,player_event,34,Steele Labagh personal foul (Ben Eisendrath draws the foul),2,1000.0,foul_committed,personal
+6652975,2nd Half,35,16:40,MIT,Harvard,Harvard,Ben Eisendrath,"Ben Eisendrath, foulon",28-49,player_event,34,Steele Labagh personal foul (Ben Eisendrath draws the foul),2,1000.0,foul_drawn,
+6652975,2nd Half,38,16:17,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, foul personal",28-49,player_event,37,Isaac Dobie personal foul (Robert Hinton draws the foul),2,977.0,foul_committed,personal
+6652975,2nd Half,39,16:17,MIT,Harvard,Harvard,Robert Hinton,"Robert Hinton, foulon",28-49,player_event,37,Isaac Dobie personal foul (Robert Hinton draws the foul),2,977.0,foul_drawn,
+6652975,2nd Half,46,15:32,MIT,Harvard,Harvard,Tey Barbour,"Tey Barbour, foul personal",28-51,player_event,44,Tey Barbour personal foul (Wyatt Mowery draws the foul),2,932.0,foul_committed,personal
+6652975,2nd Half,47,15:32,MIT,Harvard,MIT,Wyatt Mowery,"Wyatt Mowery, foulon",28-51,player_event,44,Tey Barbour personal foul (Wyatt Mowery draws the foul),2,932.0,foul_drawn,
+6652975,2nd Half,69,13:27,MIT,Harvard,MIT,Dylan Campbell,"Dylan Campbell, foul shooting",30-53,player_event,69,Dylan Campbell shooting foul (Julian Adigun draws the foul),2,807.0,foul_committed,shooting
+6652975,2nd Half,70,13:27,MIT,Harvard,Harvard,Julian Adigun,"Julian Adigun, foulon",30-53,player_event,69,Dylan Campbell shooting foul (Julian Adigun draws the foul),2,807.0,foul_drawn,
+6652975,2nd Half,80,12:42,MIT,Harvard,MIT,Michael Zhang,"Michael Zhang, foul personal",33-56,player_event,79,Michael Zhang personal foul (Jason Singleton draws the foul),2,762.0,foul_committed,personal
+6652975,2nd Half,81,12:42,MIT,Harvard,Harvard,Jason Singleton,"Jason Singleton, foulon",33-56,player_event,79,Michael Zhang personal foul (Jason Singleton draws the foul),2,762.0,foul_drawn,
+6652975,2nd Half,90,12:21,MIT,Harvard,MIT,Merlin Gogolin,"Merlin Gogolin, foul shooting",33-57,player_event,88,Merlin Gogolin shooting foul (Tey Barbour draws the foul),2,741.0,foul_committed,shooting
+6652975,2nd Half,91,12:21,MIT,Harvard,Harvard,Tey Barbour,"Tey Barbour, foulon",33-57,player_event,88,Merlin Gogolin shooting foul (Tey Barbour draws the foul),2,741.0,foul_drawn,
+6652975,2nd Half,119,09:55,MIT,Harvard,Harvard,Frankie Mannino,"Frankie Mannino, foul personal",35-61,player_event,120,Frankie Mannino personal foul (Merlin Gogolin draws the foul),2,595.0,foul_committed,personal
+6652975,2nd Half,120,09:55,MIT,Harvard,MIT,Merlin Gogolin,"Merlin Gogolin, foulon",35-61,player_event,120,Frankie Mannino personal foul (Merlin Gogolin draws the foul),2,595.0,foul_drawn,
+6652975,2nd Half,134,08:49,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, foul shooting",37-64,player_event,136,Luca Ace-Nasteski shooting foul (Parker Spann draws the foul),2,529.0,foul_committed,shooting
+6652975,2nd Half,135,08:49,MIT,Harvard,MIT,Parker Spann,"Parker Spann, foulon",37-64,player_event,136,Luca Ace-Nasteski shooting foul (Parker Spann draws the foul),2,529.0,foul_drawn,
+6652975,2nd Half,144,08:22,MIT,Harvard,Harvard,Brandon Burrell,"Brandon Burrell, foul personal",38-64,player_event,146,Brandon Burrell personal foul (Eric Wentz draws the foul),2,502.0,foul_committed,personal
+6652975,2nd Half,145,08:22,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, foulon",38-64,player_event,146,Brandon Burrell personal foul (Eric Wentz draws the foul),2,502.0,foul_drawn,
+6652975,2nd Half,154,07:45,MIT,Harvard,Harvard,Thomas Batties II,"Thomas Batties II, foul shooting",38-67,player_event,156,Thomas Batties II shooting foul (Isaac Dobie draws the foul),2,465.0,foul_committed,shooting
+6652975,2nd Half,155,07:45,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, foulon",38-67,player_event,156,Thomas Batties II shooting foul (Isaac Dobie draws the foul),2,465.0,foul_drawn,
+6652975,2nd Half,173,06:19,MIT,Harvard,MIT,Isaac Dobie,"Isaac Dobie, foul personal",39-67,player_event,180,Isaac Dobie personal foul (Luca Ace-Nasteski draws the foul),2,379.0,foul_committed,personal
+6652975,2nd Half,174,06:19,MIT,Harvard,Harvard,Luca Ace-Nasteski,"Luca Ace-Nasteski, foulon",39-67,player_event,180,Isaac Dobie personal foul (Luca Ace-Nasteski draws the foul),2,379.0,foul_drawn,
+6652975,2nd Half,206,04:31,MIT,Harvard,Harvard,Preston Merrick,"Preston Merrick, foul personal",42-67,player_event,214,Preston Merrick personal foul (Eric Wentz draws the foul),2,271.0,foul_committed,personal
+6652975,2nd Half,207,04:31,MIT,Harvard,MIT,Eric Wentz,"Eric Wentz, foulon",42-67,player_event,214,Preston Merrick personal foul (Eric Wentz draws the foul),2,271.0,foul_drawn,
+6652975,2nd Half,251,00:51,MIT,Harvard,Harvard,Ryan Sullivan,"Ryan Sullivan, foul shooting",42-71,player_event,266,Ryan Sullivan shooting foul (Aditya Nalla draws the foul),2,51.0,foul_committed,shooting
+6652975,2nd Half,252,00:51,MIT,Harvard,MIT,Aditya Nalla,"Aditya Nalla, foulon",42-71,player_event,266,Ryan Sullivan shooting foul (Aditya Nalla draws the foul),2,51.0,foul_drawn,

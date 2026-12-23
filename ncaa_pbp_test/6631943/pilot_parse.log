@@ -1,0 +1,35 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6631943\6631943_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+           team  points  est_possessions  off_eff  def_eff
+       Monmouth      63             75.7     83.3    104.2
+St. John's (NY)      78             74.9    104.2     83.3
+
+TEAM MINUTES VALIDATION
+           team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+       Monmouth        12000.0       10             12000            0.0          200.0       PASS
+St. John's (NY)        12000.0       11             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 06:59:00 (48-64)
+Sustained analytically final: 2nd Half 06:59:00 (48-64)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 06:59:00 (48-64) — Jinup Dobuol, turnover lostball
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+           team  points est_possessions  off_eff  def_eff
+       Monmouth      48          62.800     76.4    102.6
+St. John's (NY)      64          62.400    102.6     76.4
+Game ID: 6631943
+Total records: 537
+Periods found: 2

@@ -1,0 +1,71 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6654917,1st Half,2,19:50,UIW,UTEP,UIW,Darrae Goodwin,"Darrae Goodwin, foul personal",0-0,player_event,2,Darrae Goodwin personal foul (Augusto Cassia draws the foul),1,1190.0,foul_committed,personal
+6654917,1st Half,3,19:50,UIW,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foulon",0-0,player_event,2,Darrae Goodwin personal foul (Augusto Cassia draws the foul),1,1190.0,foul_drawn,
+6654917,1st Half,24,16:58,UIW,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foul personal",2-7,player_event,25,Augusto Cassia personal foul (Darrae Goodwin draws the foul),1,1018.0,foul_committed,personal
+6654917,1st Half,25,16:58,UIW,UTEP,UIW,Darrae Goodwin,"Darrae Goodwin, foulon",2-7,player_event,25,Augusto Cassia personal foul (Darrae Goodwin draws the foul),1,1018.0,foul_drawn,
+6654917,1st Half,37,15:55,UIW,UTEP,UTEP,Reese Miller,"Reese Miller, foul shooting",2-10,player_event,38,Reese Miller shooting foul (Godswill Erheriene draws the foul),1,955.0,foul_committed,shooting
+6654917,1st Half,38,15:55,UIW,UTEP,UIW,Godswill Erheriene,"Godswill Erheriene, foulon",2-10,player_event,38,Reese Miller shooting foul (Godswill Erheriene draws the foul),1,955.0,foul_drawn,
+6654917,1st Half,45,15:21,UIW,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul personal",3-13,player_event,45,Jace Whiting personal foul (Jayden Thomas draws the foul),1,921.0,foul_committed,personal
+6654917,1st Half,46,15:21,UIW,UTEP,UIW,Jayden Thomas,"Jayden Thomas, foulon",3-13,player_event,45,Jace Whiting personal foul (Jayden Thomas draws the foul),1,921.0,foul_drawn,
+6654917,1st Half,49,14:50,UIW,UTEP,UIW,Jayden Thomas,"Jayden Thomas, foul personal",3-13,player_event,49,Jayden Thomas personal foul (Cam McDaniels draws the foul),1,890.0,foul_committed,personal
+6654917,1st Half,50,14:50,UIW,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foulon",3-13,player_event,49,Jayden Thomas personal foul (Cam McDaniels draws the foul),1,890.0,foul_drawn,
+6654917,1st Half,71,13:30,UIW,UTEP,UIW,Godswill Erheriene,"Godswill Erheriene, foul personal",3-13,player_event,74,Godswill Erheriene personal foul (Ivan Perasovic draws the foul),1,810.0,foul_committed,personal
+6654917,1st Half,72,13:30,UIW,UTEP,UTEP,Ivan Perasovic,"Ivan Perasovic, foulon",3-13,player_event,74,Godswill Erheriene personal foul (Ivan Perasovic draws the foul),1,810.0,foul_drawn,
+6654917,1st Half,77,13:14,UIW,UTEP,UTEP,Donovan Criss,"Donovan Criss, foul personal",3-13,player_event,79,Donovan Criss personal foul (Brandon McCreesh draws the foul),1,794.0,foul_committed,personal
+6654917,1st Half,78,13:14,UIW,UTEP,UIW,Brandon McCreesh,"Brandon McCreesh, foulon",3-13,player_event,79,Donovan Criss personal foul (Brandon McCreesh draws the foul),1,794.0,foul_drawn,
+6654917,1st Half,86,12:14,UIW,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul shooting",7-16,player_event,88,Jace Whiting shooting foul (Ismail Habib draws the foul),1,734.0,foul_committed,shooting
+6654917,1st Half,87,12:14,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foulon",7-16,player_event,88,Jace Whiting shooting foul (Ismail Habib draws the foul),1,734.0,foul_drawn,
+6654917,1st Half,106,10:50,UIW,UTEP,UTEP,Reid Cason,"Reid Cason, foul personal",8-21,player_event,107,Reid Cason personal foul (Max Garcia-Plata draws the foul),1,650.0,foul_committed,personal
+6654917,1st Half,107,10:50,UIW,UTEP,UIW,Max Garcia-Plata,"Max Garcia-Plata, foulon",8-21,player_event,107,Reid Cason personal foul (Max Garcia-Plata draws the foul),1,650.0,foul_drawn,
+6654917,1st Half,115,10:20,UIW,UTEP,UIW,DJ Cason,"DJ Cason, foul personal",8-21,player_event,115,DJ Cason personal foul (Reese Miller draws the foul),1,620.0,foul_committed,personal
+6654917,1st Half,116,10:20,UIW,UTEP,UTEP,Reese Miller,"Reese Miller, foulon",8-21,player_event,115,DJ Cason personal foul (Reese Miller draws the foul),1,620.0,foul_drawn,
+6654917,1st Half,126,09:36,UIW,UTEP,UIW,Brandon McCreesh,"Brandon McCreesh, foul shooting",8-23,player_event,127,Brandon McCreesh shooting foul (Augusto Cassia draws the foul),1,576.0,foul_committed,shooting
+6654917,1st Half,127,09:36,UIW,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foulon",8-23,player_event,127,Brandon McCreesh shooting foul (Augusto Cassia draws the foul),1,576.0,foul_drawn,
+6654917,1st Half,152,07:18,UIW,UTEP,UIW,Godswill Erheriene,"Godswill Erheriene, foul shooting",13-28,player_event,155,Godswill Erheriene shooting foul (Augusto Cassia draws the foul),1,438.0,foul_committed,shooting
+6654917,1st Half,153,07:18,UIW,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foulon",13-28,player_event,155,Godswill Erheriene shooting foul (Augusto Cassia draws the foul),1,438.0,foul_drawn,
+6654917,1st Half,160,06:58,UIW,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foul personal",13-28,player_event,162,Youssouf Traore personal foul (Christophe Pare draws the foul),1,418.0,foul_committed,personal
+6654917,1st Half,161,06:58,UIW,UTEP,UIW,Christophe Pare,"Christophe Pare, foulon",13-28,player_event,162,Youssouf Traore personal foul (Christophe Pare draws the foul),1,418.0,foul_drawn,
+6654917,1st Half,168,06:24,UIW,UTEP,UTEP,Leif Moeller,"Leif Moeller, foul personal",13-28,player_event,170,Leif Moeller personal foul (Darrae Goodwin draws the foul),1,384.0,foul_committed,personal
+6654917,1st Half,169,06:24,UIW,UTEP,UIW,Darrae Goodwin,"Darrae Goodwin, foulon",13-28,player_event,170,Leif Moeller personal foul (Darrae Goodwin draws the foul),1,384.0,foul_drawn,
+6654917,1st Half,177,05:39,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foul shooting",14-28,player_event,179,Ismail Habib shooting foul (Cam McDaniels draws the foul),1,339.0,foul_committed,shooting
+6654917,1st Half,178,05:39,UIW,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foulon",14-28,player_event,179,Ismail Habib shooting foul (Cam McDaniels draws the foul),1,339.0,foul_drawn,
+6654917,1st Half,193,04:29,UIW,UTEP,UIW,Christophe Pare,"Christophe Pare, foul personal",16-33,player_event,195,Christophe Pare personal foul (Youssouf Traore draws the foul),1,269.0,foul_committed,personal
+6654917,1st Half,194,04:29,UIW,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",16-33,player_event,195,Christophe Pare personal foul (Youssouf Traore draws the foul),1,269.0,foul_drawn,
+6654917,1st Half,217,02:47,UIW,UTEP,UTEP,Reid Cason,"Reid Cason, foul personal",18-38,player_event,220,Reid Cason personal foul (Ismail Habib draws the foul),1,167.0,foul_committed,personal
+6654917,1st Half,218,02:47,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foulon",18-38,player_event,220,Reid Cason personal foul (Ismail Habib draws the foul),1,167.0,foul_drawn,
+6654917,1st Half,233,01:28,UIW,UTEP,UTEP,Reid Cason,"Reid Cason, foul shooting",22-41,player_event,236,Reid Cason shooting foul (Ismail Habib draws the foul),1,88.0,foul_committed,shooting
+6654917,1st Half,234,01:28,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foulon",22-41,player_event,236,Reid Cason shooting foul (Ismail Habib draws the foul),1,88.0,foul_drawn,
+6654917,1st Half,236,01:09,UIW,UTEP,UIW,Christophe Pare,"Christophe Pare, foul shooting",24-41,player_event,238,Christophe Pare shooting foul (Youssouf Traore draws the foul),1,69.0,foul_committed,shooting
+6654917,1st Half,237,01:09,UIW,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",24-41,player_event,238,Christophe Pare shooting foul (Youssouf Traore draws the foul),1,69.0,foul_drawn,
+6654917,2nd Half,1,19:43,UIW,UTEP,UTEP,Leif Moeller,"Leif Moeller, foul shooting",29-46,player_event,1,Leif Moeller shooting foul (Brandon McCreesh draws the foul),2,1183.0,foul_committed,shooting
+6654917,2nd Half,2,19:43,UIW,UTEP,UIW,Brandon McCreesh,"Brandon McCreesh, foulon",29-46,player_event,1,Leif Moeller shooting foul (Brandon McCreesh draws the foul),2,1183.0,foul_drawn,
+6654917,2nd Half,5,19:22,UIW,UTEP,UIW,Godswill Erheriene,"Godswill Erheriene, foul shooting",30-46,player_event,4,Godswill Erheriene shooting foul (Cam McDaniels draws the foul),2,1162.0,foul_committed,shooting
+6654917,2nd Half,6,19:22,UIW,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foulon",30-46,player_event,4,Godswill Erheriene shooting foul (Cam McDaniels draws the foul),2,1162.0,foul_drawn,
+6654917,2nd Half,9,19:22,UIW,UTEP,UIW,Darrae Goodwin,"Darrae Goodwin, foul personal",30-46,player_event,7,Darrae Goodwin personal foul (Leif Moeller draws the foul),2,1162.0,foul_committed,personal
+6654917,2nd Half,10,19:22,UIW,UTEP,UTEP,Leif Moeller,"Leif Moeller, foulon",30-46,player_event,7,Darrae Goodwin personal foul (Leif Moeller draws the foul),2,1162.0,foul_drawn,
+6654917,2nd Half,51,15:29,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foul shooting",39-57,player_event,50,Ismail Habib shooting foul (Cam McDaniels draws the foul),2,929.0,foul_committed,shooting
+6654917,2nd Half,52,15:29,UIW,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foulon",39-57,player_event,50,Ismail Habib shooting foul (Cam McDaniels draws the foul),2,929.0,foul_drawn,
+6654917,2nd Half,61,14:46,UIW,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul shooting",42-58,player_event,59,Jace Whiting shooting foul (Brandon McCreesh draws the foul),2,886.0,foul_committed,shooting
+6654917,2nd Half,62,14:46,UIW,UTEP,UIW,Brandon McCreesh,"Brandon McCreesh, foulon",42-58,player_event,59,Jace Whiting shooting foul (Brandon McCreesh draws the foul),2,886.0,foul_drawn,
+6654917,2nd Half,82,13:17,UIW,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foul personal",45-60,player_event,80,Youssouf Traore personal foul (Godswill Erheriene draws the foul),2,797.0,foul_committed,personal
+6654917,2nd Half,83,13:17,UIW,UTEP,UIW,Godswill Erheriene,"Godswill Erheriene, foulon",45-60,player_event,80,Youssouf Traore personal foul (Godswill Erheriene draws the foul),2,797.0,foul_drawn,
+6654917,2nd Half,85,13:11,UIW,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul personal",45-60,player_event,82,Jace Whiting personal foul (Ismail Habib draws the foul),2,791.0,foul_committed,personal
+6654917,2nd Half,86,13:11,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foulon",45-60,player_event,82,Jace Whiting personal foul (Ismail Habib draws the foul),2,791.0,foul_drawn,
+6654917,2nd Half,98,12:31,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foul personal",48-60,player_event,96,Ismail Habib personal foul (Donovan Criss draws the foul),2,751.0,foul_committed,personal
+6654917,2nd Half,99,12:31,UIW,UTEP,UTEP,Donovan Criss,"Donovan Criss, foulon",48-60,player_event,96,Ismail Habib personal foul (Donovan Criss draws the foul),2,751.0,foul_drawn,
+6654917,2nd Half,123,11:26,UIW,UTEP,UIW,Max Garcia-Plata,"Max Garcia-Plata, foul personal",48-60,player_event,121,Max Garcia-Plata personal foul (Reid Cason draws the foul),2,686.0,foul_committed,personal
+6654917,2nd Half,124,11:26,UIW,UTEP,UTEP,Reid Cason,"Reid Cason, foulon",48-60,player_event,121,Max Garcia-Plata personal foul (Reid Cason draws the foul),2,686.0,foul_drawn,
+6654917,2nd Half,135,09:11,UIW,UTEP,UIW,Jayden Thomas,"Jayden Thomas, foul personal",53-65,player_event,134,Jayden Thomas personal foul (Cam McDaniels draws the foul),2,551.0,foul_committed,personal
+6654917,2nd Half,136,09:11,UIW,UTEP,UTEP,Cam McDaniels,"Cam McDaniels, foulon",53-65,player_event,134,Jayden Thomas personal foul (Cam McDaniels draws the foul),2,551.0,foul_drawn,
+6654917,2nd Half,157,06:59,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foul shooting",55-71,player_event,156,Ismail Habib shooting foul (Augusto Cassia draws the foul),2,419.0,foul_committed,shooting
+6654917,2nd Half,158,06:59,UIW,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foulon",55-71,player_event,156,Ismail Habib shooting foul (Augusto Cassia draws the foul),2,419.0,foul_drawn,
+6654917,2nd Half,165,06:27,UIW,UTEP,UTEP,Jace Whiting,"Jace Whiting, foul shooting",55-72,player_event,163,Jace Whiting shooting foul (Brandon McCreesh draws the foul),2,387.0,foul_committed,shooting
+6654917,2nd Half,166,06:27,UIW,UTEP,UIW,Brandon McCreesh,"Brandon McCreesh, foulon",55-72,player_event,163,Jace Whiting shooting foul (Brandon McCreesh draws the foul),2,387.0,foul_drawn,
+6654917,2nd Half,175,06:05,UIW,UTEP,UIW,Christophe Pare,"Christophe Pare, foul personal",56-72,player_event,173,Christophe Pare personal foul (Youssouf Traore draws the foul),2,365.0,foul_committed,personal
+6654917,2nd Half,176,06:05,UIW,UTEP,UTEP,Youssouf Traore,"Youssouf Traore, foulon",56-72,player_event,173,Christophe Pare personal foul (Youssouf Traore draws the foul),2,365.0,foul_drawn,
+6654917,2nd Half,190,04:45,UIW,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foul personal",59-74,player_event,189,Augusto Cassia personal foul (Krisnan-Cole Ioane draws the foul),2,285.0,foul_committed,personal
+6654917,2nd Half,191,04:45,UIW,UTEP,UIW,Krisnan-Cole Ioane,"Krisnan-Cole Ioane, foulon",59-74,player_event,189,Augusto Cassia personal foul (Krisnan-Cole Ioane draws the foul),2,285.0,foul_drawn,
+6654917,2nd Half,223,00:53,UIW,UTEP,UIW,Darrae Goodwin,"Darrae Goodwin, foul shooting",59-76,player_event,227,Darrae Goodwin shooting foul (Augusto Cassia draws the foul),2,53.0,foul_committed,shooting
+6654917,2nd Half,224,00:53,UIW,UTEP,UTEP,Augusto Cassia,"Augusto Cassia, foulon",59-76,player_event,227,Darrae Goodwin shooting foul (Augusto Cassia draws the foul),2,53.0,foul_drawn,
+6654917,2nd Half,230,00:01,UIW,UTEP,UTEP,Donovan Criss,"Donovan Criss, foul shooting",59-79,player_event,233,Donovan Criss shooting foul (Ismail Habib draws the foul),2,1.0,foul_committed,shooting
+6654917,2nd Half,231,00:01,UIW,UTEP,UIW,Ismail Habib,"Ismail Habib, foulon",59-79,player_event,233,Donovan Criss shooting foul (Ismail Habib draws the foul),2,1.0,foul_drawn,

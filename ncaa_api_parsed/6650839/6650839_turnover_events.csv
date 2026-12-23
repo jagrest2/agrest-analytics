@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650839,1st Half,29,15:55,North Dakota,Minnesota,North Dakota,Luke Winkel,"Luke Winkel, turnover badpass",3-4,player_event,36,Luke Winkel turnover (bad pass),1,955.0,turnover,player,bad_pass
+6650839,1st Half,65,13:49,North Dakota,Minnesota,North Dakota,Andrija Radojevic,"Andrija Radojevic, turnover badpass",3-9,player_event,74,Andrija Radojevic turnover (bad pass),1,829.0,turnover,player,bad_pass
+6650839,1st Half,80,12:02,North Dakota,Minnesota,North Dakota,Tyler Wagner,"Tyler Wagner, turnover lostball",5-13,player_event,89,Tyler Wagner turnover (lost ball),1,722.0,turnover,player,lost_ball
+6650839,1st Half,100,11:08,North Dakota,Minnesota,Minnesota,Jaylen Crocker-Johnson,"Jaylen Crocker-Johnson, turnover out of bounds",9-15,player_event,108,Jaylen Crocker-Johnson turnover (out of bounds),1,668.0,turnover,player,other
+6650839,1st Half,111,10:16,North Dakota,Minnesota,North Dakota,Josh Jones,"Josh Jones, turnover offensive",9-18,player_event,120,Josh Jones turnover (offensive foul),1,616.0,turnover,player,offensive
+6650839,1st Half,126,09:09,North Dakota,Minnesota,North Dakota,Tyler Wagner,"Tyler Wagner, turnover lostball",10-22,player_event,135,Tyler Wagner turnover (lost ball),1,549.0,turnover,player,lost_ball
+6650839,1st Half,128,09:02,North Dakota,Minnesota,Minnesota,Kyan Evans,"Kyan Evans, turnover lostball",10-22,player_event,137,Kyan Evans turnover (lost ball),1,542.0,turnover,player,lost_ball
+6650839,1st Half,199,04:59,North Dakota,Minnesota,North Dakota,Jayden Moore,"Jayden Moore, turnover out of bounds",13-32,player_event,215,Jayden Moore turnover (out of bounds),1,299.0,turnover,player,other
+6650839,1st Half,214,03:40,North Dakota,Minnesota,Minnesota,Jaylen Crocker-Johnson,"Jaylen Crocker-Johnson, turnover badpass",13-35,player_event,233,Jaylen Crocker-Johnson turnover (bad pass),1,220.0,turnover,player,bad_pass
+6650839,1st Half,246,01:59,North Dakota,Minnesota,Minnesota,Bobby Durkin,"Bobby Durkin, turnover badpass",18-39,player_event,264,Bobby Durkin turnover (bad pass),1,119.0,turnover,player,bad_pass
+6650839,1st Half,254,01:24,North Dakota,Minnesota,North Dakota,Luke Winkel,"Luke Winkel, turnover out of bounds",21-41,player_event,271,Luke Winkel turnover (out of bounds),1,84.0,turnover,player,other
+6650839,1st Half,262,00:32,North Dakota,Minnesota,Minnesota,Isaac Asuma,"Isaac Asuma, turnover traveling",23-41,player_event,280,Isaac Asuma turnover (traveling),1,32.0,turnover,player,travel
+6650839,2nd Half,27,17:19,North Dakota,Minnesota,North Dakota,Josh Jones,"Josh Jones, turnover lostball",27-47,player_event,27,Josh Jones turnover (lost ball),2,1039.0,turnover,player,lost_ball
+6650839,2nd Half,32,16:57,North Dakota,Minnesota,North Dakota,Josh Jones,"Josh Jones, turnover badpass",27-49,player_event,32,Josh Jones turnover (bad pass),2,1017.0,turnover,player,bad_pass
+6650839,2nd Half,48,16:20,North Dakota,Minnesota,North Dakota,Zach Kraft,"Zach Kraft, turnover badpass",27-51,player_event,47,Zach Kraft turnover (bad pass),2,980.0,turnover,player,bad_pass
+6650839,2nd Half,79,14:08,North Dakota,Minnesota,North Dakota,Fighting Hawks,"Fighting Hawks, turnover shot clock violation",27-59,player_event,80,Fighting Hawks turnover (shot clock violation),2,848.0,turnover,player,other
+6650839,2nd Half,92,13:30,North Dakota,Minnesota,Minnesota,Jaylen Crocker-Johnson,"Jaylen Crocker-Johnson, turnover lostball",28-59,player_event,93,Jaylen Crocker-Johnson turnover (lost ball),2,810.0,turnover,player,lost_ball
+6650839,2nd Half,98,13:05,North Dakota,Minnesota,North Dakota,Jayden Moore,"Jayden Moore, turnover out of bounds",28-59,player_event,97,Jayden Moore turnover (out of bounds),2,785.0,turnover,player,other
+6650839,2nd Half,103,12:34,North Dakota,Minnesota,Minnesota,Golden Gophers,"Golden Gophers, turnover shot clock violation",28-59,player_event,103,Golden Gophers turnover (shot clock violation),2,754.0,turnover,player,other
+6650839,2nd Half,111,10:52,North Dakota,Minnesota,Minnesota,Grayson Grove,"Grayson Grove, turnover lostball",30-62,player_event,113,Grayson Grove turnover (lost ball),2,652.0,turnover,player,lost_ball
+6650839,2nd Half,130,10:01,North Dakota,Minnesota,Minnesota,Kai Shinholster,"Kai Shinholster, turnover badpass",36-64,player_event,130,Kai Shinholster turnover (bad pass),2,601.0,turnover,player,bad_pass
+6650839,2nd Half,217,03:55,North Dakota,Minnesota,North Dakota,Jayden Moore,"Jayden Moore, turnover badpass",45-81,player_event,220,Jayden Moore turnover (bad pass),2,235.0,turnover,player,bad_pass

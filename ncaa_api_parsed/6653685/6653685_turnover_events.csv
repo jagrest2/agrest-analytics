@@ -1,0 +1,41 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653685,1st Half,2,19:46,Stanton,CSU Bakersfield,CSU Bakersfield,Bryce Cofield,"Bryce Cofield, turnover lostball",0-0,player_event,2,Bryce Cofield turnover (lost ball),1,1186.0,turnover,player,lost_ball
+6653685,1st Half,9,19:06,Stanton,CSU Bakersfield,Stanton,Nicko Ignacio,"Nicko Ignacio, turnover lostball",2-3,player_event,9,Nicko Ignacio turnover (lost ball),1,1146.0,turnover,player,lost_ball
+6653685,1st Half,20,18:03,Stanton,CSU Bakersfield,Stanton,Peter Amakasu,"Peter Amakasu, turnover lostball",2-4,player_event,20,Peter Amakasu turnover (lost ball),1,1083.0,turnover,player,lost_ball
+6653685,1st Half,44,17:07,Stanton,CSU Bakersfield,CSU Bakersfield,Bryce Cofield,"Bryce Cofield, turnover lostball",2-6,player_event,45,Bryce Cofield turnover (lost ball),1,1027.0,turnover,player,lost_ball
+6653685,1st Half,55,15:53,Stanton,CSU Bakersfield,Stanton,Donovan Ford,"Donovan Ford, turnover offensive",4-8,player_event,57,Donovan Ford turnover (offensive foul),1,953.0,turnover,player,offensive
+6653685,1st Half,71,14:50,Stanton,CSU Bakersfield,Stanton,Donovan Ford,"Donovan Ford, turnover traveling",4-12,player_event,73,Donovan Ford turnover (traveling),1,890.0,turnover,player,travel
+6653685,1st Half,90,13:20,Stanton,CSU Bakersfield,CSU Bakersfield,Chudi Dioramma,"Chudi Dioramma, turnover lostball",6-14,player_event,92,Chudi Dioramma turnover (lost ball),1,800.0,turnover,player,lost_ball
+6653685,1st Half,94,13:20,Stanton,CSU Bakersfield,Stanton,Tristan Griffin,"Tristan Griffin, turnover badpass",6-14,player_event,95,Tristan Griffin turnover (bad pass),1,800.0,turnover,player,bad_pass
+6653685,1st Half,113,11:46,Stanton,CSU Bakersfield,Stanton,Yasuhide Hino,"Yasuhide Hino, turnover lostball",6-16,player_event,115,Yasuhide Hino turnover (lost ball),1,706.0,turnover,player,lost_ball
+6653685,1st Half,153,08:38,Stanton,CSU Bakersfield,Stanton,Donovan Ford,"Donovan Ford, turnover badpass",8-21,player_event,155,Donovan Ford turnover (bad pass),1,518.0,turnover,player,bad_pass
+6653685,1st Half,158,08:10,Stanton,CSU Bakersfield,Stanton,Yasuhide Hino,"Yasuhide Hino, turnover badpass",8-23,player_event,160,Yasuhide Hino turnover (bad pass),1,490.0,turnover,player,bad_pass
+6653685,1st Half,160,07:45,Stanton,CSU Bakersfield,CSU Bakersfield,Jaden Alexander,"Jaden Alexander, turnover lostball",10-23,player_event,162,Jaden Alexander turnover (lost ball),1,465.0,turnover,player,lost_ball
+6653685,1st Half,176,06:06,Stanton,CSU Bakersfield,Stanton,Camryn Berry,"Camryn Berry, turnover lostball",14-25,player_event,180,Camryn Berry turnover (lost ball),1,366.0,turnover,player,lost_ball
+6653685,1st Half,196,04:46,Stanton,CSU Bakersfield,CSU Bakersfield,Tom Koppens,"Tom Koppens, turnover offensive",14-27,player_event,201,Tom Koppens turnover (offensive foul),1,286.0,turnover,player,offensive
+6653685,1st Half,201,04:06,Stanton,CSU Bakersfield,Stanton,Ting Liu,"Ting Liu, turnover lostball",16-27,player_event,206,Ting Liu turnover (lost ball),1,246.0,turnover,player,lost_ball
+6653685,1st Half,218,02:35,Stanton,CSU Bakersfield,CSU Bakersfield,Kjay Bradley,"Kjay Bradley, turnover out of bounds",18-33,player_event,221,Kjay Bradley turnover (out of bounds),1,155.0,turnover,player,other
+6653685,1st Half,230,01:33,Stanton,CSU Bakersfield,Stanton,Ting Liu,"Ting Liu, turnover traveling",18-35,player_event,233,Ting Liu turnover (traveling),1,93.0,turnover,player,travel
+6653685,1st Half,249,00:50,Stanton,CSU Bakersfield,Stanton,Nicko Ignacio,"Nicko Ignacio, turnover badpass",20-36,player_event,249,Nicko Ignacio turnover (bad pass),1,50.0,turnover,player,bad_pass
+6653685,2nd Half,20,19:12,Stanton,CSU Bakersfield,CSU Bakersfield,Bryce Cofield,"Bryce Cofield, turnover out of bounds",22-37,player_event,20,Bryce Cofield turnover (out of bounds),2,1152.0,turnover,player,other
+6653685,2nd Half,25,18:27,Stanton,CSU Bakersfield,CSU Bakersfield,Bryce Cofield,"Bryce Cofield, turnover out of bounds",22-37,player_event,25,Bryce Cofield turnover (out of bounds),2,1107.0,turnover,player,other
+6653685,2nd Half,30,18:07,Stanton,CSU Bakersfield,CSU Bakersfield,Petar Ivancic,"Petar Ivancic, turnover lostball",22-37,player_event,31,Petar Ivancic turnover (lost ball),2,1087.0,turnover,player,lost_ball
+6653685,2nd Half,67,15:48,Stanton,CSU Bakersfield,Stanton,Donovan Ford,"Donovan Ford, turnover lostball",25-43,player_event,65,Donovan Ford turnover (lost ball),2,948.0,turnover,player,lost_ball
+6653685,2nd Half,81,14:58,Stanton,CSU Bakersfield,CSU Bakersfield,Chudi Dioramma,"Chudi Dioramma, turnover lostball",25-46,player_event,77,Chudi Dioramma turnover (lost ball),2,898.0,turnover,player,lost_ball
+6653685,2nd Half,84,14:54,Stanton,CSU Bakersfield,Stanton,Nicko Ignacio,"Nicko Ignacio, turnover lostball",25-46,player_event,80,Nicko Ignacio turnover (lost ball),2,894.0,turnover,player,lost_ball
+6653685,2nd Half,104,13:40,Stanton,CSU Bakersfield,Stanton,Camryn Berry,"Camryn Berry, turnover lostball",27-50,player_event,98,Camryn Berry turnover (lost ball),2,820.0,turnover,player,lost_ball
+6653685,2nd Half,105,13:34,Stanton,CSU Bakersfield,CSU Bakersfield,Bryce Cofield,"Bryce Cofield, turnover badpass",27-50,player_event,99,Bryce Cofield turnover (bad pass),2,814.0,turnover,player,bad_pass
+6653685,2nd Half,110,13:22,Stanton,CSU Bakersfield,Stanton,Tristan Griffin,"Tristan Griffin, turnover lostball",27-50,player_event,104,Tristan Griffin turnover (lost ball),2,802.0,turnover,player,lost_ball
+6653685,2nd Half,115,13:12,Stanton,CSU Bakersfield,Stanton,Tristan Griffin,"Tristan Griffin, turnover offensive",27-52,player_event,108,Tristan Griffin turnover (offensive foul),2,792.0,turnover,player,offensive
+6653685,2nd Half,135,12:19,Stanton,CSU Bakersfield,Stanton,Camryn Berry,"Camryn Berry, turnover badpass",29-52,player_event,131,Camryn Berry turnover (bad pass),2,739.0,turnover,player,bad_pass
+6653685,2nd Half,136,12:12,Stanton,CSU Bakersfield,CSU Bakersfield,Kjay Bradley,"Kjay Bradley, turnover out of bounds",29-52,player_event,132,Kjay Bradley turnover (out of bounds),2,732.0,turnover,player,other
+6653685,2nd Half,145,11:41,Stanton,CSU Bakersfield,Stanton,Tristan Griffin,"Tristan Griffin, turnover badpass",31-54,player_event,140,Tristan Griffin turnover (bad pass),2,701.0,turnover,player,bad_pass
+6653685,2nd Half,152,11:01,Stanton,CSU Bakersfield,Stanton,Ting Liu,"Ting Liu, turnover out of bounds",33-58,player_event,146,Ting Liu turnover (out of bounds),2,661.0,turnover,player,other
+6653685,2nd Half,153,10:48,Stanton,CSU Bakersfield,CSU Bakersfield,Tom Koppens,"Tom Koppens, turnover offensive",33-58,player_event,147,Tom Koppens turnover (offensive foul),2,648.0,turnover,player,offensive
+6653685,2nd Half,218,06:28,Stanton,CSU Bakersfield,CSU Bakersfield,Bryce Cofield,"Bryce Cofield, turnover offensive",46-73,player_event,209,Bryce Cofield turnover (offensive foul),2,388.0,turnover,player,offensive
+6653685,2nd Half,227,05:38,Stanton,CSU Bakersfield,Stanton,Yasuhide Hino,"Yasuhide Hino, turnover badpass",48-75,player_event,217,Yasuhide Hino turnover (bad pass),2,338.0,turnover,player,bad_pass
+6653685,2nd Half,232,05:24,Stanton,CSU Bakersfield,CSU Bakersfield,Jaden Alexander,"Jaden Alexander, turnover badpass",48-77,player_event,222,Jaden Alexander turnover (bad pass),2,324.0,turnover,player,bad_pass
+6653685,2nd Half,254,04:06,Stanton,CSU Bakersfield,CSU Bakersfield,Petar Ivancic,"Petar Ivancic, turnover badpass",50-84,player_event,243,Petar Ivancic turnover (bad pass),2,246.0,turnover,player,bad_pass
+6653685,2nd Half,293,02:18,Stanton,CSU Bakersfield,Stanton,Mason Bruce,"Mason Bruce, turnover traveling",52-89,player_event,281,Mason Bruce turnover (traveling),2,138.0,turnover,player,travel
+6653685,2nd Half,298,01:39,Stanton,CSU Bakersfield,CSU Bakersfield,Chudi Dioramma,"Chudi Dioramma, turnover lostball",52-89,player_event,288,Chudi Dioramma turnover (lost ball),2,99.0,turnover,player,lost_ball
+6653685,2nd Half,305,01:03,Stanton,CSU Bakersfield,Stanton,Mason Bruce,"Mason Bruce, turnover badpass",52-91,player_event,294,Mason Bruce turnover (bad pass),2,63.0,turnover,player,bad_pass

@@ -1,0 +1,26 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650921,1st Half,7,18:49,Chicago St.,Texas,Chicago St.,Cougars,"Cougars, turnover shot clock violation",0-5,player_event,8,Cougars turnover (shot clock violation),1,1129.0,turnover,player,other
+6650921,1st Half,8,18:38,Chicago St.,Texas,Texas,Austin Goosby,"Austin Goosby, turnover badpass",0-5,player_event,9,Austin Goosby turnover (bad pass),1,1118.0,turnover,player,bad_pass
+6650921,1st Half,13,17:40,Chicago St.,Texas,Chicago St.,Mike Price,"Mike Price, turnover lostball",3-7,player_event,14,Mike Price turnover (lost ball),1,1060.0,turnover,player,lost_ball
+6650921,1st Half,29,16:23,Chicago St.,Texas,Texas,Isaiah Johnson,"Isaiah Johnson, turnover out of bounds",3-11,player_event,34,Isaiah Johnson turnover (out of bounds),1,983.0,turnover,player,other
+6650921,1st Half,38,16:03,Chicago St.,Texas,Chicago St.,Cougars,"Cougars, turnover shot clock violation",3-11,player_event,44,Cougars turnover (shot clock violation),1,963.0,turnover,player,other
+6650921,1st Half,39,15:52,Chicago St.,Texas,Texas,Austin Goosby,"Austin Goosby, turnover lostball",3-11,player_event,45,Austin Goosby turnover (lost ball),1,952.0,turnover,player,lost_ball
+6650921,1st Half,47,15:45,Chicago St.,Texas,Chicago St.,Mike Price,"Mike Price, turnover badpass",3-11,player_event,53,Mike Price turnover (bad pass),1,945.0,turnover,player,bad_pass
+6650921,1st Half,76,13:15,Chicago St.,Texas,Chicago St.,Cougars,"Cougars, turnover shot clock violation",8-18,player_event,81,Cougars turnover (shot clock violation),1,795.0,turnover,player,other
+6650921,1st Half,81,12:34,Chicago St.,Texas,Chicago St.,Cougars,"Cougars, turnover shot clock violation",8-20,player_event,85,Cougars turnover (shot clock violation),1,754.0,turnover,player,other
+6650921,1st Half,93,12:10,Chicago St.,Texas,Chicago St.,Malik Olafioye,"Malik Olafioye, turnover traveling",8-23,player_event,95,Malik Olafioye turnover (traveling),1,730.0,turnover,player,travel
+6650921,1st Half,108,10:44,Chicago St.,Texas,Texas,Bo Ogden,"Bo Ogden, turnover badpass",10-26,player_event,111,Bo Ogden turnover (bad pass),1,644.0,turnover,player,bad_pass
+6650921,1st Half,114,09:50,Chicago St.,Texas,Chicago St.,Will Lovings-Watts,"Will Lovings-Watts, turnover badpass",12-28,player_event,116,Will Lovings-Watts turnover (bad pass),1,590.0,turnover,player,bad_pass
+6650921,1st Half,119,09:24,Chicago St.,Texas,Chicago St.,Armari Carraway,"Armari Carraway, turnover badpass",12-30,player_event,121,Armari Carraway turnover (bad pass),1,564.0,turnover,player,bad_pass
+6650921,1st Half,121,09:18,Chicago St.,Texas,Texas,Isaiah Johnson,"Isaiah Johnson, turnover badpass",12-30,player_event,123,Isaiah Johnson turnover (bad pass),1,558.0,turnover,player,bad_pass
+6650921,1st Half,149,07:31,Chicago St.,Texas,Chicago St.,Bryan Akanmu,"Bryan Akanmu, turnover badpass",16-32,player_event,150,Bryan Akanmu turnover (bad pass),1,451.0,turnover,player,bad_pass
+6650921,1st Half,155,07:28,Chicago St.,Texas,Chicago St.,Lohan Stephane Djiya,"Lohan Stephane Djiya, turnover badpass",16-34,player_event,155,Lohan Stephane Djiya turnover (bad pass),1,448.0,turnover,player,bad_pass
+6650921,1st Half,163,06:50,Chicago St.,Texas,Chicago St.,Mike Price,"Mike Price, turnover badpass",16-36,player_event,161,Mike Price turnover (bad pass),1,410.0,turnover,player,bad_pass
+6650921,1st Half,254,00:15,Chicago St.,Texas,Texas,Elyjah Freeman,"Elyjah Freeman, turnover badpass",28-56,player_event,260,Elyjah Freeman turnover (bad pass),1,15.0,turnover,player,bad_pass
+6650921,2nd Half,33,16:44,Chicago St.,Texas,Chicago St.,Andre Stanton,"Andre Stanton, turnover lostball",38-65,player_event,35,Andre Stanton turnover (lost ball),2,1004.0,turnover,player,lost_ball
+6650921,2nd Half,82,14:16,Chicago St.,Texas,Chicago St.,Team,"Team, turnover offensive",42-74,player_event,83,Team turnover (offensive foul),2,856.0,turnover,team,offensive
+6650921,2nd Half,90,13:16,Chicago St.,Texas,Texas,Marcus Spears Jr.,"Marcus Spears Jr., turnover offensive",42-76,player_event,94,Marcus Spears Jr. turnover (offensive foul),2,796.0,turnover,player,offensive
+6650921,2nd Half,125,10:21,Chicago St.,Texas,Chicago St.,Armari Carraway,"Armari Carraway, turnover badpass",44-79,player_event,126,Armari Carraway turnover (bad pass),2,621.0,turnover,player,bad_pass
+6650921,2nd Half,180,07:00,Chicago St.,Texas,Texas,Joe Sterling,"Joe Sterling, turnover badpass",48-91,player_event,183,Joe Sterling turnover (bad pass),2,420.0,turnover,player,bad_pass
+6650921,2nd Half,197,05:27,Chicago St.,Texas,Texas,Marcus Spears Jr.,"Marcus Spears Jr., turnover lostball",52-95,player_event,203,Marcus Spears Jr. turnover (lost ball),2,327.0,turnover,player,lost_ball
+6650921,2nd Half,229,02:12,Chicago St.,Texas,Texas,Amari Evans,"Amari Evans, turnover lostball",55-104,player_event,239,Amari Evans turnover (lost ball),2,132.0,turnover,player,lost_ball

@@ -1,0 +1,19 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654447,1st Half,20,17:33,New Haven,Syracuse,Syracuse,Luke Wilson,"Luke Wilson, turnover offensive",0-3,player_event,27,Luke Wilson turnover (offensive foul),1,1053.0,turnover,player,offensive
+6654447,1st Half,49,14:19,New Haven,Syracuse,New Haven,Chargers,"Chargers, turnover shot clock violation",0-12,player_event,58,Chargers turnover (shot clock violation),1,859.0,turnover,player,other
+6654447,1st Half,84,11:29,New Haven,Syracuse,New Haven,Bradley Ballinger,"Bradley Ballinger, turnover badpass",2-18,player_event,95,Bradley Ballinger turnover (bad pass),1,689.0,turnover,player,bad_pass
+6654447,1st Half,113,08:46,New Haven,Syracuse,New Haven,Chargers,"Chargers, turnover shot clock violation",7-24,player_event,126,Chargers turnover (shot clock violation),1,526.0,turnover,player,other
+6654447,1st Half,121,07:53,New Haven,Syracuse,New Haven,Tim Walker,"Tim Walker, turnover badpass",7-26,player_event,137,Tim Walker turnover (bad pass),1,473.0,turnover,player,bad_pass
+6654447,1st Half,125,07:16,New Haven,Syracuse,New Haven,Tristan Burth,"Tristan Burth, turnover lostball",7-26,player_event,142,Tristan Burth turnover (lost ball),1,436.0,turnover,player,lost_ball
+6654447,1st Half,148,05:23,New Haven,Syracuse,New Haven,Faquir Mosley,"Faquir Mosley, turnover badpass",13-29,player_event,167,Faquir Mosley turnover (bad pass),1,323.0,turnover,player,bad_pass
+6654447,1st Half,150,05:16,New Haven,Syracuse,Syracuse,Ryan Moesch,"Ryan Moesch, turnover badpass",13-29,player_event,169,Ryan Moesch turnover (bad pass),1,316.0,turnover,player,bad_pass
+6654447,1st Half,200,01:25,New Haven,Syracuse,New Haven,Moussa Camara,"Moussa Camara, turnover lostball",17-34,player_event,224,Moussa Camara turnover (lost ball),1,85.0,turnover,player,lost_ball
+6654447,1st Half,204,01:18,New Haven,Syracuse,New Haven,Zoumana Traore,"Zoumana Traore, turnover offensive",17-36,player_event,227,Zoumana Traore turnover (offensive foul),1,78.0,turnover,player,offensive
+6654447,2nd Half,12,18:03,New Haven,Syracuse,New Haven,Tristan Burth,"Tristan Burth, turnover badpass",21-43,player_event,11,Tristan Burth turnover (bad pass),2,1083.0,turnover,player,bad_pass
+6654447,2nd Half,40,15:29,New Haven,Syracuse,New Haven,Tristan Burth,"Tristan Burth, turnover traveling",25-51,player_event,38,Tristan Burth turnover (traveling),2,929.0,turnover,player,travel
+6654447,2nd Half,46,14:58,New Haven,Syracuse,Syracuse,Orange,"Orange, turnover shot clock violation",25-51,player_event,45,Orange turnover (shot clock violation),2,898.0,turnover,player,other
+6654447,2nd Half,62,13:30,New Haven,Syracuse,New Haven,Tristan Burth,"Tristan Burth, turnover badpass",25-53,player_event,62,Tristan Burth turnover (bad pass),2,810.0,turnover,player,bad_pass
+6654447,2nd Half,90,11:19,New Haven,Syracuse,New Haven,Tim Walker,"Tim Walker, turnover badpass",34-57,player_event,93,Tim Walker turnover (bad pass),2,679.0,turnover,player,bad_pass
+6654447,2nd Half,143,05:50,New Haven,Syracuse,New Haven,Bradley Ballinger,"Bradley Ballinger, turnover badpass",47-66,player_event,151,Bradley Ballinger turnover (bad pass),2,350.0,turnover,player,bad_pass
+6654447,2nd Half,169,04:03,New Haven,Syracuse,Syracuse,Luke Wilson,"Luke Wilson, turnover offensive",52-69,player_event,177,Luke Wilson turnover (offensive foul),2,243.0,turnover,player,offensive
+6654447,2nd Half,185,02:06,New Haven,Syracuse,Syracuse,Garwey Dual,"Garwey Dual, turnover badpass",54-71,player_event,195,Garwey Dual turnover (bad pass),2,126.0,turnover,player,bad_pass

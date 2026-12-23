@@ -1,0 +1,96 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6651810,1st Half,19,18:24:00,Illinois,Duke,Duke,Dame Sarr,"Dame Sarr, foul offensive",2-4,player_event,1,1104.0,foul_committed,offensive
+6651810,1st Half,21,18:24:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",2-4,player_event,1,1104.0,foul_drawn,
+6651810,1st Half,23,18:04:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foul personal shooting;2freethrow;",2-4,player_event,1,1084.0,foul_committed,shooting
+6651810,1st Half,24,18:04:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, foulon",2-4,player_event,1,1084.0,foul_drawn,
+6651810,1st Half,27,17:49:00,Illinois,Duke,Duke,Cayden Boozer,"Cayden Boozer, foul offensive",3-4,player_event,1,1069.0,foul_committed,offensive
+6651810,1st Half,28,17:49:00,Illinois,Duke,Illinois,Ethan Brown,"Ethan Brown, foulon",3-4,player_event,1,1069.0,foul_drawn,
+6651810,1st Half,34,17:27:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, foulon",3-4,player_event,1,1047.0,foul_drawn,
+6651810,1st Half,35,17:27:00,Illinois,Duke,Illinois,Tomislav Ivisic,"Tomislav Ivisic, foul personal shooting;2freethrow;",3-4,player_event,1,1047.0,foul_committed,shooting
+6651810,1st Half,86,13:55:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foulon",7-8,player_event,1,835.0,foul_drawn,
+6651810,1st Half,89,13:55:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal shooting;2freethrow;",7-8,player_event,1,835.0,foul_committed,shooting
+6651810,1st Half,108,12:34:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foulon",11-15,player_event,1,754.0,foul_drawn,
+6651810,1st Half,110,12:34:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, foul personal flagrant1;2freethrow;",11-15,player_event,1,754.0,foul_committed,flagrant
+6651810,1st Half,125,11:54:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foul personal",13-17,player_event,1,714.0,foul_committed,personal
+6651810,1st Half,126,11:54:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",13-17,player_event,1,714.0,foul_drawn,
+6651810,1st Half,145,10:33:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, foul personal",17-17,player_event,1,633.0,foul_committed,personal
+6651810,1st Half,146,10:33:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foulon",17-17,player_event,1,633.0,foul_drawn,
+6651810,1st Half,168,09:22:00,Illinois,Duke,Illinois,Tomislav Ivisic,"Tomislav Ivisic, foul personal shooting;2freethrow;",19-20,player_event,1,562.0,foul_committed,shooting
+6651810,1st Half,170,09:22:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, foulon",19-20,player_event,1,562.0,foul_drawn,
+6651810,1st Half,179,08:45:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal",19-20,player_event,1,525.0,foul_committed,personal
+6651810,1st Half,180,08:45:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, foulon",19-20,player_event,1,525.0,foul_drawn,
+6651810,1st Half,185,08:06:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, foul offensive",22-22,player_event,1,486.0,foul_committed,offensive
+6651810,1st Half,187,08:06:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",22-22,player_event,1,486.0,foul_drawn,
+6651810,1st Half,192,08:06:00,Illinois,Duke,Duke,Team,"Team, foul coachTechnical classa;2freethrow;",22-22,player_event,1,486.0,foul_committed,technical
+6651810,1st Half,195,07:28:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foulon",26-22,player_event,1,448.0,foul_drawn,
+6651810,1st Half,197,07:28:00,Illinois,Duke,Illinois,Jason Jakstys,"Jason Jakstys, foul personal oneandone;",26-22,player_event,1,448.0,foul_committed,personal
+6651810,1st Half,256,02:44:00,Illinois,Duke,Illinois,Zavier Zens,"Zavier Zens, foul personal shooting;2freethrow;",34-27,player_event,1,164.0,foul_committed,shooting
+6651810,1st Half,257,02:44:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, foulon",34-27,player_event,1,164.0,foul_drawn,
+6651810,1st Half,279,01:11:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, foul personal oneandone;",39-29,player_event,1,71.0,foul_committed,personal
+6651810,1st Half,280,01:11:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foulon",39-29,player_event,1,71.0,foul_drawn,
+6651810,1st Half,285,00:56:40,Illinois,Duke,Duke,John Blackwell,"John Blackwell, foul personal oneandone;",39-29,player_event,1,56.4,foul_committed,personal
+6651810,1st Half,287,00:56:40,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",39-29,player_event,1,56.4,foul_drawn,
+6651810,1st Half,291,00:06:50,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",41-32,player_event,1,6.5,foul_drawn,
+6651810,1st Half,292,00:06:50,Illinois,Duke,Duke,John Blackwell,"John Blackwell, foul personal shooting;2freethrow;",41-32,player_event,1,6.5,foul_committed,shooting
+6651810,2nd Half,16,19:15:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foul personal",42-32,player_event,2,1155.0,foul_committed,personal
+6651810,2nd Half,17,19:15:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, foulon",42-32,player_event,2,1155.0,foul_drawn,
+6651810,2nd Half,21,19:10:00,Illinois,Duke,Illinois,Tomislav Ivisic,"Tomislav Ivisic, foul personal",44-32,player_event,2,1150.0,foul_committed,personal
+6651810,2nd Half,22,19:10:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foulon",44-32,player_event,2,1150.0,foul_drawn,
+6651810,2nd Half,25,18:47:00,Illinois,Duke,Illinois,Tomislav Ivisic,"Tomislav Ivisic, foul personal shooting;1freethrow;",44-34,player_event,2,1127.0,foul_committed,shooting
+6651810,2nd Half,27,18:47:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foulon",44-34,player_event,2,1127.0,foul_drawn,
+6651810,2nd Half,43,17:44:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, foul personal shooting;2freethrow;",44-34,player_event,2,1064.0,foul_committed,shooting
+6651810,2nd Half,44,17:44:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foulon",44-34,player_event,2,1064.0,foul_drawn,
+6651810,2nd Half,51,17:22:00,Illinois,Duke,Duke,Dame Sarr,"Dame Sarr, foul technical contactdeadball;2freethrow;",44-35,player_event,2,1042.0,foul_committed,technical
+6651810,2nd Half,56,17:13:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foul personal shooting;1freethrow;",48-35,player_event,2,1033.0,foul_committed,shooting
+6651810,2nd Half,57,17:13:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",48-35,player_event,2,1033.0,foul_drawn,
+6651810,2nd Half,62,16:24:00,Illinois,Duke,Illinois,Jason Jakstys,"Jason Jakstys, foul personal shooting;2freethrow;",51-35,player_event,2,984.0,foul_committed,shooting
+6651810,2nd Half,63,16:24:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, foulon",51-35,player_event,2,984.0,foul_drawn,
+6651810,2nd Half,70,16:08:00,Illinois,Duke,Illinois,Jason Jakstys,"Jason Jakstys, foulon",51-37,player_event,2,968.0,foul_drawn,
+6651810,2nd Half,71,16:08:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foul personal",51-37,player_event,2,968.0,foul_committed,personal
+6651810,2nd Half,72,16:01:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foul personal shooting;3freethrow;",51-37,player_event,2,961.0,foul_committed,shooting
+6651810,2nd Half,73,16:01:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",51-37,player_event,2,961.0,foul_drawn,
+6651810,2nd Half,80,15:41:00,Illinois,Duke,Illinois,Jason Jakstys,"Jason Jakstys, foul personal shooting;1freethrow;",53-39,player_event,2,941.0,foul_committed,shooting
+6651810,2nd Half,83,15:41:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, foulon",53-39,player_event,2,941.0,foul_drawn,
+6651810,2nd Half,94,15:28:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foul personal shooting;1freethrow;",55-40,player_event,2,928.0,foul_committed,shooting
+6651810,2nd Half,95,15:28:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",55-40,player_event,2,928.0,foul_drawn,
+6651810,2nd Half,98,15:16:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, foulon",56-40,player_event,2,916.0,foul_drawn,
+6651810,2nd Half,99,15:16:00,Illinois,Duke,Illinois,Stefan Vaaks,"Stefan Vaaks, foul personal shooting;2freethrow;",56-40,player_event,2,916.0,foul_committed,shooting
+6651810,2nd Half,106,14:38:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",60-42,player_event,2,878.0,foul_drawn,
+6651810,2nd Half,107,14:38:00,Illinois,Duke,Duke,Caleb Foster,"Caleb Foster, foul personal shooting;1freethrow;",60-42,player_event,2,878.0,foul_committed,shooting
+6651810,2nd Half,118,13:53:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, foul personal shooting;3freethrow;",64-44,player_event,2,833.0,foul_committed,shooting
+6651810,2nd Half,119,13:53:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",64-44,player_event,2,833.0,foul_drawn,
+6651810,2nd Half,138,13:44:00,Illinois,Duke,Illinois,Jason Jakstys,"Jason Jakstys, foul personal shooting;2freethrow;",66-44,player_event,2,824.0,foul_committed,shooting
+6651810,2nd Half,145,13:44:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foulon",66-44,player_event,2,824.0,foul_drawn,
+6651810,2nd Half,151,13:27:00,Illinois,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, foul personal oneandone;",66-45,player_event,2,807.0,foul_committed,personal
+6651810,2nd Half,154,13:27:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, foulon",66-45,player_event,2,807.0,foul_drawn,
+6651810,2nd Half,159,13:15:00,Illinois,Duke,Illinois,Zvonimir Ivisic,"Zvonimir Ivisic, foul personal shooting;2freethrow;",67-45,player_event,2,795.0,foul_committed,shooting
+6651810,2nd Half,161,13:15:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, foulon",67-45,player_event,2,795.0,foul_drawn,
+6651810,2nd Half,166,12:45:00,Illinois,Duke,Illinois,Lincoln Williams,"Lincoln Williams, foul personal shooting;2freethrow;",69-46,player_event,2,765.0,foul_committed,shooting
+6651810,2nd Half,169,12:45:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, foulon",69-46,player_event,2,765.0,foul_drawn,
+6651810,2nd Half,192,11:15:00,Illinois,Duke,Duke,Cayden Boozer,"Cayden Boozer, foul personal shooting;2freethrow;",71-51,player_event,2,675.0,foul_committed,shooting
+6651810,2nd Half,193,11:15:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",71-51,player_event,2,675.0,foul_drawn,
+6651810,2nd Half,205,10:36:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foul personal shooting;2freethrow;",72-54,player_event,2,636.0,foul_committed,shooting
+6651810,2nd Half,207,10:36:00,Illinois,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, foulon",72-54,player_event,2,636.0,foul_drawn,
+6651810,2nd Half,218,10:04:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foul personal 2freethrow;",74-56,player_event,2,604.0,foul_committed,personal
+6651810,2nd Half,219,10:04:00,Illinois,Duke,Duke,Bryson Howard,"Bryson Howard, foulon",74-56,player_event,2,604.0,foul_drawn,
+6651810,2nd Half,232,09:20:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foul personal shooting;1freethrow;",74-62,player_event,2,560.0,foul_committed,shooting
+6651810,2nd Half,233,09:20:00,Illinois,Duke,Duke,Drew Scharnowski,"Drew Scharnowski, foulon",74-62,player_event,2,560.0,foul_drawn,
+6651810,2nd Half,242,08:56:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, foul personal shooting;2freethrow;",74-62,player_event,2,536.0,foul_committed,shooting
+6651810,2nd Half,245,08:56:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",74-62,player_event,2,536.0,foul_drawn,
+6651810,2nd Half,253,08:17:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",78-64,player_event,2,497.0,foul_drawn,
+6651810,2nd Half,254,08:17:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, foul personal shooting;2freethrow;",78-64,player_event,2,497.0,foul_committed,shooting
+6651810,2nd Half,262,07:50:00,Illinois,Duke,Duke,John Blackwell,"John Blackwell, foul personal 2freethrow;",80-64,player_event,2,470.0,foul_committed,personal
+6651810,2nd Half,263,07:50:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",80-64,player_event,2,470.0,foul_drawn,
+6651810,2nd Half,288,05:38:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foul personal 2freethrow;",86-66,player_event,2,338.0,foul_committed,personal
+6651810,2nd Half,294,05:38:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",86-66,player_event,2,338.0,foul_drawn,
+6651810,2nd Half,306,04:37:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",88-71,player_event,2,277.0,foul_drawn,
+6651810,2nd Half,307,04:37:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foul personal 2freethrow;",88-71,player_event,2,277.0,foul_committed,personal
+6651810,2nd Half,324,03:36:00,Illinois,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, foul personal 2freethrow;",90-71,player_event,2,216.0,foul_committed,personal
+6651810,2nd Half,325,03:36:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",90-71,player_event,2,216.0,foul_drawn,
+6651810,2nd Half,333,02:58:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foul personal shooting;1freethrow;",92-75,player_event,2,178.0,foul_committed,shooting
+6651810,2nd Half,334,02:58:00,Illinois,Duke,Illinois,Team,"Team, headcoachchallenge foul rejected;",92-75,player_event,2,178.0,foul_committed,other
+6651810,2nd Half,335,02:58:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, foulon",92-75,player_event,2,178.0,foul_drawn,
+6651810,2nd Half,341,02:49:00,Illinois,Duke,Illinois,Quentin Coleman,"Quentin Coleman, foulon",92-76,player_event,2,169.0,foul_drawn,
+6651810,2nd Half,342,02:49:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, foul personal 2freethrow;",92-76,player_event,2,169.0,foul_committed,personal
+6651810,2nd Half,352,01:22:00,Illinois,Duke,Duke,Cameron Williams,"Cameron Williams, foul personal 2freethrow;",98-76,player_event,2,82.0,foul_committed,personal
+6651810,2nd Half,353,01:22:00,Illinois,Duke,Illinois,Andrej Stojakovic,"Andrej Stojakovic, foulon",98-76,player_event,2,82.0,foul_drawn,

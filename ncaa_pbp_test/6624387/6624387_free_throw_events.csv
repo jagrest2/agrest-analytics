@@ -1,0 +1,36 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6624387,1st Half,52,15:34:00,Army West Point,Duke,Army West Point,Ryan Curry,"Ryan Curry, freethrow 2of2 2ndchance;  made",2-12,player_event,1,934.0,free_throw,2,2,made,False,True,False
+6624387,1st Half,53,15:34:00,Army West Point,Duke,Army West Point,Ryan Curry,"Ryan Curry, freethrow 1of2 2ndchance;  made",1-12,player_event,1,934.0,free_throw,1,2,made,False,True,False
+6624387,1st Half,85,12:32:00,Army West Point,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, freethrow 1of2 fastbreak;  made",4-17,player_event,1,752.0,free_throw,1,2,made,True,False,False
+6624387,1st Half,91,12:32:00,Army West Point,Duke,Duke,Sebastian Wilkins,"Sebastian Wilkins, freethrow 2of2 fastbreak;  made",4-18,player_event,1,752.0,free_throw,2,2,made,True,False,False
+6624387,1st Half,136,09:23:00,Army West Point,Duke,Duke,Cayden Boozer,"Cayden Boozer, freethrow 1of2 fastbreak;  made",9-21,player_event,1,563.0,free_throw,1,2,made,True,False,False
+6624387,1st Half,138,09:23:00,Army West Point,Duke,Duke,Cayden Boozer,"Cayden Boozer, freethrow 2of2 fastbreak;  made",9-22,player_event,1,563.0,free_throw,2,2,made,True,False,False
+6624387,1st Half,142,08:50:00,Army West Point,Duke,Duke,Cayden Boozer,"Cayden Boozer, freethrow 2of2 fastbreak;  missed",11-22,player_event,1,530.0,free_throw,2,2,missed,True,False,False
+6624387,1st Half,143,08:50:00,Army West Point,Duke,Duke,Cayden Boozer,"Cayden Boozer, freethrow 1of2 fastbreak;  missed",11-22,player_event,1,530.0,free_throw,1,2,missed,True,False,False
+6624387,1st Half,158,07:57:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of2   made",11-23,player_event,1,477.0,free_throw,1,2,made,False,False,False
+6624387,1st Half,160,07:57:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 2of2   made",11-24,player_event,1,477.0,free_throw,2,2,made,False,False,False
+6624387,1st Half,163,07:25:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 1of2 fastbreak;fromturnover;  made",11-25,player_event,1,445.0,free_throw,1,2,made,True,False,True
+6624387,1st Half,166,07:25:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 2of2 fastbreak;fromturnover;  made",11-26,player_event,1,445.0,free_throw,2,2,made,True,False,True
+6624387,1st Half,203,04:59:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, freethrow 1of1 fastbreak;fromturnover;  made",16-29,player_event,1,299.0,free_throw,1,1,made,True,False,True
+6624387,2nd Half,25,18:04:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, freethrow 1of2 2ndchance;  made",18-38,player_event,2,1084.0,free_throw,1,2,made,False,True,False
+6624387,2nd Half,26,18:04:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, freethrow 2of2 2ndchance;  made",18-39,player_event,2,1084.0,free_throw,2,2,made,False,True,False
+6624387,2nd Half,85,12:32:00,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, freethrow 1of2   missed",30-47,player_event,2,752.0,free_throw,1,2,missed,False,False,False
+6624387,2nd Half,90,12:32:00,Army West Point,Duke,Army West Point,Kevin McCarthy,"Kevin McCarthy, freethrow 2of2   made",31-47,player_event,2,752.0,free_throw,2,2,made,False,False,False
+6624387,2nd Half,96,12:25:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, freethrow 1of1   made",31-50,player_event,2,745.0,free_throw,1,1,made,False,False,False
+6624387,2nd Half,117,11:32:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 2of2   made",33-52,player_event,2,692.0,free_throw,2,2,made,False,False,False
+6624387,2nd Half,118,11:32:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of2   made",33-51,player_event,2,692.0,free_throw,1,2,made,False,False,False
+6624387,2nd Half,123,11:01:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 1of2 2ndchance;  missed",35-52,player_event,2,661.0,free_throw,1,2,missed,False,True,False
+6624387,2nd Half,131,11:01:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 2of2 2ndchance;  missed",35-52,player_event,2,661.0,free_throw,2,2,missed,False,True,False
+6624387,2nd Half,139,10:47:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, freethrow 2of2 2ndchance;  made",35-54,player_event,2,647.0,free_throw,2,2,made,False,True,False
+6624387,2nd Half,140,10:47:00,Army West Point,Duke,Duke,Dame Sarr,"Dame Sarr, freethrow 1of2 2ndchance;  made",35-53,player_event,2,647.0,free_throw,1,2,made,False,True,False
+6624387,2nd Half,151,10:02:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 2of2 2ndchance;  made",37-56,player_event,2,602.0,free_throw,2,2,made,False,True,False
+6624387,2nd Half,152,10:02:00,Army West Point,Duke,Duke,Patrick Ngongba,"Patrick Ngongba, freethrow 1of2 2ndchance;  made",37-55,player_event,2,602.0,free_throw,1,2,made,False,True,False
+6624387,2nd Half,163,08:55:00,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, freethrow 2of2   made",38-59,player_event,2,535.0,free_throw,2,2,made,False,False,False
+6624387,2nd Half,164,08:55:00,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, freethrow 1of2   missed",37-59,player_event,2,535.0,free_throw,1,2,missed,False,False,False
+6624387,2nd Half,170,08:39:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 1of2   made",38-60,player_event,2,519.0,free_throw,1,2,made,False,False,False
+6624387,2nd Half,177,08:39:00,Army West Point,Duke,Duke,Joaquim Boumtje Boumtje,"Joaquim Boumtje Boumtje, freethrow 2of2   made",38-61,player_event,2,519.0,free_throw,2,2,made,False,False,False
+6624387,2nd Half,227,03:51:00,Army West Point,Duke,Army West Point,Dillon Watt,"Dillon Watt, freethrow 1of1   missed",42-74,player_event,2,231.0,free_throw,1,1,missed,False,False,False
+6624387,2nd Half,235,03:28:00,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, freethrow 2of2 fastbreak;  made",44-74,player_event,2,208.0,free_throw,2,2,made,True,False,False
+6624387,2nd Half,238,03:28:00,Army West Point,Duke,Army West Point,Tate Laczkowski,"Tate Laczkowski, freethrow 1of2 fastbreak;  made",43-74,player_event,2,208.0,free_throw,1,2,made,True,False,False
+6624387,2nd Half,258,02:35:00,Army West Point,Duke,Duke,Deron Rippey Jr.,"Deron Rippey Jr., freethrow 1of2   made",47-77,player_event,2,155.0,free_throw,1,2,made,False,False,False
+6624387,2nd Half,259,02:35:00,Army West Point,Duke,Duke,Deron Rippey Jr.,"Deron Rippey Jr., freethrow 2of2   made",47-78,player_event,2,155.0,free_throw,2,2,made,False,False,False

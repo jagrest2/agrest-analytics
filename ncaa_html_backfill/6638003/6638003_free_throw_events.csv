@@ -1,0 +1,70 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6638003,1st Half,22,18:02:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, freethrow 2of2   made",3-6,player_event,1,1082.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,29,18:02:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, freethrow 1of2   missed",2-6,player_event,1,1082.0,free_throw,1,2,missed,False,False,False
+6638003,1st Half,39,17:37:00,Miami-Middletown,IU Indy,IU Indy,Jason Clarke Jr.,"Jason Clarke Jr., freethrow 1of2   made",3-7,player_event,1,1057.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,40,17:37:00,Miami-Middletown,IU Indy,IU Indy,Jason Clarke Jr.,"Jason Clarke Jr., freethrow 2of2   made",3-8,player_event,1,1057.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,52,17:17:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, freethrow 1of1   made",5-11,player_event,1,1037.0,free_throw,1,1,made,False,False,False
+6638003,1st Half,91,14:13:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, freethrow 1of2 2ndchance;  missed",7-15,player_event,1,853.0,free_throw,1,2,missed,False,True,False
+6638003,1st Half,92,14:13:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, freethrow 2of2 2ndchance;  missed",7-15,player_event,1,853.0,free_throw,2,2,missed,False,True,False
+6638003,1st Half,104,13:22:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, freethrow 1of2   made",8-21,player_event,1,802.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,105,13:22:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, freethrow 2of2   missed",8-21,player_event,1,802.0,free_throw,2,2,missed,False,False,False
+6638003,1st Half,132,11:48:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, freethrow 1of2   made",9-25,player_event,1,708.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,133,11:48:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, freethrow 2of2   made",10-25,player_event,1,708.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,136,11:15:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, freethrow 2of2   missed",11-27,player_event,1,675.0,free_throw,2,2,missed,False,False,False
+6638003,1st Half,140,11:15:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, freethrow 1of2   made",11-27,player_event,1,675.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,148,10:47:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, freethrow 2of2 fastbreak;fromturnover;  missed",11-28,player_event,1,647.0,free_throw,2,2,missed,True,False,True
+6638003,1st Half,149,10:47:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, freethrow 1of2 fastbreak;fromturnover;  made",11-28,player_event,1,647.0,free_throw,1,2,made,True,False,True
+6638003,1st Half,171,09:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, freethrow 1of2 2ndchance;  made",15-28,player_event,1,587.0,free_throw,1,2,made,False,True,False
+6638003,1st Half,173,09:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, freethrow 2of2 2ndchance;  made",16-28,player_event,1,587.0,free_throw,2,2,made,False,True,False
+6638003,1st Half,189,08:47:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, freethrow 1of2   made",16-31,player_event,1,527.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,191,08:47:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, freethrow 2of2   made",16-32,player_event,1,527.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,208,07:44:00,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, freethrow 1of2   made",17-34,player_event,1,464.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,209,07:44:00,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, freethrow 2of2   missed",17-34,player_event,1,464.0,free_throw,2,2,missed,False,False,False
+6638003,1st Half,242,05:47:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, freethrow 2of2   made",21-39,player_event,1,347.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,244,05:47:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, freethrow 1of2   made",21-38,player_event,1,347.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,248,05:22:00,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, freethrow 1of2   made",22-39,player_event,1,322.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,249,05:22:00,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, freethrow 2of2   made",23-39,player_event,1,322.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,250,05:15:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, freethrow 2of2   made",23-40,player_event,1,315.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,251,05:15:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, freethrow 1of2   missed",23-39,player_event,1,315.0,free_throw,1,2,missed,False,False,False
+6638003,1st Half,277,04:11:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, freethrow 1of2   made",26-42,player_event,1,251.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,284,04:11:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, freethrow 2of2   made",27-42,player_event,1,251.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,299,03:03:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, freethrow 2of2   made",31-44,player_event,1,183.0,free_throw,2,2,made,False,False,False
+6638003,1st Half,300,03:03:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, freethrow 1of2   made",31-43,player_event,1,183.0,free_throw,1,2,made,False,False,False
+6638003,1st Half,313,01:57:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, freethrow 1of2 fastbreak;  made",35-45,player_event,1,117.0,free_throw,1,2,made,True,False,False
+6638003,1st Half,319,01:57:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, freethrow 2of2 fastbreak;  missed",35-45,player_event,1,117.0,free_throw,2,2,missed,True,False,False
+6638003,1st Half,356,00:13:40,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, freethrow 2of2   made",37-52,player_event,1,13.4,free_throw,2,2,made,False,False,False
+6638003,1st Half,357,00:13:40,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, freethrow 1of2   made",37-51,player_event,1,13.4,free_throw,1,2,made,False,False,False
+6638003,2nd Half,16,19:51:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, freethrow 1of1   missed",37-56,player_event,2,1191.0,free_throw,1,1,missed,False,False,False
+6638003,2nd Half,45,17:58:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, freethrow 2of2   missed",39-64,player_event,2,1078.0,free_throw,2,2,missed,False,False,False
+6638003,2nd Half,47,17:58:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, freethrow 1of2   missed",39-64,player_event,2,1078.0,free_throw,1,2,missed,False,False,False
+6638003,2nd Half,84,16:34:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, freethrow 1of1 fastbreak;fromturnover;  made",39-67,player_event,2,994.0,free_throw,1,1,made,True,False,True
+6638003,2nd Half,89,16:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, freethrow 1of2 fastbreak;  made",40-67,player_event,2,986.0,free_throw,1,2,made,True,False,False
+6638003,2nd Half,91,16:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, freethrow 2of2 fastbreak;  missed",40-67,player_event,2,986.0,free_throw,2,2,missed,True,False,False
+6638003,2nd Half,111,15:38:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, freethrow 2of2 fromturnover;  made",41-69,player_event,2,938.0,free_throw,2,2,made,False,False,True
+6638003,2nd Half,113,15:38:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, freethrow 1of2 fromturnover;  missed",40-69,player_event,2,938.0,free_throw,1,2,missed,False,False,True
+6638003,2nd Half,151,12:45:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, freethrow 1of2 2ndchance;  made",46-77,player_event,2,765.0,free_throw,1,2,made,False,True,False
+6638003,2nd Half,152,12:45:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, freethrow 2of2 2ndchance;  made",47-77,player_event,2,765.0,free_throw,2,2,made,False,True,False
+6638003,2nd Half,168,12:19:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, freethrow 1of1 2ndchance;  missed",47-79,player_event,2,739.0,free_throw,1,1,missed,False,True,False
+6638003,2nd Half,183,11:13:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, freethrow 1of2   made",47-80,player_event,2,673.0,free_throw,1,2,made,False,False,False
+6638003,2nd Half,185,11:13:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, freethrow 2of2   made",47-81,player_event,2,673.0,free_throw,2,2,made,False,False,False
+6638003,2nd Half,193,10:49:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, freethrow 1of2   made",48-81,player_event,2,649.0,free_throw,1,2,made,False,False,False
+6638003,2nd Half,194,10:49:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, freethrow 2of2   made",49-81,player_event,2,649.0,free_throw,2,2,made,False,False,False
+6638003,2nd Half,196,10:44:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, freethrow 2of2   made",49-82,player_event,2,644.0,free_throw,2,2,made,False,False,False
+6638003,2nd Half,203,10:44:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, freethrow 1of2   missed",49-81,player_event,2,644.0,free_throw,1,2,missed,False,False,False
+6638003,2nd Half,240,08:37:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, freethrow 1of1   missed",61-89,player_event,2,517.0,free_throw,1,1,missed,False,False,False
+6638003,2nd Half,246,08:25:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, freethrow 1of2   made",62-89,player_event,2,505.0,free_throw,1,2,made,False,False,False
+6638003,2nd Half,247,08:25:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, freethrow 2of2   made",63-89,player_event,2,505.0,free_throw,2,2,made,False,False,False
+6638003,2nd Half,256,07:55:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, freethrow 2of2 fastbreak;  missed",64-91,player_event,2,475.0,free_throw,2,2,missed,True,False,False
+6638003,2nd Half,257,07:55:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, freethrow 1of2 fastbreak;  made",64-91,player_event,2,475.0,free_throw,1,2,made,True,False,False
+6638003,2nd Half,277,06:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, freethrow 2of2   made",66-97,player_event,2,386.0,free_throw,2,2,made,False,False,False
+6638003,2nd Half,278,06:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, freethrow 1of2   made",65-97,player_event,2,386.0,free_throw,1,2,made,False,False,False
+6638003,2nd Half,289,05:30:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, freethrow 1of2   made",68-100,player_event,2,330.0,free_throw,1,2,made,False,False,False
+6638003,2nd Half,291,05:30:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, freethrow 2of2   made",68-101,player_event,2,330.0,free_throw,2,2,made,False,False,False
+6638003,2nd Half,297,05:12:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, freethrow 2of2   made",69-101,player_event,2,312.0,free_throw,2,2,made,False,False,False
+6638003,2nd Half,301,05:12:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, freethrow 1of2   missed",68-101,player_event,2,312.0,free_throw,1,2,missed,False,False,False
+6638003,2nd Half,320,03:52:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, freethrow 1of2 fastbreak;fromturnover;  made",71-107,player_event,2,232.0,free_throw,1,2,made,True,False,True
+6638003,2nd Half,325,03:52:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, freethrow 2of2 fastbreak;fromturnover;  made",71-108,player_event,2,232.0,free_throw,2,2,made,True,False,True
+6638003,2nd Half,341,02:33:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, freethrow 1of2   made",75-113,player_event,2,153.0,free_throw,1,2,made,False,False,False
+6638003,2nd Half,346,02:33:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, freethrow 2of2   made",76-113,player_event,2,153.0,free_throw,2,2,made,False,False,False
+6638003,2nd Half,358,01:51:00,Miami-Middletown,IU Indy,IU Indy,Kaloyan Kolev,"Kaloyan Kolev, freethrow 1of2 fromturnover;  missed",76-113,player_event,2,111.0,free_throw,1,2,missed,False,False,True
+6638003,2nd Half,359,01:51:00,Miami-Middletown,IU Indy,IU Indy,Kaloyan Kolev,"Kaloyan Kolev, freethrow 2of2 fromturnover;  missed",76-113,player_event,2,111.0,free_throw,2,2,missed,False,False,True

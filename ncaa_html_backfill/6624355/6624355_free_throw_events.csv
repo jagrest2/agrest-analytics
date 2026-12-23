@@ -1,0 +1,52 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6624355,1st Half,8,19:24:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 2of2   made",1-0,player_event,1,1164.0,free_throw,2,2,made,False,False,False
+6624355,1st Half,12,19:24:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of2   missed",0-0,player_event,1,1164.0,free_throw,1,2,missed,False,False,False
+6624355,1st Half,24,17:40:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 2of2   made",5-5,player_event,1,1060.0,free_throw,2,2,made,False,False,False
+6624355,1st Half,28,17:40:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 1of2   made",5-4,player_event,1,1060.0,free_throw,1,2,made,False,False,False
+6624355,1st Half,70,14:14:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 2of2   made",16-9,player_event,1,854.0,free_throw,2,2,made,False,False,False
+6624355,1st Half,71,14:14:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 1of2   made",15-9,player_event,1,854.0,free_throw,1,2,made,False,False,False
+6624355,1st Half,87,12:02:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 2of2   made",20-18,player_event,1,722.0,free_throw,2,2,made,False,False,False
+6624355,1st Half,90,12:02:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 1of2   made",19-18,player_event,1,722.0,free_throw,1,2,made,False,False,False
+6624355,1st Half,109,11:38:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, freethrow 1of2   missed",20-18,player_event,1,698.0,free_throw,1,2,missed,False,False,False
+6624355,1st Half,110,11:36:00,Grambling,NIU,NIU,Tolu Samuels,"Tolu Samuels, freethrow 2of2   missed",20-18,player_event,1,696.0,free_throw,2,2,missed,False,False,False
+6624355,1st Half,127,10:07:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 2of2   made",26-18,player_event,1,607.0,free_throw,2,2,made,False,False,False
+6624355,1st Half,128,10:07:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of2   made",25-18,player_event,1,607.0,free_throw,1,2,made,False,False,False
+6624355,1st Half,186,05:19:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of1   missed",35-27,player_event,1,319.0,free_throw,1,1,missed,False,False,False
+6624355,1st Half,203,04:35:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 1of1 fromturnover;  missed",35-27,player_event,1,275.0,free_throw,1,1,missed,False,False,True
+6624355,1st Half,234,02:11:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 2of2   missed",38-33,player_event,1,131.0,free_throw,2,2,missed,False,False,False
+6624355,1st Half,235,02:11:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of2   made",38-33,player_event,1,131.0,free_throw,1,2,made,False,False,False
+6624355,1st Half,255,00:36:10,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 1of2   missed",43-35,player_event,1,36.1,free_throw,1,2,missed,False,False,False
+6624355,1st Half,260,00:36:10,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 2of2   made",43-36,player_event,1,36.1,free_throw,2,2,made,False,False,False
+6624355,2nd Half,10,19:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, freethrow 2of3   made",45-39,player_event,2,1151.0,free_throw,2,3,made,False,False,False
+6624355,2nd Half,12,19:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, freethrow 1of3   made",44-39,player_event,2,1151.0,free_throw,1,3,made,False,False,False
+6624355,2nd Half,14,19:11:00,Grambling,NIU,Grambling,Antoine Shannon,"Antoine Shannon, freethrow 3of3   made",46-39,player_event,2,1151.0,free_throw,3,3,made,False,False,False
+6624355,2nd Half,30,17:18:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 1of1   made",48-45,player_event,2,1038.0,free_throw,1,1,made,False,False,False
+6624355,2nd Half,41,16:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 1of3   made",49-45,player_event,2,990.0,free_throw,1,3,made,False,False,False
+6624355,2nd Half,43,16:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 3of3   made",51-45,player_event,2,990.0,free_throw,3,3,made,False,False,False
+6624355,2nd Half,44,16:30:00,Grambling,NIU,Grambling,Isaiah Howard,"Isaiah Howard, freethrow 2of3   made",50-45,player_event,2,990.0,free_throw,2,3,made,False,False,False
+6624355,2nd Half,45,16:05:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, freethrow 2of3   made",51-47,player_event,2,965.0,free_throw,2,3,made,False,False,False
+6624355,2nd Half,47,16:05:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, freethrow 1of3   made",51-46,player_event,2,965.0,free_throw,1,3,made,False,False,False
+6624355,2nd Half,49,16:05:00,Grambling,NIU,NIU,Trevor Polite,"Trevor Polite, freethrow 3of3   made",51-48,player_event,2,965.0,free_throw,3,3,made,False,False,False
+6624355,2nd Half,80,14:12:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 1of1   missed",56-50,player_event,2,852.0,free_throw,1,1,missed,False,False,False
+6624355,2nd Half,108,11:47:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 1of2   made",62-51,player_event,2,707.0,free_throw,1,2,made,False,False,False
+6624355,2nd Half,111,11:47:00,Grambling,NIU,NIU,Brayden Gross,"Brayden Gross, freethrow 2of2   made",62-52,player_event,2,707.0,free_throw,2,2,made,False,False,False
+6624355,2nd Half,121,11:23:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 1of2   missed",62-52,player_event,2,683.0,free_throw,1,2,missed,False,False,False
+6624355,2nd Half,122,11:23:00,Grambling,NIU,Grambling,Isaiah Miranda,"Isaiah Miranda, freethrow 2of2   made",63-52,player_event,2,683.0,free_throw,2,2,made,False,False,False
+6624355,2nd Half,125,11:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, freethrow 1of2 2ndchance;  missed",63-52,player_event,2,664.0,free_throw,1,2,missed,False,True,False
+6624355,2nd Half,126,11:04:00,Grambling,NIU,NIU,Colin Hardrick,"Colin Hardrick, freethrow 2of2 2ndchance;  made",63-53,player_event,2,664.0,free_throw,2,2,made,False,True,False
+6624355,2nd Half,184,06:04:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 2of2   made",72-67,player_event,2,364.0,free_throw,2,2,made,False,False,False
+6624355,2nd Half,185,06:04:00,Grambling,NIU,NIU,Max Weisbrod,"Max Weisbrod, freethrow 1of2   made",72-66,player_event,2,364.0,free_throw,1,2,made,False,False,False
+6624355,2nd Half,194,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., freethrow 2of2 2ndchance;  made",74-72,player_event,2,278.0,free_throw,2,2,made,False,True,False
+6624355,2nd Half,195,04:38:00,Grambling,NIU,NIU,David Douglas Jr.,"David Douglas Jr., freethrow 1of2 2ndchance;  made",74-71,player_event,2,278.0,free_throw,1,2,made,False,True,False
+6624355,2nd Half,208,02:54:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 2of2   made",80-77,player_event,2,174.0,free_throw,2,2,made,False,False,False
+6624355,2nd Half,211,02:54:00,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 1of2   made",79-77,player_event,2,174.0,free_throw,1,2,made,False,False,False
+6624355,2nd Half,216,02:12:00,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 1of1   made",83-77,player_event,2,132.0,free_throw,1,1,made,False,False,False
+6624355,2nd Half,240,00:38:60,Grambling,NIU,Grambling,Mekhi Fitts,"Mekhi Fitts, freethrow 1of1   missed",87-82,player_event,2,38.6,free_throw,1,1,missed,False,False,False
+6624355,2nd Half,244,00:33:90,Grambling,NIU,NIU,Bennett Basich,"Bennett Basich, freethrow 1of1   made",87-85,player_event,2,33.9,free_throw,1,1,made,False,False,False
+6624355,2nd Half,257,00:29:70,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 1of1   missed",87-85,player_event,2,29.7,free_throw,1,1,missed,False,False,False
+6624355,2nd Half,271,00:09:30,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 1of2   missed",87-85,player_event,2,9.3,free_throw,1,2,missed,False,False,False
+6624355,2nd Half,272,00:09:30,Grambling,NIU,Grambling,Dwayne Pierce,"Dwayne Pierce, freethrow 2of2   made",88-85,player_event,2,9.3,free_throw,2,2,made,False,False,False
+6624355,2nd Half,275,00:06:30,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, freethrow 1of2   made",88-86,player_event,2,6.3,free_throw,1,2,made,False,False,False
+6624355,2nd Half,285,00:06:30,Grambling,NIU,NIU,Nino Carter-Smith,"Nino Carter-Smith, freethrow 2of2   made",88-87,player_event,2,6.3,free_throw,2,2,made,False,False,False
+6624355,2nd Half,286,00:04:50,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, freethrow 2of2   made",89-87,player_event,2,4.5,free_throw,2,2,made,False,False,False
+6624355,2nd Half,289,00:04:50,Grambling,NIU,Grambling,Chancellor Perkins,"Chancellor Perkins, freethrow 1of2   missed",88-87,player_event,2,4.5,free_throw,1,2,missed,False,False,False

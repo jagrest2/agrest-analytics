@@ -1,0 +1,36 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652180,1st Half,3,19:46,Drexel,Virginia,Drexel,Adrian Petkovic,"Adrian Petkovic, turnover lostball",0-2,player_event,3,Adrian Petkovic turnover (lost ball),1,1186.0,turnover,player,lost_ball
+6652180,1st Half,13,18:05,Drexel,Virginia,Drexel,Adrian Petkovic,"Adrian Petkovic, turnover lostball",2-10,player_event,14,Adrian Petkovic turnover (lost ball),1,1085.0,turnover,player,lost_ball
+6652180,1st Half,20,17:41,Drexel,Virginia,Drexel,David Simonovic,"David Simonovic, turnover badpass",2-12,player_event,21,David Simonovic turnover (bad pass),1,1061.0,turnover,player,bad_pass
+6652180,1st Half,41,16:36,Drexel,Virginia,Drexel,Clem Edomwonyin,"Clem Edomwonyin, turnover badpass",2-14,player_event,44,Clem Edomwonyin turnover (bad pass),1,996.0,turnover,player,bad_pass
+6652180,1st Half,43,16:31,Drexel,Virginia,Virginia,Chance Mallory,"Chance Mallory, turnover badpass",2-14,player_event,46,Chance Mallory turnover (bad pass),1,991.0,turnover,player,bad_pass
+6652180,1st Half,49,15:50,Drexel,Virginia,Drexel,Josh Reed,"Josh Reed, turnover lostball",2-16,player_event,53,Josh Reed turnover (lost ball),1,950.0,turnover,player,lost_ball
+6652180,1st Half,60,15:35,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, turnover badpass",2-16,player_event,64,Johann Grünloh turnover (bad pass),1,935.0,turnover,player,bad_pass
+6652180,1st Half,63,15:08,Drexel,Virginia,Virginia,Elijah Gertrude,"Elijah Gertrude, turnover lostball",4-16,player_event,67,Elijah Gertrude turnover (lost ball),1,908.0,turnover,player,lost_ball
+6652180,1st Half,76,14:07,Drexel,Virginia,Drexel,Adrian Petkovic,"Adrian Petkovic, turnover badpass",4-19,player_event,82,Adrian Petkovic turnover (bad pass),1,847.0,turnover,player,bad_pass
+6652180,1st Half,79,13:37,Drexel,Virginia,Drexel,Adrian Petkovic,"Adrian Petkovic, turnover lostball",4-21,player_event,85,Adrian Petkovic turnover (lost ball),1,817.0,turnover,player,lost_ball
+6652180,1st Half,95,12:29,Drexel,Virginia,Drexel,Dillon Tingler,"Dillon Tingler, turnover lostball",4-23,player_event,102,Dillon Tingler turnover (lost ball),1,749.0,turnover,player,lost_ball
+6652180,1st Half,105,11:28,Drexel,Virginia,Virginia,Chance Mallory,"Chance Mallory, turnover badpass",7-25,player_event,113,Chance Mallory turnover (bad pass),1,688.0,turnover,player,bad_pass
+6652180,1st Half,116,10:22,Drexel,Virginia,Drexel,Dragons,"Dragons, turnover shot clock violation",9-25,player_event,125,Dragons turnover (shot clock violation),1,622.0,turnover,player,other
+6652180,1st Half,123,10:02,Drexel,Virginia,Drexel,Josh Reed,"Josh Reed, turnover badpass",9-27,player_event,132,Josh Reed turnover (bad pass),1,602.0,turnover,player,bad_pass
+6652180,1st Half,142,08:26,Drexel,Virginia,Drexel,BJ Brown,"BJ Brown, turnover lostball",12-30,player_event,151,BJ Brown turnover (lost ball),1,506.0,turnover,player,lost_ball
+6652180,1st Half,164,06:08,Drexel,Virginia,Drexel,Latief Lorenzano-White,"Latief Lorenzano-White, turnover badpass",16-39,player_event,171,Latief Lorenzano-White turnover (bad pass),1,368.0,turnover,player,bad_pass
+6652180,1st Half,178,05:16,Drexel,Virginia,Virginia,Chance Mallory,"Chance Mallory, turnover lostball",19-39,player_event,186,Chance Mallory turnover (lost ball),1,316.0,turnover,player,lost_ball
+6652180,1st Half,180,05:07,Drexel,Virginia,Drexel,David Simonovic,"David Simonovic, turnover badpass",19-39,player_event,188,David Simonovic turnover (bad pass),1,307.0,turnover,player,bad_pass
+6652180,1st Half,183,04:54,Drexel,Virginia,Drexel,Latief Lorenzano-White,"Latief Lorenzano-White, turnover lostball",19-41,player_event,191,Latief Lorenzano-White turnover (lost ball),1,294.0,turnover,player,lost_ball
+6652180,1st Half,201,03:08,Drexel,Virginia,Virginia,Chance Mallory,"Chance Mallory, turnover traveling",22-46,player_event,211,Chance Mallory turnover (traveling),1,188.0,turnover,player,travel
+6652180,1st Half,227,01:31,Drexel,Virginia,Drexel,Amaree Abram,"Amaree Abram, turnover badpass",22-49,player_event,237,Amaree Abram turnover (bad pass),1,91.0,turnover,player,bad_pass
+6652180,2nd Half,13,19:48,Drexel,Virginia,Virginia,Chance Mallory,"Chance Mallory, turnover badpass",27-51,player_event,13,Chance Mallory turnover (bad pass),2,1188.0,turnover,player,bad_pass
+6652180,2nd Half,15,19:44,Drexel,Virginia,Drexel,LaDricus Pittman,"LaDricus Pittman, turnover badpass",27-51,player_event,15,LaDricus Pittman turnover (bad pass),2,1184.0,turnover,player,bad_pass
+6652180,2nd Half,16,19:32,Drexel,Virginia,Virginia,Chance Mallory,"Chance Mallory, turnover traveling",27-51,player_event,16,Chance Mallory turnover (traveling),2,1172.0,turnover,player,travel
+6652180,2nd Half,48,15:29,Drexel,Virginia,Drexel,LaDricus Pittman,"LaDricus Pittman, turnover lostball",36-56,player_event,50,LaDricus Pittman turnover (lost ball),2,929.0,turnover,player,lost_ball
+6652180,2nd Half,83,12:41,Drexel,Virginia,Virginia,Sam Lewis,"Sam Lewis, turnover lostball",39-58,player_event,89,Sam Lewis turnover (lost ball),2,761.0,turnover,player,lost_ball
+6652180,2nd Half,106,11:20,Drexel,Virginia,Drexel,Team,"Team, turnover offensive",42-60,player_event,113,Team turnover (offensive foul),2,680.0,turnover,team,offensive
+6652180,2nd Half,107,10:59,Drexel,Virginia,Virginia,Cavaliers,"Cavaliers, turnover shot clock violation",42-60,player_event,114,Cavaliers turnover (shot clock violation),2,659.0,turnover,player,other
+6652180,2nd Half,124,10:03,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, turnover badpass",42-61,player_event,131,Johann Grünloh turnover (bad pass),2,603.0,turnover,player,bad_pass
+6652180,2nd Half,173,06:13,Drexel,Virginia,Drexel,David Simonovic,"David Simonovic, turnover lostball",48-70,player_event,188,David Simonovic turnover (lost ball),2,373.0,turnover,player,lost_ball
+6652180,2nd Half,200,04:17,Drexel,Virginia,Drexel,Amaree Abram,"Amaree Abram, turnover lostball",49-81,player_event,214,Amaree Abram turnover (lost ball),2,257.0,turnover,player,lost_ball
+6652180,2nd Half,212,04:10,Drexel,Virginia,Drexel,LaDricus Pittman,"LaDricus Pittman, turnover lostball",49-83,player_event,226,LaDricus Pittman turnover (lost ball),2,250.0,turnover,player,lost_ball
+6652180,2nd Half,221,03:18,Drexel,Virginia,Virginia,Favour Ibe,"Favour Ibe, turnover badpass",49-85,player_event,236,Favour Ibe turnover (bad pass),2,198.0,turnover,player,bad_pass
+6652180,2nd Half,230,02:51,Drexel,Virginia,Virginia,Favour Ibe,"Favour Ibe, turnover badpass",49-85,player_event,247,Favour Ibe turnover (bad pass),2,171.0,turnover,player,bad_pass
+6652180,2nd Half,249,00:19,Drexel,Virginia,Virginia,Kalu Anya,"Kalu Anya, turnover badpass",58-89,player_event,267,Kalu Anya turnover (bad pass),2,19.0,turnover,player,bad_pass

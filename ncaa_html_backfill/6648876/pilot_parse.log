@@ -1,0 +1,35 @@
+Reading ncaa_html_backfill\6648876\6648876_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+           team  points  est_possessions  off_eff  def_eff
+Carnegie Mellon      46             61.5     74.7    124.4
+      Princeton      78             62.7    124.4     74.7
+
+TEAM MINUTES VALIDATION
+           team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Carnegie Mellon        12000.0       12             12000            0.0          200.0       PASS
+      Princeton        12000.0       19             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 17:31:00 (21-46)
+Sustained analytically final: 2nd Half 17:31:00 (21-46)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 17:31:00 (21-46) — Jack Stanton, substitution out
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+           team  points est_possessions  off_eff  def_eff
+Carnegie Mellon      21          31.850     65.9    139.8
+      Princeton      46          32.900    139.8     65.9
+Game ID: 6648876
+Total records: 514
+Periods found: 2

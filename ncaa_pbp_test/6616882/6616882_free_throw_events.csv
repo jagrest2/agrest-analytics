@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,ft_attempt_number,ft_total_attempts,ft_result,ft_fastbreak,ft_second_chance,ft_from_turnover
+6616882,1st Half,26,17:53:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, freethrow 2of2   made",4-7,player_event,1,1073.0,free_throw,2,2,made,False,False,False
+6616882,1st Half,27,17:53:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, freethrow 1of2   made",4-6,player_event,1,1073.0,free_throw,1,2,made,False,False,False
+6616882,1st Half,35,16:43:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, freethrow 1of2   made",8-10,player_event,1,1003.0,free_throw,1,2,made,False,False,False
+6616882,1st Half,36,16:43:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, freethrow 2of2   made",8-11,player_event,1,1003.0,free_throw,2,2,made,False,False,False
+6616882,1st Half,65,15:00:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, freethrow 1of1 fastbreak;  made",10-20,player_event,1,900.0,free_throw,1,1,made,True,False,False
+6616882,1st Half,130,10:54:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, freethrow 1of2   missed",12-23,player_event,1,654.0,free_throw,1,2,missed,False,False,False
+6616882,1st Half,133,10:54:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, freethrow 2of2   made",13-23,player_event,1,654.0,free_throw,2,2,made,False,False,False
+6616882,1st Half,181,06:55:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, freethrow 2of2   missed",23-31,player_event,1,415.0,free_throw,2,2,missed,False,False,False
+6616882,1st Half,182,06:55:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, freethrow 1of2   made",23-31,player_event,1,415.0,free_throw,1,2,made,False,False,False
+6616882,1st Half,202,05:44:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, freethrow 2of2   made",25-36,player_event,1,344.0,free_throw,2,2,made,False,False,False
+6616882,1st Half,207,05:44:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, freethrow 1of2   made",25-35,player_event,1,344.0,free_throw,1,2,made,False,False,False
+6616882,1st Half,211,05:06:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, freethrow 2of2 2ndchance;  made",27-38,player_event,1,306.0,free_throw,2,2,made,False,True,False
+6616882,1st Half,214,05:06:00,Lafayette,Butler,Butler,Asim Djulovic,"Asim Djulovic, freethrow 1of2 2ndchance;  made",27-37,player_event,1,306.0,free_throw,1,2,made,False,True,False
+6616882,1st Half,257,01:45:00,Lafayette,Butler,Lafayette,Owen Kelly,"Owen Kelly, freethrow 1of1   missed",32-49,player_event,1,105.0,free_throw,1,1,missed,False,False,False
+6616882,1st Half,281,00:27:60,Lafayette,Butler,Lafayette,Cooper Kesler,"Cooper Kesler, freethrow 1of2 fromturnover;  made",33-51,player_event,1,27.6,free_throw,1,2,made,False,False,True
+6616882,1st Half,288,00:27:60,Lafayette,Butler,Lafayette,Cooper Kesler,"Cooper Kesler, freethrow 2of2 fromturnover;  made",34-51,player_event,1,27.6,free_throw,2,2,made,False,False,True
+6616882,2nd Half,21,18:23:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, freethrow 2of2   made",38-61,player_event,2,1103.0,free_throw,2,2,made,False,False,False
+6616882,2nd Half,23,18:23:00,Lafayette,Butler,Butler,Eduardo Klafke,"Eduardo Klafke, freethrow 1of2   made",38-60,player_event,2,1103.0,free_throw,1,2,made,False,False,False
+6616882,2nd Half,33,17:36:00,Lafayette,Butler,Lafayette,Shareef Jackson,"Shareef Jackson, freethrow 1of1   made",41-63,player_event,2,1056.0,free_throw,1,1,made,False,False,False
+6616882,2nd Half,60,16:20:00,Lafayette,Butler,Lafayette,KaiMani Murdock,"KaiMani Murdock, freethrow 1of2   missed",41-67,player_event,2,980.0,free_throw,1,2,missed,False,False,False
+6616882,2nd Half,63,16:19:00,Lafayette,Butler,Lafayette,KaiMani Murdock,"KaiMani Murdock, freethrow 2of2   missed",41-67,player_event,2,979.0,free_throw,2,2,missed,False,False,False
+6616882,2nd Half,76,15:34:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, freethrow 2of2 fastbreak;  made",43-69,player_event,2,934.0,free_throw,2,2,made,True,False,False
+6616882,2nd Half,77,15:34:00,Lafayette,Butler,Butler,Drayton Jones,"Drayton Jones, freethrow 1of2 fastbreak;  made",43-68,player_event,2,934.0,free_throw,1,2,made,True,False,False
+6616882,2nd Half,99,14:07:00,Lafayette,Butler,Butler,Samu Adler,"Samu Adler, freethrow 1of2   made",43-72,player_event,2,847.0,free_throw,1,2,made,False,False,False
+6616882,2nd Half,103,14:07:00,Lafayette,Butler,Butler,Samu Adler,"Samu Adler, freethrow 2of2   made",43-73,player_event,2,847.0,free_throw,2,2,made,False,False,False
+6616882,2nd Half,224,04:24:00,Lafayette,Butler,Lafayette,Beckett Currie,"Beckett Currie, freethrow 2of2   made",53-92,player_event,2,264.0,free_throw,2,2,made,False,False,False
+6616882,2nd Half,231,04:24:00,Lafayette,Butler,Lafayette,Beckett Currie,"Beckett Currie, freethrow 1of2   missed",52-92,player_event,2,264.0,free_throw,1,2,missed,False,False,False
+6616882,2nd Half,234,04:12:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, freethrow 1of2   missed",53-92,player_event,2,252.0,free_throw,1,2,missed,False,False,False
+6616882,2nd Half,238,04:12:00,Lafayette,Butler,Butler,Treyson Anderson,"Treyson Anderson, freethrow 2of2   made",53-93,player_event,2,252.0,free_throw,2,2,made,False,False,False

@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651714,1st Half,6,19:14,Radford,California,California,Nojus Indrusaitis,"Nojus Indrusaitis, turnover traveling",0-3,player_event,7,Nojus Indrusaitis turnover (traveling),1,1154.0,turnover,player,travel
+6651714,1st Half,18,17:48,Radford,California,California,Jordan Ross,"Jordan Ross, turnover lostball",4-5,player_event,21,Jordan Ross turnover (lost ball),1,1068.0,turnover,player,lost_ball
+6651714,1st Half,21,17:30,Radford,California,California,Nojus Indrusaitis,"Nojus Indrusaitis, turnover lostball",6-5,player_event,24,Nojus Indrusaitis turnover (lost ball),1,1050.0,turnover,player,lost_ball
+6651714,1st Half,24,17:04,Radford,California,California,Nojus Indrusaitis,"Nojus Indrusaitis, turnover traveling",8-5,player_event,27,Nojus Indrusaitis turnover (traveling),1,1024.0,turnover,player,travel
+6651714,1st Half,46,15:24,Radford,California,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover traveling",10-11,player_event,51,Mathieu Grujicic turnover (traveling),1,924.0,turnover,player,travel
+6651714,1st Half,99,10:40,Radford,California,Radford,Jordyn Kee,"Jordyn Kee, turnover traveling",20-24,player_event,106,Jordyn Kee turnover (traveling),1,640.0,turnover,player,travel
+6651714,1st Half,111,10:02,Radford,California,Radford,Frederik Erichsen,"Frederik Erichsen, turnover badpass",20-27,player_event,118,Frederik Erichsen turnover (bad pass),1,602.0,turnover,player,bad_pass
+6651714,1st Half,119,09:09,Radford,California,Radford,Gabriel Ferreira,"Gabriel Ferreira, turnover badpass",20-27,player_event,129,Gabriel Ferreira turnover (bad pass),1,549.0,turnover,player,bad_pass
+6651714,1st Half,139,07:43,Radford,California,California,Semetri (TT) Carr,"Semetri (TT) Carr, turnover badpass",24-29,player_event,152,Semetri (TT) Carr turnover (bad pass),1,463.0,turnover,player,bad_pass
+6651714,1st Half,163,05:50,Radford,California,Radford,Parby Kabamba,"Parby Kabamba, turnover offensive",29-34,player_event,178,Parby Kabamba turnover (offensive foul),1,350.0,turnover,player,offensive
+6651714,1st Half,170,05:07,Radford,California,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover badpass",29-37,player_event,185,Mathieu Grujicic turnover (bad pass),1,307.0,turnover,player,bad_pass
+6651714,1st Half,181,03:59,Radford,California,California,Mantas Kocanas,"Mantas Kocanas, turnover lostball",31-40,player_event,199,Mantas Kocanas turnover (lost ball),1,239.0,turnover,player,lost_ball
+6651714,1st Half,212,02:12,Radford,California,Radford,Warren Keel,"Warren Keel, turnover badpass",36-43,player_event,231,Warren Keel turnover (bad pass),1,132.0,turnover,player,bad_pass
+6651714,1st Half,246,00:10,Radford,California,Radford,Gabriel Ferreira,"Gabriel Ferreira, turnover badpass",37-45,player_event,265,Gabriel Ferreira turnover (bad pass),1,10.0,turnover,player,bad_pass
+6651714,1st Half,251,00:06,Radford,California,California,Jordan Ross,"Jordan Ross, turnover offensive",37-45,player_event,270,Jordan Ross turnover (offensive foul),1,6.0,turnover,player,offensive
+6651714,2nd Half,79,12:14,Radford,California,California,Jovani Ruff,"Jovani Ruff, turnover lostball",51-52,player_event,88,Jovani Ruff turnover (lost ball),2,734.0,turnover,player,lost_ball
+6651714,2nd Half,81,12:07,Radford,California,Radford,Tristan Gross,"Tristan Gross, turnover badpass",51-52,player_event,90,Tristan Gross turnover (bad pass),2,727.0,turnover,player,bad_pass
+6651714,2nd Half,99,11:35,Radford,California,California,Sammie Yeanay,"Sammie Yeanay, turnover offensive",51-54,player_event,108,Sammie Yeanay turnover (offensive foul),2,695.0,turnover,player,offensive
+6651714,2nd Half,118,10:05,Radford,California,California,Sammie Yeanay,"Sammie Yeanay, turnover lostball",53-59,player_event,127,Sammie Yeanay turnover (lost ball),2,605.0,turnover,player,lost_ball
+6651714,2nd Half,126,09:20,Radford,California,California,Sammie Yeanay,"Sammie Yeanay, turnover out of bounds",56-62,player_event,136,Sammie Yeanay turnover (out of bounds),2,560.0,turnover,player,other
+6651714,2nd Half,133,09:07,Radford,California,Radford,Mathieu Grujicic,"Mathieu Grujicic, turnover badpass",56-62,player_event,143,Mathieu Grujicic turnover (bad pass),2,547.0,turnover,player,bad_pass
+6651714,2nd Half,146,08:07,Radford,California,Radford,Highlanders,"Highlanders, turnover shot clock violation",56-65,player_event,159,Highlanders turnover (shot clock violation),2,487.0,turnover,player,other
+6651714,2nd Half,162,06:42,Radford,California,California,Semetri (TT) Carr,"Semetri (TT) Carr, turnover badpass",59-71,player_event,174,Semetri (TT) Carr turnover (bad pass),2,402.0,turnover,player,bad_pass
+6651714,2nd Half,177,06:03,Radford,California,Radford,Frederik Erichsen,"Frederik Erichsen, turnover lostball",60-73,player_event,190,Frederik Erichsen turnover (lost ball),2,363.0,turnover,player,lost_ball
+6651714,2nd Half,179,05:47,Radford,California,California,Michael Cooper,"Michael Cooper, turnover badpass",60-73,player_event,192,Michael Cooper turnover (bad pass),2,347.0,turnover,player,bad_pass
+6651714,2nd Half,221,02:35,Radford,California,Radford,Ja'Corey Robinson,"Ja'Corey Robinson, turnover badpass",66-79,player_event,238,Ja'Corey Robinson turnover (bad pass),2,155.0,turnover,player,bad_pass
+6651714,2nd Half,252,01:02,Radford,California,California,Jordan Ross,"Jordan Ross, turnover badpass",68-81,player_event,269,Jordan Ross turnover (bad pass),2,62.0,turnover,player,bad_pass

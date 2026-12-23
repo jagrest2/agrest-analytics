@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bracketology Admin | Agrest Analytics</title>
+  <style>
+    :root {
+      --navy: #10233f;
+      --orange: #f28c28;
+      --bg: #f3f5f8;
+      --border: #dce2ea;
+      --muted: #68768a;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: var(--navy);
+      background: var(--bg);
+    }
+
+    header {
+      background: var(--navy);
+      color: white;
+      padding: 22px max(20px, calc((100% - 1200px) / 2));
+      border-bottom: 5px solid var(--orange);
+    }
+
+    header h1 { margin: 0 0 6px; font-size: 25px; }
+    header p { margin: 0; color: #d9e1ed; }
+
+    main { max-width: 1200px; margin: 28px auto; padding: 0 18px; }
+
+    .panel {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px #10233f0a;
+    }
+
+    h2 { margin-top: 0; font-size: 19px; }
+
+    .login-grid, .filters {
+      display: flex;
+      gap: 12px;
+      align-items: end;
+      flex-wrap: wrap;
+    }
+
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    label { font-size: 13px; font-weight: bold; }
+
+    input, select, button {
+      font: inherit;
+      border-radius: 7px;
+      padding: 10px 12px;
+    }
+
+    input, select {
+      border: 1px solid #cbd4df;
+      background: white;
+      color: var(--navy);
+      min-width: 150px;
+    }
+
+    button {
+      cursor: pointer;
+      border: 0;
+      background: var(--navy);
+      color: white;
+      font-weight: bold;
+    }
+
+    button:hover { opacity: .9; }
+    button:disabled { opacity: .45; cursor: not-allowed; }
+    .orange { background: var(--orange); color: #17243a; }
+    .secondary { background: #e8edf4; color: var(--navy); }
+    .small { padding: 8px 10px; font-size: 13px; }
+
+    #status { margin-top: 12px; font-size: 14px; }
+    .muted { color: var(--muted); }
+    .success { color: #167344; }
+    .error { color: #b42318; }
+    .hidden { display: none !important; }
+
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .slot-list { display: grid; gap: 12px; margin-top: 18px; }
+
+    .slot {
+      display: grid;
+      grid-template-columns: minmax(150px, 1fr) minmax(200px, 2fr)
+        minmax(105px, .7fr) minmax(150px, 1.2fr) auto;
+      gap: 12px;
+      align-items: end;
+      padding: 15px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+    }
+
+    .slot-title { font-weight: bold; margin-bottom: 5px; }
+    .slot-subtitle { font-size: 12px; color: var(--muted); }
+    .slot select, .slot input { width: 100%; min-width: 0; }
+    .count { color: var(--muted); font-size: 13px; }
+
+    @media (max-width: 850px) {
+      .slot { grid-template-columns: 1fr 1fr; }
+      .slot > :first-child { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 500px) {
+      .slot { grid-template-columns: 1fr; }
+      .slot > :first-child { grid-column: auto; }
+      .panel { padding: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Agrest Analytics</h1>
+    <p>Bracketology Administration</p>
+  </header>
+
+  <main>
+    <section class="panel" id="loginPanel">
+      <h2>Admin Login</h2>
+      <p class="muted">Sign in to manage draft bracket predictions.</p>
+      <form id="loginForm" class="login-grid">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password"
+                 autocomplete="current-password" required>
+        </div>
+        <button class="orange" type="submit">Log In</button>
+      </form>
+      <div id="loginStatus" role="status"></div>
+    </section>
+
+    <section class="panel hidden" id="workspace">
+      <div class="toolbar">
+        <div>
+          <h2>Draft Brackets</h2>
+          <p class="muted">Changes are saved to the selected draft.</p>
+        </div>
+        <button id="logoutButton" class="secondary">Log Out</button>
+      </div>
+
+      <div class="filters">
+        <div class="field">
+          <label for="editionSelect">Draft edition</label>
+          <select id="editionSelect"></select>
+        </div>
+        <div class="field">
+          <label for="regionFilter">Region</label>
+          <select id="regionFilter">
+            <option value="">All regions</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="roundFilter">Round</label>
+          <select id="roundFilter">
+            <option value="">All rounds</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="searchFilter">Find slot or team</label>
+          <input id="searchFilter" placeholder="Search...">
+        </div>
+        <button id="refreshButton" class="secondary">Refresh</button>
+      </div>
+
+      <div id="workspaceStatus" role="status"></div>
+      <div class="toolbar" style="margin-top:18px">
+        <strong>Bracket Slots</strong>
+        <span class="count" id="slotCount"></span>
+      </div>
+      <div class="slot-list" id="slotList"></div>
+    </section>
+  </main>
+
+  <script>
+    const API = "/api/bracketology/admin";
+    let credentials = null;
+    let editions = [];
+    let teams = [];
+    let slots = [];
+
+    const $ = (id) => document.getElementById(id);
+
+    function setStatus(id, message, type = "") {
+      const element = $(id);
+      element.textContent = message;
+      element.className = type;
+    }
+
+    async function apiRequest(path, options = {}) {
+      const response = await fetch(API + path, {
+        ...options,
+        headers: {
+          ...(options.headers || {}),
+          "Authorization": "Basic " + credentials,
+          ...(options.body ? { "Content-Type": "application/json" } : {})
+        }
+      });
+
+      if (response.status === 401) {
+        credentials = null;
+        $("workspace").classList.add("hidden");
+        $("loginPanel").classList.remove("hidden");
+        throw new Error("Login expired or credentials were rejected. Please log in again.");
+      }
+
+      const data = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        throw new Error(data.detail || `Request failed (${response.status})`);
+      }
+      return data;
+    }
+
+    $("loginForm").addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      const username = $("username").value.trim();
+      const password = $("password").value;
+
+      credentials = btoa(unescape(encodeURIComponent(username + ":" + password)));
+
+      setStatus("loginStatus", "Checking credentials...");
+
+      try {
+        const data = await apiRequest("/editions");
+        editions = data.editions || [];
+
+        const teamData = await apiRequest("/teams");
+        teams = teamData.teams || [];
+
+        $("loginPanel").classList.add("hidden");
+        $("workspace").classList.remove("hidden");
+        $("password").value = "";
+
+        $("editionSelect").innerHTML = "";
+        editions.forEach((edition) => {
+          const option = document.createElement("option");
+          option.value = edition.edition_id;
+          option.textContent =
+            `${edition.edition_name} (${edition.status})`;
+          $("editionSelect").appendChild(option);
+        });
+
+        if (!editions.length) {
+          setStatus("workspaceStatus", "No draft editions found.", "error");
+          return;
+        }
+
+        await loadSlots();
+      } catch (error) {
+        credentials = null;
+        setStatus("loginStatus", error.message, "error");
+      }
+    });
+
+    async function loadSlots() {
+      const editionId = $("editionSelect").value;
+      if (!editionId) return;
+
+      setStatus("workspaceStatus", "Loading bracket slots...");
+      $("slotList").innerHTML = "";
+
+      try {
+        const data = await apiRequest(`/editions/${editionId}/slots`);
+        slots = (data.slots || []).filter(slot =>
+          [0, 1].includes(Number(slot.round_number))
+        );
+        populateFilters();
+        renderSlots();
+        setStatus(
+          "workspaceStatus",
+          `Loaded ${slots.length} slots and ${teams.length} active teams.`,
+          "success"
+        );
+      } catch (error) {
+        setStatus("workspaceStatus", error.message, "error");
+      }
+    }
+
+    function populateFilters() {
+      const regionSelect = $("regionFilter");
+      const roundSelect = $("roundFilter");
+      const oldRegion = regionSelect.value;
+      const oldRound = roundSelect.value;
+
+      regionSelect.innerHTML = '<option value="">All regions</option>';
+      roundSelect.innerHTML = '<option value="">All rounds</option>';
+
+      [...new Set(slots.map(s => s.region).filter(Boolean))]
+        .sort()
+        .forEach(region => {
+          const option = document.createElement("option");
+          option.value = region;
+          option.textContent = region;
+          regionSelect.appendChild(option);
+        });
+
+      [...new Set(slots.map(s => s.round_number))]
+        .sort((a, b) => a - b)
+        .forEach(round => {
+          const option = document.createElement("option");
+          option.value = round;
+          option.textContent = `Round ${round}`;
+          roundSelect.appendChild(option);
+        });
+
+      regionSelect.value = oldRegion;
+      roundSelect.value = oldRound;
+    }
+
+    function renderSlots() {
+      const region = $("regionFilter").value;
+      const round = $("roundFilter").value;
+      const query = $("searchFilter").value.trim().toLowerCase();
+
+      const filtered = slots.filter(slot => {
+        const text = [
+          slot.slot_id, slot.region, slot.team_name,
+          slot.seed, slot.game_number
+        ].join(" ").toLowerCase();
+
+        return (!region || slot.region === region)
+          && (!round || String(slot.round_number) === round)
+          && (!query || text.includes(query));
+      });
+
+      $("slotCount").textContent = `${filtered.length} of ${slots.length} slots`;
+
+      const list = $("slotList");
+      list.innerHTML = "";
+
+      if (!filtered.length) {
+        list.textContent = "No slots match your filters.";
+        return;
+      }
+
+      filtered.forEach(slot => {
+        const card = document.createElement("div");
+        card.className = "slot";
+
+        const info = document.createElement("div");
+        const title = document.createElement("div");
+        title.className = "slot-title";
+        title.textContent = slot.team_name
+          ? `${slot.seed ?? "—"}. ${slot.team_name}`
+          : `${slot.seed ?? "—"}. Unassigned`;
+        const subtitle = document.createElement("div");
+        subtitle.className = "slot-subtitle";
+        subtitle.textContent =
+          `${slot.region || "No region"} · Round ${slot.round_number} · ${slot.slot_id}` +
+          (slot.is_opening_round ? " · Opening round" : "");
+        info.append(title, subtitle);
+
+        const teamField = document.createElement("div");
+        teamField.className = "field";
+        const teamLabel = document.createElement("label");
+        teamLabel.textContent = "Team";
+        const teamSelect = document.createElement("select");
+        teamSelect.setAttribute("aria-label", `Team for ${slot.slot_id}`);
+
+        const blank = document.createElement("option");
+        blank.value = "";
+        blank.textContent = "Choose team...";
+        teamSelect.appendChild(blank);
+
+        teams.forEach(team => {
+          const option = document.createElement("option");
+          option.value = team.team_id;
+          option.textContent = team.team_name;
+          if (String(team.team_id) === String(slot.team_id ?? "")) {
+            option.selected = true;
+          }
+          teamSelect.appendChild(option);
+        });
+        teamField.append(teamLabel, teamSelect);
+
+        const bidField = document.createElement("div");
+        bidField.className = "field";
+        const bidLabel = document.createElement("label");
+        bidLabel.textContent = "Bid type";
+        const bidSelect = document.createElement("select");
+        bidSelect.setAttribute("aria-label", `Bid type for ${slot.slot_id}`);
+        [
+          ["", "Not set"],
+          ["AQ", "Automatic (AQ)"],
+          ["AL", "At-large (AL)"]
+        ].forEach(([value, label]) => {
+          const option = document.createElement("option");
+          option.value = value;
+          option.textContent = label;
+          bidSelect.appendChild(option);
+        });
+        bidSelect.value = slot.bid_type || "";
+        bidField.append(bidLabel, bidSelect);
+
+        const notesField = document.createElement("div");
+        notesField.className = "field";
+        const notesLabel = document.createElement("label");
+        notesLabel.textContent = "Notes";
+        const notesInput = document.createElement("input");
+        notesInput.value = slot.notes || "";
+        notesInput.placeholder = "Optional";
+        notesInput.setAttribute("aria-label", `Notes for ${slot.slot_id}`);
+        notesField.append(notesLabel, notesInput);
+
+        const saveButton = document.createElement("button");
+        saveButton.className = "orange small";
+        saveButton.textContent = "Save";
+        saveButton.addEventListener("click", async () => {
+          if (!teamSelect.value) {
+            alert("Choose a team before saving this slot.");
+            return;
+          }
+
+          saveButton.disabled = true;
+          saveButton.textContent = "Saving...";
+
+          try {
+            await apiRequest(
+              `/editions/${$("editionSelect").value}/slots/${encodeURIComponent(slot.slot_id)}`,
+              {
+                method: "PUT",
+                body: JSON.stringify({
+                  team_id: Number(teamSelect.value),
+                  bid_type: bidSelect.value || null,
+                  notes: notesInput.value.trim() || null
+                })
+              }
+            );
+
+            slot.team_id = Number(teamSelect.value);
+            slot.team_name = teams.find(
+              team => team.team_id === slot.team_id
+            )?.team_name || "";
+            slot.bid_type = bidSelect.value || null;
+            slot.notes = notesInput.value.trim() || null;
+
+            title.textContent = `${slot.seed ?? "—"}. ${slot.team_name}`;
+            setStatus("workspaceStatus", `Saved ${slot.slot_id}.`, "success");
+          } catch (error) {
+            setStatus("workspaceStatus", error.message, "error");
+          } finally {
+            saveButton.disabled = false;
+            saveButton.textContent = "Save";
+          }
+        });
+
+        card.append(info, teamField, bidField, notesField, saveButton);
+        list.appendChild(card);
+      });
+    }
+
+    $("editionSelect").addEventListener("change", loadSlots);
+    $("regionFilter").addEventListener("change", renderSlots);
+    $("roundFilter").addEventListener("change", renderSlots);
+    $("searchFilter").addEventListener("input", renderSlots);
+    $("refreshButton").addEventListener("click", loadSlots);
+
+    $("logoutButton").addEventListener("click", () => {
+      credentials = null;
+      editions = [];
+      teams = [];
+      slots = [];
+      $("workspace").classList.add("hidden");
+      $("loginPanel").classList.remove("hidden");
+      $("username").value = "";
+      $("password").value = "";
+      setStatus("loginStatus", "Logged out.");
+    });
+  </script>
+</body>
+</html>

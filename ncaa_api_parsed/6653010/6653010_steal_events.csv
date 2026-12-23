@@ -1,0 +1,12 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653010,1st Half,11,18:54,Stetson,Clemson,Clemson,Ace Buckner,"Ace Buckner, steal",0-2,player_event,14,Thiago Sucatzky turnover (bad pass) (Ace Buckner steals),1,1134.0,steal
+6653010,1st Half,76,13:40,Stetson,Clemson,Clemson,Chase Thompson,"Chase Thompson, steal",7-14,player_event,81,Alex Doyle turnover (bad pass) (Chase Thompson steals),1,820.0,steal
+6653010,1st Half,199,01:26,Stetson,Clemson,Clemson,Cole Certa,"Cole Certa, steal",24-47,player_event,206,Mason Fuentes turnover (bad pass) (Cole Certa steals),1,86.0,steal
+6653010,1st Half,201,01:22,Stetson,Clemson,Stetson,Alex Doyle,"Alex Doyle, steal",24-47,player_event,208,Cole Certa turnover (bad pass) (Alex Doyle steals),1,82.0,steal
+6653010,1st Half,211,00:46,Stetson,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, steal",24-49,player_event,218,Alex Doyle turnover (bad pass) (Liutauras Lelevicius steals),1,46.0,steal
+6653010,2nd Half,25,18:01,Stetson,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, steal",29-51,player_event,24,Sean Morgan turnover (bad pass) (Dylan Faulkner steals),2,1081.0,steal
+6653010,2nd Half,27,18:01,Stetson,Clemson,Stetson,Thiago Sucatzky,"Thiago Sucatzky, steal",29-51,player_event,26,Liutauras Lelevicius turnover (bad pass) (Thiago Sucatzky steals),2,1081.0,steal
+6653010,2nd Half,30,17:16,Stetson,Clemson,Stetson,Magnus Entenmann,"Magnus Entenmann, steal",31-51,player_event,29,David Fuchs turnover (bad pass) (Magnus Entenmann steals),2,1036.0,steal
+6653010,2nd Half,87,11:56,Stetson,Clemson,Stetson,Makhi Myles,"Makhi Myles, steal",45-62,player_event,90,Ace Buckner turnover (lost ball) (Makhi Myles steals),2,716.0,steal
+6653010,2nd Half,100,10:27,Stetson,Clemson,Stetson,Makhi Myles,"Makhi Myles, steal",49-68,player_event,103,Liutauras Lelevicius turnover (lost ball) (Makhi Myles steals),2,627.0,steal
+6653010,2nd Half,148,05:40,Stetson,Clemson,Stetson,Alex Doyle,"Alex Doyle, steal",53-76,player_event,158,Cole Certa turnover (bad pass) (Alex Doyle steals),2,340.0,steal

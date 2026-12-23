@@ -1,0 +1,39 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6654339\6654339_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+             team  points  est_possessions  off_eff  def_eff
+Central Conn. St.      56             68.2     82.1    103.4
+           Temple      68             65.8    103.4     82.1
+
+TEAM MINUTES VALIDATION
+             team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Central Conn. St.        12000.0       11             12000            0.0          200.0       PASS
+           Temple        12000.0       12             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+First analytically final: 2nd Half 15:39:00 (20-41)
+Sustained analytically final: 2nd Half 08:33:00 (37-54)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 15:39:00 (20-41) — Dez White, 3pt jumpshot fromturnover;fastbreak;  made
+Left analytically final: 2nd Half 09:30:00 (35-51) — Ashton Reynolds, 3pt pullupjumpshot   made
+Entered analytically final: 2nd Half 09:15:00 (35-51) — Deuce Drake, 2pt drivinglayup pointsinthepaint;  missed
+Left analytically final: 2nd Half 08:56:00 (37-51) — Brayden Jackson, 2pt layup pointsinthepaint;  made
+Entered analytically final: 2nd Half 08:33:00 (37-54) — Deuce Drake, 3pt jumpshot   made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+             team  points est_possessions  off_eff  def_eff
+Central Conn. St.      20          41.750     47.9    100.2
+           Temple      44          43.900    100.2     47.9
+Game ID: 6654339
+Total records: 505
+Periods found: 2

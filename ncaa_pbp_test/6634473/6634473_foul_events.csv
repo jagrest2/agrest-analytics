@@ -1,0 +1,107 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6634473,1st Half,17,17:42:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",7-2,player_event,1,1062.0,foul_drawn,
+6634473,1st Half,18,17:42:00,Mississippi St.,UCF,Mississippi St.,ND Okafor,"ND Okafor, foul personal shooting;2freethrow;",7-2,player_event,1,1062.0,foul_committed,shooting
+6634473,1st Half,26,17:04:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",7-4,player_event,1,1024.0,foul_drawn,
+6634473,1st Half,31,17:04:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, foul personal shooting;2freethrow;",7-4,player_event,1,1024.0,foul_committed,shooting
+6634473,1st Half,35,16:42:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, foul personal",7-6,player_event,1,1002.0,foul_committed,personal
+6634473,1st Half,36,16:42:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, foulon",7-6,player_event,1,1002.0,foul_drawn,
+6634473,1st Half,51,15:26:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul personal shooting;1freethrow;",11-10,player_event,1,926.0,foul_committed,shooting
+6634473,1st Half,55,15:26:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, foulon",11-10,player_event,1,926.0,foul_drawn,
+6634473,1st Half,58,15:15:00,Mississippi St.,UCF,UCF,Churchill Abass,"Churchill Abass, foul personal shooting;2freethrow;",11-10,player_event,1,915.0,foul_committed,shooting
+6634473,1st Half,63,15:15:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foulon",11-10,player_event,1,915.0,foul_drawn,
+6634473,1st Half,71,14:32:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, foul personal shooting;2freethrow;",13-10,player_event,1,872.0,foul_committed,shooting
+6634473,1st Half,72,14:32:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, foulon",13-10,player_event,1,872.0,foul_drawn,
+6634473,1st Half,86,13:37:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foul personal",15-12,player_event,1,817.0,foul_committed,personal
+6634473,1st Half,87,13:37:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",15-12,player_event,1,817.0,foul_drawn,
+6634473,1st Half,99,12:27:00,Mississippi St.,UCF,Mississippi St.,ND Okafor,"ND Okafor, foulon",15-14,player_event,1,747.0,foul_drawn,
+6634473,1st Half,100,12:27:00,Mississippi St.,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foul personal",15-14,player_event,1,747.0,foul_committed,personal
+6634473,1st Half,103,12:26:00,Mississippi St.,UCF,UCF,Cayden Vasko,"Cayden Vasko, foul personal shooting;2freethrow;",15-14,player_event,1,746.0,foul_committed,shooting
+6634473,1st Half,104,12:26:00,Mississippi St.,UCF,Mississippi St.,Kendyl Sanders,"Kendyl Sanders, foulon",15-14,player_event,1,746.0,foul_drawn,
+6634473,1st Half,107,11:59:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, foul personal shooting;2freethrow;",17-14,player_event,1,719.0,foul_committed,shooting
+6634473,1st Half,108,11:59:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",17-14,player_event,1,719.0,foul_drawn,
+6634473,1st Half,120,11:19:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",19-15,player_event,1,679.0,foul_drawn,
+6634473,1st Half,121,11:19:00,Mississippi St.,UCF,Mississippi St.,Kendyl Sanders,"Kendyl Sanders, foul personal",19-15,player_event,1,679.0,foul_committed,personal
+6634473,1st Half,131,10:53:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, foulon",19-15,player_event,1,653.0,foul_drawn,
+6634473,1st Half,135,10:53:00,Mississippi St.,UCF,Mississippi St.,Kendyl Sanders,"Kendyl Sanders, foul personal oneandone;",19-15,player_event,1,653.0,foul_committed,personal
+6634473,1st Half,136,10:40:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, foul personal",19-17,player_event,1,640.0,foul_committed,personal
+6634473,1st Half,137,10:40:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, foulon",19-17,player_event,1,640.0,foul_drawn,
+6634473,1st Half,143,10:37:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, foulon",19-17,player_event,1,637.0,foul_drawn,
+6634473,1st Half,145,10:37:00,Mississippi St.,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foul personal shooting;2freethrow;",19-17,player_event,1,637.0,foul_committed,shooting
+6634473,1st Half,167,08:42:00,Mississippi St.,UCF,Mississippi St.,Jalyn Collingwood,"Jalyn Collingwood, foul personal oneandone;",22-17,player_event,1,522.0,foul_committed,personal
+6634473,1st Half,172,08:42:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",22-17,player_event,1,522.0,foul_drawn,
+6634473,1st Half,182,07:34:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, foulon",22-21,player_event,1,454.0,foul_drawn,
+6634473,1st Half,183,07:34:00,Mississippi St.,UCF,Mississippi St.,Jalyn Collingwood,"Jalyn Collingwood, foul personal shooting;2freethrow;",22-21,player_event,1,454.0,foul_committed,shooting
+6634473,1st Half,186,07:09:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, foul personal shooting;2freethrow;",22-23,player_event,1,429.0,foul_committed,shooting
+6634473,1st Half,187,07:09:00,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, foulon",22-23,player_event,1,429.0,foul_drawn,
+6634473,1st Half,197,06:27:00,Mississippi St.,UCF,Mississippi St.,Tajuan Simpkins,"Tajuan Simpkins, foul personal 2freethrow;",24-23,player_event,1,387.0,foul_committed,personal
+6634473,1st Half,198,06:27:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",24-23,player_event,1,387.0,foul_drawn,
+6634473,1st Half,216,05:02:00,Mississippi St.,UCF,UCF,Jahda Swann,"Jahda Swann, foul personal oneandone;",26-27,player_event,1,302.0,foul_committed,personal
+6634473,1st Half,217,05:02:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, foulon",26-27,player_event,1,302.0,foul_drawn,
+6634473,1st Half,234,03:20:00,Mississippi St.,UCF,Mississippi St.,Jalyn Collingwood,"Jalyn Collingwood, foulon",28-30,player_event,1,200.0,foul_drawn,
+6634473,1st Half,235,03:20:00,Mississippi St.,UCF,UCF,Churchill Abass,"Churchill Abass, foul personal shooting;2freethrow;",28-30,player_event,1,200.0,foul_committed,shooting
+6634473,1st Half,244,02:47:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foulon",29-33,player_event,1,167.0,foul_drawn,
+6634473,1st Half,249,02:47:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, foul personal shooting;2freethrow;",29-33,player_event,1,167.0,foul_committed,shooting
+6634473,1st Half,262,01:39:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, foulon",35-35,player_event,1,99.0,foul_drawn,
+6634473,1st Half,263,01:39:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, foul personal flagrant1;2freethrow;",35-35,player_event,1,99.0,foul_committed,flagrant
+6634473,1st Half,265,01:11:00,Mississippi St.,UCF,UCF,Mister Dean,"Mister Dean, foul personal shooting;2freethrow;",35-38,player_event,1,71.0,foul_committed,shooting
+6634473,1st Half,266,01:11:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foulon",35-38,player_event,1,71.0,foul_drawn,
+6634473,2nd Half,19,18:04:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",44-44,player_event,2,1084.0,foul_drawn,
+6634473,2nd Half,20,18:04:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, foul personal shooting;2freethrow;",44-44,player_event,2,1084.0,foul_committed,shooting
+6634473,2nd Half,24,17:48:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, foulon",44-46,player_event,2,1068.0,foul_drawn,
+6634473,2nd Half,26,17:48:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, foul personal",44-46,player_event,2,1068.0,foul_committed,personal
+6634473,2nd Half,27,17:34:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, foulon",44-46,player_event,2,1054.0,foul_drawn,
+6634473,2nd Half,28,17:34:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, foul personal shooting;2freethrow;",44-46,player_event,2,1054.0,foul_committed,shooting
+6634473,2nd Half,43,17:20:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, foulon",44-46,player_event,2,1040.0,foul_drawn,
+6634473,2nd Half,44,17:20:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, foul personal shooting;3freethrow;",44-46,player_event,2,1040.0,foul_committed,shooting
+6634473,2nd Half,45,17:03:00,Mississippi St.,UCF,UCF,Churchill Abass,"Churchill Abass, foul personal shooting;2freethrow;",44-48,player_event,2,1023.0,foul_committed,shooting
+6634473,2nd Half,48,17:03:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foulon",44-48,player_event,2,1023.0,foul_drawn,
+6634473,2nd Half,52,16:29:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, foul personal shooting;2freethrow;",46-48,player_event,2,989.0,foul_committed,shooting
+6634473,2nd Half,53,16:29:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, foulon",46-48,player_event,2,989.0,foul_drawn,
+6634473,2nd Half,70,15:23:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, foulon",50-51,player_event,2,923.0,foul_drawn,
+6634473,2nd Half,71,15:23:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, foul personal",50-51,player_event,2,923.0,foul_committed,personal
+6634473,2nd Half,72,15:14:00,Mississippi St.,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foul personal",50-51,player_event,2,914.0,foul_committed,personal
+6634473,2nd Half,73,15:14:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, foulon",50-51,player_event,2,914.0,foul_drawn,
+6634473,2nd Half,79,14:43:00,Mississippi St.,UCF,UCF,Elijah Hulsewe,"Elijah Hulsewe, foul personal shooting;2freethrow;",53-51,player_event,2,883.0,foul_committed,shooting
+6634473,2nd Half,80,14:43:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, foulon",53-51,player_event,2,883.0,foul_drawn,
+6634473,2nd Half,101,13:48:00,Mississippi St.,UCF,UCF,Carmelo Pacheco,"Carmelo Pacheco, foulon",57-51,player_event,2,828.0,foul_drawn,
+6634473,2nd Half,102,13:48:00,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, foul personal shooting;2freethrow;",57-51,player_event,2,828.0,foul_committed,shooting
+6634473,2nd Half,106,13:31:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foulon",57-52,player_event,2,811.0,foul_drawn,
+6634473,2nd Half,107,13:31:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, foul personal shooting;2freethrow;",57-52,player_event,2,811.0,foul_committed,shooting
+6634473,2nd Half,110,13:22:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foul personal",59-52,player_event,2,802.0,foul_committed,personal
+6634473,2nd Half,111,13:22:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",59-52,player_event,2,802.0,foul_drawn,
+6634473,2nd Half,112,13:17:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foul personal shooting;2freethrow;",59-52,player_event,2,797.0,foul_committed,shooting
+6634473,2nd Half,113,13:17:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",59-52,player_event,2,797.0,foul_drawn,
+6634473,2nd Half,130,12:08:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, foulon",63-54,player_event,2,728.0,foul_drawn,
+6634473,2nd Half,132,12:08:00,Mississippi St.,UCF,UCF,Carmelo Pacheco,"Carmelo Pacheco, foul personal shooting;2freethrow;",63-54,player_event,2,728.0,foul_committed,shooting
+6634473,2nd Half,146,11:16:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, foul offensive",63-56,player_event,2,676.0,foul_committed,offensive
+6634473,2nd Half,147,11:16:00,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, foulon",63-56,player_event,2,676.0,foul_drawn,
+6634473,2nd Half,156,10:41:00,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, foulon",63-58,player_event,2,641.0,foul_drawn,
+6634473,2nd Half,157,10:41:00,Mississippi St.,UCF,UCF,Mister Dean,"Mister Dean, foul personal shooting;2freethrow;",63-58,player_event,2,641.0,foul_committed,shooting
+6634473,2nd Half,167,09:43:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, foul offensive",66-60,player_event,2,583.0,foul_committed,offensive
+6634473,2nd Half,171,09:43:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, foulon",66-60,player_event,2,583.0,foul_drawn,
+6634473,2nd Half,189,07:57:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, foul personal shooting;2freethrow;",69-64,player_event,2,477.0,foul_committed,shooting
+6634473,2nd Half,190,07:57:00,Mississippi St.,UCF,UCF,Jahda Swann,"Jahda Swann, foulon",69-64,player_event,2,477.0,foul_drawn,
+6634473,2nd Half,198,07:27:00,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foulon",69-65,player_event,2,447.0,foul_drawn,
+6634473,2nd Half,201,07:27:00,Mississippi St.,UCF,UCF,Mister Dean,"Mister Dean, foul personal shooting;2freethrow;",69-65,player_event,2,447.0,foul_committed,shooting
+6634473,2nd Half,206,06:42:00,Mississippi St.,UCF,Mississippi St.,RJ Johnson,"RJ Johnson, foul personal flagrant1;2freethrow;",71-67,player_event,2,402.0,foul_committed,flagrant
+6634473,2nd Half,207,06:42:00,Mississippi St.,UCF,UCF,Mister Dean,"Mister Dean, foulon",71-67,player_event,2,402.0,foul_drawn,
+6634473,2nd Half,215,06:29:00,Mississippi St.,UCF,UCF,Lewis Walker,"Lewis Walker, foul personal 2freethrow;",71-69,player_event,2,389.0,foul_committed,personal
+6634473,2nd Half,220,06:29:00,Mississippi St.,UCF,Mississippi St.,Kimani Hamilton,"Kimani Hamilton, foulon",71-69,player_event,2,389.0,foul_drawn,
+6634473,2nd Half,226,05:31:00,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, foul personal shooting;2freethrow;",74-71,player_event,2,331.0,foul_committed,shooting
+6634473,2nd Half,227,05:31:00,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",74-71,player_event,2,331.0,foul_drawn,
+6634473,2nd Half,241,04:23:00,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, foul personal shooting;2freethrow;",77-73,player_event,2,263.0,foul_committed,shooting
+6634473,2nd Half,242,04:23:00,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, foulon",77-73,player_event,2,263.0,foul_drawn,
+6634473,2nd Half,260,03:36:00,Mississippi St.,UCF,Mississippi St.,Tristan Reed,"Tristan Reed, foul personal shooting;2freethrow;",80-74,player_event,2,216.0,foul_committed,shooting
+6634473,2nd Half,261,03:36:00,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",80-74,player_event,2,216.0,foul_drawn,
+6634473,2nd Half,273,02:20:00,Mississippi St.,UCF,Mississippi St.,ND Okafor,"ND Okafor, foul personal shooting;2freethrow;",82-76,player_event,2,140.0,foul_committed,shooting
+6634473,2nd Half,276,02:20:00,Mississippi St.,UCF,UCF,John Bol,"John Bol, foulon",82-76,player_event,2,140.0,foul_drawn,
+6634473,2nd Half,292,00:43:20,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foul personal 2freethrow;",82-79,player_event,2,43.2,foul_committed,personal
+6634473,2nd Half,293,00:43:20,Mississippi St.,UCF,UCF,Dior Johnson,"Dior Johnson, foulon",82-79,player_event,2,43.2,foul_drawn,
+6634473,2nd Half,298,00:12:10,Mississippi St.,UCF,UCF,Riley Kugel,"Riley Kugel, foul personal shooting;2freethrow;",82-81,player_event,2,12.1,foul_committed,shooting
+6634473,2nd Half,299,00:12:10,Mississippi St.,UCF,Mississippi St.,Josh Hubbard,"Josh Hubbard, foulon",82-81,player_event,2,12.1,foul_drawn,
+6634473,2nd Half,318,00:08:20,Mississippi St.,UCF,Mississippi St.,King Grace,"King Grace, foulon",82-81,player_event,2,8.2,foul_drawn,
+6634473,2nd Half,319,00:08:20,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul personal 2freethrow;",82-81,player_event,2,8.2,foul_committed,personal
+6634473,2nd Half,323,00:06:70,Mississippi St.,UCF,UCF,Arturo Dean,"Arturo Dean, foulon",84-81,player_event,2,6.7,foul_drawn,
+6634473,2nd Half,324,00:06:70,Mississippi St.,UCF,Mississippi St.,Thomas Bassong,"Thomas Bassong, foul personal 2freethrow;",84-81,player_event,2,6.7,foul_committed,personal
+6634473,2nd Half,331,00:05:40,Mississippi St.,UCF,UCF,Isaiah Malone,"Isaiah Malone, foul personal 2freethrow;",84-83,player_event,2,5.4,foul_committed,personal
+6634473,2nd Half,333,00:05:40,Mississippi St.,UCF,Mississippi St.,Tajuan Simpkins,"Tajuan Simpkins, foulon",84-83,player_event,2,5.4,foul_drawn,

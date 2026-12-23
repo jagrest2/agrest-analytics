@@ -1,0 +1,69 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6652180,1st Half,6,19:33,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, rebound defensive",0-2,player_event,7,Johann Grünloh defensive rebound,1,1173.0,rebound,defensive,player,False
+6652180,1st Half,10,18:22,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, rebound defensive",2-7,player_event,11,Johann Grünloh defensive rebound,1,1102.0,rebound,defensive,player,False
+6652180,1st Half,18,17:45,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",2-10,player_event,19,Thijs De Ridder defensive rebound,1,1065.0,rebound,defensive,player,False
+6652180,1st Half,34,17:13,Drexel,Virginia,Drexel,Amaree Abram,"Amaree Abram, rebound defensive",2-14,player_event,34,Amaree Abram defensive rebound,1,1033.0,rebound,defensive,player,False
+6652180,1st Half,36,17:08,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, rebound defensive",2-14,player_event,37,Johann Grünloh defensive rebound,1,1028.0,rebound,defensive,player,False
+6652180,1st Half,38,17:00,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",2-14,player_event,40,Thijs De Ridder defensive rebound,1,1020.0,rebound,defensive,player,False
+6652180,1st Half,40,16:56,Drexel,Virginia,Drexel,Latief Lorenzano-White,"Latief Lorenzano-White, rebound defensive",2-14,player_event,43,Latief Lorenzano-White defensive rebound,1,1016.0,rebound,defensive,player,False
+6652180,1st Half,46,16:18,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",2-14,player_event,50,Thijs De Ridder defensive rebound,1,978.0,rebound,defensive,player,False
+6652180,1st Half,67,14:41,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, rebound defensive",4-16,player_event,72,Johann Grünloh defensive rebound,1,881.0,rebound,defensive,player,False
+6652180,1st Half,69,14:27,Drexel,Virginia,Virginia,Sam Lewis,"Sam Lewis, rebound defensive",4-16,player_event,75,Sam Lewis defensive rebound,1,867.0,rebound,defensive,player,False
+6652180,1st Half,82,13:18,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, rebound defensive",4-21,player_event,89,Johann Grünloh defensive rebound,1,798.0,rebound,defensive,player,False
+6652180,1st Half,90,13:10,Drexel,Virginia,Drexel,David Simonovic,"David Simonovic, rebound defensive",4-21,player_event,97,David Simonovic defensive rebound,1,790.0,rebound,defensive,player,False
+6652180,1st Half,98,12:22,Drexel,Virginia,Drexel,BJ Brown,"BJ Brown, rebound defensive",4-23,player_event,106,BJ Brown defensive rebound,1,742.0,rebound,defensive,player,False
+6652180,1st Half,115,10:52,Drexel,Virginia,Drexel,BJ Brown,"BJ Brown, rebound defensive",9-25,player_event,124,BJ Brown defensive rebound,1,652.0,rebound,defensive,player,False
+6652180,1st Half,126,09:59,Drexel,Virginia,Drexel,BJ Brown,"BJ Brown, rebound defensive",9-27,player_event,135,BJ Brown defensive rebound,1,599.0,rebound,defensive,player,False
+6652180,1st Half,128,09:42,Drexel,Virginia,Virginia,Jan Vide,"Jan Vide, rebound defensive",9-27,player_event,138,Jan Vide defensive rebound,1,582.0,rebound,defensive,player,False
+6652180,1st Half,139,08:46,Drexel,Virginia,Drexel,Josh Reed,"Josh Reed, rebound defensive",12-30,player_event,149,Josh Reed defensive rebound,1,526.0,rebound,defensive,player,False
+6652180,1st Half,155,07:22,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",14-35,player_event,164,Thijs De Ridder defensive rebound,1,442.0,rebound,defensive,player,False
+6652180,1st Half,167,05:53,Drexel,Virginia,Drexel,Team,"Team, rebound defensive",16-39,player_event,175,Team defensive rebound,1,353.0,rebound,defensive,team,False
+6652180,1st Half,192,04:36,Drexel,Virginia,Virginia,Team,"Team, rebound defensive",19-43,player_event,200,Team defensive rebound,1,276.0,rebound,defensive,team,False
+6652180,1st Half,194,04:17,Drexel,Virginia,Virginia,Jurian Dixon,"Jurian Dixon, rebound defensive",19-43,player_event,203,Jurian Dixon defensive rebound,1,257.0,rebound,defensive,player,False
+6652180,1st Half,196,04:13,Drexel,Virginia,Drexel,Team,"Team, rebound defensive",19-43,player_event,206,Team defensive rebound,1,253.0,rebound,defensive,team,False
+6652180,1st Half,197,03:50,Drexel,Virginia,Virginia,Elijah Gertrude,"Elijah Gertrude, rebound defensive",19-43,player_event,207,Elijah Gertrude defensive rebound,1,230.0,rebound,defensive,player,False
+6652180,1st Half,210,02:38,Drexel,Virginia,Virginia,Kalu Anya,"Kalu Anya, rebound defensive",22-46,player_event,220,Kalu Anya defensive rebound,1,158.0,rebound,defensive,player,False
+6652180,1st Half,218,01:52,Drexel,Virginia,Drexel,Clem Edomwonyin,"Clem Edomwonyin, rebound defensive",22-48,player_event,228,Clem Edomwonyin defensive rebound,1,112.0,rebound,defensive,player,False
+6652180,1st Half,220,01:48,Drexel,Virginia,Virginia,Elijah Gertrude,"Elijah Gertrude, rebound defensive",22-48,player_event,231,Elijah Gertrude defensive rebound,1,108.0,rebound,defensive,player,False
+6652180,1st Half,226,01:47,Drexel,Virginia,Drexel,Amaree Abram,"Amaree Abram, rebound defensive",22-49,player_event,236,Amaree Abram defensive rebound,1,107.0,rebound,defensive,player,False
+6652180,1st Half,232,00:37,Drexel,Virginia,Drexel,Clem Edomwonyin,"Clem Edomwonyin, rebound defensive",25-51,player_event,243,Clem Edomwonyin defensive rebound,1,37.0,rebound,defensive,player,False
+6652180,1st Half,234,00:30,Drexel,Virginia,Drexel,Amaree Abram,"Amaree Abram, rebound defensive",25-51,player_event,246,Amaree Abram defensive rebound,1,30.0,rebound,defensive,player,False
+6652180,1st Half,240,00:01,Drexel,Virginia,Drexel,Clem Edomwonyin,"Clem Edomwonyin, rebound defensive",27-51,player_event,252,Clem Edomwonyin defensive rebound,1,1.0,rebound,defensive,player,False
+6652180,2nd Half,18,19:08,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",27-51,player_event,19,Thijs De Ridder defensive rebound,2,1148.0,rebound,defensive,player,False
+6652180,2nd Half,26,18:33,Drexel,Virginia,Drexel,Josh Reed,"Josh Reed, rebound defensive",29-51,player_event,28,Josh Reed defensive rebound,2,1113.0,rebound,defensive,player,False
+6652180,2nd Half,28,18:09,Drexel,Virginia,Virginia,Team,"Team, rebound defensive",29-51,player_event,31,Team defensive rebound,2,1089.0,rebound,defensive,team,False
+6652180,2nd Half,41,17:04,Drexel,Virginia,Drexel,Dillon Tingler,"Dillon Tingler, rebound defensive",31-53,player_event,43,Dillon Tingler defensive rebound,2,1024.0,rebound,defensive,player,False
+6652180,2nd Half,51,15:20,Drexel,Virginia,Virginia,Nolan Adekunle,"Nolan Adekunle, rebound defensive",36-56,player_event,53,Nolan Adekunle defensive rebound,2,920.0,rebound,defensive,player,False
+6652180,2nd Half,53,15:16,Drexel,Virginia,Drexel,Panagiotis Pagonis,"Panagiotis Pagonis, rebound defensive",36-56,player_event,56,Panagiotis Pagonis defensive rebound,2,916.0,rebound,defensive,player,False
+6652180,2nd Half,55,15:06,Drexel,Virginia,Virginia,Chance Mallory,"Chance Mallory, rebound defensive",36-56,player_event,59,Chance Mallory defensive rebound,2,906.0,rebound,defensive,player,False
+6652180,2nd Half,66,14:07,Drexel,Virginia,Drexel,Dillon Tingler,"Dillon Tingler, rebound defensive",39-58,player_event,70,Dillon Tingler defensive rebound,2,847.0,rebound,defensive,player,False
+6652180,2nd Half,68,13:54,Drexel,Virginia,Virginia,Sam Lewis,"Sam Lewis, rebound defensive",39-58,player_event,73,Sam Lewis defensive rebound,2,834.0,rebound,defensive,player,False
+6652180,2nd Half,80,13:21,Drexel,Virginia,Drexel,Team,"Team, rebound defensive",39-58,player_event,85,Team defensive rebound,2,801.0,rebound,defensive,team,False
+6652180,2nd Half,82,13:03,Drexel,Virginia,Virginia,Team,"Team, rebound defensive",39-58,player_event,88,Team defensive rebound,2,783.0,rebound,defensive,team,False
+6652180,2nd Half,86,12:33,Drexel,Virginia,Drexel,Panagiotis Pagonis,"Panagiotis Pagonis, rebound defensive",39-58,player_event,93,Panagiotis Pagonis defensive rebound,2,753.0,rebound,defensive,player,False
+6652180,2nd Half,92,12:12,Drexel,Virginia,Virginia,Jan Vide,"Jan Vide, rebound defensive",39-58,player_event,99,Jan Vide defensive rebound,2,732.0,rebound,defensive,player,False
+6652180,2nd Half,94,11:53,Drexel,Virginia,Drexel,Josh Reed,"Josh Reed, rebound defensive",39-58,player_event,102,Josh Reed defensive rebound,2,713.0,rebound,defensive,player,False
+6652180,2nd Half,113,10:34,Drexel,Virginia,Virginia,Chance Mallory,"Chance Mallory, rebound defensive",42-60,player_event,121,Chance Mallory defensive rebound,2,634.0,rebound,defensive,player,False
+6652180,2nd Half,119,10:17,Drexel,Virginia,Virginia,Martin Carrere,"Martin Carrere, rebound defensive",42-60,player_event,127,Martin Carrere defensive rebound,2,617.0,rebound,defensive,player,False
+6652180,2nd Half,123,10:15,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",42-61,player_event,130,Thijs De Ridder defensive rebound,2,615.0,rebound,defensive,player,False
+6652180,2nd Half,129,09:47,Drexel,Virginia,Drexel,Team,"Team, rebound defensive",44-61,player_event,137,Team defensive rebound,2,587.0,rebound,defensive,team,False
+6652180,2nd Half,131,09:20,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",44-61,player_event,140,Thijs De Ridder defensive rebound,2,560.0,rebound,defensive,player,False
+6652180,2nd Half,135,08:53,Drexel,Virginia,Virginia,Elijah Gertrude,"Elijah Gertrude, rebound defensive",44-63,player_event,145,Elijah Gertrude defensive rebound,2,533.0,rebound,defensive,player,False
+6652180,2nd Half,137,08:33,Drexel,Virginia,Drexel,Clem Edomwonyin,"Clem Edomwonyin, rebound defensive",44-63,player_event,148,Clem Edomwonyin defensive rebound,2,513.0,rebound,defensive,player,False
+6652180,2nd Half,148,07:52,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",46-65,player_event,159,Thijs De Ridder defensive rebound,2,472.0,rebound,defensive,player,False
+6652180,2nd Half,150,07:47,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, rebound defensive",46-65,player_event,162,Johann Grünloh defensive rebound,2,467.0,rebound,defensive,player,False
+6652180,2nd Half,152,07:39,Drexel,Virginia,Drexel,David Simonovic,"David Simonovic, rebound defensive",46-65,player_event,165,David Simonovic defensive rebound,2,459.0,rebound,defensive,player,False
+6652180,2nd Half,154,07:28,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, rebound defensive",46-65,player_event,168,Johann Grünloh defensive rebound,2,448.0,rebound,defensive,player,False
+6652180,2nd Half,170,06:20,Drexel,Virginia,Virginia,Jurian Dixon,"Jurian Dixon, rebound defensive",48-70,player_event,184,Jurian Dixon defensive rebound,2,380.0,rebound,defensive,player,False
+6652180,2nd Half,172,06:14,Drexel,Virginia,Drexel,David Simonovic,"David Simonovic, rebound defensive",48-70,player_event,187,David Simonovic defensive rebound,2,374.0,rebound,defensive,player,False
+6652180,2nd Half,178,05:43,Drexel,Virginia,Drexel,BJ Brown,"BJ Brown, rebound defensive",48-73,player_event,194,BJ Brown defensive rebound,2,343.0,rebound,defensive,player,False
+6652180,2nd Half,182,05:41,Drexel,Virginia,Virginia,Johann Grünloh,"Johann Grünloh, rebound defensive",49-73,player_event,197,Johann Grünloh defensive rebound,2,341.0,rebound,defensive,player,False
+6652180,2nd Half,186,05:03,Drexel,Virginia,Virginia,Sam Lewis,"Sam Lewis, rebound defensive",49-75,player_event,201,Sam Lewis defensive rebound,2,303.0,rebound,defensive,player,False
+6652180,2nd Half,192,04:37,Drexel,Virginia,Virginia,Thijs De Ridder,"Thijs De Ridder, rebound defensive",49-77,player_event,207,Thijs De Ridder defensive rebound,2,277.0,rebound,defensive,player,False
+6652180,2nd Half,198,04:30,Drexel,Virginia,Virginia,Sam Lewis,"Sam Lewis, rebound defensive",49-78,player_event,212,Sam Lewis defensive rebound,2,270.0,rebound,defensive,player,False
+6652180,2nd Half,220,03:35,Drexel,Virginia,Virginia,Silas Barksdale,"Silas Barksdale, rebound defensive",49-85,player_event,235,Silas Barksdale defensive rebound,2,215.0,rebound,defensive,player,False
+6652180,2nd Half,227,03:00,Drexel,Virginia,Drexel,Ralph Akuta,"Ralph Akuta, rebound defensive",49-85,player_event,243,Ralph Akuta defensive rebound,2,180.0,rebound,defensive,player,False
+6652180,2nd Half,229,02:56,Drexel,Virginia,Virginia,Favour Ibe,"Favour Ibe, rebound defensive",49-85,player_event,246,Favour Ibe defensive rebound,2,176.0,rebound,defensive,player,False
+6652180,2nd Half,233,02:16,Drexel,Virginia,Drexel,Rickey Paulding III,"Rickey Paulding III, rebound defensive",51-85,player_event,251,Rickey Paulding III defensive rebound,2,136.0,rebound,defensive,player,False
+6652180,2nd Half,235,01:54,Drexel,Virginia,Virginia,Favour Ibe,"Favour Ibe, rebound defensive",51-85,player_event,254,Favour Ibe defensive rebound,2,114.0,rebound,defensive,player,False
+6652180,2nd Half,239,01:53,Drexel,Virginia,Drexel,Rickey Paulding III,"Rickey Paulding III, rebound defensive",51-86,player_event,257,Rickey Paulding III defensive rebound,2,113.0,rebound,defensive,player,False

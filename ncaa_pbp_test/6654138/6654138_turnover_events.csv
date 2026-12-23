@@ -1,0 +1,25 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654138,1st Half,10,19:23:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, turnover badpass",2-0,player_event,1,1163.0,turnover,player,bad_pass
+6654138,1st Half,16,18:48:00,Memphis,Iowa St.,Iowa St.,Jamarion Batemon,"Jamarion Batemon, turnover badpass",2-0,player_event,1,1128.0,turnover,player,bad_pass
+6654138,1st Half,43,16:57:00,Memphis,Iowa St.,Memphis,Jayden Reid,"Jayden Reid, turnover lostball",7-4,player_event,1,1017.0,turnover,player,lost_ball
+6654138,1st Half,52,16:16:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, turnover badpass",7-4,player_event,1,976.0,turnover,player,bad_pass
+6654138,1st Half,56,15:54:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, turnover lostball",7-7,player_event,1,954.0,turnover,player,lost_ball
+6654138,1st Half,68,15:21:00,Memphis,Iowa St.,Iowa St.,Tamin Lipsey,"Tamin Lipsey, turnover lostball",9-9,player_event,1,921.0,turnover,player,lost_ball
+6654138,1st Half,92,14:11:00,Memphis,Iowa St.,Iowa St.,Leon Bond III,"Leon Bond III, turnover badpass",11-10,player_event,1,851.0,turnover,player,bad_pass
+6654138,1st Half,96,13:53:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, turnover travel",13-10,player_event,1,833.0,turnover,player,travel
+6654138,1st Half,101,13:37:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, turnover badpass",13-10,player_event,1,817.0,turnover,player,bad_pass
+6654138,1st Half,155,10:15:00,Memphis,Iowa St.,Memphis,Josh Holloway,"Josh Holloway, turnover travel",19-16,player_event,1,615.0,turnover,player,travel
+6654138,1st Half,233,05:19:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, turnover outofbounds",32-31,player_event,1,319.0,turnover,player,other
+6654138,1st Half,238,05:02:00,Memphis,Iowa St.,Iowa St.,Tre Singleton,"Tre Singleton, turnover badpass",32-31,player_event,1,302.0,turnover,player,bad_pass
+6654138,1st Half,242,04:52:00,Memphis,Iowa St.,Memphis,Team,"Team, turnover 5sec team;",32-31,player_event,1,292.0,turnover,team,other
+6654138,1st Half,255,04:18:00,Memphis,Iowa St.,Memphis,Jerry Deng,"Jerry Deng, turnover offensive",32-32,player_event,1,258.0,turnover,player,offensive
+6654138,1st Half,295,01:57:00,Memphis,Iowa St.,Memphis,Corneilous Williams,"Corneilous Williams, turnover offensive",34-37,player_event,1,117.0,turnover,player,offensive
+6654138,1st Half,299,01:39:00,Memphis,Iowa St.,Iowa St.,Ryan Prather Jr.,"Ryan Prather Jr., turnover badpass",34-37,player_event,1,99.0,turnover,player,bad_pass
+6654138,1st Half,315,00:54:10,Memphis,Iowa St.,Iowa St.,Taj Manning,"Taj Manning, turnover lostball",38-37,player_event,1,54.1,turnover,player,lost_ball
+6654138,2nd Half,54,16:16:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, turnover offensive",45-39,player_event,2,976.0,turnover,player,offensive
+6654138,2nd Half,76,14:37:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, turnover lostball",45-44,player_event,2,877.0,turnover,player,lost_ball
+6654138,2nd Half,108,12:07:00,Memphis,Iowa St.,Iowa St.,Blake Buchanan,"Blake Buchanan, turnover badpass",53-50,player_event,2,727.0,turnover,player,bad_pass
+6654138,2nd Half,140,09:51:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, turnover badpass",58-54,player_event,2,591.0,turnover,player,bad_pass
+6654138,2nd Half,179,07:27:00,Memphis,Iowa St.,Memphis,Luke Almodovar,"Luke Almodovar, turnover badpass",63-60,player_event,2,447.0,turnover,player,bad_pass
+6654138,2nd Half,228,03:36:00,Memphis,Iowa St.,Memphis,Tylik Weeks,"Tylik Weeks, turnover offensive",69-66,player_event,2,216.0,turnover,player,offensive
+6654138,2nd Half,272,01:35:00,Memphis,Iowa St.,Iowa St.,Dominykas Pleta,"Dominykas Pleta, turnover badpass",73-71,player_event,2,95.0,turnover,player,bad_pass

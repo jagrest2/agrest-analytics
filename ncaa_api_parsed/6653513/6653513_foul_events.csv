@@ -1,0 +1,53 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653513,1st Half,29,15:16,Vermont,Fairfield,Vermont,Darrel Yepdo,"Darrel Yepdo, foul personal",9-7,player_event,38,Darrel Yepdo personal foul (Tony Williams draws the foul),1,916.0,foul_committed,personal
+6653513,1st Half,30,15:16,Vermont,Fairfield,Fairfield,Tony Williams,"Tony Williams, foulon",9-7,player_event,38,Darrel Yepdo personal foul (Tony Williams draws the foul),1,916.0,foul_drawn,
+6653513,1st Half,100,07:46,Vermont,Fairfield,Vermont,Momo Nkugwa,"Momo Nkugwa, foul shooting",24-13,player_event,116,Momo Nkugwa shooting foul (Jah Hatchett draws the foul),1,466.0,foul_committed,shooting
+6653513,1st Half,101,07:46,Vermont,Fairfield,Fairfield,Jah Hatchett,"Jah Hatchett, foulon",24-13,player_event,116,Momo Nkugwa shooting foul (Jah Hatchett draws the foul),1,466.0,foul_drawn,
+6653513,1st Half,110,07:37,Vermont,Fairfield,Vermont,John Broom,"John Broom, foul shooting",24-15,player_event,125,John Broom shooting foul (Cole Edelen draws the foul),1,457.0,foul_committed,shooting
+6653513,1st Half,111,07:37,Vermont,Fairfield,Fairfield,Cole Edelen,"Cole Edelen, foulon",24-15,player_event,125,John Broom shooting foul (Cole Edelen draws the foul),1,457.0,foul_drawn,
+6653513,1st Half,120,06:51,Vermont,Fairfield,Fairfield,Jaden Brown,"Jaden Brown, foul shooting",24-16,player_event,137,Jaden Brown shooting foul (John Broom draws the foul),1,411.0,foul_committed,shooting
+6653513,1st Half,121,06:51,Vermont,Fairfield,Vermont,John Broom,"John Broom, foulon",24-16,player_event,137,Jaden Brown shooting foul (John Broom draws the foul),1,411.0,foul_drawn,
+6653513,1st Half,142,05:46,Vermont,Fairfield,Vermont,Momo Nkugwa,"Momo Nkugwa, foul personal",28-16,player_event,161,Momo Nkugwa personal foul (Declan Wucherpfennig draws the foul),1,346.0,foul_committed,personal
+6653513,1st Half,143,05:46,Vermont,Fairfield,Fairfield,Declan Wucherpfennig,"Declan Wucherpfennig, foulon",28-16,player_event,161,Momo Nkugwa personal foul (Declan Wucherpfennig draws the foul),1,346.0,foul_drawn,
+6653513,1st Half,156,03:53,Vermont,Fairfield,Fairfield,Cole Edelen,"Cole Edelen, foul personal",30-21,player_event,176,Cole Edelen personal foul (Noah Barnett draws the foul),1,233.0,foul_committed,personal
+6653513,1st Half,157,03:53,Vermont,Fairfield,Vermont,Noah Barnett,"Noah Barnett, foulon",30-21,player_event,176,Cole Edelen personal foul (Noah Barnett draws the foul),1,233.0,foul_drawn,
+6653513,1st Half,168,03:12,Vermont,Fairfield,Vermont,Sublime Gbiegba,"Sublime Gbiegba, foul shooting",32-21,player_event,188,Sublime Gbiegba shooting foul (Declan Wucherpfennig draws the foul),1,192.0,foul_committed,shooting
+6653513,1st Half,169,03:12,Vermont,Fairfield,Fairfield,Declan Wucherpfennig,"Declan Wucherpfennig, foulon",32-21,player_event,188,Sublime Gbiegba shooting foul (Declan Wucherpfennig draws the foul),1,192.0,foul_drawn,
+6653513,1st Half,175,01:59,Vermont,Fairfield,Vermont,Sublime Gbiegba,"Sublime Gbiegba, foul shooting",34-23,player_event,195,Sublime Gbiegba shooting foul (Declan Wucherpfennig draws the foul),1,119.0,foul_committed,shooting
+6653513,1st Half,176,01:59,Vermont,Fairfield,Fairfield,Declan Wucherpfennig,"Declan Wucherpfennig, foulon",34-23,player_event,195,Sublime Gbiegba shooting foul (Declan Wucherpfennig draws the foul),1,119.0,foul_drawn,
+6653513,1st Half,205,00:05,Vermont,Fairfield,Fairfield,Jah Hatchett,"Jah Hatchett, foul personal",36-25,player_event,228,Jah Hatchett personal foul (Darrel Yepdo draws the foul),1,5.0,foul_committed,personal
+6653513,1st Half,206,00:05,Vermont,Fairfield,Vermont,Darrel Yepdo,"Darrel Yepdo, foulon",36-25,player_event,228,Jah Hatchett personal foul (Darrel Yepdo draws the foul),1,5.0,foul_drawn,
+6653513,2nd Half,6,19:28,Vermont,Fairfield,Vermont,Gus Yalden,"Gus Yalden, foul shooting",40-25,player_event,6,Gus Yalden shooting foul (Peyton Smith draws the foul),2,1168.0,foul_committed,shooting
+6653513,2nd Half,7,19:28,Vermont,Fairfield,Fairfield,Peyton Smith,"Peyton Smith, foulon",40-25,player_event,6,Gus Yalden shooting foul (Peyton Smith draws the foul),2,1168.0,foul_drawn,
+6653513,2nd Half,8,19:03,Vermont,Fairfield,Fairfield,Halon Rawlins,"Halon Rawlins, foul personal",40-27,player_event,7,Halon Rawlins personal foul (Gus Yalden draws the foul),2,1143.0,foul_committed,personal
+6653513,2nd Half,9,19:03,Vermont,Fairfield,Vermont,Gus Yalden,"Gus Yalden, foulon",40-27,player_event,7,Halon Rawlins personal foul (Gus Yalden draws the foul),2,1143.0,foul_drawn,
+6653513,2nd Half,14,18:40,Vermont,Fairfield,Fairfield,Peyton Smith,"Peyton Smith, foul shooting",40-27,player_event,12,Peyton Smith shooting foul (Darrel Yepdo draws the foul),2,1120.0,foul_committed,shooting
+6653513,2nd Half,15,18:40,Vermont,Fairfield,Vermont,Darrel Yepdo,"Darrel Yepdo, foulon",40-27,player_event,12,Peyton Smith shooting foul (Darrel Yepdo draws the foul),2,1120.0,foul_drawn,
+6653513,2nd Half,65,12:52,Vermont,Fairfield,Fairfield,Halon Rawlins,"Halon Rawlins, foul shooting",49-35,player_event,73,Halon Rawlins shooting foul (Noah Barnett draws the foul),2,772.0,foul_committed,shooting
+6653513,2nd Half,66,12:52,Vermont,Fairfield,Vermont,Noah Barnett,"Noah Barnett, foulon",49-35,player_event,73,Halon Rawlins shooting foul (Noah Barnett draws the foul),2,772.0,foul_drawn,
+6653513,2nd Half,82,11:17,Vermont,Fairfield,Vermont,Daniil Glazkov,"Daniil Glazkov, foul shooting",52-40,player_event,91,Daniil Glazkov shooting foul (Declan Wucherpfennig draws the foul),2,677.0,foul_committed,shooting
+6653513,2nd Half,83,11:17,Vermont,Fairfield,Fairfield,Declan Wucherpfennig,"Declan Wucherpfennig, foulon",52-40,player_event,91,Daniil Glazkov shooting foul (Declan Wucherpfennig draws the foul),2,677.0,foul_drawn,
+6653513,2nd Half,95,09:52,Vermont,Fairfield,Vermont,Momo Nkugwa,"Momo Nkugwa, foul personal",55-44,player_event,103,Momo Nkugwa personal foul (Cole Edelen draws the foul),2,592.0,foul_committed,personal
+6653513,2nd Half,96,09:52,Vermont,Fairfield,Fairfield,Cole Edelen,"Cole Edelen, foulon",55-44,player_event,103,Momo Nkugwa personal foul (Cole Edelen draws the foul),2,592.0,foul_drawn,
+6653513,2nd Half,103,09:37,Vermont,Fairfield,Fairfield,Cole Edelen,"Cole Edelen, foul personal",55-44,player_event,112,Cole Edelen personal foul (Darrel Yepdo draws the foul),2,577.0,foul_committed,personal
+6653513,2nd Half,104,09:37,Vermont,Fairfield,Vermont,Darrel Yepdo,"Darrel Yepdo, foulon",55-44,player_event,112,Cole Edelen personal foul (Darrel Yepdo draws the foul),2,577.0,foul_drawn,
+6653513,2nd Half,114,09:18,Vermont,Fairfield,Vermont,Noah Barnett,"Noah Barnett, foul personal",55-46,player_event,122,Noah Barnett personal foul (Peyton Smith draws the foul),2,558.0,foul_committed,personal
+6653513,2nd Half,115,09:18,Vermont,Fairfield,Fairfield,Peyton Smith,"Peyton Smith, foulon",55-46,player_event,122,Noah Barnett personal foul (Peyton Smith draws the foul),2,558.0,foul_drawn,
+6653513,2nd Half,122,08:29,Vermont,Fairfield,Vermont,Will Davies,"Will Davies, foul shooting",55-46,player_event,131,Will Davies shooting foul (Cole Edelen draws the foul),2,509.0,foul_committed,shooting
+6653513,2nd Half,123,08:29,Vermont,Fairfield,Fairfield,Cole Edelen,"Cole Edelen, foulon",55-46,player_event,131,Will Davies shooting foul (Cole Edelen draws the foul),2,509.0,foul_drawn,
+6653513,2nd Half,127,08:09,Vermont,Fairfield,Fairfield,Tony Williams,"Tony Williams, foul shooting",57-48,player_event,135,Tony Williams shooting foul (Will Davies draws the foul),2,489.0,foul_committed,shooting
+6653513,2nd Half,128,08:09,Vermont,Fairfield,Vermont,Will Davies,"Will Davies, foulon",57-48,player_event,135,Tony Williams shooting foul (Will Davies draws the foul),2,489.0,foul_drawn,
+6653513,2nd Half,139,06:46,Vermont,Fairfield,Fairfield,Halon Rawlins,"Halon Rawlins, foul personal",58-50,player_event,148,Halon Rawlins personal foul (Noah Barnett draws the foul),2,406.0,foul_committed,personal
+6653513,2nd Half,140,06:46,Vermont,Fairfield,Vermont,Noah Barnett,"Noah Barnett, foulon",58-50,player_event,148,Halon Rawlins personal foul (Noah Barnett draws the foul),2,406.0,foul_drawn,
+6653513,2nd Half,147,05:42,Vermont,Fairfield,Fairfield,Peyton Smith,"Peyton Smith, foul shooting",63-52,player_event,156,Peyton Smith shooting foul (John Broom draws the foul),2,342.0,foul_committed,shooting
+6653513,2nd Half,148,05:42,Vermont,Fairfield,Vermont,John Broom,"John Broom, foulon",63-52,player_event,156,Peyton Smith shooting foul (John Broom draws the foul),2,342.0,foul_drawn,
+6653513,2nd Half,158,04:41,Vermont,Fairfield,Fairfield,Cole Edelen,"Cole Edelen, foul shooting",67-55,player_event,167,Cole Edelen shooting foul (Noah Barnett draws the foul),2,281.0,foul_committed,shooting
+6653513,2nd Half,159,04:41,Vermont,Fairfield,Vermont,Noah Barnett,"Noah Barnett, foulon",67-55,player_event,167,Cole Edelen shooting foul (Noah Barnett draws the foul),2,281.0,foul_drawn,
+6653513,2nd Half,160,04:26,Vermont,Fairfield,Vermont,Noah Barnett,"Noah Barnett, foul shooting",68-55,player_event,168,Noah Barnett shooting foul (Peyton Smith draws the foul),2,266.0,foul_committed,shooting
+6653513,2nd Half,161,04:26,Vermont,Fairfield,Fairfield,Peyton Smith,"Peyton Smith, foulon",68-55,player_event,168,Noah Barnett shooting foul (Peyton Smith draws the foul),2,266.0,foul_drawn,
+6653513,2nd Half,187,01:55,Vermont,Fairfield,Fairfield,Declan Wucherpfennig,"Declan Wucherpfennig, foul personal",71-61,player_event,198,Declan Wucherpfennig personal foul (Khalil Badru draws the foul),2,115.0,foul_committed,personal
+6653513,2nd Half,188,01:55,Vermont,Fairfield,Vermont,Khalil Badru,"Khalil Badru, foulon",71-61,player_event,198,Declan Wucherpfennig personal foul (Khalil Badru draws the foul),2,115.0,foul_drawn,
+6653513,2nd Half,208,00:26,Vermont,Fairfield,Fairfield,Jah Hatchett,"Jah Hatchett, foul personal",77-65,player_event,219,Jah Hatchett personal foul (John Broom draws the foul),2,26.0,foul_committed,personal
+6653513,2nd Half,209,00:26,Vermont,Fairfield,Vermont,John Broom,"John Broom, foulon",77-65,player_event,219,Jah Hatchett personal foul (John Broom draws the foul),2,26.0,foul_drawn,
+6653513,2nd Half,214,00:03,Vermont,Fairfield,Fairfield,Declan Wucherpfennig,"Declan Wucherpfennig, foul personal",79-67,player_event,224,Declan Wucherpfennig personal foul (Will Davies draws the foul),2,3.0,foul_committed,personal
+6653513,2nd Half,215,00:03,Vermont,Fairfield,Vermont,Will Davies,"Will Davies, foulon",79-67,player_event,224,Declan Wucherpfennig personal foul (Will Davies draws the foul),2,3.0,foul_drawn,

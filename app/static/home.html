@@ -39,6 +39,9 @@
       padding: 20px;
       border-radius: 8px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      max-height: 650px;
+      overflow-y: auto;
+      overflow-x: auto;
     }
     #ratingsTable td {
       padding: 6px 10px;
@@ -63,6 +66,269 @@
       font-size: 1.1em;
       color: #666;
     }
+    .team-link {
+    color: #007bff;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.15s ease-in-out;
+    }
+
+  .team-link:hover {
+    color: #0056b3;
+    text-decoration: underline;
+    }
+
+        /* Bracketology section */
+    #bracketology-section {
+      margin-top: 35px;
+      padding: 24px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+
+    .bracket-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 3px solid #f28c28;
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+
+    .bracket-header h2 {
+      margin: 0;
+      color: #222;
+    }
+
+    .bracket-subtitle {
+      color: #666;
+      margin: 7px 0 0;
+    }
+
+    .bracket-season-label {
+      background: #f28c28;
+      color: white;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 5px;
+    }
+
+    .bracket-status {
+      padding: 12px;
+      margin-bottom: 15px;
+      color: #666;
+      background: #f8f9fa;
+      border-radius: 5px;
+    }
+
+    .bracket-summary {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 25px;
+    }
+
+    .bracket-summary-item {
+      flex: 1 1 130px;
+      padding: 14px;
+      background: #f8f9fa;
+      border-left: 4px solid #f28c28;
+      border-radius: 5px;
+    }
+
+    .bracket-summary-value {
+      display: block;
+      font-size: 1.5em;
+      font-weight: 750;
+      color: #222;
+    }
+
+    .bracket-summary-label {
+      font-size: 0.85em;
+      color: #666;
+    }
+
+    .bracket-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .bracket-main h3,
+    .bracket-card h3 {
+      margin-top: 0;
+    }
+
+    .main-bracket {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .bracket-region {
+      min-width: 0;
+      border: 1px solid #dee2e6;
+      border-radius: 7px;
+      overflow: hidden;
+    }
+
+    .bracket-region-title {
+      background: #343a40;
+      color: white;
+      padding: 10px 8px;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    .bracket-seed-row {
+      display: grid;
+      grid-template-columns: 27px minmax(0, 1fr);
+      align-items: center;
+      gap: 5px;
+      min-height: 34px;
+      padding: 5px 7px;
+      border-bottom: 1px solid #eee;
+      font-size: 0.8em;
+    }
+
+    .bracket-seed-row:last-child {
+      border-bottom: none;
+    }
+
+    .bracket-seed-number {
+      color: #777;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .bracket-team-name {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      font-weight: 600;
+    }
+
+    .bracket-team-name a {
+      color: #343a40;
+      text-decoration: none;
+    }
+
+    .bracket-team-name a:hover {
+      color: #e87500;
+      text-decoration: underline;
+    }
+
+    .bracket-play-in {
+      background: #fff3e6;
+    }
+
+    .bracket-play-in .bracket-team-name {
+      color: #a64b00;
+    }
+
+    .bracket-card {
+      padding: 16px;
+      margin-bottom: 18px;
+      border: 1px solid #dee2e6;
+      border-radius: 7px;
+    }
+
+    .play-in-game {
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .play-in-game:last-child {
+      border-bottom: none;
+    }
+
+    .play-in-game-title {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 7px;
+      font-size: 0.82em;
+      color: #777;
+    }
+
+    .play-in-team {
+      padding: 5px 7px;
+      margin: 3px 0;
+      background: #f8f9fa;
+      border-radius: 3px;
+      font-size: 0.9em;
+    }
+
+    .play-in-team a {
+      color: #343a40;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .play-in-team a:hover {
+      color: #e87500;
+      text-decoration: underline;
+    }
+
+    .bubble-team {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+      font-size: 0.9em;
+    }
+
+    .bubble-team:last-child {
+      border-bottom: none;
+    }
+
+    .bubble-rating {
+      color: #777;
+      white-space: nowrap;
+    }
+
+    .bracket-empty {
+      color: #777;
+      font-size: 0.9em;
+      padding: 8px 0;
+    }
+
+    @media (max-width: 1200px) {
+      .bracket-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .bracket-sidebar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 850px) {
+      body {
+        margin: 12px;
+      }
+
+      #bracketology-section {
+        padding: 14px;
+      }
+
+      .main-bracket {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 520px) {
+      .main-bracket,
+      .bracket-sidebar {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -72,7 +338,8 @@
   <div class="year-nav">
     <button id="btn-2024" class="year-btn" onclick="loadSeasonData('2024', this)">2024</button>
     <button id="btn-2025" class="year-btn" onclick="loadSeasonData('2025', this)">2025</button>
-    <button id="btn-2026" class="year-btn active" onclick="loadSeasonData('2026', this)">2026</button>
+    <button id="btn-2026" class="year-btn" onclick="loadSeasonData('2026', this)">2026</button>
+    <button id="btn-2027" class="year-btn active" onclick="loadSeasonData('2027', this)">2027</button>
   </div>
 
   <div class="table-container">
@@ -82,6 +349,54 @@
     </table>
   </div>
 
+    <!-- Bracketology Section -->
+  <section id="bracketology-section">
+      <div class="bracket-header">
+        <div>
+          <h2>Agrest Analytics Bracketology</h2>
+          <p class="bracket-subtitle">
+            Projected NCAA Tournament Field · Powered by Agrest Ratings
+          </p>
+        </div>
+        <span id="bracket-season-label" class="bracket-season-label">2027</span>
+      </div>
+
+      <div id="bracket-status" class="bracket-status">
+        Loading bracketology...
+      </div>
+
+      <div id="bracket-summary" class="bracket-summary"></div>
+
+      <div class="bracket-layout">
+        <div class="bracket-main">
+          <h3>Projected 64-Team Field</h3>
+          <div id="main-bracket" class="main-bracket"></div>
+        </div>
+
+        <aside class="bracket-sidebar">
+          <div class="bracket-card">
+            <h3>Automatic Qualifier Play-Ins</h3>
+            <div id="automatic-play-in-games"></div>
+          </div>
+
+          <div class="bracket-card">
+            <h3>At-Large Play-Ins</h3>
+            <div id="at-large-play-in-games"></div>
+          </div>
+
+          <div class="bracket-card">
+            <h3>First Four Out</h3>
+            <div id="first-four-out"></div>
+          </div>
+
+          <div class="bracket-card">
+            <h3>Next Four Out</h3>
+            <div id="next-four-out"></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
   <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
   <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
@@ -90,6 +405,7 @@
     let dataTableInstance = null;
 
     function loadSeasonData(year, element) {
+      loadBracketology(year);
       document.querySelectorAll('.year-btn').forEach(btn => btn.classList.remove('active'));
       if (element) {
         element.classList.add('active');
@@ -204,7 +520,7 @@
       });
 
       rawKeys.forEach(key => {
-        if (key.toLowerCase() === 'season') return; // Hide season column completely
+        if (key.toLowerCase() === 'season') return; // Hide season column
 
         const keyLower = key.toLowerCase();
         let colWidth = "9%";
@@ -220,10 +536,21 @@
           data: key,
           width: colWidth,
           render: function(val, type, row) {
+            // Return raw numeric/string values for sorting and filtering
             if (type === 'sort' || type === 'type') {
               return !isNaN(val) && val !== "" ? parseFloat(val) : val;
             }
 
+            // Format Team Name as a Link
+            if (key === teamKey) {
+              // Encode team name for clean URL slugs (e.g., "Illinois" -> "Illinois", "Ohio State" -> "Ohio%20State")
+              const teamSlug = encodeURIComponent(val);
+              
+              // Pass the selected season along in the URL
+              return `<a href="/team/${teamSlug}?season=${year}" class="team-link">${val}</a>`;
+            }
+
+            // Format Numerical Stat Cells with Ranks
             if (!isNaN(val) && val !== "") {
               const formattedVal = parseFloat(val).toFixed(2);
               
@@ -235,6 +562,7 @@
               }
               return formattedVal;
             }
+            
             return val;
           }
         });
@@ -263,9 +591,174 @@
       });
     }
 
+        // Load bracketology for the selected season
+    function loadBracketology(year) {
+      const status = document.getElementById('bracket-status');
+      status.textContent = `Loading ${year} bracketology...`;
+
+      document.getElementById('bracket-season-label').textContent = year;
+
+      fetch(`/api/bracketology/${year}`)
+        .then(response => {
+          if (!response.ok) {
+            throw new Error(`Server returned HTTP status ${response.status}`);
+          }
+          return response.json();
+        })
+        .then(data => {
+          renderBracketology(data, year);
+        })
+        .catch(err => {
+          console.error(`Error loading ${year} bracketology:`, err);
+          status.textContent = `Unable to load bracketology: ${err.message}`;
+        });
+    }
+
+    function renderBracketology(data, year) {
+      const status = document.getElementById('bracket-status');
+
+      status.textContent =
+        `Using Agrest adjusted net efficiency ratings for season ${year}.`;
+
+      // Summary cards
+      const summaryItems = [
+        ['64', 'Main Bracket Positions'],
+        [data.automatic_bid_count ?? 0, 'Automatic Bids'],
+        [data.at_large_bid_count ?? 0, 'At-Large Bids'],
+        [
+          (data.automatic_play_in_games?.length || 0) +
+          (data.at_large_play_in_games?.length || 0),
+          'Play-In Games'
+        ]
+      ];
+
+      document.getElementById('bracket-summary').innerHTML =
+        summaryItems.map(([value, label]) => `
+          <div class="bracket-summary-item">
+            <span class="bracket-summary-value">${value}</span>
+            <span class="bracket-summary-label">${label}</span>
+          </div>
+        `).join('');
+
+      // Render the 64 positions in four seed-group columns.
+      // This is a compact field view, not yet a full advancing tournament bracket.
+      const mainField = Array.isArray(data.main_field) ? data.main_field : [];
+      const regions = [
+        { name: 'Seeds 1-4', seeds: mainField.filter(t => t.seed >= 1 && t.seed <= 4) },
+        { name: 'Seeds 5-8', seeds: mainField.filter(t => t.seed >= 5 && t.seed <= 8) },
+        { name: 'Seeds 9-12', seeds: mainField.filter(t => t.seed >= 9 && t.seed <= 12) },
+        { name: 'Seeds 13-16', seeds: mainField.filter(t => t.seed >= 13 && t.seed <= 16) }
+      ];
+
+      document.getElementById('main-bracket').innerHTML =
+        regions.map(region => `
+          <div class="bracket-region">
+            <div class="bracket-region-title">${region.name}</div>
+            ${region.seeds.map(team => {
+              const isPlayIn = team.slot_type === 'Play-in Winner' ||
+                               team.team === 'PLAY IN WINNER';
+
+              const teamName = isPlayIn
+                ? `<span title="Play-in game: ${team.game_id || 'TBD'}">${team.team}</span>`
+                : `<a href="/team/${encodeURIComponent(team.team)}?season=${year}">${team.team}</a>`;
+
+              return `
+                <div class="bracket-seed-row ${isPlayIn ? 'bracket-play-in' : ''}">
+                  <span class="bracket-seed-number">${team.seed}</span>
+                  <span class="bracket-team-name">${teamName}</span>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `).join('');
+
+      // Render preliminary matchups
+      renderPlayInGames(
+        'automatic-play-in-games',
+        data.automatic_play_in_games,
+        'Automatic'
+      );
+
+      renderPlayInGames(
+        'at-large-play-in-games',
+        data.at_large_play_in_games,
+        'At-Large'
+      );
+
+      // Render bubble teams
+      renderBubbleTeams('first-four-out', data.first_four_out);
+      renderBubbleTeams('next-four-out', data.next_four_out);
+    }
+
+    function renderPlayInGames(containerId, games, label) {
+      const container = document.getElementById(containerId);
+
+      if (!Array.isArray(games) || games.length === 0) {
+        container.innerHTML = '<p class="bracket-empty">No games available.</p>';
+        return;
+      }
+
+      container.innerHTML = games.map(game => `
+        <div class="play-in-game" id="game-${game.game_id}">
+          <div class="play-in-game-title">
+            <strong>${label} Play-In · Seed ${game.seed ?? 'TBD'}</strong>
+            <span>${game.game_id}</span>
+          </div>
+          ${renderPlayInTeam(game.team1)}
+          <div style="text-align:center;color:#888;font-size:0.8em;">vs.</div>
+          ${renderPlayInTeam(game.team2)}
+          <div style="font-size:0.8em;color:#777;margin-top:5px;">
+            Average rating: ${
+              Number.isFinite(Number(game.average_net_eff))
+                ? Number(game.average_net_eff).toFixed(2)
+                : 'N/A'
+            }
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderPlayInTeam(team) {
+      if (!team) return '<div class="play-in-team">Team unavailable</div>';
+
+      return `
+        <div class="play-in-team">
+          <a href="/team/${encodeURIComponent(team.team)}?season=${team.season || 2027}">
+            ${team.team}
+          </a>
+          <span style="float:right;color:#777;">
+            ${Number.isFinite(Number(team.net_eff)) ? Number(team.net_eff).toFixed(2) : ''}
+          </span>
+        </div>
+      `;
+    }
+
+    function renderBubbleTeams(containerId, teams) {
+      const container = document.getElementById(containerId);
+
+      if (!Array.isArray(teams) || teams.length === 0) {
+        container.innerHTML = '<p class="bracket-empty">No teams available.</p>';
+        return;
+      }
+
+      container.innerHTML = teams.map(team => `
+        <div class="bubble-team">
+          <span>
+            <a class="team-link" href="/team/${encodeURIComponent(team.team)}">
+              ${team.team}
+            </a>
+            <span style="color:#777;">${team.conference || ''}</span>
+          </span>
+          <span class="bubble-rating">
+            ${Number.isFinite(Number(team.net_eff)) ? Number(team.net_eff).toFixed(2) : ''}
+          </span>
+        </div>
+      `).join('');
+    }
+
     $(document).ready(function() {
-      const initialBtn = document.getElementById('btn-2026');
-      loadSeasonData('2026', initialBtn);
+      const initialBtn = document.getElementById('btn-2027');
+      loadSeasonData('2027', initialBtn);
     });
   </script>
 </body>

@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653012,1st Half,2,19:47,American,Clemson,Clemson,Cole Certa,"Cole Certa, turnover badpass",0-0,player_event,2,Cole Certa turnover (bad pass),1,1187.0,turnover,player,bad_pass
+6653012,1st Half,54,14:16,American,Clemson,American,Greg Jones,"Greg Jones, turnover badpass",13-6,player_event,62,Greg Jones turnover (bad pass),1,856.0,turnover,player,bad_pass
+6653012,1st Half,58,13:55,American,Clemson,Clemson,Trent Steinour,"Trent Steinour, turnover badpass",13-6,player_event,65,Trent Steinour turnover (bad pass),1,835.0,turnover,player,bad_pass
+6653012,1st Half,80,12:03,American,Clemson,American,Julen Iturbe,"Julen Iturbe, turnover out of bounds",13-10,player_event,90,Julen Iturbe turnover (out of bounds),1,723.0,turnover,player,other
+6653012,1st Half,103,10:18,American,Clemson,American,Madden Collins,"Madden Collins, turnover badpass",15-14,player_event,114,Madden Collins turnover (bad pass),1,618.0,turnover,player,bad_pass
+6653012,1st Half,142,07:04,American,Clemson,American,Kade Sebastian,"Kade Sebastian, turnover badpass",20-22,player_event,155,Kade Sebastian turnover (bad pass),1,424.0,turnover,player,bad_pass
+6653012,1st Half,143,06:52,American,Clemson,Clemson,Dallas Thomas,"Dallas Thomas, turnover offensive",20-22,player_event,156,Dallas Thomas turnover (offensive foul),1,412.0,turnover,player,offensive
+6653012,1st Half,163,05:09,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, turnover lostball",24-26,player_event,176,Ace Buckner turnover (lost ball),1,309.0,turnover,player,lost_ball
+6653012,1st Half,175,04:33,American,Clemson,American,Julen Iturbe,"Julen Iturbe, turnover badpass",24-26,player_event,191,Julen Iturbe turnover (bad pass),1,273.0,turnover,player,bad_pass
+6653012,1st Half,184,03:41,American,Clemson,American,Kade Sebastian,"Kade Sebastian, turnover lostball",24-28,player_event,199,Kade Sebastian turnover (lost ball),1,221.0,turnover,player,lost_ball
+6653012,2nd Half,21,18:45,American,Clemson,American,Matt Mayock,"Matt Mayock, turnover lostball",41-42,player_event,23,Matt Mayock turnover (lost ball),2,1125.0,turnover,player,lost_ball
+6653012,2nd Half,23,18:45,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, turnover badpass",41-42,player_event,25,Ace Buckner turnover (bad pass),2,1125.0,turnover,player,bad_pass
+6653012,2nd Half,25,18:16,American,Clemson,American,Julen Iturbe,"Julen Iturbe, turnover badpass",41-42,player_event,27,Julen Iturbe turnover (bad pass),2,1096.0,turnover,player,bad_pass
+6653012,2nd Half,28,18:06,American,Clemson,Clemson,David Fuchs,"David Fuchs, turnover lostball",41-42,player_event,30,David Fuchs turnover (lost ball),2,1086.0,turnover,player,lost_ball
+6653012,2nd Half,56,16:53,American,Clemson,Clemson,Dylan Faulkner,"Dylan Faulkner, turnover lostball",41-45,player_event,59,Dylan Faulkner turnover (lost ball),2,1013.0,turnover,player,lost_ball
+6653012,2nd Half,80,15:26,American,Clemson,Clemson,Liutauras Lelevicius,"Liutauras Lelevicius, turnover badpass",46-50,player_event,83,Liutauras Lelevicius turnover (bad pass),2,926.0,turnover,player,bad_pass
+6653012,2nd Half,92,14:58,American,Clemson,American,DJ Sandi,"DJ Sandi, turnover badpass",46-50,player_event,96,DJ Sandi turnover (bad pass),2,898.0,turnover,player,bad_pass
+6653012,2nd Half,145,10:32,American,Clemson,American,Wyatt Nausadis,"Wyatt Nausadis, turnover badpass",52-63,player_event,149,Wyatt Nausadis turnover (bad pass),2,632.0,turnover,player,bad_pass
+6653012,2nd Half,165,08:20,American,Clemson,American,Dean Hogans,"Dean Hogans, turnover lostball",57-65,player_event,170,Dean Hogans turnover (lost ball),2,500.0,turnover,player,lost_ball
+6653012,2nd Half,209,05:37,American,Clemson,Clemson,Ace Buckner,"Ace Buckner, turnover offensive",62-72,player_event,214,Ace Buckner turnover (offensive foul),2,337.0,turnover,player,offensive
+6653012,2nd Half,243,00:59,American,Clemson,Clemson,Chase Thompson,"Chase Thompson, turnover lostball",70-80,player_event,253,Chase Thompson turnover (lost ball),2,59.0,turnover,player,lost_ball
+6653012,2nd Half,245,00:56,American,Clemson,American,Julen Iturbe,"Julen Iturbe, turnover traveling",70-80,player_event,255,Julen Iturbe turnover (traveling),2,56.0,turnover,player,travel
+6653012,2nd Half,252,00:03,American,Clemson,Clemson,Tigers,"Tigers, turnover shot clock violation",73-82,player_event,260,Tigers turnover (shot clock violation),2,3.0,turnover,player,other

@@ -1,0 +1,65 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6652588,1st Half,16,17:57,Brown,Lehigh,Brown,Jerrell Barron Jr.,"Jerrell Barron Jr., foul personal",4-4,player_event,17,Jerrell Barron Jr. personal foul (Jalen Vazquez draws the foul),1,1077.0,foul_committed,personal
+6652588,1st Half,17,17:57,Brown,Lehigh,Lehigh,Jalen Vazquez,"Jalen Vazquez, foulon",4-4,player_event,17,Jerrell Barron Jr. personal foul (Jalen Vazquez draws the foul),1,1077.0,foul_drawn,
+6652588,1st Half,20,17:39,Brown,Lehigh,Lehigh,Edouard Benoit,"Edouard Benoit, foul shooting",4-4,player_event,21,Edouard Benoit shooting foul (N'famara Dabo draws the foul),1,1059.0,foul_committed,shooting
+6652588,1st Half,21,17:39,Brown,Lehigh,Brown,N'famara Dabo,"N'famara Dabo, foulon",4-4,player_event,21,Edouard Benoit shooting foul (N'famara Dabo draws the foul),1,1059.0,foul_drawn,
+6652588,1st Half,36,15:55,Brown,Lehigh,Lehigh,Peter Kramer,"Peter Kramer, foul personal",6-9,player_event,38,Peter Kramer personal foul (Jerrell Barron Jr. draws the foul),1,955.0,foul_committed,personal
+6652588,1st Half,37,15:55,Brown,Lehigh,Brown,Jerrell Barron Jr.,"Jerrell Barron Jr., foulon",6-9,player_event,38,Peter Kramer personal foul (Jerrell Barron Jr. draws the foul),1,955.0,foul_drawn,
+6652588,1st Half,50,14:56,Brown,Lehigh,Brown,Timothy Bollin,"Timothy Bollin, foul shooting",6-11,player_event,52,Timothy Bollin shooting foul (Edouard Benoit draws the foul),1,896.0,foul_committed,shooting
+6652588,1st Half,51,14:56,Brown,Lehigh,Lehigh,Edouard Benoit,"Edouard Benoit, foulon",6-11,player_event,52,Timothy Bollin shooting foul (Edouard Benoit draws the foul),1,896.0,foul_drawn,
+6652588,1st Half,64,13:59,Brown,Lehigh,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, foul personal",9-14,player_event,68,Jeremiah Jenkins personal foul (Joshua Ingram draws the foul),1,839.0,foul_committed,personal
+6652588,1st Half,65,13:59,Brown,Lehigh,Lehigh,Joshua Ingram,"Joshua Ingram, foulon",9-14,player_event,68,Jeremiah Jenkins personal foul (Joshua Ingram draws the foul),1,839.0,foul_drawn,
+6652588,1st Half,80,13:21,Brown,Lehigh,Brown,Brady Loughlin,"Brady Loughlin, foul personal",9-14,player_event,85,Brady Loughlin personal foul (Joshua Ingram draws the foul),1,801.0,foul_committed,personal
+6652588,1st Half,81,13:21,Brown,Lehigh,Lehigh,Joshua Ingram,"Joshua Ingram, foulon",9-14,player_event,85,Brady Loughlin personal foul (Joshua Ingram draws the foul),1,801.0,foul_drawn,
+6652588,1st Half,92,12:19,Brown,Lehigh,Lehigh,Caleb Thomas,"Caleb Thomas, foul personal",9-14,player_event,99,Caleb Thomas personal foul (David Rochester draws the foul),1,739.0,foul_committed,personal
+6652588,1st Half,93,12:19,Brown,Lehigh,Brown,David Rochester,"David Rochester, foulon",9-14,player_event,99,Caleb Thomas personal foul (David Rochester draws the foul),1,739.0,foul_drawn,
+6652588,1st Half,105,11:15,Brown,Lehigh,Lehigh,Ralfs Rudusans,"Ralfs Rudusans, foul shooting",11-14,player_event,113,Ralfs Rudusans shooting foul (David Rochester draws the foul),1,675.0,foul_committed,shooting
+6652588,1st Half,106,11:15,Brown,Lehigh,Brown,David Rochester,"David Rochester, foulon",11-14,player_event,113,Ralfs Rudusans shooting foul (David Rochester draws the foul),1,675.0,foul_drawn,
+6652588,1st Half,141,08:13,Brown,Lehigh,Brown,Rykan Woo,"Rykan Woo, foul personal",15-17,player_event,153,Rykan Woo personal foul (Joshua Ingram draws the foul),1,493.0,foul_committed,personal
+6652588,1st Half,142,08:13,Brown,Lehigh,Lehigh,Joshua Ingram,"Joshua Ingram, foulon",15-17,player_event,153,Rykan Woo personal foul (Joshua Ingram draws the foul),1,493.0,foul_drawn,
+6652588,1st Half,175,05:48,Brown,Lehigh,Lehigh,Andrew Urosevic,"Andrew Urosevic, foul shooting",15-17,player_event,193,Andrew Urosevic shooting foul (Wyatt DeGraaf draws the foul),1,348.0,foul_committed,shooting
+6652588,1st Half,176,05:48,Brown,Lehigh,Brown,Wyatt DeGraaf,"Wyatt DeGraaf, foulon",15-17,player_event,193,Andrew Urosevic shooting foul (Wyatt DeGraaf draws the foul),1,348.0,foul_drawn,
+6652588,1st Half,185,05:32,Brown,Lehigh,Brown,Ray Cuevas,"Ray Cuevas, foul personal",15-17,player_event,202,Ray Cuevas personal foul (Chris Tshibola draws the foul),1,332.0,foul_committed,personal
+6652588,1st Half,186,05:32,Brown,Lehigh,Lehigh,Chris Tshibola,"Chris Tshibola, foulon",15-17,player_event,202,Ray Cuevas personal foul (Chris Tshibola draws the foul),1,332.0,foul_drawn,
+6652588,1st Half,197,05:08,Brown,Lehigh,Brown,David Rochester,"David Rochester, foul personal",17-19,player_event,213,David Rochester personal foul (Ralfs Rudusans draws the foul),1,308.0,foul_committed,personal
+6652588,1st Half,198,05:08,Brown,Lehigh,Lehigh,Ralfs Rudusans,"Ralfs Rudusans, foulon",17-19,player_event,213,David Rochester personal foul (Ralfs Rudusans draws the foul),1,308.0,foul_drawn,
+6652588,1st Half,203,04:35,Brown,Lehigh,Brown,David Rochester,"David Rochester, foul personal",17-19,player_event,218,David Rochester personal foul (Ralfs Rudusans draws the foul),1,275.0,foul_committed,personal
+6652588,1st Half,204,04:35,Brown,Lehigh,Lehigh,Ralfs Rudusans,"Ralfs Rudusans, foulon",17-19,player_event,218,David Rochester personal foul (Ralfs Rudusans draws the foul),1,275.0,foul_drawn,
+6652588,1st Half,230,02:38,Brown,Lehigh,Lehigh,Caesar Burrows,"Caesar Burrows, foul shooting",24-23,player_event,245,Caesar Burrows shooting foul (Rykan Woo draws the foul),1,158.0,foul_committed,shooting
+6652588,1st Half,231,02:38,Brown,Lehigh,Brown,Rykan Woo,"Rykan Woo, foulon",24-23,player_event,245,Caesar Burrows shooting foul (Rykan Woo draws the foul),1,158.0,foul_drawn,
+6652588,2nd Half,24,16:51,Brown,Lehigh,Lehigh,Peter Kramer,"Peter Kramer, foul personal",34-36,player_event,27,Peter Kramer personal foul (Brady Loughlin draws the foul),2,1011.0,foul_committed,personal
+6652588,2nd Half,25,16:51,Brown,Lehigh,Brown,Brady Loughlin,"Brady Loughlin, foulon",34-36,player_event,27,Peter Kramer personal foul (Brady Loughlin draws the foul),2,1011.0,foul_drawn,
+6652588,2nd Half,29,16:13,Brown,Lehigh,Brown,N'famara Dabo,"N'famara Dabo, foul shooting",36-36,player_event,31,N'famara Dabo shooting foul (Hank Alvey draws the foul),2,973.0,foul_committed,shooting
+6652588,2nd Half,30,16:13,Brown,Lehigh,Lehigh,Hank Alvey,"Hank Alvey, foulon",36-36,player_event,31,N'famara Dabo shooting foul (Hank Alvey draws the foul),2,973.0,foul_drawn,
+6652588,2nd Half,45,15:10,Brown,Lehigh,Brown,Brady Loughlin,"Brady Loughlin, foul personal",36-38,player_event,48,Brady Loughlin personal foul (Alfredo Addesa draws the foul),2,910.0,foul_committed,personal
+6652588,2nd Half,46,15:10,Brown,Lehigh,Lehigh,Alfredo Addesa,"Alfredo Addesa, foulon",36-38,player_event,48,Brady Loughlin personal foul (Alfredo Addesa draws the foul),2,910.0,foul_drawn,
+6652588,2nd Half,59,13:48,Brown,Lehigh,Brown,Isaiah Langham,"Isaiah Langham, foul shooting",40-38,player_event,62,Isaiah Langham shooting foul (Joshua Ingram draws the foul),2,828.0,foul_committed,shooting
+6652588,2nd Half,60,13:48,Brown,Lehigh,Lehigh,Joshua Ingram,"Joshua Ingram, foulon",40-38,player_event,62,Isaiah Langham shooting foul (Joshua Ingram draws the foul),2,828.0,foul_drawn,
+6652588,2nd Half,72,12:58,Brown,Lehigh,Brown,Wyatt DeGraaf,"Wyatt DeGraaf, foul personal",42-40,player_event,76,Wyatt DeGraaf personal foul (Caleb Thomas draws the foul),2,778.0,foul_committed,personal
+6652588,2nd Half,73,12:58,Brown,Lehigh,Lehigh,Caleb Thomas,"Caleb Thomas, foulon",42-40,player_event,76,Wyatt DeGraaf personal foul (Caleb Thomas draws the foul),2,778.0,foul_drawn,
+6652588,2nd Half,88,12:06,Brown,Lehigh,Brown,N'famara Dabo,"N'famara Dabo, foul personal",42-40,player_event,94,N'famara Dabo personal foul (Hank Alvey draws the foul),2,726.0,foul_committed,personal
+6652588,2nd Half,89,12:06,Brown,Lehigh,Lehigh,Hank Alvey,"Hank Alvey, foulon",42-40,player_event,94,N'famara Dabo personal foul (Hank Alvey draws the foul),2,726.0,foul_drawn,
+6652588,2nd Half,94,11:52,Brown,Lehigh,Lehigh,Ralfs Rudusans,"Ralfs Rudusans, foul personal",42-40,player_event,100,Ralfs Rudusans personal foul (Wyatt DeGraaf draws the foul),2,712.0,foul_committed,personal
+6652588,2nd Half,95,11:52,Brown,Lehigh,Brown,Wyatt DeGraaf,"Wyatt DeGraaf, foulon",42-40,player_event,100,Ralfs Rudusans personal foul (Wyatt DeGraaf draws the foul),2,712.0,foul_drawn,
+6652588,2nd Half,112,10:44,Brown,Lehigh,Lehigh,Hank Alvey,"Hank Alvey, foul shooting",45-40,player_event,119,Hank Alvey shooting foul (Timothy Bollin draws the foul),2,644.0,foul_committed,shooting
+6652588,2nd Half,113,10:44,Brown,Lehigh,Brown,Timothy Bollin,"Timothy Bollin, foulon",45-40,player_event,119,Hank Alvey shooting foul (Timothy Bollin draws the foul),2,644.0,foul_drawn,
+6652588,2nd Half,121,09:41,Brown,Lehigh,Brown,Brady Loughlin,"Brady Loughlin, foul personal",47-42,player_event,127,Brady Loughlin personal foul (Chris Tshibola draws the foul),2,581.0,foul_committed,personal
+6652588,2nd Half,122,09:41,Brown,Lehigh,Lehigh,Chris Tshibola,"Chris Tshibola, foulon",47-42,player_event,127,Brady Loughlin personal foul (Chris Tshibola draws the foul),2,581.0,foul_drawn,
+6652588,2nd Half,140,07:51,Brown,Lehigh,Brown,Timothy Bollin,"Timothy Bollin, foul shooting",51-48,player_event,148,Timothy Bollin shooting foul (Edouard Benoit draws the foul),2,471.0,foul_committed,shooting
+6652588,2nd Half,141,07:51,Brown,Lehigh,Lehigh,Edouard Benoit,"Edouard Benoit, foulon",51-48,player_event,148,Timothy Bollin shooting foul (Edouard Benoit draws the foul),2,471.0,foul_drawn,
+6652588,2nd Half,146,07:03,Brown,Lehigh,Brown,Jerrell Barron Jr.,"Jerrell Barron Jr., foul personal",51-49,player_event,155,Jerrell Barron Jr. personal foul (Hank Alvey draws the foul),2,423.0,foul_committed,personal
+6652588,2nd Half,147,07:03,Brown,Lehigh,Lehigh,Hank Alvey,"Hank Alvey, foulon",51-49,player_event,155,Jerrell Barron Jr. personal foul (Hank Alvey draws the foul),2,423.0,foul_drawn,
+6652588,2nd Half,177,04:17,Brown,Lehigh,Brown,Ray Cuevas,"Ray Cuevas, foul personal",58-53,player_event,188,Ray Cuevas personal foul (Joshua Ingram draws the foul),2,257.0,foul_committed,personal
+6652588,2nd Half,178,04:17,Brown,Lehigh,Lehigh,Joshua Ingram,"Joshua Ingram, foulon",58-53,player_event,188,Ray Cuevas personal foul (Joshua Ingram draws the foul),2,257.0,foul_drawn,
+6652588,2nd Half,190,03:54,Brown,Lehigh,Lehigh,Edouard Benoit,"Edouard Benoit, foul shooting",58-53,player_event,200,Edouard Benoit shooting foul (Timothy Bollin draws the foul),2,234.0,foul_committed,shooting
+6652588,2nd Half,191,03:54,Brown,Lehigh,Brown,Timothy Bollin,"Timothy Bollin, foulon",58-53,player_event,200,Edouard Benoit shooting foul (Timothy Bollin draws the foul),2,234.0,foul_drawn,
+6652588,2nd Half,205,02:02,Brown,Lehigh,Brown,Timothy Bollin,"Timothy Bollin, foul personal",61-53,player_event,216,Timothy Bollin personal foul (Edouard Benoit draws the foul),2,122.0,foul_committed,personal
+6652588,2nd Half,206,02:02,Brown,Lehigh,Lehigh,Edouard Benoit,"Edouard Benoit, foulon",61-53,player_event,216,Timothy Bollin personal foul (Edouard Benoit draws the foul),2,122.0,foul_drawn,
+6652588,2nd Half,218,00:56,Brown,Lehigh,Lehigh,Joshua Ingram,"Joshua Ingram, foul personal",61-55,player_event,229,Joshua Ingram personal foul (Ray Cuevas draws the foul),2,56.0,foul_committed,personal
+6652588,2nd Half,219,00:56,Brown,Lehigh,Brown,Ray Cuevas,"Ray Cuevas, foulon",61-55,player_event,229,Joshua Ingram personal foul (Ray Cuevas draws the foul),2,56.0,foul_drawn,
+6652588,2nd Half,222,00:53,Brown,Lehigh,Lehigh,Joshua Ingram,"Joshua Ingram, foul personal",61-55,player_event,232,Joshua Ingram personal foul (Ray Cuevas draws the foul),2,53.0,foul_committed,personal
+6652588,2nd Half,223,00:53,Brown,Lehigh,Brown,Ray Cuevas,"Ray Cuevas, foulon",61-55,player_event,232,Joshua Ingram personal foul (Ray Cuevas draws the foul),2,53.0,foul_drawn,
+6652588,2nd Half,226,00:36,Brown,Lehigh,Lehigh,Jalen Vazquez,"Jalen Vazquez, foul personal",63-55,player_event,236,Jalen Vazquez personal foul (Jeremiah Jenkins draws the foul),2,36.0,foul_committed,personal
+6652588,2nd Half,227,00:36,Brown,Lehigh,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, foulon",63-55,player_event,236,Jalen Vazquez personal foul (Jeremiah Jenkins draws the foul),2,36.0,foul_drawn,
+6652588,2nd Half,234,00:17,Brown,Lehigh,Lehigh,Chris Tshibola,"Chris Tshibola, foul personal",64-55,player_event,243,Chris Tshibola personal foul (Jeremiah Jenkins draws the foul),2,17.0,foul_committed,personal
+6652588,2nd Half,235,00:17,Brown,Lehigh,Brown,Jeremiah Jenkins,"Jeremiah Jenkins, foulon",64-55,player_event,243,Chris Tshibola personal foul (Jeremiah Jenkins draws the foul),2,17.0,foul_drawn,

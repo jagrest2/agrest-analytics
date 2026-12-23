@@ -1,0 +1,3 @@
+team,total_seconds,players,expected_seconds,seconds_delta,total_minutes,validation
+California Baptist,,,12000,,,FAIL
+Oregon St.,12000.0,11.0,12000,0.0,200.0,PASS

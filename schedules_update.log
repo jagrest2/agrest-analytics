@@ -1,0 +1,229 @@
+============================================================
+Agrest Analytics Schedule Update — Season 2027
+Database: C:\Users\Josh Agrest\Desktop\agrest_analytics\app\schedules.db
+============================================================
+Fetching 2026-11-01 through 2026-12-15...
+  Retrieved 2,248 games.
+Fetching 2026-12-16 through 2027-01-15...
+  Retrieved 1,305 games.
+Fetching 2027-01-16 through 2027-02-15...
+  Retrieved 1,516 games.
+Fetching 2027-02-16 through 2027-04-30...
+  Retrieved 870 games.
+
+========== FETCH SUMMARY ==========
+Date-range records: 5,939
+Duplicate records removed: 0
+Total unique games: 5,939
+Team-specific requests: 0
+Total API requests used: 4
+===================================
+
+
+ILLINOIS-MISSOURI RAW API RECORD:
+{'id': 373224, 'sourceId': '401913533', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2026-12-20T05:00:00.000Z', 'startTimeTbd': True, 'neutralSite': True, 'conferenceGame': False, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 177, 'homeTeam': 'Missouri', 'homeConferenceId': 24.0, 'homeConference': 'SEC', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1500.0, 'homeTeamEloEnd': nan, 'awayTeamId': 118, 'awayTeam': 'Illinois', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1500.0, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 286.0, 'venue': 'Mizzou Arena', 'city': 'Columbia', 'state': 'MO'}
+
+ILLINOIS-WISCONSIN RAW API RECORD:
+{'id': 376323, 'sourceId': '401921836', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2027-01-03T01:00:00.000Z', 'startTimeTbd': False, 'neutralSite': False, 'conferenceGame': True, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 355, 'homeTeam': 'Wisconsin', 'homeConferenceId': 10.0, 'homeConference': 'Big Ten', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1500.0, 'homeTeamEloEnd': nan, 'awayTeamId': 118, 'awayTeam': 'Illinois', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1500.0, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 142.0, 'venue': 'Kohl Center', 'city': 'Madison', 'state': 'WI'}
+
+ILLINOIS-WISCONSIN RAW API RECORD:
+{'id': 377789, 'sourceId': '401921870', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2027-02-28T18:30:00.000Z', 'startTimeTbd': False, 'neutralSite': False, 'conferenceGame': True, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 118, 'homeTeam': 'Illinois', 'homeConferenceId': 10.0, 'homeConference': 'Big Ten', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1500.0, 'homeTeamEloEnd': nan, 'awayTeamId': 355, 'awayTeam': 'Wisconsin', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1500.0, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 149.0, 'venue': 'State Farm Center', 'city': 'Champaign', 'state': 'IL'}
+ILLINOIS-FDU API DATE: '2026-11-03T01:00:00.000Z'
+Fairleigh Dickinson @ Illinois | 2026-11-03T01:00:00.000Z | TBD: False
+Pennsylvania @ Illinois | 2026-11-06T01:30:00.000Z | TBD: False
+Illinois @ Texas Tech | 2026-11-11T01:00:00.000Z | TBD: False
+Sam Houston @ Illinois | 2026-11-14T00:00:00.000Z | TBD: False
+Illinois @ Duke | 2026-11-18T00:00:00.000Z | TBD: False
+Eastern Illinois @ Illinois | 2026-11-21T02:00:00.000Z | TBD: False
+Winthrop @ Illinois | 2026-11-24T01:00:00.000Z | TBD: False
+Western Kentucky @ Illinois | 2026-11-27T23:00:00.000Z | TBD: False
+Illinois @ UConn | 2026-12-04T05:00:00.000Z | TBD: True
+Illinois @ Minnesota | 2026-12-09T00:00:00.000Z | TBD: False
+Penn State @ Illinois | 2026-12-12T19:00:00.000Z | TBD: False
+Illinois @ Missouri | 2026-12-20T05:00:00.000Z | TBD: True
+Illinois @ Seattle U | 2026-12-29T05:00:00.000Z | TBD: True
+Illinois @ Wisconsin | 2027-01-03T01:00:00.000Z | TBD: False
+Purdue @ Illinois | 2027-01-06T02:00:00.000Z | TBD: False
+Ohio State @ Illinois | 2027-01-09T21:00:00.000Z | TBD: False
+Illinois @ Northwestern | 2027-01-14T02:00:00.000Z | TBD: False
+Illinois @ Maryland | 2027-01-16T19:00:00.000Z | TBD: False
+Nebraska @ Illinois | 2027-01-20T02:00:00.000Z | TBD: False
+Illinois @ Indiana | 2027-01-24T17:00:00.000Z | TBD: False
+USC @ Illinois | 2027-01-28T02:00:00.000Z | TBD: False
+Illinois @ North Carolina | 2027-01-30T05:00:00.000Z | TBD: True
+UCLA @ Illinois | 2027-02-03T02:00:00.000Z | TBD: False
+Illinois @ Michigan State | 2027-02-05T05:00:00.000Z | TBD: True
+Illinois @ Michigan | 2027-02-10T00:00:00.000Z | TBD: False
+Illinois @ Purdue | 2027-02-13T01:00:00.000Z | TBD: False
+Northwestern @ Illinois | 2027-02-17T02:00:00.000Z | TBD: False
+Illinois @ Oregon | 2027-02-20T22:00:00.000Z | TBD: False
+Illinois @ Washington | 2027-02-24T03:00:00.000Z | TBD: False
+Wisconsin @ Illinois | 2027-02-28T18:30:00.000Z | TBD: False
+Illinois @ Rutgers | 2027-03-03T23:30:00.000Z | TBD: False
+Iowa @ Illinois | 2027-03-07T01:00:00.000Z | TBD: False
+
+QUEENS-WINTHROP NORMALIZATION CHECK:
+game_id  season       date         home_team away_team  home_score  away_score home_result away_result  completed tournament gametype notes
+ 374558    2027 2026-11-02 Queens University  Winthrop       103.0        98.0           W           L          1       None      STD  None
+
+============================================================
+SCHEDULE DATA VALIDATION
+============================================================
+Games: 5,939
+Expected team schedule rows: 11,878
+Actual team schedule rows:   11,878
+Games with exactly two team rows: 5,939/5,939
+Duplicate team/game rows: 0
+Completed team rows checked: 794
+Home/away mirror errors: 0
+Cumulative record mismatches: 0
+Uncompleted games: 5,542
+Rows with missing opponents: 0
+Rows with missing dates: 0
+
+------------------------------------------------------------
+VALIDATION PASSED
+  NOTE: 5542 games are not marked completed; they will not affect team records.
+============================================================
+
+Database saved to: C:\Users\Josh Agrest\Desktop\agrest_analytics\app\schedules.db
+Unique games saved: 5939
+Team schedule rows saved: 11878
+Teams represented: 739
+
+Schedule update completed.
+============================================================
+Agrest Analytics Schedule Update — Season 2027
+Database: C:\Users\Josh Agrest\Desktop\agrest_analytics\app\schedules.db
+============================================================
+Fetching 2026-11-01 through 2026-12-15...
+  Retrieved 2,248 games.
+Fetching 2026-12-16 through 2027-01-15...
+  Retrieved 1,305 games.
+Fetching 2027-01-16 through 2027-02-15...
+  Retrieved 1,516 games.
+Fetching 2027-02-16 through 2027-04-30...
+  Retrieved 870 games.
+
+========== FETCH SUMMARY ==========
+Date-range records: 5,939
+Duplicate records removed: 0
+Total unique games: 5,939
+Team-specific requests: 0
+Total API requests used: 4
+===================================
+
+
+ILLINOIS-MISSOURI RAW API RECORD:
+{'id': 373224, 'sourceId': '401913533', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2026-12-20T05:00:00.000Z', 'startTimeTbd': True, 'neutralSite': True, 'conferenceGame': False, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 177, 'homeTeam': 'Missouri', 'homeConferenceId': 24.0, 'homeConference': 'SEC', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1500.0, 'homeTeamEloEnd': nan, 'awayTeamId': 118, 'awayTeam': 'Illinois', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1500.0, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 286.0, 'venue': 'Mizzou Arena', 'city': 'Columbia', 'state': 'MO'}
+
+ILLINOIS-WISCONSIN RAW API RECORD:
+{'id': 376323, 'sourceId': '401921836', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2027-01-03T01:00:00.000Z', 'startTimeTbd': False, 'neutralSite': False, 'conferenceGame': True, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 355, 'homeTeam': 'Wisconsin', 'homeConferenceId': 10.0, 'homeConference': 'Big Ten', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1500.0, 'homeTeamEloEnd': nan, 'awayTeamId': 118, 'awayTeam': 'Illinois', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1500.0, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 142.0, 'venue': 'Kohl Center', 'city': 'Madison', 'state': 'WI'}
+
+ILLINOIS-WISCONSIN RAW API RECORD:
+{'id': 377789, 'sourceId': '401921870', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2027-02-28T18:30:00.000Z', 'startTimeTbd': False, 'neutralSite': False, 'conferenceGame': True, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 118, 'homeTeam': 'Illinois', 'homeConferenceId': 10.0, 'homeConference': 'Big Ten', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1500.0, 'homeTeamEloEnd': nan, 'awayTeamId': 355, 'awayTeam': 'Wisconsin', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1500.0, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 149.0, 'venue': 'State Farm Center', 'city': 'Champaign', 'state': 'IL'}
+ILLINOIS-FDU API DATE: '2026-11-03T01:00:00.000Z'
+Fairleigh Dickinson @ Illinois | 2026-11-03T01:00:00.000Z | TBD: False
+Pennsylvania @ Illinois | 2026-11-06T01:30:00.000Z | TBD: False
+Illinois @ Texas Tech | 2026-11-11T01:00:00.000Z | TBD: False
+Sam Houston @ Illinois | 2026-11-14T00:00:00.000Z | TBD: False
+Illinois @ Duke | 2026-11-18T00:00:00.000Z | TBD: False
+Eastern Illinois @ Illinois | 2026-11-21T02:00:00.000Z | TBD: False
+Winthrop @ Illinois | 2026-11-24T01:00:00.000Z | TBD: False
+Western Kentucky @ Illinois | 2026-11-27T23:00:00.000Z | TBD: False
+Illinois @ UConn | 2026-12-04T05:00:00.000Z | TBD: True
+Illinois @ Minnesota | 2026-12-09T00:00:00.000Z | TBD: False
+Penn State @ Illinois | 2026-12-12T19:00:00.000Z | TBD: False
+Illinois @ Missouri | 2026-12-20T05:00:00.000Z | TBD: True
+Illinois @ Seattle U | 2026-12-29T05:00:00.000Z | TBD: True
+Illinois @ Wisconsin | 2027-01-03T01:00:00.000Z | TBD: False
+Purdue @ Illinois | 2027-01-06T02:00:00.000Z | TBD: False
+Ohio State @ Illinois | 2027-01-09T21:00:00.000Z | TBD: False
+Illinois @ Northwestern | 2027-01-14T02:00:00.000Z | TBD: False
+Illinois @ Maryland | 2027-01-16T19:00:00.000Z | TBD: False
+Nebraska @ Illinois | 2027-01-20T02:00:00.000Z | TBD: False
+Illinois @ Indiana | 2027-01-24T17:00:00.000Z | TBD: False
+USC @ Illinois | 2027-01-28T02:00:00.000Z | TBD: False
+Illinois @ North Carolina | 2027-01-30T05:00:00.000Z | TBD: True
+UCLA @ Illinois | 2027-02-03T02:00:00.000Z | TBD: False
+Illinois @ Michigan State | 2027-02-05T05:00:00.000Z | TBD: True
+Illinois @ Michigan | 2027-02-10T00:00:00.000Z | TBD: False
+Illinois @ Purdue | 2027-02-13T01:00:00.000Z | TBD: False
+Northwestern @ Illinois | 2027-02-17T02:00:00.000Z | TBD: False
+Illinois @ Oregon | 2027-02-20T22:00:00.000Z | TBD: False
+Illinois @ Washington | 2027-02-24T03:00:00.000Z | TBD: False
+Wisconsin @ Illinois | 2027-02-28T18:30:00.000Z | TBD: False
+Illinois @ Rutgers | 2027-03-03T23:30:00.000Z | TBD: False
+Iowa @ Illinois | 2027-03-07T01:00:00.000Z | TBD: False
+
+QUEENS-WINTHROP NORMALIZATION CHECK:
+game_id  season       date         home_team away_team  home_score  away_score home_result away_result  completed tournament gametype notes
+ 374558    2027 2026-11-02 Queens University  Winthrop       103.0        98.0           W           L          1       None      STD  None
+
+============================================================
+SCHEDULE DATA VALIDATION
+============================================================
+Games: 5,939
+Expected team schedule rows: 11,878
+Actual team schedule rows:   11,878
+Games with exactly two team rows: 5,939/5,939
+Duplicate team/game rows: 0
+Completed team rows checked: 794
+Home/away mirror errors: 0
+Cumulative record mismatches: 0
+Uncompleted games: 5,542
+Rows with missing opponents: 0
+Rows with missing dates: 0
+
+------------------------------------------------------------
+VALIDATION PASSED
+  NOTE: 5542 games are not marked completed; they will not affect team records.
+============================================================
+
+Database saved to: C:\Users\Josh Agrest\Desktop\agrest_analytics\app\schedules.db
+Unique games saved: 5939
+Team schedule rows saved: 11878
+Teams represented: 739
+
+Schedule update completed.
+============================================================
+Agrest Analytics Schedule Update — Season 2027
+Database: C:\Users\Josh Agrest\Desktop\agrest_analytics\app\schedules.db
+============================================================
+Fetching 2026-11-01 through 2026-12-15...
+  Retrieved 2,253 games.
+Fetching 2026-12-16 through 2027-01-15...
+  Retrieved 1,305 games.
+Fetching 2027-01-16 through 2027-02-15...
+  Retrieved 1,516 games.
+Fetching 2027-02-16 through 2027-04-30...
+  Retrieved 870 games.
+
+========== FETCH SUMMARY ==========
+Date-range records: 5,944
+Duplicate records removed: 0
+Total unique games: 5,944
+Team-specific requests: 0
+Total API requests used: 4
+===================================
+
+
+ILLINOIS-MISSOURI RAW API RECORD:
+{'id': 373224, 'sourceId': '401913533', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2026-12-20T05:00:00.000Z', 'startTimeTbd': True, 'neutralSite': True, 'conferenceGame': False, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 177, 'homeTeam': 'Missouri', 'homeConferenceId': 24.0, 'homeConference': 'SEC', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1890, 'homeTeamEloEnd': nan, 'awayTeamId': 118, 'awayTeam': 'Illinois', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1929, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 286.0, 'venue': 'Mizzou Arena', 'city': 'Columbia', 'state': 'MO'}
+
+ILLINOIS-WISCONSIN RAW API RECORD:
+{'id': 376323, 'sourceId': '401921836', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2027-01-03T01:00:00.000Z', 'startTimeTbd': False, 'neutralSite': False, 'conferenceGame': True, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 355, 'homeTeam': 'Wisconsin', 'homeConferenceId': 10.0, 'homeConference': 'Big Ten', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1748, 'homeTeamEloEnd': nan, 'awayTeamId': 118, 'awayTeam': 'Illinois', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1929, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 142.0, 'venue': 'Kohl Center', 'city': 'Madison', 'state': 'WI'}
+
+ILLINOIS-WISCONSIN RAW API RECORD:
+{'id': 377789, 'sourceId': '401921870', 'seasonLabel': '20262027', 'season': 2027, 'seasonType': 'regular', 'tournament': None, 'startDate': '2027-02-28T18:30:00.000Z', 'startTimeTbd': False, 'neutralSite': False, 'conferenceGame': True, 'gameType': 'STD', 'status': 'scheduled', 'gameNotes': None, 'attendance': nan, 'homeTeamId': 118, 'homeTeam': 'Illinois', 'homeConferenceId': 10.0, 'homeConference': 'Big Ten', 'homeSeed': None, 'homePoints': 0.0, 'homePeriodPoints': None, 'homeWinner': None, 'homeTeamEloStart': 1929, 'homeTeamEloEnd': nan, 'awayTeamId': 355, 'awayTeam': 'Wisconsin', 'awayConferenceId': 10.0, 'awayConference': 'Big Ten', 'awaySeed': None, 'awayPoints': 0.0, 'awayPeriodPoints': None, 'awayWinner': None, 'awayTeamEloStart': 1748, 'awayTeamEloEnd': nan, 'excitement': nan, 'venueId': 149.0, 'venue': 'State Farm Center', 'city': 'Champaign', 'state': 'IL'}
+ILLINOIS-FDU API DATE: '2026-11-03T01:00:00.000Z'
+Fairleigh Dickinson @ Illinois | 2026-11-03T01:00:00.000Z | TBD: False
+Pennsylvania @ Illinois | 2026-11-06T01:30:00.000Z | TBD: False
+Illinois @ Texas Tech | 2026-11-11T01:00:00.000Z | TBD: False
+Sam Houston @ Illinois | 2026-11-14T00:00:00.000Z | TBD: False
+Illinois @ Duke | 2026-11-18T00:00:00.000Z | TBD: False
+Eastern Illinois @ Illinois | 2026-11-21T02:00:00.000Z | TBD: False
+Winthrop @ Illinois | 2026-11-24T01:00:00.000Z | TBD: False
+Western Kentucky @ Illinois | 2026-11-27T23:00:00.000Z | TBD: False
+Illinois @ UConn | 2026-12-04T05:00:00.000Z | TBD: True
+^C

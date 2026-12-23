@@ -1,0 +1,33 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652609,1st Half,10,18:41,La Salle,Houston,La Salle,Noah Collier,"Noah Collier, turnover lostball",0-5,player_event,11,Noah Collier turnover (lost ball),1,1121.0,turnover,player,lost_ball
+6652609,1st Half,18,17:56,La Salle,Houston,Houston,Chase McCarty,"Chase McCarty, turnover badpass",3-6,player_event,18,Chase McCarty turnover (bad pass),1,1076.0,turnover,player,bad_pass
+6652609,1st Half,20,17:49,La Salle,Houston,La Salle,Rob Dockery,"Rob Dockery, turnover lostball",3-6,player_event,20,Rob Dockery turnover (lost ball),1,1069.0,turnover,player,lost_ball
+6652609,1st Half,34,16:30,La Salle,Houston,La Salle,Jaden Johnson,"Jaden Johnson, turnover badpass",3-8,player_event,36,Jaden Johnson turnover (bad pass),1,990.0,turnover,player,bad_pass
+6652609,1st Half,45,15:53,La Salle,Houston,La Salle,Devin Booker,"Devin Booker, turnover lostball",3-8,player_event,49,Devin Booker turnover (lost ball),1,953.0,turnover,player,lost_ball
+6652609,1st Half,47,15:47,La Salle,Houston,Houston,Joseph Tugler,"Joseph Tugler, turnover offensive",3-8,player_event,51,Joseph Tugler turnover (offensive foul),1,947.0,turnover,player,offensive
+6652609,1st Half,49,15:26,La Salle,Houston,La Salle,Jaden Johnson,"Jaden Johnson, turnover badpass",3-8,player_event,53,Jaden Johnson turnover (bad pass),1,926.0,turnover,player,bad_pass
+6652609,1st Half,88,13:01,La Salle,Houston,La Salle,RJ Smith,"RJ Smith, turnover lostball",3-15,player_event,92,RJ Smith turnover (lost ball),1,781.0,turnover,player,lost_ball
+6652609,1st Half,90,12:32,La Salle,Houston,Houston,Corey Hadnot II,"Corey Hadnot II, turnover badpass",3-15,player_event,94,Corey Hadnot II turnover (bad pass),1,752.0,turnover,player,bad_pass
+6652609,1st Half,92,12:32,La Salle,Houston,La Salle,Trey Moss,"Trey Moss, turnover lostball",3-15,player_event,96,Trey Moss turnover (lost ball),1,752.0,turnover,player,lost_ball
+6652609,1st Half,101,12:27,La Salle,Houston,Houston,Team,"Team, turnover offensive",3-15,player_event,105,Team turnover (offensive foul),1,747.0,turnover,team,offensive
+6652609,1st Half,104,11:55,La Salle,Houston,La Salle,Explorers,"Explorers, turnover shot clock violation",3-15,player_event,107,Explorers turnover (shot clock violation),1,715.0,turnover,player,other
+6652609,1st Half,126,10:13,La Salle,Houston,Houston,Braden East,"Braden East, turnover lostball",6-20,player_event,130,Braden East turnover (lost ball),1,613.0,turnover,player,lost_ball
+6652609,1st Half,130,09:24,La Salle,Houston,Houston,Cougars,"Cougars, turnover shot clock violation",8-20,player_event,134,Cougars turnover (shot clock violation),1,564.0,turnover,player,other
+6652609,1st Half,150,08:18,La Salle,Houston,Houston,Joseph Tugler,"Joseph Tugler, turnover offensive",11-23,player_event,155,Joseph Tugler turnover (offensive foul),1,498.0,turnover,player,offensive
+6652609,1st Half,177,06:44,La Salle,Houston,La Salle,Bowyn Beatty,"Bowyn Beatty, turnover lostball",14-28,player_event,183,Bowyn Beatty turnover (lost ball),1,404.0,turnover,player,lost_ball
+6652609,1st Half,187,05:59,La Salle,Houston,Houston,Arafan Diane,"Arafan Diane, turnover offensive",16-30,player_event,191,Arafan Diane turnover (offensive foul),1,359.0,turnover,player,offensive
+6652609,1st Half,198,05:24,La Salle,Houston,Houston,Arafan Diane,"Arafan Diane, turnover offensive",16-31,player_event,203,Arafan Diane turnover (offensive foul),1,324.0,turnover,player,offensive
+6652609,1st Half,206,04:42,La Salle,Houston,La Salle,Rob Dockery,"Rob Dockery, turnover badpass",18-31,player_event,214,Rob Dockery turnover (bad pass),1,282.0,turnover,player,bad_pass
+6652609,1st Half,218,04:24,La Salle,Houston,La Salle,Bowyn Beatty,"Bowyn Beatty, turnover lostball",18-33,player_event,225,Bowyn Beatty turnover (lost ball),1,264.0,turnover,player,lost_ball
+6652609,1st Half,220,04:22,La Salle,Houston,Houston,Arafan Diane,"Arafan Diane, turnover offensive",18-33,player_event,227,Arafan Diane turnover (offensive foul),1,262.0,turnover,player,offensive
+6652609,1st Half,236,03:26,La Salle,Houston,La Salle,Anthony Finkley,"Anthony Finkley, turnover badpass",19-33,player_event,245,Anthony Finkley turnover (bad pass),1,206.0,turnover,player,bad_pass
+6652609,1st Half,266,00:47,La Salle,Houston,Houston,Chase McCarty,"Chase McCarty, turnover badpass",23-42,player_event,278,Chase McCarty turnover (bad pass),1,47.0,turnover,player,bad_pass
+6652609,2nd Half,13,19:49,La Salle,Houston,La Salle,Rob Dockery,"Rob Dockery, turnover lostball",23-43,player_event,13,Rob Dockery turnover (lost ball),2,1189.0,turnover,player,lost_ball
+6652609,2nd Half,20,19:07,La Salle,Houston,La Salle,Rob Dockery,"Rob Dockery, turnover offensive",24-44,player_event,18,Rob Dockery turnover (offensive foul),2,1147.0,turnover,player,offensive
+6652609,2nd Half,141,11:40,La Salle,Houston,La Salle,Rob Dockery,"Rob Dockery, turnover offensive",40-63,player_event,137,Rob Dockery turnover (offensive foul),2,700.0,turnover,player,offensive
+6652609,2nd Half,167,09:37,La Salle,Houston,La Salle,Devin Booker,"Devin Booker, turnover lostball",42-67,player_event,166,Devin Booker turnover (lost ball),2,577.0,turnover,player,lost_ball
+6652609,2nd Half,204,06:45,La Salle,Houston,Houston,Mercy Miller,"Mercy Miller, turnover lostball",47-79,player_event,204,Mercy Miller turnover (lost ball),2,405.0,turnover,player,lost_ball
+6652609,2nd Half,211,06:06,La Salle,Houston,La Salle,Kam Burton,"Kam Burton, turnover lostball",49-81,player_event,212,Kam Burton turnover (lost ball),2,366.0,turnover,player,lost_ball
+6652609,2nd Half,234,05:24,La Salle,Houston,La Salle,Devin Booker,"Devin Booker, turnover badpass",49-85,player_event,235,Devin Booker turnover (bad pass),2,324.0,turnover,player,bad_pass
+6652609,2nd Half,265,03:03,La Salle,Houston,Houston,Kordel Jefferson,"Kordel Jefferson, turnover lostball",51-92,player_event,269,Kordel Jefferson turnover (lost ball),2,183.0,turnover,player,lost_ball
+6652609,2nd Half,295,01:39,La Salle,Houston,La Salle,Trey Moss,"Trey Moss, turnover badpass",53-94,player_event,301,Trey Moss turnover (bad pass),2,99.0,turnover,player,bad_pass

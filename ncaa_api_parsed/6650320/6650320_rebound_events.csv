@@ -1,0 +1,66 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6650320,1st Half,8,19:06,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, rebound defensive",0-2,player_event,8,Nick Townsend defensive rebound,1,1146.0,rebound,defensive,player,False
+6650320,1st Half,12,18:48,Oakland,Stanford,Stanford,Julius Price,"Julius Price, rebound defensive",0-2,player_event,13,Julius Price defensive rebound,1,1128.0,rebound,defensive,player,False
+6650320,1st Half,20,17:55,Oakland,Stanford,Oakland,RJ Taylor,"RJ Taylor, rebound defensive",4-5,player_event,22,RJ Taylor defensive rebound,1,1075.0,rebound,defensive,player,False
+6650320,1st Half,23,17:22,Oakland,Stanford,Stanford,Aidan Cammann,"Aidan Cammann, rebound defensive",4-5,player_event,26,Aidan Cammann defensive rebound,1,1042.0,rebound,defensive,player,False
+6650320,1st Half,25,17:17,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, rebound defensive",4-5,player_event,29,Nick Townsend defensive rebound,1,1037.0,rebound,defensive,player,False
+6650320,1st Half,31,17:12,Oakland,Stanford,Oakland,Nassim Mashhour,"Nassim Mashhour, rebound defensive",4-5,player_event,35,Nassim Mashhour defensive rebound,1,1032.0,rebound,defensive,player,False
+6650320,1st Half,36,16:23,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, rebound defensive",6-5,player_event,41,Nick Townsend defensive rebound,1,983.0,rebound,defensive,player,False
+6650320,1st Half,38,16:01,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, rebound defensive",6-5,player_event,44,Nick Townsend defensive rebound,1,961.0,rebound,defensive,player,False
+6650320,1st Half,42,15:21,Oakland,Stanford,Oakland,Belal El Shakery,"Belal El Shakery, rebound defensive",8-7,player_event,49,Belal El Shakery defensive rebound,1,921.0,rebound,defensive,player,False
+6650320,1st Half,46,14:53,Oakland,Stanford,Oakland,William Kassi,"William Kassi, rebound defensive",8-7,player_event,54,William Kassi defensive rebound,1,893.0,rebound,defensive,player,False
+6650320,1st Half,48,14:29,Oakland,Stanford,Oakland,William Kassi,"William Kassi, rebound defensive",8-7,player_event,57,William Kassi defensive rebound,1,869.0,rebound,defensive,player,False
+6650320,1st Half,62,13:52,Oakland,Stanford,Stanford,Austin Maurer,"Austin Maurer, rebound defensive",11-7,player_event,71,Austin Maurer defensive rebound,1,832.0,rebound,defensive,player,False
+6650320,1st Half,64,13:51,Oakland,Stanford,Oakland,Ryder Bradley,"Ryder Bradley, rebound defensive",11-7,player_event,74,Ryder Bradley defensive rebound,1,831.0,rebound,defensive,player,False
+6650320,1st Half,66,13:27,Oakland,Stanford,Stanford,Christian Bliss,"Christian Bliss, rebound defensive",11-7,player_event,77,Christian Bliss defensive rebound,1,807.0,rebound,defensive,player,False
+6650320,1st Half,70,13:03,Oakland,Stanford,Stanford,Christian Bliss,"Christian Bliss, rebound defensive",11-9,player_event,82,Christian Bliss defensive rebound,1,783.0,rebound,defensive,player,False
+6650320,1st Half,72,12:42,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, rebound defensive",11-9,player_event,85,Nick Townsend defensive rebound,1,762.0,rebound,defensive,player,False
+6650320,1st Half,83,12:22,Oakland,Stanford,Stanford,Aziz Olajuwon,"Aziz Olajuwon, rebound defensive",11-12,player_event,96,Aziz Olajuwon defensive rebound,1,742.0,rebound,defensive,player,False
+6650320,1st Half,95,10:54,Oakland,Stanford,Oakland,Ryder Bradley,"Ryder Bradley, rebound defensive",15-17,player_event,108,Ryder Bradley defensive rebound,1,654.0,rebound,defensive,player,False
+6650320,1st Half,97,10:46,Oakland,Stanford,Stanford,Christian Bliss,"Christian Bliss, rebound defensive",15-17,player_event,111,Christian Bliss defensive rebound,1,646.0,rebound,defensive,player,False
+6650320,1st Half,108,10:14,Oakland,Stanford,Stanford,Austin Maurer,"Austin Maurer, rebound defensive",15-17,player_event,123,Austin Maurer defensive rebound,1,614.0,rebound,defensive,player,False
+6650320,1st Half,115,09:22,Oakland,Stanford,Stanford,Aziz Olajuwon,"Aziz Olajuwon, rebound defensive",17-17,player_event,131,Aziz Olajuwon defensive rebound,1,562.0,rebound,defensive,player,False
+6650320,1st Half,117,09:19,Oakland,Stanford,Stanford,Austin Maurer,"Austin Maurer, rebound defensive",17-17,player_event,134,Austin Maurer defensive rebound,1,559.0,rebound,defensive,player,False
+6650320,1st Half,120,08:54,Oakland,Stanford,Stanford,Julius Price,"Julius Price, rebound defensive",17-19,player_event,138,Julius Price defensive rebound,1,534.0,rebound,defensive,player,False
+6650320,1st Half,126,07:57,Oakland,Stanford,Oakland,Nassim Mashhour,"Nassim Mashhour, rebound defensive",17-22,player_event,145,Nassim Mashhour defensive rebound,1,477.0,rebound,defensive,player,False
+6650320,1st Half,128,07:35,Oakland,Stanford,Stanford,Aziz Olajuwon,"Aziz Olajuwon, rebound defensive",17-22,player_event,148,Aziz Olajuwon defensive rebound,1,455.0,rebound,defensive,player,False
+6650320,1st Half,146,06:33,Oakland,Stanford,Oakland,Ryder Bradley,"Ryder Bradley, rebound defensive",20-25,player_event,166,Ryder Bradley defensive rebound,1,393.0,rebound,defensive,player,False
+6650320,1st Half,155,05:44,Oakland,Stanford,Stanford,Christian Bliss,"Christian Bliss, rebound defensive",20-27,player_event,175,Christian Bliss defensive rebound,1,344.0,rebound,defensive,player,False
+6650320,1st Half,158,05:19,Oakland,Stanford,Oakland,Belal El Shakery,"Belal El Shakery, rebound defensive",20-29,player_event,179,Belal El Shakery defensive rebound,1,319.0,rebound,defensive,player,False
+6650320,1st Half,168,04:55,Oakland,Stanford,Stanford,Julius Price,"Julius Price, rebound defensive",20-29,player_event,189,Julius Price defensive rebound,1,295.0,rebound,defensive,player,False
+6650320,1st Half,170,04:43,Oakland,Stanford,Oakland,William Kassi,"William Kassi, rebound defensive",20-29,player_event,192,William Kassi defensive rebound,1,283.0,rebound,defensive,player,False
+6650320,1st Half,197,02:23,Oakland,Stanford,Oakland,William Kassi,"William Kassi, rebound defensive",29-36,player_event,216,William Kassi defensive rebound,1,143.0,rebound,defensive,player,False
+6650320,1st Half,199,02:16,Oakland,Stanford,Stanford,Aziz Olajuwon,"Aziz Olajuwon, rebound defensive",29-36,player_event,219,Aziz Olajuwon defensive rebound,1,136.0,rebound,defensive,player,False
+6650320,1st Half,201,02:11,Oakland,Stanford,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",29-36,player_event,222,Chris Fields Jr. defensive rebound,1,131.0,rebound,defensive,player,False
+6650320,1st Half,216,00:04,Oakland,Stanford,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",33-38,player_event,238,Chris Fields Jr. defensive rebound,1,4.0,rebound,defensive,player,False
+6650320,2nd Half,9,19:19,Oakland,Stanford,Stanford,Team,"Team, rebound defensive",35-38,player_event,10,Team defensive rebound,2,1159.0,rebound,defensive,team,False
+6650320,2nd Half,16,18:27,Oakland,Stanford,Stanford,Aidan Cammann,"Aidan Cammann, rebound defensive",37-40,player_event,17,Aidan Cammann defensive rebound,2,1107.0,rebound,defensive,player,False
+6650320,2nd Half,18,18:25,Oakland,Stanford,Oakland,RJ Taylor,"RJ Taylor, rebound defensive",37-40,player_event,20,RJ Taylor defensive rebound,2,1105.0,rebound,defensive,player,False
+6650320,2nd Half,20,18:00,Oakland,Stanford,Stanford,Aziz Olajuwon,"Aziz Olajuwon, rebound defensive",37-40,player_event,23,Aziz Olajuwon defensive rebound,2,1080.0,rebound,defensive,player,False
+6650320,2nd Half,24,17:35,Oakland,Stanford,Oakland,Team,"Team, rebound defensive",37-40,player_event,28,Team defensive rebound,2,1055.0,rebound,defensive,team,False
+6650320,2nd Half,34,17:32,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, rebound defensive",39-40,player_event,37,Nick Townsend defensive rebound,2,1052.0,rebound,defensive,player,False
+6650320,2nd Half,52,14:45,Oakland,Stanford,Stanford,Julius Price,"Julius Price, rebound defensive",41-49,player_event,54,Julius Price defensive rebound,2,885.0,rebound,defensive,player,False
+6650320,2nd Half,54,14:17,Oakland,Stanford,Oakland,RJ Taylor,"RJ Taylor, rebound defensive",41-49,player_event,57,RJ Taylor defensive rebound,2,857.0,rebound,defensive,player,False
+6650320,2nd Half,57,13:51,Oakland,Stanford,Oakland,William Kassi,"William Kassi, rebound defensive",43-49,player_event,61,William Kassi defensive rebound,2,831.0,rebound,defensive,player,False
+6650320,2nd Half,75,12:09,Oakland,Stanford,Oakland,Team,"Team, rebound defensive",43-51,player_event,79,Team defensive rebound,2,729.0,rebound,defensive,team,False
+6650320,2nd Half,95,11:20,Oakland,Stanford,Oakland,Team,"Team, rebound defensive",46-53,player_event,98,Team defensive rebound,2,680.0,rebound,defensive,team,False
+6650320,2nd Half,103,09:48,Oakland,Stanford,Stanford,Christian Bliss,"Christian Bliss, rebound defensive",49-59,player_event,106,Christian Bliss defensive rebound,2,588.0,rebound,defensive,player,False
+6650320,2nd Half,107,09:13,Oakland,Stanford,Stanford,Christian Bliss,"Christian Bliss, rebound defensive",49-62,player_event,111,Christian Bliss defensive rebound,2,553.0,rebound,defensive,player,False
+6650320,2nd Half,109,08:53,Oakland,Stanford,Oakland,Hamoudy Mashhour,"Hamoudy Mashhour, rebound defensive",49-62,player_event,114,Hamoudy Mashhour defensive rebound,2,533.0,rebound,defensive,player,False
+6650320,2nd Half,127,07:38,Oakland,Stanford,Oakland,Team,"Team, rebound defensive",53-64,player_event,130,Team defensive rebound,2,458.0,rebound,defensive,team,False
+6650320,2nd Half,129,07:38,Oakland,Stanford,Stanford,Anthony Batson Jr.,"Anthony Batson Jr., rebound defensive",53-64,player_event,132,Anthony Batson Jr. defensive rebound,2,458.0,rebound,defensive,player,False
+6650320,2nd Half,135,07:08,Oakland,Stanford,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",53-64,player_event,138,Chris Fields Jr. defensive rebound,2,428.0,rebound,defensive,player,False
+6650320,2nd Half,139,06:41,Oakland,Stanford,Oakland,William Kassi,"William Kassi, rebound defensive",53-64,player_event,143,William Kassi defensive rebound,2,401.0,rebound,defensive,player,False
+6650320,2nd Half,145,06:40,Oakland,Stanford,Stanford,Nick Townsend,"Nick Townsend, rebound defensive",54-64,player_event,148,Nick Townsend defensive rebound,2,400.0,rebound,defensive,player,False
+6650320,2nd Half,153,05:53,Oakland,Stanford,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",54-66,player_event,155,Chris Fields Jr. defensive rebound,2,353.0,rebound,defensive,player,False
+6650320,2nd Half,156,05:33,Oakland,Stanford,Stanford,Team,"Team, rebound defensive",56-66,player_event,159,Team defensive rebound,2,333.0,rebound,defensive,team,False
+6650320,2nd Half,169,04:41,Oakland,Stanford,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",59-70,player_event,170,Chris Fields Jr. defensive rebound,2,281.0,rebound,defensive,player,False
+6650320,2nd Half,179,04:24,Oakland,Stanford,Oakland,Chris Fields Jr.,"Chris Fields Jr., rebound defensive",61-71,player_event,179,Chris Fields Jr. defensive rebound,2,264.0,rebound,defensive,player,False
+6650320,2nd Half,184,03:27,Oakland,Stanford,Stanford,Austin Maurer,"Austin Maurer, rebound defensive",61-73,player_event,185,Austin Maurer defensive rebound,2,207.0,rebound,defensive,player,False
+6650320,2nd Half,186,03:10,Oakland,Stanford,Oakland,Warren Marshall IV,"Warren Marshall IV, rebound defensive",61-73,player_event,188,Warren Marshall IV defensive rebound,2,190.0,rebound,defensive,player,False
+6650320,2nd Half,195,03:02,Oakland,Stanford,Oakland,Team,"Team, rebound defensive",61-73,player_event,196,Team defensive rebound,2,182.0,rebound,defensive,team,False
+6650320,2nd Half,197,03:01,Oakland,Stanford,Stanford,Aziz Olajuwon,"Aziz Olajuwon, rebound defensive",61-73,player_event,198,Aziz Olajuwon defensive rebound,2,181.0,rebound,defensive,player,False
+6650320,2nd Half,201,02:17,Oakland,Stanford,Stanford,Julius Price,"Julius Price, rebound defensive",61-75,player_event,203,Julius Price defensive rebound,2,137.0,rebound,defensive,player,False
+6650320,2nd Half,215,01:45,Oakland,Stanford,Stanford,Christian Bliss,"Christian Bliss, rebound defensive",62-77,player_event,215,Christian Bliss defensive rebound,2,105.0,rebound,defensive,player,False
+6650320,2nd Half,217,01:25,Oakland,Stanford,Oakland,Team,"Team, rebound defensive",62-77,player_event,218,Team defensive rebound,2,85.0,rebound,defensive,team,False
+6650320,2nd Half,226,00:30,Oakland,Stanford,Oakland,Team,"Team, rebound defensive",62-79,player_event,226,Team defensive rebound,2,30.0,rebound,defensive,team,False

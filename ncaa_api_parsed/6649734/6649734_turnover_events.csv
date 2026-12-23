@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649734,1st Half,23,17:18,Miami (OH),James Madison,Miami (OH),Justin Kirby,"Justin Kirby, turnover out of bounds",4-0,player_event,30,Justin Kirby turnover (out of bounds),1,1038.0,turnover,player,other
+6649734,1st Half,48,16:10,Miami (OH),James Madison,Miami (OH),Luke Skaljac,"Luke Skaljac, turnover badpass",6-0,player_event,57,Luke Skaljac turnover (bad pass),1,970.0,turnover,player,bad_pass
+6649734,1st Half,63,15:08,Miami (OH),James Madison,Miami (OH),Luke Skaljac,"Luke Skaljac, turnover badpass",8-3,player_event,72,Luke Skaljac turnover (bad pass),1,908.0,turnover,player,bad_pass
+6649734,1st Half,105,12:06,Miami (OH),James Madison,James Madison,Garrett Sundra,"Garrett Sundra, turnover offensive",13-12,player_event,116,Garrett Sundra turnover (offensive foul),1,726.0,turnover,player,offensive
+6649734,1st Half,119,11:16,Miami (OH),James Madison,Miami (OH),Justin Kirby,"Justin Kirby, turnover lostball",15-12,player_event,130,Justin Kirby turnover (lost ball),1,676.0,turnover,player,lost_ball
+6649734,1st Half,177,07:53,Miami (OH),James Madison,Miami (OH),Kyle Waltz,"Kyle Waltz, turnover badpass",23-23,player_event,193,Kyle Waltz turnover (bad pass),1,473.0,turnover,player,bad_pass
+6649734,1st Half,186,07:08,Miami (OH),James Madison,Miami (OH),Justin Kirby,"Justin Kirby, turnover badpass",23-23,player_event,204,Justin Kirby turnover (bad pass),1,428.0,turnover,player,bad_pass
+6649734,1st Half,208,05:48,Miami (OH),James Madison,James Madison,K.J. Windham,"K.J. Windham, turnover badpass",25-27,player_event,228,K.J. Windham turnover (bad pass),1,348.0,turnover,player,bad_pass
+6649734,2nd Half,10,18:38,Miami (OH),James Madison,James Madison,K.J. Windham,"K.J. Windham, turnover badpass",37-43,player_event,10,K.J. Windham turnover (bad pass),2,1118.0,turnover,player,bad_pass
+6649734,2nd Half,32,16:20,Miami (OH),James Madison,James Madison,Brandon Lee,"Brandon Lee, turnover lostball",45-48,player_event,31,Brandon Lee turnover (lost ball),2,980.0,turnover,player,lost_ball
+6649734,2nd Half,65,14:11,Miami (OH),James Madison,James Madison,Paul Jones III,"Paul Jones III, turnover lostball",47-54,player_event,67,Paul Jones III turnover (lost ball),2,851.0,turnover,player,lost_ball
+6649734,2nd Half,98,12:14,Miami (OH),James Madison,Miami (OH),Almar Atlason,"Almar Atlason, turnover offensive",52-56,player_event,99,Almar Atlason turnover (offensive foul),2,734.0,turnover,player,offensive
+6649734,2nd Half,123,10:36,Miami (OH),James Madison,James Madison,K.J. Windham,"K.J. Windham, turnover lostball",56-58,player_event,130,K.J. Windham turnover (lost ball),2,636.0,turnover,player,lost_ball
+6649734,2nd Half,127,10:25,Miami (OH),James Madison,James Madison,K.J. Windham,"K.J. Windham, turnover badpass",56-58,player_event,135,K.J. Windham turnover (bad pass),2,625.0,turnover,player,bad_pass
+6649734,2nd Half,176,07:17,Miami (OH),James Madison,Miami (OH),Almar Atlason,"Almar Atlason, turnover lostball",64-63,player_event,186,Almar Atlason turnover (lost ball),2,437.0,turnover,player,lost_ball
+6649734,2nd Half,202,05:17,Miami (OH),James Madison,James Madison,K.J. Windham,"K.J. Windham, turnover offensive",69-65,player_event,214,K.J. Windham turnover (offensive foul),2,317.0,turnover,player,offensive
+6649734,2nd Half,215,04:19,Miami (OH),James Madison,James Madison,Brandon Lee,"Brandon Lee, turnover lostball",72-65,player_event,228,Brandon Lee turnover (lost ball),2,259.0,turnover,player,lost_ball
+6649734,2nd Half,225,03:36,Miami (OH),James Madison,James Madison,Brandon Lee,"Brandon Lee, turnover lostball",75-65,player_event,240,Brandon Lee turnover (lost ball),2,216.0,turnover,player,lost_ball
+6649734,2nd Half,246,02:40,Miami (OH),James Madison,Miami (OH),Luke Skaljac,"Luke Skaljac, turnover offensive",79-68,player_event,259,Luke Skaljac turnover (offensive foul),2,160.0,turnover,player,offensive
+6649734,2nd Half,256,02:17,Miami (OH),James Madison,James Madison,K.J. Windham,"K.J. Windham, turnover badpass",81-71,player_event,268,K.J. Windham turnover (bad pass),2,137.0,turnover,player,bad_pass
+6649734,2nd Half,272,00:58,Miami (OH),James Madison,Miami (OH),Almar Atlason,"Almar Atlason, turnover badpass",84-74,player_event,286,Almar Atlason turnover (bad pass),2,58.0,turnover,player,bad_pass
+6649734,2nd Half,281,00:40,Miami (OH),James Madison,Miami (OH),Team,"Team, turnover offensive",84-74,player_event,296,Team turnover (offensive foul),2,40.0,turnover,team,offensive
+6649734,2nd Half,286,00:24,Miami (OH),James Madison,James Madison,Gage Lattimore,"Gage Lattimore, turnover badpass",86-77,player_event,301,Gage Lattimore turnover (bad pass),2,24.0,turnover,player,bad_pass

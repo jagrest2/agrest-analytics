@@ -1,0 +1,36 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652442,1st Half,4,19:31,Mount Olive,UNCW,Mount Olive,Oliver Roberts,"Oliver Roberts, turnover out of bounds",0-0,player_event,5,Oliver Roberts turnover (out of bounds),1,1171.0,turnover,player,other
+6652442,1st Half,11,18:52,Mount Olive,UNCW,UNCW,Xavier Brown,"Xavier Brown, turnover badpass",0-3,player_event,12,Xavier Brown turnover (bad pass),1,1132.0,turnover,player,bad_pass
+6652442,1st Half,37,16:48,Mount Olive,UNCW,Mount Olive,DJ Holloway,"DJ Holloway, turnover lostball",2-8,player_event,43,DJ Holloway turnover (lost ball),1,1008.0,turnover,player,lost_ball
+6652442,1st Half,47,16:25,Mount Olive,UNCW,Mount Olive,Matt Kirby,"Matt Kirby, turnover lostball",2-8,player_event,54,Matt Kirby turnover (lost ball),1,985.0,turnover,player,lost_ball
+6652442,1st Half,48,15:53,Mount Olive,UNCW,UNCW,Seahawks,"Seahawks, turnover shot clock violation",2-8,player_event,55,Seahawks turnover (shot clock violation),1,953.0,turnover,player,other
+6652442,1st Half,65,14:30,Mount Olive,UNCW,UNCW,CJ Luster,"CJ Luster, turnover badpass",2-11,player_event,76,CJ Luster turnover (bad pass),1,870.0,turnover,player,bad_pass
+6652442,1st Half,75,13:23,Mount Olive,UNCW,Mount Olive,Chaise Smith,"Chaise Smith, turnover badpass",4-13,player_event,87,Chaise Smith turnover (bad pass),1,803.0,turnover,player,bad_pass
+6652442,1st Half,100,11:39,Mount Olive,UNCW,Mount Olive,Chase Williams,"Chase Williams, turnover lostball",4-15,player_event,115,Chase Williams turnover (lost ball),1,699.0,turnover,player,lost_ball
+6652442,1st Half,124,09:50,Mount Olive,UNCW,Mount Olive,CJ Alston,"CJ Alston, turnover badpass",10-19,player_event,141,CJ Alston turnover (bad pass),1,590.0,turnover,player,bad_pass
+6652442,1st Half,126,09:45,Mount Olive,UNCW,UNCW,CJ Luster,"CJ Luster, turnover badpass",10-19,player_event,143,CJ Luster turnover (bad pass),1,585.0,turnover,player,bad_pass
+6652442,1st Half,143,08:31,Mount Olive,UNCW,Mount Olive,Dante Kiesenhofer,"Dante Kiesenhofer, turnover offensive",12-22,player_event,165,Dante Kiesenhofer turnover (offensive foul),1,511.0,turnover,player,offensive
+6652442,1st Half,165,08:00,Mount Olive,UNCW,Mount Olive,DJ Holloway,"DJ Holloway, turnover badpass",12-22,player_event,186,DJ Holloway turnover (bad pass),1,480.0,turnover,player,bad_pass
+6652442,1st Half,167,07:42,Mount Olive,UNCW,UNCW,Patrick Wessler,"Patrick Wessler, turnover traveling",12-22,player_event,188,Patrick Wessler turnover (traveling),1,462.0,turnover,player,travel
+6652442,1st Half,186,06:15,Mount Olive,UNCW,Mount Olive,Dante Kiesenhofer,"Dante Kiesenhofer, turnover offensive",15-22,player_event,210,Dante Kiesenhofer turnover (offensive foul),1,375.0,turnover,player,offensive
+6652442,1st Half,200,05:29,Mount Olive,UNCW,Mount Olive,Trojans,"Trojans, turnover shot clock violation",15-24,player_event,225,Trojans turnover (shot clock violation),1,329.0,turnover,player,other
+6652442,1st Half,204,04:40,Mount Olive,UNCW,UNCW,Patrick Wessler,"Patrick Wessler, turnover badpass",18-26,player_event,229,Patrick Wessler turnover (bad pass),1,280.0,turnover,player,bad_pass
+6652442,1st Half,224,02:55,Mount Olive,UNCW,Mount Olive,Chaise Smith,"Chaise Smith, turnover badpass",22-32,player_event,250,Chaise Smith turnover (bad pass),1,175.0,turnover,player,bad_pass
+6652442,1st Half,235,02:10,Mount Olive,UNCW,UNCW,Tyler Nelson,"Tyler Nelson, turnover offensive",24-33,player_event,260,Tyler Nelson turnover (offensive foul),1,130.0,turnover,player,offensive
+6652442,1st Half,242,01:43,Mount Olive,UNCW,UNCW,Gavin Walsh,"Gavin Walsh, turnover offensive",24-33,player_event,270,Gavin Walsh turnover (offensive foul),1,103.0,turnover,player,offensive
+6652442,2nd Half,11,19:38,Mount Olive,UNCW,Mount Olive,Matt Kirby,"Matt Kirby, turnover lostball",27-36,player_event,10,Matt Kirby turnover (lost ball),2,1178.0,turnover,player,lost_ball
+6652442,2nd Half,15,19:21,Mount Olive,UNCW,Mount Olive,Chaise Smith,"Chaise Smith, turnover badpass",27-39,player_event,14,Chaise Smith turnover (bad pass),2,1161.0,turnover,player,bad_pass
+6652442,2nd Half,17,18:50,Mount Olive,UNCW,Mount Olive,Matt Kirby,"Matt Kirby, turnover lostball",27-41,player_event,16,Matt Kirby turnover (lost ball),2,1130.0,turnover,player,lost_ball
+6652442,2nd Half,32,17:55,Mount Olive,UNCW,Mount Olive,Chaise Smith,"Chaise Smith, turnover badpass",29-43,player_event,32,Chaise Smith turnover (bad pass),2,1075.0,turnover,player,bad_pass
+6652442,2nd Half,79,15:07,Mount Olive,UNCW,Mount Olive,Matt Kirby,"Matt Kirby, turnover lostball",31-55,player_event,80,Matt Kirby turnover (lost ball),2,907.0,turnover,player,lost_ball
+6652442,2nd Half,84,14:35,Mount Olive,UNCW,UNCW,Xavier Brown,"Xavier Brown, turnover lostball",33-57,player_event,85,Xavier Brown turnover (lost ball),2,875.0,turnover,player,lost_ball
+6652442,2nd Half,99,13:46,Mount Olive,UNCW,Mount Olive,Oliver Roberts,"Oliver Roberts, turnover lostball",33-60,player_event,102,Oliver Roberts turnover (lost ball),2,826.0,turnover,player,lost_ball
+6652442,2nd Half,114,13:24,Mount Olive,UNCW,Mount Olive,CJ Alston,"CJ Alston, turnover lostball",33-62,player_event,116,CJ Alston turnover (lost ball),2,804.0,turnover,player,lost_ball
+6652442,2nd Half,146,11:32,Mount Olive,UNCW,Mount Olive,Amare Cooper,"Amare Cooper, turnover badpass",37-66,player_event,151,Amare Cooper turnover (bad pass),2,692.0,turnover,player,bad_pass
+6652442,2nd Half,158,10:52,Mount Olive,UNCW,Mount Olive,Chaise Smith,"Chaise Smith, turnover badpass",37-68,player_event,163,Chaise Smith turnover (bad pass),2,652.0,turnover,player,bad_pass
+6652442,2nd Half,258,04:15,Mount Olive,UNCW,UNCW,Matija Prodanovic,"Matija Prodanovic, turnover lostball",52-89,player_event,268,Matija Prodanovic turnover (lost ball),2,255.0,turnover,player,lost_ball
+6652442,2nd Half,262,03:54,Mount Olive,UNCW,UNCW,Jahnathan Lamothe,"Jahnathan Lamothe, turnover lostball",55-89,player_event,272,Jahnathan Lamothe turnover (lost ball),2,234.0,turnover,player,lost_ball
+6652442,2nd Half,277,03:00,Mount Olive,UNCW,UNCW,Matija Prodanovic,"Matija Prodanovic, turnover lostball",58-91,player_event,287,Matija Prodanovic turnover (lost ball),2,180.0,turnover,player,lost_ball
+6652442,2nd Half,285,01:53,Mount Olive,UNCW,UNCW,Team,"Team, turnover offensive",61-94,player_event,296,Team turnover (offensive foul),2,113.0,turnover,team,offensive
+6652442,2nd Half,288,01:31,Mount Olive,UNCW,UNCW,Treyvon Maddox,"Treyvon Maddox, turnover lostball",61-94,player_event,299,Treyvon Maddox turnover (lost ball),2,91.0,turnover,player,lost_ball
+6652442,2nd Half,308,00:30,Mount Olive,UNCW,Mount Olive,Jullien Cole,"Jullien Cole, turnover lostball",62-99,player_event,316,Jullien Cole turnover (lost ball),2,30.0,turnover,player,lost_ball

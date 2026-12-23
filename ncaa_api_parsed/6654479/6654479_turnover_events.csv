@@ -1,0 +1,30 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654479,1st Half,5,19:07,Little Rock,VCU,Little Rock,Jalen Lyn,"Jalen Lyn, turnover offensive",0-2,player_event,6,Jalen Lyn turnover (offensive foul),1,1147.0,turnover,player,offensive
+6654479,1st Half,51,15:15,Little Rock,VCU,VCU,Ahmad Nowell,"Ahmad Nowell, turnover lostball",4-7,player_event,59,Ahmad Nowell turnover (lost ball),1,915.0,turnover,player,lost_ball
+6654479,1st Half,58,14:37,Little Rock,VCU,Little Rock,Cameron Brown,"Cameron Brown, turnover traveling",4-8,player_event,66,Cameron Brown turnover (traveling),1,877.0,turnover,player,travel
+6654479,1st Half,62,14:11,Little Rock,VCU,Little Rock,Taj Walters,"Taj Walters, turnover lostball",4-11,player_event,70,Taj Walters turnover (lost ball),1,851.0,turnover,player,lost_ball
+6654479,1st Half,119,10:31,Little Rock,VCU,Little Rock,Papa Amadou Kante,"Papa Amadou Kante, turnover out of bounds",14-19,player_event,126,Papa Amadou Kante turnover (out of bounds),1,631.0,turnover,player,other
+6654479,1st Half,120,10:26,Little Rock,VCU,VCU,Nyk Lewis,"Nyk Lewis, turnover lostball",14-19,player_event,127,Nyk Lewis turnover (lost ball),1,626.0,turnover,player,lost_ball
+6654479,1st Half,122,09:56,Little Rock,VCU,VCU,Brandon Jennings,"Brandon Jennings, turnover offensive",16-19,player_event,129,Brandon Jennings turnover (offensive foul),1,596.0,turnover,player,offensive
+6654479,1st Half,127,09:30,Little Rock,VCU,Little Rock,Jalen Lyn,"Jalen Lyn, turnover badpass",16-19,player_event,134,Jalen Lyn turnover (bad pass),1,570.0,turnover,player,bad_pass
+6654479,1st Half,131,09:00,Little Rock,VCU,Little Rock,Jalen Lyn,"Jalen Lyn, turnover offensive",16-22,player_event,138,Jalen Lyn turnover (offensive foul),1,540.0,turnover,player,offensive
+6654479,1st Half,157,07:13,Little Rock,VCU,VCU,Blake Harper,"Blake Harper, turnover badpass",21-24,player_event,162,Blake Harper turnover (bad pass),1,433.0,turnover,player,bad_pass
+6654479,1st Half,165,06:46,Little Rock,VCU,Little Rock,Bradyn Hubbard,"Bradyn Hubbard, turnover badpass",21-25,player_event,170,Bradyn Hubbard turnover (bad pass),1,406.0,turnover,player,bad_pass
+6654479,1st Half,194,05:08,Little Rock,VCU,VCU,Tyrell Ward,"Tyrell Ward, turnover lostball",24-31,player_event,198,Tyrell Ward turnover (lost ball),1,308.0,turnover,player,lost_ball
+6654479,1st Half,214,03:27,Little Rock,VCU,Little Rock,Aaron Clark,"Aaron Clark, turnover offensive",29-31,player_event,220,Aaron Clark turnover (offensive foul),1,207.0,turnover,player,offensive
+6654479,1st Half,221,02:31,Little Rock,VCU,VCU,Ahmad Nowell,"Ahmad Nowell, turnover badpass",31-31,player_event,227,Ahmad Nowell turnover (bad pass),1,151.0,turnover,player,bad_pass
+6654479,1st Half,241,00:47,Little Rock,VCU,Little Rock,Bradyn Hubbard,"Bradyn Hubbard, turnover offensive",33-34,player_event,250,Bradyn Hubbard turnover (offensive foul),1,47.0,turnover,player,offensive
+6654479,2nd Half,53,15:55,Little Rock,VCU,VCU,Sammy Jackson,"Sammy Jackson, turnover lostball",39-45,player_event,51,Sammy Jackson turnover (lost ball),2,955.0,turnover,player,lost_ball
+6654479,2nd Half,82,13:29,Little Rock,VCU,Little Rock,Trojans,"Trojans, turnover shot clock violation",43-49,player_event,80,Trojans turnover (shot clock violation),2,809.0,turnover,player,other
+6654479,2nd Half,87,12:54,Little Rock,VCU,Little Rock,Jamai Felt,"Jamai Felt, turnover badpass",43-51,player_event,84,Jamai Felt turnover (bad pass),2,774.0,turnover,player,bad_pass
+6654479,2nd Half,99,11:12,Little Rock,VCU,VCU,Ahmad Nowell,"Ahmad Nowell, turnover badpass",48-55,player_event,95,Ahmad Nowell turnover (bad pass),2,672.0,turnover,player,bad_pass
+6654479,2nd Half,101,11:09,Little Rock,VCU,Little Rock,Jah'Likai King,"Jah'Likai King, turnover lostball",48-55,player_event,97,Jah'Likai King turnover (lost ball),2,669.0,turnover,player,lost_ball
+6654479,2nd Half,115,10:29,Little Rock,VCU,Little Rock,Jalen Lyn,"Jalen Lyn, turnover lostball",50-59,player_event,111,Jalen Lyn turnover (lost ball),2,629.0,turnover,player,lost_ball
+6654479,2nd Half,145,09:07,Little Rock,VCU,Little Rock,Tyrese Lacey,"Tyrese Lacey, turnover lostball",50-64,player_event,142,Tyrese Lacey turnover (lost ball),2,547.0,turnover,player,lost_ball
+6654479,2nd Half,166,06:54,Little Rock,VCU,VCU,Nyk Lewis,"Nyk Lewis, turnover badpass",54-67,player_event,162,Nyk Lewis turnover (bad pass),2,414.0,turnover,player,bad_pass
+6654479,2nd Half,168,06:50,Little Rock,VCU,Little Rock,Aaron Clark,"Aaron Clark, turnover offensive",54-67,player_event,164,Aaron Clark turnover (offensive foul),2,410.0,turnover,player,offensive
+6654479,2nd Half,169,06:33,Little Rock,VCU,VCU,Lazar Djokovic,"Lazar Djokovic, turnover lostball",54-67,player_event,165,Lazar Djokovic turnover (lost ball),2,393.0,turnover,player,lost_ball
+6654479,2nd Half,192,04:05,Little Rock,VCU,VCU,Nyk Lewis,"Nyk Lewis, turnover lostball",60-72,player_event,193,Nyk Lewis turnover (lost ball),2,245.0,turnover,player,lost_ball
+6654479,2nd Half,209,03:25,Little Rock,VCU,VCU,Nyk Lewis,"Nyk Lewis, turnover lostball",62-73,player_event,208,Nyk Lewis turnover (lost ball),2,205.0,turnover,player,lost_ball
+6654479,2nd Half,213,03:13,Little Rock,VCU,Little Rock,Aaron Clark,"Aaron Clark, turnover lostball",62-73,player_event,212,Aaron Clark turnover (lost ball),2,193.0,turnover,player,lost_ball
+6654479,2nd Half,217,02:11,Little Rock,VCU,VCU,Lazar Djokovic,"Lazar Djokovic, turnover badpass",62-75,player_event,217,Lazar Djokovic turnover (bad pass),2,131.0,turnover,player,bad_pass

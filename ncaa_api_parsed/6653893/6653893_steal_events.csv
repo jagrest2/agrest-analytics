@@ -1,0 +1,12 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653893,1st Half,3,19:38,St. Thomas (MN),Minnesota,Minnesota,Bobby Durkin,"Bobby Durkin, steal",0-0,player_event,3,Austin Herro turnover (bad pass) (Bobby Durkin steals),1,1178.0,steal
+6653893,1st Half,7,18:28,St. Thomas (MN),Minnesota,St. Thomas (MN),Austin Herro,"Austin Herro, steal",3-2,player_event,7,Kyan Evans turnover (bad pass) (Austin Herro steals),1,1108.0,steal
+6653893,1st Half,26,16:39,St. Thomas (MN),Minnesota,St. Thomas (MN),Tim Franks,"Tim Franks, steal",9-7,player_event,26,Jaylen Crocker-Johnson turnover (bad pass) (Tim Franks steals),1,999.0,steal
+6653893,1st Half,47,15:02,St. Thomas (MN),Minnesota,St. Thomas (MN),Jeremy Lorenz,"Jeremy Lorenz, steal",9-10,player_event,50,Nolan Groves turnover (bad pass) (Jeremy Lorenz steals),1,902.0,steal
+6653893,2nd Half,24,17:55,St. Thomas (MN),Minnesota,St. Thomas (MN),Hayden Tibbits,"Hayden Tibbits, steal",30-47,player_event,21,Grayson Grove turnover (lost ball) (Hayden Tibbits steals),2,1075.0,steal
+6653893,2nd Half,26,17:49,St. Thomas (MN),Minnesota,Minnesota,Grayson Grove,"Grayson Grove, steal",30-47,player_event,23,Hayden Tibbits turnover (bad pass) (Grayson Grove steals),2,1069.0,steal
+6653893,2nd Half,91,13:59,St. Thomas (MN),Minnesota,St. Thomas (MN),Caden Wilkins,"Caden Wilkins, steal",41-55,player_event,90,Isaac Asuma turnover (bad pass) (Caden Wilkins steals),2,839.0,steal
+6653893,2nd Half,109,12:55,St. Thomas (MN),Minnesota,Minnesota,Nolan Groves,"Nolan Groves, steal",43-55,player_event,109,Jeremy Lorenz turnover (lost ball) (Nolan Groves steals),2,775.0,steal
+6653893,2nd Half,156,09:44,St. Thomas (MN),Minnesota,Minnesota,Isaac Asuma,"Isaac Asuma, steal",48-60,player_event,158,Jonovan Wilkinson turnover (bad pass) (Isaac Asuma steals),2,584.0,steal
+6653893,2nd Half,199,05:31,St. Thomas (MN),Minnesota,St. Thomas (MN),Caden Wilkins,"Caden Wilkins, steal",57-64,player_event,207,Isaac Asuma turnover (lost ball) (Caden Wilkins steals),2,331.0,steal
+6653893,2nd Half,259,01:48,St. Thomas (MN),Minnesota,Minnesota,Kyan Evans,"Kyan Evans, steal",62-74,player_event,268,Austin Herro turnover (lost ball) (Kyan Evans steals),2,108.0,steal

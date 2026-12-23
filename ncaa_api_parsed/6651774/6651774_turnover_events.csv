@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651774,1st Half,35,16:20,Ripon,Milwaukee,Ripon,Keenan Rahn,"Keenan Rahn, turnover badpass",6-6,player_event,42,Keenan Rahn turnover (bad pass),1,980.0,turnover,player,bad_pass
+6651774,1st Half,40,16:01,Ripon,Milwaukee,Ripon,Jose Gonzales,"Jose Gonzales, turnover lostball",6-8,player_event,48,Jose Gonzales turnover (lost ball),1,961.0,turnover,player,lost_ball
+6651774,1st Half,61,15:15,Ripon,Milwaukee,Ripon,Jackson Flowers,"Jackson Flowers, turnover badpass",6-12,player_event,69,Jackson Flowers turnover (bad pass),1,915.0,turnover,player,bad_pass
+6651774,1st Half,78,13:48,Ripon,Milwaukee,Ripon,Landon Lee,"Landon Lee, turnover lostball",9-16,player_event,85,Landon Lee turnover (lost ball),1,828.0,turnover,player,lost_ball
+6651774,1st Half,103,11:57,Ripon,Milwaukee,Milwaukee,Amare Hereford,"Amare Hereford, turnover badpass",13-21,player_event,112,Amare Hereford turnover (bad pass),1,717.0,turnover,player,bad_pass
+6651774,1st Half,144,09:14,Ripon,Milwaukee,Milwaukee,Jake Hansen,"Jake Hansen, turnover out of bounds",13-26,player_event,158,Jake Hansen turnover (out of bounds),1,554.0,turnover,player,other
+6651774,1st Half,149,08:59,Ripon,Milwaukee,Ripon,Joey Daun,"Joey Daun, turnover lostball",13-26,player_event,163,Joey Daun turnover (lost ball),1,539.0,turnover,player,lost_ball
+6651774,1st Half,161,08:01,Ripon,Milwaukee,Milwaukee,Al Amadou,"Al Amadou, turnover offensive",16-30,player_event,177,Al Amadou turnover (offensive foul),1,481.0,turnover,player,offensive
+6651774,1st Half,186,06:55,Ripon,Milwaukee,Ripon,Landon Lee,"Landon Lee, turnover badpass",16-32,player_event,203,Landon Lee turnover (bad pass),1,415.0,turnover,player,bad_pass
+6651774,1st Half,192,06:20,Ripon,Milwaukee,Ripon,Christian Wilson,"Christian Wilson, turnover lostball",16-32,player_event,211,Christian Wilson turnover (lost ball),1,380.0,turnover,player,lost_ball
+6651774,1st Half,242,02:33,Ripon,Milwaukee,Milwaukee,Amare Hereford,"Amare Hereford, turnover lostball",27-43,player_event,260,Amare Hereford turnover (lost ball),1,153.0,turnover,player,lost_ball
+6651774,1st Half,244,02:28,Ripon,Milwaukee,Ripon,Seth Bunders,"Seth Bunders, turnover badpass",27-43,player_event,262,Seth Bunders turnover (bad pass),1,148.0,turnover,player,bad_pass
+6651774,1st Half,246,01:58,Ripon,Milwaukee,Ripon,Sam Leoni,"Sam Leoni, turnover lostball",27-45,player_event,264,Sam Leoni turnover (lost ball),1,118.0,turnover,player,lost_ball
+6651774,2nd Half,51,16:52,Ripon,Milwaukee,Ripon,Landon Lee,"Landon Lee, turnover badpass",31-53,player_event,52,Landon Lee turnover (bad pass),2,1012.0,turnover,player,bad_pass
+6651774,2nd Half,56,16:25,Ripon,Milwaukee,Ripon,Landon Lee,"Landon Lee, turnover badpass",31-55,player_event,56,Landon Lee turnover (bad pass),2,985.0,turnover,player,bad_pass
+6651774,2nd Half,58,16:20,Ripon,Milwaukee,Milwaukee,Jake Hansen,"Jake Hansen, turnover badpass",31-55,player_event,58,Jake Hansen turnover (bad pass),2,980.0,turnover,player,bad_pass
+6651774,2nd Half,66,15:51,Ripon,Milwaukee,Milwaukee,Chandler Jackson,"Chandler Jackson, turnover offensive",31-55,player_event,69,Chandler Jackson turnover (offensive foul),2,951.0,turnover,player,offensive
+6651774,2nd Half,86,14:11,Ripon,Milwaukee,Ripon,Landon Lee,"Landon Lee, turnover lostball",33-56,player_event,88,Landon Lee turnover (lost ball),2,851.0,turnover,player,lost_ball
+6651774,2nd Half,127,10:16,Ripon,Milwaukee,Milwaukee,Chandler Jackson,"Chandler Jackson, turnover lostball",41-70,player_event,131,Chandler Jackson turnover (lost ball),2,616.0,turnover,player,lost_ball
+6651774,2nd Half,141,09:59,Ripon,Milwaukee,Ripon,Christian Wilson,"Christian Wilson, turnover lostball",41-70,player_event,146,Christian Wilson turnover (lost ball),2,599.0,turnover,player,lost_ball
+6651774,2nd Half,147,09:14,Ripon,Milwaukee,Ripon,Red Hawks,"Red Hawks, turnover shot clock violation",41-73,player_event,152,Red Hawks turnover (shot clock violation),2,554.0,turnover,player,other
+6651774,2nd Half,153,08:37,Ripon,Milwaukee,Milwaukee,Ben Akoro,"Ben Akoro, turnover lostball",41-75,player_event,160,Ben Akoro turnover (lost ball),2,517.0,turnover,player,lost_ball
+6651774,2nd Half,203,04:38,Ripon,Milwaukee,Ripon,Tylan Lister,"Tylan Lister, turnover lostball",46-84,player_event,216,Tylan Lister turnover (lost ball),2,278.0,turnover,player,lost_ball
+6651774,2nd Half,222,04:26,Ripon,Milwaukee,Milwaukee,Nate Malosa,"Nate Malosa, turnover badpass",46-86,player_event,235,Nate Malosa turnover (bad pass),2,266.0,turnover,player,bad_pass
+6651774,2nd Half,232,03:18,Ripon,Milwaukee,Milwaukee,Ben Akoro,"Ben Akoro, turnover lostball",48-89,player_event,245,Ben Akoro turnover (lost ball),2,198.0,turnover,player,lost_ball
+6651774,2nd Half,234,02:59,Ripon,Milwaukee,Ripon,Jatyn Barkus,"Jatyn Barkus, turnover badpass",48-89,player_event,247,Jatyn Barkus turnover (bad pass),2,179.0,turnover,player,bad_pass
+6651774,2nd Half,264,00:09,Ripon,Milwaukee,Ripon,Robert Raymond,"Robert Raymond, turnover lostball",48-99,player_event,283,Robert Raymond turnover (lost ball),2,9.0,turnover,player,lost_ball

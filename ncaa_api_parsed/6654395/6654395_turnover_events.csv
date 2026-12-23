@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6654395,1st Half,2,19:47,Denver,UC Riverside,Denver,Charlie Dimmock,"Charlie Dimmock, turnover badpass",0-0,player_event,2,Charlie Dimmock turnover (bad pass),1,1187.0,turnover,player,bad_pass
+6654395,1st Half,56,14:50,Denver,UC Riverside,Denver,Oskar Stumer,"Oskar Stumer, turnover offensive",8-4,player_event,63,Oskar Stumer turnover (offensive foul),1,890.0,turnover,player,offensive
+6654395,1st Half,75,14:04,Denver,UC Riverside,Denver,Jordan Rogers,"Jordan Rogers, turnover traveling",8-4,player_event,80,Jordan Rogers turnover (traveling),1,844.0,turnover,player,travel
+6654395,1st Half,100,11:33,Denver,UC Riverside,Denver,Carson Johnson,"Carson Johnson, turnover badpass",12-10,player_event,108,Carson Johnson turnover (bad pass),1,693.0,turnover,player,bad_pass
+6654395,1st Half,104,11:22,Denver,UC Riverside,UC Riverside,James Evans Jr.,"James Evans Jr., turnover lostball",12-10,player_event,113,James Evans Jr. turnover (lost ball),1,682.0,turnover,player,lost_ball
+6654395,1st Half,108,10:42,Denver,UC Riverside,UC Riverside,Dallas Washington,"Dallas Washington, turnover badpass",12-10,player_event,117,Dallas Washington turnover (bad pass),1,642.0,turnover,player,bad_pass
+6654395,1st Half,153,07:42,Denver,UC Riverside,Denver,Shaun Wysocki,"Shaun Wysocki, turnover traveling",17-11,player_event,164,Shaun Wysocki turnover (traveling),1,462.0,turnover,player,travel
+6654395,1st Half,189,05:55,Denver,UC Riverside,UC Riverside,Parker Strauss,"Parker Strauss, turnover traveling",18-14,player_event,200,Parker Strauss turnover (traveling),1,355.0,turnover,player,travel
+6654395,1st Half,190,05:35,Denver,UC Riverside,Denver,Logan Threatt,"Logan Threatt, turnover offensive",18-14,player_event,201,Logan Threatt turnover (offensive foul),1,335.0,turnover,player,offensive
+6654395,1st Half,193,05:24,Denver,UC Riverside,UC Riverside,Tony Duckett,"Tony Duckett, turnover lostball",18-14,player_event,204,Tony Duckett turnover (lost ball),1,324.0,turnover,player,lost_ball
+6654395,1st Half,204,03:46,Denver,UC Riverside,Denver,Shaun Wysocki,"Shaun Wysocki, turnover offensive",22-18,player_event,215,Shaun Wysocki turnover (offensive foul),1,226.0,turnover,player,offensive
+6654395,1st Half,210,03:25,Denver,UC Riverside,Denver,Harry Bates,"Harry Bates, turnover lostball",22-18,player_event,222,Harry Bates turnover (lost ball),1,205.0,turnover,player,lost_ball
+6654395,1st Half,212,03:25,Denver,UC Riverside,UC Riverside,Tyus Parrish-Tillman,"Tyus Parrish-Tillman, turnover out of bounds",22-18,player_event,224,Tyus Parrish-Tillman turnover (out of bounds),1,205.0,turnover,player,other
+6654395,1st Half,234,00:38,Denver,UC Riverside,Denver,Carson Johnson,"Carson Johnson, turnover badpass",27-20,player_event,250,Carson Johnson turnover (bad pass),1,38.0,turnover,player,bad_pass
+6654395,2nd Half,33,16:55,Denver,UC Riverside,Denver,Oskar Stumer,"Oskar Stumer, turnover badpass",35-30,player_event,36,Oskar Stumer turnover (bad pass),2,1015.0,turnover,player,bad_pass
+6654395,2nd Half,84,12:54,Denver,UC Riverside,Denver,Carson Johnson,"Carson Johnson, turnover badpass",42-37,player_event,92,Carson Johnson turnover (bad pass),2,774.0,turnover,player,bad_pass
+6654395,2nd Half,95,12:00,Denver,UC Riverside,Denver,Logan Threatt,"Logan Threatt, turnover lostball",42-42,player_event,104,Logan Threatt turnover (lost ball),2,720.0,turnover,player,lost_ball
+6654395,2nd Half,97,11:55,Denver,UC Riverside,UC Riverside,Easton Reagan,"Easton Reagan, turnover badpass",42-42,player_event,106,Easton Reagan turnover (bad pass),2,715.0,turnover,player,bad_pass
+6654395,2nd Half,139,08:42,Denver,UC Riverside,Denver,Charlie Dimmock,"Charlie Dimmock, turnover offensive",44-42,player_event,154,Charlie Dimmock turnover (offensive foul),2,522.0,turnover,player,offensive
+6654395,2nd Half,140,08:30,Denver,UC Riverside,UC Riverside,Devon Malcolm,"Devon Malcolm, turnover badpass",44-42,player_event,155,Devon Malcolm turnover (bad pass),2,510.0,turnover,player,bad_pass
+6654395,2nd Half,150,06:51,Denver,UC Riverside,Denver,Oskar Stumer,"Oskar Stumer, turnover lostball",46-44,player_event,167,Oskar Stumer turnover (lost ball),2,411.0,turnover,player,lost_ball
+6654395,2nd Half,161,06:02,Denver,UC Riverside,Denver,Shaun Wysocki,"Shaun Wysocki, turnover lostball",48-47,player_event,178,Shaun Wysocki turnover (lost ball),2,362.0,turnover,player,lost_ball
+6654395,2nd Half,164,05:41,Denver,UC Riverside,Denver,Kam Martin,"Kam Martin, turnover badpass",48-49,player_event,181,Kam Martin turnover (bad pass),2,341.0,turnover,player,bad_pass

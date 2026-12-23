@@ -1,0 +1,17 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653971,1st Half,12,19:01,Rider,Binghamton,Rider,Broncs,"Broncs, turnover shot clock violation",0-1,player_event,11,Broncs turnover (shot clock violation),1,1141.0,turnover,player,other
+6653971,1st Half,22,17:28,Rider,Binghamton,Rider,Mark Butler,"Mark Butler, turnover badpass",2-3,player_event,24,Mark Butler turnover (bad pass),1,1048.0,turnover,player,bad_pass
+6653971,1st Half,55,14:06,Rider,Binghamton,Rider,Rich Brisco,"Rich Brisco, turnover lostball",7-15,player_event,61,Rich Brisco turnover (lost ball),1,846.0,turnover,player,lost_ball
+6653971,1st Half,62,13:06,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover lostball",9-17,player_event,69,Dylan Godfrey turnover (lost ball),1,786.0,turnover,player,lost_ball
+6653971,1st Half,149,05:29,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, turnover badpass",19-32,player_event,166,Jeremiah Quigley turnover (bad pass),1,329.0,turnover,player,bad_pass
+6653971,1st Half,158,03:57,Rider,Binghamton,Binghamton,Demetrius Lilley,"Demetrius Lilley, turnover traveling",23-32,player_event,177,Demetrius Lilley turnover (traveling),1,237.0,turnover,player,travel
+6653971,1st Half,166,03:43,Rider,Binghamton,Rider,Horace Simmons Jr.,"Horace Simmons Jr., turnover offensive",23-32,player_event,185,Horace Simmons Jr. turnover (offensive foul),1,223.0,turnover,player,offensive
+6653971,1st Half,167,03:29,Rider,Binghamton,Binghamton,Jeremiah Quigley,"Jeremiah Quigley, turnover traveling",23-32,player_event,186,Jeremiah Quigley turnover (traveling),1,209.0,turnover,player,travel
+6653971,1st Half,188,01:33,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover lostball",28-38,player_event,211,Dylan Godfrey turnover (lost ball),1,93.0,turnover,player,lost_ball
+6653971,2nd Half,76,13:05,Rider,Binghamton,Binghamton,Kofi Peyton,"Kofi Peyton, turnover badpass",39-54,player_event,87,Kofi Peyton turnover (bad pass),2,785.0,turnover,player,bad_pass
+6653971,2nd Half,95,11:23,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover badpass",43-56,player_event,103,Dylan Godfrey turnover (bad pass),2,683.0,turnover,player,bad_pass
+6653971,2nd Half,99,10:42,Rider,Binghamton,Rider,Mark Butler,"Mark Butler, turnover lostball",45-58,player_event,107,Mark Butler turnover (lost ball),2,642.0,turnover,player,lost_ball
+6653971,2nd Half,115,09:09,Rider,Binghamton,Rider,Rich Brisco,"Rich Brisco, turnover lostball",45-60,player_event,121,Rich Brisco turnover (lost ball),2,549.0,turnover,player,lost_ball
+6653971,2nd Half,140,07:36,Rider,Binghamton,Rider,JJ Washington,"JJ Washington, turnover traveling",47-63,player_event,147,JJ Washington turnover (traveling),2,456.0,turnover,player,travel
+6653971,2nd Half,168,04:06,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover badpass",54-67,player_event,177,Dylan Godfrey turnover (bad pass),2,246.0,turnover,player,bad_pass
+6653971,2nd Half,187,02:14,Rider,Binghamton,Binghamton,Dylan Godfrey,"Dylan Godfrey, turnover offensive",58-68,player_event,196,Dylan Godfrey turnover (offensive foul),2,134.0,turnover,player,offensive

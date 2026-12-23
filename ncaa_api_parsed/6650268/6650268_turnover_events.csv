@@ -1,0 +1,35 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6650268,1st Half,5,18:51,Dartmouth,Marist,Marist,Jadin Collins-Roberts,"Jadin Collins-Roberts, turnover badpass",2-0,player_event,6,Jadin Collins-Roberts turnover (bad pass),1,1131.0,turnover,player,bad_pass
+6650268,1st Half,28,16:28,Dartmouth,Marist,Dartmouth,Big Green,"Big Green, turnover shot clock violation",4-6,player_event,29,Big Green turnover (shot clock violation),1,988.0,turnover,player,other
+6650268,1st Half,48,15:27,Dartmouth,Marist,Marist,Tarik Watson,"Tarik Watson, turnover lostball",6-8,player_event,48,Tarik Watson turnover (lost ball),1,927.0,turnover,player,lost_ball
+6650268,1st Half,52,15:04,Dartmouth,Marist,Marist,Myles Parker,"Myles Parker, turnover badpass",6-8,player_event,53,Myles Parker turnover (bad pass),1,904.0,turnover,player,bad_pass
+6650268,1st Half,87,12:17,Dartmouth,Marist,Dartmouth,Niko Abusara,"Niko Abusara, turnover badpass",9-11,player_event,92,Niko Abusara turnover (bad pass),1,737.0,turnover,player,bad_pass
+6650268,1st Half,91,11:57,Dartmouth,Marist,Dartmouth,Cameron Hiatt,"Cameron Hiatt, turnover badpass",9-11,player_event,97,Cameron Hiatt turnover (bad pass),1,717.0,turnover,player,bad_pass
+6650268,1st Half,98,11:47,Dartmouth,Marist,Marist,Jadin Collins-Roberts,"Jadin Collins-Roberts, turnover badpass",9-11,player_event,103,Jadin Collins-Roberts turnover (bad pass),1,707.0,turnover,player,bad_pass
+6650268,1st Half,99,11:26,Dartmouth,Marist,Dartmouth,Cameron McNamee,"Cameron McNamee, turnover traveling",9-11,player_event,104,Cameron McNamee turnover (traveling),1,686.0,turnover,player,travel
+6650268,1st Half,100,11:17,Dartmouth,Marist,Marist,Dywane Chess,"Dywane Chess, turnover lostball",9-11,player_event,105,Dywane Chess turnover (lost ball),1,677.0,turnover,player,lost_ball
+6650268,1st Half,122,10:32,Dartmouth,Marist,Marist,Jadin Collins-Roberts,"Jadin Collins-Roberts, turnover lostball",11-11,player_event,129,Jadin Collins-Roberts turnover (lost ball),1,632.0,turnover,player,lost_ball
+6650268,1st Half,133,09:13,Dartmouth,Marist,Marist,Jadin Collins-Roberts,"Jadin Collins-Roberts, turnover lostball",14-14,player_event,140,Jadin Collins-Roberts turnover (lost ball),1,553.0,turnover,player,lost_ball
+6650268,1st Half,157,08:44,Dartmouth,Marist,Dartmouth,Landon Williams,"Landon Williams, turnover traveling",14-16,player_event,164,Landon Williams turnover (traveling),1,524.0,turnover,player,travel
+6650268,1st Half,182,06:25,Dartmouth,Marist,Dartmouth,Cameron McNamee,"Cameron McNamee, turnover badpass",16-18,player_event,194,Cameron McNamee turnover (bad pass),1,385.0,turnover,player,bad_pass
+6650268,1st Half,201,06:07,Dartmouth,Marist,Dartmouth,Anton Strelnikov,"Anton Strelnikov, turnover traveling",16-18,player_event,214,Anton Strelnikov turnover (traveling),1,367.0,turnover,player,travel
+6650268,1st Half,202,05:55,Dartmouth,Marist,Marist,Brandon Arnold,"Brandon Arnold, turnover badpass",16-18,player_event,215,Brandon Arnold turnover (bad pass),1,355.0,turnover,player,bad_pass
+6650268,1st Half,218,04:00,Dartmouth,Marist,Dartmouth,Anton Strelnikov,"Anton Strelnikov, turnover out of bounds",18-21,player_event,235,Anton Strelnikov turnover (out of bounds),1,240.0,turnover,player,other
+6650268,1st Half,230,03:40,Dartmouth,Marist,Marist,Jordan Gabriel,"Jordan Gabriel, turnover lostball",18-21,player_event,247,Jordan Gabriel turnover (lost ball),1,220.0,turnover,player,lost_ball
+6650268,1st Half,254,01:51,Dartmouth,Marist,Marist,Jordan Gabriel,"Jordan Gabriel, turnover badpass",23-23,player_event,267,Jordan Gabriel turnover (bad pass),1,111.0,turnover,player,bad_pass
+6650268,2nd Half,19,19:11,Dartmouth,Marist,Marist,Team,"Team, turnover offensive",26-27,player_event,19,Team turnover (offensive foul),2,1151.0,turnover,team,offensive
+6650268,2nd Half,20,18:59,Dartmouth,Marist,Dartmouth,Cameron Hiatt,"Cameron Hiatt, turnover badpass",26-27,player_event,20,Cameron Hiatt turnover (bad pass),2,1139.0,turnover,player,bad_pass
+6650268,2nd Half,38,17:47,Dartmouth,Marist,Dartmouth,Niko Abusara,"Niko Abusara, turnover lostball",28-32,player_event,38,Niko Abusara turnover (lost ball),2,1067.0,turnover,player,lost_ball
+6650268,2nd Half,98,13:33,Dartmouth,Marist,Dartmouth,Cameron McNamee,"Cameron McNamee, turnover lostball",35-40,player_event,101,Cameron McNamee turnover (lost ball),2,813.0,turnover,player,lost_ball
+6650268,2nd Half,107,12:45,Dartmouth,Marist,Marist,Brady MacAdams,"Brady MacAdams, turnover badpass",35-43,player_event,110,Brady MacAdams turnover (bad pass),2,765.0,turnover,player,bad_pass
+6650268,2nd Half,112,12:15,Dartmouth,Marist,Marist,Dywane Chess,"Dywane Chess, turnover traveling",35-43,player_event,115,Dywane Chess turnover (traveling),2,735.0,turnover,player,travel
+6650268,2nd Half,122,11:12,Dartmouth,Marist,Dartmouth,Cameron Hiatt,"Cameron Hiatt, turnover lostball",38-45,player_event,124,Cameron Hiatt turnover (lost ball),2,672.0,turnover,player,lost_ball
+6650268,2nd Half,144,09:45,Dartmouth,Marist,Marist,Jordan Gabriel,"Jordan Gabriel, turnover badpass",41-47,player_event,146,Jordan Gabriel turnover (bad pass),2,585.0,turnover,player,bad_pass
+6650268,2nd Half,158,08:49,Dartmouth,Marist,Marist,Jadin Collins-Roberts,"Jadin Collins-Roberts, turnover lostball",43-47,player_event,161,Jadin Collins-Roberts turnover (lost ball),2,529.0,turnover,player,lost_ball
+6650268,2nd Half,159,08:39,Dartmouth,Marist,Dartmouth,Acen Jimenez,"Acen Jimenez, turnover lostball",43-47,player_event,162,Acen Jimenez turnover (lost ball),2,519.0,turnover,player,lost_ball
+6650268,2nd Half,199,05:07,Dartmouth,Marist,Dartmouth,Dan Civello,"Dan Civello, turnover offensive",53-53,player_event,203,Dan Civello turnover (offensive foul),2,307.0,turnover,player,offensive
+6650268,2nd Half,216,03:38,Dartmouth,Marist,Marist,Dywane Chess,"Dywane Chess, turnover lostball",57-54,player_event,219,Dywane Chess turnover (lost ball),2,218.0,turnover,player,lost_ball
+6650268,2nd Half,226,02:28,Dartmouth,Marist,Marist,Jadin Collins-Roberts,"Jadin Collins-Roberts, turnover lostball",62-54,player_event,229,Jadin Collins-Roberts turnover (lost ball),2,148.0,turnover,player,lost_ball
+6650268,2nd Half,228,02:22,Dartmouth,Marist,Dartmouth,Cameron McNamee,"Cameron McNamee, turnover badpass",62-54,player_event,231,Cameron McNamee turnover (bad pass),2,142.0,turnover,player,bad_pass
+6650268,2nd Half,246,00:49,Dartmouth,Marist,Marist,Jadin Collins-Roberts,"Jadin Collins-Roberts, turnover badpass",66-59,player_event,248,Jadin Collins-Roberts turnover (bad pass),2,49.0,turnover,player,bad_pass
+6650268,2nd Half,248,00:39,Dartmouth,Marist,Dartmouth,Cameron McNamee,"Cameron McNamee, turnover lostball",66-59,player_event,250,Cameron McNamee turnover (lost ball),2,39.0,turnover,player,lost_ball

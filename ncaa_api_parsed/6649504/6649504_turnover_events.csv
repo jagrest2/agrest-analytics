@@ -1,0 +1,28 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6649504,1st Half,4,19:01,Gardner-Webb,UConn,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, turnover lostball",0-0,player_event,5,Mikhail Pocknett turnover (lost ball),1,1141.0,turnover,player,lost_ball
+6649504,1st Half,6,18:58,Gardner-Webb,UConn,UConn,Na'jai Hines,"Na'jai Hines, turnover lostball",0-0,player_event,7,Na'jai Hines turnover (lost ball),1,1138.0,turnover,player,lost_ball
+6649504,1st Half,13,18:22,Gardner-Webb,UConn,Gardner-Webb,Jacob Hudson,"Jacob Hudson, turnover lostball",0-2,player_event,14,Jacob Hudson turnover (lost ball),1,1102.0,turnover,player,lost_ball
+6649504,1st Half,47,14:53,Gardner-Webb,UConn,Gardner-Webb,Jamias Ferere,"Jamias Ferere, turnover traveling",4-11,player_event,51,Jamias Ferere turnover (traveling),1,893.0,turnover,player,travel
+6649504,1st Half,56,14:22,Gardner-Webb,UConn,Gardner-Webb,Jamias Ferere,"Jamias Ferere, turnover badpass",4-11,player_event,62,Jamias Ferere turnover (bad pass),1,862.0,turnover,player,bad_pass
+6649504,1st Half,71,13:02,Gardner-Webb,UConn,UConn,Na'jai Hines,"Na'jai Hines, turnover lostball",6-16,player_event,76,Na'jai Hines turnover (lost ball),1,782.0,turnover,player,lost_ball
+6649504,1st Half,112,10:18,Gardner-Webb,UConn,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, turnover badpass",8-19,player_event,120,Mikhail Pocknett turnover (bad pass),1,618.0,turnover,player,bad_pass
+6649504,1st Half,139,08:44,Gardner-Webb,UConn,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, turnover offensive",8-23,player_event,148,Mikhail Pocknett turnover (offensive foul),1,524.0,turnover,player,offensive
+6649504,1st Half,144,07:51,Gardner-Webb,UConn,UConn,Nik Khamenia,"Nik Khamenia, turnover badpass",8-26,player_event,154,Nik Khamenia turnover (bad pass),1,471.0,turnover,player,bad_pass
+6649504,1st Half,146,07:45,Gardner-Webb,UConn,Gardner-Webb,Jamias Ferere,"Jamias Ferere, turnover badpass",8-26,player_event,156,Jamias Ferere turnover (bad pass),1,465.0,turnover,player,bad_pass
+6649504,1st Half,148,07:42,Gardner-Webb,UConn,UConn,Colben Landrew,"Colben Landrew, turnover lostball",8-26,player_event,158,Colben Landrew turnover (lost ball),1,462.0,turnover,player,lost_ball
+6649504,1st Half,161,06:05,Gardner-Webb,UConn,UConn,Junior County,"Junior County, turnover badpass",12-29,player_event,173,Junior County turnover (bad pass),1,365.0,turnover,player,bad_pass
+6649504,2nd Half,9,19:15,Gardner-Webb,UConn,UConn,Na'jai Hines,"Na'jai Hines, turnover badpass",27-43,player_event,9,Na'jai Hines turnover (bad pass),2,1155.0,turnover,player,bad_pass
+6649504,2nd Half,11,19:12,Gardner-Webb,UConn,Gardner-Webb,Tayshaun Wells,"Tayshaun Wells, turnover badpass",27-43,player_event,11,Tayshaun Wells turnover (bad pass),2,1152.0,turnover,player,bad_pass
+6649504,2nd Half,16,18:37,Gardner-Webb,UConn,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, turnover offensive",27-45,player_event,15,Mikhail Pocknett turnover (offensive foul),2,1117.0,turnover,player,offensive
+6649504,2nd Half,21,17:13,Gardner-Webb,UConn,UConn,Nik Khamenia,"Nik Khamenia, turnover badpass",27-48,player_event,21,Nik Khamenia turnover (bad pass),2,1033.0,turnover,player,bad_pass
+6649504,2nd Half,31,16:33,Gardner-Webb,UConn,UConn,Braylon Mullins,"Braylon Mullins, turnover badpass",27-50,player_event,33,Braylon Mullins turnover (bad pass),2,993.0,turnover,player,bad_pass
+6649504,2nd Half,81,13:06,Gardner-Webb,UConn,Gardner-Webb,Jacob Hudson,"Jacob Hudson, turnover traveling",30-57,player_event,84,Jacob Hudson turnover (traveling),2,786.0,turnover,player,travel
+6649504,2nd Half,97,11:46,Gardner-Webb,UConn,Gardner-Webb,Samuel Nosakhare,"Samuel Nosakhare, turnover lostball",33-57,player_event,101,Samuel Nosakhare turnover (lost ball),2,706.0,turnover,player,lost_ball
+6649504,2nd Half,114,10:36,Gardner-Webb,UConn,Gardner-Webb,Tayshaun Wells,"Tayshaun Wells, turnover badpass",33-61,player_event,120,Tayshaun Wells turnover (bad pass),2,636.0,turnover,player,bad_pass
+6649504,2nd Half,116,10:24,Gardner-Webb,UConn,UConn,Junior County,"Junior County, turnover badpass",33-61,player_event,122,Junior County turnover (bad pass),2,624.0,turnover,player,bad_pass
+6649504,2nd Half,151,08:15,Gardner-Webb,UConn,Gardner-Webb,Mikhail Pocknett,"Mikhail Pocknett, turnover badpass",37-68,player_event,154,Mikhail Pocknett turnover (bad pass),2,495.0,turnover,player,bad_pass
+6649504,2nd Half,192,05:43,Gardner-Webb,UConn,Gardner-Webb,Jacob Hudson,"Jacob Hudson, turnover badpass",38-75,player_event,197,Jacob Hudson turnover (bad pass),2,343.0,turnover,player,bad_pass
+6649504,2nd Half,212,04:30,Gardner-Webb,UConn,UConn,Oskar Giltay,"Oskar Giltay, turnover offensive",41-77,player_event,217,Oskar Giltay turnover (offensive foul),2,270.0,turnover,player,offensive
+6649504,2nd Half,213,04:11,Gardner-Webb,UConn,Gardner-Webb,Jamias Ferere,"Jamias Ferere, turnover badpass",41-77,player_event,218,Jamias Ferere turnover (bad pass),2,251.0,turnover,player,bad_pass
+6649504,2nd Half,217,03:58,Gardner-Webb,UConn,Gardner-Webb,Tayshaun Wells,"Tayshaun Wells, turnover badpass",41-77,player_event,222,Tayshaun Wells turnover (bad pass),2,238.0,turnover,player,bad_pass
+6649504,2nd Half,249,01:34,Gardner-Webb,UConn,Gardner-Webb,Bryson Luther,"Bryson Luther, turnover lostball",43-82,player_event,254,Bryson Luther turnover (lost ball),2,94.0,turnover,player,lost_ball

@@ -1,0 +1,4 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6651350,1st Half,25,16:32,Michigan,UConn,UConn,Nik Khamenia,"Nik Khamenia, block",2-7,player_event,29,Nik Khamenia blocks Moustapha Thiam's two point layup,1,992.0,block
+6651350,1st Half,79,13:31,Michigan,UConn,UConn,Oskar Giltay,"Oskar Giltay, block",9-13,player_event,90,Oskar Giltay blocks Ricky Liburd's two point layup,1,811.0,block
+6651350,2nd Half,109,11:53,Michigan,UConn,Michigan,Ricky Liburd,"Ricky Liburd, block",47-60,player_event,107,Ricky Liburd blocks Silas Demary Jr.'s two point layup,2,713.0,block

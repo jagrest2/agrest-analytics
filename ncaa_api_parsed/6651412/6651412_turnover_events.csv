@@ -1,0 +1,35 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6651412,1st Half,5,19:14,Sam Houston,Alabama,Sam Houston,Justin Begg,"Justin Begg, turnover badpass",0-2,player_event,6,Justin Begg turnover (bad pass),1,1154.0,turnover,player,bad_pass
+6651412,1st Half,11,18:30,Sam Houston,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, turnover badpass",2-2,player_event,12,Brandon Garrison turnover (bad pass),1,1110.0,turnover,player,bad_pass
+6651412,1st Half,30,17:07,Sam Houston,Alabama,Sam Houston,Justin Begg,"Justin Begg, turnover badpass",2-4,player_event,34,Justin Begg turnover (bad pass),1,1027.0,turnover,player,bad_pass
+6651412,1st Half,44,16:22,Sam Houston,Alabama,Sam Houston,Enel St. Bernard,"Enel St. Bernard, turnover badpass",2-6,player_event,49,Enel St. Bernard turnover (bad pass),1,982.0,turnover,player,bad_pass
+6651412,1st Half,47,15:53,Sam Houston,Alabama,Sam Houston,Jacobe Coleman,"Jacobe Coleman, turnover lostball",2-6,player_event,53,Jacobe Coleman turnover (lost ball),1,953.0,turnover,player,lost_ball
+6651412,1st Half,53,15:41,Sam Houston,Alabama,Alabama,Tarris Bouie,"Tarris Bouie, turnover lostball",2-6,player_event,59,Tarris Bouie turnover (lost ball),1,941.0,turnover,player,lost_ball
+6651412,1st Half,57,15:19,Sam Houston,Alabama,Alabama,Qayden Samuels,"Qayden Samuels, turnover lostball",5-6,player_event,63,Qayden Samuels turnover (lost ball),1,919.0,turnover,player,lost_ball
+6651412,1st Half,87,13:52,Sam Houston,Alabama,Sam Houston,Zion Pipkin,"Zion Pipkin, turnover badpass",5-8,player_event,93,Zion Pipkin turnover (bad pass),1,832.0,turnover,player,bad_pass
+6651412,1st Half,102,12:57,Sam Houston,Alabama,Sam Houston,Justin Begg,"Justin Begg, turnover badpass",7-8,player_event,108,Justin Begg turnover (bad pass),1,777.0,turnover,player,bad_pass
+6651412,1st Half,105,12:29,Sam Houston,Alabama,Sam Houston,Riccardo Greppi,"Riccardo Greppi, turnover lostball",7-11,player_event,111,Riccardo Greppi turnover (lost ball),1,749.0,turnover,player,lost_ball
+6651412,1st Half,136,10:59,Sam Houston,Alabama,Alabama,Brandon Garrison,"Brandon Garrison, turnover offensive",8-14,player_event,143,Brandon Garrison turnover (offensive foul),1,659.0,turnover,player,offensive
+6651412,1st Half,138,10:18,Sam Houston,Alabama,Alabama,Drew Fielder,"Drew Fielder, turnover badpass",10-14,player_event,145,Drew Fielder turnover (bad pass),1,618.0,turnover,player,bad_pass
+6651412,1st Half,181,08:24,Sam Houston,Alabama,Sam Houston,Jacobe Coleman,"Jacobe Coleman, turnover badpass",12-18,player_event,191,Jacobe Coleman turnover (bad pass),1,504.0,turnover,player,bad_pass
+6651412,1st Half,241,03:55,Sam Houston,Alabama,Sam Houston,Zion Pipkin,"Zion Pipkin, turnover lostball",21-34,player_event,256,Zion Pipkin turnover (lost ball),1,235.0,turnover,player,lost_ball
+6651412,1st Half,247,03:18,Sam Houston,Alabama,Alabama,Anderson Diaz,"Anderson Diaz, turnover lostball",24-37,player_event,262,Anderson Diaz turnover (lost ball),1,198.0,turnover,player,lost_ball
+6651412,1st Half,249,03:15,Sam Houston,Alabama,Sam Houston,Zion Pipkin,"Zion Pipkin, turnover lostball",24-37,player_event,264,Zion Pipkin turnover (lost ball),1,195.0,turnover,player,lost_ball
+6651412,1st Half,253,02:38,Sam Houston,Alabama,Sam Houston,Xavier Roberson,"Xavier Roberson, turnover traveling",24-37,player_event,269,Xavier Roberson turnover (traveling),1,158.0,turnover,player,travel
+6651412,1st Half,285,01:11,Sam Houston,Alabama,Alabama,Tarris Bouie,"Tarris Bouie, turnover lostball",26-38,player_event,302,Tarris Bouie turnover (lost ball),1,71.0,turnover,player,lost_ball
+6651412,2nd Half,14,18:46,Sam Houston,Alabama,Sam Houston,Cheikh Ndiaye,"Cheikh Ndiaye, turnover lostball",29-45,player_event,15,Cheikh Ndiaye turnover (lost ball),2,1126.0,turnover,player,lost_ball
+6651412,2nd Half,38,17:13,Sam Houston,Alabama,Sam Houston,Jacobe Coleman,"Jacobe Coleman, turnover badpass",31-49,player_event,41,Jacobe Coleman turnover (bad pass),2,1033.0,turnover,player,bad_pass
+6651412,2nd Half,56,16:01,Sam Houston,Alabama,Sam Houston,Zion Pipkin,"Zion Pipkin, turnover badpass",31-54,player_event,59,Zion Pipkin turnover (bad pass),2,961.0,turnover,player,bad_pass
+6651412,2nd Half,59,15:44,Sam Houston,Alabama,Sam Houston,Zion Pipkin,"Zion Pipkin, turnover badpass",31-56,player_event,62,Zion Pipkin turnover (bad pass),2,944.0,turnover,player,bad_pass
+6651412,2nd Half,65,15:29,Sam Houston,Alabama,Alabama,London Jemison,"London Jemison, turnover badpass",31-56,player_event,69,London Jemison turnover (bad pass),2,929.0,turnover,player,bad_pass
+6651412,2nd Half,84,14:49,Sam Houston,Alabama,Sam Houston,Riccardo Greppi,"Riccardo Greppi, turnover badpass",34-58,player_event,86,Riccardo Greppi turnover (bad pass),2,889.0,turnover,player,bad_pass
+6651412,2nd Half,109,13:28,Sam Houston,Alabama,Sam Houston,Zion Pipkin,"Zion Pipkin, turnover lostball",39-64,player_event,109,Zion Pipkin turnover (lost ball),2,808.0,turnover,player,lost_ball
+6651412,2nd Half,162,10:01,Sam Houston,Alabama,Sam Houston,Cheikh Ndiaye,"Cheikh Ndiaye, turnover badpass",45-76,player_event,164,Cheikh Ndiaye turnover (bad pass),2,601.0,turnover,player,bad_pass
+6651412,2nd Half,164,09:57,Sam Houston,Alabama,Alabama,Anderson Diaz,"Anderson Diaz, turnover out of bounds",45-76,player_event,166,Anderson Diaz turnover (out of bounds),2,597.0,turnover,player,other
+6651412,2nd Half,168,09:26,Sam Houston,Alabama,Sam Houston,Aidan McDowell,"Aidan McDowell, turnover badpass",47-76,player_event,170,Aidan McDowell turnover (bad pass),2,566.0,turnover,player,bad_pass
+6651412,2nd Half,181,08:30,Sam Houston,Alabama,Sam Houston,Riccardo Greppi,"Riccardo Greppi, turnover lostball",47-78,player_event,184,Riccardo Greppi turnover (lost ball),2,510.0,turnover,player,lost_ball
+6651412,2nd Half,237,05:02,Sam Houston,Alabama,Sam Houston,Zion Pipkin,"Zion Pipkin, turnover lostball",58-87,player_event,243,Zion Pipkin turnover (lost ball),2,302.0,turnover,player,lost_ball
+6651412,2nd Half,239,04:59,Sam Houston,Alabama,Alabama,Drew Fielder,"Drew Fielder, turnover traveling",58-87,player_event,245,Drew Fielder turnover (traveling),2,299.0,turnover,player,travel
+6651412,2nd Half,261,03:04,Sam Houston,Alabama,Sam Houston,Jacobe Coleman,"Jacobe Coleman, turnover badpass",61-90,player_event,271,Jacobe Coleman turnover (bad pass),2,184.0,turnover,player,bad_pass
+6651412,2nd Half,282,01:29,Sam Houston,Alabama,Alabama,Tarris Bouie,"Tarris Bouie, turnover badpass",67-92,player_event,292,Tarris Bouie turnover (bad pass),2,89.0,turnover,player,bad_pass
+6651412,2nd Half,294,01:18,Sam Houston,Alabama,Sam Houston,Zion Pipkin,"Zion Pipkin, turnover badpass",67-92,player_event,305,Zion Pipkin turnover (bad pass),2,78.0,turnover,player,bad_pass

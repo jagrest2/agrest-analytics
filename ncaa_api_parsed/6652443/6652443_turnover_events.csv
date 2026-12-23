@@ -1,0 +1,23 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6652443,1st Half,13,18:26,Massachusetts,Troy,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, turnover out of bounds",2-2,player_event,15,Jacoi Hutchinson turnover (out of bounds),1,1106.0,turnover,player,other
+6652443,1st Half,47,16:05,Massachusetts,Troy,Massachusetts,Dimitri Clerc,"Dimitri Clerc, turnover lostball",6-2,player_event,52,Dimitri Clerc turnover (lost ball),1,965.0,turnover,player,lost_ball
+6652443,1st Half,52,15:38,Massachusetts,Troy,Massachusetts,Jordan Clayton,"Jordan Clayton, turnover lostball",6-5,player_event,56,Jordan Clayton turnover (lost ball),1,938.0,turnover,player,lost_ball
+6652443,1st Half,70,14:19,Massachusetts,Troy,Massachusetts,Heimir Helgason,"Heimir Helgason, turnover lostball",6-9,player_event,74,Heimir Helgason turnover (lost ball),1,859.0,turnover,player,lost_ball
+6652443,1st Half,92,12:11,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., turnover badpass",8-11,player_event,99,"Dwayne Wimbley, Jr. turnover (bad pass)",1,731.0,turnover,player,bad_pass
+6652443,1st Half,146,07:59,Massachusetts,Troy,Troy,Trojans,"Trojans, turnover shot clock violation",16-20,player_event,158,Trojans turnover (shot clock violation),1,479.0,turnover,player,other
+6652443,1st Half,152,07:19,Massachusetts,Troy,Massachusetts,Jordan Clayton,"Jordan Clayton, turnover badpass",18-22,player_event,164,Jordan Clayton turnover (bad pass),1,439.0,turnover,player,bad_pass
+6652443,1st Half,182,04:45,Massachusetts,Troy,Troy,Trojans,"Trojans, turnover shot clock violation",25-27,player_event,198,Trojans turnover (shot clock violation),1,285.0,turnover,player,other
+6652443,1st Half,201,03:13,Massachusetts,Troy,Troy,Donovan Oday,"Donovan Oday, turnover lostball",32-27,player_event,216,Donovan Oday turnover (lost ball),1,193.0,turnover,player,lost_ball
+6652443,1st Half,232,00:01,Massachusetts,Troy,Troy,Cauã Pacheco,"Cauã Pacheco, turnover lostball",38-28,player_event,248,Cauã Pacheco turnover (lost ball),1,1.0,turnover,player,lost_ball
+6652443,2nd Half,15,19:21,Massachusetts,Troy,Troy,Jacoi Hutchinson,"Jacoi Hutchinson, turnover badpass",41-28,player_event,15,Jacoi Hutchinson turnover (bad pass),2,1161.0,turnover,player,bad_pass
+6652443,2nd Half,23,18:52,Massachusetts,Troy,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, turnover badpass",43-28,player_event,22,Mobi Ikegwuruka turnover (bad pass),2,1132.0,turnover,player,bad_pass
+6652443,2nd Half,30,17:59,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, turnover lostball",45-28,player_event,31,Danny Carbuccia turnover (lost ball),2,1079.0,turnover,player,lost_ball
+6652443,2nd Half,32,17:56,Massachusetts,Troy,Troy,Mobi Ikegwuruka,"Mobi Ikegwuruka, turnover lostball",45-28,player_event,33,Mobi Ikegwuruka turnover (lost ball),2,1076.0,turnover,player,lost_ball
+6652443,2nd Half,90,12:50,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, turnover lostball",56-36,player_event,100,Junjie Wang turnover (lost ball),2,770.0,turnover,player,lost_ball
+6652443,2nd Half,93,12:38,Massachusetts,Troy,Massachusetts,Danny Carbuccia,"Danny Carbuccia, turnover lostball",56-38,player_event,103,Danny Carbuccia turnover (lost ball),2,758.0,turnover,player,lost_ball
+6652443,2nd Half,136,08:52,Massachusetts,Troy,Massachusetts,"Dwayne Wimbley, Jr.","Dwayne Wimbley, Jr., turnover badpass",63-46,player_event,146,"Dwayne Wimbley, Jr. turnover (bad pass)",2,532.0,turnover,player,bad_pass
+6652443,2nd Half,148,08:18,Massachusetts,Troy,Troy,Evan Griffin,"Evan Griffin, turnover badpass",65-46,player_event,159,Evan Griffin turnover (bad pass),2,498.0,turnover,player,bad_pass
+6652443,2nd Half,152,07:50,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, turnover lostball",65-46,player_event,163,Junjie Wang turnover (lost ball),2,470.0,turnover,player,lost_ball
+6652443,2nd Half,181,05:33,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, turnover badpass",65-52,player_event,194,Junjie Wang turnover (bad pass),2,333.0,turnover,player,bad_pass
+6652443,2nd Half,197,03:49,Massachusetts,Troy,Massachusetts,Minutemen,"Minutemen, turnover shot clock violation",67-54,player_event,212,Minutemen turnover (shot clock violation),2,229.0,turnover,player,other
+6652443,2nd Half,212,01:52,Massachusetts,Troy,Massachusetts,Junjie Wang,"Junjie Wang, turnover lostball",67-57,player_event,232,Junjie Wang turnover (lost ball),2,112.0,turnover,player,lost_ball

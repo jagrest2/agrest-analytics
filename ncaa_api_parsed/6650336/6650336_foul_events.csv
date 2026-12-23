@@ -1,0 +1,61 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6650336,1st Half,2,19:45,Towson,Utah,Utah,Alec Anigbata,"Alec Anigbata, foul shooting",0-0,player_event,2,Alec Anigbata shooting foul (Caleb Embeya draws the foul),1,1185.0,foul_committed,shooting
+6650336,1st Half,3,19:45,Towson,Utah,Towson,Caleb Embeya,"Caleb Embeya, foulon",0-0,player_event,2,Alec Anigbata shooting foul (Caleb Embeya draws the foul),1,1185.0,foul_drawn,
+6650336,1st Half,8,19:25,Towson,Utah,Towson,Caleb Embeya,"Caleb Embeya, foul personal",1-0,player_event,8,Caleb Embeya personal foul (Jackson Holcombe draws the foul),1,1165.0,foul_committed,personal
+6650336,1st Half,9,19:25,Towson,Utah,Utah,Jackson Holcombe,"Jackson Holcombe, foulon",1-0,player_event,8,Caleb Embeya personal foul (Jackson Holcombe draws the foul),1,1165.0,foul_drawn,
+6650336,1st Half,91,10:45,Towson,Utah,Towson,Jonathan Barton,"Jonathan Barton, foul shooting",11-6,player_event,104,Jonathan Barton shooting foul (Jackson Holcombe draws the foul),1,645.0,foul_committed,shooting
+6650336,1st Half,92,10:45,Towson,Utah,Utah,Jackson Holcombe,"Jackson Holcombe, foulon",11-6,player_event,104,Jonathan Barton shooting foul (Jackson Holcombe draws the foul),1,645.0,foul_drawn,
+6650336,1st Half,93,10:26,Towson,Utah,Utah,Styles Clemmons,"Styles Clemmons, foul shooting",11-8,player_event,105,Styles Clemmons shooting foul (Jonathan Barton draws the foul),1,626.0,foul_committed,shooting
+6650336,1st Half,94,10:26,Towson,Utah,Towson,Jonathan Barton,"Jonathan Barton, foulon",11-8,player_event,105,Styles Clemmons shooting foul (Jonathan Barton draws the foul),1,626.0,foul_drawn,
+6650336,1st Half,158,05:07,Towson,Utah,Towson,Mani Sajid,"Mani Sajid, foul shooting",14-21,player_event,180,Mani Sajid shooting foul (Jaxon Johnson draws the foul),1,307.0,foul_committed,shooting
+6650336,1st Half,159,05:07,Towson,Utah,Utah,Jaxon Johnson,"Jaxon Johnson, foulon",14-21,player_event,180,Mani Sajid shooting foul (Jaxon Johnson draws the foul),1,307.0,foul_drawn,
+6650336,1st Half,188,02:46,Towson,Utah,Towson,Brandon Holmes,"Brandon Holmes, foul shooting",19-24,player_event,212,Brandon Holmes shooting foul (Alec Anigbata draws the foul),1,166.0,foul_committed,shooting
+6650336,1st Half,189,02:46,Towson,Utah,Utah,Alec Anigbata,"Alec Anigbata, foulon",19-24,player_event,212,Brandon Holmes shooting foul (Alec Anigbata draws the foul),1,166.0,foul_drawn,
+6650336,1st Half,203,01:55,Towson,Utah,Towson,Christian Doerr,"Christian Doerr, foul personal",19-25,player_event,227,Christian Doerr personal foul (Babacar Faye draws the foul),1,115.0,foul_committed,personal
+6650336,1st Half,204,01:55,Towson,Utah,Utah,Babacar Faye,"Babacar Faye, foulon",19-25,player_event,227,Christian Doerr personal foul (Babacar Faye draws the foul),1,115.0,foul_drawn,
+6650336,1st Half,213,01:02,Towson,Utah,Utah,TJ Burch,"TJ Burch, foul personal",19-27,player_event,238,TJ Burch personal foul (Christian Doerr draws the foul),1,62.0,foul_committed,personal
+6650336,1st Half,214,01:02,Towson,Utah,Towson,Christian Doerr,"Christian Doerr, foulon",19-27,player_event,238,TJ Burch personal foul (Christian Doerr draws the foul),1,62.0,foul_drawn,
+6650336,2nd Half,11,19:20,Towson,Utah,Utah,Trey Campbell,"Trey Campbell, foul shooting",19-27,player_event,12,Trey Campbell shooting foul (Jonathan Barton draws the foul),2,1160.0,foul_committed,shooting
+6650336,2nd Half,12,19:20,Towson,Utah,Towson,Jonathan Barton,"Jonathan Barton, foulon",19-27,player_event,12,Trey Campbell shooting foul (Jonathan Barton draws the foul),2,1160.0,foul_drawn,
+6650336,2nd Half,15,19:06,Towson,Utah,Towson,Caleb Embeya,"Caleb Embeya, foul shooting",20-27,player_event,15,Caleb Embeya shooting foul (Alec Anigbata draws the foul),2,1146.0,foul_committed,shooting
+6650336,2nd Half,16,19:06,Towson,Utah,Utah,Alec Anigbata,"Alec Anigbata, foulon",20-27,player_event,15,Caleb Embeya shooting foul (Alec Anigbata draws the foul),2,1146.0,foul_drawn,
+6650336,2nd Half,30,17:09,Towson,Utah,Towson,Jonathan Barton,"Jonathan Barton, foul shooting",20-33,player_event,31,Jonathan Barton shooting foul (TJ Burch draws the foul),2,1029.0,foul_committed,shooting
+6650336,2nd Half,31,17:09,Towson,Utah,Utah,TJ Burch,"TJ Burch, foulon",20-33,player_event,31,Jonathan Barton shooting foul (TJ Burch draws the foul),2,1029.0,foul_drawn,
+6650336,2nd Half,34,16:54,Towson,Utah,Utah,Alec Anigbata,"Alec Anigbata, foul personal",20-34,player_event,34,Alec Anigbata personal foul (Jaquan Womack draws the foul),2,1014.0,foul_committed,personal
+6650336,2nd Half,35,16:54,Towson,Utah,Towson,Jaquan Womack,"Jaquan Womack, foulon",20-34,player_event,34,Alec Anigbata personal foul (Jaquan Womack draws the foul),2,1014.0,foul_drawn,
+6650336,2nd Half,51,14:46,Towson,Utah,Utah,Zati Loubaki,"Zati Loubaki, foul shooting",24-39,player_event,52,Zati Loubaki shooting foul (Caleb Embeya draws the foul),2,886.0,foul_committed,shooting
+6650336,2nd Half,52,14:46,Towson,Utah,Towson,Caleb Embeya,"Caleb Embeya, foulon",24-39,player_event,52,Zati Loubaki shooting foul (Caleb Embeya draws the foul),2,886.0,foul_drawn,
+6650336,2nd Half,72,13:19,Towson,Utah,Utah,Zati Loubaki,"Zati Loubaki, foul personal",26-39,player_event,75,Zati Loubaki personal foul (Jaquan Womack draws the foul),2,799.0,foul_committed,personal
+6650336,2nd Half,73,13:19,Towson,Utah,Towson,Jaquan Womack,"Jaquan Womack, foulon",26-39,player_event,75,Zati Loubaki personal foul (Jaquan Womack draws the foul),2,799.0,foul_drawn,
+6650336,2nd Half,82,13:01,Towson,Utah,Utah,Taison Chatman,"Taison Chatman, foul personal",26-39,player_event,84,Taison Chatman personal foul (Christian Doerr draws the foul),2,781.0,foul_committed,personal
+6650336,2nd Half,83,13:01,Towson,Utah,Towson,Christian Doerr,"Christian Doerr, foulon",26-39,player_event,84,Taison Chatman personal foul (Christian Doerr draws the foul),2,781.0,foul_drawn,
+6650336,2nd Half,86,12:55,Towson,Utah,Towson,Chike Ndefo,"Chike Ndefo, foul personal",26-39,player_event,88,Chike Ndefo personal foul (Jaxon Johnson draws the foul),2,775.0,foul_committed,personal
+6650336,2nd Half,87,12:55,Towson,Utah,Utah,Jaxon Johnson,"Jaxon Johnson, foulon",26-39,player_event,88,Chike Ndefo personal foul (Jaxon Johnson draws the foul),2,775.0,foul_drawn,
+6650336,2nd Half,90,12:49,Towson,Utah,Towson,Jaylin Williams-Crawford,"Jaylin Williams-Crawford, foul personal",26-39,player_event,91,Jaylin Williams-Crawford personal foul (Styles Clemmons draws the foul),2,769.0,foul_committed,personal
+6650336,2nd Half,91,12:49,Towson,Utah,Utah,Styles Clemmons,"Styles Clemmons, foulon",26-39,player_event,91,Jaylin Williams-Crawford personal foul (Styles Clemmons draws the foul),2,769.0,foul_drawn,
+6650336,2nd Half,97,11:54,Towson,Utah,Utah,Jackson Holcombe,"Jackson Holcombe, foul shooting",28-39,player_event,97,Jackson Holcombe shooting foul (Christian Doerr draws the foul),2,714.0,foul_committed,shooting
+6650336,2nd Half,98,11:54,Towson,Utah,Towson,Christian Doerr,"Christian Doerr, foulon",28-39,player_event,97,Jackson Holcombe shooting foul (Christian Doerr draws the foul),2,714.0,foul_drawn,
+6650336,2nd Half,108,11:54,Towson,Utah,Towson,Caleb Embeya,"Caleb Embeya, foul personal",28-39,player_event,107,Caleb Embeya personal foul (Babacar Faye draws the foul),2,714.0,foul_committed,personal
+6650336,2nd Half,109,11:54,Towson,Utah,Utah,Babacar Faye,"Babacar Faye, foulon",28-39,player_event,107,Caleb Embeya personal foul (Babacar Faye draws the foul),2,714.0,foul_drawn,
+6650336,2nd Half,133,08:07,Towson,Utah,Towson,Brandon Holmes,"Brandon Holmes, foul shooting",35-44,player_event,132,Brandon Holmes shooting foul (Jackson Holcombe draws the foul),2,487.0,foul_committed,shooting
+6650336,2nd Half,134,08:07,Towson,Utah,Utah,Jackson Holcombe,"Jackson Holcombe, foulon",35-44,player_event,132,Brandon Holmes shooting foul (Jackson Holcombe draws the foul),2,487.0,foul_drawn,
+6650336,2nd Half,153,06:33,Towson,Utah,Towson,Zion Stanford,"Zion Stanford, foul shooting",39-46,player_event,152,Zion Stanford shooting foul (Taison Chatman draws the foul),2,393.0,foul_committed,shooting
+6650336,2nd Half,154,06:33,Towson,Utah,Utah,Taison Chatman,"Taison Chatman, foulon",39-46,player_event,152,Zion Stanford shooting foul (Taison Chatman draws the foul),2,393.0,foul_drawn,
+6650336,2nd Half,164,05:16,Towson,Utah,Towson,Zion Stanford,"Zion Stanford, foul personal",44-51,player_event,162,Zion Stanford personal foul (Alec Anigbata draws the foul),2,316.0,foul_committed,personal
+6650336,2nd Half,165,05:16,Towson,Utah,Utah,Alec Anigbata,"Alec Anigbata, foulon",44-51,player_event,162,Zion Stanford personal foul (Alec Anigbata draws the foul),2,316.0,foul_drawn,
+6650336,2nd Half,170,03:41,Towson,Utah,Towson,Jaquan Womack,"Jaquan Womack, foul shooting",49-55,player_event,167,Jaquan Womack shooting foul (Alec Anigbata draws the foul),2,221.0,foul_committed,shooting
+6650336,2nd Half,171,03:41,Towson,Utah,Utah,Alec Anigbata,"Alec Anigbata, foulon",49-55,player_event,167,Jaquan Womack shooting foul (Alec Anigbata draws the foul),2,221.0,foul_drawn,
+6650336,2nd Half,184,02:35,Towson,Utah,Utah,Trey Campbell,"Trey Campbell, foul shooting",49-56,player_event,180,Trey Campbell shooting foul (Ben Roseborough draws the foul),2,155.0,foul_committed,shooting
+6650336,2nd Half,185,02:35,Towson,Utah,Towson,Ben Roseborough,"Ben Roseborough, foulon",49-56,player_event,180,Trey Campbell shooting foul (Ben Roseborough draws the foul),2,155.0,foul_drawn,
+6650336,2nd Half,198,01:42,Towson,Utah,Utah,Taison Chatman,"Taison Chatman, foul shooting",50-59,player_event,194,Taison Chatman shooting foul (Jaquan Womack draws the foul),2,102.0,foul_committed,shooting
+6650336,2nd Half,199,01:42,Towson,Utah,Towson,Jaquan Womack,"Jaquan Womack, foulon",50-59,player_event,194,Taison Chatman shooting foul (Jaquan Womack draws the foul),2,102.0,foul_drawn,
+6650336,2nd Half,209,01:03,Towson,Utah,Towson,Caleb Embeya,"Caleb Embeya, foul shooting",53-59,player_event,204,Caleb Embeya shooting foul (Taison Chatman draws the foul),2,63.0,foul_committed,shooting
+6650336,2nd Half,210,01:03,Towson,Utah,Utah,Taison Chatman,"Taison Chatman, foulon",53-59,player_event,204,Caleb Embeya shooting foul (Taison Chatman draws the foul),2,63.0,foul_drawn,
+6650336,2nd Half,226,00:35,Towson,Utah,Towson,Jaquan Womack,"Jaquan Womack, foul shooting",55-63,player_event,221,Jaquan Womack shooting foul (Alec Anigbata draws the foul),2,35.0,foul_committed,shooting
+6650336,2nd Half,227,00:35,Towson,Utah,Utah,Alec Anigbata,"Alec Anigbata, foulon",55-63,player_event,221,Jaquan Womack shooting foul (Alec Anigbata draws the foul),2,35.0,foul_drawn,
+6650336,2nd Half,230,00:19,Towson,Utah,Towson,Christian Doerr,"Christian Doerr, foul personal",55-64,player_event,224,Christian Doerr personal foul (Trey Campbell draws the foul),2,19.0,foul_committed,personal
+6650336,2nd Half,231,00:19,Towson,Utah,Utah,Trey Campbell,"Trey Campbell, foulon",55-64,player_event,224,Christian Doerr personal foul (Trey Campbell draws the foul),2,19.0,foul_drawn,
+6650336,2nd Half,234,00:12,Towson,Utah,Utah,TJ Burch,"TJ Burch, foul shooting",55-65,player_event,227,TJ Burch shooting foul (Christian Doerr draws the foul),2,12.0,foul_committed,shooting
+6650336,2nd Half,235,00:12,Towson,Utah,Towson,Christian Doerr,"Christian Doerr, foulon",55-65,player_event,227,TJ Burch shooting foul (Christian Doerr draws the foul),2,12.0,foul_drawn,
+6650336,2nd Half,238,00:09,Towson,Utah,Towson,Ben Roseborough,"Ben Roseborough, foul personal",57-65,player_event,230,Ben Roseborough personal foul (Alec Anigbata draws the foul),2,9.0,foul_committed,personal
+6650336,2nd Half,239,00:09,Towson,Utah,Utah,Alec Anigbata,"Alec Anigbata, foulon",57-65,player_event,230,Ben Roseborough personal foul (Alec Anigbata draws the foul),2,9.0,foul_drawn,

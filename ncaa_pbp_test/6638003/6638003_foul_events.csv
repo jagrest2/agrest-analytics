@@ -1,0 +1,101 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,foul_subtype
+6638003,1st Half,28,18:02:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, foulon",2-6,player_event,1,1082.0,foul_drawn,
+6638003,1st Half,33,18:02:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, foul personal shooting;2freethrow;",2-6,player_event,1,1082.0,foul_committed,shooting
+6638003,1st Half,35,17:48:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, foulon",3-6,player_event,1,1068.0,foul_drawn,
+6638003,1st Half,36,17:48:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, foul personal",3-6,player_event,1,1068.0,foul_committed,personal
+6638003,1st Half,37,17:42:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, foulon",3-6,player_event,1,1062.0,foul_drawn,
+6638003,1st Half,38,17:42:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, foul personal",3-6,player_event,1,1062.0,foul_committed,personal
+6638003,1st Half,41,17:37:00,Miami-Middletown,IU Indy,IU Indy,Jason Clarke Jr.,"Jason Clarke Jr., foulon",3-6,player_event,1,1057.0,foul_drawn,
+6638003,1st Half,42,17:37:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, foul personal shooting;2freethrow;",3-6,player_event,1,1057.0,foul_committed,shooting
+6638003,1st Half,48,17:17:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, foul personal shooting;1freethrow;",5-10,player_event,1,1037.0,foul_committed,shooting
+6638003,1st Half,50,17:17:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, foulon",5-10,player_event,1,1037.0,foul_drawn,
+6638003,1st Half,56,16:39:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, foul personal",7-11,player_event,1,999.0,foul_committed,personal
+6638003,1st Half,57,16:39:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, foulon",7-11,player_event,1,999.0,foul_drawn,
+6638003,1st Half,83,14:51:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, foul personal",7-15,player_event,1,891.0,foul_committed,personal
+6638003,1st Half,84,14:51:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, foulon",7-15,player_event,1,891.0,foul_drawn,
+6638003,1st Half,85,14:37:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foulon",7-15,player_event,1,877.0,foul_drawn,
+6638003,1st Half,86,14:37:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, foul personal",7-15,player_event,1,877.0,foul_committed,personal
+6638003,1st Half,89,14:14:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, foul personal shooting;2freethrow;",7-15,player_event,1,854.0,foul_committed,shooting
+6638003,1st Half,90,14:14:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, foulon",7-15,player_event,1,854.0,foul_drawn,
+6638003,1st Half,102,13:22:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, foul personal shooting;2freethrow;",7-21,player_event,1,802.0,foul_committed,shooting
+6638003,1st Half,103,13:22:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, foulon",7-21,player_event,1,802.0,foul_drawn,
+6638003,1st Half,111,13:03:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foulon",8-23,player_event,1,783.0,foul_drawn,
+6638003,1st Half,118,13:03:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, foul personal",8-23,player_event,1,783.0,foul_committed,personal
+6638003,1st Half,129,11:48:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foulon",8-25,player_event,1,708.0,foul_drawn,
+6638003,1st Half,131,11:48:00,Miami-Middletown,IU Indy,IU Indy,Jason Clarke Jr.,"Jason Clarke Jr., foul personal shooting;2freethrow;",8-25,player_event,1,708.0,foul_committed,shooting
+6638003,1st Half,138,11:15:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, foulon",10-27,player_event,1,675.0,foul_drawn,
+6638003,1st Half,139,11:15:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, foul personal oneandone;",10-27,player_event,1,675.0,foul_committed,personal
+6638003,1st Half,146,10:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foul personal shooting;2freethrow;",11-27,player_event,1,647.0,foul_committed,shooting
+6638003,1st Half,150,10:47:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, foulon",11-27,player_event,1,647.0,foul_drawn,
+6638003,1st Half,166,09:47:00,Miami-Middletown,IU Indy,IU Indy,Jason Clarke Jr.,"Jason Clarke Jr., foul personal shooting;2freethrow;",14-28,player_event,1,587.0,foul_committed,shooting
+6638003,1st Half,172,09:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foulon",14-28,player_event,1,587.0,foul_drawn,
+6638003,1st Half,185,08:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, foul personal oneandone;",16-30,player_event,1,527.0,foul_committed,personal
+6638003,1st Half,192,08:47:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, foulon",16-30,player_event,1,527.0,foul_drawn,
+6638003,1st Half,210,07:44:00,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, foulon",16-34,player_event,1,464.0,foul_drawn,
+6638003,1st Half,211,07:44:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, foul personal 2freethrow;",16-34,player_event,1,464.0,foul_committed,personal
+6638003,1st Half,229,06:44:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, foul offensive",19-37,player_event,1,404.0,foul_committed,offensive
+6638003,1st Half,236,06:44:00,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, foulon",19-37,player_event,1,404.0,foul_drawn,
+6638003,1st Half,243,05:47:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, foulon",21-37,player_event,1,347.0,foul_drawn,
+6638003,1st Half,245,05:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, foul personal oneandone;",21-37,player_event,1,347.0,foul_committed,personal
+6638003,1st Half,246,05:22:00,Miami-Middletown,IU Indy,Miami-Middletown,Braylen McFadgen,"Braylen McFadgen, foulon",21-39,player_event,1,322.0,foul_drawn,
+6638003,1st Half,247,05:22:00,Miami-Middletown,IU Indy,IU Indy,Billy Smith,"Billy Smith, foul personal 2freethrow;",21-39,player_event,1,322.0,foul_committed,personal
+6638003,1st Half,252,05:15:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, foulon",23-39,player_event,1,315.0,foul_drawn,
+6638003,1st Half,257,05:15:00,Miami-Middletown,IU Indy,Miami-Middletown,James Moore,"James Moore, foul personal shooting;2freethrow;",23-39,player_event,1,315.0,foul_committed,shooting
+6638003,1st Half,276,04:11:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, foulon",25-42,player_event,1,251.0,foul_drawn,
+6638003,1st Half,278,04:11:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, foul personal 2freethrow;",25-42,player_event,1,251.0,foul_committed,personal
+6638003,1st Half,301,03:03:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, foul personal shooting;2freethrow;",31-42,player_event,1,183.0,foul_committed,shooting
+6638003,1st Half,302,03:03:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, foulon",31-42,player_event,1,183.0,foul_drawn,
+6638003,1st Half,312,01:57:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, foulon",35-44,player_event,1,117.0,foul_drawn,
+6638003,1st Half,315,01:57:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, foul personal shooting;2freethrow;",35-44,player_event,1,117.0,foul_committed,shooting
+6638003,1st Half,343,00:13:40,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, foulon",37-50,player_event,1,13.4,foul_drawn,
+6638003,1st Half,349,00:13:40,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, foul personal 2freethrow;",37-50,player_event,1,13.4,foul_committed,personal
+6638003,2nd Half,14,19:51:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, foulon",37-56,player_event,2,1191.0,foul_drawn,
+6638003,2nd Half,15,19:51:00,Miami-Middletown,IU Indy,Miami-Middletown,Jakari Parker,"Jakari Parker, foul personal shooting;1freethrow;",37-56,player_event,2,1191.0,foul_committed,shooting
+6638003,2nd Half,17,19:47:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, foul personal",37-56,player_event,2,1187.0,foul_committed,personal
+6638003,2nd Half,19,19:47:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, foulon",37-56,player_event,2,1187.0,foul_drawn,
+6638003,2nd Half,33,18:48:00,Miami-Middletown,IU Indy,IU Indy,Kaloyan Kolev,"Kaloyan Kolev, foulon",37-62,player_event,2,1128.0,foul_drawn,
+6638003,2nd Half,34,18:48:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, foul offensive",37-62,player_event,2,1128.0,foul_committed,offensive
+6638003,2nd Half,36,18:41:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, foulon",37-62,player_event,2,1121.0,foul_drawn,
+6638003,2nd Half,37,18:41:00,Miami-Middletown,IU Indy,IU Indy,Kaloyan Kolev,"Kaloyan Kolev, foul offensive",37-62,player_event,2,1121.0,foul_committed,offensive
+6638003,2nd Half,43,17:58:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, foulon",39-64,player_event,2,1078.0,foul_drawn,
+6638003,2nd Half,46,17:58:00,Miami-Middletown,IU Indy,IU Indy,Kameron Tinsley,"Kameron Tinsley, foul personal shooting;2freethrow;",39-64,player_event,2,1078.0,foul_committed,shooting
+6638003,2nd Half,72,17:05:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, foul offensive",39-64,player_event,2,1025.0,foul_committed,offensive
+6638003,2nd Half,73,17:05:00,Miami-Middletown,IU Indy,Miami-Middletown,Daryl Cooper,"Daryl Cooper, foulon",39-64,player_event,2,1025.0,foul_drawn,
+6638003,2nd Half,82,16:34:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, foul personal shooting;1freethrow;",39-66,player_event,2,994.0,foul_committed,shooting
+6638003,2nd Half,88,16:34:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, foulon",39-66,player_event,2,994.0,foul_drawn,
+6638003,2nd Half,90,16:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, foulon",39-67,player_event,2,986.0,foul_drawn,
+6638003,2nd Half,92,16:26:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, foul personal shooting;2freethrow;",39-67,player_event,2,986.0,foul_committed,shooting
+6638003,2nd Half,107,15:53:00,Miami-Middletown,IU Indy,IU Indy,Jason Clarke Jr.,"Jason Clarke Jr., foul offensive",40-69,player_event,2,953.0,foul_committed,offensive
+6638003,2nd Half,108,15:53:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foulon",40-69,player_event,2,953.0,foul_drawn,
+6638003,2nd Half,112,15:38:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, foul personal shooting;2freethrow;",40-69,player_event,2,938.0,foul_committed,shooting
+6638003,2nd Half,115,15:38:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, foulon",40-69,player_event,2,938.0,foul_drawn,
+6638003,2nd Half,149,12:45:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, foulon",45-77,player_event,2,765.0,foul_drawn,
+6638003,2nd Half,155,12:45:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, foul personal oneandone;",45-77,player_event,2,765.0,foul_committed,personal
+6638003,2nd Half,166,12:19:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, foul personal oneandone;",47-79,player_event,2,739.0,foul_committed,personal
+6638003,2nd Half,167,12:19:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, foulon",47-79,player_event,2,739.0,foul_drawn,
+6638003,2nd Half,184,11:13:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, foul personal shooting;2freethrow;",47-79,player_event,2,673.0,foul_committed,shooting
+6638003,2nd Half,186,11:13:00,Miami-Middletown,IU Indy,IU Indy,Markus Pastorcic-Straun,"Markus Pastorcic-Straun, foulon",47-79,player_event,2,673.0,foul_drawn,
+6638003,2nd Half,192,10:49:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foulon",47-81,player_event,2,649.0,foul_drawn,
+6638003,2nd Half,195,10:49:00,Miami-Middletown,IU Indy,IU Indy,Billy Smith,"Billy Smith, foul personal oneandone;",47-81,player_event,2,649.0,foul_committed,personal
+6638003,2nd Half,197,10:44:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, foul personal shooting;2freethrow;",49-81,player_event,2,644.0,foul_committed,shooting
+6638003,2nd Half,202,10:44:00,Miami-Middletown,IU Indy,IU Indy,Antoine Arnett,"Antoine Arnett, foulon",49-81,player_event,2,644.0,foul_drawn,
+6638003,2nd Half,226,09:23:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, foulon",57-87,player_event,2,563.0,foul_drawn,
+6638003,2nd Half,228,09:23:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, foul personal",57-87,player_event,2,563.0,foul_committed,personal
+6638003,2nd Half,238,08:38:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, foul personal shooting;1freethrow;",61-89,player_event,2,518.0,foul_committed,shooting
+6638003,2nd Half,239,08:38:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, foulon",61-89,player_event,2,518.0,foul_drawn,
+6638003,2nd Half,243,08:25:00,Miami-Middletown,IU Indy,IU Indy,Tarik Fadel Mula,"Tarik Fadel Mula, foul personal 2freethrow;",61-89,player_event,2,505.0,foul_committed,personal
+6638003,2nd Half,245,08:25:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foulon",61-89,player_event,2,505.0,foul_drawn,
+6638003,2nd Half,251,07:56:00,Miami-Middletown,IU Indy,Miami-Middletown,Alex Mullins,"Alex Mullins, foulon",63-91,player_event,2,476.0,foul_drawn,
+6638003,2nd Half,252,07:56:00,Miami-Middletown,IU Indy,IU Indy,Reece Hagy,"Reece Hagy, foul personal shooting;2freethrow;",63-91,player_event,2,476.0,foul_committed,shooting
+6638003,2nd Half,276,06:26:00,Miami-Middletown,IU Indy,Miami-Middletown,Ramy Ahmed,"Ramy Ahmed, foulon",64-97,player_event,2,386.0,foul_drawn,
+6638003,2nd Half,279,06:26:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, foul personal shooting;2freethrow;",64-97,player_event,2,386.0,foul_committed,shooting
+6638003,2nd Half,294,05:30:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, foulon",68-99,player_event,2,330.0,foul_drawn,
+6638003,2nd Half,295,05:30:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, foul personal oneandone;",68-99,player_event,2,330.0,foul_committed,personal
+6638003,2nd Half,298,05:12:00,Miami-Middletown,IU Indy,IU Indy,Peyton Heiss,"Peyton Heiss, foul personal 2freethrow;",68-101,player_event,2,312.0,foul_committed,personal
+6638003,2nd Half,300,05:12:00,Miami-Middletown,IU Indy,Miami-Middletown,Brody Foxbower,"Brody Foxbower, foulon",68-101,player_event,2,312.0,foul_drawn,
+6638003,2nd Half,321,03:52:00,Miami-Middletown,IU Indy,IU Indy,Trey Drexler,"Trey Drexler, foulon",71-106,player_event,2,232.0,foul_drawn,
+6638003,2nd Half,327,03:52:00,Miami-Middletown,IU Indy,Miami-Middletown,Lorenzo Sparks,"Lorenzo Sparks, foul personal oneandone;",71-106,player_event,2,232.0,foul_committed,personal
+6638003,2nd Half,342,02:33:00,Miami-Middletown,IU Indy,Miami-Middletown,Tayvon Smith,"Tayvon Smith, foulon",74-113,player_event,2,153.0,foul_drawn,
+6638003,2nd Half,347,02:33:00,Miami-Middletown,IU Indy,IU Indy,Manasseh Stackhouse,"Manasseh Stackhouse, foul personal shooting;2freethrow;",74-113,player_event,2,153.0,foul_committed,shooting
+6638003,2nd Half,355,01:52:00,Miami-Middletown,IU Indy,IU Indy,Kaloyan Kolev,"Kaloyan Kolev, foulon",76-113,player_event,2,112.0,foul_drawn,
+6638003,2nd Half,356,01:52:00,Miami-Middletown,IU Indy,Miami-Middletown,Nate Besingi,"Nate Besingi, foul personal shooting;2freethrow;",76-113,player_event,2,112.0,foul_committed,shooting

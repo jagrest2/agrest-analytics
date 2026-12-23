@@ -1,0 +1,55 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,foul_subtype
+6653550,1st Half,15,18:03,UNC Greensboro,Elon,Elon,Hunter Harding,"Hunter Harding, foul shooting",0-4,player_event,18,Hunter Harding shooting foul (Cameron Grant draws the foul),1,1083.0,foul_committed,shooting
+6653550,1st Half,16,18:03,UNC Greensboro,Elon,UNC Greensboro,Cameron Grant,"Cameron Grant, foulon",0-4,player_event,18,Hunter Harding shooting foul (Cameron Grant draws the foul),1,1083.0,foul_drawn,
+6653550,1st Half,19,17:23,UNC Greensboro,Elon,Elon,Bryson Cokley,"Bryson Cokley, foul personal",2-4,player_event,22,Bryson Cokley personal foul (Jon Mani draws the foul),1,1043.0,foul_committed,personal
+6653550,1st Half,20,17:23,UNC Greensboro,Elon,UNC Greensboro,Jon Mani,"Jon Mani, foulon",2-4,player_event,22,Bryson Cokley personal foul (Jon Mani draws the foul),1,1043.0,foul_drawn,
+6653550,1st Half,32,16:30,UNC Greensboro,Elon,UNC Greensboro,Jon Mani,"Jon Mani, foul shooting",4-4,player_event,36,Jon Mani shooting foul (Randall Pettus II draws the foul),1,990.0,foul_committed,shooting
+6653550,1st Half,33,16:30,UNC Greensboro,Elon,Elon,Randall Pettus II,"Randall Pettus II, foulon",4-4,player_event,36,Jon Mani shooting foul (Randall Pettus II draws the foul),1,990.0,foul_drawn,
+6653550,1st Half,44,14:55,UNC Greensboro,Elon,Elon,Caleb Zhu,"Caleb Zhu, foul shooting",8-10,player_event,47,Caleb Zhu shooting foul (Zavier Fitch draws the foul),1,895.0,foul_committed,shooting
+6653550,1st Half,45,14:55,UNC Greensboro,Elon,UNC Greensboro,Zavier Fitch,"Zavier Fitch, foulon",8-10,player_event,47,Caleb Zhu shooting foul (Zavier Fitch draws the foul),1,895.0,foul_drawn,
+6653550,1st Half,82,11:24,UNC Greensboro,Elon,UNC Greensboro,Brock Mishak,"Brock Mishak, foul personal",13-18,player_event,89,Brock Mishak personal foul (Joshua Dalton draws the foul),1,684.0,foul_committed,personal
+6653550,1st Half,83,11:24,UNC Greensboro,Elon,Elon,Joshua Dalton,"Joshua Dalton, foulon",13-18,player_event,89,Brock Mishak personal foul (Joshua Dalton draws the foul),1,684.0,foul_drawn,
+6653550,1st Half,100,10:04,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, foul shooting",16-22,player_event,108,Dionte Neal shooting foul (Hunter Harding draws the foul),1,604.0,foul_committed,shooting
+6653550,1st Half,101,10:04,UNC Greensboro,Elon,Elon,Hunter Harding,"Hunter Harding, foulon",16-22,player_event,108,Dionte Neal shooting foul (Hunter Harding draws the foul),1,604.0,foul_drawn,
+6653550,1st Half,119,08:07,UNC Greensboro,Elon,UNC Greensboro,Jon Mani,"Jon Mani, foul shooting",16-26,player_event,130,Jon Mani shooting foul (Joshua Dalton draws the foul),1,487.0,foul_committed,shooting
+6653550,1st Half,120,08:07,UNC Greensboro,Elon,Elon,Joshua Dalton,"Joshua Dalton, foulon",16-26,player_event,130,Jon Mani shooting foul (Joshua Dalton draws the foul),1,487.0,foul_drawn,
+6653550,1st Half,144,06:03,UNC Greensboro,Elon,Elon,Randall Pettus II,"Randall Pettus II, foul shooting",20-29,player_event,155,Randall Pettus II shooting foul (Dionte Neal draws the foul),1,363.0,foul_committed,shooting
+6653550,1st Half,145,06:03,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, foulon",20-29,player_event,155,Randall Pettus II shooting foul (Dionte Neal draws the foul),1,363.0,foul_drawn,
+6653550,1st Half,163,05:18,UNC Greensboro,Elon,UNC Greensboro,Zavier Fitch,"Zavier Fitch, foul personal",22-29,player_event,176,Zavier Fitch personal foul (Korbin Dixon draws the foul),1,318.0,foul_committed,personal
+6653550,1st Half,164,05:18,UNC Greensboro,Elon,Elon,Korbin Dixon,"Korbin Dixon, foulon",22-29,player_event,176,Zavier Fitch personal foul (Korbin Dixon draws the foul),1,318.0,foul_drawn,
+6653550,1st Half,173,04:28,UNC Greensboro,Elon,UNC Greensboro,RJ Greer,"RJ Greer, foul personal",22-29,player_event,186,RJ Greer personal foul (Bryson Cokley draws the foul),1,268.0,foul_committed,personal
+6653550,1st Half,174,04:28,UNC Greensboro,Elon,Elon,Bryson Cokley,"Bryson Cokley, foulon",22-29,player_event,186,RJ Greer personal foul (Bryson Cokley draws the foul),1,268.0,foul_drawn,
+6653550,1st Half,175,04:26,UNC Greensboro,Elon,UNC Greensboro,RJ Greer,"RJ Greer, foul personal",22-29,player_event,187,RJ Greer personal foul (Dacen Petty draws the foul),1,266.0,foul_committed,personal
+6653550,1st Half,176,04:26,UNC Greensboro,Elon,Elon,Dacen Petty,"Dacen Petty, foulon",22-29,player_event,187,RJ Greer personal foul (Dacen Petty draws the foul),1,266.0,foul_drawn,
+6653550,1st Half,188,02:44,UNC Greensboro,Elon,Elon,Dacen Petty,"Dacen Petty, foul personal",22-33,player_event,203,Dacen Petty personal foul (Dionte Neal draws the foul),1,164.0,foul_committed,personal
+6653550,1st Half,189,02:44,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, foulon",22-33,player_event,203,Dacen Petty personal foul (Dionte Neal draws the foul),1,164.0,foul_drawn,
+6653550,2nd Half,7,19:40,UNC Greensboro,Elon,Elon,Hunter Harding,"Hunter Harding, foul shooting",22-39,player_event,7,Hunter Harding shooting foul (Vernon Collins Jr. draws the foul),2,1180.0,foul_committed,shooting
+6653550,2nd Half,8,19:40,UNC Greensboro,Elon,UNC Greensboro,Vernon Collins Jr.,"Vernon Collins Jr., foulon",22-39,player_event,7,Hunter Harding shooting foul (Vernon Collins Jr. draws the foul),2,1180.0,foul_drawn,
+6653550,2nd Half,14,18:43,UNC Greensboro,Elon,Elon,Hunter Harding,"Hunter Harding, foul personal",27-39,player_event,14,Hunter Harding personal foul (Cameron Grant draws the foul),2,1123.0,foul_committed,personal
+6653550,2nd Half,15,18:43,UNC Greensboro,Elon,UNC Greensboro,Cameron Grant,"Cameron Grant, foulon",27-39,player_event,14,Hunter Harding personal foul (Cameron Grant draws the foul),2,1123.0,foul_drawn,
+6653550,2nd Half,46,14:29,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, foul personal",39-45,player_event,50,Dionte Neal personal foul (Raúl Villar draws the foul),2,869.0,foul_committed,personal
+6653550,2nd Half,47,14:29,UNC Greensboro,Elon,Elon,Raúl Villar,"Raúl Villar, foulon",39-45,player_event,50,Dionte Neal personal foul (Raúl Villar draws the foul),2,869.0,foul_drawn,
+6653550,2nd Half,61,12:59,UNC Greensboro,Elon,UNC Greensboro,Brock Mishak,"Brock Mishak, foul shooting",39-48,player_event,67,Brock Mishak shooting foul (Caleb Zhu draws the foul),2,779.0,foul_committed,shooting
+6653550,2nd Half,62,12:59,UNC Greensboro,Elon,Elon,Caleb Zhu,"Caleb Zhu, foulon",39-48,player_event,67,Brock Mishak shooting foul (Caleb Zhu draws the foul),2,779.0,foul_drawn,
+6653550,2nd Half,85,12:00,UNC Greensboro,Elon,UNC Greensboro,Zavier Fitch,"Zavier Fitch, foul personal",41-50,player_event,92,Zavier Fitch personal foul (Korbin Dixon draws the foul),2,720.0,foul_committed,personal
+6653550,2nd Half,86,12:00,UNC Greensboro,Elon,Elon,Korbin Dixon,"Korbin Dixon, foulon",41-50,player_event,92,Zavier Fitch personal foul (Korbin Dixon draws the foul),2,720.0,foul_drawn,
+6653550,2nd Half,95,10:59,UNC Greensboro,Elon,UNC Greensboro,RJ Greer,"RJ Greer, foul shooting",41-53,player_event,101,RJ Greer shooting foul (Bryson Cokley draws the foul),2,659.0,foul_committed,shooting
+6653550,2nd Half,96,10:59,UNC Greensboro,Elon,Elon,Bryson Cokley,"Bryson Cokley, foulon",41-53,player_event,101,RJ Greer shooting foul (Bryson Cokley draws the foul),2,659.0,foul_drawn,
+6653550,2nd Half,124,07:54,UNC Greensboro,Elon,Elon,Raúl Villar,"Raúl Villar, foul shooting",47-57,player_event,135,Raúl Villar shooting foul (RJ Greer draws the foul),2,474.0,foul_committed,shooting
+6653550,2nd Half,125,07:54,UNC Greensboro,Elon,UNC Greensboro,RJ Greer,"RJ Greer, foulon",47-57,player_event,135,Raúl Villar shooting foul (RJ Greer draws the foul),2,474.0,foul_drawn,
+6653550,2nd Half,135,07:21,UNC Greensboro,Elon,Elon,Cam Thrower,"Cam Thrower, foul shooting",49-59,player_event,145,Cam Thrower shooting foul (Cameron Grant draws the foul),2,441.0,foul_committed,shooting
+6653550,2nd Half,136,07:21,UNC Greensboro,Elon,UNC Greensboro,Cameron Grant,"Cameron Grant, foulon",49-59,player_event,145,Cam Thrower shooting foul (Cameron Grant draws the foul),2,441.0,foul_drawn,
+6653550,2nd Half,157,05:35,UNC Greensboro,Elon,UNC Greensboro,RJ Greer,"RJ Greer, foul personal",51-61,player_event,171,RJ Greer personal foul (Bryson Cokley draws the foul),2,335.0,foul_committed,personal
+6653550,2nd Half,158,05:35,UNC Greensboro,Elon,Elon,Bryson Cokley,"Bryson Cokley, foulon",51-61,player_event,171,RJ Greer personal foul (Bryson Cokley draws the foul),2,335.0,foul_drawn,
+6653550,2nd Half,175,03:03,UNC Greensboro,Elon,UNC Greensboro,Vernon Collins Jr.,"Vernon Collins Jr., foul shooting",56-65,player_event,191,Vernon Collins Jr. shooting foul (Raúl Villar draws the foul),2,183.0,foul_committed,shooting
+6653550,2nd Half,176,03:03,UNC Greensboro,Elon,Elon,Raúl Villar,"Raúl Villar, foulon",56-65,player_event,191,Vernon Collins Jr. shooting foul (Raúl Villar draws the foul),2,183.0,foul_drawn,
+6653550,2nd Half,184,02:28,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, foul personal",59-67,player_event,199,Dionte Neal personal foul (Joshua Dalton draws the foul),2,148.0,foul_committed,personal
+6653550,2nd Half,185,02:28,UNC Greensboro,Elon,Elon,Joshua Dalton,"Joshua Dalton, foulon",59-67,player_event,199,Dionte Neal personal foul (Joshua Dalton draws the foul),2,148.0,foul_drawn,
+6653550,2nd Half,190,01:49,UNC Greensboro,Elon,Elon,Joshua Dalton,"Joshua Dalton, foul shooting",64-71,player_event,204,Joshua Dalton shooting foul (Dionte Neal draws the foul),2,109.0,foul_committed,shooting
+6653550,2nd Half,191,01:49,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, foulon",64-71,player_event,204,Joshua Dalton shooting foul (Dionte Neal draws the foul),2,109.0,foul_drawn,
+6653550,2nd Half,211,00:36,UNC Greensboro,Elon,UNC Greensboro,Cameron Grant,"Cameron Grant, foul personal",65-71,player_event,226,Cameron Grant personal foul (Isaiah Mbeng draws the foul),2,36.0,foul_committed,personal
+6653550,2nd Half,212,00:36,UNC Greensboro,Elon,Elon,Isaiah Mbeng,"Isaiah Mbeng, foulon",65-71,player_event,226,Cameron Grant personal foul (Isaiah Mbeng draws the foul),2,36.0,foul_drawn,
+6653550,2nd Half,221,00:27,UNC Greensboro,Elon,UNC Greensboro,Jon Mani,"Jon Mani, foul personal",65-71,player_event,236,Jon Mani personal foul (Korbin Dixon draws the foul),2,27.0,foul_committed,personal
+6653550,2nd Half,222,00:27,UNC Greensboro,Elon,Elon,Korbin Dixon,"Korbin Dixon, foulon",65-71,player_event,236,Jon Mani personal foul (Korbin Dixon draws the foul),2,27.0,foul_drawn,
+6653550,2nd Half,226,00:12,UNC Greensboro,Elon,UNC Greensboro,Dionte Neal,"Dionte Neal, foul personal",65-73,player_event,241,Dionte Neal personal foul (Bryson Cokley draws the foul),2,12.0,foul_committed,personal
+6653550,2nd Half,227,00:12,UNC Greensboro,Elon,Elon,Bryson Cokley,"Bryson Cokley, foulon",65-73,player_event,241,Dionte Neal personal foul (Bryson Cokley draws the foul),2,12.0,foul_drawn,

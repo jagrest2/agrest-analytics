@@ -1,0 +1,35 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6653004\6653004_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+       team  points  est_possessions  off_eff  def_eff
+Jackson St.      42             71.7     58.6    109.0
+ Texas Tech      76             69.7    109.0     58.6
+
+TEAM MINUTES VALIDATION
+       team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Jackson St.        12000.0       13             12000            0.0          200.0       PASS
+ Texas Tech        12000.0       12             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+FAIL
+
+LINEUP ERRORS
+       team   period  clock                                                   error
+Jackson St. 1st Half  154.0  Invalid substitution at row 220: Team, substitution in
+Jackson St. 1st Half  154.0 Invalid substitution at row 227: Team, substitution out
+
+First analytically final: 2nd Half 17:46:00 (20-44)
+Sustained analytically final: 2nd Half 17:46:00 (20-44)
+
+ANALYTICALLY FINAL TRANSITIONS
+Entered analytically final: 2nd Half 17:46:00 (20-44) — Dra Gibbs-Lawhorn, 2pt layup fromturnover;pointsinthepaint;fastbreak;  made
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+       team  points est_possessions  off_eff  def_eff
+Jackson St.      20          38.800     51.5    112.6
+ Texas Tech      44          39.075    112.6     51.5
+Game ID: 6653004
+Total records: 561
+Periods found: 2

@@ -1,0 +1,34 @@
+Reading C:\Users\Josh Agrest\Desktop\agrest_analytics\ncaa_pbp_test\6626536\6626536_raw.html
+'1st Half'
+'2nd Half'
+
+TEAM EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+            team  points  est_possessions  off_eff  def_eff
+Coastal Carolina      70             67.6    103.6    107.9
+   Eastern Mich.      71             65.8    107.9    103.6
+
+TEAM MINUTES VALIDATION
+            team  total_seconds  players  expected_seconds  seconds_delta  total_minutes validation
+Coastal Carolina        12000.0       10             12000            0.0          200.0       PASS
+   Eastern Mich.        12000.0       10             12000            0.0          200.0       PASS
+
+LINEUP VALIDATION
+PASS
+
+LINEUP ERRORS
+Empty DataFrame
+Columns: []
+Index: []
+
+Analytically final: no qualifying play
+
+ANALYTICALLY FINAL TRANSITIONS
+No changes in status.
+
+COMPETITIVE-PLAY EFFICIENCY (POINTS PER 100 ESTIMATED POSSESSIONS)
+            team  points est_possessions  off_eff  def_eff
+Coastal Carolina      70          67.600    103.6    107.9
+   Eastern Mich.      71          65.775    107.9    103.6
+Game ID: 6626536
+Total records: 570
+Periods found: 2

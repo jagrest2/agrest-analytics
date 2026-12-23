@@ -1,0 +1,97 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,period_number,clock_seconds_remaining,event_type,rebound_type,rebound_credit_type,rebound_deadball
+6645019,1st Half,9,19:21:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",0-2,player_event,1,1161.0,rebound,defensive,player,False
+6645019,1st Half,11,19:08:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",0-2,player_event,1,1148.0,rebound,defensive,player,False
+6645019,1st Half,14,18:45:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",0-2,player_event,1,1125.0,rebound,defensive,player,False
+6645019,1st Half,18,18:02:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",3-2,player_event,1,1082.0,rebound,defensive,player,False
+6645019,1st Half,20,17:49:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",3-2,player_event,1,1069.0,rebound,defensive,player,False
+6645019,1st Half,32,17:10:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",5-4,player_event,1,1030.0,rebound,defensive,player,False
+6645019,1st Half,34,16:54:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, rebound offensive",5-4,player_event,1,1014.0,rebound,offensive,player,False
+6645019,1st Half,36,16:52:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",5-4,player_event,1,1012.0,rebound,defensive,player,False
+6645019,1st Half,42,16:33:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",5-6,player_event,1,993.0,rebound,defensive,player,False
+6645019,1st Half,44,16:16:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound offensive",5-6,player_event,1,976.0,rebound,offensive,player,False
+6645019,1st Half,46,16:11:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, rebound defensive",5-6,player_event,1,971.0,rebound,defensive,player,False
+6645019,1st Half,61,15:45:00,UT Martin,Tulane,Tulane,Team,"Team, rebound defensive team;",5-6,player_event,1,945.0,rebound,defensive,team,False
+6645019,1st Half,63,15:27:00,UT Martin,Tulane,UT Martin,Nikola Janicic,"Nikola Janicic, rebound defensive",5-6,player_event,1,927.0,rebound,defensive,player,False
+6645019,1st Half,65,14:56:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",5-6,player_event,1,896.0,rebound,defensive,player,False
+6645019,1st Half,70,14:22:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",5-6,player_event,1,862.0,rebound,defensive,player,False
+6645019,1st Half,72,14:03:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound defensive",5-6,player_event,1,843.0,rebound,defensive,player,False
+6645019,1st Half,88,13:28:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",7-6,player_event,1,808.0,rebound,defensive,player,False
+6645019,1st Half,90,13:00:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, rebound defensive",7-6,player_event,1,780.0,rebound,defensive,player,False
+6645019,1st Half,97,12:34:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, rebound defensive",9-8,player_event,1,754.0,rebound,defensive,player,False
+6645019,1st Half,104,12:18:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound defensive",10-8,player_event,1,738.0,rebound,defensive,player,False
+6645019,1st Half,115,11:58:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",10-8,player_event,1,718.0,rebound,offensive,team,True
+6645019,1st Half,136,10:58:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensive team;",12-12,player_event,1,658.0,rebound,offensive,team,False
+6645019,1st Half,151,10:13:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",14-15,player_event,1,613.0,rebound,offensive,team,True
+6645019,1st Half,153,10:11:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",14-15,player_event,1,611.0,rebound,defensive,player,False
+6645019,1st Half,155,09:49:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",14-15,player_event,1,589.0,rebound,defensive,player,False
+6645019,1st Half,157,09:36:00,UT Martin,Tulane,UT Martin,Ousseynou Sambe,"Ousseynou Sambe, rebound defensive",14-15,player_event,1,576.0,rebound,defensive,player,False
+6645019,1st Half,181,08:10:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",21-15,player_event,1,490.0,rebound,defensive,player,False
+6645019,1st Half,196,07:32:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",21-18,player_event,1,452.0,rebound,defensive,player,False
+6645019,1st Half,208,06:15:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",23-23,player_event,1,375.0,rebound,defensive,player,False
+6645019,1st Half,211,05:40:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound offensive",25-23,player_event,1,340.0,rebound,offensive,player,False
+6645019,1st Half,214,05:30:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",25-23,player_event,1,330.0,rebound,offensive,team,True
+6645019,1st Half,223,05:28:00,UT Martin,Tulane,UT Martin,Vladimir Khryapa,"Vladimir Khryapa, rebound defensive",25-23,player_event,1,328.0,rebound,defensive,player,False
+6645019,1st Half,225,05:03:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound defensive",25-23,player_event,1,303.0,rebound,defensive,player,False
+6645019,1st Half,246,03:27:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound defensive",28-27,player_event,1,207.0,rebound,defensive,player,False
+6645019,1st Half,256,02:33:00,UT Martin,Tulane,UT Martin,Filip Petkovski,"Filip Petkovski, rebound defensive",31-30,player_event,1,153.0,rebound,defensive,player,False
+6645019,1st Half,258,02:17:00,UT Martin,Tulane,Tulane,Team,"Team, rebound defensive team;",31-30,player_event,1,137.0,rebound,defensive,team,False
+6645019,1st Half,263,01:35:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, rebound offensive",31-32,player_event,1,95.0,rebound,offensive,player,False
+6645019,1st Half,269,01:22:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",31-32,player_event,1,82.0,rebound,defensive,player,False
+6645019,1st Half,277,00:46:90,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",33-32,player_event,1,46.9,rebound,defensive,player,False
+6645019,2nd Half,15,19:07:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",37-39,player_event,2,1147.0,rebound,offensive,team,True
+6645019,2nd Half,25,18:13:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",38-42,player_event,2,1093.0,rebound,offensive,team,True
+6645019,2nd Half,32,18:12:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",38-42,player_event,2,1092.0,rebound,defensive,player,False
+6645019,2nd Half,37,17:45:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",40-42,player_event,2,1065.0,rebound,offensive,team,True
+6645019,2nd Half,39,17:41:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",40-42,player_event,2,1061.0,rebound,defensive,player,False
+6645019,2nd Half,49,15:37:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",47-47,player_event,2,937.0,rebound,defensive,player,False
+6645019,2nd Half,58,14:53:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound offensive",50-49,player_event,2,893.0,rebound,offensive,player,False
+6645019,2nd Half,60,14:46:00,UT Martin,Tulane,Tulane,Team,"Team, rebound defensive team;",50-49,player_event,2,886.0,rebound,defensive,team,False
+6645019,2nd Half,65,14:13:00,UT Martin,Tulane,Tulane,Carson Schwieger,"Carson Schwieger, rebound offensive",50-49,player_event,2,853.0,rebound,offensive,player,False
+6645019,2nd Half,67,14:09:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",50-49,player_event,2,849.0,rebound,defensive,player,False
+6645019,2nd Half,71,13:25:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensive team;",53-49,player_event,2,805.0,rebound,offensive,team,False
+6645019,2nd Half,74,13:25:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound offensive",53-49,player_event,2,805.0,rebound,offensive,player,False
+6645019,2nd Half,79,13:09:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound offensive",53-49,player_event,2,789.0,rebound,offensive,player,False
+6645019,2nd Half,93,12:26:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",57-53,player_event,2,746.0,rebound,offensive,team,True
+6645019,2nd Half,94,12:24:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",57-53,player_event,2,744.0,rebound,defensive,player,False
+6645019,2nd Half,99,11:34:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound defensive",57-55,player_event,2,694.0,rebound,defensive,player,False
+6645019,2nd Half,112,10:43:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound offensive",61-55,player_event,2,643.0,rebound,offensive,player,False
+6645019,2nd Half,114,10:42:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound defensive",61-55,player_event,2,642.0,rebound,defensive,player,False
+6645019,2nd Half,122,10:09:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",64-55,player_event,2,609.0,rebound,defensive,player,False
+6645019,2nd Half,124,10:03:00,UT Martin,Tulane,Tulane,Team,"Team, rebound defensive team;",64-55,player_event,2,603.0,rebound,defensive,team,False
+6645019,2nd Half,129,09:10:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound offensive",64-57,player_event,2,550.0,rebound,offensive,player,False
+6645019,2nd Half,143,08:41:00,UT Martin,Tulane,Tulane,Joah Chappelle,"Joah Chappelle, rebound defensive",66-59,player_event,2,521.0,rebound,defensive,player,False
+6645019,2nd Half,146,08:26:00,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, rebound offensive",66-59,player_event,2,506.0,rebound,offensive,player,False
+6645019,2nd Half,149,08:02:00,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, rebound defensive",66-61,player_event,2,482.0,rebound,defensive,player,False
+6645019,2nd Half,156,07:54:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",66-61,player_event,2,474.0,rebound,defensive,player,False
+6645019,2nd Half,164,07:21:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",66-63,player_event,2,441.0,rebound,defensive,player,False
+6645019,2nd Half,185,05:47:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound defensive",69-68,player_event,2,347.0,rebound,defensive,player,False
+6645019,2nd Half,218,03:44:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",71-72,player_event,2,224.0,rebound,defensive,player,False
+6645019,2nd Half,220,03:31:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound offensive",71-72,player_event,2,211.0,rebound,offensive,player,False
+6645019,2nd Half,222,03:18:00,UT Martin,Tulane,Tulane,Josiah Moore,"Josiah Moore, rebound defensive",71-72,player_event,2,198.0,rebound,defensive,player,False
+6645019,2nd Half,252,00:38:90,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",80-78,player_event,2,38.9,rebound,defensive,player,False
+6645019,2nd Half,254,00:20:10,UT Martin,Tulane,Tulane,KJ Greene,"KJ Greene, rebound defensive",80-78,player_event,2,20.1,rebound,defensive,player,False
+6645019,2nd Half,261,00:00:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensive team;",80-80,player_event,2,0.0,rebound,offensive,team,False
+6645019,1st OT,14,03:30:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",85-82,player_event,3,210.0,rebound,offensive,team,True
+6645019,1st OT,16,03:29:00,UT Martin,Tulane,UT Martin,Nikas Stuknys,"Nikas Stuknys, rebound defensive",85-82,player_event,3,209.0,rebound,defensive,player,False
+6645019,1st OT,18,03:11:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",85-82,player_event,3,191.0,rebound,offensive,team,True
+6645019,1st OT,20,03:11:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",85-82,player_event,3,191.0,rebound,defensive,player,False
+6645019,1st OT,34,02:51:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound offensive",86-83,player_event,3,171.0,rebound,offensive,player,False
+6645019,1st OT,36,02:34:00,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",86-83,player_event,3,154.0,rebound,defensive,player,False
+6645019,1st OT,38,02:20:00,UT Martin,Tulane,Tulane,Tyler Ringgold,"Tyler Ringgold, rebound offensive",86-83,player_event,3,140.0,rebound,offensive,player,False
+6645019,1st OT,73,00:35:40,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, rebound defensive",90-91,player_event,3,35.4,rebound,defensive,player,False
+6645019,1st OT,83,00:06:20,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",90-91,player_event,3,6.2,rebound,offensive,team,True
+6645019,1st OT,88,00:00:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",91-91,player_event,3,0.0,rebound,offensive,team,True
+6645019,2nd OT,10,04:38:00,UT Martin,Tulane,Tulane,Team,"Team, rebound offensive team;",91-91,player_event,4,278.0,rebound,offensive,team,False
+6645019,2nd OT,16,04:04:00,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",91-93,player_event,4,244.0,rebound,offensive,team,True
+6645019,2nd OT,18,04:04:00,UT Martin,Tulane,UT Martin,Arminas Vilkas,"Arminas Vilkas, rebound offensive",91-93,player_event,4,244.0,rebound,offensive,player,False
+6645019,2nd OT,22,04:03:00,UT Martin,Tulane,Tulane,TJ Nadeau,"TJ Nadeau, rebound defensive",91-93,player_event,4,243.0,rebound,defensive,player,False
+6645019,2nd OT,24,03:48:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",91-93,player_event,4,228.0,rebound,defensive,player,False
+6645019,2nd OT,50,02:08:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound offensive",96-98,player_event,4,128.0,rebound,offensive,player,False
+6645019,2nd OT,57,01:38:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound defensive",96-98,player_event,4,98.0,rebound,defensive,player,False
+6645019,2nd OT,59,01:29:00,UT Martin,Tulane,UT Martin,Armandas Bancevicius,"Armandas Bancevicius, rebound offensive",96-98,player_event,4,89.0,rebound,offensive,player,False
+6645019,2nd OT,64,01:27:00,UT Martin,Tulane,UT Martin,Sasha Savkov,"Sasha Savkov, rebound offensive",97-98,player_event,4,87.0,rebound,offensive,player,False
+6645019,2nd OT,68,01:01:00,UT Martin,Tulane,UT Martin,Kaan Onat,"Kaan Onat, rebound defensive",97-98,player_event,4,61.0,rebound,defensive,player,False
+6645019,2nd OT,70,00:48:40,UT Martin,Tulane,Tulane,Krystian Lewis,"Krystian Lewis, rebound defensive",97-98,player_event,4,48.4,rebound,defensive,player,False
+6645019,2nd OT,77,00:19:70,UT Martin,Tulane,Tulane,Team,"Team, rebound offensivedeadball",97-98,player_event,4,19.7,rebound,offensive,team,True
+6645019,2nd OT,83,00:17:10,UT Martin,Tulane,Tulane,Ryan Blount,"Ryan Blount, rebound offensive",97-98,player_event,4,17.1,rebound,offensive,player,False
+6645019,2nd OT,84,00:05:90,UT Martin,Tulane,UT Martin,Team,"Team, rebound offensivedeadball",97-98,player_event,4,5.9,rebound,offensive,team,True

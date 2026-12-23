@@ -1,0 +1,24 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type,turnover_credit_type,turnover_type
+6653731,1st Half,59,13:58,ETSU,Arizona St.,ETSU,Kendall Campbell,"Kendall Campbell, turnover traveling",5-7,player_event,66,Kendall Campbell turnover (traveling),1,838.0,turnover,player,travel
+6653731,1st Half,78,12:26,ETSU,Arizona St.,ETSU,Jayden Cooper,"Jayden Cooper, turnover traveling",8-11,player_event,86,Jayden Cooper turnover (traveling),1,746.0,turnover,player,travel
+6653731,1st Half,84,10:58,ETSU,Arizona St.,ETSU,Jayden Cooper,"Jayden Cooper, turnover traveling",10-14,player_event,93,Jayden Cooper turnover (traveling),1,658.0,turnover,player,travel
+6653731,1st Half,105,09:00,ETSU,Arizona St.,Arizona St.,Filip Malesevic,"Filip Malesevic, turnover lostball",12-18,player_event,115,Filip Malesevic turnover (lost ball),1,540.0,turnover,player,lost_ball
+6653731,1st Half,123,07:34,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, turnover lostball",15-22,player_event,134,BJ Ward turnover (lost ball),1,454.0,turnover,player,lost_ball
+6653731,1st Half,134,06:28,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, turnover badpass",16-25,player_event,144,Paulius Murauskas turnover (bad pass),1,388.0,turnover,player,bad_pass
+6653731,1st Half,161,03:29,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, turnover badpass",23-32,player_event,175,BJ Ward turnover (bad pass),1,209.0,turnover,player,bad_pass
+6653731,1st Half,163,03:13,ETSU,Arizona St.,Arizona St.,Ben Defty,"Ben Defty, turnover badpass",23-32,player_event,177,Ben Defty turnover (bad pass),1,193.0,turnover,player,bad_pass
+6653731,1st Half,180,02:38,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, turnover badpass",26-32,player_event,195,Dillan Shaw turnover (bad pass),1,158.0,turnover,player,bad_pass
+6653731,1st Half,189,01:48,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, turnover lostball",26-35,player_event,205,BJ Ward turnover (lost ball),1,108.0,turnover,player,lost_ball
+6653731,2nd Half,10,19:15,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, turnover badpass",33-37,player_event,11,BJ Ward turnover (bad pass),2,1155.0,turnover,player,bad_pass
+6653731,2nd Half,15,18:47,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, turnover offensive",33-37,player_event,16,Paulius Murauskas turnover (offensive foul),2,1127.0,turnover,player,offensive
+6653731,2nd Half,30,16:43,ETSU,Arizona St.,ETSU,Jayden Cooper,"Jayden Cooper, turnover lostball",33-40,player_event,37,Jayden Cooper turnover (lost ball),2,1003.0,turnover,player,lost_ball
+6653731,2nd Half,99,10:35,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, turnover badpass",47-55,player_event,108,Paulius Murauskas turnover (bad pass),2,635.0,turnover,player,bad_pass
+6653731,2nd Half,107,10:16,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, turnover lostball",48-55,player_event,115,Paulius Murauskas turnover (lost ball),2,616.0,turnover,player,lost_ball
+6653731,2nd Half,121,08:46,ETSU,Arizona St.,Arizona St.,Joel Foxwell,"Joel Foxwell, turnover badpass",50-55,player_event,128,Joel Foxwell turnover (bad pass),2,526.0,turnover,player,bad_pass
+6653731,2nd Half,123,08:38,ETSU,Arizona St.,ETSU,Marqus Marion,"Marqus Marion, turnover traveling",50-55,player_event,130,Marqus Marion turnover (traveling),2,518.0,turnover,player,travel
+6653731,2nd Half,134,07:38,ETSU,Arizona St.,Arizona St.,Dillan Shaw,"Dillan Shaw, turnover badpass",52-57,player_event,139,Dillan Shaw turnover (bad pass),2,458.0,turnover,player,bad_pass
+6653731,2nd Half,150,05:55,ETSU,Arizona St.,ETSU,BJ Ward,"BJ Ward, turnover badpass",54-61,player_event,157,BJ Ward turnover (bad pass),2,355.0,turnover,player,bad_pass
+6653731,2nd Half,168,04:37,ETSU,Arizona St.,ETSU,Trevor Hennig,"Trevor Hennig, turnover badpass",54-63,player_event,174,Trevor Hennig turnover (bad pass),2,277.0,turnover,player,bad_pass
+6653731,2nd Half,182,02:37,ETSU,Arizona St.,Arizona St.,Paulius Murauskas,"Paulius Murauskas, turnover badpass",57-65,player_event,190,Paulius Murauskas turnover (bad pass),2,157.0,turnover,player,bad_pass
+6653731,2nd Half,204,01:42,ETSU,Arizona St.,ETSU,Tyran Mason,"Tyran Mason, turnover offensive",59-69,player_event,212,Tyran Mason turnover (offensive foul),2,102.0,turnover,player,offensive
+6653731,2nd Half,224,00:05,ETSU,Arizona St.,ETSU,Marqus Marion,"Marqus Marion, turnover offensive",63-74,player_event,233,Marqus Marion turnover (offensive foul),2,5.0,turnover,player,offensive

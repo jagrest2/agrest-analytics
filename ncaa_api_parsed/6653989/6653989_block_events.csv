@@ -1,0 +1,5 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6653989,1st Half,57,14:20,Binghamton,Northwestern,Northwestern,Jake West,"Jake West, block",5-12,player_event,59,Jake West blocks Demetrius Lilley's two point layup,1,860.0,block
+6653989,1st Half,67,13:13,Binghamton,Northwestern,Northwestern,Angelo Ciaravino,"Angelo Ciaravino, block",7-14,player_event,71,Angelo Ciaravino blocks Jeremiah Quigley's two point layup,1,793.0,block
+6653989,2nd Half,129,06:56,Binghamton,Northwestern,Northwestern,LA Pratt,"LA Pratt, block",56-78,player_event,140,LA Pratt blocks Bobby Montgomery Jr.'s three point jumpshot,2,416.0,block
+6653989,2nd Half,136,06:08,Binghamton,Northwestern,Binghamton,Bobby Montgomery Jr.,"Bobby Montgomery Jr., block",56-78,player_event,148,Bobby Montgomery Jr. blocks LA Pratt's three point jumpshot,2,368.0,block

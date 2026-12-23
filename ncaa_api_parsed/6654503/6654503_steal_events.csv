@@ -1,0 +1,17 @@
+﻿game_id,period,row_number,clock_raw,left_team,right_team,team,player,event_text,score,row_type,api_source_row,api_event_text,period_number,clock_seconds_remaining,event_type
+6654503,1st Half,3,19:51,Carnegie Mellon,Princeton,Princeton,Jack Stanton,"Jack Stanton, steal",0-0,player_event,3,Isaac Higgs turnover (lost ball) (Jack Stanton steals),1,1191.0,steal
+6654503,1st Half,7,19:19,Carnegie Mellon,Princeton,Princeton,Dalen Davis,"Dalen Davis, steal",0-0,player_event,8,Isaac Higgs turnover (bad pass) (Dalen Davis steals),1,1159.0,steal
+6654503,1st Half,32,16:36,Carnegie Mellon,Princeton,Princeton,Landon Clark,"Landon Clark, steal",1-6,player_event,33,Isaac Higgs turnover (lost ball) (Landon Clark steals),1,996.0,steal
+6654503,1st Half,60,14:01,Carnegie Mellon,Princeton,Princeton,CJ Happy,"CJ Happy, steal",6-12,player_event,60,Tosin Oyegade turnover (lost ball) (CJ Happy steals),1,841.0,steal
+6654503,1st Half,73,13:22,Carnegie Mellon,Princeton,Princeton,Jackson Hicke,"Jackson Hicke, steal",6-14,player_event,72,Evan Mirazimi turnover (lost ball) (Jackson Hicke steals),1,802.0,steal
+6654503,1st Half,155,06:18,Carnegie Mellon,Princeton,Princeton,Landon Clark,"Landon Clark, steal",11-25,player_event,168,Alex Lee turnover (lost ball) (Landon Clark steals),1,378.0,steal
+6654503,1st Half,169,04:32,Carnegie Mellon,Princeton,Carnegie Mellon,Caleb Polanco,"Caleb Polanco, steal",13-30,player_event,183,Jacob Huggins turnover (bad pass) (Caleb Polanco steals),1,272.0,steal
+6654503,1st Half,191,03:34,Carnegie Mellon,Princeton,Princeton,Ethan Sabec,"Ethan Sabec, steal",16-33,player_event,205,Caleb Polanco turnover (lost ball) (Ethan Sabec steals),1,214.0,steal
+6654503,1st Half,202,02:08,Carnegie Mellon,Princeton,Princeton,CJ Happy,"CJ Happy, steal",19-36,player_event,216,Alex Lee turnover (bad pass) (CJ Happy steals),1,128.0,steal
+6654503,2nd Half,115,09:20,Carnegie Mellon,Princeton,Princeton,Malik Abdullahi,"Malik Abdullahi, steal",30-61,player_event,124,Evan Mirazimi turnover (bad pass) (Malik Abdullahi steals),2,560.0,steal
+6654503,2nd Half,128,08:34,Carnegie Mellon,Princeton,Princeton,Jack Stanton,"Jack Stanton, steal",30-63,player_event,138,Evan Mirazimi turnover (bad pass) (Jack Stanton steals),2,514.0,steal
+6654503,2nd Half,132,07:57,Carnegie Mellon,Princeton,Princeton,Sebastian Whitfield,"Sebastian Whitfield, steal",30-65,player_event,142,Kayden Goss turnover (lost ball) (Sebastian Whitfield steals),2,477.0,steal
+6654503,2nd Half,147,07:36,Carnegie Mellon,Princeton,Princeton,Jacob Hammond,"Jacob Hammond, steal",30-67,player_event,156,Ian Brown turnover (bad pass) (Jacob Hammond steals),2,456.0,steal
+6654503,2nd Half,156,06:37,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, steal",34-67,player_event,165,Jacob Hammond turnover (lost ball) (Evan Mirazimi steals),2,397.0,steal
+6654503,2nd Half,190,03:55,Carnegie Mellon,Princeton,Princeton,Dalen Davis,"Dalen Davis, steal",39-71,player_event,196,Tosin Oyegade turnover (bad pass) (Dalen Davis steals),2,235.0,steal
+6654503,2nd Half,249,00:24,Carnegie Mellon,Princeton,Carnegie Mellon,Evan Mirazimi,"Evan Mirazimi, steal",45-78,player_event,253,William Kutzler turnover (lost ball) (Evan Mirazimi steals),2,24.0,steal
